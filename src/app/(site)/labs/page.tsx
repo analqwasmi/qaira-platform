@@ -6,12 +6,13 @@ import { getT } from "@/i18n/server";
 
 export async function generateMetadata() { const { t } = await getT(); return { title: t("المكتبة", "Library") }; }
 
-const ORDER: Format[] = ["lab", "story", "memory", "timeline"];
+const ORDER: Format[] = ["lesson", "lab", "story", "memory", "timeline"];
 
 export default async function LibraryPage() {
   const { t, locale } = await getT();
   const groups = ORDER.map((f) => ({ f, items: LABS.filter((l) => l.format === f) })).filter((g) => g.items.length);
   const note: Record<Format, [string, string]> = {
+    lesson: ["لكل المواد والصفوف: شرح مسموع، فيديو بوقفات، أسئلة، اختبار، ومراجعة متباعدة.", "For every subject and grade: narration, video with pauses, questions, a quiz and spaced review."],
     lab: ["للعلوم: تجارب تعمل بمعادلاتها الحقيقية.", "For the sciences: experiments that run on real equations."],
     story: ["للتاريخ والأدب: الطالب داخل الحدث ويتخذ القرار.", "For history and literature: students inside the event, making the calls."],
     memory: ["للنصوص والشعر والتعريفات: حفظ بالاسترجاع المتدرج.", "For texts, poetry and definitions: memorisation by gradual retrieval."],

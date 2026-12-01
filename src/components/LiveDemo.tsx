@@ -6,6 +6,7 @@ import { useT } from "@/i18n/client";
 export default function LiveDemo() {
   const t = useT();
   const tabs = [
+    { slug: "lesson-demo", label: t("درس: الصف الأول", "Lesson: Grade 1") },
     { slug: "ohms-law", label: t("مختبر: قانون أوم", "Lab: Ohm’s law") },
     { slug: "house-of-wisdom", label: t("قصة: بيت الحكمة", "Story: House of Wisdom") },
     { slug: "poetry-memory", label: t("حفظ: الشعر", "Memory: poetry") },

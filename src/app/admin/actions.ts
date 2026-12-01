@@ -5,6 +5,7 @@ import { randomInt } from "crypto";
 import { requireProfile, toLoginEmail, type Role } from "@/lib/auth";
 import { createServiceClient } from "@/lib/supabase/server";
 import { getT } from "@/i18n/server";
+import { validateLesson } from "@/lessons/schema";
 
 const guard = () => requireProfile(["qaira_admin"]);
 const ALPHA = "abcdefghjkmnpqrstuvwxyz23456789";
@@ -157,6 +158,13 @@ export async function deleteUser(fd: FormData) {
 /* ---------- content ---------- */
 export async function createContent(fd: FormData) {
   const { supabase } = await guard();
+  const raw = String(fd.get("lesson") || "").trim();
+  let lesson: unknown = null;
+  if (raw) {
+    try { lesson = JSON.parse(raw); } catch { throw new Error("Lesson JSON is not valid JSON"); }
+    const err = validateLesson(lesson);
+    if (err) throw new Error(`Lesson JSON: ${err}`);
+  }
   const num = (k: string) => { const v = Number(fd.get(k)); return Number.isFinite(v) && v > 0 ? v : null; };
   const grade = Math.min(12, Math.max(1, Number(fd.get("grade")) || 1));
   const base = {
@@ -165,7 +173,7 @@ export async function createContent(fd: FormData) {
     url: String(fd.get("url") || "") || null, lab_slug: String(fd.get("lab_slug") || "") || null,
     grade_min: grade, grade_max: grade, minutes: num("minutes"), published: fd.get("published") === "on",
   };
-  const full = { ...base, term: num("term"), unit_no: num("unit_no"), unit_title: String(fd.get("unit_title") || "").trim() || null, lesson_no: num("lesson_no") };
+  const full = { ...base, ...(lesson ? { lesson, kind: "lesson" } : {}), term: num("term"), unit_no: num("unit_no"), unit_title: String(fd.get("unit_title") || "").trim() || null, lesson_no: num("lesson_no") };
   const { error } = await supabase.from("content_items").insert(full);
   if (error) {
     console.error("createContent", error);

@@ -91,3 +91,4 @@ input[type="range"] { accent-color: var(--color-gold); }
 .rise { animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
 .rise-2 { animation-delay: .12s; } .rise-3 { animation-delay: .24s; } .rise-4 { animation-delay: .36s; }
 @media (prefers-reduced-motion: reduce) { .rise { animation: none; } html { scroll-behavior: auto; } }
+@keyframes shake { 0%,100% { transform: none; } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }

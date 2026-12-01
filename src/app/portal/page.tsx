@@ -15,10 +15,12 @@ type P = Awaited<ReturnType<typeof requireProfile>>;
 
 async function StudentHome({ sb, p }: { sb: P["supabase"]; p: P["profile"] }) {
   const { t, locale } = await getT();
-  const [content, { data: attempts }, { data: assignments }] = await Promise.all([
+  const today = new Date().toISOString().slice(0, 10);
+  const [content, { data: attempts }, { data: assignments }, { count: due }] = await Promise.all([
     schoolContent(sb, p.school_id!, p.grade),
     sb.from("attempts").select("content_id, score, completed_at").eq("student_id", p.id),
     sb.from("assignments").select("id, due_at, note, content_id, class:classes(name)").order("due_at", { ascending: true }),
+    sb.from("review_cards").select("id", { count: "exact", head: true }).lte("due_on", today),
   ]);
   const best = new Map<string, number>();
   (attempts ?? []).forEach((a) => best.set(a.content_id, Math.max(best.get(a.content_id) ?? 0, a.score ?? 0)));
@@ -33,6 +35,16 @@ async function StudentHome({ sb, p }: { sb: P["supabase"]; p: P["profile"] }) {
         <Stat label={t("أنجزت", "Completed")} value={best.size} />
         <Stat label={t("متوسط النتيجة", "Average score")} value={best.size ? Math.round([...best.values()].reduce((a, b) => a + b, 0) / best.size) : "—"} />
       </div>
+
+      {(due ?? 0) > 0 && (
+        <Link href="/portal/review" className="mt-8 flex items-center justify-between gap-4 rounded-2xl bg-night p-6 text-mist transition hover:opacity-95">
+          <span className="flex items-center gap-4">
+            <span className="grid h-12 w-12 place-items-center rounded-full bg-gold-soft text-xl text-night">↻</span>
+            <span><span className="block text-lg">{t("مراجعة اليوم", "Today’s review")}</span><span className="text-sm text-mist/60">{t(`${due} سؤال من دروس سابقة حتى تثبت في ذاكرتك`, `${due} questions from earlier lessons, so they stick`)}</span></span>
+          </span>
+          <span className="btn btn-gold !py-2">{t("ابدأ", "Start")}</span>
+        </Link>
+      )}
 
       {pending.length > 0 && (
         <section className="mt-12">

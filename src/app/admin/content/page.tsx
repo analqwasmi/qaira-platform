@@ -69,7 +69,9 @@ export default async function ContentPage({ searchParams }: { searchParams: Prom
           <label className="text-sm"><span className="text-slate">{t("المدة (دقائق)", "Duration (min)")}</span><input name="minutes" type="number" className="field mt-1" /></label>
           <label className="text-sm sm:col-span-4"><span className="text-slate">{t("ملخص", "Summary")}</span><input name="summary" className="field mt-1" /></label>
           <label className="text-sm sm:col-span-4"><span className="text-slate">{t("رابط (فيديو للتضمين أو ملف)", "Link (embeddable video or file)")}</span><input name="url" dir="ltr" className="field mt-1" /></label>
-          <label className="text-sm sm:col-span-4"><span className="text-slate">{t("نص الدرس / ورقة العمل", "Lesson / worksheet text")}</span><textarea name="body" rows={6} className="field mt-1" /></label>
+          <label className="text-sm sm:col-span-4"><span className="text-slate">{t("نص الدرس / ورقة العمل", "Lesson / worksheet text")}</span><textarea name="body" rows={4} className="field mt-1" /></label>
+          <label className="text-sm sm:col-span-4"><span className="text-slate">{t("الدرس التفاعلي (JSON): شرح مسموع، فيديو بوقفات، أسئلة، اختبار", "Interactive lesson (JSON): narration, video with stops, questions, quiz")}</span>
+            <textarea name="lesson" rows={6} dir="ltr" placeholder='{"v":1,"lang":"ar","steps":[...]}' className="field num mt-1 text-xs" /></label>
           <label className="flex items-center gap-2 text-sm sm:col-span-3"><input type="checkbox" name="published" defaultChecked /> {t("انشره للطلاب فوراً", "Publish to students now")}</label>
           <div className="sm:text-end"><button className="btn btn-ink">{t("حفظ الدرس", "Save lesson")}</button></div>
         </form>

@@ -1,7 +1,8 @@
 import type { Bi } from "@/i18n/shared";
 
-export type Format = "lab" | "story" | "memory" | "timeline";
+export type Format = "lesson" | "lab" | "story" | "memory" | "timeline";
 export const FORMAT: Record<Format, Bi> = {
+  lesson: { ar: "درس تفاعلي", en: "Interactive lesson" },
   lab: { ar: "مختبر افتراضي", en: "Virtual lab" },
   story: { ar: "قصة تفاعلية", en: "Interactive story" },
   memory: { ar: "مدرّب حفظ", en: "Memory trainer" },
@@ -24,6 +25,13 @@ const PHY = { ar: "فيزياء", en: "Physics" }, CHEM = { ar: "كيمياء", 
 const HIST = { ar: "تاريخ", en: "History" }, LANG = { ar: "لغة وأدب", en: "Language & literature" };
 
 export const LABS: LabMeta[] = [
+  {
+    slug: "lesson-demo", format: "lesson", title: { ar: "لِنَعُدّ حتى خمسة", en: "Let’s Count to Five" }, subject: { ar: "رياضيات", en: "Mathematics" },
+    grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 8,
+    summary: { ar: "درس للصف الأول: شرح مسموع، فيديو يتوقف ليسأل، كتابة العدد بالإصبع، واختبار قصير. هكذا تُبنى دروسنا.", en: "A Grade 1 lesson: spoken explanation, a video that pauses to ask, finger-tracing a number, and a short quiz. This is how our lessons are built." },
+    objectives: [{ ar: "يعدّ من ١ إلى ٥", en: "Count from 1 to 5" }, { ar: "يربط العدد بكميته", en: "Match numbers to quantities" }, { ar: "يكتب العدد ٣", en: "Write the number 3" }],
+    sample: true,
+  },
   {
     slug: "house-of-wisdom", format: "story", title: { ar: "يوم في بيت الحكمة", en: "A Day at the House of Wisdom" }, subject: HIST,
     grades: { ar: "الصف السابع – العاشر", en: "Grades 7–10" }, minutes: 15,

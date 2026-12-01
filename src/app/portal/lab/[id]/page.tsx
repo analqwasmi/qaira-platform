@@ -39,7 +39,9 @@ export default async function PortalLab({ params }: { params: Promise<{ id: stri
         )}
       </div>
       <div className="mt-8">
-        {c.kind === "lab" && c.lab_slug ? (
+        {c.lesson ? (
+          <LabClient contentId={c.id} lesson={c.lesson} canSave={profile.role === "student"} />
+        ) : c.kind === "lab" && c.lab_slug ? (
           <LabClient contentId={c.id} slug={c.lab_slug} canSave={profile.role === "student"} />
         ) : c.kind === "video" && c.url ? (
           <div className="aspect-video w-full max-w-4xl bg-night">

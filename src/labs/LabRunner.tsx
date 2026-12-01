@@ -3,6 +3,7 @@ import dynamic from "next/dynamic";
 import type { LabProps } from "./types";
 
 const map: Record<string, React.ComponentType<LabProps>> = {
+  "lesson-demo": dynamic(() => import("@/lessons/DemoLesson"), { ssr: false }),
   pendulum: dynamic(() => import("./Pendulum"), { ssr: false }),
   "ohms-law": dynamic(() => import("./OhmsLaw"), { ssr: false }),
   titration: dynamic(() => import("./Titration"), { ssr: false }),
