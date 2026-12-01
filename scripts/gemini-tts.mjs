@@ -1,15 +1,16 @@
 /** Gemini text-to-speech (Google AI Studio key) -> MP3 buffer. Used by lesson-audio.mjs and praise-audio.mjs. */
 import { spawnSync } from "node:child_process";
 
+/** Gemini 3.x TTS speaks any plain-text instruction aloud, so the register goes in a bracketed direction tag. */
 const STYLE = {
-  fusha: "اقرئي النص التالي بالعربية الفصحى السليمة، بنطق واضح ومخارج حروف دقيقة وحركات صحيحة، بصوت معلّمة دافئ لطفل في السادسة، وببطء قليل:",
-  jo: "احكي النص التالي باللهجة الأردنية العمّانية الطبيعية، بصوت معلّمة حنونة ومتحمّسة بتشجّع طفل عمره ست سنين:",
+  fusha: "[Modern Standard Arabic (Fusha) with correct harakat and precise, clear articulation; warm female teacher reading slowly to a six-year-old]",
+  jo: "[Natural Jordanian Ammani Arabic dialect; warm, excited female teacher cheering on a six-year-old]",
 };
 
 export async function geminiTts(text, reg) {
-  const model = process.env.GEMINI_TTS_MODEL ?? "gemini-2.5-pro-preview-tts";
+  const model = process.env.GEMINI_TTS_MODEL ?? "gemini-3.8-flash-tts";
   const body = {
-    contents: [{ parts: [{ text: `${STYLE[reg] ?? STYLE.fusha}\n${text}` }] }],
+    contents: [{ parts: [{ text: `${STYLE[reg] ?? STYLE.fusha} ${text}` }] }],
     generationConfig: {
       responseModalities: ["AUDIO"],
       speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: process.env.GEMINI_VOICE ?? "Sulafat" } } },

@@ -9,7 +9,7 @@
  * Clips are named by a hash of (voice + text), so re-running only generates what changed.
  *
  * Provider (env TTS_PROVIDER = gemini | elevenlabs | azure; default gemini):
- *   gemini:     GEMINI_API_KEY (Google AI Studio), GEMINI_TTS_MODEL (default gemini-2.5-pro-preview-tts),
+ *   gemini:     GEMINI_API_KEY (Google AI Studio), GEMINI_TTS_MODEL (default gemini-3.8-flash-tts),
  *               GEMINI_VOICE (default Sulafat). Register is set by a style instruction. Needs ffmpeg (PCM -> MP3).
  *   elevenlabs: ELEVENLABS_API_KEY, ELEVENLABS_VOICE_FUSHA, ELEVENLABS_VOICE_JO (voice ids), model eleven_multilingual_v2
  *   azure:      AZURE_SPEECH_KEY, AZURE_SPEECH_REGION, AZURE_VOICE_FUSHA (default ar-SA-ZariyahNeural),
