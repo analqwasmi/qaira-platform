@@ -184,7 +184,7 @@ const Sticker = ({ e, ring, size, className = "", style }: { e: string; ring: st
 function Shot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
   if (s.art) return (
     <div className="absolute inset-0 overflow-clip">
-      <div className={`absolute inset-0 ${i % 2 ? "kv-kb-b" : "kv-kb-a"}`}><Art name={s.art} className="absolute inset-0" /></div>
+      <div className={`absolute inset-0 ${s.focus ? "kv-kb-in" : i % 2 ? "kv-kb-b" : "kv-kb-a"}`} style={s.focus ? { transformOrigin: s.focus } : undefined}><Art name={s.art} className="absolute inset-0" /></div>
       <div className="pointer-events-none absolute inset-0 shadow-[inset_0_0_10cqh_rgba(0,0,0,.18)]" />
       {s.text && (
         <span className="kv-drop kv-txt absolute inset-x-0 top-[4cqh] mx-auto w-fit rounded-full px-[5cqh] py-[1cqh] text-[8.5cqh] leading-tight"

@@ -198,3 +198,29 @@ export function JordanNature() {
     </svg>
   );
 }
+
+/** The bulbul sits sadly in its cage, dreaming of the forest. */
+export function BirdDream() {
+  return (
+    <svg {...V}>
+      <rect width="400" height="250" fill="#efe4f6" />
+      <rect y="190" width="400" height="60" fill="#d8c3a5" />
+      <rect x="150" y="168" width="100" height="40" rx="4" fill="#c4914f" />
+      <Cage x={200} y={168} s={1.1} />
+      <Bird x={198} y={142} s={0.8} c="#a07a52" />
+      {/* thought bubble */}
+      {[[232, 112, 4], [248, 96, 6], [266, 78, 8]].map(([cx, cy, r], i) => <circle key={i} className="art-bob" style={{ animationDelay: `${i * 0.3}s` }} cx={cx} cy={cy} r={r} fill="#fff" />)}
+      <g className="art-bob" style={{ animationDuration: "3.2s" }}>
+        <ellipse cx="320" cy="56" rx="76" ry="48" fill="#fff" />
+        <clipPath id="bd-clip"><ellipse cx="320" cy="56" rx="68" ry="40" /></clipPath>
+        <g clipPath="url(#bd-clip)">
+          <rect x="250" y="14" width="140" height="90" fill="#bfe7f7" />
+          <circle cx="280" cy="34" r="9" fill="#ffd45c" />
+          <rect x="250" y="80" width="140" height="30" fill="#8cc152" />
+          <Tree x={300} y={88} s={0.6} /><Tree x={340} y={92} s={0.75} c="#5fa83a" /><Tree x={372} y={88} s={0.55} />
+          <g className="art-fly"><Bird x={318} y={46} s={0.45} flying /></g>
+        </g>
+      </g>
+    </svg>
+  );
+}

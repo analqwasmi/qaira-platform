@@ -99,3 +99,89 @@ export function BayanWindow() {
     </svg>
   );
 }
+
+/** Bayan's painting of her family (without herself, unless `me`). Centered at (x, y). */
+const Painting = ({ x, y, s = 1, me = false, draw = false }: { x: number; y: number; s?: number; me?: boolean; draw?: boolean }) => {
+  const fig = (cx: number, head: string, body: string, i: number) => (
+    <g key={cx} className={draw ? "pp-popin" : ""} style={{ animationDelay: `${0.8 + i * 0.9}s` }}>
+      <circle cx={cx} cy="-6" r="4.5" fill={head} /><rect x={cx - 4} y="-1" width="8" height="12" rx="2" fill={body} />
+    </g>
+  );
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      <rect x="-30" y="-22" width="60" height="40" fill="#fff" stroke="#c9a227" strokeWidth="3" />
+      <path d="M-27 14 L27 14" stroke="#8cc152" strokeWidth="5" />
+      <circle cx="20" cy="-14" r="4" fill="#ffd45c" />
+      {fig(-17, "#E0AC7E", "#4b8bd6", 0)}{fig(-5, "#F2C9A0", "#8e5aa8", 1)}{fig(7, "#E0AC7E", "#f0a830", 2)}
+      {me && fig(18, "#F2C9A0", "#e5534b", 3)}
+    </g>
+  );
+};
+const Trellis = () => (
+  <>
+    {[40, 150, 260, 370].map((px) => <rect key={px} x={px - 3} y="70" width="6" height="112" fill="#8a5a33" />)}
+    <rect x="20" y="66" width="370" height="6" rx="3" fill="#8a5a33" />
+    {[...Array(15)].map((_, i) => <ellipse key={i} className="art-sway" style={{ animationDelay: `${-i * 0.4}s` }} cx={22 + i * 26} cy={66 + (i % 2) * 6} rx="20" ry="13" fill={i % 3 ? "#5fa83a" : "#4e9530"} />)}
+    {[55, 105, 135, 190, 225, 300, 335].map((gx, i) => <Grapes key={gx} x={gx} y={88 + (i % 2) * 6} s={1.05} c={i % 3 === 2 ? "#7fae3a" : "#6b3f8f"} />)}
+  </>
+);
+
+/** Bayan at her desk painting her family: the brush moves and the figures appear one by one. */
+export function BayanPaints() {
+  return (
+    <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" className="h-full w-full">
+      <rect width="400" height="250" fill="#fdf1e4" />
+      <rect y="196" width="400" height="54" fill="#e2c49c" />
+      <rect x="280" y="30" width="90" height="70" rx="4" fill="#bfe3f5" stroke="#fff" strokeWidth="6" />
+      <g className="art-drift" style={{ animationDuration: "9s" }}><ellipse cx="320" cy="56" rx="16" ry="6" fill="#fff" /></g>
+      {[["#e5534b", 40], ["#3e9ad6", 60], ["#f2c14e", 80], ["#5fa83a", 100]].map(([c, cx], i) =>
+        <circle key={i} className="art-bob" style={{ animationDelay: `${i * 0.3}s` }} cx={cx as number} cy="40" r="7" fill={c as string} />)}
+      <Person x={190} y={214} s={1.1} enter="pop" kind="girl" top="#e5534b" hair="#6b3a22" armUp="right"
+        hold={<g className="art-paint"><path d="M18 -108 L42 -84" stroke="#a0703c" strokeWidth="3.2" strokeLinecap="round" /><path d="M41 -85 L46 -80" stroke="#e5534b" strokeWidth="5" strokeLinecap="round" /></g>} />
+      {/* desk */}
+      <rect x="90" y="150" width="220" height="12" rx="4" fill="#b07a45" /><rect x="100" y="162" width="10" height="60" fill="#8a5a33" /><rect x="290" y="162" width="10" height="60" fill="#8a5a33" />
+      <g transform="translate(262 128) rotate(6)"><Painting x={0} y={0} s={0.95} draw /></g>
+      {/* paint box */}
+      <rect x="106" y="140" width="50" height="12" rx="3" fill="#fff" stroke="#ccc" />
+      {["#e5534b", "#f2c14e", "#3e9ad6", "#5fa83a", "#8e5aa8"].map((c, i) => <circle key={c} cx={113 + i * 9} cy="146" r="3.4" fill={c} />)}
+    </svg>
+  );
+}
+
+/** Bayan walks into the garden holding her painting; the family waits under the grapevine. */
+export function BayanGarden() {
+  return (
+    <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" className="h-full w-full">
+      <defs><linearGradient id="sk2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#8fd0f2" /><stop offset="1" stopColor="#d9f0fa" /></linearGradient></defs>
+      <rect width="400" height="250" fill="url(#sk2)" />
+      <g className="art-drift"><ellipse cx="120" cy="34" rx="30" ry="10" fill="#fff" opacity=".85" /></g>
+      <rect y="178" width="400" height="72" fill="#8cc152" /><rect y="178" width="400" height="6" fill="#7aae45" />
+      <Trellis />
+      <Basket x={330} y={200} s={1.3} />
+      <Person x={230} y={212} enter="pop" kind="man" top="#4b8bd6" bottom="#3a4556" skin={1} />
+      <Person x={290} y={212} enter="pop" kind="woman" top="#8e5aa8" hair="#d47ab0" />
+      <Person x={355} y={212} s={0.74} enter="pop" kind="boy" top="#f0a830" bottom="#2f6e9e" skin={1} flip />
+      <Person x={120} y={214} s={0.8} kind="girl" top="#e5534b" hair="#6b3a22" hold={<Painting x={0} y={-58} s={0.75} />} />
+    </svg>
+  );
+}
+
+/** Mazen looks at the painting and asks: where are you, Bayan? */
+export function MazenAsks() {
+  return (
+    <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" className="h-full w-full">
+      <defs><linearGradient id="sk3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#8fd0f2" /><stop offset="1" stopColor="#d9f0fa" /></linearGradient></defs>
+      <rect width="400" height="250" fill="url(#sk3)" />
+      <rect y="178" width="400" height="72" fill="#8cc152" />
+      <Trellis />
+      <Person x={150} y={222} s={0.95} enter="pop" kind="girl" top="#e5534b" hair="#6b3a22" hold={<Painting x={0} y={-58} s={1.15} />} />
+      <Person x={262} y={222} s={0.9} enter="pop" kind="boy" top="#f0a830" bottom="#2f6e9e" skin={1} armUp="left" flip />
+      {/* question bubble over Mazen */}
+      <g className="art-bob"><g transform="translate(320 104)">
+        <circle r="24" fill="#fff" stroke="#7a3cff" strokeWidth="3" /><path d="M-10 18 L-24 34 L2 22Z" fill="#fff" />
+        <text y="11" fontSize="34" fontWeight="800" textAnchor="middle" fill="#7a3cff">؟</text>
+      </g></g>
+      <circle className="art-bubble" cx="198" cy="96" r="3" fill="#fff" />
+    </svg>
+  );
+}

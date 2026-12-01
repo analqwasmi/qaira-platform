@@ -17,6 +17,7 @@ export type Scene = {
   say?: string; audio?: string; dialect?: "jo"; dur?: number; // dur = minimum seconds on screen
   text?: string; emoji?: string;          // title, word, build (the joined word)
   art?: string;                           // title: a full-stage QAIRA illustration instead of the emoji
+  focus?: string;                         // with art: "x% y%" point the camera slowly zooms into
   letter?: string; forms?: string[];      // letter: drawn stroke by stroke, then its forms
   hl?: string;                            // word/row: part of the text shown in gold
   parts?: string[];                       // build: syllables that slide together into `text`
