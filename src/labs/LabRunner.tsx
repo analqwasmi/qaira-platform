@@ -1,0 +1,17 @@
+"use client";
+import dynamic from "next/dynamic";
+import type { LabProps } from "./types";
+
+const map: Record<string, React.ComponentType<LabProps>> = {
+  pendulum: dynamic(() => import("./Pendulum"), { ssr: false }),
+  "ohms-law": dynamic(() => import("./OhmsLaw"), { ssr: false }),
+  titration: dynamic(() => import("./Titration"), { ssr: false }),
+  projectile: dynamic(() => import("./Projectile"), { ssr: false }),
+  enzyme: dynamic(() => import("./Enzyme"), { ssr: false }),
+};
+
+export default function LabRunner({ slug, onComplete }: { slug: string } & LabProps) {
+  const C = map[slug];
+  if (!C) return <p className="text-slate">هذا المختبر غير متوفر بعد.</p>;
+  return <C onComplete={onComplete} />;
+}

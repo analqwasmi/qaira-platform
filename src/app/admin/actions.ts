@@ -1,0 +1,177 @@
+"use server";
+import { revalidatePath } from "next/cache";
+import { redirect } from "next/navigation";
+import { randomInt } from "crypto";
+import { requireProfile, toLoginEmail, type Role } from "@/lib/auth";
+import { createServiceClient } from "@/lib/supabase/server";
+
+const guard = () => requireProfile(["qaira_admin"]);
+const ALPHA = "abcdefghjkmnpqrstuvwxyz23456789";
+const genPassword = () => Array.from({ length: 10 }, () => ALPHA[randomInt(ALPHA.length)]).join("");
+const cleanUsername = (u: string) => u.trim().toLowerCase().replace(/[^a-z0-9._-]/g, "");
+
+export type Cred = { full_name: string; username: string; password: string; role: string; grade: number | null; class?: string; error?: string };
+
+/* ---------- schools ---------- */
+export async function createSchool(fd: FormData) {
+  const { supabase } = await guard();
+  const { data, error } = await supabase.from("schools").insert({
+    name: String(fd.get("name")).trim(), city: String(fd.get("city") || "") || null,
+    contact_name: String(fd.get("contact_name") || "") || null, contact_email: String(fd.get("contact_email") || "") || null,
+    contact_phone: String(fd.get("contact_phone") || "") || null,
+    seats: Number(fd.get("seats") || 100), ends_on: String(fd.get("ends_on") || "") || null,
+  }).select("id").single();
+  if (error) throw new Error(error.message);
+  redirect(`/admin/schools/${data.id}`);
+}
+
+export async function updateSchool(fd: FormData) {
+  const { supabase } = await guard();
+  const id = String(fd.get("id"));
+  await supabase.from("schools").update({
+    name: String(fd.get("name")).trim(), city: String(fd.get("city") || "") || null,
+    status: String(fd.get("status")), seats: Number(fd.get("seats") || 0), ends_on: String(fd.get("ends_on") || "") || null,
+  }).eq("id", id);
+  revalidatePath(`/admin/schools/${id}`);
+}
+
+export async function setSchoolContent(fd: FormData) {
+  const { supabase } = await guard();
+  const school_id = String(fd.get("school_id"));
+  const ids = fd.getAll("content").map(String);
+  await supabase.from("school_content").delete().eq("school_id", school_id).not("content_id", "in", `(${ids.join(",") || "00000000-0000-0000-0000-000000000000"})`);
+  if (ids.length) await supabase.from("school_content").upsert(ids.map((content_id) => ({ school_id, content_id })), { ignoreDuplicates: true });
+  revalidatePath(`/admin/schools/${school_id}`);
+}
+
+export async function createClassAdmin(fd: FormData) {
+  const { supabase } = await guard();
+  const school_id = String(fd.get("school_id"));
+  await supabase.from("classes").insert({ school_id, name: String(fd.get("name")).trim(), grade: Number(fd.get("grade")) });
+  revalidatePath(`/admin/schools/${school_id}`);
+}
+
+/* ---------- users ---------- */
+async function createOne(
+  schoolId: string, row: { full_name: string; username?: string; role: Role; grade?: number | null; class?: string; password?: string },
+  classes: Map<string, string>,
+): Promise<Cred> {
+  const admin = createServiceClient();
+  const username = cleanUsername(row.username || "") || `${row.role === "student" ? "s" : "t"}${randomInt(100000, 999999)}`;
+  const password = row.password && row.password.length >= 8 ? row.password : genPassword();
+  const base: Cred = { full_name: row.full_name, username, password, role: row.role, grade: row.grade ?? null, class: row.class };
+  if (!row.full_name) return { ...base, error: "الاسم مفقود" };
+  if (row.role === "student" && !row.grade) return { ...base, error: "الصف مطلوب للطالب" };
+  const { data, error } = await admin.auth.admin.createUser({
+    email: toLoginEmail(username), password, email_confirm: true, user_metadata: { full_name: row.full_name },
+  });
+  if (error || !data.user) return { ...base, error: error?.message.includes("already") ? "اسم المستخدم مستخدم" : error?.message ?? "خطأ" };
+  const { error: pErr } = await admin.from("profiles").insert({
+    id: data.user.id, full_name: row.full_name, username, role: row.role, school_id: schoolId, grade: row.role === "student" ? row.grade : null,
+  });
+  if (pErr) { await admin.auth.admin.deleteUser(data.user.id); return { ...base, error: pErr.message }; }
+  if (row.class) {
+    let cid = classes.get(row.class);
+    if (!cid && row.grade) {
+      const { data: c } = await admin.from("classes").insert({ school_id: schoolId, name: row.class, grade: row.grade }).select("id").single();
+      if (c) { cid = c.id; classes.set(row.class, c.id); }
+    }
+    if (cid) await admin.from("class_members").insert({ class_id: cid, profile_id: data.user.id });
+  }
+  return base;
+}
+
+async function seatsLeft(schoolId: string) {
+  const admin = createServiceClient();
+  const [{ data: s }, { count }] = await Promise.all([
+    admin.from("schools").select("seats").eq("id", schoolId).single(),
+    admin.from("profiles").select("id", { count: "exact", head: true }).eq("school_id", schoolId).eq("role", "student"),
+  ]);
+  return (s?.seats ?? 0) - (count ?? 0);
+}
+
+async function classMap(schoolId: string) {
+  const { data } = await createServiceClient().from("classes").select("id, name").eq("school_id", schoolId);
+  return new Map((data ?? []).map((c) => [c.name, c.id]));
+}
+
+export type UsersState = { creds: Cred[]; message?: string } | null;
+
+export async function addUsers(_: UsersState, fd: FormData): Promise<UsersState> {
+  await guard();
+  const schoolId = String(fd.get("school_id"));
+  let rows: { full_name: string; username?: string; role: Role; grade?: number | null; class?: string; password?: string }[] = [];
+  const csv = String(fd.get("csv") || "").trim();
+  if (csv) {
+    const Papa = (await import("papaparse")).default;
+    const parsed = Papa.parse<Record<string, string>>(csv, { header: true, skipEmptyLines: true, transformHeader: (h) => h.trim().toLowerCase() });
+    const roleOf = (r: string): Role => {
+      const x = (r || "").trim();
+      if (["teacher", "معلم", "معلمة"].includes(x)) return "teacher";
+      if (["school_admin", "admin", "إدارة", "ادارة", "مدير"].includes(x)) return "school_admin";
+      return "student";
+    };
+    rows = parsed.data.map((r) => ({
+      full_name: (r.full_name || r.name || r["الاسم"] || "").trim(),
+      username: r.username || r["اسم المستخدم"] || "",
+      role: roleOf(r.role || r["الدور"] || ""),
+      grade: parseInt(r.grade || r["الصف"] || "") || null,
+      class: (r.class || r["الشعبة"] || "").trim() || undefined,
+      password: r.password || "",
+    }));
+  } else {
+    rows = [{
+      full_name: String(fd.get("full_name") || "").trim(), username: String(fd.get("username") || ""),
+      role: String(fd.get("role") || "student") as Role, grade: parseInt(String(fd.get("grade") || "")) || null,
+      class: String(fd.get("class") || "") || undefined,
+    }];
+  }
+  if (!rows.length) return { creds: [], message: "لا توجد صفوف صالحة في الملف." };
+  const newStudents = rows.filter((r) => r.role === "student").length;
+  const left = await seatsLeft(schoolId);
+  if (newStudents > left) return { creds: [], message: `عدد المقاعد المتبقية ${left} فقط، والملف يضيف ${newStudents} طالباً. زد المقاعد أولاً.` };
+  const classes = await classMap(schoolId);
+  const creds: Cred[] = [];
+  for (const r of rows) creds.push(await createOne(schoolId, r, classes));
+  revalidatePath(`/admin/schools/${schoolId}`);
+  const ok = creds.filter((c) => !c.error).length;
+  return { creds, message: `أُنشئ ${ok} حساب${creds.length - ok ? `، وفشل ${creds.length - ok}` : ""}.` };
+}
+
+export async function resetPassword(_: string | null, fd: FormData): Promise<string | null> {
+  await guard();
+  const password = genPassword();
+  const { error } = await createServiceClient().auth.admin.updateUserById(String(fd.get("id")), { password });
+  return error ? `خطأ: ${error.message}` : password;
+}
+
+export async function deleteUser(fd: FormData) {
+  await guard();
+  await createServiceClient().auth.admin.deleteUser(String(fd.get("id")));
+  revalidatePath(`/admin/schools/${String(fd.get("school_id"))}`);
+}
+
+/* ---------- content ---------- */
+export async function createContent(fd: FormData) {
+  const { supabase } = await guard();
+  await supabase.from("content_items").insert({
+    kind: String(fd.get("kind")), title: String(fd.get("title")).trim(), subject: String(fd.get("subject")),
+    summary: String(fd.get("summary") || "") || null, body: String(fd.get("body") || "") || null,
+    url: String(fd.get("url") || "") || null, lab_slug: String(fd.get("lab_slug") || "") || null,
+    grade_min: Number(fd.get("grade_min") || 1), grade_max: Number(fd.get("grade_max") || 12),
+    minutes: Number(fd.get("minutes") || 0) || null,
+  });
+  revalidatePath("/admin/content");
+}
+
+export async function togglePublished(fd: FormData) {
+  const { supabase } = await guard();
+  await supabase.from("content_items").update({ published: fd.get("published") === "true" }).eq("id", String(fd.get("id")));
+  revalidatePath("/admin/content");
+}
+
+export async function markInquiry(fd: FormData) {
+  const { supabase } = await guard();
+  await supabase.from("inquiries").update({ handled: fd.get("handled") === "true" }).eq("id", String(fd.get("id")));
+  revalidatePath("/admin/inquiries");
+}
