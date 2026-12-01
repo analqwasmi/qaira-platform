@@ -30,10 +30,25 @@ for (const s of lesson.steps) {
   const reg = s.dialect === "jo" ? "jo" : "fusha";
   if (s.type === "say") items.push([s, s.say ?? s.text, reg]);
   const qs = s.type === "question" ? [s.q] : s.type === "quiz" ? s.questions : s.type === "video" ? s.stops.map((x) => x.q) : [];
-  for (const q of qs) items.push([q, q.say ?? q.prompt, q.dialect === "jo" ? "jo" : reg]);
+  for (const q of qs) {
+    items.push([q, q.say ?? q.prompt, q.dialect === "jo" ? "jo" : reg]);
+    // Tile clips so children who can't read yet hear each option (always Fusha: these are lesson words).
+    if (q.type === "choice") for (const o of q.options) if (o.text) items.push([o, o.text, "fusha"]);
+    if (q.type === "fill") { q.optionsAudio = q.options.map(() => null); q.options.forEach((t, i) => items.push([{ set: (u) => (q.optionsAudio[i] = u) }, t, "fusha"])); }
+    if (q.type === "order") { q.itemsAudio = q.items.map(() => null); q.items.forEach((t, i) => items.push([{ set: (u) => (q.itemsAudio[i] = u) }, t, "fusha"])); }
+    if (q.type === "match") {
+      q.pairsAudio = q.pairs.map(() => [null, null]);
+      q.pairs.forEach((pr, i) => pr.forEach((t, j) => { if (/\p{L}/u.test(t)) items.push([{ set: (u) => (q.pairsAudio[i][j] = u) }, t, "fusha"]); }));
+    }
+  }
 }
 
+/** Isolated letters are read by their names, otherwise TTS engines mumble them. */
+const LETTER = { "ا": "ألِف", "ى": "ألِفٌ مقصورة", "و": "واو", "ي": "ياء", "ب": "باء", "م": "ميم", "ل": "لام", "د": "دال", "ن": "نون", "ر": "راء", "س": "سين", "ف": "فاء", "ص": "صاد", "ق": "قاف", "ح": "حاء", "ز": "زاي", "ت": "تاء", "ة": "تاءٌ مربوطة", "ش": "شين", "ط": "طاء", "ج": "جيم", "ض": "ضاد", "ع": "عين", "ك": "كاف" };
+const spoken = (t) => t.trim().split(/\s+/).every((c) => LETTER[c]) ? t.trim().split(/\s+/).map((c) => LETTER[c]).join("، ") : t.replace(/_{2,}/g, "…");
+
 async function tts(text, reg) {
+  text = spoken(text);
   if (provider === "elevenlabs") {
     const voice = reg === "jo" ? process.env.ELEVENLABS_VOICE_JO : process.env.ELEVENLABS_VOICE_FUSHA;
     const r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${voice}?output_format=mp3_44100_128`, {
@@ -66,7 +81,8 @@ for (const [obj, text, reg] of items) {
   const name = createHash("sha1").update(`${provider}|${reg}|${text}`).digest("hex").slice(0, 12) + ".mp3";
   const file = path.join(outDir, name);
   try { await access(file); } catch { await writeFile(file, await tts(text, reg)); made++; }
-  obj.audio = `${publicBase}/${name}`;
+  const url = `${publicBase}/${name}`;
+  if (typeof obj.set === "function") obj.set(url); else obj.audio = url;
 }
 await writeFile(lessonPath, JSON.stringify(lesson, null, 1) + "\n");
 console.log(`${items.length} clips (${made} new) -> ${outDir}`);
