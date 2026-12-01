@@ -281,11 +281,12 @@ const RoundBtn = ({ children, color, ...rest }: { children: ReactNode; color: st
     style={{ background: color, boxShadow: "inset 0 -4px 0 rgba(0,0,0,.18), 0 3px 0 rgba(0,0,0,.12)" }}>{children}</button>
 );
 
-export default function AnimStep({ s, lang, onNext, record }: { s: Extract<Step, { type: "anim" }>; lang: "ar" | "en"; onNext: () => void; record: (q: Question, ok: boolean) => void }) {
+export default function AnimStep({ s, lang, onNext, record, start, unlocked }: { s: Extract<Step, { type: "anim" }>; lang: "ar" | "en"; onNext: () => void; record: (q: Question, ok: boolean) => void; start?: number; unlocked?: boolean }) {
   const scenes = s.scenes;
-  const [k, setK] = useState(0);
-  const [state, setState] = useState<"idle" | "play" | "pause" | "stop" | "end">("idle");
-  const [furthest, setFurthest] = useState(0);
+  // opened from the lesson index at a given shot: start playing right there
+  const [k, setK] = useState(start ?? 0);
+  const [state, setState] = useState<"idle" | "play" | "pause" | "stop" | "end">(start !== undefined ? "play" : "idle");
+  const [furthest, setFurthest] = useState(unlocked ? scenes.length - 1 : start ?? 0);
   const [cc, setCc] = useState(true);
   const [snd, setSnd] = useState(true);
   const [talking, setTalking] = useState(false);
@@ -400,8 +401,8 @@ export default function AnimStep({ s, lang, onNext, record }: { s: Extract<Step,
         <button type="button" onClick={() => setCc(!cc)} className={`h-9 shrink-0 rounded-full px-3 text-xs font-bold ${cc ? "bg-[#3ec7a6] text-white" : "bg-[#eef0f6]"}`}>CC</button>
       </div>
       <div className="mt-6 text-center">
-        <button type="button" onClick={() => { stopSpeaking(); onNext(); }} disabled={state !== "end"} className="btn btn-ink !px-10 !py-3.5 text-lg">
-          {state === "end" ? L(lang, "التالي", "Next") : L(lang, "شاهد الفيديو حتى النهاية", "Watch to the end")}
+        <button type="button" onClick={() => { stopSpeaking(); onNext(); }} disabled={state !== "end" && !unlocked} className="btn btn-ink !px-10 !py-3.5 text-lg">
+          {state === "end" || unlocked ? L(lang, "التالي", "Next") : L(lang, "شاهد الفيديو حتى النهاية", "Watch to the end")}
         </button>
       </div>
     </div>
