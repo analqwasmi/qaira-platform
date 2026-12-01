@@ -2,7 +2,7 @@
 /* eslint-disable @next/next/no-img-element */
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Question, Choice } from "./schema";
-import { speak, chime } from "./speak";
+import { speak, chime, feedback } from "./speak";
 
 type Props = { q: Question; lang: "ar" | "en"; onDone: (firstTry: boolean) => void; autoSpeak?: boolean };
 
@@ -25,15 +25,29 @@ function shuffle<T>(a: T[], seed: string) {
   const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b;
 }
 
-function ChoiceTile({ c, state, onClick }: { c: Choice; state: "idle" | "ok" | "bad" | "dim"; onClick: () => void }) {
+/** Small speaker that reads one option aloud (recorded clip, else device voice). */
+function Ear({ text, audio, lang, className = "" }: { text?: string; audio?: string; lang: "ar" | "en"; className?: string }) {
+  if (!text && !audio) return null;
+  return (
+    <button type="button" aria-label={L(lang, "استمع", "Listen")} onClick={(e) => { e.stopPropagation(); speak(text, lang, audio); }}
+      className={`grid h-8 w-8 place-items-center rounded-full bg-gold/15 text-ink transition hover:bg-gold/35 ${className}`}>
+      <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" /><path d="M15.5 9a4 4 0 0 1 0 6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
+    </button>
+  );
+}
+
+function ChoiceTile({ c, state, lang, onClick }: { c: Choice; state: "idle" | "ok" | "bad" | "dim"; lang: "ar" | "en"; onClick: () => void }) {
   const tone = { idle: "border-line bg-white hover:border-ink", ok: "border-ok bg-ok/10", bad: "border-bad bg-bad/10 animate-[shake_.35s]", dim: "border-line bg-white opacity-40" }[state];
   return (
-    <button type="button" onClick={onClick} disabled={state === "ok" || state === "dim"}
-      className={`flex min-h-[88px] flex-col items-center justify-center gap-2 rounded-2xl border-2 p-4 text-2xl transition ${tone}`}>
-      {c.image && <img src={c.image} alt={c.text ?? ""} className="h-24 w-24 object-contain" />}
-      {c.emoji && <span className="text-5xl leading-none">{c.emoji}</span>}
-      {c.text && <span className="leading-snug">{c.text}</span>}
-    </button>
+    <div className="relative">
+      <button type="button" onClick={onClick} disabled={state === "ok" || state === "dim"}
+        className={`flex min-h-[88px] w-full flex-col items-center justify-center gap-2 rounded-2xl border-2 p-4 text-2xl transition ${tone}`}>
+        {c.image && <img src={c.image} alt={c.text ?? ""} className="h-24 w-24 object-contain" />}
+        {c.emoji && <span className="text-5xl leading-none">{c.emoji}</span>}
+        {c.text && <span className="leading-snug">{c.text}</span>}
+      </button>
+      {(c.audio || (c.text && /\p{L}/u.test(c.text))) && <Ear text={c.text} audio={c.audio} lang={lang} className="absolute end-2 top-2" />}
+    </div>
   );
 }
 
@@ -47,15 +61,15 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
 
   const right = () => {
     chime(true); setSolved(true);
-    speak(L(lang, "أحسنت!", "Well done!"), lang);
+    feedback(true, lang);
   };
-  const wrong = (i: number | null = null) => { chime(false); setBad(i); setTries((n) => n + 1); setTimeout(() => setBad(null), 500); };
+  const wrong = (i: number | null = null) => { chime(false); feedback(false, lang); setBad(i); setTries((n) => n + 1); setTimeout(() => setBad(null), 500); };
 
   let body: React.ReactNode = null;
   if (q.type === "choice" || q.type === "count" || q.type === "truefalse" || q.type === "fill") {
     const opts: Choice[] = q.type === "choice" ? q.options
       : q.type === "count" ? q.options.map((n) => ({ text: lang === "ar" ? n.toLocaleString("ar-EG") : String(n) }))
-      : q.type === "fill" ? q.options.map((text) => ({ text }))
+      : q.type === "fill" ? q.options.map((text, k) => ({ text, audio: q.optionsAudio?.[k] }))
       : [{ text: L(lang, "صح ✓", "True ✓") }, { text: L(lang, "خطأ ✗", "False ✗") }];
     const answer = q.type === "choice" || q.type === "fill" ? q.answer : q.type === "count" ? q.options.indexOf(q.n) : q.answer ? 0 : 1;
     body = (
@@ -74,7 +88,7 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
         )}
         <div className={`mt-6 grid gap-3 ${opts.length === 2 ? "grid-cols-2" : opts.length === 3 ? "grid-cols-3" : "grid-cols-2 md:grid-cols-4"}`}>
           {opts.map((c, i) => (
-            <ChoiceTile key={i} c={c}
+            <ChoiceTile key={i} c={c} lang={lang}
               state={(solved || reveal) && i === answer ? "ok" : bad === i ? "bad" : solved ? "dim" : "idle"}
               onClick={() => (solved ? null : i === answer ? right() : wrong(i))} />
           ))}
@@ -82,9 +96,9 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
       </>
     );
   } else if (q.type === "order") {
-    body = <OrderQ items={q.items} seed={q.id} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
+    body = <OrderQ items={q.items} audio={q.itemsAudio} lang={lang} seed={q.id} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
   } else if (q.type === "match") {
-    body = <MatchQ pairs={q.pairs} seed={q.id} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
+    body = <MatchQ pairs={q.pairs} audio={q.pairsAudio} lang={lang} seed={q.id} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
   } else if (q.type === "trace") {
     body = <TraceQ letter={q.letter} lang={lang} onRight={right} onWrong={() => wrong()} />;
   }
@@ -109,7 +123,7 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
   );
 }
 
-function OrderQ({ items, seed, done, onRight, onWrong }: { items: string[]; seed: string; done: boolean; onRight: () => void; onWrong: () => void }) {
+function OrderQ({ items, audio, lang, seed, done, onRight, onWrong }: { items: string[]; audio?: string[]; lang: "ar" | "en"; seed: string; done: boolean; onRight: () => void; onWrong: () => void }) {
   const pool = useMemo(() => shuffle(items.map((x, i) => ({ x, i })), seed), [items, seed]);
   const [picked, setPicked] = useState<number[]>([]);
   useEffect(() => {
@@ -124,15 +138,18 @@ function OrderQ({ items, seed, done, onRight, onWrong }: { items: string[]; seed
       </div>
       <div className="mt-4 flex flex-wrap gap-2">
         {pool.map(({ x, i }) => (
-          <button key={i} type="button" disabled={done || picked.includes(i)} onClick={() => setPicked((p) => [...p, i])}
-            className="rounded-xl border-2 border-line bg-white px-4 py-3 text-xl transition hover:border-ink disabled:opacity-30">{x}</button>
+          <span key={i} className="inline-flex items-center gap-1">
+            <button type="button" disabled={done || picked.includes(i)} onClick={() => setPicked((p) => [...p, i])}
+              className="rounded-xl border-2 border-line bg-white px-4 py-3 text-xl transition hover:border-ink disabled:opacity-30">{x}</button>
+            {audio?.[i] && <Ear text={x} audio={audio[i]} lang={lang} />}
+          </span>
         ))}
       </div>
     </div>
   );
 }
 
-function MatchQ({ pairs, seed, done, onRight, onWrong }: { pairs: [string, string][]; seed: string; done: boolean; onRight: () => void; onWrong: () => void }) {
+function MatchQ({ pairs, audio, lang, seed, done, onRight, onWrong }: { pairs: [string, string][]; audio?: [string | null, string | null][]; lang: "ar" | "en"; seed: string; done: boolean; onRight: () => void; onWrong: () => void }) {
   const right = useMemo(() => shuffle(pairs.map((p, i) => ({ t: p[1], i })), seed), [pairs, seed]);
   const [sel, setSel] = useState<number | null>(null);
   const [ok, setOk] = useState<Set<number>>(new Set());
@@ -146,12 +163,18 @@ function MatchQ({ pairs, seed, done, onRight, onWrong }: { pairs: [string, strin
   return (
     <div className="grid grid-cols-2 gap-6">
       <div className="space-y-3">{pairs.map((p, i) => (
-        <button key={i} type="button" disabled={isOk(i)} onClick={() => setSel(i)}
-          className={`w-full rounded-xl border-2 px-4 py-4 text-xl ${isOk(i) ? "border-ok bg-ok/10" : sel === i ? "border-ink bg-ivory" : "border-line bg-white"}`}>{p[0]}</button>
+        <div key={i} className="relative">
+          <button type="button" disabled={isOk(i)} onClick={() => setSel(i)}
+            className={`w-full rounded-xl border-2 px-4 py-4 text-xl ${isOk(i) ? "border-ok bg-ok/10" : sel === i ? "border-ink bg-ivory" : "border-line bg-white"}`}>{p[0]}</button>
+          {audio?.[i]?.[0] && <Ear text={p[0]} audio={audio[i][0] ?? undefined} lang={lang} className="absolute end-2 top-1/2 -translate-y-1/2" />}
+        </div>
       ))}</div>
       <div className="space-y-3">{right.map(({ t, i }) => (
-        <button key={i} type="button" disabled={isOk(i)} onClick={() => pick(i)}
-          className={`w-full rounded-xl border-2 px-4 py-4 text-xl ${isOk(i) ? "border-ok bg-ok/10" : "border-line bg-white hover:border-ink"}`}>{t}</button>
+        <div key={i} className="relative">
+          <button type="button" disabled={isOk(i)} onClick={() => pick(i)}
+            className={`w-full rounded-xl border-2 px-4 py-4 text-xl ${isOk(i) ? "border-ok bg-ok/10" : "border-line bg-white hover:border-ink"}`}>{t}</button>
+          {audio?.[i]?.[1] && <Ear text={t} audio={audio[i][1] ?? undefined} lang={lang} className="absolute end-2 top-1/2 -translate-y-1/2" />}
+        </div>
       ))}</div>
     </div>
   );
