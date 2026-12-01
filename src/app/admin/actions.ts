@@ -157,14 +157,23 @@ export async function deleteUser(fd: FormData) {
 /* ---------- content ---------- */
 export async function createContent(fd: FormData) {
   const { supabase } = await guard();
-  await supabase.from("content_items").insert({
+  const num = (k: string) => { const v = Number(fd.get(k)); return Number.isFinite(v) && v > 0 ? v : null; };
+  const grade = Math.min(12, Math.max(1, Number(fd.get("grade")) || 1));
+  const base = {
     kind: String(fd.get("kind")), title: String(fd.get("title")).trim(), subject: String(fd.get("subject")),
     summary: String(fd.get("summary") || "") || null, body: String(fd.get("body") || "") || null,
     url: String(fd.get("url") || "") || null, lab_slug: String(fd.get("lab_slug") || "") || null,
-    grade_min: Number(fd.get("grade_min") || 1), grade_max: Number(fd.get("grade_max") || 12),
-    minutes: Number(fd.get("minutes") || 0) || null,
-  });
+    grade_min: grade, grade_max: grade, minutes: num("minutes"), published: fd.get("published") === "on",
+  };
+  const full = { ...base, term: num("term"), unit_no: num("unit_no"), unit_title: String(fd.get("unit_title") || "").trim() || null, lesson_no: num("lesson_no") };
+  const { error } = await supabase.from("content_items").insert(full);
+  if (error) {
+    console.error("createContent", error);
+    // Migration 0004 not run yet: save without the curriculum fields.
+    await supabase.from("content_items").insert(base);
+  }
   revalidatePath("/admin/content");
+  revalidatePath("/portal");
 }
 
 export async function togglePublished(fd: FormData) {

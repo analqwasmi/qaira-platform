@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { requireProfile } from "@/lib/auth";
 import { PageHead, Stat, Empty } from "@/components/AppShell";
-import { schoolContent, kindLabel, fmtDate, subj, ctitle, csummary } from "./data";
+import { schoolContent, bySubjectUnit, kindLabel, fmtDate, subj, ctitle } from "./data";
 import { getT } from "@/i18n/server";
 
 export default async function PortalHome() {
@@ -16,7 +16,7 @@ type P = Awaited<ReturnType<typeof requireProfile>>;
 async function StudentHome({ sb, p }: { sb: P["supabase"]; p: P["profile"] }) {
   const { t, locale } = await getT();
   const [content, { data: attempts }, { data: assignments }] = await Promise.all([
-    schoolContent(sb, p.school_id!),
+    schoolContent(sb, p.school_id!, p.grade),
     sb.from("attempts").select("content_id, score, completed_at").eq("student_id", p.id),
     sb.from("assignments").select("id, due_at, note, content_id, class:classes(name)").order("due_at", { ascending: true }),
   ]);
@@ -55,20 +55,41 @@ async function StudentHome({ sb, p }: { sb: P["supabase"]; p: P["profile"] }) {
       )}
 
       <section className="mt-12">
-        <h2 className="text-lg">{t("كل المحتوى", "All content")}</h2>
+        <h2 className="text-lg">{t(`منهاج الصف ${p.grade ?? ""}`, `Grade ${p.grade ?? ""} curriculum`)}</h2>
         {content.length === 0 ? (
-          <div className="mt-4"><Empty>{t("لم يُفتح محتوى لصفك بعد.", "No content has been opened for your grade yet.")}</Empty></div>
+          <div className="mt-4"><Empty>{t("لم يُضف محتوى لصفك بعد. سيظهر هنا تلقائياً فور إضافته.", "No content for your grade yet. It will appear here as soon as it’s added.")}</Empty></div>
         ) : (
-          <div className="mt-4 grid gap-px bg-line sm:grid-cols-2 xl:grid-cols-3">
-            {content.map((c) => (
-              <Link key={c.id} href={`/portal/lab/${c.id}`} className="group bg-white p-6 transition hover:bg-ivory">
-                <div className="flex justify-between text-xs">
-                  <span className="text-gold">{subj(locale, c.subject)} · {kindLabel(t, c.kind, c.lab_slug)}</span>
-                  {best.has(c.id) ? <span className="num text-ok">{best.get(c.id)}</span> : <span className="text-slate">{t("جديد", "New")}</span>}
+          <div className="mt-6 space-y-12">
+            {bySubjectUnit(content).map((s) => (
+              <div key={s.subject}>
+                <h3 className="display border-b border-line pb-3 text-3xl">{subj(locale, s.subject)}</h3>
+                <div className="mt-5 space-y-6">
+                  {s.units.map((u) => (
+                    <div key={u.key} className="overflow-hidden rounded-xl border border-line bg-white">
+                      {(u.no || u.title) && (
+                        <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-line bg-ivory px-5 py-3">
+                          <p className="text-sm font-medium">{u.no ? t(`الوحدة ${u.no}`, `Unit ${u.no}`) : ""}{u.no && u.title ? ": " : ""}{u.title}</p>
+                          {u.term && <p className="text-xs text-slate">{t(`الفصل ${u.term === 1 ? "الأول" : "الثاني"}`, `Term ${u.term}`)}</p>}
+                        </div>
+                      )}
+                      <ol className="divide-y divide-line">
+                        {u.items.map((c) => (
+                          <li key={c.id}>
+                            <Link href={`/portal/lab/${c.id}`} className="flex items-center gap-4 px-5 py-4 transition hover:bg-ivory">
+                              <span className="num grid h-8 w-8 shrink-0 place-items-center rounded-full border border-line text-xs text-slate">{c.lesson_no ?? "•"}</span>
+                              <span className="min-w-0 flex-1">
+                                <span className="block truncate">{ctitle(c, locale)}</span>
+                                <span className="text-xs text-gold">{kindLabel(t, c.kind, c.lab_slug)}{c.minutes ? ` · ${c.minutes} ${t("د", "min")}` : ""}</span>
+                              </span>
+                              {best.has(c.id) ? <span className="num text-sm text-ok">{best.get(c.id)}</span> : <span className="text-xs text-slate">{t("ابدأ", "Start")}</span>}
+                            </Link>
+                          </li>
+                        ))}
+                      </ol>
+                    </div>
+                  ))}
                 </div>
-                <h3 className="display mt-4 text-2xl">{ctitle(c, locale)}</h3>
-                <p className="mt-2 line-clamp-2 text-sm leading-6 text-slate">{csummary(c, locale)}</p>
-              </Link>
+              </div>
             ))}
           </div>
         )}

@@ -31,7 +31,7 @@ export default async function Home() {
             <p className="rise inline-flex items-center gap-2 rounded-full border border-gold-soft/30 px-3 py-1 text-xs text-gold-soft">
               <span className="h-1.5 w-1.5 rounded-full bg-gold-soft" />{t("لكل المواد · من الصف الأول حتى الثاني عشر", "Every subject · Grades 1 to 12")}
             </p>
-            <h1 className="display rise rise-2 mt-7 text-[2.9rem] md:text-[4.6rem]">
+            <h1 className={`display rise rise-2 mt-7 ${locale === "ar" ? "text-[2.6rem] md:text-[3.9rem]" : "text-[2.9rem] md:text-[4.6rem]"}`}>
               {locale === "ar"
                 ? (<>منصة تعليمية تفاعلية<br /><span className="text-gold-soft">بهوية مدرستك</span></>)
                 : (<>Interactive learning,<br /><span className="text-gold-soft">in your school’s colours</span></>)}

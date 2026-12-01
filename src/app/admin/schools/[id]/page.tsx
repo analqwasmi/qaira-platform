@@ -2,13 +2,13 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { requireProfile } from "@/lib/auth";
 import { PageHead, Stat } from "@/components/AppShell";
-import { updateSchool, setSchoolContent, createClassAdmin, deleteUser } from "../../actions";
+import { updateSchool, createClassAdmin, deleteUser } from "../../actions";
 import AddUsers from "./AddUsers";
 import ResetPassword from "./ResetPassword";
 import Branding from "./Branding";
 import { BackArrow } from "@/components/ui";
 import { roleLabel } from "@/components/AppShell";
-import { ctitle, subj } from "@/app/portal/data";
+
 import { getT } from "@/i18n/server";
 
 
@@ -16,17 +16,14 @@ export default async function SchoolAdminPage({ params, searchParams }: { params
   const { id } = await params;
   const { q, role } = await searchParams;
   const { supabase } = await requireProfile(["qaira_admin"]);
-  const { t, locale } = await getT();
+  const { t } = await getT();
   const { data: school } = await supabase.from("schools").select("*").eq("id", id).maybeSingle();
   if (!school) notFound();
-  const [{ data: people }, { data: classes }, { data: content }, { data: mapped }, { count: attempts }] = await Promise.all([
+  const [{ data: people }, { data: classes }, { count: attempts }] = await Promise.all([
     supabase.from("profiles").select("id, full_name, username, role, grade, created_at").eq("school_id", id).order("role").order("full_name"),
     supabase.from("classes").select("id, name, grade").eq("school_id", id).order("grade"),
-    supabase.from("content_items").select("id, title, subject, kind, grade_min, grade_max, published").order("subject"),
-    supabase.from("school_content").select("content_id").eq("school_id", id),
     supabase.from("attempts").select("id", { count: "exact", head: true }).eq("school_id", id),
   ]);
-  const on = new Set((mapped ?? []).map((m) => m.content_id));
   const students = (people ?? []).filter((p) => p.role === "student");
   const list = (people ?? []).filter((p) => (!role || p.role === role) && (!q || p.full_name.includes(q) || (p.username ?? "").includes(q.toLowerCase())));
 
@@ -69,22 +66,11 @@ export default async function SchoolAdminPage({ params, searchParams }: { params
           </form>
         </div>
         <div>
-          <h2 className="text-lg">{t("المحتوى المفتوح للمدرسة", "Content open to this school")}</h2>
-          <form action={setSchoolContent} className="mt-4 border border-line bg-white">
-            <input type="hidden" name="school_id" value={school.id} />
-            <ul className="max-h-72 divide-y divide-line overflow-y-auto">
-              {(content ?? []).map((c) => (
-                <li key={c.id}>
-                  <label className="flex cursor-pointer items-center gap-3 px-5 py-2.5 text-sm hover:bg-ivory">
-                    <input type="checkbox" name="content" value={c.id} defaultChecked={on.has(c.id)} className="accent-[#121C2B]" />
-                    <span className="flex-1">{ctitle(c, locale)}{!c.published && <span className="text-xs text-bad"> · {t("غير منشور", "unpublished")}</span>}</span>
-                    <span className="text-xs text-slate">{subj(locale, c.subject)} · {c.grade_min}–{c.grade_max}</span>
-                  </label>
-                </li>
-              ))}
-            </ul>
-            <div className="border-t border-line p-4"><button className="btn btn-ink !py-2 text-sm">{t("حفظ المحتوى", "Save content")}</button></div>
-          </form>
+          <h2 className="text-lg">{t("المحتوى", "Content")}</h2>
+          <div className="mt-4 rounded-xl border border-line bg-white p-5 text-sm leading-7 text-slate">
+            {t("المحتوى موحّد لكل المدارس حسب المنهاج الأردني، ويظهر تلقائياً لكل طالب حسب صفه ما دام اشتراك المدرسة فعّالاً.", "Content is the same for every school, following the Jordanian curriculum, and appears automatically for each student by grade while the school's subscription is active.")}
+            <Link href="/admin/content" className="mt-3 block text-ink underline decoration-gold underline-offset-4">{t("إدارة المحتوى", "Manage content")}</Link>
+          </div>
         </div>
       </section>
 
