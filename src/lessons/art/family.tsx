@@ -70,3 +70,32 @@ export function Kitchen() {
   );
 }
 
+
+/** Bayan at her window with her painting; the family picks grapes outside. */
+export function BayanWindow() {
+  return (
+    <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" className="h-full w-full">
+      <rect width="400" height="250" fill="#bfe3f5" />
+      <rect y="186" width="400" height="64" fill="#8cc152" />
+      {/* trellis + grapes on the right */}
+      {[190, 290, 390].map((px) => <rect key={px} x={px - 3} y="60" width="6" height="130" fill="#8a5a33" />)}
+      <rect x="170" y="56" width="230" height="6" rx="3" fill="#8a5a33" />
+      {[...Array(10)].map((_, i) => <ellipse key={i} cx={176 + i * 24} cy={56 + (i % 2) * 6} rx="18" ry="12" fill={i % 3 ? "#5fa83a" : "#4e9530"} />)}
+      {[200, 240, 280, 330, 370].map((gx, i) => <Grapes key={gx} x={gx} y={76 + (i % 2) * 6} c={i % 2 ? "#7fae3a" : "#6b3f8f"} />)}
+      <Person x={210} y={214} s={0.7} kind="boy" top="#f0a830" bottom="#2f6e9e" skin={1} armUp="left" />
+      <Person x={270} y={214} kind="man" top="#4b8bd6" skin={1} armUp="right" hold={<Grapes x={19} y={-112} s={0.7} />} />
+      <Person x={340} y={214} kind="woman" top="#8e5aa8" hair="#d47ab0" hold={<Basket x={20} y={-40} s={0.9} />} />
+      {[...Array(14)].map((_, i) => <rect key={i} x={160 + i * 18} y="196" width="4" height="22" fill="#fff" />)}
+      <rect x="160" y="200" width="240" height="3" fill="#fff" />
+      {/* house wall + window */}
+      <rect x="0" y="0" width="150" height="250" fill="#f0a35a" />
+      <rect x="22" y="60" width="106" height="96" fill="#fdf6e8" stroke="#fff" strokeWidth="6" />
+      <Person x={75} y={196} s={1.05} kind="girl" top="#e5534b" hair="#6b3a22"
+        hold={<g><rect x="-22" y="-74" width="44" height="32" fill="#fff" stroke="#c9a227" strokeWidth="2" />
+          <circle cx="-11" cy="-60" r="4" fill="#E0AC7E" /><circle cx="0" cy="-58" r="3" fill="#F2C9A0" /><circle cx="11" cy="-60" r="4" fill="#d47ab0" />
+          <rect x="-14" y="-56" width="6" height="10" fill="#4b8bd6" /><rect x="-3" y="-55" width="6" height="8" fill="#f0a830" /><rect x="8" y="-56" width="6" height="10" fill="#8e5aa8" /></g>} />
+      <rect x="0" y="156" width="150" height="94" fill="#f0a35a" />
+      <rect x="16" y="148" width="118" height="12" fill="#c97a3a" />
+    </svg>
+  );
+}
