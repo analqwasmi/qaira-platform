@@ -1,4 +1,4 @@
--- الوحدة الأولى «أسرتي» كاملة (عدا الدرس 1: نصّ الاستماع غير متوفّر). آمن للتشغيل أكثر من مرّة.
+-- الوحدة 1 «أسرتي» كاملة. آمن للتشغيل أكثر من مرّة.
 -- الصف الأول · العربية لغتي · الفصل الأول · الوحدة 1 أسرتي · 2: أتحدّث بطلاقة + نشيد أحرف المدّ والحركات
 delete from public.content_items where kind='lesson' and subject='لغة عربية' and grade_min=1 and term=1 and unit_no=1 and lesson_no=2;
 insert into public.content_items (kind,title,subject,grade_min,grade_max,term,unit_no,unit_title,lesson_no,minutes,summary,published,lesson)

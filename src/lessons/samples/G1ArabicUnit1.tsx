@@ -1,35 +1,32 @@
 "use client";
 import { useState } from "react";
 import LessonPlayer from "../LessonPlayer";
-import type { Lesson } from "../schema";
 import type { LabProps } from "@/labs/types";
-import L02 from "../../../content/grade1-arabic-t1/u1-02-speak.json";
-import L03 from "../../../content/grade1-arabic-t1/u1-03-alif.json";
-import L04 from "../../../content/grade1-arabic-t1/u1-04-waw.json";
-import L05 from "../../../content/grade1-arabic-t1/u1-05-yaa.json";
-import L06 from "../../../content/grade1-arabic-t1/u1-06-nasheed.json";
-import L07 from "../../../content/grade1-arabic-t1/u1-07-harakat.json";
-import L08 from "../../../content/grade1-arabic-t1/u1-08-baa.json";
-import L09 from "../../../content/grade1-arabic-t1/u1-09-mim.json";
-import L10 from "../../../content/grade1-arabic-t1/u1-10-review.json";
+import { G1AR_T1 } from "./g1ar-t1";
 
-/** Grade 1 · العربية لغتي · term 1 · unit 1 «أسرتي», in book order (preview of the curriculum content). */
-const LESSONS: [string, unknown][] = [
-  ["أتحدّث بطلاقة", L02], ["حرف المدّ الألف", L03], ["حرف المدّ الواو", L04], ["حرف المدّ الياء", L05],
-  ["أنشد: أسرتي", L06], ["الحركات والسكون", L07], ["حرف الباء", L08], ["حرف الميم", L09], ["هيا نلعب", L10],
-];
+/** Grade 1 · العربية لغتي · term 1: every lesson built so far, by unit, in book order (preview of the curriculum content). */
+const UNITS = [...new Map(G1AR_T1.map((l) => [l.unit, l.unitTitle])).entries()];
 
-export default function G1ArabicUnit1(p: LabProps) {
-  const [k, setK] = useState(1);
+export default function G1ArabicBook(p: LabProps) {
+  const [u, setU] = useState(UNITS[UNITS.length - 1][0]);
+  const lessons = G1AR_T1.filter((l) => l.unit === u);
+  const [k, setK] = useState(0);
+  const cur = lessons[Math.min(k, lessons.length - 1)];
   return (
     <div dir="rtl">
-      <div className="mb-6 flex flex-wrap gap-2">
-        {LESSONS.map(([t], i) => (
-          <button key={i} type="button" onClick={() => setK(i)}
-            className={`rounded-full border-2 px-4 py-2 text-sm ${i === k ? "border-ink bg-ink text-paper" : "border-line bg-white hover:border-ink"}`}>{t}</button>
+      <div className="mb-3 flex flex-wrap gap-2">
+        {UNITS.map(([n, t]) => (
+          <button key={n} type="button" onClick={() => { setU(n); setK(0); }}
+            className={`rounded-xl border-2 px-4 py-2 text-sm font-semibold ${n === u ? "border-gold bg-gold text-night" : "border-line bg-white hover:border-gold"}`}>الوحدة {n}: {t}</button>
         ))}
       </div>
-      <LessonPlayer key={k} lesson={LESSONS[k][1] as Lesson} onComplete={p.onComplete} />
+      <div className="mb-6 flex flex-wrap gap-2">
+        {lessons.map((l, i) => (
+          <button key={`${u}-${i}`} type="button" onClick={() => setK(i)}
+            className={`rounded-full border-2 px-4 py-2 text-sm ${l === cur ? "border-ink bg-ink text-paper" : "border-line bg-white hover:border-ink"}`}>{l.title}</button>
+        ))}
+      </div>
+      <LessonPlayer key={`${u}-${k}`} lesson={cur.lesson} onComplete={p.onComplete} />
     </div>
   );
 }

@@ -117,3 +117,12 @@ input[type="range"] { accent-color: var(--color-gold); }
 @keyframes art-bubble { 0% { transform: translateY(0); opacity: 0; } 30% { opacity: 1; } 100% { transform: translateY(-26px); opacity: 0; } }
 .art-bubble { transform-box: fill-box; animation: art-bubble 2.4s ease-in infinite; }
 @media (prefers-reduced-motion: reduce) { .av-zoom, .art-spin, .art-bubble { animation: none; } }
+@keyframes art-flap { 0%,100% { transform: rotate(0); } 50% { transform: rotate(-35deg); } }
+.art-flap { transform-box: fill-box; transform-origin: 20% 100%; animation: art-flap .5s ease-in-out infinite; }
+@keyframes art-fly { from { transform: translate(-60px, 40px); } to { transform: translate(40px, -10px); } }
+.art-fly { animation: art-fly 5s ease-out both; }
+@keyframes art-drive { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-1.5px); } }
+.art-drive { animation: art-drive .4s linear infinite; }
+@keyframes art-wave { 0%,100% { transform: skewY(0); } 50% { transform: skewY(-4deg); } }
+.art-wave { transform-box: fill-box; transform-origin: left center; animation: art-wave 2.4s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .art-flap, .art-fly, .art-drive, .art-wave { animation: none; } }

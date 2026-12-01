@@ -26,9 +26,9 @@ const HIST = { ar: "تاريخ", en: "History" }, LANG = { ar: "لغة وأدب"
 
 export const LABS: LabMeta[] = [
   {
-    slug: "g1-arabic-u1", format: "lesson", title: { ar: "العربية لغتي · الوحدة الأولى: أسرتي", en: "Grade 1 Arabic · Unit 1: My Family" }, subject: { ar: "لغة عربية", en: "Arabic" },
+    slug: "g1-arabic-u1", format: "lesson", title: { ar: "العربية لغتي · الصف الأول · الفصل الأول", en: "Grade 1 Arabic · Term 1" }, subject: { ar: "لغة عربية", en: "Arabic" },
     grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 150,
-    summary: { ar: "دروس الوحدة الأولى من كتاب «العربية لغتي» للصف الأول بالترتيب: التحدّث، أحرف المدّ، الحركات والسكون، الباء، الميم، النشيد، ولعبة المراجعة.", en: "Unit 1 of the Jordanian Grade 1 Arabic book in order: speaking, long vowels, short vowels and sukun, Baa, Meem, the unit song and a review game (Arabic only)." },
+    summary: { ar: "دروس كتاب «العربية لغتي» للصف الأول بالترتيب، وحدةً وحدة: استماع وتحدّث، الحروف مع الحركات والمدّ والتنوين، الأناشيد، وألعاب المراجعة. كل درس بفيديو ورسومات من QAIRA.", en: "The Jordanian Grade 1 Arabic book, unit by unit: listening, speaking, letters with vowels and tanween, songs and review games, each with a QAIRA-made video (Arabic only)." },
     objectives: [{ ar: "يتعرّف أحرف المدّ والحركات", en: "Long and short vowels" }, { ar: "يقرأ ويكتب الباء والميم مع المدّ", en: "Read and write Baa and Meem" }, { ar: "يحلّل الكلمات إلى مقاطع", en: "Split words into syllables" }],
     sample: true,
   },

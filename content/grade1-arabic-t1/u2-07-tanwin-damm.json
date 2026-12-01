@@ -1,0 +1,651 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يتعرّف تنوين الضمّ شكلاً وصوتاً.",
+  "يميّز الكلمات المنوّنة بالضمّ ويرسم التنوين.",
+  "يحلّل كلمات منوّنة إلى مقاطع ويقرأ جملاً قصيرة."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا يا بطل! اليوم رح نتعرّف على علامة جديدة: تنوين الضمّ.",
+   "title": "تَنْوِينُ الضَّمِّ  ـٌ",
+   "emoji": "👋",
+   "dialect": "jo"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: تنوين الضمّ",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "تنوين الضمّ",
+     "say": "يلّا نتفرّج! هاد فيديو عن تنوين الضمّ.",
+     "emoji": "🎬",
+     "dialect": "jo"
+    },
+    {
+     "kind": "title",
+     "text": "ـٌ",
+     "say": "هذا تنوينُ الضمّ: يشبهُ ضمّتين فوقَ الحرفِ الأخير.",
+     "emoji": "✌️"
+    },
+    {
+     "kind": "word",
+     "emoji": "✏️",
+     "text": "قَلَمٌ",
+     "say": "قَلَمٌ. نقرؤُها: قَلَمُنْ. نسمعُ نوناً ولا نكتبُها."
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "text": "قَلَمُ"
+      },
+      {
+       "text": "قَلَمٌ"
+      }
+     ],
+     "say": "قَلَمُ، فيها ضمّة. قَلَمٌ، فيها تنوينُ ضمّ.",
+     "stop": {
+      "id": "g1ar1-tanwin-damm-v1",
+      "type": "choice",
+      "prompt": "أيُّ كلمةٍ فيها تنوينُ ضمّ؟",
+      "options": [
+       {
+        "text": "قَلَمُ"
+       },
+       {
+        "text": "قَلَمٌ"
+       }
+      ],
+      "answer": 1
+     }
+    },
+    {
+     "kind": "word",
+     "emoji": "🍯",
+     "text": "عَسَلٌ",
+     "say": "عَسَلٌ."
+    },
+    {
+     "kind": "word",
+     "emoji": "🦁",
+     "text": "أَسَدٌ",
+     "say": "أَسَدٌ."
+    },
+    {
+     "kind": "word",
+     "emoji": "👂",
+     "text": "أُذُنٌ",
+     "say": "أُذُنٌ."
+    },
+    {
+     "kind": "build",
+     "parts": [
+      "بَـ",
+      "لَـ",
+      "دٌ"
+     ],
+     "text": "بَلَدٌ",
+     "emoji": "🇯🇴",
+     "say": "بَ… لَ… دٌ… بَلَدٌ!",
+     "dur": 4.5,
+     "stop": {
+      "id": "g1ar1-tanwin-damm-v2",
+      "type": "choice",
+      "prompt": "أين يأتي التنوين؟",
+      "options": [
+       {
+        "text": "فِي أَوَّلِ الْكَلِمَةِ"
+       },
+       {
+        "text": "فِي آخِرِ الْكَلِمَةِ"
+       }
+      ],
+      "answer": 1
+     }
+    },
+    {
+     "kind": "title",
+     "text": "برافو عليك!",
+     "say": "برافو! يلّا نكمّل الدرس.",
+     "emoji": "👏",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "التنوينُ: نونٌ زائدةٌ تلحقُ أواخرَ الكلماتِ لفظاً لا كتابةً.",
+   "title": "التَّنْوِينُ",
+   "emoji": "💡",
+   "say": "التنوين: نونٌ زائدة، نسمعُها في آخرِ الكلمة ولا نكتبُها. قَلَمٌ نقرؤُها: قَلَمُنْ."
+  },
+  {
+   "type": "say",
+   "text": "تنوينُ الضمّ يشبهُ ضمّتين:  ـٌ",
+   "title": "شَكْلُ تَنْوِينِ الضَّمِّ",
+   "emoji": "✌️",
+   "say": "تنوينُ الضمّ يشبهُ ضمّتين فوقَ الحرفِ الأخير."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ حركةٍ تشبهُ تنوينَ الضمّ في الرسم؟",
+    "options": [
+     {
+      "text": "الْفَتْحَةُ  ـَ"
+     },
+     {
+      "text": "الضَّمَّةُ  ـُ"
+     },
+     {
+      "text": "الْكَسْرَةُ  ـِ"
+     }
+    ],
+    "answer": 1,
+    "id": "g1ar1-tanwin-damm-shape"
+   }
+  },
+  {
+   "type": "say",
+   "text": "قَلَمٌ",
+   "title": "أُرَدِّدُ مُنْتَبِهاً",
+   "emoji": "✏️",
+   "say": "ردِّد بعدي: قَلَمٌ"
+  },
+  {
+   "type": "say",
+   "text": "عَسَلٌ",
+   "title": "أُرَدِّدُ مُنْتَبِهاً",
+   "emoji": "🍯",
+   "say": "ردِّد بعدي: عَسَلٌ"
+  },
+  {
+   "type": "say",
+   "text": "أَسَدٌ",
+   "title": "أُرَدِّدُ مُنْتَبِهاً",
+   "emoji": "🦁",
+   "say": "ردِّد بعدي: أَسَدٌ"
+  },
+  {
+   "type": "say",
+   "text": "أُذُنٌ",
+   "title": "أُرَدِّدُ مُنْتَبِهاً",
+   "emoji": "👂",
+   "say": "ردِّد بعدي: أُذُنٌ"
+  },
+  {
+   "type": "say",
+   "text": "مَطَرٌ  ←  رٌ",
+   "title": "أُمَيِّزُ صَوْتَ التَّنْوِينِ",
+   "emoji": "🌧️",
+   "say": "اسمع: مَطَرٌ ... نسمعُ نوناً في آخرِها."
+  },
+  {
+   "type": "say",
+   "text": "جَرَسٌ  ←  سٌ",
+   "title": "أُمَيِّزُ صَوْتَ التَّنْوِينِ",
+   "emoji": "🔔",
+   "say": "اسمع: جَرَسٌ ... نسمعُ نوناً في آخرِها."
+  },
+  {
+   "type": "say",
+   "text": "قَفَصٌ  ←  صٌ",
+   "title": "أُمَيِّزُ صَوْتَ التَّنْوِينِ",
+   "emoji": "🐦",
+   "say": "اسمع: قَفَصٌ ... نسمعُ نوناً في آخرِها."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "استمع: أيّ كلمةٍ سمعت؟",
+    "options": [
+     {
+      "text": "قَلَمُ"
+     },
+     {
+      "text": "قَلَمٌ"
+     }
+    ],
+    "answer": 1,
+    "say": "اسمع: قَلَمٌ. أيُّ كلمةٍ سمعت؟",
+    "id": "g1ar1-tanwin-damm-hear-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "استمع: أيّ كلمةٍ سمعت؟",
+    "options": [
+     {
+      "text": "بَابٌ"
+     },
+     {
+      "text": "بَابُ"
+     }
+    ],
+    "answer": 0,
+    "say": "اسمع: بَابٌ. أيُّ كلمةٍ سمعت؟",
+    "id": "g1ar1-tanwin-damm-hear-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ كلمةٍ فيها تنوينُ ضمّ؟",
+    "options": [
+     {
+      "text": "حِبْرٌ"
+     },
+     {
+      "text": "الْقَمَرُ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar1-tanwin-damm-find-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ كلمةٍ فيها تنوينُ ضمّ؟",
+    "options": [
+     {
+      "text": "الْقَارِبُ"
+     },
+     {
+      "text": "بَرْقٌ"
+     }
+    ],
+    "answer": 1,
+    "id": "g1ar1-tanwin-damm-find-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ كلمةٍ فيها تنوينُ ضمّ؟",
+    "options": [
+     {
+      "text": "مَوْزٌ"
+     },
+     {
+      "text": "الْمَوْزُ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar1-tanwin-damm-find-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما الحرفُ الأخيرُ مع التنوين في «بَابٌ»؟",
+    "options": [
+     {
+      "text": "بَا"
+     },
+     {
+      "text": "بٌ"
+     }
+    ],
+    "answer": 1,
+    "id": "g1ar1-tanwin-damm-abs-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما الحرفُ الأخيرُ مع التنوين في «نَمْلٌ»؟",
+    "options": [
+     {
+      "text": "نَمْ"
+     },
+     {
+      "text": "لٌ"
+     }
+    ],
+    "answer": 1,
+    "id": "g1ar1-tanwin-damm-abs-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما الحرفُ الأخيرُ مع التنوين في «بُومٌ»؟",
+    "options": [
+     {
+      "text": "بُو"
+     },
+     {
+      "text": "مٌ"
+     }
+    ],
+    "answer": 1,
+    "id": "g1ar1-tanwin-damm-abs-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "اكتب تنوين الضمّ على «جَزَر»",
+    "options": [
+     {
+      "text": "جَزَرٌ"
+     },
+     {
+      "text": "جَزَرْ"
+     }
+    ],
+    "answer": 0,
+    "emoji": "🥕",
+    "id": "g1ar1-tanwin-damm-add-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "اكتب تنوين الضمّ على «دَار»",
+    "options": [
+     {
+      "text": "دَارِ"
+     },
+     {
+      "text": "دَارٌ"
+     }
+    ],
+    "answer": 1,
+    "emoji": "🏠",
+    "id": "g1ar1-tanwin-damm-add-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "اكتب تنوين الضمّ على «جَبَل»",
+    "options": [
+     {
+      "text": "جَبَلٌ"
+     },
+     {
+      "text": "جَبَلَ"
+     }
+    ],
+    "answer": 0,
+    "emoji": "⛰️",
+    "id": "g1ar1-tanwin-damm-add-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "صِل كلّ علامة باسمها",
+    "pairs": [
+     [
+      "ـُ",
+      "الضمّة"
+     ],
+     [
+      "ـٌ",
+      "تنوين الضمّ"
+     ],
+     [
+      "ـْ",
+      "السكون"
+     ]
+    ],
+    "id": "g1ar1-tanwin-damm-match"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّب مقاطع كلمة «بَلَدٌ»",
+    "items": [
+     "بَـ",
+     "لَـ",
+     "دٌ"
+    ],
+    "id": "g1ar1-tanwin-damm-seg-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّب مقاطع كلمة «مُنِيبٌ»",
+    "items": [
+     "مُـ",
+     "نِيـ",
+     "بٌ"
+    ],
+    "id": "g1ar1-tanwin-damm-seg-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ركّب:  مَا + لٌ =",
+    "options": [
+     {
+      "text": "مَالٌ"
+     },
+     {
+      "text": "لَامٌ"
+     },
+     {
+      "text": "مَالَ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar1-tanwin-damm-build-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "نَامَ نَبِيلٌ.   نَدِمَ لَبِيبٌ.",
+   "title": "أَقْرَأُ الْجُمَلَ",
+   "emoji": "📖",
+   "say": "اقرأ معي: نَامَ نَبِيلٌ. نَدِمَ لَبِيبٌ."
+  },
+  {
+   "type": "say",
+   "text": "التنوينُ لا يأتي إلّا في نهايةِ الكلمات.",
+   "title": "أَتَذَكَّرُ",
+   "emoji": "💡"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "التنوين يأتي في أوّل الكلمة",
+    "answer": false,
+    "id": "g1ar1-tanwin-damm-end"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان شوي.",
+   "title": "تَمَارِينُ إضافيّة",
+   "emoji": "⭐",
+   "dialect": "jo"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "أكمل بتنوين الضمّ",
+    "sentence": "عَسَلٌ لَذِيـ___",
+    "options": [
+     "ذٌ",
+     "ذُ"
+    ],
+    "answer": 0,
+    "emoji": "🍯",
+    "say": "عَسَلٌ لَذِيذٌ",
+    "id": "g1ar1-tanwin-damm-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ كلمةٍ فيها تنوينُ ضمّ؟",
+    "options": [
+     {
+      "text": "قَلْبٌ"
+     },
+     {
+      "text": "قَلْبُ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar1-tanwin-damm-ex-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "اكتب تنوين الضمّ على «طَبِيب»",
+    "options": [
+     {
+      "text": "طَبِيبٌ"
+     },
+     {
+      "text": "طَبِيبُ"
+     }
+    ],
+    "answer": 0,
+    "emoji": "🧑‍⚕️",
+    "id": "g1ar1-tanwin-damm-ex-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّب مقاطع كلمة «نَابٌ»",
+    "items": [
+     "نَا",
+     "بٌ"
+    ],
+    "id": "g1ar1-tanwin-damm-ex-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ركّب:  بَـ + لَـ + دٌ =",
+    "options": [
+     {
+      "text": "بَلَدٌ"
+     },
+     {
+      "text": "بَلَدُ"
+     },
+     {
+      "text": "دَلَبٌ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar1-tanwin-damm-ex-5"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار تنوين الضمّ",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "أيُّ علامةٍ هي تنوينُ الضمّ؟",
+     "options": [
+      {
+       "text": "ـُ"
+      },
+      {
+       "text": "ـٌ"
+      },
+      {
+       "text": "ـْ"
+      }
+     ],
+     "answer": 1,
+     "id": "g1ar1-tanwin-damm-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "أيُّ كلمةٍ فيها تنوينُ ضمّ؟",
+     "options": [
+      {
+       "emoji": "🦁",
+       "text": "أَسَدٌ"
+      },
+      {
+       "emoji": "🦁",
+       "text": "الْأَسَدُ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ar1-tanwin-damm-quiz-2"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "نسمعُ التنوينَ نوناً ولا نكتبُه نوناً",
+     "answer": true,
+     "id": "g1ar1-tanwin-damm-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "ركّب:  نَا + بٌ =",
+     "options": [
+      {
+       "text": "نَابٌ"
+      },
+      {
+       "text": "بَانٌ"
+      },
+      {
+       "text": "نَابَ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ar1-tanwin-damm-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "التنوين يأتي في نهاية الكلمة",
+     "answer": true,
+     "id": "g1ar1-tanwin-damm-quiz-5"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "برافو عليك! صرت تعرف تنوين الضمّ وتسمعه وتكتبه.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo"
+  }
+ ]
+}
