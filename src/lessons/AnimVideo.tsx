@@ -75,20 +75,31 @@ function narrate(s: Scene, lang: "ar" | "en", onEnd: () => void, onWord: (i: num
 }
 
 /* ---------- pieces ---------- */
-const AR = /[\u0621-\u065F\u0670-\u06D3]/;
+const MARK = /[\u064B-\u065F\u0670]/;                    // harakat: they don't affect joining
+const NO_LEFT = "اأإآٱءؤدذرزوةى";                         // letters that never join the letter after them
+const isLetter = (c?: string) => !!c && /[\u0621-\u064A\u0671-\u06D3]/.test(c);
+const lastLetter = (t: string) => { for (let i = t.length - 1; i >= 0; i--) if (!MARK.test(t[i])) return t[i]; return undefined; };
+const firstLetter = (t: string) => { for (const c of t) if (!MARK.test(c)) return c; return undefined; };
+const joinsLeft = (c?: string) => isLetter(c) && c !== "ء" && !NO_LEFT.includes(c!);
 const ZWJ = "\u200D";
-/** Colors `hl` wherever it appears. Inside a word the letter keeps its joined shape (zero-width joiners keep
- *  Arabic shaping across the color change); a letter standing alone also does a little jelly dance. */
+/** Colors `hl` wherever it appears, keeping the letter in the exact shape it has in the word:
+ *  zero-width joiners carry the joining across the color change only where the letters really join
+ *  (e.g. ثَعْلَب joins on both sides, شَارِع does not join to the ر). A letter standing alone also jiggles. */
 function Hl({ text, hl }: { text: string; hl?: string }) {
   if (!hl || !text.includes(hl)) return <>{text}</>;
   const parts = text.split(hl);
-  return <>{parts.map((p, i) => {
+  // the harakat right after the letter belong to it: color them with it, and never split a letter from its marks
+  const marks = parts.map((p) => p.match(/^[\u064B-\u065F\u0670]*/)![0]);
+  return <>{parts.map((raw, i) => {
+    const p = i > 0 ? raw.slice(marks[i].length) : raw;
     if (i === parts.length - 1) return <span key={i}>{p}</span>;
-    const before = AR.test(p.slice(-1)), after = AR.test(parts[i + 1].slice(0, 1));
-    const inWord = before || after;
+    const prev = lastLetter(p), next = firstLetter(parts[i + 1]);
+    const before = joinsLeft(prev) && isLetter(firstLetter(hl));          // previous letter reaches into hl
+    const after = joinsLeft(lastLetter(hl)) && isLetter(next);           // hl reaches into the next letter
+    const inWord = isLetter(prev) || isLetter(next);
     return (
       <span key={i}>{p}{before ? ZWJ : ""}
-        <span className={inWord ? "kv-hi-in" : "kv-hi"}>{before ? ZWJ : ""}{hl}{after ? ZWJ : ""}</span>{after ? ZWJ : ""}
+        <span className={inWord ? "kv-hi-in" : "kv-hi"}>{before ? ZWJ : ""}{hl}{marks[i + 1]}{after ? ZWJ : ""}</span>{after ? ZWJ : ""}
       </span>
     );
   })}</>;
