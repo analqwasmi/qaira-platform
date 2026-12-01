@@ -8,9 +8,10 @@ export async function generateMetadata() { const { t } = await getT(); return { 
 export default async function Schools() {
   const { t } = await getT();
   const included = [
-    [t("مكتبة المختبرات", "The lab library"), t("كل المختبرات المناسبة لصفوفكم، مع التحديثات والإضافات طوال مدة الاشتراك.", "Every lab suited to your grades, with updates and additions throughout the subscription.")],
+    [t("المكتبة التفاعلية", "The interactive library"), t("مختبرات وقصص ومدرّبات حفظ لكل المواد المناسبة لصفوفكم، مع التحديثات والإضافات طوال مدة الاشتراك.", "Labs, stories and memory trainers across every subject for your grades, with updates and additions throughout the subscription.")],
+    [t("بهوية مدرستك", "In your school’s identity"), t("المنصة تظهر لطلابكم ومعلميكم بشعار مدرستكم وألوانها واسمها، لا بشعارنا.", "The platform appears to your students and teachers with your school’s logo, colours and name, not ours.")],
     [t("بوابة الطالب", "Student portal"), t("حساب لكل طالب يرى فيه محتوى صفه وتكليفاته ونتائجه.", "An account per student showing their grade's content, assignments and results.")],
-    [t("لوحة المعلم", "Teacher dashboard"), t("تكليف الصفوف بمواعيد تسليم، وجدول نتائج لكل طالب ومحاولاته.", "Assign labs with due dates, with a results table for every student and attempt.")],
+    [t("لوحة المعلم", "Teacher dashboard"), t("تكليف الصفوف بمواعيد تسليم، وجدول نتائج لكل طالب ومحاولاته.", "Assign any content with due dates, with a results table for every student and attempt.")],
     [t("تقارير الإدارة", "Leadership reporting"), t("نسب النشاط والإنجاز حسب المادة والصف، والمحتوى الأكثر استخداماً.", "Activity and completion by subject and grade, and the most-used content.")],
     [t("محتوى مخصص", "Tailored content"), t("دروس وأوراق عمل نطورها مع معلميكم وفق خطتكم الدراسية.", "Lessons and worksheets developed with your teachers to your scheme of work.")],
     [t("تهيئة ودعم", "Onboarding & support"), t("ننشئ الحسابات، وندرّب المعلمين، ونبقى على تواصل طوال العام.", "We create the accounts, train your teachers, and stay in touch all year.")],
@@ -19,13 +20,13 @@ export default async function Schools() {
     <main>
       <SiteHeader />
       <PageHero eyebrow={t("للمدارس الخاصة", "For private schools")}
-        title={t("مختبر علوم لكل طالب، في كل حصة.", "A science lab for every student, in every lesson.")}
-        lead={t("QAIRA اشتراك سنوي للمدرسة يشمل المختبرات والمحتوى وحسابات الطلاب والمعلمين والإدارة، مع تهيئة كاملة من فريقنا.", "QAIRA is an annual school subscription covering labs, content, and accounts for students, teachers and leadership, fully set up by our team.")} />
+        title={t("محتوى تفاعلي لكل مادة، بهوية مدرستك.", "Interactive content for every subject, in your school’s identity.")}
+        lead={t("QAIRA اشتراك سنوي للمدرسة يشمل المكتبة التفاعلية لكل المواد، والمنصة بشعار مدرستكم وألوانها، وحسابات الطلاب والمعلمين والإدارة، مع تهيئة كاملة من فريقنا.", "QAIRA is an annual school subscription covering the interactive library for every subject, a platform in your school’s logo and colours, and accounts for students, teachers and leadership, fully set up by our team.")} />
 
       <Section className="!pt-0">
         <div className="grid gap-px bg-line sm:grid-cols-2 lg:grid-cols-3">
           {included.map(([h, d], i) => (
-            <div key={h} className="bg-paper p-8">
+            <div key={h} className={`bg-paper p-8 ${i === included.length - 1 && included.length % 3 === 1 ? "sm:col-span-2 lg:col-span-3" : ""}`}>
               <span className="num text-xs text-gold">{String(i + 1).padStart(2, "0")}</span>
               <h3 className="display mt-4 text-2xl">{h}</h3>
               <p className="mt-3 leading-7 text-slate">{d}</p>
@@ -64,7 +65,7 @@ export default async function Schools() {
           </div>
           <div className="border border-line bg-white p-8 md:p-10">
             <ul className="space-y-4 text-[0.96rem]">
-              {[t("مقاعد طلاب غير محدودة للمعلمين والإدارة", "Unlimited teacher and leadership seats"), t("كل المختبرات للصفوف المشتركة", "All labs for subscribed grades"), t("تحديثات ومختبرات جديدة دون تكلفة إضافية", "New labs and updates at no extra cost"), t("دعم وتدريب طوال العام", "Support and training all year"), t("المنصة بالعربية والإنجليزية", "Arabic and English platform")].map((x) => (
+              {[t("مقاعد طلاب غير محدودة للمعلمين والإدارة", "Unlimited teacher and leadership seats"), t("كل المحتوى للصفوف المشتركة", "All content for subscribed grades"), t("المنصة بشعار مدرستكم وألوانها", "Platform in your school’s logo and colours"), t("تحديثات ومحتوى جديد دون تكلفة إضافية", "New content and updates at no extra cost"), t("دعم وتدريب طوال العام", "Support and training all year"), t("المنصة بالعربية والإنجليزية", "Arabic and English platform")].map((x) => (
                 <li key={x} className="flex gap-3"><span className="mt-3 h-px w-4 shrink-0 bg-gold" />{x}</li>
               ))}
             </ul>

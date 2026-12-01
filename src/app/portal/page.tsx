@@ -63,7 +63,7 @@ async function StudentHome({ sb, p }: { sb: P["supabase"]; p: P["profile"] }) {
             {content.map((c) => (
               <Link key={c.id} href={`/portal/lab/${c.id}`} className="group bg-white p-6 transition hover:bg-ivory">
                 <div className="flex justify-between text-xs">
-                  <span className="text-gold">{subj(locale, c.subject)} · {kindLabel(t, c.kind)}</span>
+                  <span className="text-gold">{subj(locale, c.subject)} · {kindLabel(t, c.kind, c.lab_slug)}</span>
                   {best.has(c.id) ? <span className="num text-ok">{best.get(c.id)}</span> : <span className="text-slate">{t("جديد", "New")}</span>}
                 </div>
                 <h3 className="display mt-4 text-2xl">{ctitle(c, locale)}</h3>
@@ -134,7 +134,7 @@ async function SchoolAdminHome({ sb, p }: { sb: P["supabase"]; p: P["profile"] }
         <Stat label={t("الطلاب", "Students")} value={students.length} />
         <Stat label={t("المعلمون", "Teachers")} value={teachers.length} />
         <Stat label={t("الصفوف", "Classes")} value={classes?.length ?? 0} />
-        <Stat label={t("طلاب نشطون", "Active students")} value={students.length ? `${Math.round((active.size / students.length) * 100)}%` : "—"} hint={t("أنجزوا مختبراً واحداً على الأقل", "Completed at least one lab")} />
+        <Stat label={t("طلاب نشطون", "Active students")} value={students.length ? `${Math.round((active.size / students.length) * 100)}%` : "—"} hint={t("أنجزوا محتوى واحداً على الأقل", "Completed at least one item")} />
       </div>
       <section className="mt-12 grid gap-8 lg:grid-cols-2">
         <div>

@@ -22,7 +22,7 @@ export default async function PortalLab({ params }: { params: Promise<{ id: stri
       <Link href="/portal" className="inline-flex items-center gap-2 text-sm text-slate hover:text-ink"><BackArrow /> {t("رجوع", "Back")}</Link>
       <div className="mt-6 grid gap-8 border-b border-line pb-8 lg:grid-cols-[1.4fr_1fr]">
         <div>
-          <p className="text-sm text-gold">{subj(locale, c.subject)} · {kindLabel(t, c.kind)}</p>
+          <p className="text-sm text-gold">{subj(locale, c.subject)} · {kindLabel(t, c.kind, c.lab_slug)}</p>
           <h1 className="display mt-3 text-4xl md:text-6xl">{ctitle(c, locale)}</h1>
           <p className="mt-4 max-w-xl leading-8 text-slate">{csummary(c, locale)}</p>
         </div>

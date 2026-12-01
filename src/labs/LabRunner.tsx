@@ -8,6 +8,9 @@ const map: Record<string, React.ComponentType<LabProps>> = {
   titration: dynamic(() => import("./Titration"), { ssr: false }),
   projectile: dynamic(() => import("./Projectile"), { ssr: false }),
   enzyme: dynamic(() => import("./Enzyme"), { ssr: false }),
+  "house-of-wisdom": dynamic(() => import("./Story"), { ssr: false }),
+  "poetry-memory": dynamic(() => import("./Memorize"), { ssr: false }),
+  "history-timeline": dynamic(() => import("./Timeline"), { ssr: false }),
 };
 
 export default function LabRunner({ slug, onComplete }: { slug: string } & LabProps) {

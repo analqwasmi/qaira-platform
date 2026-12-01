@@ -18,10 +18,10 @@ import { I18nProvider } from "@/i18n/client";
 
 export async function generateMetadata(): Promise<Metadata> {
   const { t, locale } = await getT();
-  const title = t("QAIRA — مختبرات افتراضية ومحتوى تعليمي", "QAIRA — Virtual labs & learning content");
+  const title = t("QAIRA — محتوى تعليمي تفاعلي لكل المواد", "QAIRA — Interactive learning for every subject");
   const description = t(
-    "QAIRA تبني مختبرات علمية افتراضية ومحتوى تعليمياً للمدارس الخاصة: تجارب تفاعلية دقيقة، متابعة للمعلم، وتقارير للإدارة.",
-    "QAIRA builds virtual science labs and learning content for private schools: rigorous interactive experiments, teacher insight and school-level reporting.",
+    "QAIRA تطوّر محتوى تعليمياً تفاعلياً للمدارس الخاصة في كل المواد: مختبرات افتراضية، قصص تفاعلية، ومدرّبات حفظ، على منصة بهوية المدرسة.",
+    "QAIRA develops interactive learning content for private schools across every subject: virtual labs, interactive stories and memory trainers, on a platform branded as your school.",
   );
   return {
     metadataBase: new URL("https://qaira-platform.vercel.app"),

@@ -1,7 +1,7 @@
 import { requireProfile } from "@/lib/auth";
 import { PageHead, SUBJECTS, SUBJECT_EN } from "@/components/AppShell";
 import { ctitle } from "@/app/portal/data";
-import { LABS } from "@/labs/registry";
+import { LABS, FORMAT } from "@/labs/registry";
 import { createContent, togglePublished } from "../actions";
 import { getT } from "@/i18n/server";
 
@@ -9,7 +9,7 @@ import { getT } from "@/i18n/server";
 export default async function ContentPage() {
   const { supabase } = await requireProfile(["qaira_admin"]);
   const { t, locale } = await getT();
-  const KIND: Record<string, string> = { lab: t("مختبر", "Lab"), lesson: t("درس", "Lesson"), worksheet: t("ورقة عمل", "Worksheet"), video: t("فيديو", "Video") };
+  const KIND: Record<string, string> = { lab: t("تفاعلي (مختبر/قصة/حفظ)", "Interactive (lab/story/memory)"), lesson: t("درس", "Lesson"), worksheet: t("ورقة عمل", "Worksheet"), video: t("فيديو", "Video") };
   const S = (s: string) => (locale === "en" ? SUBJECT_EN[s] ?? s : s);
   const [{ data: items }, { data: map }] = await Promise.all([
     supabase.from("content_items").select("*").order("subject").order("title"),
@@ -31,8 +31,8 @@ export default async function ContentPage() {
           </label>
           <label className="text-sm"><span className="text-slate">{t("من الصف", "From grade")}</span><input name="grade_min" type="number" min={1} max={12} defaultValue={7} className="field mt-1" /></label>
           <label className="text-sm"><span className="text-slate">{t("إلى الصف", "To grade")}</span><input name="grade_max" type="number" min={1} max={12} defaultValue={12} className="field mt-1" /></label>
-          <label className="text-sm"><span className="text-slate">{t("المختبر التفاعلي (للنوع مختبر)", "Interactive lab (type Lab)")}</span>
-            <select name="lab_slug" className="field mt-1"><option value="">—</option>{LABS.map((l) => <option key={l.slug} value={l.slug}>{l.title[locale]}</option>)}</select>
+          <label className="text-sm"><span className="text-slate">{t("المحتوى التفاعلي (للنوع تفاعلي)", "Interactive item (type Interactive)")}</span>
+            <select name="lab_slug" className="field mt-1"><option value="">—</option>{LABS.map((l) => <option key={l.slug} value={l.slug}>{FORMAT[l.format][locale]} · {l.title[locale]}</option>)}</select>
           </label>
           <label className="text-sm"><span className="text-slate">{t("المدة (دقائق)", "Duration (min)")}</span><input name="minutes" type="number" className="field mt-1" /></label>
           <label className="text-sm sm:col-span-4"><span className="text-slate">{t("ملخص", "Summary")}</span><input name="summary" className="field mt-1" /></label>

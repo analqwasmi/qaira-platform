@@ -6,7 +6,7 @@ import { LangSwitch } from "@/i18n/client";
 export async function SiteFooter() {
   const { t } = await getT();
   const cols = [
-    { h: t("المنصة", "Platform"), links: [["/labs", t("المختبرات", "Labs")], ["/schools", t("للمدارس", "For schools")], ["/schools#how", t("كيف يعمل الاشتراك", "How it works")]] },
+    { h: t("المنصة", "Platform"), links: [["/labs", t("المكتبة", "Library")], ["/schools", t("للمدارس", "For schools")], ["/schools#how", t("كيف يعمل الاشتراك", "How it works")]] },
     { h: t("الشركة", "Company"), links: [["/about", t("عن QAIRA", "About")], ["/faq", t("الأسئلة الشائعة", "FAQ")], ["/contact", t("تواصل معنا", "Contact")]] },
     { h: t("الثقة", "Trust"), links: [["/privacy", t("الخصوصية والأمان", "Privacy & security")], ["/login", t("دخول المدارس", "School login")]] },
   ];
@@ -19,9 +19,9 @@ export async function SiteFooter() {
               <Monogram className="h-10 w-10" gold="#D9BC85" />
               <Wordmark className="h-4 w-auto" />
             </div>
-            <p className="display mt-8 max-w-xs text-2xl text-mist/90">{t("العلم يُفهم حين يُجرَّب.", "Science is understood when it is tried.")}</p>
+            <p className="display mt-8 max-w-xs text-2xl text-mist/90">{t("التعلّم يبقى حين يُعاش.", "Learning lasts when it’s lived.")}</p>
             <p className="mt-4 max-w-sm text-sm leading-7 text-mist/50">
-              {t("مختبرات علمية افتراضية ومحتوى تعليمي للمدارس الخاصة. متاحة حصرياً للمدارس المشتركة.", "Virtual science labs and learning content for private schools. Available exclusively to subscribed schools.")}
+              {t("محتوى تعليمي تفاعلي لكل المواد، على منصة تحمل هوية مدرستك. متاحة حصرياً للمدارس المشتركة.", "Interactive learning content for every subject, on a platform that wears your school’s identity. Available exclusively to subscribed schools.")}
             </p>
           </div>
           {cols.map((c) => (

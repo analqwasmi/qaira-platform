@@ -5,6 +5,7 @@ import { PageHead, Stat } from "@/components/AppShell";
 import { updateSchool, setSchoolContent, createClassAdmin, deleteUser } from "../../actions";
 import AddUsers from "./AddUsers";
 import ResetPassword from "./ResetPassword";
+import Branding from "./Branding";
 import { BackArrow } from "@/components/ui";
 import { roleLabel } from "@/components/AppShell";
 import { ctitle, subj } from "@/app/portal/data";
@@ -40,6 +41,12 @@ export default async function SchoolAdminPage({ params, searchParams }: { params
         <Stat label={t("الصفوف", "Classes")} value={classes?.length ?? 0} />
         <Stat label={t("محاولات", "Attempts")} value={attempts ?? 0} />
       </div>
+
+      <section className="mt-12">
+        <h2 className="text-lg">{t("هوية المدرسة في البوابة", "School identity in the portal")}</h2>
+        <p className="mt-1 text-sm text-slate">{t("يرى طلاب المدرسة ومعلموها البوابة بهذا الشعار وهذه الألوان.", "Students and teachers at this school see the portal with this logo and these colours.")}</p>
+        <Branding id={school.id} name={school.name} logo={school.logo_url ?? null} primary={school.brand_primary ?? null} accent={school.brand_accent ?? null} />
+      </section>
 
       <section className="mt-12 grid gap-8 xl:grid-cols-2">
         <div>

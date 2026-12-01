@@ -82,7 +82,7 @@ export function DataTable({ cols, rows, empty }: { cols: string[]; rows: (string
         </thead>
         <tbody className="num">
           {rows.length === 0 ? (
-            <tr><td colSpan={cols.length} className="px-3 py-4 text-center text-slate" dir="auto">{empty}</td></tr>
+            <tr><td colSpan={cols.length} className="px-3 py-4 text-center font-sans text-slate" dir="auto">{empty}</td></tr>
           ) : rows.map((r, i) => (
             <tr key={i} className="border-b border-line/60 last:border-0">
               {r.map((c, j) => <td key={j} className="px-3 py-2">{c}</td>)}

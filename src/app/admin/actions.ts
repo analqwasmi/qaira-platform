@@ -178,3 +178,45 @@ export async function markInquiry(fd: FormData) {
   await supabase.from("inquiries").update({ handled: fd.get("handled") === "true" }).eq("id", String(fd.get("id")));
   revalidatePath("/admin/inquiries");
 }
+
+/* ---------- branding (white-label) ---------- */
+export type BrandState = { ok?: string; error?: string };
+const LOGO_TYPES: Record<string, string> = { "image/png": "png", "image/jpeg": "jpg", "image/webp": "webp", "image/svg+xml": "svg" };
+
+export async function updateBranding(_: BrandState, fd: FormData): Promise<BrandState> {
+  const { supabase } = await guard();
+  const { t } = await getT();
+  const id = String(fd.get("id"));
+  const hex = /^#[0-9a-fA-F]{6}$/;
+  const primary = String(fd.get("brand_primary") || "").trim();
+  const accent = String(fd.get("brand_accent") || "").trim();
+  const useColors = fd.get("use_colors") === "on";
+  if (useColors && (!hex.test(primary) || !hex.test(accent))) return { error: t("صيغة اللون غير صحيحة.", "Invalid colour format.") };
+
+  const patch: Record<string, string | null> = { brand_primary: useColors ? primary : null, brand_accent: useColors ? accent : null };
+
+  const file = fd.get("logo");
+  if (fd.get("remove_logo") === "on") patch.logo_url = null;
+  else if (file instanceof File && file.size > 0) {
+    const ext = LOGO_TYPES[file.type];
+    if (!ext) return { error: t("الشعار يجب أن يكون PNG أو JPG أو WEBP أو SVG.", "Logo must be PNG, JPG, WEBP or SVG.") };
+    if (file.size > 1024 * 1024) return { error: t("حجم الشعار أكبر من 1 ميغابايت.", "Logo is larger than 1 MB.") };
+    const admin = createServiceClient();
+    const path = `${id}/logo-${Date.now()}.${ext}`;
+    const { error: upErr } = await admin.storage.from("school-logos").upload(path, Buffer.from(await file.arrayBuffer()), { contentType: file.type, upsert: true });
+    if (upErr) {
+      console.error("logo upload", upErr);
+      return { error: t("تعذّر رفع الشعار. تأكد من تشغيل ملف 0003_branding.sql في Supabase.", "Logo upload failed. Make sure 0003_branding.sql has been run in Supabase.") };
+    }
+    patch.logo_url = admin.storage.from("school-logos").getPublicUrl(path).data.publicUrl;
+  }
+
+  const { error } = await supabase.from("schools").update(patch).eq("id", id);
+  if (error) {
+    console.error("branding update", error);
+    return { error: t("تعذّر الحفظ. تأكد من تشغيل ملف 0003_branding.sql في Supabase.", "Couldn't save. Make sure 0003_branding.sql has been run in Supabase.") };
+  }
+  revalidatePath(`/admin/schools/${id}`);
+  revalidatePath("/portal", "layout");
+  return { ok: t("تم حفظ هوية المدرسة.", "School identity saved.") };
+}

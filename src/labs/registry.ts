@@ -1,7 +1,16 @@
 import type { Bi } from "@/i18n/shared";
 
+export type Format = "lab" | "story" | "memory" | "timeline";
+export const FORMAT: Record<Format, Bi> = {
+  lab: { ar: "مختبر افتراضي", en: "Virtual lab" },
+  story: { ar: "قصة تفاعلية", en: "Interactive story" },
+  memory: { ar: "مدرّب حفظ", en: "Memory trainer" },
+  timeline: { ar: "خط زمني", en: "Timeline" },
+};
+
 export type LabMeta = {
   slug: string;
+  format: Format;
   title: Bi;
   subject: Bi;
   grades: Bi;
@@ -12,10 +21,44 @@ export type LabMeta = {
 };
 
 const PHY = { ar: "فيزياء", en: "Physics" }, CHEM = { ar: "كيمياء", en: "Chemistry" }, BIO = { ar: "أحياء", en: "Biology" };
+const HIST = { ar: "تاريخ", en: "History" }, LANG = { ar: "لغة وأدب", en: "Language & literature" };
 
 export const LABS: LabMeta[] = [
   {
-    slug: "pendulum", title: { ar: "البندول البسيط", en: "The Simple Pendulum" }, subject: PHY,
+    slug: "house-of-wisdom", format: "story", title: { ar: "يوم في بيت الحكمة", en: "A Day at the House of Wisdom" }, subject: HIST,
+    grades: { ar: "الصف السابع – العاشر", en: "Grades 7–10" }, minutes: 15,
+    summary: { ar: "قصة تفاعلية: يعيش الطالب يوماً مترجماً في بغداد العباسية، وكل قرار سؤال فهم بتغذية راجعة تشرح التاريخ.", en: "An interactive story: students spend a day as a translator in Abbasid Baghdad, where every decision is a comprehension check with feedback that explains the history." },
+    objectives: [
+      { ar: "فهم دور بيت الحكمة في حركة الترجمة", en: "Understand the House of Wisdom’s role in the translation movement" },
+      { ar: "ربط الأحداث بأماكنها وأزمنتها", en: "Connect events to their places and times" },
+      { ar: "التعرف إلى إسهامات علماء الحضارة الإسلامية", en: "Recognise contributions of scholars of Islamic civilisation" },
+    ],
+    sample: true,
+  },
+  {
+    slug: "poetry-memory", format: "memory", title: { ar: "حفظ الشعر بالاسترجاع المتدرج", en: "Memorising Poetry by Retrieval" }, subject: LANG,
+    grades: { ar: "الصف السادس – الثاني عشر", en: "Grades 6–12" }, minutes: 10,
+    summary: { ar: "يقرأ الطالب الأبيات ثم تختفي كلماتها تدريجياً حتى يكملها من ذاكرته. يصلح للشعر والنصوص والتعريفات والمفردات.", en: "Students read the lines, then words vanish stage by stage until they recall them all. Works for poems, set texts, definitions and vocabulary." },
+    objectives: [
+      { ar: "حفظ نص بالاسترجاع لا بالتكرار", en: "Memorise a text through retrieval, not repetition" },
+      { ar: "الانتباه لبنية البيت ومفرداته", en: "Notice the structure and diction of each line" },
+      { ar: "قياس الإتقان بعدد الأخطاء", en: "Measure mastery by mistakes made" },
+    ],
+    sample: true,
+  },
+  {
+    slug: "history-timeline", format: "timeline", title: { ar: "محطات من التاريخ العربي", en: "Milestones of Arab History" }, subject: HIST,
+    grades: { ar: "الصف السابع – الحادي عشر", en: "Grades 7–11" }, minutes: 10,
+    summary: { ar: "يرتّب الطالب أحداثاً مفصلية من الهجرة إلى استقلال الأردن، ويرى الصورة الكاملة بدل حفظ التواريخ منفصلة.", en: "Students order pivotal events from the Hijra to Jordan’s independence, building the full picture instead of memorising isolated dates." },
+    objectives: [
+      { ar: "ترتيب الأحداث زمنياً", en: "Sequence events chronologically" },
+      { ar: "ربط الأحداث ببعضها", en: "Relate events to one another" },
+      { ar: "تثبيت التواريخ بالفهم", en: "Anchor dates through understanding" },
+    ],
+    sample: false,
+  },
+  {
+    slug: "pendulum", format: "lab", title: { ar: "البندول البسيط", en: "The Simple Pendulum" }, subject: PHY,
     grades: { ar: "الصف التاسع – الحادي عشر", en: "Grades 9–11" }, minutes: 25,
     summary: { ar: "قِس زمن الدورة وغيّر الطول والجاذبية والزاوية، واكتشف متى يصح قانون البندول ومتى ينهار.", en: "Time the period, change length, gravity and amplitude, and find out exactly where the pendulum law holds — and where it breaks." },
     objectives: [
@@ -26,7 +69,7 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
-    slug: "ohms-law", title: { ar: "قانون أوم", en: "Ohm's Law" }, subject: PHY,
+    slug: "ohms-law", format: "lab", title: { ar: "قانون أوم", en: "Ohm's Law" }, subject: PHY,
     grades: { ar: "الصف الثامن – العاشر", en: "Grades 8–10" }, minutes: 20,
     summary: { ar: "دائرة كهربائية حية بفولتميتر وأميتر. سجّل القراءات وارسم منحنى الجهد والتيار لتكشف مقاومة مجهولة.", en: "A live circuit with a voltmeter and ammeter. Record readings, plot V against I, and unmask an unknown resistor." },
     objectives: [
@@ -37,7 +80,7 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
-    slug: "titration", title: { ar: "المعايرة الحمضية القاعدية", en: "Acid–Base Titration" }, subject: CHEM,
+    slug: "titration", format: "lab", title: { ar: "المعايرة الحمضية القاعدية", en: "Acid–Base Titration" }, subject: CHEM,
     grades: { ar: "الصف العاشر – الثاني عشر", en: "Grades 10–12" }, minutes: 30,
     summary: { ar: "سحاحة، دورق، ومقياس pH. أضف القاعدة قطرة قطرة وراقب القفزة عند نقطة التكافؤ لتحسب تركيز الحمض.", en: "Burette, flask and pH meter. Add base drop by drop, catch the jump at the equivalence point, and calculate the acid's concentration." },
     objectives: [
@@ -48,7 +91,7 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
-    slug: "projectile", title: { ar: "حركة المقذوفات", en: "Projectile Motion" }, subject: PHY,
+    slug: "projectile", format: "lab", title: { ar: "حركة المقذوفات", en: "Projectile Motion" }, subject: PHY,
     grades: { ar: "الصف العاشر – الحادي عشر", en: "Grades 10–11" }, minutes: 20,
     summary: { ar: "اضبط الزاوية والسرعة والارتفاع لإصابة هدف. كل محاولة تترك أثرها لتقارن وتصحح.", en: "Set angle, speed and height to hit a target. Every shot leaves its trace so students compare and correct." },
     objectives: [
@@ -59,7 +102,7 @@ export const LABS: LabMeta[] = [
     sample: false,
   },
   {
-    slug: "enzyme", title: { ar: "نشاط الإنزيمات", en: "Enzyme Activity" }, subject: BIO,
+    slug: "enzyme", format: "lab", title: { ar: "نشاط الإنزيمات", en: "Enzyme Activity" }, subject: BIO,
     grades: { ar: "الصف العاشر – الثاني عشر", en: "Grades 10–12" }, minutes: 30,
     summary: { ar: "إنزيم الكاتاليز يحلل فوق أكسيد الهيدروجين. غيّر الحرارة والـ pH وقِس الأكسجين الناتج لتجد الظروف المثلى.", en: "Catalase breaks down hydrogen peroxide. Vary temperature and pH, collect the oxygen, and find the optimum conditions." },
     objectives: [

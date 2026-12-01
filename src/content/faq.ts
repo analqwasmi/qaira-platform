@@ -8,15 +8,19 @@ export const FAQ: FaqGroup[] = [
     items: [
       {
         q: { ar: "ما هي QAIRA؟", en: "What is QAIRA?" },
-        a: { ar: "QAIRA شركة تعليمية تبني مختبرات علمية افتراضية ومحتوى تعليمياً للمدارس الخاصة. يجري الطالب التجربة بنفسه في المتصفح، ويتابع المعلم النتائج، وترى إدارة المدرسة صورة شاملة عن الإنجاز.", en: "QAIRA is an education company building virtual science labs and learning content for private schools. Students run experiments themselves in the browser, teachers follow the results, and school leaders see the full picture." },
+        a: { ar: "QAIRA شركة تعليمية تطوّر محتوى تفاعلياً للمدارس الخاصة في كل المواد: مختبرات افتراضية للعلوم، قصص تفاعلية للتاريخ والأدب، ومدرّبات حفظ للمواد الحفظية. يتعلم الطالب بنفسه في المتصفح، ويتابع المعلم النتائج، وترى إدارة المدرسة صورة شاملة عن الإنجاز.", en: "QAIRA is an education company developing interactive content for private schools in every subject: virtual labs for the sciences, interactive stories for history and literature, and memory trainers for memorisation-heavy subjects. Students learn hands-on in the browser, teachers follow the results, and school leaders see the full picture." },
       },
       {
-        q: { ar: "هل المختبرات مجرد فيديوهات أو رسوم متحركة؟", en: "Are the labs just videos or animations?" },
-        a: { ar: "لا. كل مختبر نموذج رياضي حقيقي يعمل لحظياً: البندول يُحسب بمعادلته التفاضلية، والمعايرة تحسب الـ pH من التراكيز. حين يغيّر الطالب متغيراً تتغير النتيجة كما في المختبر الحقيقي.", en: "No. Every lab is a real mathematical model running live: the pendulum is integrated from its differential equation, the titration computes pH from concentrations. Change a variable and the outcome changes exactly as it would at the bench." },
+        q: { ar: "هل المحتوى مجرد فيديوهات أو رسوم متحركة؟", en: "Is the content just videos or animations?" },
+        a: { ar: "لا. كل مختبر نموذج رياضي حقيقي يعمل لحظياً، فالبندول يُحسب بمعادلته والمعايرة تحسب الـ pH من التراكيز. والقصص التفاعلية يتخذ فيها الطالب قرارات ويتلقى تغذية راجعة، ومدرّبات الحفظ تخفي النص تدريجياً حتى يسترجعه وحده.", en: "No. Every lab is a real mathematical model running live: the pendulum follows its equation and the titration computes pH from concentrations. In interactive stories students make decisions and get feedback, and memory trainers gradually hide a text until the student can recall it alone." },
+      },
+      {
+        q: { ar: "هل المنصة للمواد العلمية فقط؟", en: "Is it only for science subjects?" },
+        a: { ar: "لا. لكل نوع من المواد شكل يناسبه: مختبرات للعلوم، قصص تفاعلية للتاريخ والأدب واللغة، ومدرّبات حفظ وخطوط زمنية للشعر والنصوص والتربية الإسلامية والتواريخ والمفردات.", en: "No. Each kind of subject gets the form that suits it: labs for the sciences, interactive stories for history, literature and languages, and memory trainers and timelines for poetry, set texts, Islamic studies, dates and vocabulary." },
       },
       {
         q: { ar: "ما المواد والصفوف المتوفرة؟", en: "Which subjects and grades are covered?" },
-        a: { ar: "نبدأ بالفيزياء والكيمياء والأحياء للمرحلتين المتوسطة والثانوية، ونضيف مختبرات باستمرار. ويمكننا تطوير مختبرات خاصة تتوافق مع منهاج مدرستك.", en: "We start with physics, chemistry and biology for middle and high school, and add labs continuously. We can also develop bespoke labs aligned to your school's curriculum." },
+        a: { ar: "كل المواد ومن الصف الأول حتى الثاني عشر: العلوم والرياضيات، اللغة العربية والإنجليزية، التاريخ والجغرافيا، التربية الإسلامية وغيرها. نضيف محتوى باستمرار، ونطوّر محتوى خاصاً يتوافق مع منهاج مدرستك.", en: "Every subject from grade 1 to 12: sciences and maths, Arabic and English, history and geography, Islamic studies and more. We add content continuously and develop bespoke material aligned to your school's curriculum." },
       },
       {
         q: { ar: "هل تعمل المنصة على الأجهزة اللوحية والهواتف؟", en: "Does it work on tablets and phones?" },
@@ -24,7 +28,11 @@ export const FAQ: FaqGroup[] = [
       },
       {
         q: { ar: "هل المنصة متاحة بالعربية والإنجليزية؟", en: "Is the platform available in Arabic and English?" },
-        a: { ar: "نعم، الموقع والمختبرات والبوابات متاحة باللغتين، ويختار كل مستخدم لغته.", en: "Yes. The site, the labs and every portal work in both languages, and each user chooses their own." },
+        a: { ar: "نعم، الموقع والمحتوى والبوابات متاحة باللغتين، ويختار كل مستخدم لغته.", en: "Yes. The site, the content and every portal work in both languages, and each user chooses their own." },
+      },
+      {
+        q: { ar: "هل تظهر المنصة لطلابنا بشعار مدرستنا؟", en: "Will the platform carry our school’s branding?" },
+        a: { ar: "نعم. حين تشترك، تظهر البوابة لطلابك ومعلميك بشعار مدرستك وألوانها واسمها. QAIRA تعمل في الخلفية، ومدرستك في الواجهة.", en: "Yes. When you subscribe, the portal appears to your students and teachers with your school’s logo, colours and name. QAIRA works behind the scenes; your school stays in front." },
       },
     ],
   },
@@ -54,11 +62,11 @@ export const FAQ: FaqGroup[] = [
     items: [
       {
         q: { ar: "ماذا يرى المعلم؟", en: "What does a teacher see?" },
-        a: { ar: "يرى صفوفه، ويكلّف طلابه بمختبرات بمواعيد تسليم، ويتابع نتيجة كل طالب ومحاولاته في جدول واحد.", en: "Their classes. They assign labs with due dates and follow every student's score and attempts in one table." },
+        a: { ar: "يرى صفوفه، ويكلّف طلابه بأي محتوى بمواعيد تسليم، ويتابع نتيجة كل طالب ومحاولاته في جدول واحد.", en: "Their classes. They assign any content with due dates and follow every student's score and attempts in one table." },
       },
       {
         q: { ar: "هل يمكن للطالب نسخ إجابة زميله؟", en: "Can students copy each other's answers?" },
-        a: { ar: "صعب جداً. قيم التحدي في كل مختبر عشوائية لكل طالب، فالإجابة تُستنتج من بياناته هو.", en: "Very hard. Each lab's challenge uses randomised values per student, so the answer must come from their own data." },
+        a: { ar: "صعب جداً. قيم التحدي في المختبرات عشوائية لكل طالب، فالإجابة تُستنتج من بياناته هو، والمعلم يرى عدد المحاولات لكل طالب.", en: "Very hard. Lab challenges use randomised values per student, so the answer must come from their own data, and teachers see every student's number of attempts." },
       },
       {
         q: { ar: "هل تساعدون في إعداد المحتوى؟", en: "Do you help with content?" },
@@ -71,7 +79,7 @@ export const FAQ: FaqGroup[] = [
     items: [
       {
         q: { ar: "ما البيانات التي تجمعونها عن الطلاب؟", en: "What student data do you collect?" },
-        a: { ar: "الحد الأدنى: الاسم، الصف، اسم المستخدم، ونتائج المختبرات. لا نطلب بريداً شخصياً للطالب ولا نعرض أي إعلانات.", en: "The minimum: name, grade, username and lab results. We don't require a student's personal email and we never show ads." },
+        a: { ar: "الحد الأدنى: الاسم، الصف، اسم المستخدم، ونتائج المحتوى. لا نطلب بريداً شخصياً للطالب ولا نعرض أي إعلانات.", en: "The minimum: name, grade, username and content results. We don't require a student's personal email and we never show ads." },
       },
       {
         q: { ar: "من يمكنه رؤية نتائج الطالب؟", en: "Who can see a student's results?" },
