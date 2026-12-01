@@ -16,7 +16,7 @@ Students see only content mapped to their school (`school_content`) within their
 `src/labs/*` — pendulum (RK4), Ohm's law, acid–base titration, projectile motion, enzyme activity. Register new labs in `src/labs/registry.ts` and `src/labs/LabRunner.tsx`.
 
 ## Setup
-1. Create a Supabase project, run `supabase/migrations/0001_init.sql` in the SQL editor.
+1. Create a Supabase project, run `supabase/migrations/0001_init.sql` then `0002_grants.sql` in the SQL editor.
 2. Auth → disable "Allow new users to sign up".
 3. Create the first QAIRA admin: Auth → Add user (email + password, auto-confirm), then
    ```sql
