@@ -18,7 +18,7 @@ export async function geminiTts(text, reg) {
   for (let attempt = 0; ; attempt++) {
     const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
       method: "POST",
-      headers: { "x-goog-api-key": process.env.GEMINI_API_KEY, "content-type": "application/json" },
+      headers: { "x-goog-api-key": process.env.GEMINI_API_KEY ?? process.env.gemeni_key ?? process.env.GEMINI_KEY, "content-type": "application/json" },
       body: JSON.stringify(body),
     });
     if (r.status === 429 && attempt < 5) { await new Promise((ok) => setTimeout(ok, 15000 * (attempt + 1))); continue; }
