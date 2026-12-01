@@ -8,7 +8,9 @@
  * Register: steps/questions with "dialect": "jo" use the Jordanian voice, everything else Fusha (MSA).
  * Clips are named by a hash of (voice + text), so re-running only generates what changed.
  *
- * Provider (env TTS_PROVIDER = elevenlabs | azure):
+ * Provider (env TTS_PROVIDER = gemini | elevenlabs | azure; default gemini):
+ *   gemini:     GEMINI_API_KEY (Google AI Studio), GEMINI_TTS_MODEL (default gemini-2.5-pro-preview-tts),
+ *               GEMINI_VOICE (default Sulafat). Register is set by a style instruction. Needs ffmpeg (PCM -> MP3).
  *   elevenlabs: ELEVENLABS_API_KEY, ELEVENLABS_VOICE_FUSHA, ELEVENLABS_VOICE_JO (voice ids), model eleven_multilingual_v2
  *   azure:      AZURE_SPEECH_KEY, AZURE_SPEECH_REGION, AZURE_VOICE_FUSHA (default ar-SA-ZariyahNeural),
  *               AZURE_VOICE_JO (default ar-JO-SanaNeural)
@@ -16,10 +18,11 @@
 import { readFile, writeFile, mkdir, access } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import path from "node:path";
+import { geminiTts } from "./gemini-tts.mjs";
 
 const [lessonPath, outDir] = process.argv.slice(2);
 if (!lessonPath || !outDir) { console.error("usage: lesson-audio.mjs <lesson.json> <public/lessons/...dir>"); process.exit(1); }
-const provider = process.env.TTS_PROVIDER ?? "elevenlabs";
+const provider = process.env.TTS_PROVIDER ?? "gemini";
 const publicBase = "/" + path.relative("public", outDir).split(path.sep).join("/");
 
 const lesson = JSON.parse(await readFile(lessonPath, "utf8"));
@@ -49,6 +52,7 @@ const spoken = (t) => t.trim().split(/\s+/).every((c) => LETTER[c]) ? t.trim().s
 
 async function tts(text, reg) {
   text = spoken(text);
+  if (provider === "gemini") return geminiTts(text, reg);
   if (provider === "elevenlabs") {
     const voice = reg === "jo" ? process.env.ELEVENLABS_VOICE_JO : process.env.ELEVENLABS_VOICE_FUSHA;
     const r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${voice}?output_format=mp3_44100_128`, {
