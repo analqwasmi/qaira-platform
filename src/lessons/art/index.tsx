@@ -3,6 +3,7 @@
 import type { ReactElement } from "react";
 import { Orchard, Dinner, Kitchen } from "./family";
 import { StreetClean, HouseClean, YardClean, Vacuum, NeatBoy } from "./unit3";
+import { KidsVr, SindbadSea, BearHive, BeesQueen, BearBees, BearFriends, CartoonTv } from "./unit4";
 import { LionForest, LionTruck, LionZoo, BirdCage, BirdFree, JordanNature } from "./unit2";
 
 export const ART: Record<string, () => ReactElement> = {
@@ -10,6 +11,7 @@ export const ART: Record<string, () => ReactElement> = {
   "lion-forest": LionForest, "lion-truck": LionTruck, "lion-zoo": LionZoo,
   "bird-cage": BirdCage, "bird-free": BirdFree, "jordan-nature": JordanNature,
   "street-clean": StreetClean, "house-clean": HouseClean, "yard-clean": YardClean, "vacuum-room": Vacuum, "neat-boy": NeatBoy,
+  "kids-vr": KidsVr, "sea-adventure": SindbadSea, "bear-hive": BearHive, "bees-queen": BeesQueen, "bear-bees": BearBees, "bear-friends": BearFriends, "cartoon-tv": CartoonTv,
 };
 export function Art({ name, className = "" }: { name: string; className?: string }) {
   const A = ART[name];

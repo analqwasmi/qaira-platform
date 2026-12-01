@@ -29,6 +29,16 @@ import L25 from "../../../content/grade1-arabic-t1/u3-07-tanwin-kasr.json";
 import L26 from "../../../content/grade1-arabic-t1/u3-08-ha.json";
 import L27 from "../../../content/grade1-arabic-t1/u3-09-zay.json";
 import L28 from "../../../content/grade1-arabic-t1/u3-10-review.json";
+import L29 from "../../../content/grade1-arabic-t1/u4-01-listen.json";
+import L30 from "../../../content/grade1-arabic-t1/u4-02-speak.json";
+import L31 from "../../../content/grade1-arabic-t1/u4-03-ta.json";
+import L32 from "../../../content/grade1-arabic-t1/u4-04-ta-marbuta.json";
+import L33 from "../../../content/grade1-arabic-t1/u4-05-shin.json";
+import L34 from "../../../content/grade1-arabic-t1/u4-06-nasheed.json";
+import L35 from "../../../content/grade1-arabic-t1/u4-07-tanwin-fath.json";
+import L36 from "../../../content/grade1-arabic-t1/u4-08-taa.json";
+import L37 from "../../../content/grade1-arabic-t1/u4-09-jim.json";
+import L38 from "../../../content/grade1-arabic-t1/u4-10-review.json";
 export type G1Lesson = { unit: number; unitTitle: string; no: number; title: string; lesson: Lesson };
 export const G1AR_T1: G1Lesson[] = [
   { unit: 1, unitTitle: "أسرتي", no: 2, title: "أتحدّث بطلاقة + نشيد أحرف المدّ", lesson: L0 as unknown as Lesson },
@@ -60,4 +70,14 @@ export const G1AR_T1: G1Lesson[] = [
   { unit: 3, unitTitle: "أحبّ النظافة", no: 8, title: "حرف الحاء (ح، حـ)", lesson: L26 as unknown as Lesson },
   { unit: 3, unitTitle: "أحبّ النظافة", no: 9, title: "حرف الزاي (ز)", lesson: L27 as unknown as Lesson },
   { unit: 3, unitTitle: "أحبّ النظافة", no: 10, title: "هيا نلعب + بطاقة خروج", lesson: L28 as unknown as Lesson },
+  { unit: 4, unitTitle: "رسومي المتحرّكة", no: 1, title: "أستمع بانتباه وتركيز: مغامرة خياليّة", lesson: L29 as unknown as Lesson },
+  { unit: 4, unitTitle: "رسومي المتحرّكة", no: 2, title: "أتحدّث بطلاقة: الدبّ والنحل", lesson: L30 as unknown as Lesson },
+  { unit: 4, unitTitle: "رسومي المتحرّكة", no: 3, title: "حرف التاء (ت، تـ)", lesson: L31 as unknown as Lesson },
+  { unit: 4, unitTitle: "رسومي المتحرّكة", no: 4, title: "حرف التاء المربوطة (ة، ـة)", lesson: L32 as unknown as Lesson },
+  { unit: 4, unitTitle: "رسومي المتحرّكة", no: 5, title: "حرف الشين (ش، شـ)", lesson: L33 as unknown as Lesson },
+  { unit: 4, unitTitle: "رسومي المتحرّكة", no: 6, title: "أنشد: فيلم الكرتون", lesson: L34 as unknown as Lesson },
+  { unit: 4, unitTitle: "رسومي المتحرّكة", no: 7, title: "تنوين الفتح", lesson: L35 as unknown as Lesson },
+  { unit: 4, unitTitle: "رسومي المتحرّكة", no: 8, title: "حرف الطاء (ط)", lesson: L36 as unknown as Lesson },
+  { unit: 4, unitTitle: "رسومي المتحرّكة", no: 9, title: "حرف الجيم (ج، جـ)", lesson: L37 as unknown as Lesson },
+  { unit: 4, unitTitle: "رسومي المتحرّكة", no: 10, title: "هيا نلعب + بطاقة خروج", lesson: L38 as unknown as Lesson },
 ];
