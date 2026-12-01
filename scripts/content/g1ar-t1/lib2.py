@@ -65,8 +65,11 @@ def consonant(d):
     c.say(f"يا هلا يا بطل! اليوم رح نتعرّف على حرف جديد: حرف {name}.", title=f"حَرْفُ {name}", emoji="👋", jo=True)
     if len(shapes) == 1:
         c.say(f"حرفُ {d['plain']} له شكلٌ واحد:  {base}  ولا يتّصلُ بالحرفِ الذي يليه.", title="لَهُ شَكْلٌ وَاحِدٌ", emoji="🗣️")
-    else:
+    elif len(shapes) == 2:
         c.say(f"حرفُ {d['plain']} له شكلان اثنان:  {shapes[0]}   {shapes[1]}", title="لَهُ شَكْلانِ", emoji="🗣️")
+    else:
+        c.say(f"حرفُ {d['plain']} له ثلاثةُ أشكال:  " + "   ".join(shapes), title="لَهُ ثَلَاثَةُ أَشْكَالٍ", emoji="🗣️",
+              say=f"حرفُ {d['plain']} له ثلاثةُ أشكال: في آخرِ الكلمة، وفي أوّلِها، وفي وسطِها.")
     c.say(d["pic_intro"], title="أَتَعَرَّفُ الْحَرْفَ", emoji="🔎", jo=True)
     for i, (opts, a) in enumerate(d["pics"]): c.choice(f"pic-{i+1}", f"أيّ شيءٍ فيه صوتُ حرف {d['plain']}؟", opts, a)
     for e, x in d["words"]: c.say(x, title="أُرَدِّدُ مُنْتَبِهاً", emoji=e, say=f"ردِّد بعدي: {x}")
@@ -85,7 +88,7 @@ def consonant(d):
     for i, (w_, a) in enumerate(d["sukun_list"]): c.tf(f"sukun-{i+1}", f"في كلمة «{w_}» حرف {d['plain']} ساكن", a)
     for i, (w_, o, a) in enumerate(d["abs"]):
         c.choice(f"abs-{i+1}", f"أين حرف {d['plain']} في كلمة «{w_}»؟", o, a, say=f"أينَ حرفُ {d['plain']} في كلمةِ {w_}؟")
-    c.say(f"نكتب حرف {name}{' بشكليه' if len(shapes) > 1 else ''}، ثمّ نكتبه مع حروف المدّ.", title="أَرْسُمُ بِخَطٍّ وَاضِحٍ", emoji="✍️")
+    c.say(f"نكتب حرف {name}{['', '', ' بشكليه', ' بأشكاله الثلاثة'][len(shapes)]}، ثمّ نكتبه مع حروف المدّ.", title="أَرْسُمُ بِخَطٍّ وَاضِحٍ", emoji="✍️")
     for i, l_ in enumerate(shapes + [ls[0]]): c.trace(f"trace-{i+1}", l_, "اكتب بإصبعك")
     c.say("نقسّم الكلمة إلى مقاطع، ونركّب المقاطع لنصنع كلمة.", title="أَقْرَأُ", emoji="📖")
     for i, (word, parts) in enumerate(d["seg"]):
@@ -111,7 +114,7 @@ def consonant(d):
     sk = d["sukun"][0]
     v = anim(f"فيديو: حرف {d['plain']}", [
         T("🎬", f"حرف {d['plain']}", f"يلّا نتفرّج! هاد فيديو عن حرف {d['plain']}.", True),
-        Lt(base, shapes, f"هذا حرفُ {d['plain']}. " + ("لهُ شكلٌ واحد، ولا يتّصلُ بالحرفِ الذي بعده." if len(shapes) == 1 else "لهُ شكلانِ اثنان.")),
+        Lt(base, shapes, f"هذا حرفُ {d['plain']}. " + {1: "لهُ شكلٌ واحد، ولا يتّصلُ بالحرفِ الذي بعده.", 2: "لهُ شكلانِ اثنان.", 3: "لهُ ثلاثةُ أشكال."}[len(shapes)]),
         R(syl, f"{syl[0]}، {syl[1]}، {syl[2]}. حرفُ {d['plain']} معَ الفتحةِ والضمّةِ والكسرة.",
           stop=Q(f"g1ar1-{key}-v1", f"اسمعْ: {syl[2]}. أيُّ مقطعٍ سمعت؟", syl, 2, say=f"اسمعْ: {syl[2]}. أيُّ مقطعٍ سمعت؟")),
         *[W(e, w_, base, f"{w_}.") for e, w_ in w3],

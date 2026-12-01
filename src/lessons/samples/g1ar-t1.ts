@@ -19,6 +19,16 @@ import L15 from "../../../content/grade1-arabic-t1/u2-07-tanwin-damm.json";
 import L16 from "../../../content/grade1-arabic-t1/u2-08-raa.json";
 import L17 from "../../../content/grade1-arabic-t1/u2-09-sin.json";
 import L18 from "../../../content/grade1-arabic-t1/u2-10-review.json";
+import L19 from "../../../content/grade1-arabic-t1/u3-01-listen.json";
+import L20 from "../../../content/grade1-arabic-t1/u3-02-speak.json";
+import L21 from "../../../content/grade1-arabic-t1/u3-03-fa.json";
+import L22 from "../../../content/grade1-arabic-t1/u3-04-sad.json";
+import L23 from "../../../content/grade1-arabic-t1/u3-05-qaf.json";
+import L24 from "../../../content/grade1-arabic-t1/u3-06-nasheed.json";
+import L25 from "../../../content/grade1-arabic-t1/u3-07-tanwin-kasr.json";
+import L26 from "../../../content/grade1-arabic-t1/u3-08-ha.json";
+import L27 from "../../../content/grade1-arabic-t1/u3-09-zay.json";
+import L28 from "../../../content/grade1-arabic-t1/u3-10-review.json";
 export type G1Lesson = { unit: number; unitTitle: string; no: number; title: string; lesson: Lesson };
 export const G1AR_T1: G1Lesson[] = [
   { unit: 1, unitTitle: "أسرتي", no: 2, title: "أتحدّث بطلاقة + نشيد أحرف المدّ", lesson: L0 as unknown as Lesson },
@@ -40,4 +50,14 @@ export const G1AR_T1: G1Lesson[] = [
   { unit: 2, unitTitle: "أنا أحبّ وطني", no: 8, title: "حرف الراء (ر)", lesson: L16 as unknown as Lesson },
   { unit: 2, unitTitle: "أنا أحبّ وطني", no: 9, title: "حرف السين (س، سـ)", lesson: L17 as unknown as Lesson },
   { unit: 2, unitTitle: "أنا أحبّ وطني", no: 10, title: "هيا نلعب + بطاقة خروج", lesson: L18 as unknown as Lesson },
+  { unit: 3, unitTitle: "أحبّ النظافة", no: 1, title: "أستمع بانتباه وتركيز: نظافة الشارع", lesson: L19 as unknown as Lesson },
+  { unit: 3, unitTitle: "أحبّ النظافة", no: 2, title: "أتحدّث بطلاقة: نحبّ النظافة", lesson: L20 as unknown as Lesson },
+  { unit: 3, unitTitle: "أحبّ النظافة", no: 3, title: "حرف الفاء (ف، فـ، ـفـ)", lesson: L21 as unknown as Lesson },
+  { unit: 3, unitTitle: "أحبّ النظافة", no: 4, title: "حرف الصاد (ص، صـ)", lesson: L22 as unknown as Lesson },
+  { unit: 3, unitTitle: "أحبّ النظافة", no: 5, title: "حرف القاف (ق، قـ، ـقـ)", lesson: L23 as unknown as Lesson },
+  { unit: 3, unitTitle: "أحبّ النظافة", no: 6, title: "أنشد: الفتى النظيف", lesson: L24 as unknown as Lesson },
+  { unit: 3, unitTitle: "أحبّ النظافة", no: 7, title: "تنوين الكسر", lesson: L25 as unknown as Lesson },
+  { unit: 3, unitTitle: "أحبّ النظافة", no: 8, title: "حرف الحاء (ح، حـ)", lesson: L26 as unknown as Lesson },
+  { unit: 3, unitTitle: "أحبّ النظافة", no: 9, title: "حرف الزاي (ز)", lesson: L27 as unknown as Lesson },
+  { unit: 3, unitTitle: "أحبّ النظافة", no: 10, title: "هيا نلعب + بطاقة خروج", lesson: L28 as unknown as Lesson },
 ];
