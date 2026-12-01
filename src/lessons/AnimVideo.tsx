@@ -329,7 +329,7 @@ export default function AnimStep({ s, lang, onNext, record, start, unlocked }: {
         dir="rtl" style={{ containerType: "size", ...palVars(p) }}>
         <Backdrop p={state === "idle" ? PALS[0] : p} seed={state === "idle" ? 0 : k % PALS.length} />
         {state !== "idle" && (
-          <div key={`${k}-${run}`} className={`absolute inset-0 pb-[13cqh] kv-in-${k % 3}`}>
+          <div key={`${k}-${run}`} className={`absolute inset-0 ${sc.art ? "" : "pb-[13cqh]"} kv-in-${k % 3}`}>
             {!sc.art && <Backdrop p={p} seed={k % PALS.length} />}
             <div className="relative h-full"><Shot s={sc} p={p} i={k} /></div>
           </div>
