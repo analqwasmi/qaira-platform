@@ -18,13 +18,16 @@ export default function LessonPlayer({ lesson, onComplete }: { lesson: Lesson } 
   const [done, setDone] = useState(false);
   const steps = lesson.steps;
   const firstRef = useRef<Record<string, boolean>>({});
+  const root = useRef<HTMLDivElement>(null);
+  // Keep the lesson in view without jumping to the top of the page: scroll only if its top went above the screen.
+  const keepInView = () => { const r = root.current?.getBoundingClientRect(); if (r && r.top < 0) root.current!.scrollIntoView({ behavior: "smooth", block: "start" }); };
   const record = (q: Question, ok: boolean) => { if (!(q.id in firstRef.current)) firstRef.current = { ...firstRef.current, [q.id]: ok }; setFirst(firstRef.current); };
 
   useEffect(() => () => stopSpeaking(), []);
 
   const next = (finalQuiz?: number) => {
     stopSpeaking();
-    if (i + 1 < steps.length) { setI(i + 1); window.scrollTo({ top: 0, behavior: "smooth" }); return; }
+    if (i + 1 < steps.length) { setI(i + 1); keepInView(); return; }
     // finished
     const qs = allQuestions(lesson);
     if (finalQuiz !== undefined) setQuizScore(finalQuiz);
@@ -50,7 +53,7 @@ export default function LessonPlayer({ lesson, onComplete }: { lesson: Lesson } 
 
   const s = steps[i];
   return (
-    <div dir={lang === "ar" ? "rtl" : "ltr"} lang={lang}>
+    <div ref={root} className="scroll-mt-24" dir={lang === "ar" ? "rtl" : "ltr"} lang={lang}>
       <div className="mb-8 flex items-center gap-3">
         <div className="h-3 flex-1 overflow-hidden rounded-full bg-bone">
           <div className="h-full rounded-full bg-gold transition-all duration-500" style={{ width: `${(i / steps.length) * 100}%` }} />
