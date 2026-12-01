@@ -16,6 +16,7 @@ export type Scene = {
   kind: "title" | "letter" | "word" | "build" | "row";
   say?: string; audio?: string; dialect?: "jo"; dur?: number; // dur = minimum seconds on screen
   text?: string; emoji?: string;          // title, word, build (the joined word)
+  art?: string;                           // title: a full-stage QAIRA illustration instead of the emoji
   letter?: string; forms?: string[];      // letter: drawn stroke by stroke, then its forms
   hl?: string;                            // word/row: part of the text shown in gold
   parts?: string[];                       // build: syllables that slide together into `text`
@@ -24,7 +25,7 @@ export type Scene = {
 };
 
 export type Step =
-  | { type: "say"; title?: string; text: string; say?: string; audio?: string; image?: string; emoji?: string }
+  | { type: "say"; title?: string; text: string; say?: string; audio?: string; image?: string; emoji?: string; art?: string } // art = name of a QAIRA illustration (src/lessons/art)
   | { type: "video"; src: string; poster?: string; caption?: string; stops: { at: number; q: Question }[] }
   | { type: "anim"; title?: string; scenes: Scene[] }
   | { type: "question"; q: Question }

@@ -6,6 +6,7 @@ import { allQuestions, reviewable } from "./schema";
 import QuestionView, { SpeakButton } from "./Question";
 import { speak, stopSpeaking } from "./speak";
 import AnimStep from "./AnimVideo";
+import { Art } from "./art";
 import type { LabProps } from "@/labs/types";
 
 const L = (lang: "ar" | "en", ar: string, en: string) => (lang === "ar" ? ar : en);
@@ -79,7 +80,7 @@ function SayStep({ s, lang, onNext }: { s: Extract<Step, { type: "say" }>; lang:
   useEffect(() => { speak(s.say ?? s.text, lang, s.audio); }, [s]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <div className="mx-auto max-w-3xl rounded-3xl border border-line bg-white p-8 md:p-12">
-      {s.image ? <img src={s.image} alt="" className="mx-auto max-h-72 rounded-2xl object-contain" /> : s.emoji ? <p className="text-center text-8xl">{s.emoji}</p> : null}
+      {s.art ? <Art name={s.art} className="mx-auto aspect-[8/5] max-w-2xl overflow-hidden rounded-2xl" /> : s.image ? <img src={s.image} alt="" className="mx-auto max-h-72 rounded-2xl object-contain" /> : s.emoji ? <p className="text-center text-8xl">{s.emoji}</p> : null}
       {s.title && <h3 className="display mt-6 text-center text-4xl">{s.title}</h3>}
       <div className="mt-6 flex items-start justify-center gap-4">
         <SpeakButton text={s.say ?? s.text} lang={lang} audio={s.audio} />

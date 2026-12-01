@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import type { Question, Scene, Step } from "./schema";
 import QuestionView from "./Question";
 import { stopSpeaking } from "./speak";
+import { Art } from "./art";
 
 const L = (lang: "ar" | "en", ar: string, en: string) => (lang === "ar" ? ar : en);
 const minTime = (s: Scene) => s.dur ?? Math.max(3, 1.6 + (s.say ?? "").split(/\s+/).filter(Boolean).length * 0.5);
@@ -38,6 +39,12 @@ function Hl({ text, hl }: { text: string; hl?: string }) {
 }
 
 function Shot({ s }: { s: Scene }) {
+  if (s.art) return (
+    <div className="absolute inset-0">
+      <Art name={s.art} className="av-zoom absolute inset-0" />
+      {s.text && <span className="av-rise absolute inset-x-0 top-[4cqh] mx-auto w-fit rounded-2xl bg-night/75 px-[4cqh] py-[1cqh] text-[8cqh] text-paper" style={{ animationDelay: ".4s" }}>{s.text}</span>}
+    </div>
+  );
   if (s.kind === "letter") return (
     <div className="flex h-full flex-col items-center justify-center">
       <svg viewBox="0 0 400 300" className="h-[46cqh] w-auto overflow-visible">
