@@ -1,15 +1,15 @@
 /* QAIRA interactive lesson format (stored as JSON in content_items.lesson). */
-export type Choice = { text?: string; image?: string; emoji?: string };
+export type Choice = { text?: string; image?: string; emoji?: string; audio?: string };
 
 type QBase = { id: string; prompt: string; say?: string; audio?: string; image?: string; emoji?: string; explain?: string; review?: boolean };
 export type Question =
   | (QBase & { type: "choice"; options: Choice[]; answer: number })
   | (QBase & { type: "truefalse"; answer: boolean })
-  | (QBase & { type: "order"; items: string[] })                // items in the correct order
-  | (QBase & { type: "match"; pairs: [string, string][] })
+  | (QBase & { type: "order"; items: string[]; itemsAudio?: string[] })   // items in the correct order
+  | (QBase & { type: "match"; pairs: [string, string][]; pairsAudio?: [string | null, string | null][] })
   | (QBase & { type: "count"; emoji: string; n: number; options: number[] })
   | (QBase & { type: "trace"; letter: string })
-  | (QBase & { type: "fill"; sentence: string; options: string[]; answer: number }); // sentence contains ___
+  | (QBase & { type: "fill"; sentence: string; options: string[]; optionsAudio?: string[]; answer: number }); // sentence contains ___
 
 export type Step =
   | { type: "say"; title?: string; text: string; say?: string; audio?: string; image?: string; emoji?: string }
