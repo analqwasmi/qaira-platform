@@ -1,5 +1,6 @@
 "use client";
 import { ReactNode } from "react";
+import { useT } from "@/i18n/client";
 
 export function Panel({ children, className = "" }: { children: ReactNode; className?: string }) {
   return (
@@ -46,6 +47,7 @@ export function Challenge({
 }: {
   prompt: ReactNode; unit: string; onCheck: (v: number) => void; result: null | { ok: boolean; msg: string };
 }) {
+  const t = useT();
   return (
     <form
       className="border border-line bg-white p-5"
@@ -55,12 +57,12 @@ export function Challenge({
         if (!Number.isNaN(v)) onCheck(v);
       }}
     >
-      <p className="eyebrow">سؤال التحدي</p>
+      <p className="eyebrow">{t("سؤال التحدي", "Challenge")}</p>
       <div className="mt-3 text-[0.95rem] leading-7">{prompt}</div>
       <div className="mt-4 flex gap-2" dir="ltr">
         <input name="answer" inputMode="decimal" className="field num max-w-40" placeholder="0.00" />
         <span className="self-center text-sm text-slate">{unit}</span>
-        <button className="btn btn-ink mr-auto ml-0" style={{ marginLeft: "auto" }}>تحقق</button>
+        <button className="btn btn-ink" style={{ marginLeft: "auto" }}>{t("تحقق", "Check")}</button>
       </div>
       {result && (
         <p className={`mt-3 text-sm ${result.ok ? "text-ok" : "text-bad"}`}>{result.msg}</p>
@@ -80,7 +82,7 @@ export function DataTable({ cols, rows, empty }: { cols: string[]; rows: (string
         </thead>
         <tbody className="num">
           {rows.length === 0 ? (
-            <tr><td colSpan={cols.length} className="px-3 py-4 text-center text-slate" dir="rtl">{empty}</td></tr>
+            <tr><td colSpan={cols.length} className="px-3 py-4 text-center text-slate" dir="auto">{empty}</td></tr>
           ) : rows.map((r, i) => (
             <tr key={i} className="border-b border-line/60 last:border-0">
               {r.map((c, j) => <td key={j} className="px-3 py-2">{c}</td>)}

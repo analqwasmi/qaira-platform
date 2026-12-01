@@ -2,6 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Panel, Slider, Readout, Challenge, DataTable } from "./ui";
 import type { LabProps } from "./types";
+import { useT } from "@/i18n/client";
 
 const RESISTORS = [
   { key: "r10", label: "10 Ω", R: 10 },
@@ -11,6 +12,7 @@ const RESISTORS = [
 ];
 
 export default function OhmsLawLab({ onComplete }: LabProps) {
+  const t = useT();
   const unknownR = useMemo(() => [15, 33, 39, 56, 68][Math.floor(Math.random() * 5)], []);
   const [V, setV] = useState(3);
   const [res, setRes] = useState(RESISTORS[0]);
@@ -87,20 +89,20 @@ export default function OhmsLawLab({ onComplete }: LabProps) {
 
       <div className="space-y-5">
         <div className="space-y-5 border border-line bg-white p-5">
-          <Slider label="جهد المصدر" value={V} min={0} max={12} step={0.5} unit="V" onChange={setV} />
+          <Slider label={t("جهد المصدر", "Supply voltage")} value={V} min={0} max={12} step={0.5} unit="V" onChange={setV} />
           <div>
-            <div className="text-sm text-ink/80">المقاومة</div>
+            <div className="text-sm text-ink/80">{t("المقاومة", "Resistor")}</div>
             <div className="mt-2 grid grid-cols-4 gap-1">
               {RESISTORS.map((r) => (
                 <button key={r.key} onClick={() => setRes(r)}
-                  className={`num border px-2 py-1.5 text-xs transition ${res.key === r.key ? "border-ink bg-ink text-paper" : "border-line hover:border-ink"}`}>
+                  dir="ltr" className={`num border px-2 py-1.5 text-xs transition ${res.key === r.key ? "border-ink bg-ink text-paper" : "border-line hover:border-ink"}`}>
                   {r.label}
                 </button>
               ))}
             </div>
           </div>
           <button className="btn btn-line w-full" onClick={() => setPoints((p) => [...p, { V: V * noise, I, key: res.key }])}>
-            سجّل القراءة
+            {t("سجّل القراءة", "Record reading")}
           </button>
           {/* V-I graph */}
           <svg viewBox="0 0 300 180" className="w-full" direction="ltr">
@@ -116,17 +118,17 @@ export default function OhmsLawLab({ onComplete }: LabProps) {
         </div>
         <DataTable cols={["R", "V (V)", "I (mA)", "V/I (Ω)"]}
           rows={mine.slice(-6).map((p) => [res.label, p.V.toFixed(2), (p.I * 1000).toFixed(1), p.I > 0 ? (p.V / p.I).toFixed(1) : "—"])}
-          empty="سجّل قراءات بجهود مختلفة لهذه المقاومة" />
+          empty={t("سجّل قراءات بجهود مختلفة لهذه المقاومة", "Record readings at several voltages for this resistor")} />
         <Challenge
-          prompt={<>اختر المقاومة المجهولة <b className="num">R?</b>، سجّل ثلاث قراءات على الأقل، واستنتج قيمتها من ميل الخط V–I.</>}
+          prompt={<>{t("اختر المقاومة المجهولة", "Select the unknown resistor")} <b className="num">R?</b>{t("، سجّل ثلاث قراءات على الأقل، واستنتج قيمتها من ميل الخط V–I.", ", record at least three readings, and deduce its value from the slope of V–I.")}</>}
           unit="Ω"
           result={check}
           onCheck={(v) => {
             const n = points.filter((p) => p.key === "rx").length;
-            if (n < 3) return setCheck({ ok: false, msg: `سجّل ${3 - n} قراءات إضافية للمقاومة المجهولة أولاً.` });
+            if (n < 3) return setCheck({ ok: false, msg: t(`سجّل ${3 - n} قراءات إضافية للمقاومة المجهولة أولاً.`, `Record ${3 - n} more reading(s) of the unknown resistor first.`) });
             const err = Math.abs(v - unknownR) / unknownR;
             const ok = err < 0.05;
-            setCheck({ ok, msg: ok ? `صحيح، المقاومة ${unknownR} Ω.` : "قريب؟ احسب V ÷ I لكل قراءة ثم خذ المتوسط." });
+            setCheck({ ok, msg: ok ? t(`صحيح، المقاومة ${unknownR} Ω.`, `Correct — it is ${unknownR} Ω.`) : t("قريب؟ احسب V ÷ I لكل قراءة ثم خذ المتوسط.", "Close? Compute V ÷ I for each reading and average them.") });
             if (ok) onComplete?.({ score: Math.round(100 - err * 600), data: { readings: n, answer: v } });
           }}
         />

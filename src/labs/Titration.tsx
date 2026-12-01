@@ -2,6 +2,7 @@
 import { useMemo, useRef, useState } from "react";
 import { Panel, Readout, Challenge } from "./ui";
 import type { LabProps } from "./types";
+import { useT } from "@/i18n/client";
 
 const Va = 25; // mL acid
 const Cb = 0.1; // M NaOH
@@ -14,6 +15,7 @@ function pHof(Ca: number, Vb: number) {
 }
 
 export default function TitrationLab({ onComplete }: LabProps) {
+  const t = useT();
   const Ca = useMemo(() => [0.08, 0.09, 0.11, 0.12, 0.125][Math.floor(Math.random() * 5)], []);
   const [Vb, setVb] = useState(0);
   const [curve, setCurve] = useState<{ v: number; ph: number }[]>([{ v: 0, ph: pHof(Ca, 0) }]);
@@ -73,17 +75,16 @@ export default function TitrationLab({ onComplete }: LabProps) {
       <div className="space-y-5">
         <div className="space-y-4 border border-line bg-white p-5">
           <p className="text-sm leading-7 text-ink/80">
-            في الدورق <span className="num">25 mL</span> من حمض HCl مجهول التركيز مع قطرات فينولفثالين.
-            في السحاحة NaOH بتركيز <span className="num">0.100 M</span>.
+            {t("في الدورق", "The flask holds")} <span className="num">25 mL</span> {t("من حمض HCl مجهول التركيز مع قطرات فينولفثالين. في السحاحة NaOH بتركيز", "of HCl of unknown concentration with phenolphthalein. The burette holds NaOH at")} <span className="num">0.100 M</span>.
           </p>
           <div className="grid grid-cols-3 gap-2">
             <button className="btn btn-line !px-2" onClick={() => add(1)}><span dir="ltr">+1 mL</span></button>
             <button className="btn btn-line !px-2" onClick={() => add(0.1)}><span dir="ltr">+0.1 mL</span></button>
             <button className="btn btn-ink !px-2 select-none"
-              onPointerDown={startHold} onPointerUp={stopHold} onPointerLeave={stopHold}>اضغط مطولاً</button>
+              onPointerDown={startHold} onPointerUp={stopHold} onPointerLeave={stopHold}>{t("اضغط مطولاً", "Hold to pour")}</button>
           </div>
           <button className="text-xs text-slate underline" onClick={() => { setVb(0); setCurve([{ v: 0, ph: pHof(Ca, 0) }]); }}>
-            أعد ملء السحاحة
+            {t("أعد ملء السحاحة", "Refill burette")}
           </button>
           <svg viewBox="0 0 300 180" className="w-full" direction="ltr">
             <line x1="30" y1="160" x2="290" y2="160" stroke="#121C2B" strokeOpacity=".4" />
@@ -98,13 +99,13 @@ export default function TitrationLab({ onComplete }: LabProps) {
           </svg>
         </div>
         <Challenge
-          prompt={<>أضف القاعدة حتى نقطة التكافؤ (أول لون وردي ثابت)، ثم احسب تركيز الحمض: C<sub>a</sub> = C<sub>b</sub>·V<sub>b</sub> / V<sub>a</sub></>}
+          prompt={<>{t("أضف القاعدة حتى نقطة التكافؤ (أول لون وردي ثابت)، ثم احسب تركيز الحمض:", "Titrate to the equivalence point (first permanent pink), then calculate the acid concentration:")} C<sub>a</sub> = C<sub>b</sub>·V<sub>b</sub> / V<sub>a</sub></>}
           unit="M"
           result={check}
           onCheck={(v) => {
             const err = Math.abs(v - Ca) / Ca;
             const ok = err < 0.04;
-            setCheck({ ok, msg: ok ? `ممتاز، التركيز ${Ca.toFixed(3)} M.` : "راجع الحجم عند القفزة الحادة في المنحنى (حول pH = 7)." });
+            setCheck({ ok, msg: ok ? t(`ممتاز، التركيز ${Ca.toFixed(3)} M.`, `Excellent — ${Ca.toFixed(3)} M.`) : t("راجع الحجم عند القفزة الحادة في المنحنى (حول pH = 7).", "Check the volume at the steep jump in the curve (around pH 7).") });
             if (ok) onComplete?.({ score: Math.round(100 - err * 800), data: { Vb, answer: v } });
           }}
         />

@@ -4,6 +4,7 @@ import { redirect } from "next/navigation";
 import { randomInt } from "crypto";
 import { requireProfile, toLoginEmail, type Role } from "@/lib/auth";
 import { createServiceClient } from "@/lib/supabase/server";
+import { getT } from "@/i18n/server";
 
 const guard = () => requireProfile(["qaira_admin"]);
 const ALPHA = "abcdefghjkmnpqrstuvwxyz23456789";
@@ -53,6 +54,7 @@ export async function createClassAdmin(fd: FormData) {
 
 /* ---------- users ---------- */
 async function createOne(
+  t: (a: string, e: string) => string,
   schoolId: string, row: { full_name: string; username?: string; role: Role; grade?: number | null; class?: string; password?: string },
   classes: Map<string, string>,
 ): Promise<Cred> {
@@ -60,12 +62,12 @@ async function createOne(
   const username = cleanUsername(row.username || "") || `${row.role === "student" ? "s" : "t"}${randomInt(100000, 999999)}`;
   const password = row.password && row.password.length >= 8 ? row.password : genPassword();
   const base: Cred = { full_name: row.full_name, username, password, role: row.role, grade: row.grade ?? null, class: row.class };
-  if (!row.full_name) return { ...base, error: "الاسم مفقود" };
-  if (row.role === "student" && !row.grade) return { ...base, error: "الصف مطلوب للطالب" };
+  if (!row.full_name) return { ...base, error: t("الاسم مفقود", "Missing name") };
+  if (row.role === "student" && !row.grade) return { ...base, error: t("الصف مطلوب للطالب", "Grade is required for students") };
   const { data, error } = await admin.auth.admin.createUser({
     email: toLoginEmail(username), password, email_confirm: true, user_metadata: { full_name: row.full_name },
   });
-  if (error || !data.user) return { ...base, error: error?.message.includes("already") ? "اسم المستخدم مستخدم" : error?.message ?? "خطأ" };
+  if (error || !data.user) return { ...base, error: error?.message.includes("already") ? t("اسم المستخدم مستخدم", "Username taken") : error?.message ?? t("خطأ", "Error") };
   const { error: pErr } = await admin.from("profiles").insert({
     id: data.user.id, full_name: row.full_name, username, role: row.role, school_id: schoolId, grade: row.role === "student" ? row.grade : null,
   });
@@ -99,6 +101,7 @@ export type UsersState = { creds: Cred[]; message?: string } | null;
 
 export async function addUsers(_: UsersState, fd: FormData): Promise<UsersState> {
   await guard();
+  const { t } = await getT();
   const schoolId = String(fd.get("school_id"));
   let rows: { full_name: string; username?: string; role: Role; grade?: number | null; class?: string; password?: string }[] = [];
   const csv = String(fd.get("csv") || "").trim();
@@ -126,23 +129,23 @@ export async function addUsers(_: UsersState, fd: FormData): Promise<UsersState>
       class: String(fd.get("class") || "") || undefined,
     }];
   }
-  if (!rows.length) return { creds: [], message: "لا توجد صفوف صالحة في الملف." };
+  if (!rows.length) return { creds: [], message: t("لا توجد صفوف صالحة في الملف.", "No valid rows in the file.") };
   const newStudents = rows.filter((r) => r.role === "student").length;
   const left = await seatsLeft(schoolId);
-  if (newStudents > left) return { creds: [], message: `عدد المقاعد المتبقية ${left} فقط، والملف يضيف ${newStudents} طالباً. زد المقاعد أولاً.` };
+  if (newStudents > left) return { creds: [], message: t(`عدد المقاعد المتبقية ${left} فقط، والملف يضيف ${newStudents} طالباً. زد المقاعد أولاً.`, `Only ${left} seats left but this adds ${newStudents} students. Increase seats first.`) };
   const classes = await classMap(schoolId);
   const creds: Cred[] = [];
-  for (const r of rows) creds.push(await createOne(schoolId, r, classes));
+  for (const r of rows) creds.push(await createOne(t, schoolId, r, classes));
   revalidatePath(`/admin/schools/${schoolId}`);
   const ok = creds.filter((c) => !c.error).length;
-  return { creds, message: `أُنشئ ${ok} حساب${creds.length - ok ? `، وفشل ${creds.length - ok}` : ""}.` };
+  return { creds, message: t(`أُنشئ ${ok} حساب${creds.length - ok ? `، وفشل ${creds.length - ok}` : ""}.`, `Created ${ok} account(s)${creds.length - ok ? `, ${creds.length - ok} failed` : ""}.`) };
 }
 
 export async function resetPassword(_: string | null, fd: FormData): Promise<string | null> {
   await guard();
   const password = genPassword();
   const { error } = await createServiceClient().auth.admin.updateUserById(String(fd.get("id")), { password });
-  return error ? `خطأ: ${error.message}` : password;
+  return error ? `Error: ${error.message}` : password;
 }
 
 export async function deleteUser(fd: FormData) {

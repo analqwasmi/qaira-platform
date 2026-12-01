@@ -15,5 +15,18 @@ export async function schoolContent(sb: SupabaseClient, schoolId: string) {
   return (data ?? []).map((r) => r.content as unknown as Content).sort((a, b) => a.subject.localeCompare(b.subject));
 }
 
-export const KIND_LABEL: Record<string, string> = { lab: "مختبر", lesson: "درس", worksheet: "ورقة عمل", video: "فيديو" };
-export const fmtDate = (d: string | null) => (d ? new Date(d).toLocaleDateString("ar-JO", { day: "numeric", month: "short" }) : "");
+export const kindLabel = (t: (a: string, e: string) => string, k: string) =>
+  ({ lab: t("مختبر", "Lab"), lesson: t("درس", "Lesson"), worksheet: t("ورقة عمل", "Worksheet"), video: t("فيديو", "Video") } as Record<string, string>)[k] ?? k;
+export const subj = (locale: string, s: string) => (locale === "en" ? ({ "فيزياء": "Physics", "كيمياء": "Chemistry", "أحياء": "Biology", "علوم": "Science", "رياضيات": "Mathematics" } as Record<string, string>)[s] ?? s : s);
+export const fmtDate = (d: string | null, locale = "ar") => (d ? new Date(d).toLocaleDateString(locale === "ar" ? "ar-JO" : "en-GB", { day: "numeric", month: "short" }) : "");
+
+import { labBySlug } from "@/labs/registry";
+/** Lab items show their bilingual registry title; custom content shows what the admin typed. */
+export const ctitle = (c: { title: string; lab_slug?: string | null }, locale: "ar" | "en") => {
+  const l = c.lab_slug ? labBySlug(c.lab_slug) : null;
+  return l ? l.title[locale] : c.title;
+};
+export const csummary = (c: { summary: string | null; lab_slug?: string | null }, locale: "ar" | "en") => {
+  const l = c.lab_slug ? labBySlug(c.lab_slug) : null;
+  return l ? l.summary[locale] : c.summary;
+};

@@ -2,15 +2,17 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Panel, Slider, Readout, Challenge, DataTable } from "./ui";
 import type { LabProps } from "./types";
+import { useT } from "@/i18n/client";
 
 const PLANETS = [
-  { key: "earth", label: "الأرض", g: 9.81 },
-  { key: "moon", label: "القمر", g: 1.62 },
-  { key: "mars", label: "المريخ", g: 3.71 },
-  { key: "jupiter", label: "المشتري", g: 24.79 },
+  { key: "earth", label: ["الأرض", "Earth"], g: 9.81 },
+  { key: "moon", label: ["القمر", "Moon"], g: 1.62 },
+  { key: "mars", label: ["المريخ", "Mars"], g: 3.71 },
+  { key: "jupiter", label: ["المشتري", "Jupiter"], g: 24.79 },
 ];
 
 export default function PendulumLab({ onComplete }: LabProps) {
+  const tr = useT();
   const [L, setL] = useState(1.0);
   const [amp, setAmp] = useState(12);
   const [planet, setPlanet] = useState(PLANETS[0]);
@@ -111,37 +113,37 @@ export default function PendulumLab({ onComplete }: LabProps) {
 
       <div className="space-y-5">
         <div className="space-y-5 border border-line bg-white p-5">
-          <Slider label="طول الخيط" value={L} min={0.2} max={2} step={0.01} unit="m" onChange={setL} disabled={running} />
-          <Slider label="زاوية الإزاحة" value={amp} min={2} max={60} step={1} unit="°" onChange={setAmp} disabled={running} />
+          <Slider label={tr("طول الخيط", "String length")} value={L} min={0.2} max={2} step={0.01} unit="m" onChange={setL} disabled={running} />
+          <Slider label={tr("زاوية الإزاحة", "Release angle")} value={amp} min={2} max={60} step={1} unit="°" onChange={setAmp} disabled={running} />
           <div>
-            <div className="text-sm text-ink/80">الجاذبية</div>
+            <div className="text-sm text-ink/80">{tr("الجاذبية", "Gravity")}</div>
             <div className="mt-2 grid grid-cols-4 gap-1">
               {PLANETS.map((p) => (
                 <button key={p.key} disabled={running} onClick={() => setPlanet(p)}
                   className={`border px-2 py-1.5 text-xs transition ${planet.key === p.key ? "border-ink bg-ink text-paper" : "border-line hover:border-ink"}`}>
-                  {p.label}
+                  {tr(p.label[0], p.label[1])}
                 </button>
               ))}
             </div>
           </div>
           <button className="btn btn-ink w-full" onClick={() => { if (!running) { reset(); setMeasured(null); } setRunning(!running); }}>
-            {running ? "إيقاف" : "أطلق البندول وقِس 10 اهتزازات"}
+            {running ? tr("إيقاف", "Stop") : tr("أطلق البندول وقِس 10 اهتزازات", "Release and time 10 oscillations")}
           </button>
           <p className="text-xs leading-6 text-slate">
-            القيمة النظرية للزوايا الصغيرة: T = 2π√(L/g) = <span className="num">{theory.toFixed(3)} s</span>.
-            جرّب زاوية كبيرة ولاحظ كيف يبتعد القياس عنها.
+            {tr("القيمة النظرية للزوايا الصغيرة:", "Small-angle theory:")} T = 2π√(L/g) = <span className="num">{theory.toFixed(3)} s</span>.{" "}
+            {tr("جرّب زاوية كبيرة ولاحظ كيف يبتعد القياس عنها.", "Try a large angle and watch the measurement drift away from it.")}
           </p>
         </div>
-        <DataTable cols={["L (m)", "g", "θ₀ (°)", "T (s)", "T²"]} rows={rows} empty="أطلق البندول لتسجيل أول قياس" />
+        <DataTable cols={["L (m)", "g", "θ₀ (°)", "T (s)", "T²"]} rows={rows} empty={tr("أطلق البندول لتسجيل أول قياس", "Release the pendulum to record a first measurement")} />
         <Challenge
-          prompt={<>على سطح <b>الأرض</b>، ما زمن الدورة لبندول طوله <span className="num">{target.L.toFixed(2)} m</span> وزاوية صغيرة؟ تحقق بالتجربة أو بالحساب.</>}
+          prompt={<>{tr("على سطح الأرض، ما زمن الدورة لبندول طوله", "On Earth, what is the period of a pendulum of length")} <span className="num">{target.L.toFixed(2)} m</span> {tr("وزاوية صغيرة؟ تحقق بالتجربة أو بالحساب.", "at a small angle? Verify by experiment or calculation.")}</>}
           unit="s"
           result={check}
           onCheck={(v) => {
             const truth = 2 * Math.PI * Math.sqrt(target.L / 9.81);
             const err = Math.abs(v - truth) / truth;
             const ok = err < 0.03;
-            setCheck({ ok, msg: ok ? `إجابة دقيقة. القيمة ${truth.toFixed(3)} s.` : "ليست دقيقة بعد. قِس 10 اهتزازات بالطول المطلوب ثم اقسم الزمن على 10." });
+            setCheck({ ok, msg: ok ? tr(`إجابة دقيقة. القيمة ${truth.toFixed(3)} s.`, `Precise. The value is ${truth.toFixed(3)} s.`) : tr("ليست دقيقة بعد. قِس 10 اهتزازات بالطول المطلوب ثم اقسم الزمن على 10.", "Not yet. Time 10 oscillations at that length, then divide by 10.") });
             if (ok) onComplete?.({ score: Math.round(100 - err * 1000), data: { rows, answer: v, target: target.L } });
           }}
         />

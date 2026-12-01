@@ -2,12 +2,15 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { requireProfile } from "@/lib/auth";
 import { labBySlug } from "@/labs/registry";
-import { KIND_LABEL } from "../../data";
+import { kindLabel, subj, ctitle, csummary } from "../../data";
+import { BackArrow } from "@/components/ui";
 import LabClient from "./LabClient";
+import { getT } from "@/i18n/server";
 
 export default async function PortalLab({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const { supabase, profile } = await requireProfile(["student", "teacher", "school_admin"]);
+  const { t, locale } = await getT();
   const { data: c } = await supabase.from("content_items").select("*").eq("id", id).maybeSingle();
   if (!c) notFound();
   const meta = c.lab_slug ? labBySlug(c.lab_slug) : null;
@@ -16,21 +19,21 @@ export default async function PortalLab({ params }: { params: Promise<{ id: stri
     : { data: null };
   return (
     <>
-      <Link href="/portal" className="text-sm text-slate hover:text-ink">← رجوع</Link>
+      <Link href="/portal" className="inline-flex items-center gap-2 text-sm text-slate hover:text-ink"><BackArrow /> {t("رجوع", "Back")}</Link>
       <div className="mt-6 grid gap-8 border-b border-line pb-8 lg:grid-cols-[1.4fr_1fr]">
         <div>
-          <p className="eyebrow">{c.subject} · {KIND_LABEL[c.kind]}</p>
-          <h1 className="mt-3 text-3xl font-light md:text-4xl">{c.title}</h1>
-          <p className="mt-4 max-w-xl leading-8 text-slate">{meta?.summary ?? c.summary}</p>
+          <p className="text-sm text-gold">{subj(locale, c.subject)} · {kindLabel(t, c.kind)}</p>
+          <h1 className="display mt-3 text-4xl md:text-6xl">{ctitle(c, locale)}</h1>
+          <p className="mt-4 max-w-xl leading-8 text-slate">{csummary(c, locale)}</p>
         </div>
         {meta && (
           <div>
-            <p className="text-xs text-slate">أهداف التعلم</p>
+            <p className="text-xs text-slate">{t("أهداف التعلم", "Learning objectives")}</p>
             <ul className="mt-3 space-y-2 text-sm">
-              {meta.objectives.map((o) => <li key={o} className="flex gap-3"><span className="mt-2.5 h-px w-4 shrink-0 bg-gold" />{o}</li>)}
+              {meta.objectives.map((o) => <li key={o.en} className="flex gap-3"><span className="mt-2.5 h-px w-4 shrink-0 bg-gold" />{o[locale]}</li>)}
             </ul>
             {mine && mine.length > 0 && (
-              <p className="mt-5 text-xs text-slate">محاولاتك: <span className="num text-ink">{mine.length}</span> · أفضل نتيجة <span className="num text-ink">{Math.max(...mine.map((m) => m.score ?? 0))}</span></p>
+              <p className="mt-5 text-xs text-slate">{t("محاولاتك:", "Your attempts:")} <span className="num text-ink">{mine.length}</span> · {t("أفضل نتيجة", "best score")} <span className="num text-ink">{Math.max(...mine.map((m) => m.score ?? 0))}</span></p>
             )}
           </div>
         )}
@@ -45,7 +48,7 @@ export default async function PortalLab({ params }: { params: Promise<{ id: stri
         ) : (
           <article className="max-w-3xl space-y-4 text-[1.02rem] leading-9">
             {(c.body ?? "").split(/\n{2,}/).map((para: string, i: number) => <p key={i} className="whitespace-pre-line">{para}</p>)}
-            {c.url && <a href={c.url} target="_blank" rel="noreferrer" className="btn btn-line">فتح الملف</a>}
+            {c.url && <a href={c.url} target="_blank" rel="noreferrer" className="btn btn-line">{t("فتح الملف", "Open file")}</a>}
           </article>
         )}
       </div>

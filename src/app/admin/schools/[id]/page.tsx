@@ -5,13 +5,17 @@ import { PageHead, Stat } from "@/components/AppShell";
 import { updateSchool, setSchoolContent, createClassAdmin, deleteUser } from "../../actions";
 import AddUsers from "./AddUsers";
 import ResetPassword from "./ResetPassword";
+import { BackArrow } from "@/components/ui";
+import { roleLabel } from "@/components/AppShell";
+import { ctitle, subj } from "@/app/portal/data";
+import { getT } from "@/i18n/server";
 
-const ROLE: Record<string, string> = { student: "طالب", teacher: "معلم", school_admin: "إدارة" };
 
 export default async function SchoolAdminPage({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ q?: string; role?: string }> }) {
   const { id } = await params;
   const { q, role } = await searchParams;
   const { supabase } = await requireProfile(["qaira_admin"]);
+  const { t, locale } = await getT();
   const { data: school } = await supabase.from("schools").select("*").eq("id", id).maybeSingle();
   if (!school) notFound();
   const [{ data: people }, { data: classes }, { data: content }, { data: mapped }, { count: attempts }] = await Promise.all([
@@ -27,38 +31,38 @@ export default async function SchoolAdminPage({ params, searchParams }: { params
 
   return (
     <>
-      <Link href="/admin" className="text-sm text-slate hover:text-ink">← المدارس</Link>
-      <div className="mt-6"><PageHead eyebrow={school.city ?? "مدرسة"} title={school.name} /></div>
+      <Link href="/admin" className="inline-flex items-center gap-2 text-sm text-slate hover:text-ink"><BackArrow /> {t("المدارس", "Schools")}</Link>
+      <div className="mt-6"><PageHead eyebrow={school.city ?? t("مدرسة", "School")} title={school.name} /></div>
 
       <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-        <Stat label="الطلاب" value={`${students.length} / ${school.seats}`} />
-        <Stat label="المعلمون" value={(people ?? []).filter((p) => p.role === "teacher").length} />
-        <Stat label="الصفوف" value={classes?.length ?? 0} />
-        <Stat label="محاولات" value={attempts ?? 0} />
+        <Stat label={t("الطلاب", "Students")} value={`${students.length} / ${school.seats}`} />
+        <Stat label={t("المعلمون", "Teachers")} value={(people ?? []).filter((p) => p.role === "teacher").length} />
+        <Stat label={t("الصفوف", "Classes")} value={classes?.length ?? 0} />
+        <Stat label={t("محاولات", "Attempts")} value={attempts ?? 0} />
       </div>
 
       <section className="mt-12 grid gap-8 xl:grid-cols-2">
         <div>
-          <h2 className="text-lg">الاشتراك</h2>
+          <h2 className="text-lg">{t("الاشتراك", "Subscription")}</h2>
           <form action={updateSchool} className="mt-4 grid gap-4 border border-line bg-white p-5 sm:grid-cols-2">
             <input type="hidden" name="id" value={school.id} />
-            <label className="text-sm"><span className="text-slate">الاسم</span><input name="name" defaultValue={school.name} className="field mt-1" /></label>
-            <label className="text-sm"><span className="text-slate">المدينة</span><input name="city" defaultValue={school.city ?? ""} className="field mt-1" /></label>
-            <label className="text-sm"><span className="text-slate">الحالة</span>
+            <label className="text-sm"><span className="text-slate">{t("الاسم", "Name")}</span><input name="name" defaultValue={school.name} className="field mt-1" /></label>
+            <label className="text-sm"><span className="text-slate">{t("المدينة", "City")}</span><input name="city" defaultValue={school.city ?? ""} className="field mt-1" /></label>
+            <label className="text-sm"><span className="text-slate">{t("الحالة", "Status")}</span>
               <select name="status" defaultValue={school.status} className="field mt-1">
-                <option value="active">فعّال</option><option value="paused">موقوف</option><option value="expired">منتهٍ</option>
+                <option value="active">{t("فعّال", "Active")}</option><option value="paused">{t("موقوف", "Paused")}</option><option value="expired">{t("منتهٍ", "Expired")}</option>
               </select>
             </label>
-            <label className="text-sm"><span className="text-slate">المقاعد</span><input name="seats" type="number" defaultValue={school.seats} className="field mt-1" /></label>
-            <label className="text-sm"><span className="text-slate">ينتهي في</span><input name="ends_on" type="date" defaultValue={school.ends_on ?? ""} className="field mt-1" /></label>
-            <div className="self-end"><button className="btn btn-line w-full">حفظ</button></div>
+            <label className="text-sm"><span className="text-slate">{t("المقاعد", "Seats")}</span><input name="seats" type="number" defaultValue={school.seats} className="field mt-1" /></label>
+            <label className="text-sm"><span className="text-slate">{t("ينتهي في", "Ends on")}</span><input name="ends_on" type="date" defaultValue={school.ends_on ?? ""} className="field mt-1" /></label>
+            <div className="self-end"><button className="btn btn-line w-full">{t("حفظ", "Save")}</button></div>
             {(school.contact_name || school.contact_email) && (
-              <p className="text-xs text-slate sm:col-span-2">المسؤول: {school.contact_name} {school.contact_email && <span dir="ltr">· {school.contact_email}</span>}</p>
+              <p className="text-xs text-slate sm:col-span-2">{t("المسؤول:", "Contact:")} {school.contact_name} {school.contact_email && <span dir="ltr">· {school.contact_email}</span>}</p>
             )}
           </form>
         </div>
         <div>
-          <h2 className="text-lg">المحتوى المفتوح للمدرسة</h2>
+          <h2 className="text-lg">{t("المحتوى المفتوح للمدرسة", "Content open to this school")}</h2>
           <form action={setSchoolContent} className="mt-4 border border-line bg-white">
             <input type="hidden" name="school_id" value={school.id} />
             <ul className="max-h-72 divide-y divide-line overflow-y-auto">
@@ -66,25 +70,25 @@ export default async function SchoolAdminPage({ params, searchParams }: { params
                 <li key={c.id}>
                   <label className="flex cursor-pointer items-center gap-3 px-5 py-2.5 text-sm hover:bg-ivory">
                     <input type="checkbox" name="content" value={c.id} defaultChecked={on.has(c.id)} className="accent-[#121C2B]" />
-                    <span className="flex-1">{c.title}{!c.published && <span className="text-xs text-bad"> · غير منشور</span>}</span>
-                    <span className="text-xs text-slate">{c.subject} · {c.grade_min}–{c.grade_max}</span>
+                    <span className="flex-1">{ctitle(c, locale)}{!c.published && <span className="text-xs text-bad"> · {t("غير منشور", "unpublished")}</span>}</span>
+                    <span className="text-xs text-slate">{subj(locale, c.subject)} · {c.grade_min}–{c.grade_max}</span>
                   </label>
                 </li>
               ))}
             </ul>
-            <div className="border-t border-line p-4"><button className="btn btn-ink !py-2 text-sm">حفظ المحتوى</button></div>
+            <div className="border-t border-line p-4"><button className="btn btn-ink !py-2 text-sm">{t("حفظ المحتوى", "Save content")}</button></div>
           </form>
         </div>
       </section>
 
       <section className="mt-12">
         <div className="flex flex-wrap items-end justify-between gap-4">
-          <h2 className="text-lg">الصفوف</h2>
+          <h2 className="text-lg">{t("الصفوف", "Classes")}</h2>
           <form action={createClassAdmin} className="flex gap-2">
             <input type="hidden" name="school_id" value={school.id} />
-            <input name="name" required placeholder="العاشر - أ" className="field !py-1.5 text-sm" />
+            <input name="name" required placeholder={t("العاشر - أ", "10-A")} className="field !py-1.5 text-sm" />
             <select name="grade" className="field !w-20 !py-1.5 text-sm">{Array.from({ length: 12 }, (_, i) => <option key={i} value={i + 1}>{i + 1}</option>)}</select>
-            <button className="btn btn-line !py-1.5 text-sm">إضافة</button>
+            <button className="btn btn-line !py-1.5 text-sm">{t("إضافة", "Add")}</button>
           </form>
         </div>
         <div className="mt-4 flex flex-wrap gap-2">
@@ -93,39 +97,39 @@ export default async function SchoolAdminPage({ params, searchParams }: { params
       </section>
 
       <section className="mt-12">
-        <h2 className="text-lg">إضافة طلاب ومعلمين</h2>
+        <h2 className="text-lg">{t("إضافة طلاب ومعلمين", "Add students & teachers")}</h2>
         <div className="mt-4"><AddUsers schoolId={school.id} classes={(classes ?? []).map((c) => c.name)} /></div>
       </section>
 
       <section className="mt-12">
         <div className="flex flex-wrap items-end justify-between gap-4">
-          <h2 className="text-lg">الحسابات <span className="num text-sm text-slate">({people?.length ?? 0})</span></h2>
+          <h2 className="text-lg">{t("الحسابات", "Accounts")} <span className="num text-sm text-slate">({people?.length ?? 0})</span></h2>
           <form className="flex gap-2">
-            <input name="q" defaultValue={q} placeholder="بحث بالاسم أو المستخدم" className="field !py-1.5 text-sm" />
+            <input name="q" defaultValue={q} placeholder={t("بحث بالاسم أو المستخدم", "Search name or username")} className="field !py-1.5 text-sm" />
             <select name="role" defaultValue={role ?? ""} className="field !w-28 !py-1.5 text-sm">
-              <option value="">الكل</option><option value="student">طلاب</option><option value="teacher">معلمون</option><option value="school_admin">إدارة</option>
+              <option value="">{t("الكل", "All")}</option><option value="student">{t("طلاب", "Students")}</option><option value="teacher">{t("معلمون", "Teachers")}</option><option value="school_admin">{t("إدارة", "Admins")}</option>
             </select>
-            <button className="btn btn-line !py-1.5 text-sm">تصفية</button>
+            <button className="btn btn-line !py-1.5 text-sm">{t("تصفية", "Filter")}</button>
           </form>
         </div>
         <div className="mt-4 overflow-x-auto border border-line bg-white">
           <table className="w-full min-w-[640px] text-sm">
-            <thead><tr className="border-b border-line text-right text-xs text-slate">
-              <th className="px-5 py-3 font-normal">الاسم</th><th className="px-3 py-3 font-normal">المستخدم</th>
-              <th className="px-3 py-3 font-normal">الدور</th><th className="px-3 py-3 font-normal">الصف</th><th className="px-3 py-3" />
+            <thead><tr className="border-b border-line text-start text-xs text-slate">
+              <th className="px-5 py-3 text-start font-normal">{t("الاسم", "Name")}</th><th className="px-3 py-3 text-start font-normal">{t("المستخدم", "Username")}</th>
+              <th className="px-3 py-3 text-start font-normal">{t("الدور", "Role")}</th><th className="px-3 py-3 text-start font-normal">{t("الصف", "Grade")}</th><th className="px-3 py-3" />
             </tr></thead>
             <tbody>
               {list.map((p) => (
                 <tr key={p.id} className="border-b border-line/60 last:border-0">
                   <td className="px-5 py-2.5">{p.full_name}</td>
-                  <td className="num px-3 py-2.5 text-slate" dir="ltr" style={{ textAlign: "right" }}>{p.username}</td>
-                  <td className="px-3 py-2.5">{ROLE[p.role]}</td>
+                  <td className="num px-3 py-2.5 text-slate">{p.username}</td>
+                  <td className="px-3 py-2.5">{roleLabel(t, p.role)}</td>
                   <td className="num px-3 py-2.5">{p.grade ?? "—"}</td>
                   <td className="px-3 py-2.5">
                     <div className="flex items-center justify-end gap-4">
                       <ResetPassword id={p.id} />
                       <form action={deleteUser}><input type="hidden" name="id" value={p.id} /><input type="hidden" name="school_id" value={school.id} />
-                        <button className="text-xs text-bad/70 hover:text-bad">حذف</button></form>
+                        <button className="text-xs text-bad/70 hover:text-bad">{t("حذف", "Delete")}</button></form>
                     </div>
                   </td>
                 </tr>

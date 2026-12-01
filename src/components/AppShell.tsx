@@ -1,21 +1,23 @@
 import Link from "next/link";
 import { Monogram, Wordmark } from "./Logo";
 import { signOut } from "@/app/login/actions";
+import { getT } from "@/i18n/server";
+import { LangSwitch } from "@/i18n/client";
 
-const ROLE_LABEL: Record<string, string> = {
-  qaira_admin: "فريق QAIRA", school_admin: "إدارة المدرسة", teacher: "معلم", student: "طالب",
-};
+export const roleLabel = (t: (a: string, e: string) => string, r: string) =>
+  ({ qaira_admin: t("فريق QAIRA", "QAIRA team"), school_admin: t("إدارة المدرسة", "School admin"), teacher: t("معلم", "Teacher"), student: t("طالب", "Student") } as Record<string, string>)[r] ?? r;
 
-export function AppShell({
+export async function AppShell({
   nav, name, role, schoolName, children,
 }: {
   nav: { href: string; label: string }[]; name: string; role: string; schoolName?: string | null; children: React.ReactNode;
 }) {
+  const { t } = await getT();
   return (
     <div className="min-h-screen bg-paper md:grid md:grid-cols-[250px_1fr]">
       <aside className="flex flex-col bg-night text-mist md:sticky md:top-0 md:h-screen">
         <div className="flex items-center justify-between gap-3 border-b border-white/10 p-5 md:block">
-          <Link href="/" className="flex items-center gap-2.5" dir="ltr" style={{ justifyContent: "flex-end" }}>
+          <Link href="/" className="inline-flex items-center gap-2.5" dir="ltr">
             <Monogram className="h-7 w-7" gold="#D9BC85" />
             <Wordmark className="h-3 w-auto" />
           </Link>
@@ -30,11 +32,20 @@ export function AppShell({
         </nav>
         <div className="hidden border-t border-white/10 p-5 md:block">
           <p className="text-sm">{name}</p>
-          <p className="mt-0.5 text-xs text-gold-soft">{ROLE_LABEL[role]}</p>
-          <form action={signOut}><button className="mt-4 text-xs text-mist/50 hover:text-mist">تسجيل الخروج</button></form>
+          <p className="mt-0.5 text-xs text-gold-soft">{roleLabel(t, role)}</p>
+          <div className="mt-4 flex items-center justify-between">
+            <form action={signOut}><button className="text-xs text-mist/50 hover:text-mist">{t("تسجيل الخروج", "Sign out")}</button></form>
+            <LangSwitch className="!text-xs text-mist/60" />
+          </div>
         </div>
       </aside>
-      <main className="min-w-0 px-5 py-8 md:px-12 md:py-12">{children}</main>
+      <main className="min-w-0 px-5 py-8 md:px-12 md:py-12">
+        <div className="mb-6 flex items-center justify-between text-xs text-slate md:hidden">
+          <span>{name} · {roleLabel(t, role)}</span>
+          <span className="flex gap-4"><LangSwitch className="!text-xs" /><form action={signOut}><button>{t("خروج", "Sign out")}</button></form></span>
+        </div>
+        {children}
+      </main>
     </div>
   );
 }
@@ -43,8 +54,8 @@ export function PageHead({ eyebrow, title, children }: { eyebrow?: string; title
   return (
     <div className="mb-10 flex flex-wrap items-end justify-between gap-4 border-b border-line pb-6">
       <div>
-        {eyebrow && <p className="eyebrow">{eyebrow}</p>}
-        <h1 className="mt-3 text-3xl font-light">{title}</h1>
+        {eyebrow && <p className="text-sm text-gold">{eyebrow}</p>}
+        <h1 className="display mt-3 text-4xl">{title}</h1>
       </div>
       {children}
     </div>
@@ -66,3 +77,4 @@ export function Empty({ children }: { children: React.ReactNode }) {
 }
 
 export const SUBJECTS = ["فيزياء", "كيمياء", "أحياء", "علوم", "رياضيات"];
+export const SUBJECT_EN: Record<string, string> = { "فيزياء": "Physics", "كيمياء": "Chemistry", "أحياء": "Biology", "علوم": "Science", "رياضيات": "Mathematics" };

@@ -14,11 +14,19 @@
   --color-line: #DCD5C6;
   --color-ok: #2F6B4F;
   --color-bad: #9A3B32;
-  --font-sans: "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-sans: var(--sans);
+  --font-display: var(--display);
   --font-mono: "IBM Plex Mono", ui-monospace, monospace;
 }
 
 html { scroll-behavior: smooth; }
+html[lang="ar"] { --sans: "IBM Plex Sans Arabic", "IBM Plex Sans", system-ui, sans-serif; --display: "Noto Naskh Arabic", "Instrument Serif", serif; }
+html[lang="en"] { --sans: "IBM Plex Sans", "IBM Plex Sans Arabic", system-ui, sans-serif; --display: "Instrument Serif", "Noto Naskh Arabic", serif; }
+.display { font-family: var(--display); font-weight: 400; letter-spacing: -0.01em; }
+html[lang="en"] .display { letter-spacing: -0.02em; line-height: 1.02; }
+html[lang="ar"] .display { line-height: 1.45; }
+.display em { font-style: italic; color: var(--color-gold); }
+html[lang="ar"] .display em { font-style: normal; }
 body {
   background: var(--color-paper);
   color: var(--color-ink);

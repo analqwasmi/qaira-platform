@@ -2,11 +2,13 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Panel, Slider, Readout, DataTable } from "./ui";
 import type { LabProps } from "./types";
+import { useT } from "@/i18n/client";
 
 const g = 9.81;
 type Shot = { pts: [number, number][]; range: number; tmax: number; hmax: number; angle: number; v: number };
 
 export default function ProjectileLab({ onComplete }: LabProps) {
+  const tr = useT();
   const [angle, setAngle] = useState(40);
   const [v, setV] = useState(18);
   const [h0, setH0] = useState(0);
@@ -37,8 +39,8 @@ export default function ProjectileLab({ onComplete }: LabProps) {
         setShots((s) => [...s.slice(-5), shot]);
         const n = tries + 1; setTries(n);
         const hit = Math.abs(shot.range - target) <= 0.8;
-        setMsg(hit ? { ok: true, text: `إصابة! المدى ${shot.range.toFixed(2)} m بعد ${n} محاولة.` }
-          : { ok: false, text: `المدى ${shot.range.toFixed(2)} m. ${shot.range < target ? "قصيرة" : "طويلة"} بـ ${Math.abs(shot.range - target).toFixed(2)} m.` });
+        setMsg(hit ? { ok: true, text: tr(`إصابة! المدى ${shot.range.toFixed(2)} m بعد ${n} محاولة.`, `Hit! Range ${shot.range.toFixed(2)} m after ${n} attempt(s).`) }
+          : { ok: false, text: tr(`المدى ${shot.range.toFixed(2)} m. ${shot.range < target ? "قصيرة" : "طويلة"} بـ ${Math.abs(shot.range - target).toFixed(2)} m.`, `Range ${shot.range.toFixed(2)} m — ${Math.abs(shot.range - target).toFixed(2)} m ${shot.range < target ? "short" : "long"}.`) });
         if (hit) onComplete?.({ score: Math.max(40, 100 - (n - 1) * 12), data: { tries: n, angle, v, h0 } });
       }
     };
@@ -86,19 +88,18 @@ export default function ProjectileLab({ onComplete }: LabProps) {
       </Panel>
       <div className="space-y-5">
         <div className="space-y-5 border border-line bg-white p-5">
-          <Slider label="زاوية الإطلاق" value={angle} min={5} max={85} step={1} unit="°" onChange={setAngle} />
-          <Slider label="السرعة الابتدائية" value={v} min={5} max={25} step={0.5} unit="m/s" onChange={setV} />
-          <Slider label="ارتفاع المنصة" value={h0} min={0} max={8} step={0.5} unit="m" onChange={setH0} />
-          <button className="btn btn-ink w-full" onClick={fire} disabled={!!flying}>أطلق</button>
+          <Slider label={tr("زاوية الإطلاق", "Launch angle")} value={angle} min={5} max={85} step={1} unit="°" onChange={setAngle} />
+          <Slider label={tr("السرعة الابتدائية", "Initial speed")} value={v} min={5} max={25} step={0.5} unit="m/s" onChange={setV} />
+          <Slider label={tr("ارتفاع المنصة", "Platform height")} value={h0} min={0} max={8} step={0.5} unit="m" onChange={setH0} />
+          <button className="btn btn-ink w-full" onClick={fire} disabled={!!flying}>{tr("أطلق", "Fire")}</button>
           {msg && <p className={`text-sm ${msg.ok ? "text-ok" : "text-bad"}`}>{msg.text}</p>}
           <p className="text-xs leading-6 text-slate">
-            المهمة: أصب الهدف الذهبي على بعد <span className="num">{target} m</span> بأقل عدد من المحاولات.
-            احسب قبل الإطلاق: R = v²·sin(2θ)/g عندما يكون الارتفاع صفراً.
+            {tr("المهمة: أصب الهدف الذهبي على بعد", "Mission: hit the gold target at")} <span className="num">{target} m</span> {tr("بأقل عدد من المحاولات. احسب قبل الإطلاق: R = v²·sin(2θ)/g عندما يكون الارتفاع صفراً.", "in as few shots as possible. Calculate first: R = v²·sin(2θ)/g when height is zero.")}
           </p>
         </div>
         <DataTable cols={["θ (°)", "v (m/s)", "R (m)", "H (m)"]}
           rows={shots.slice().reverse().map((s) => [s.angle, s.v.toFixed(1), s.range.toFixed(2), s.hmax.toFixed(2)])}
-          empty="لم تُطلق أي قذيفة بعد" />
+          empty={tr("لم تُطلق أي قذيفة بعد", "No shots fired yet")} />
       </div>
     </div>
   );

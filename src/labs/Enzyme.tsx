@@ -2,10 +2,12 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Panel, Slider, Readout, Challenge, DataTable } from "./ui";
 import type { LabProps } from "./types";
+import { useT } from "@/i18n/client";
 
 type Bubble = { id: number; x: number; y: number; r: number };
 
 export default function EnzymeLab({ onComplete }: LabProps) {
+  const t = useT();
   const opt = useMemo(() => 34 + Math.round(Math.random() * 8), []); // hidden optimum °C
   const [T, setT] = useState(25);
   const [pH, setPH] = useState(7);
@@ -78,24 +80,24 @@ export default function EnzymeLab({ onComplete }: LabProps) {
       </Panel>
       <div className="space-y-5">
         <div className="space-y-5 border border-line bg-white p-5">
-          <Slider label="درجة حرارة الحمّام المائي" value={T} min={0} max={80} step={1} unit="°C" onChange={setT} disabled={running} />
-          <Slider label="الرقم الهيدروجيني للمحلول" value={pH} min={2} max={12} step={0.5} unit="pH" onChange={setPH} disabled={running} />
+          <Slider label={t("درجة حرارة الحمّام المائي", "Water-bath temperature")} value={T} min={0} max={80} step={1} unit="°C" onChange={setT} disabled={running} />
+          <Slider label={t("الرقم الهيدروجيني للمحلول", "Solution pH")} value={pH} min={2} max={12} step={0.5} unit="pH" onChange={setPH} disabled={running} />
           <button className="btn btn-ink w-full" disabled={running}
             onClick={() => { setVol(0); setElapsed(0); setBubbles([]); setRunning(true); }}>
-            ابدأ القياس لمدة 60 ثانية
+            {t("ابدأ القياس لمدة 60 ثانية", "Run a 60-second measurement")}
           </button>
         </div>
         <DataTable cols={["T (°C)", "pH", "rate (mL/10s)"]}
           rows={rows.map((r) => [r.T, r.pH, r.rate.toFixed(2)])}
-          empty="غيّر درجة الحرارة وسجّل معدل إنتاج الأكسجين" />
+          empty={t("غيّر درجة الحرارة وسجّل معدل إنتاج الأكسجين", "Vary the temperature and record the oxygen rate")} />
         <Challenge
-          prompt={<>عند pH = 7، ما درجة الحرارة المثلى لعمل إنزيم الكاتاليز في هذه العينة؟ استخدم خمس قراءات على الأقل.</>}
+          prompt={<>{t("عند pH = 7، ما درجة الحرارة المثلى لعمل إنزيم الكاتاليز في هذه العينة؟ استخدم خمس قراءات على الأقل.", "At pH 7, what is the optimum temperature for catalase in this sample? Use at least five readings.")}</>}
           unit="°C"
           result={check}
           onCheck={(v) => {
-            if (rows.length < 5) return setCheck({ ok: false, msg: `تحتاج ${5 - rows.length} قراءات إضافية قبل الحكم.` });
+            if (rows.length < 5) return setCheck({ ok: false, msg: t(`تحتاج ${5 - rows.length} قراءات إضافية قبل الحكم.`, `You need ${5 - rows.length} more reading(s) first.`) });
             const ok = Math.abs(v - opt) <= 3;
-            setCheck({ ok, msg: ok ? `صحيح، الذروة قرب ${opt} °C.` : "ارسم المعدل مقابل الحرارة وابحث عن القمة بين أعلى قراءتين." });
+            setCheck({ ok, msg: ok ? t(`صحيح، الذروة قرب ${opt} °C.`, `Correct — the peak is near ${opt} °C.`) : t("ارسم المعدل مقابل الحرارة وابحث عن القمة بين أعلى قراءتين.", "Plot rate against temperature and look for the peak between your two highest readings.") });
             if (ok) onComplete?.({ score: Math.max(50, 100 - Math.abs(v - opt) * 10), data: { rows, answer: v } });
           }}
         />

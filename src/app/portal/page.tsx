@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { requireProfile } from "@/lib/auth";
 import { PageHead, Stat, Empty } from "@/components/AppShell";
-import { schoolContent, KIND_LABEL, fmtDate } from "./data";
+import { schoolContent, kindLabel, fmtDate, subj, ctitle, csummary } from "./data";
+import { getT } from "@/i18n/server";
 
 export default async function PortalHome() {
   const { supabase, profile } = await requireProfile(["student", "teacher", "school_admin"]);
@@ -13,6 +14,7 @@ export default async function PortalHome() {
 type P = Awaited<ReturnType<typeof requireProfile>>;
 
 async function StudentHome({ sb, p }: { sb: P["supabase"]; p: P["profile"] }) {
+  const { t, locale } = await getT();
   const [content, { data: attempts }, { data: assignments }] = await Promise.all([
     schoolContent(sb, p.school_id!),
     sb.from("attempts").select("content_id, score, completed_at").eq("student_id", p.id),
@@ -25,26 +27,26 @@ async function StudentHome({ sb, p }: { sb: P["supabase"]; p: P["profile"] }) {
 
   return (
     <>
-      <PageHead eyebrow={`الصف ${p.grade ?? ""}`} title={`أهلاً ${p.full_name.split(" ")[0]}`} />
+      <PageHead eyebrow={t(`الصف ${p.grade ?? ""}`, `Grade ${p.grade ?? ""}`)} title={t(`أهلاً ${p.full_name.split(" ")[0]}`, `Hello, ${p.full_name.split(" ")[0]}`)} />
       <div className="grid gap-4 sm:grid-cols-3">
-        <Stat label="متاح لك" value={content.length} />
-        <Stat label="أنجزت" value={best.size} />
-        <Stat label="متوسط النتيجة" value={best.size ? Math.round([...best.values()].reduce((a, b) => a + b, 0) / best.size) : "—"} />
+        <Stat label={t("متاح لك", "Available")} value={content.length} />
+        <Stat label={t("أنجزت", "Completed")} value={best.size} />
+        <Stat label={t("متوسط النتيجة", "Average score")} value={best.size ? Math.round([...best.values()].reduce((a, b) => a + b, 0) / best.size) : "—"} />
       </div>
 
       {pending.length > 0 && (
         <section className="mt-12">
-          <h2 className="text-lg">مطلوب منك</h2>
+          <h2 className="text-lg">{t("مطلوب منك", "Due")}</h2>
           <ul className="mt-4 divide-y divide-line border border-line bg-white">
             {pending.map((a) => {
               const c = byId.get(a.content_id)!;
               return (
                 <li key={a.id} className="flex flex-wrap items-center justify-between gap-3 px-5 py-4">
                   <div>
-                    <p>{c.title}</p>
-                    <p className="text-xs text-slate">{(a.class as unknown as { name: string })?.name} {a.due_at && `· التسليم ${fmtDate(a.due_at)}`} {a.note && `· ${a.note}`}</p>
+                    <p>{ctitle(c, locale)}</p>
+                    <p className="text-xs text-slate">{(a.class as unknown as { name: string })?.name} {a.due_at && `· ${t("التسليم", "due")} ${fmtDate(a.due_at, locale)}`} {a.note && `· ${a.note}`}</p>
                   </div>
-                  <Link href={`/portal/lab/${c.id}`} className="btn btn-ink !py-2 text-sm">ابدأ</Link>
+                  <Link href={`/portal/lab/${c.id}`} className="btn btn-ink !py-2 text-sm">{t("ابدأ", "Start")}</Link>
                 </li>
               );
             })}
@@ -53,19 +55,19 @@ async function StudentHome({ sb, p }: { sb: P["supabase"]; p: P["profile"] }) {
       )}
 
       <section className="mt-12">
-        <h2 className="text-lg">كل المحتوى</h2>
+        <h2 className="text-lg">{t("كل المحتوى", "All content")}</h2>
         {content.length === 0 ? (
-          <div className="mt-4"><Empty>لم يُفتح محتوى لصفك بعد.</Empty></div>
+          <div className="mt-4"><Empty>{t("لم يُفتح محتوى لصفك بعد.", "No content has been opened for your grade yet.")}</Empty></div>
         ) : (
           <div className="mt-4 grid gap-px bg-line sm:grid-cols-2 xl:grid-cols-3">
             {content.map((c) => (
               <Link key={c.id} href={`/portal/lab/${c.id}`} className="group bg-white p-6 transition hover:bg-ivory">
                 <div className="flex justify-between text-xs">
-                  <span className="text-gold">{c.subject} · {KIND_LABEL[c.kind]}</span>
-                  {best.has(c.id) ? <span className="num text-ok">{best.get(c.id)}</span> : <span className="text-slate">جديد</span>}
+                  <span className="text-gold">{subj(locale, c.subject)} · {kindLabel(t, c.kind)}</span>
+                  {best.has(c.id) ? <span className="num text-ok">{best.get(c.id)}</span> : <span className="text-slate">{t("جديد", "New")}</span>}
                 </div>
-                <h3 className="mt-4 text-lg">{c.title}</h3>
-                <p className="mt-2 line-clamp-2 text-sm leading-6 text-slate">{c.summary}</p>
+                <h3 className="display mt-4 text-2xl">{ctitle(c, locale)}</h3>
+                <p className="mt-2 line-clamp-2 text-sm leading-6 text-slate">{csummary(c, locale)}</p>
               </Link>
             ))}
           </div>
@@ -76,6 +78,7 @@ async function StudentHome({ sb, p }: { sb: P["supabase"]; p: P["profile"] }) {
 }
 
 async function TeacherHome({ sb, p }: { sb: P["supabase"]; p: P["profile"] }) {
+  const { t } = await getT();
   const { data: mine } = await sb.from("class_members").select("class:classes(id, name, grade)").eq("profile_id", p.id);
   const classes = (mine ?? []).map((m) => m.class as unknown as { id: string; name: string; grade: number }).filter(Boolean);
   const ids = classes.map((c) => c.id);
@@ -85,16 +88,16 @@ async function TeacherHome({ sb, p }: { sb: P["supabase"]; p: P["profile"] }) {
   const count = (id: string) => (members ?? []).filter((m) => m.class_id === id).length;
   return (
     <>
-      <PageHead eyebrow="المعلم" title="صفوفي" />
+      <PageHead eyebrow={t("المعلم", "Teacher")} title={t("صفوفي", "My classes")} />
       {classes.length === 0 ? (
-        <Empty>لم تُربط بأي صف بعد. تواصل مع إدارة المدرسة.</Empty>
+        <Empty>{t("لم تُربط بأي صف بعد. تواصل مع إدارة المدرسة.", "You haven’t been added to a class yet. Contact your school admin.")}</Empty>
       ) : (
         <div className="grid gap-px bg-line sm:grid-cols-2 xl:grid-cols-3">
           {classes.map((c) => (
             <Link key={c.id} href={`/portal/class/${c.id}`} className="bg-white p-6 transition hover:bg-ivory">
-              <p className="text-xs text-gold">الصف {c.grade}</p>
-              <h3 className="mt-3 text-2xl font-light">{c.name}</h3>
-              <p className="mt-4 text-sm text-slate"><span className="num">{count(c.id)}</span> طالب</p>
+              <p className="text-xs text-gold">{t("الصف", "Grade")} {c.grade}</p>
+              <h3 className="display mt-3 text-3xl">{c.name}</h3>
+              <p className="mt-4 text-sm text-slate"><span className="num">{count(c.id)}</span> {t("طالب", "students")}</p>
             </Link>
           ))}
         </div>
@@ -104,6 +107,7 @@ async function TeacherHome({ sb, p }: { sb: P["supabase"]; p: P["profile"] }) {
 }
 
 async function SchoolAdminHome({ sb, p }: { sb: P["supabase"]; p: P["profile"] }) {
+  const { t, locale } = await getT();
   const sid = p.school_id!;
   const [{ data: people }, { data: classes }, { data: attempts }, content] = await Promise.all([
     sb.from("profiles").select("id, role, grade").eq("school_id", sid),
@@ -114,34 +118,34 @@ async function SchoolAdminHome({ sb, p }: { sb: P["supabase"]; p: P["profile"] }
   const students = (people ?? []).filter((x) => x.role === "student");
   const teachers = (people ?? []).filter((x) => x.role === "teacher");
   const active = new Set((attempts ?? []).map((a) => a.student_id));
-  const subj = new Map<string, { n: number; sum: number }>();
+  const bySubj = new Map<string, { n: number; sum: number }>();
   const cmap = new Map(content.map((c) => [c.id, c]));
   (attempts ?? []).forEach((a) => {
-    const s = cmap.get(a.content_id)?.subject ?? "أخرى";
-    const v = subj.get(s) ?? { n: 0, sum: 0 }; v.n++; v.sum += a.score ?? 0; subj.set(s, v);
+    const s = subj(locale, cmap.get(a.content_id)?.subject ?? t("أخرى", "Other"));
+    const v = bySubj.get(s) ?? { n: 0, sum: 0 }; v.n++; v.sum += a.score ?? 0; bySubj.set(s, v);
   });
   const ends = p.school?.ends_on;
   return (
     <>
-      <PageHead eyebrow="إدارة المدرسة" title={p.school?.name ?? ""}>
-        {ends && <p className="text-sm text-slate">الاشتراك حتى <span className="num">{ends}</span></p>}
+      <PageHead eyebrow={t("إدارة المدرسة", "School admin")} title={p.school?.name ?? ""}>
+        {ends && <p className="text-sm text-slate">{t("الاشتراك حتى", "Subscription until")} <span className="num">{ends}</span></p>}
       </PageHead>
       <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-        <Stat label="الطلاب" value={students.length} />
-        <Stat label="المعلمون" value={teachers.length} />
-        <Stat label="الصفوف" value={classes?.length ?? 0} />
-        <Stat label="طلاب نشطون" value={students.length ? `${Math.round((active.size / students.length) * 100)}%` : "—"} hint="أنجزوا مختبراً واحداً على الأقل" />
+        <Stat label={t("الطلاب", "Students")} value={students.length} />
+        <Stat label={t("المعلمون", "Teachers")} value={teachers.length} />
+        <Stat label={t("الصفوف", "Classes")} value={classes?.length ?? 0} />
+        <Stat label={t("طلاب نشطون", "Active students")} value={students.length ? `${Math.round((active.size / students.length) * 100)}%` : "—"} hint={t("أنجزوا مختبراً واحداً على الأقل", "Completed at least one lab")} />
       </div>
       <section className="mt-12 grid gap-8 lg:grid-cols-2">
         <div>
-          <h2 className="text-lg">النتائج حسب المادة</h2>
+          <h2 className="text-lg">{t("النتائج حسب المادة", "Results by subject")}</h2>
           <div className="mt-4 border border-line bg-white">
-            {subj.size === 0 ? <p className="p-6 text-sm text-slate">لا توجد محاولات بعد.</p> :
-              [...subj.entries()].map(([s, v]) => {
+            {bySubj.size === 0 ? <p className="p-6 text-sm text-slate">{t("لا توجد محاولات بعد.", "No attempts yet.")}</p> :
+              [...bySubj.entries()].map(([s, v]) => {
                 const avg = Math.round(v.sum / v.n);
                 return (
                   <div key={s} className="border-b border-line px-5 py-4 last:border-0">
-                    <div className="flex justify-between text-sm"><span>{s}</span><span className="num">{avg} · {v.n} محاولة</span></div>
+                    <div className="flex justify-between text-sm"><span>{s}</span><span className="num">{avg} · {v.n} {t("محاولة", "attempts")}</span></div>
                     <div className="mt-2 h-1 bg-bone"><div className="h-1 bg-gold" style={{ width: `${avg}%` }} /></div>
                   </div>
                 );
@@ -149,13 +153,13 @@ async function SchoolAdminHome({ sb, p }: { sb: P["supabase"]; p: P["profile"] }
           </div>
         </div>
         <div>
-          <h2 className="text-lg">المحتوى المفتوح لمدرستكم</h2>
+          <h2 className="text-lg">{t("المحتوى المفتوح لمدرستكم", "Content open to your school")}</h2>
           <ul className="mt-4 divide-y divide-line border border-line bg-white text-sm">
             {content.map((c) => {
               const n = (attempts ?? []).filter((a) => a.content_id === c.id).length;
               return (
                 <li key={c.id} className="flex justify-between px-5 py-3">
-                  <span>{c.title} <span className="text-xs text-slate">· {c.subject} · {c.grade_min}–{c.grade_max}</span></span>
+                  <span>{ctitle(c, locale)} <span className="text-xs text-slate">· {subj(locale, c.subject)} · {c.grade_min}–{c.grade_max}</span></span>
                   <span className="num text-slate">{n}</span>
                 </li>
               );

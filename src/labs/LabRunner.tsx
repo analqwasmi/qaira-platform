@@ -12,6 +12,6 @@ const map: Record<string, React.ComponentType<LabProps>> = {
 
 export default function LabRunner({ slug, onComplete }: { slug: string } & LabProps) {
   const C = map[slug];
-  if (!C) return <p className="text-slate">هذا المختبر غير متوفر بعد.</p>;
+  if (!C) return <p className="text-slate">Lab unavailable · المختبر غير متوفر</p>;
   return <C onComplete={onComplete} />;
 }
