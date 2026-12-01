@@ -26,6 +26,13 @@ const HIST = { ar: "تاريخ", en: "History" }, LANG = { ar: "لغة وأدب"
 
 export const LABS: LabMeta[] = [
   {
+    slug: "g1-arabic-alif", format: "lesson", title: { ar: "حرف المدّ الألف (ا، ى)", en: "The long vowel Alif (ا، ى)" }, subject: { ar: "لغة عربية", en: "Arabic" },
+    grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 20,
+    summary: { ar: "من كتاب «العربية لغتي» للصف الأول، الوحدة الأولى: يسمع الطفل صوت الألف ويميّزه ويجرّده ويكتبه بإصبعه، ثم تمارين إضافية واختبار.", en: "From the Jordanian Grade 1 Arabic book, unit 1: children hear, spot, isolate and finger-write the long vowel Alif, then practise and take a short quiz (Arabic only)." },
+    objectives: [{ ar: "يتعرّف صوت حرف المدّ الألف وشكليه", en: "Recognise the sound and two shapes of Alif" }, { ar: "يميّز الكلمات التي فيها صوته سماعاً", en: "Hear which words contain it" }, { ar: "يرسم الحرف بشكليه", en: "Write both shapes" }],
+    sample: true,
+  },
+  {
     slug: "lesson-demo", format: "lesson", title: { ar: "لِنَعُدّ حتى خمسة", en: "Let’s Count to Five" }, subject: { ar: "رياضيات", en: "Mathematics" },
     grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 8,
     summary: { ar: "درس للصف الأول: شرح مسموع، فيديو يتوقف ليسأل، كتابة العدد بالإصبع، واختبار قصير. هكذا تُبنى دروسنا.", en: "A Grade 1 lesson: spoken explanation, a video that pauses to ask, finger-tracing a number, and a short quiz. This is how our lessons are built." },
