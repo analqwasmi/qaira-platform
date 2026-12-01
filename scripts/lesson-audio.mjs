@@ -68,11 +68,18 @@ async function tts(text, reg) {
     const lang = voice.slice(0, 5);
     const esc = text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
     const ssml = `<speak version="1.0" xml:lang="${lang}"><voice name="${voice}"><prosody rate="-10%">${esc}</prosody></voice></speak>`;
-    const r = await fetch(`https://${process.env.AZURE_SPEECH_REGION}.tts.speech.microsoft.com/cognitiveservices/v1`, {
-      method: "POST",
-      headers: { "Ocp-Apim-Subscription-Key": process.env.AZURE_SPEECH_KEY, "Content-Type": "application/ssml+xml", "X-Microsoft-OutputFormat": "audio-24khz-96kbitrate-mono-mp3" },
-      body: ssml,
-    });
+    // Free F0 tier allows ~20 requests/minute: back off and retry on 429.
+    let r;
+    for (let attempt = 0; ; attempt++) {
+      r = await fetch(`https://${process.env.AZURE_SPEECH_REGION}.tts.speech.microsoft.com/cognitiveservices/v1`, {
+        method: "POST",
+        headers: { "Ocp-Apim-Subscription-Key": process.env.AZURE_SPEECH_KEY, "Content-Type": "application/ssml+xml", "X-Microsoft-OutputFormat": "audio-24khz-96kbitrate-mono-mp3" },
+        body: ssml,
+      });
+      if (r.status !== 429 || attempt >= 8) break;
+      const wait = Number(r.headers.get("retry-after")) || 15;
+      await new Promise((res) => setTimeout(res, wait * 1000));
+    }
     if (!r.ok) throw new Error(`azure ${r.status}: ${await r.text()}`);
     return Buffer.from(await r.arrayBuffer());
   }
