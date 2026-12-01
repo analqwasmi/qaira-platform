@@ -26,6 +26,13 @@ const HIST = { ar: "تاريخ", en: "History" }, LANG = { ar: "لغة وأدب"
 
 export const LABS: LabMeta[] = [
   {
+    slug: "g1-arabic-u1", format: "lesson", title: { ar: "العربية لغتي · الوحدة الأولى: أسرتي", en: "Grade 1 Arabic · Unit 1: My Family" }, subject: { ar: "لغة عربية", en: "Arabic" },
+    grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 150,
+    summary: { ar: "دروس الوحدة الأولى من كتاب «العربية لغتي» للصف الأول بالترتيب: التحدّث، أحرف المدّ، الحركات والسكون، الباء، الميم، النشيد، ولعبة المراجعة.", en: "Unit 1 of the Jordanian Grade 1 Arabic book in order: speaking, long vowels, short vowels and sukun, Baa, Meem, the unit song and a review game (Arabic only)." },
+    objectives: [{ ar: "يتعرّف أحرف المدّ والحركات", en: "Long and short vowels" }, { ar: "يقرأ ويكتب الباء والميم مع المدّ", en: "Read and write Baa and Meem" }, { ar: "يحلّل الكلمات إلى مقاطع", en: "Split words into syllables" }],
+    sample: true,
+  },
+  {
     slug: "g1-arabic-alif", format: "lesson", title: { ar: "حرف المدّ الألف (ا، ى)", en: "The long vowel Alif (ا، ى)" }, subject: { ar: "لغة عربية", en: "Arabic" },
     grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 20,
     summary: { ar: "من كتاب «العربية لغتي» للصف الأول، الوحدة الأولى: يسمع الطفل صوت الألف ويميّزه ويجرّده ويكتبه بإصبعه، ثم تمارين إضافية واختبار.", en: "From the Jordanian Grade 1 Arabic book, unit 1: children hear, spot, isolate and finger-write the long vowel Alif, then practise and take a short quiz (Arabic only)." },
