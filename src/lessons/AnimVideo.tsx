@@ -75,10 +75,23 @@ function narrate(s: Scene, lang: "ar" | "en", onEnd: () => void, onWord: (i: num
 }
 
 /* ---------- pieces ---------- */
+const AR = /[\u0621-\u065F\u0670-\u06D3]/;
+const ZWJ = "\u200D";
+/** Colors `hl` wherever it appears. Inside a word the letter keeps its joined shape (zero-width joiners keep
+ *  Arabic shaping across the color change); a letter standing alone also does a little jelly dance. */
 function Hl({ text, hl }: { text: string; hl?: string }) {
   if (!hl || !text.includes(hl)) return <>{text}</>;
   const parts = text.split(hl);
-  return <>{parts.map((p, i) => <span key={i}>{p}{i < parts.length - 1 && <span className="kv-hi">{hl}</span>}</span>)}</>;
+  return <>{parts.map((p, i) => {
+    if (i === parts.length - 1) return <span key={i}>{p}</span>;
+    const before = AR.test(p.slice(-1)), after = AR.test(parts[i + 1].slice(0, 1));
+    const inWord = before || after;
+    return (
+      <span key={i}>{p}{before ? ZWJ : ""}
+        <span className={inWord ? "kv-hi-in" : "kv-hi"}>{before ? ZWJ : ""}{hl}{after ? ZWJ : ""}</span>{after ? ZWJ : ""}
+      </span>
+    );
+  })}</>;
 }
 
 /** Sky, sun rays, drifting clouds, twinkles and rolling hills. */
@@ -164,7 +177,7 @@ function Confetti({ n = 36, delay = 0 }: { n?: number; delay?: number }) {
 const Sticker = ({ e, ring, size, className = "", style }: { e: string; ring: string; size: number; className?: string; style?: CSSProperties }) => (
   <span className={`relative flex items-center justify-center rounded-full bg-white ${className}`}
     style={{ width: `${size}cqh`, height: `${size}cqh`, boxShadow: `0 0 0 ${size * 0.05}cqh ${ring}, 0 ${size * 0.08}cqh 0 ${size * 0.05}cqh rgba(0,0,0,.12)`, ...style }}>
-    <span className="leading-none" style={{ fontSize: `${size * 0.58}cqh` }}>{e}</span>
+    <span className="kv-wiggle inline-block leading-none" style={{ fontSize: `${size * 0.58}cqh` }}>{e}</span>
   </span>
 );
 
@@ -197,7 +210,7 @@ function Shot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
   );
   if (s.kind === "word") return (
     <div className="flex h-full flex-col items-center justify-center gap-[3cqh]">
-      {s.emoji && <Sticker e={s.emoji} ring={p.tiles[i % 4]} size={36} className="kv-pop" />}
+      {s.emoji && <div className="kv-bob"><Sticker e={s.emoji} ring={p.tiles[i % 4]} size={36} className="kv-pop" /></div>}
       <span className="kv-rise kv-txt text-[15cqh] leading-tight" style={{ animationDelay: ".5s" }}><Hl text={s.text ?? ""} hl={s.hl} /></span>
     </div>
   );
@@ -233,7 +246,7 @@ function Shot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
   const praise = i > 0 && s.emoji && PRAISE.includes(s.emoji);
   return (
     <div className="flex h-full flex-col items-center justify-center gap-[3cqh] px-6 text-center">
-      {s.emoji && <Sticker e={s.emoji} ring={p.tiles[i % 4]} size={i === 0 ? 34 : 32} className={`kv-pop ${praise ? "kv-wiggle" : ""}`} />}
+      {s.emoji && <div className="kv-bob"><Sticker e={s.emoji} ring={p.tiles[i % 4]} size={i === 0 ? 34 : 32} className={`kv-pop ${praise ? "kv-wiggle" : ""}`} /></div>}
       {s.text && <span className="kv-rise kv-txt text-[13cqh] leading-tight" style={{ animationDelay: ".4s" }}><Hl text={s.text} hl={s.hl} /></span>}
       {(i === 0 || praise) && <Confetti n={praise ? 40 : 26} delay={0.3} />}
     </div>

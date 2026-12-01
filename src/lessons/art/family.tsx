@@ -6,7 +6,7 @@ export function Orchard() {
       <defs><linearGradient id="sk1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#8fd0f2" /><stop offset="1" stopColor="#d9f0fa" /></linearGradient></defs>
       <rect width="400" height="250" fill="url(#sk1)" />
       <g className="art-spin" style={{ transformOrigin: "352px 36px" }}><circle cx="352" cy="36" r="18" fill="#ffd45c" />{[...Array(8)].map((_, i) => <rect key={i} x="350" y="6" width="4" height="9" rx="2" fill="#ffd45c" transform={`rotate(${i * 45} 352 36)`} />)}</g>
-      <ellipse cx="80" cy="40" rx="30" ry="10" fill="#fff" opacity=".85" /><ellipse cx="230" cy="28" rx="24" ry="8" fill="#fff" opacity=".8" />
+      <g className="art-drift"><ellipse cx="80" cy="40" rx="30" ry="10" fill="#fff" opacity=".85" /><ellipse cx="230" cy="28" rx="24" ry="8" fill="#fff" opacity=".8" /></g>
       <rect y="178" width="400" height="72" fill="#8cc152" /><rect y="178" width="400" height="6" fill="#7aae45" />
       {/* trellis */}
       {[40, 150, 260, 370].map((px) => <rect key={px} x={px - 3} y="70" width="6" height="112" fill="#8a5a33" />)}
@@ -62,7 +62,7 @@ export function Kitchen() {
       <Person x={78} y={214} kind="woman" top="#3f8f8a" hair="#a6c8e0" skin={0} />
       <ellipse cx="95" cy="171" rx="10" ry="3.5" fill="#fff" stroke="#ccc" />
       {/* father with vacuum */}
-      <Person x={250} y={220} kind="man" top="#c0504d" bottom="#33415a" skin={1} />
+      <Person x={250} y={220} enter="pop" kind="man" top="#c0504d" bottom="#33415a" skin={1} />
       <path d="M266 176 L300 212" stroke="#555" strokeWidth="3" strokeLinecap="round" /><rect x="292" y="208" width="26" height="9" rx="3" fill="#e5534b" />
       <rect x="230" y="196" width="18" height="22" rx="5" fill="#e5534b" /><path d="M248 204 Q262 200 266 176" stroke="#555" strokeWidth="2" fill="none" />
       <Person x={345} y={222} s={0.72} kind="girl" top="#f2a6c6" hair="#4a2f22" skin={0} armUp="left" hold={<ellipse cx="-18" cy="-108" rx="8" ry="3" fill="#fff" stroke="#ccc" />} />
@@ -90,7 +90,7 @@ export function BayanWindow() {
       {/* house wall + window */}
       <rect x="0" y="0" width="150" height="250" fill="#f0a35a" />
       <rect x="22" y="60" width="106" height="96" fill="#fdf6e8" stroke="#fff" strokeWidth="6" />
-      <Person x={75} y={196} s={1.05} kind="girl" top="#e5534b" hair="#6b3a22"
+      <Person x={75} y={196} s={1.05} enter="pop" kind="girl" top="#e5534b" hair="#6b3a22"
         hold={<g><rect x="-22" y="-74" width="44" height="32" fill="#fff" stroke="#c9a227" strokeWidth="2" />
           <circle cx="-11" cy="-60" r="4" fill="#E0AC7E" /><circle cx="0" cy="-58" r="3" fill="#F2C9A0" /><circle cx="11" cy="-60" r="4" fill="#d47ab0" />
           <rect x="-14" y="-56" width="6" height="10" fill="#4b8bd6" /><rect x="-3" y="-55" width="6" height="8" fill="#f0a830" /><rect x="8" y="-56" width="6" height="10" fill="#8e5aa8" /></g>} />

@@ -35,7 +35,7 @@ const Sun = ({ x, y }: { x: number; y: number }) => (
   </g>
 );
 const Sparkle = ({ x, y, s = 1 }: { x: number; y: number; s?: number }) => (
-  <path className="art-bubble" d="M0 -8 L2 -2 L8 0 L2 2 L0 8 L-2 2 L-8 0 L-2 -2Z" fill="#fff6b0" transform={`translate(${x} ${y}) scale(${s})`} />
+  <g transform={`translate(${x} ${y}) scale(${s})`}><path className="art-bubble" d="M0 -8 L2 -2 L8 0 L2 2 L0 8 L-2 2 L-8 0 L-2 -2Z" fill="#fff6b0" /></g>
 );
 
 export function StreetClean() {
@@ -137,7 +137,7 @@ export function Vacuum() {
         <path d="M110 204 Q130 190 140 172" stroke="#444" strokeWidth="3.5" fill="none" />
         <rect x="160" y="216" width="34" height="6" rx="3" fill="#555" />
       </g>
-      <Person x={150} y={218} s={0.76} kind="boy" top="#5fa83a" bottom="#2f4b6e" skin={1}
+      <Person x={150} y={218} s={0.76} enter="pop" kind="boy" top="#5fa83a" bottom="#2f4b6e" skin={1}
         hold={<path d="M17 -42 L50 2" stroke="#666" strokeWidth="4" strokeLinecap="round" />} />
       <Sparkle x={210} y={196} s={0.8} /><Sparkle x={240} y={210} s={0.6} />
     </svg>

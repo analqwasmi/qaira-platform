@@ -126,3 +126,46 @@ input[type="range"] { accent-color: var(--color-gold); }
 @keyframes art-wave { 0%,100% { transform: skewY(0); } 50% { transform: skewY(-4deg); } }
 .art-wave { transform-box: fill-box; transform-origin: left center; animation: art-wave 2.4s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) { .art-flap, .art-fly, .art-drive, .art-wave { animation: none; } }
+
+/* Animated illustration figures (src/lessons/art/parts.tsx Person) and scene life */
+.pp-walkin, .pp-popin, .pp-steps, .pp-breathe, .pp-head, .pp-blink, .pp-wave, .pp-swing, .pp-leg-a, .pp-leg-b,
+.art-sway, .art-bob, .art-glow, .art-breathe, .art-tail, .art-hop, .art-drift { transform-box: fill-box; }
+@keyframes pp-walkin { from { transform: translateX(var(--pp-dx)); } to { transform: none; } }
+.pp-walkin { animation: pp-walkin 1.9s cubic-bezier(.25,.6,.35,1) both; }
+@keyframes pp-popin { 0% { transform: translateY(14px) scale(.6); opacity: 0; } 60% { transform: translateY(-4px) scale(1.05); opacity: 1; } 100% { transform: none; opacity: 1; } }
+.pp-popin { transform-origin: 50% 100%; animation: pp-popin .8s cubic-bezier(.3,1.3,.5,1) both; }
+@keyframes pp-steps { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+.pp-steps { animation: pp-steps .38s ease-in-out 5; }
+@keyframes pp-leg-a { 0%,100% { transform: rotate(14deg); } 50% { transform: rotate(-14deg); } }
+@keyframes pp-leg-b { 0%,100% { transform: rotate(-14deg); } 50% { transform: rotate(14deg); } }
+.pp-leg-a, .pp-leg-b { transform-origin: 50% 0%; }
+.pp-leg-a { animation: pp-leg-a .38s ease-in-out 5; }
+.pp-leg-b { animation: pp-leg-b .38s ease-in-out 5; }
+@keyframes pp-breathe { 0%,100% { transform: scale(1, 1) rotate(0); } 25% { transform: scale(1.012, .99) rotate(-1.2deg); } 50% { transform: scale(.995, 1.02) rotate(0); } 75% { transform: scale(1.012, .99) rotate(1.2deg); } }
+.pp-breathe { transform-origin: 50% 100%; animation: pp-breathe 3.2s ease-in-out infinite; }
+@keyframes pp-head { 0%,100% { transform: rotate(0); } 30% { transform: rotate(-5deg); } 70% { transform: rotate(4deg); } }
+.pp-head { transform-origin: 50% 100%; animation: pp-head 4.6s ease-in-out infinite; }
+@keyframes pp-blink { 0%,94%,100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
+.pp-blink { transform-origin: 50% 50%; animation: pp-blink 3.8s infinite; }
+@keyframes pp-wave { 0%,100% { transform: rotate(-12deg); } 50% { transform: rotate(16deg); } }
+.pp-wave { animation: pp-wave .9s ease-in-out infinite; }
+@keyframes pp-swing { 0%,100% { transform: rotate(-5deg); } 50% { transform: rotate(5deg); } }
+.pp-swing { animation: pp-swing 2.6s ease-in-out infinite; }
+@keyframes art-sway { 0%,100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+.art-sway { transform-origin: 50% 100%; animation: art-sway 4s ease-in-out infinite; }
+@keyframes art-bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+.art-bob { animation: art-bob 2.4s ease-in-out infinite; }
+@keyframes art-glow { 0%,100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.25, .85); opacity: .7; } }
+.art-glow { transform-origin: 50% 100%; animation: art-glow .5s ease-in-out infinite; }
+@keyframes art-breathe { 0%,100% { transform: scale(1); } 50% { transform: scale(1.03, .98); } }
+.art-breathe { transform-origin: 50% 100%; animation: art-breathe 2.8s ease-in-out infinite; }
+@keyframes art-tail { 0%,100% { transform: rotate(-10deg); } 50% { transform: rotate(14deg); } }
+.art-tail { transform-origin: 0% 100%; animation: art-tail 1.4s ease-in-out infinite; }
+@keyframes art-hop { 0%,60%,100% { transform: translateY(0); } 70% { transform: translateY(-6px); } 80% { transform: translateY(0); } 88% { transform: translateY(-3px); } }
+.art-hop { animation: art-hop 2.2s ease-in-out infinite; }
+@keyframes art-drift { from { transform: translateX(-60px); } to { transform: translateX(60px); } }
+.art-drift { animation: art-drift 14s ease-in-out infinite alternate; }
+@media (prefers-reduced-motion: reduce) {
+  .pp-walkin, .pp-popin, .pp-steps, .pp-breathe, .pp-head, .pp-blink, .pp-wave, .pp-swing, .pp-leg-a, .pp-leg-b,
+  .art-sway, .art-bob, .art-glow, .art-breathe, .art-tail, .art-hop, .art-drift { animation: none; }
+}

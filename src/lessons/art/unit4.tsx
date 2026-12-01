@@ -12,13 +12,13 @@ const Waves = ({ y, c = "#2f86c8" }: { y: number; c?: string }) => (
   <path className="art-wave" d={`M-20 ${y} ${[...Array(12)].map((_, i) => `q 10 -8 20 0 q 10 8 20 0`).join(" ")} L460 260 L-20 260Z`} fill={c} />
 );
 const Shark = ({ x, y, s = 1 }: { x: number; y: number; s?: number }) => (
-  <g transform={`translate(${x} ${y}) scale(${s})`}>
+  <g transform={`translate(${x} ${y}) scale(${s})`}><g className="art-drift" style={{ animationDuration: "6s" }}>
     <path d="M-40 0 Q0 -22 40 0 Q0 12 -40 0Z" fill="#7b8a99" />
     <path d="M-4 -12 L6 -34 L14 -10Z" fill="#6b7a89" />
     <path d="M-40 0 L-56 -14 L-52 0 L-56 14Z" fill="#6b7a89" />
     <circle cx="28" cy="-4" r="2" fill="#222" />
     <path d="M24 4 L36 2" stroke="#fff" strokeWidth="1.5" />
-  </g>
+  </g></g>
 );
 const Island = ({ x, y }: { x: number; y: number }) => (
   <g transform={`translate(${x} ${y})`}>
@@ -34,16 +34,16 @@ const Boat = ({ x, y }: { x: number; y: number }) => (
   </g>
 );
 const Carpet = ({ x, y }: { x: number; y: number }) => (
-  <g className="art-bob" transform={`translate(${x} ${y})`}>
+  <g transform={`translate(${x} ${y})`}><g className="art-bob">
     <path d="M-60 0 Q-30 -8 0 0 T60 0 L56 12 Q28 4 0 12 T-64 12Z" fill="#c0392b" />
     <path d="M-56 4 Q-28 -3 0 4 T56 4" stroke="#f2c14e" strokeWidth="2" fill="none" />
     {[-60, -40, -20, 0, 20, 40, 58].map((t) => <path key={t} d={`M${t} 12 l-2 6`} stroke="#f2c14e" strokeWidth="1.5" />)}
-  </g>
+  </g></g>
 );
 /** a cartoon sailor-adventurer with turban (our own design) */
 const Sailor = ({ x, y, s = 1 }: { x: number; y: number; s?: number }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
-    <Person x={0} y={0} kind="boy" top="#f0a830" bottom="#3a7d44" skin={1} armUp="right" />
+    <Person x={0} y={0} enter="pop" kind="boy" top="#f0a830" bottom="#3a7d44" skin={1} armUp="right" />
     <path d="M-13 -100 Q0 -118 13 -100 Q0 -96 -13 -100Z" fill="#fff" stroke="#ddd" />
     <circle cx="0" cy="-104" r="3" fill="#c0392b" />
   </g>
@@ -92,30 +92,30 @@ export function SindbadSea() {
 }
 
 const Bee = ({ x, y, s = 1, crown = false }: { x: number; y: number; s?: number; crown?: boolean }) => (
-  <g transform={`translate(${x} ${y}) scale(${s})`}>
+  <g transform={`translate(${x} ${y}) scale(${s})`}><g className="art-bob" style={{ animationDelay: `${-(x % 7) / 3}s`, animationDuration: "1.3s" }}>
     <ellipse className="art-flap" cx="-3" cy="-10" rx="6" ry="9" fill="#e3f4fb" opacity=".9" />
     <ellipse cx="0" cy="0" rx="12" ry="9" fill="#f6c431" />
     <path d="M-4 -8 L-4 8 M4 -8 L4 8" stroke="#2b2b2b" strokeWidth="3" />
     <circle cx="12" cy="-2" r="6" fill="#2b2b2b" /><circle cx="14" cy="-3" r="1.5" fill="#fff" />
     {crown && <path d="M6 -10 L8 -18 L11 -12 L14 -19 L16 -12 L19 -18 L19 -9Z" fill="#f2c14e" stroke="#c9a227" />}
-  </g>
+  </g></g>
 );
 const Bear = ({ x, y, s = 1, lying = false, sad = false }: { x: number; y: number; s?: number; lying?: boolean; sad?: boolean }) => {
   const f = "#9b6a3c", l = "#c9965f";
   return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <g transform={`translate(${x} ${y}) scale(${s})`}><g className="art-breathe">
       {lying ? <ellipse cx="20" cy="-16" rx="46" ry="18" fill={f} /> : <>
         <ellipse cx="0" cy="-40" rx="28" ry="34" fill={f} /><ellipse cx="0" cy="-34" rx="16" ry="20" fill={l} />
         <rect x="-22" y="-14" width="14" height="14" rx="6" fill={f} /><rect x="8" y="-14" width="14" height="14" rx="6" fill={f} />
       </>}
-      <g transform={`translate(${lying ? -20 : 0} ${lying ? -26 : -84})`}>
+      <g transform={`translate(${lying ? -20 : 0} ${lying ? -26 : -84})`}><g className="pp-head">
         <circle cx="-15" cy="-14" r="8" fill={f} /><circle cx="15" cy="-14" r="8" fill={f} />
         <circle r="20" fill={f} /><ellipse cx="0" cy="6" rx="9" ry="7" fill={l} /><ellipse cx="0" cy="2" rx="4" ry="3" fill="#2b2b2b" />
         {lying ? <><path d="M-10 -4 Q-6 -1 -2 -4 M2 -4 Q6 -1 10 -4" stroke="#2b2b2b" strokeWidth="1.6" fill="none" /></>
           : <><circle cx="-7" cy="-5" r="2.3" fill="#2b2b2b" /><circle cx="7" cy="-5" r="2.3" fill="#2b2b2b" /></>}
         <path d={sad ? "M-4 12 Q0 9 4 12" : "M-4 10 Q0 13 4 10"} stroke="#2b2b2b" strokeWidth="1.4" fill="none" />
-      </g>
-    </g>
+      </g></g>
+    </g></g>
   );
 };
 const Hive = ({ x, y }: { x: number; y: number }) => (

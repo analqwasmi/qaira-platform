@@ -1,5 +1,5 @@
 /* Shared pieces for QAIRA's illustrations. */
-import type { ReactElement } from "react";
+import type { CSSProperties, ReactElement } from "react";
 
 const SKIN = ["#F2C9A0", "#E0AC7E", "#C98E62"];
 
@@ -8,25 +8,42 @@ type PersonProps = {
   kind: "man" | "woman" | "boy" | "girl";
   top: string; bottom?: string; skin?: number; hair?: string;
   armUp?: "left" | "right" | "both"; hold?: ReactElement; flip?: boolean;
+  /** how the figure arrives: walks in from the nearer edge (default), or pops up in place */
+  enter?: "walk" | "pop";
 };
 
 /** A standing figure, feet at (x, y). Height is 100 units at s=1 (children are drawn smaller by the caller). */
-export function Person({ x, y, s = 1, kind, top, bottom = "#36485f", skin = 0, hair = "#3b2a20", armUp, hold, flip }: PersonProps) {
+export function Person({ x, y, s = 1, kind, top, bottom = "#36485f", skin = 0, hair = "#3b2a20", armUp, hold, flip, enter = "walk" }: PersonProps) {
   const sk = SKIN[skin];
   const woman = kind === "woman", girl = kind === "girl", kid = kind === "boy" || kind === "girl";
-  const arm = (side: 1 | -1, up: boolean) => (
-    <path d={up ? `M${side * 13} -70 Q${side * 22} -88 ${side * 18} -104` : `M${side * 13} -70 Q${side * 19} -56 ${side * 17} -44`}
-      stroke={top} strokeWidth="8" strokeLinecap="round" fill="none" />
-  );
-  const hand = (side: 1 | -1, up: boolean) => <circle cx={side * (up ? 18 : 17)} cy={up ? -106 : -42} r="4.2" fill={sk} />;
   const lu = armUp === "left" || armUp === "both", ru = armUp === "right" || armUp === "both";
+  // a raised arm waves (unless it holds something); a lowered arm swings a little
+  const arm = (side: 1 | -1, up: boolean) => (
+    <g className={up ? (hold ? "" : "pp-wave") : "pp-swing"} style={{ animationDelay: `${d + (side > 0 ? 0.3 : 0)}s`, transformOrigin: up ? "50% 100%" : "50% 0%" }}>
+      <path d={up ? `M${side * 13} -70 Q${side * 22} -88 ${side * 18} -104` : `M${side * 13} -70 Q${side * 19} -56 ${side * 17} -44`}
+        stroke={top} strokeWidth="8" strokeLinecap="round" fill="none" />
+      <circle cx={side * (up ? 18 : 17)} cy={up ? -106 : -42} r="4.2" fill={sk} />
+    </g>
+  );
+  // stagger figures so they don't move in lockstep
+  const d = -((x * 7 + y * 3) % 23) / 10;
+  const fromLeft = x < 200, dist = fromLeft ? -(x + 60) : 460 - x;
+  const walkDelay = (fromLeft ? x : 400 - x) / 400 * 0.5;
+  const walking = enter === "walk";
   return (
-    <g transform={`translate(${x} ${y}) scale(${(flip ? -1 : 1) * s} ${s})`}>
+    <g transform={`translate(${x} ${y})`}>
+    <g className={walking ? "pp-walkin" : "pp-popin"} style={{ "--pp-dx": `${dist}px`, animationDelay: `${walkDelay}s` } as CSSProperties}>
+    <g className={walking ? "pp-steps" : ""} style={{ animationDelay: `${walkDelay}s` }}>
+    <g className="pp-breathe" style={{ animationDelay: `${d}s` }}>
+    <g transform={`scale(${(flip ? -1 : 1) * s} ${s})`}>
       {/* legs */}
       {woman ? null : <>
-        <rect x="-10" y="-40" width="8" height="38" rx="3" fill={girl ? sk : bottom} />
-        <rect x="2" y="-40" width="8" height="38" rx="3" fill={girl ? sk : bottom} />
-        <ellipse cx="-6" cy="-1" rx="7" ry="3.5" fill="#2a2a2a" /><ellipse cx="6" cy="-1" rx="7" ry="3.5" fill="#2a2a2a" />
+        <g className={walking ? "pp-leg-a" : ""} style={{ animationDelay: `${walkDelay}s` }}>
+          <rect x="-10" y="-40" width="8" height="38" rx="3" fill={girl ? sk : bottom} /><ellipse cx="-6" cy="-1" rx="7" ry="3.5" fill="#2a2a2a" />
+        </g>
+        <g className={walking ? "pp-leg-b" : ""} style={{ animationDelay: `${walkDelay}s` }}>
+          <rect x="2" y="-40" width="8" height="38" rx="3" fill={girl ? sk : bottom} /><ellipse cx="6" cy="-1" rx="7" ry="3.5" fill="#2a2a2a" />
+        </g>
       </>}
       {/* body */}
       {woman ? <path d="M-14 -76 Q0 -80 14 -76 L22 -2 Q0 2 -22 -2 Z" fill={top} />
@@ -36,9 +53,10 @@ export function Person({ x, y, s = 1, kind, top, bottom = "#36485f", skin = 0, h
           {kind === "boy" && <rect x="-13" y="-44" width="26" height="12" rx="3" fill={bottom} />}
         </>}
       {woman && <><ellipse cx="-8" cy="-1" rx="7" ry="3.5" fill="#2a2a2a" /><ellipse cx="8" cy="-1" rx="7" ry="3.5" fill="#2a2a2a" /></>}
-      {arm(-1, lu)}{arm(1, ru)}{hand(-1, lu)}{hand(1, ru)}
+      {arm(-1, lu)}{arm(1, ru)}
       {/* neck + head */}
       <rect x="-4" y="-82" width="8" height="8" fill={sk} />
+      <g className="pp-head" style={{ animationDelay: `${d * 1.3}s` }}>
       {woman ? <>
         <path d="M-15 -86 Q-17 -112 0 -113 Q17 -112 15 -86 Q14 -74 0 -72 Q-14 -74 -15 -86Z" fill={hair === "#3b2a20" ? "#7b4f8a" : hair} />
         <ellipse cx="0" cy="-92" rx="9.5" ry="11" fill={sk} />
@@ -49,10 +67,15 @@ export function Person({ x, y, s = 1, kind, top, bottom = "#36485f", skin = 0, h
         {kind === "man" && <path d="M-5 -87 Q0 -85 5 -87" stroke={hair} strokeWidth="2.2" strokeLinecap="round" fill="none" />}
       </>}
       {/* face */}
-      <circle cx="-3.8" cy="-93" r="1.3" fill="#2b2b2b" /><circle cx="3.8" cy="-93" r="1.3" fill="#2b2b2b" />
+      <g className="pp-blink" style={{ animationDelay: `${d * 2}s` }}><circle cx="-3.8" cy="-93" r="1.3" fill="#2b2b2b" /><circle cx="3.8" cy="-93" r="1.3" fill="#2b2b2b" /></g>
       <path d="M-3.5 -88.5 Q0 -86 3.5 -88.5" stroke="#9a4a3a" strokeWidth="1.3" strokeLinecap="round" fill="none" />
       <circle cx="-6.5" cy="-89.5" r="1.8" fill="#f19b8b" opacity=".45" /><circle cx="6.5" cy="-89.5" r="1.8" fill="#f19b8b" opacity=".45" />
+      </g>
       {hold}
+    </g>
+    </g>
+    </g>
+    </g>
     </g>
   );
 }

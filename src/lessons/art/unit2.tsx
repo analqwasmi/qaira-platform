@@ -5,11 +5,11 @@ const V = { viewBox: "0 0 400 250", preserveAspectRatio: "xMidYMid slice", class
 
 export function Tree({ x, y, s = 1, c = "#4e9530" }: { x: number; y: number; s?: number; c?: string }) {
   return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <g transform={`translate(${x} ${y}) scale(${s})`}><g className="art-sway" style={{ animationDelay: `${-(x % 9) / 3}s` }}>
       <rect x="-5" y="-40" width="10" height="40" rx="3" fill="#7a4e2d" />
       <circle cx="0" cy="-58" r="24" fill={c} /><circle cx="-16" cy="-44" r="16" fill={c} /><circle cx="16" cy="-44" r="16" fill={c} />
       <circle cx="-6" cy="-64" r="10" fill="#ffffff" opacity=".08" />
-    </g>
+    </g></g>
   );
 }
 
@@ -17,15 +17,15 @@ export function Tree({ x, y, s = 1, c = "#4e9530" }: { x: number; y: number; s?:
 export function Lion({ x, y, s = 1, mane = true, sad = false, lying = false }: { x: number; y: number; s?: number; mane?: boolean; sad?: boolean; lying?: boolean }) {
   const fur = "#e8a94a", dark = "#b8662a";
   return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <g transform={`translate(${x} ${y}) scale(${s})`}><g className="art-breathe">
       {/* body */}
       {lying ? <ellipse cx="26" cy="-14" rx="44" ry="15" fill={fur} />
         : <><ellipse cx="0" cy="-30" rx="26" ry="22" fill={fur} />
           {[-16, -6, 6, 16].map((lx) => <rect key={lx} x={lx - 4} y="-16" width="8" height="16" rx="4" fill={fur} />)}</>}
-      <path d={lying ? "M68 -16 Q86 -30 82 -44" : "M24 -32 Q44 -40 40 -58"} stroke={fur} strokeWidth="4" fill="none" strokeLinecap="round" />
-      <circle cx={lying ? 82 : 40} cy={lying ? -46 : -60} r="5" fill={dark} />
+      <g className="art-tail"><path d={lying ? "M68 -16 Q86 -30 82 -44" : "M24 -32 Q44 -40 40 -58"} stroke={fur} strokeWidth="4" fill="none" strokeLinecap="round" />
+      <circle cx={lying ? 82 : 40} cy={lying ? -46 : -60} r="5" fill={dark} /></g>
       {/* head */}
-      <g transform={`translate(0 ${lying ? -22 : -56})`}>
+      <g transform={`translate(0 ${lying ? -22 : -56})`}><g className="pp-head">
         {mane && [...Array(12)].map((_, i) => <circle key={i} cx={Math.cos((i / 12) * Math.PI * 2) * 22} cy={Math.sin((i / 12) * Math.PI * 2) * 22} r="10" fill={dark} />)}
         {mane && <circle r="24" fill={dark} />}
         <circle cx="-13" cy="-14" r="6" fill={fur} /><circle cx="13" cy="-14" r="6" fill={fur} />
@@ -35,14 +35,14 @@ export function Lion({ x, y, s = 1, mane = true, sad = false, lying = false }: {
         <ellipse cx="0" cy="4" rx="7" ry="5" fill="#f7d49a" />
         <path d="M-3 2 L3 2 L0 5 Z" fill="#6b3a2a" />
         <path d={sad ? "M-4 10 Q0 7 4 10" : "M-4 8 Q0 11 4 8"} stroke="#6b3a2a" strokeWidth="1.4" fill="none" strokeLinecap="round" />
-      </g>
-    </g>
+      </g></g>
+    </g></g>
   );
 }
 
 export function Bird({ x, y, s = 1, flying = false, c = "#8a6a4a" }: { x: number; y: number; s?: number; flying?: boolean; c?: string }) {
   return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <g transform={`translate(${x} ${y}) scale(${s})`}><g className={flying ? "art-bob" : "art-hop"}>
       <path d="M-14 2 L-24 -2 L-22 6Z" fill={c} />
       <ellipse cx="0" cy="0" rx="14" ry="9" fill={c} />
       <ellipse cx="2" cy="3" rx="8" ry="5" fill="#f2e2c4" />
@@ -53,7 +53,7 @@ export function Bird({ x, y, s = 1, flying = false, c = "#8a6a4a" }: { x: number
       {flying
         ? <path className="art-flap" d="M-4 -4 Q-2 -26 10 -22 Q6 -10 4 -4Z" fill="#6d5238" />
         : <path d="M-8 -2 Q2 -8 8 0 Q0 4 -8 -2Z" fill="#6d5238" />}
-    </g>
+    </g></g>
   );
 }
 
