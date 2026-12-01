@@ -92,3 +92,21 @@ input[type="range"] { accent-color: var(--color-gold); }
 .rise-2 { animation-delay: .12s; } .rise-3 { animation-delay: .24s; } .rise-4 { animation-delay: .36s; }
 @media (prefers-reduced-motion: reduce) { .rise { animation: none; } html { scroll-behavior: auto; } }
 @keyframes shake { 0%,100% { transform: none; } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+
+/* Code-made lesson videos (src/lessons/AnimVideo.tsx) */
+@keyframes av-pop { from { opacity: 0; transform: scale(.55); } 70% { transform: scale(1.06); } to { opacity: 1; transform: none; } }
+.av-pop { animation: av-pop .7s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes av-rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+.av-rise { animation: av-rise .8s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes av-bob { 0%,100% { translate: 0 0; } 50% { translate: 0 -8px; } }
+.av-bob { animation: av-pop .7s cubic-bezier(.2,.8,.2,1) both, av-bob 3s ease-in-out 1s infinite; }
+@keyframes av-stroke { from { stroke-dashoffset: 1600; } to { stroke-dashoffset: 0; } }
+@keyframes av-fill { from { fill: transparent; } to { fill: var(--color-gold-soft); } }
+.av-draw { fill: transparent; stroke-dasharray: 1600; stroke-dashoffset: 1600; animation: av-stroke 2.2s ease-in-out .3s forwards, av-fill .8s ease 2.3s forwards; }
+@keyframes av-join { from { gap: 2.5rem; opacity: 1; } 60% { gap: 0; opacity: 1; } to { gap: 0; opacity: 0; } }
+.av-join { gap: 2.5rem; animation: av-join 1.6s ease-in-out both; }
+@keyframes av-after { from { opacity: 0; transform: scale(.8); } to { opacity: 1; transform: none; } }
+.av-after { animation: av-after .7s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes av-glow { 0%,100% { opacity: .35; } 50% { opacity: .6; } }
+.av-glow { background: radial-gradient(50% 60% at 50% 100%, rgba(176,141,87,.4), transparent); animation: av-glow 6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .av-pop, .av-rise, .av-bob, .av-join, .av-after, .av-glow { animation-duration: .01s; animation-delay: 0s !important; } .av-draw { animation: av-fill .01s forwards; } }

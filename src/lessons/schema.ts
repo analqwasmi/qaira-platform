@@ -11,9 +11,22 @@ export type Question =
   | (QBase & { type: "trace"; letter: string })
   | (QBase & { type: "fill"; sentence: string; options: string[]; optionsAudio?: string[]; answer: number }); // sentence contains ___
 
+/** One shot of a code-made animated video ("anim" step). The narration (say/audio) drives the timing. */
+export type Scene = {
+  kind: "title" | "letter" | "word" | "build" | "row";
+  say?: string; audio?: string; dialect?: "jo"; dur?: number; // dur = minimum seconds on screen
+  text?: string; emoji?: string;          // title, word, build (the joined word)
+  letter?: string; forms?: string[];      // letter: drawn stroke by stroke, then its forms
+  hl?: string;                            // word/row: part of the text shown in gold
+  parts?: string[];                       // build: syllables that slide together into `text`
+  items?: { emoji?: string; text?: string }[]; // row
+  stop?: Question;                        // pause after this shot and ask
+};
+
 export type Step =
   | { type: "say"; title?: string; text: string; say?: string; audio?: string; image?: string; emoji?: string }
   | { type: "video"; src: string; poster?: string; caption?: string; stops: { at: number; q: Question }[] }
+  | { type: "anim"; title?: string; scenes: Scene[] }
   | { type: "question"; q: Question }
   | { type: "quiz"; title?: string; questions: Question[]; pass?: number };
 
@@ -26,6 +39,7 @@ export function allQuestions(l: Lesson): Question[] {
     if (s.type === "question") out.push(s.q);
     if (s.type === "quiz") out.push(...s.questions);
     if (s.type === "video") out.push(...s.stops.map((x) => x.q));
+    if (s.type === "anim") out.push(...s.scenes.flatMap((x) => (x.stop ? [x.stop] : [])));
   }
   return out;
 }
@@ -38,8 +52,9 @@ export function validateLesson(x: unknown): string | null {
   if (!l || typeof l !== "object" || !Array.isArray(l.steps) || l.steps.length === 0) return "steps[] is required";
   const ids = new Set<string>();
   for (const [i, s] of l.steps.entries()) {
-    if (!["say", "video", "question", "quiz"].includes(s.type)) return `step ${i + 1}: unknown type`;
-    const qs = s.type === "question" ? [s.q] : s.type === "quiz" ? s.questions : s.type === "video" ? s.stops.map((t) => t.q) : [];
+    if (!["say", "video", "anim", "question", "quiz"].includes(s.type)) return `step ${i + 1}: unknown type`;
+    const qs = s.type === "question" ? [s.q] : s.type === "quiz" ? s.questions : s.type === "video" ? s.stops.map((t) => t.q) : s.type === "anim" ? s.scenes.flatMap((t) => (t.stop ? [t.stop] : [])) : [];
+    if (s.type === "anim" && (!Array.isArray(s.scenes) || !s.scenes.length)) return `step ${i + 1}: anim needs scenes[]`;
     for (const q of qs) {
       if (!q?.id || !q.type || !q.prompt) return `step ${i + 1}: question needs id, type, prompt`;
       if (ids.has(q.id)) return `duplicate question id "${q.id}"`;

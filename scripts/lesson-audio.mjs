@@ -32,7 +32,8 @@ const items = [];
 for (const s of lesson.steps) {
   const reg = s.dialect === "jo" ? "jo" : "fusha";
   if (s.type === "say") items.push([s, s.say ?? s.text, reg]);
-  const qs = s.type === "question" ? [s.q] : s.type === "quiz" ? s.questions : s.type === "video" ? s.stops.map((x) => x.q) : [];
+  if (s.type === "anim") for (const sc of s.scenes) if (sc.say) items.push([sc, sc.say, sc.dialect === "jo" ? "jo" : "fusha"]);
+  const qs = s.type === "question" ? [s.q] : s.type === "quiz" ? s.questions : s.type === "video" ? s.stops.map((x) => x.q) : s.type === "anim" ? s.scenes.flatMap((x) => (x.stop ? [x.stop] : [])) : [];
   for (const q of qs) {
     items.push([q, q.say ?? q.prompt, q.dialect === "jo" ? "jo" : reg]);
     // Tile clips so children who can't read yet hear each option (always Fusha: these are lesson words).

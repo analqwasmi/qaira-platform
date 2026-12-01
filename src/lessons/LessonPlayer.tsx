@@ -5,6 +5,7 @@ import type { Lesson, Question, Step } from "./schema";
 import { allQuestions, reviewable } from "./schema";
 import QuestionView, { SpeakButton } from "./Question";
 import { speak, stopSpeaking } from "./speak";
+import AnimStep from "./AnimVideo";
 import type { LabProps } from "@/labs/types";
 
 const L = (lang: "ar" | "en", ar: string, en: string) => (lang === "ar" ? ar : en);
@@ -66,6 +67,7 @@ export default function LessonPlayer({ lesson, onComplete }: { lesson: Lesson } 
 function StepView({ s, lang, onNext, record }: { s: Step; lang: "ar" | "en"; onNext: (quiz?: number) => void; record: (q: Question, ok: boolean) => void }) {
   if (s.type === "say") return <SayStep s={s} lang={lang} onNext={() => onNext()} />;
   if (s.type === "question") return <QuestionView q={s.q} lang={lang} onDone={(ok) => { record(s.q, ok); onNext(); }} />;
+  if (s.type === "anim") return <AnimStep s={s} lang={lang} onNext={() => onNext()} record={record} />;
   if (s.type === "video") return <VideoStep s={s} lang={lang} onNext={() => onNext()} record={record} />;
   return <QuizStep s={s} lang={lang} onNext={onNext} record={record} />;
 }
