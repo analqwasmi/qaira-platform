@@ -1,0 +1,116 @@
+/* Kid-friendly look for lesson videos (AnimVideo). Everything is scoped under .kv. */
+@font-face {
+  font-family: "Baloo Bhaijaan 2";
+  src: url("/fonts/baloo-bhaijaan2-arabic.woff2") format("woff2");
+  font-weight: 400 800; font-style: normal; font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC;
+}
+.kv { font-family: "Baloo Bhaijaan 2", "IBM Plex Sans Arabic", system-ui, sans-serif; }
+.kv-font { font-family: "Baloo Bhaijaan 2", "IBM Plex Sans Arabic", system-ui, sans-serif; }
+
+/* chunky text with a white outline and a soft drop */
+.kv-txt {
+  font-weight: 800; color: var(--kv-ink);
+  text-shadow:
+    .45cqh .45cqh 0 #fff, -.45cqh .45cqh 0 #fff, .45cqh -.45cqh 0 #fff, -.45cqh -.45cqh 0 #fff,
+    0 .6cqh 0 #fff, 0 -.6cqh 0 #fff, .6cqh 0 0 #fff, -.6cqh 0 0 #fff,
+    0 1.4cqh 0 rgba(0,0,0,.12);
+}
+.kv-hi-in { color: var(--kv-hi); }
+.kv-hi { color: var(--kv-hi); display: inline-block; animation: kv-jelly 1.6s ease-in-out 1s infinite; }
+
+/* --- entrances */
+@keyframes kv-pop { 0% { opacity: 0; transform: scale(.3) rotate(-8deg); } 60% { opacity: 1; transform: scale(1.12) rotate(3deg); } 80% { transform: scale(.95) rotate(-1deg); } 100% { opacity: 1; transform: none; } }
+.kv-pop { animation: kv-pop .75s cubic-bezier(.2,.9,.3,1.2) both; }
+@keyframes kv-rise { from { opacity: 0; transform: translateY(6cqh) scale(.9); } to { opacity: 1; transform: none; } }
+.kv-rise { animation: kv-rise .7s cubic-bezier(.2,.9,.3,1.15) both; }
+@keyframes kv-drop { 0% { opacity: 0; transform: translateY(-40cqh); } 65% { opacity: 1; transform: translateY(2cqh); } 85% { transform: translateY(-1cqh); } 100% { opacity: 1; transform: none; } }
+.kv-drop { animation: kv-drop .9s cubic-bezier(.3,.8,.3,1) both; }
+@keyframes kv-fly-r { from { opacity: 0; transform: translateX(60cqh) rotate(20deg); } 70% { opacity: 1; transform: translateX(-2cqh) rotate(-4deg); } to { opacity: 1; transform: none; } }
+@keyframes kv-fly-l { from { opacity: 0; transform: translateX(-60cqh) rotate(-20deg); } 70% { opacity: 1; transform: translateX(2cqh) rotate(4deg); } to { opacity: 1; transform: none; } }
+.kv-fly-r { animation: kv-fly-r .8s cubic-bezier(.2,.8,.3,1) both; }
+.kv-fly-l { animation: kv-fly-l .8s cubic-bezier(.2,.8,.3,1) both; }
+
+/* --- idle motion */
+@keyframes kv-bob { 0%,100% { translate: 0 0; } 50% { translate: 0 -2.2cqh; } }
+.kv-bob { animation: kv-bob 2.6s ease-in-out infinite; }
+@keyframes kv-jelly { 0%,100% { transform: scale(1); } 10% { transform: scale(1.18, .86); } 20% { transform: scale(.9, 1.12); } 30% { transform: scale(1.06, .95); } 40% { transform: scale(1); } }
+.kv-jelly { animation: kv-jelly 2.4s ease-in-out infinite; }
+@keyframes kv-wiggle { 0%,100% { rotate: 0deg; } 25% { rotate: -6deg; } 75% { rotate: 6deg; } }
+.kv-wiggle { animation: kv-wiggle 1.8s ease-in-out infinite; }
+@keyframes kv-spin { to { rotate: 360deg; } }
+.kv-rays { animation: kv-spin 24s linear infinite; }
+@keyframes kv-pulse { 0%,100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255,213,74,.7); } 50% { transform: scale(1.07); box-shadow: 0 0 0 3cqh rgba(255,213,74,0); } }
+.kv-pulse { animation: kv-pulse 1.8s ease-in-out infinite; }
+
+/* --- backdrop */
+@keyframes kv-drift { from { transform: translateX(-30%); } to { transform: translateX(130%); } }
+.kv-cloud { animation: kv-drift linear infinite; }
+@keyframes kv-twinkle { 0%,100% { opacity: .25; transform: scale(.7); } 50% { opacity: 1; transform: scale(1.15); } }
+.kv-twinkle { transform-box: fill-box; transform-origin: center; animation: kv-twinkle 2.4s ease-in-out infinite; }
+@keyframes kv-bubble { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: .9; } 100% { transform: translateY(-900px); opacity: 0; } }
+.kv-bubble { animation: kv-bubble linear infinite; }
+
+/* --- shot transitions */
+@keyframes kv-iris { from { clip-path: circle(0% at 50% 50%); } to { clip-path: circle(120% at 50% 50%); } }
+@keyframes kv-slide { from { clip-path: inset(0 0 0 100% round 6cqh); transform: translateX(-8cqh); } to { clip-path: inset(0 0 0 0 round 0); transform: none; } }
+@keyframes kv-zoomin { from { opacity: 0; transform: scale(1.35) rotate(4deg); } to { opacity: 1; transform: none; } }
+.kv-in-0 { animation: kv-iris .7s cubic-bezier(.5,0,.2,1) both; }
+.kv-in-1 { animation: kv-slide .65s cubic-bezier(.5,0,.2,1) both; }
+.kv-in-2 { animation: kv-zoomin .6s cubic-bezier(.3,.8,.3,1) both; }
+
+/* Ken Burns for illustrations */
+@keyframes kv-kb-a { from { transform: scale(1.18) translate(3%, 2%); } to { transform: scale(1.02) translate(-1%, 0); } }
+@keyframes kv-kb-b { from { transform: scale(1.02) translate(-2%, 1%); } to { transform: scale(1.16) translate(2%, -2%); } }
+@keyframes kv-kb-in { from { transform: scale(1.08); } to { transform: scale(1.5); } }
+.kv-kb-in { animation: kv-kb-in 7s cubic-bezier(.3,0,.3,1) both; }
+.kv-kb-a { animation: kv-kb-a 9s ease-out both; }
+.kv-kb-b { animation: kv-kb-b 9s ease-out both; }
+
+/* build: syllables snap together */
+@keyframes kv-snap { from { gap: 4cqh; } to { gap: 0; } }
+.kv-snap { animation: kv-snap .6s cubic-bezier(.6,0,.3,1.4) both; }
+@keyframes kv-flash { 0% { filter: brightness(1); transform: scale(1); } 40% { filter: brightness(1.5); transform: scale(1.12); } 100% { filter: brightness(1); transform: scale(1); } }
+.kv-flash { animation: kv-flash .7s ease-out both; }
+@keyframes kv-fadeout { to { opacity: 0; transform: scale(.85); } }
+.kv-fadeout { animation: kv-fadeout .45s ease-in both; }
+
+/* letter drawing */
+@keyframes kv-stroke { from { stroke-dashoffset: 2000; } to { stroke-dashoffset: 0; } }
+@keyframes kv-fillin { from { fill-opacity: 0; } to { fill-opacity: 1; } }
+.kv-draw { fill-opacity: 0; stroke-dasharray: 2000; stroke-dashoffset: 2000; animation: kv-stroke 2s ease-in-out .3s forwards, kv-fillin .7s ease 2.1s forwards; }
+
+/* confetti */
+@keyframes kv-confetti { 0% { opacity: 1; transform: translate(0, 0) rotate(0); } 100% { opacity: 0; transform: translate(var(--x), var(--y)) rotate(var(--r)); } }
+.kv-piece { position: absolute; left: 50%; top: 45%; width: 1.6cqh; height: 2.6cqh; border-radius: .4cqh; animation: kv-confetti var(--d) cubic-bezier(.15,.7,.4,1) var(--w) both; }
+@keyframes kv-star { 0% { opacity: 0; transform: scale(0) rotate(-90deg); } 60% { opacity: 1; transform: scale(1.3) rotate(10deg); } 100% { opacity: 1; transform: none; } }
+.kv-star { animation: kv-star .6s cubic-bezier(.3,1.4,.5,1) both; }
+
+/* mascot */
+@keyframes kv-blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+.kv-eye { transform-box: fill-box; transform-origin: center; animation: kv-blink 4.2s infinite; }
+@keyframes kv-talk { 0%,100% { transform: scaleY(.25); } 50% { transform: scaleY(1); } }
+.kv-mouth { transform-box: fill-box; transform-origin: top center; transform: scaleY(.25); }
+.kv-talking .kv-mouth { animation: kv-talk .22s ease-in-out infinite; }
+@keyframes kv-wave { 0%,100% { rotate: 0deg; } 50% { rotate: -40deg; } }
+.kv-wing-wave { transform-box: fill-box; transform-origin: 80% 20%; animation: kv-wave .5s ease-in-out infinite; }
+@keyframes kv-hop { 0%,100% { translate: 0 0; } 40% { translate: 0 -3cqh; } }
+.kv-hop { animation: kv-hop .55s ease-in-out infinite; }
+
+/* caption words */
+.kv-word { transition: color .15s, background-color .15s; border-radius: .8cqh; padding: 0 .4cqh; }
+.kv-word-on { color: var(--kv-hi); background: color-mix(in srgb, var(--kv-hi) 14%, transparent); }
+
+@media (prefers-reduced-motion: reduce) {
+  .kv *, .kv { animation-duration: .01s !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; }
+  .kv-draw { stroke-dashoffset: 0; fill-opacity: 1; }
+}
+
+/* highlighted words: outline drawn once from the whole word, underneath the colored letters */
+.kv-stack { display: inline-grid; }
+.kv-stack > span { grid-area: 1 / 1; }
+.kv-stack-fg { text-shadow: none; }
+
+/* song: music notes floating up */
+@keyframes kv-note { 0% { transform: translateY(0) rotate(-10deg); opacity: 0; } 15% { opacity: .9; } 100% { transform: translateY(-70cqh) rotate(14deg); opacity: 0; } }
+.kv-note { animation: kv-note 5s ease-out infinite; }

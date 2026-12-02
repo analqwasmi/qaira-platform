@@ -92,3 +92,83 @@ input[type="range"] { accent-color: var(--color-gold); }
 .rise-2 { animation-delay: .12s; } .rise-3 { animation-delay: .24s; } .rise-4 { animation-delay: .36s; }
 @media (prefers-reduced-motion: reduce) { .rise { animation: none; } html { scroll-behavior: auto; } }
 @keyframes shake { 0%,100% { transform: none; } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+
+/* Code-made lesson videos (src/lessons/AnimVideo.tsx) */
+@keyframes av-pop { from { opacity: 0; transform: scale(.55); } 70% { transform: scale(1.06); } to { opacity: 1; transform: none; } }
+.av-pop { animation: av-pop .7s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes av-rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+.av-rise { animation: av-rise .8s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes av-bob { 0%,100% { translate: 0 0; } 50% { translate: 0 -8px; } }
+.av-bob { animation: av-pop .7s cubic-bezier(.2,.8,.2,1) both, av-bob 3s ease-in-out 1s infinite; }
+@keyframes av-stroke { from { stroke-dashoffset: 1600; } to { stroke-dashoffset: 0; } }
+@keyframes av-fill { from { fill: transparent; } to { fill: var(--color-gold-soft); } }
+.av-draw { fill: transparent; stroke-dasharray: 1600; stroke-dashoffset: 1600; animation: av-stroke 2.2s ease-in-out .3s forwards, av-fill .8s ease 2.3s forwards; }
+@keyframes av-join { from { gap: 2.5rem; opacity: 1; } 60% { gap: 0; opacity: 1; } to { gap: 0; opacity: 0; } }
+.av-join { gap: 2.5rem; animation: av-join 1.6s ease-in-out both; }
+@keyframes av-after { from { opacity: 0; transform: scale(.8); } to { opacity: 1; transform: none; } }
+.av-after { animation: av-after .7s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes av-glow { 0%,100% { opacity: .35; } 50% { opacity: .6; } }
+.av-glow { background: radial-gradient(50% 60% at 50% 100%, rgba(176,141,87,.4), transparent); animation: av-glow 6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .av-pop, .av-rise, .av-bob, .av-join, .av-after, .av-glow { animation-duration: .01s; animation-delay: 0s !important; } .av-draw { animation: av-fill .01s forwards; } }
+@keyframes av-zoom { from { transform: scale(1.12); } to { transform: scale(1); } }
+.av-zoom { animation: av-zoom 6s ease-out both; }
+@keyframes art-spin { to { transform: rotate(360deg); } }
+.art-spin { animation: art-spin 30s linear infinite; }
+@keyframes art-bubble { 0% { transform: translateY(0); opacity: 0; } 30% { opacity: 1; } 100% { transform: translateY(-26px); opacity: 0; } }
+.art-bubble { transform-box: fill-box; animation: art-bubble 2.4s ease-in infinite; }
+@media (prefers-reduced-motion: reduce) { .av-zoom, .art-spin, .art-bubble { animation: none; } }
+@keyframes art-flap { 0%,100% { transform: rotate(0); } 50% { transform: rotate(-35deg); } }
+.art-flap { transform-box: fill-box; transform-origin: 20% 100%; animation: art-flap .5s ease-in-out infinite; }
+@keyframes art-fly { from { transform: translate(-60px, 40px); } to { transform: translate(40px, -10px); } }
+.art-fly { animation: art-fly 5s ease-out both; }
+@keyframes art-drive { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-1.5px); } }
+.art-drive { animation: art-drive .4s linear infinite; }
+@keyframes art-wave { 0%,100% { transform: skewY(0); } 50% { transform: skewY(-4deg); } }
+.art-wave { transform-box: fill-box; transform-origin: left center; animation: art-wave 2.4s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .art-flap, .art-fly, .art-drive, .art-wave { animation: none; } }
+
+/* Animated illustration figures (src/lessons/art/parts.tsx Person) and scene life */
+.pp-walkin, .pp-popin, .pp-steps, .pp-breathe, .pp-head, .pp-blink, .pp-wave, .pp-swing, .pp-leg-a, .pp-leg-b,
+.art-sway, .art-bob, .art-glow, .art-breathe, .art-tail, .art-hop, .art-drift { transform-box: fill-box; }
+@keyframes pp-walkin { from { transform: translateX(var(--pp-dx)); } to { transform: none; } }
+.pp-walkin { animation: pp-walkin 1.9s cubic-bezier(.25,.6,.35,1) both; }
+@keyframes pp-popin { 0% { transform: translateY(14px) scale(.6); opacity: 0; } 60% { transform: translateY(-4px) scale(1.05); opacity: 1; } 100% { transform: none; opacity: 1; } }
+.pp-popin { transform-origin: 50% 100%; animation: pp-popin .8s cubic-bezier(.3,1.3,.5,1) both; }
+@keyframes pp-steps { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+.pp-steps { animation: pp-steps .38s ease-in-out 5; }
+@keyframes pp-leg-a { 0%,100% { transform: rotate(14deg); } 50% { transform: rotate(-14deg); } }
+@keyframes pp-leg-b { 0%,100% { transform: rotate(-14deg); } 50% { transform: rotate(14deg); } }
+.pp-leg-a, .pp-leg-b { transform-origin: 50% 0%; }
+.pp-leg-a { animation: pp-leg-a .38s ease-in-out 5; }
+.pp-leg-b { animation: pp-leg-b .38s ease-in-out 5; }
+@keyframes pp-breathe { 0%,100% { transform: scale(1, 1) rotate(0); } 25% { transform: scale(1.012, .99) rotate(-1.2deg); } 50% { transform: scale(.995, 1.02) rotate(0); } 75% { transform: scale(1.012, .99) rotate(1.2deg); } }
+.pp-breathe { transform-origin: 50% 100%; animation: pp-breathe 3.2s ease-in-out infinite; }
+@keyframes pp-head { 0%,100% { transform: rotate(0); } 30% { transform: rotate(-5deg); } 70% { transform: rotate(4deg); } }
+.pp-head { transform-origin: 50% 100%; animation: pp-head 4.6s ease-in-out infinite; }
+@keyframes pp-blink { 0%,94%,100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
+.pp-blink { transform-origin: 50% 50%; animation: pp-blink 3.8s infinite; }
+@keyframes pp-wave { 0%,100% { transform: rotate(-12deg); } 50% { transform: rotate(16deg); } }
+.pp-wave { animation: pp-wave .9s ease-in-out infinite; }
+@keyframes pp-swing { 0%,100% { transform: rotate(-5deg); } 50% { transform: rotate(5deg); } }
+.pp-swing { animation: pp-swing 2.6s ease-in-out infinite; }
+@keyframes art-sway { 0%,100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+.art-sway { transform-origin: 50% 100%; animation: art-sway 4s ease-in-out infinite; }
+@keyframes art-bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+.art-bob { animation: art-bob 2.4s ease-in-out infinite; }
+@keyframes art-glow { 0%,100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.25, .85); opacity: .7; } }
+.art-glow { transform-origin: 50% 100%; animation: art-glow .5s ease-in-out infinite; }
+@keyframes art-breathe { 0%,100% { transform: scale(1); } 50% { transform: scale(1.03, .98); } }
+.art-breathe { transform-origin: 50% 100%; animation: art-breathe 2.8s ease-in-out infinite; }
+@keyframes art-tail { 0%,100% { transform: rotate(-10deg); } 50% { transform: rotate(14deg); } }
+.art-tail { transform-origin: 0% 100%; animation: art-tail 1.4s ease-in-out infinite; }
+@keyframes art-hop { 0%,60%,100% { transform: translateY(0); } 70% { transform: translateY(-6px); } 80% { transform: translateY(0); } 88% { transform: translateY(-3px); } }
+.art-hop { animation: art-hop 2.2s ease-in-out infinite; }
+@keyframes art-drift { from { transform: translateX(-60px); } to { transform: translateX(60px); } }
+.art-drift { animation: art-drift 14s ease-in-out infinite alternate; }
+@media (prefers-reduced-motion: reduce) {
+  .pp-walkin, .pp-popin, .pp-steps, .pp-breathe, .pp-head, .pp-blink, .pp-wave, .pp-swing, .pp-leg-a, .pp-leg-b,
+  .art-sway, .art-bob, .art-glow, .art-breathe, .art-tail, .art-hop, .art-drift { animation: none; }
+}
+@keyframes art-paint { 0%,100% { transform: translate(0, 0); } 25% { transform: translate(5px, 6px); } 50% { transform: translate(-3px, 10px); } 75% { transform: translate(6px, 2px); } }
+.art-paint { animation: art-paint 1.6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .art-paint { animation: none; } }

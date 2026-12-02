@@ -1,0 +1,346 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يتمثّل آداب الحوار: الاستئذان قبل التحدّث.",
+  "يبني محتوى تحدّثه من صور ويكوّن قصّة.",
+  "يتحدّث بثقة عن حبّه لوطنه الأردنّ."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا يا بطل! اليوم رح نتأمّل صور ونحكي قصّة عن أسد بحبّ وطنه.",
+   "title": "أَتَحَدَّثُ بِطَلاقَةٍ",
+   "emoji": "👋",
+   "dialect": "jo",
+   "audio": "/lessons/1-arabic/g1t1/a0688.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: الأسد يحبّ وطنه",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "الأسد يحبّ وطنه",
+     "say": "يلّا نتفرّج! هاد فيديو عن أسد بحبّ غابته.",
+     "emoji": "🎬",
+     "dialect": "jo",
+     "audio": "/lessons/1-arabic/g1t1/a0689.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "في الغابة",
+     "say": "عائلةُ الأسودِ تعيشُ في الغابة، قربَ الماءِ والأشجار.",
+     "art": "lion-forest",
+     "audio": "/lessons/1-arabic/g1t1/a0690.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "في الشاحنة",
+     "say": "أخذَ الصيّادونَ أسداً في قفصٍ على شاحنة، بعيداً عن غابتِه.",
+     "stop": {
+      "id": "g1ar1-speak2-v1",
+      "type": "choice",
+      "prompt": "إلى أين أُخِذَ الأسد؟",
+      "options": [
+       {
+        "emoji": "🌳",
+        "text": "إِلَى الْغَابَة",
+        "audio": "/lessons/1-arabic/g1t1/a0696.mp3"
+       },
+       {
+        "emoji": "🚚",
+        "text": "بَعِيداً عَنْ غَابَتِهِ",
+        "audio": "/lessons/1-arabic/g1t1/a0697.mp3"
+       }
+      ],
+      "answer": 1,
+      "audio": "/lessons/1-arabic/g1t1/a0695.mp3"
+     },
+     "art": "lion-truck",
+     "audio": "/lessons/1-arabic/g1t1/a0691.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "يحلم بوطنه",
+     "say": "الأسدُ في حديقةِ الحيوانات، يحلمُ بالعودةِ إلى وطنِه الغابة.",
+     "art": "lion-zoo",
+     "audio": "/lessons/1-arabic/g1t1/a0692.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "وأنا أحبّ وطني",
+     "say": "وأنا أحبُّ وطني الأردنّ، مثلَ ما يحبُّ الأسدُ غابتَه.",
+     "stop": {
+      "id": "g1ar1-speak2-v2",
+      "type": "choice",
+      "prompt": "ماذا نستأذنُ قبلَه؟",
+      "options": [
+       {
+        "text": "قَبْلَ التَّحَدُّثِ",
+        "audio": "/lessons/1-arabic/g1t1/a0699.mp3"
+       },
+       {
+        "text": "قَبْلَ النَّوْمِ",
+        "audio": "/lessons/1-arabic/g1t1/a0700.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-arabic/g1t1/a0698.mp3"
+     },
+     "art": "jordan-nature",
+     "audio": "/lessons/1-arabic/g1t1/a0693.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "برافو عليك!",
+     "say": "برافو! يلّا نحكي عن الصور.",
+     "emoji": "👏",
+     "dialect": "jo",
+     "audio": "/lessons/1-arabic/g1t1/a0694.mp3"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "قبل ما نحكي بنرفع إيدنا وبنستأذن.",
+   "title": "آدَابُ الْحِوَارِ",
+   "emoji": "✋",
+   "dialect": "jo",
+   "audio": "/lessons/1-arabic/g1t1/a0701.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "أستأذنُ قبلَ أن أتحدّث",
+    "answer": true,
+    "id": "g1ar1-speak2-manners-1",
+    "audio": "/lessons/1-arabic/g1t1/a0702.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "أتحدّثُ من غير استئذان وأقاطعُ زملائي",
+    "answer": false,
+    "id": "g1ar1-speak2-manners-2",
+    "audio": "/lessons/1-arabic/g1t1/a0703.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "عائلةُ الأسودِ تعيشُ في الغابة، قربَ الماءِ والأشجار.",
+   "title": "الصُّورَةُ الْأُولَى",
+   "emoji": "🌳",
+   "art": "lion-forest",
+   "audio": "/lessons/1-arabic/g1t1/a0690.mp3"
+  },
+  {
+   "type": "say",
+   "text": "أخذَ الصيّادونَ أسداً في قفصٍ على شاحنة، بعيداً عن غابتِه.",
+   "title": "الصُّورَةُ الثَّانِيَةُ",
+   "emoji": "🚚",
+   "art": "lion-truck",
+   "audio": "/lessons/1-arabic/g1t1/a0691.mp3"
+  },
+  {
+   "type": "say",
+   "text": "الأسدُ في حديقةِ الحيوانات، يحلمُ بالعودةِ إلى وطنِه الغابة.",
+   "title": "الصُّورَةُ الثَّالِثَةُ",
+   "emoji": "💭",
+   "art": "lion-zoo",
+   "audio": "/lessons/1-arabic/g1t1/a0692.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أين تعيشُ الأسودُ في الصورة الأولى؟",
+    "options": [
+     {
+      "emoji": "🌳",
+      "text": "فِي الْغَابَة",
+      "audio": "/lessons/1-arabic/g1t1/a0705.mp3"
+     },
+     {
+      "emoji": "🏙️",
+      "text": "فِي الْمَدِينَة",
+      "audio": "/lessons/1-arabic/g1t1/a0706.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar1-speak2-pic-1",
+    "audio": "/lessons/1-arabic/g1t1/a0704.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "بماذا يحلمُ الأسدُ في الصورة الثالثة؟",
+    "options": [
+     {
+      "emoji": "🌳",
+      "text": "بِالْعَوْدَةِ إِلَى الْغَابَة",
+      "audio": "/lessons/1-arabic/g1t1/a0708.mp3"
+     },
+     {
+      "emoji": "🍖",
+      "text": "بِالطَّعَام",
+      "audio": "/lessons/1-arabic/g1t1/a0709.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar1-speak2-pic-2",
+    "audio": "/lessons/1-arabic/g1t1/a0707.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّب أحداث القصّة كما في الصور",
+    "items": [
+     "الأسود في الغابة",
+     "الأسد في الشاحنة",
+     "الأسد يحلم بالغابة"
+    ],
+    "id": "g1ar1-speak2-story",
+    "audio": "/lessons/1-arabic/g1t1/a0098.mp3",
+    "itemsAudio": [
+     "/lessons/1-arabic/g1t1/a0710.mp3",
+     "/lessons/1-arabic/g1t1/a0711.mp3",
+     "/lessons/1-arabic/g1t1/a0712.mp3"
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "text": "هلّق دورك: احكِ قصّة قصيرة عن الصور الثلاث بثقة، وبصوت واضح.",
+   "title": "أُعَبِّرُ شَفَوِيّاً",
+   "emoji": "🗣️",
+   "dialect": "jo",
+   "audio": "/lessons/1-arabic/g1t1/a0713.mp3"
+  },
+  {
+   "type": "say",
+   "text": "وكمان احكِ لأهلك أو لزملائك عن حبّك لوطنك الأردنّ: شو بتحبّ فيه؟",
+   "title": "أَتَحَدَّثُ عَنْ وَطَنِي",
+   "emoji": "🇯🇴",
+   "dialect": "jo",
+   "audio": "/lessons/1-arabic/g1t1/a0714.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ماذا تحبُّ في وطنِك الأردنّ؟",
+    "options": [
+     {
+      "emoji": "⛰️",
+      "text": "جِبَالُهُ",
+      "audio": "/lessons/1-arabic/g1t1/a0716.mp3"
+     },
+     {
+      "emoji": "🌊",
+      "text": "بَحْرُهُ",
+      "audio": "/lessons/1-arabic/g1t1/a0717.mp3"
+     },
+     {
+      "emoji": "🏛️",
+      "text": "آثَارُهُ",
+      "audio": "/lessons/1-arabic/g1t1/a0718.mp3"
+     }
+    ],
+    "answer": 0,
+    "explain": "كلُّها جميلة! في الأردنّ جبالٌ وبحرٌ وآثارٌ مثل البتراء.",
+    "id": "g1ar1-speak2-jordan",
+    "audio": "/lessons/1-arabic/g1t1/a0715.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "كيف أتحدّثُ أمامَ زملائي؟",
+    "options": [
+     {
+      "emoji": "😊",
+      "text": "بِثِقَةٍ وَصَوْتٍ وَاضِحٍ",
+      "audio": "/lessons/1-arabic/g1t1/a0720.mp3"
+     },
+     {
+      "emoji": "🙈",
+      "text": "بِصَوْتٍ مُنْخَفِضٍ وَخَوْفٍ",
+      "audio": "/lessons/1-arabic/g1t1/a0721.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar1-speak2-conf",
+    "audio": "/lessons/1-arabic/g1t1/a0719.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار الدرس",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "truefalse",
+     "prompt": "أستأذنُ قبلَ التحدّث",
+     "answer": true,
+     "id": "g1ar1-speak2-quiz-1",
+     "audio": "/lessons/1-arabic/g1t1/a0722.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "أين وطنُ الأسد؟",
+     "options": [
+      {
+       "emoji": "🌳",
+       "text": "الْغَابَة",
+       "audio": "/lessons/1-arabic/g1t1/a0654.mp3"
+      },
+      {
+       "emoji": "🚚",
+       "text": "الشَّاحِنَة",
+       "audio": "/lessons/1-arabic/g1t1/a0724.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ar1-speak2-quiz-2",
+     "audio": "/lessons/1-arabic/g1t1/a0723.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "ما اسمُ وطني؟",
+     "options": [
+      {
+       "emoji": "🇯🇴",
+       "text": "الْأُرْدُنّ",
+       "audio": "/lessons/1-arabic/g1t1/a0726.mp3"
+      },
+      {
+       "emoji": "🌍",
+       "text": "الْقَمَر",
+       "audio": "/lessons/1-arabic/g1t1/a0727.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ar1-speak2-quiz-3",
+     "audio": "/lessons/1-arabic/g1t1/a0725.mp3"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "برافو عليك! حكيت بثقة عن الصور وعن وطنك.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo",
+   "audio": "/lessons/1-arabic/g1t1/a0728.mp3"
+  }
+ ]
+}
