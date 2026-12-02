@@ -30,7 +30,10 @@ export type Step =
   | { type: "video"; src: string; poster?: string; caption?: string; stops: { at: number; q: Question }[] }
   | { type: "anim"; title?: string; scenes: Scene[] }
   | { type: "question"; q: Question }
-  | { type: "quiz"; title?: string; questions: Question[]; pass?: number };
+  | { type: "quiz"; title?: string; questions: Question[]; pass?: number }
+  /** A sung song shown as an animated lyric video (lesson opener / unit review). Without `audio` it plays an
+   *  instrumental backing made in the browser and moves through the lines on the beat. */
+  | { type: "song"; title: string; kind: "lesson" | "unit"; lines: { t: string; chorus?: boolean }[]; bpm: number; audio?: string; times?: number[] };
 
 export type Lesson = { v: 1; lang: "ar" | "en"; objectives?: string[]; steps: Step[] };
 

@@ -32,6 +32,7 @@ STYLES = {
           "cheerful kids choir",
           "إيقاع قطار مرح، ١٢٠ نبضة، أكورديون وبيانو ألعاب وشخاليل وصفّارة قطار، كورال أطفال مبهج"),
 }
+BPM = {"A": 110, "B": 100, "C": 116, "D": 92, "E": 112, "F": 120}
 COMMON = ("Lyrics in Modern Standard Arabic with full tashkeel: pronounce every word exactly as written, "
           "slowly and very clearly for 6-year-olds. No rap, no autotune, no adult male lead. Clean ending, no fade-out.")
 
@@ -294,8 +295,17 @@ def build():
         r["lyrics"] = lyrics_text(r["verses"], r["chorus"])
         en, _ = STYLES[r["style"]]
         r["prompt"] = f"{en}. Length about {r['len']} seconds. {COMMON}"
-    json.dump({r["id"]: {k: r[k] for k in ("kind", "lesson", "unit", "title", "verses", "chorus")} for r in rows},
-              open(OUT_JSON, "w"), ensure_ascii=False, indent=1)
+    pub = os.path.join(ROOT, "public/lessons/1-arabic/g1t1/songs/")
+    out = {}
+    for r in rows:
+        lines = []
+        for v in r["verses"]:
+            lines += [{"t": t} for t in v] + [{"t": t, "chorus": True} for t in r["chorus"]]
+        if len(r["verses"]) == 1: lines += [{"t": t, "chorus": True} for t in r["chorus"]]
+        out[r["id"]] = {"kind": r["kind"], "lesson": r["lesson"], "unit": r["unit"], "title": r["title"],
+                        "bpm": BPM[r["style"]], "lines": lines}
+        if os.path.exists(pub + r["id"] + ".mp3"): out[r["id"]]["audio"] = "/lessons/1-arabic/g1t1/songs/" + r["id"] + ".mp3"
+    json.dump(out, open(OUT_JSON, "w"), ensure_ascii=False, indent=1)
     return rows
 
 

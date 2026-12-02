@@ -110,3 +110,7 @@
 .kv-stack { display: inline-grid; }
 .kv-stack > span { grid-area: 1 / 1; }
 .kv-stack-fg { text-shadow: none; }
+
+/* song: music notes floating up */
+@keyframes kv-note { 0% { transform: translateY(0) rotate(-10deg); opacity: 0; } 15% { opacity: .9; } 100% { transform: translateY(-70cqh) rotate(14deg); opacity: 0; } }
+.kv-note { animation: kv-note 5s ease-out infinite; }

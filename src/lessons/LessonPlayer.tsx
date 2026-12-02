@@ -6,6 +6,7 @@ import { allQuestions, reviewable } from "./schema";
 import QuestionView, { SpeakButton } from "./Question";
 import { speak, stopSpeaking } from "./speak";
 import AnimStep from "./AnimVideo";
+import SongStep from "./SongVideo";
 import { Art } from "./art";
 import { Hl } from "./Hl";
 import type { LabProps } from "@/labs/types";
@@ -21,7 +22,8 @@ function sectionsOf(steps: Step[]): Section[] {
   steps.forEach((s, i) => {
     const last = out[out.length - 1];
     const add = (title: string, icon: string, shots?: string[]) => out.push({ title, start: i, icon, shots });
-    if (s.type === "anim") add(s.title ?? "الفيديو", "🎬", s.scenes.map((x, n) => x.text || x.letter || x.items?.map((it) => it.text).filter(Boolean).join("، ") || x.emoji || `${n + 1}`));
+    if (s.type === "song") add(s.title, "🎵");
+    else if (s.type === "anim") add(s.title ?? "الفيديو", "🎬", s.scenes.map((x, n) => x.text || x.letter || x.items?.map((it) => it.text).filter(Boolean).join("، ") || x.emoji || `${n + 1}`));
     else if (s.type === "video") add("الفيديو", "🎬");
     else if (s.type === "quiz") add(s.title ?? "الاختبار", "📝");
     else if (s.type === "say" && s.title && (!last || strip(last.title) !== strip(s.title))) add(s.title, i === steps.length - 1 ? "🏁" : "📖");
@@ -150,6 +152,7 @@ function StepView({ s, lang, onNext, record, shot, unlocked }: { s: Step; lang: 
   if (s.type === "say") return <SayStep s={s} lang={lang} onNext={() => onNext()} />;
   if (s.type === "question") return <QuestionView q={s.q} lang={lang} onDone={(ok) => { record(s.q, ok); onNext(); }} />;
   if (s.type === "anim") return <AnimStep s={s} lang={lang} onNext={() => onNext()} record={record} start={shot} unlocked={unlocked} />;
+  if (s.type === "song") return <SongStep s={s} lang={lang} onNext={() => onNext()} />;
   if (s.type === "video") return <VideoStep s={s} lang={lang} onNext={() => onNext()} record={record} />;
   return <QuizStep s={s} lang={lang} onNext={onNext} record={record} />;
 }

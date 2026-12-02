@@ -1,9 +1,11 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import LessonPlayer from "../LessonPlayer";
 import { HlProvider } from "../Hl";
 import type { LabProps } from "@/labs/types";
 import { G1AR_T1, type G1Lesson } from "./g1ar-t1";
+import SONGS from "../../../content/grade1-arabic-t1/songs.json";
+import type { Lesson, Step } from "../schema";
 
 /** Grade 1 · العربية لغتي · term 1: the book's index (فهرس) by unit, and each lesson in book order.
  *  The open lesson lives in the URL hash (#u2-l3), so back/forward and shared links land on the same lesson. */
@@ -19,6 +21,16 @@ const LETTERS: Record<string, string> = {
   fa: "ف", sad: "ص", qaf: "ق", ha: "ح", zay: "ز", ta: "ت", "ta-marbuta": "ة", shin: "ش", taa: "ط", jim: "ج",
   dad: "ض", ain: "ع", kaf: "ك", "u5-07-waw": "و", ya: "ي",
 };
+type SongData = { kind: "lesson" | "unit"; lesson: string; title: string; bpm: number; lines: { t: string; chorus?: boolean }[]; audio?: string; times?: number[] };
+const songStep = (x: SongData): Step => ({ type: "song", title: x.title, kind: x.kind, lines: x.lines, bpm: x.bpm, audio: x.audio, times: x.times });
+/** Each lesson opens with its song; a unit's last lesson ends with the unit song that reviews the whole unit. */
+function withSongs(l: G1Lesson): Lesson {
+  const songs = Object.values(SONGS as Record<string, SongData>).filter((x) => x.lesson === l.slug);
+  const open = songs.find((x) => x.kind === "lesson"), unit = songs.find((x) => x.kind === "unit");
+  const steps = [...(open ? [songStep(open)] : []), ...l.lesson.steps];
+  if (unit) steps.splice(steps.length - 1, 0, songStep(unit)); // before the closing card
+  return { ...l.lesson, steps };
+}
 const lettersOf = (slug: string) => LETTERS[slug] ?? LETTERS[slug.replace(/^u\d-\d\d-/, "")];
 
 function kindOf(title: string): { icon: string; label: string } {
@@ -59,6 +71,7 @@ export default function G1ArabicBook(p: LabProps) {
 
   const idx = G1AR_T1.findIndex((l) => keyOf(l) === open);
   const cur = idx >= 0 ? G1AR_T1[idx] : null;
+  const curLesson = useMemo(() => (cur ? withSongs(cur) : null), [cur]);
 
   if (cur) {
     const prev = G1AR_T1[idx - 1], next = G1AR_T1[idx + 1];
@@ -72,7 +85,7 @@ export default function G1ArabicBook(p: LabProps) {
           <span className="font-semibold">{cur.title}</span>
         </nav>
         <HlProvider letters={lettersOf(cur.slug)}>
-          <LessonPlayer key={open} lessonKey={`g1ar-t1:${open}`} lesson={cur.lesson}
+          <LessonPlayer key={open} lessonKey={`g1ar-t1:${open}`} lesson={curLesson!}
             onComplete={(r) => { markDone(open!); p.onComplete?.(r); }} />
         </HlProvider>
         <div className="mt-10 flex flex-wrap justify-between gap-3 border-t border-line pt-6">

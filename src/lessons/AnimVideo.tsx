@@ -16,19 +16,19 @@ const minTime = (s: Scene) => s.dur ?? Math.max(3, 1.6 + words(s.say).length * 0
 const PRAISE = ["👏", "🎉", "🌟", "⭐", "🏆", "💪", "🥳", "🎊"];
 
 /* ---------- palettes: one per shot, rotating ---------- */
-type Pal = { top: string; bot: string; hill: string; hill2: string; hi: string; ink: string; tiles: string[] };
-const PALS: Pal[] = [
+export type Pal = { top: string; bot: string; hill: string; hill2: string; hi: string; ink: string; tiles: string[] };
+export const PALS: Pal[] = [
   { top: "#7fd3ff", bot: "#d6f3ff", hill: "#8ee07a", hill2: "#5cc35a", hi: "#ff3d8b", ink: "#1d2b5c", tiles: ["#ff6b9a", "#ffb02e", "#3ec7a6", "#7a6cff"] },
   { top: "#ffb3d1", bot: "#ffe8d6", hill: "#ffd166", hill2: "#ffb347", hi: "#7a3cff", ink: "#3b1d4f", tiles: ["#7a6cff", "#3ec7a6", "#ff6b6b", "#37a6ff"] },
   { top: "#c9b6ff", bot: "#f1e9ff", hill: "#9be7c4", hill2: "#5fd3a1", hi: "#ff6b00", ink: "#2a1f5c", tiles: ["#ff8a3d", "#ff5fa2", "#2ec4ff", "#53d769"] },
   { top: "#b8f27c", bot: "#fff7c2", hill: "#7cd67a", hill2: "#43b54a", hi: "#e6007e", ink: "#1f3b1a", tiles: ["#ff4f8b", "#2f9bff", "#ff9f1c", "#9b5de5"] },
   { top: "#ff9e7a", bot: "#ffe3c2", hill: "#7fd7ff", hill2: "#4fb7ef", hi: "#0077ff", ink: "#4a1d12", tiles: ["#2f9bff", "#3ec7a6", "#9b5de5", "#ff4f8b"] },
 ];
-const palVars = (p: Pal) => ({ "--kv-hi": p.hi, "--kv-ink": p.ink }) as CSSProperties;
+export const palVars = (p: Pal) => ({ "--kv-hi": p.hi, "--kv-ink": p.ink }) as CSSProperties;
 
 /* ---------- tiny sound effects (WebAudio, soft) ---------- */
 let actx: AudioContext | null = null;
-function sfx(kind: "pop" | "whoosh" | "chime" | "tada", on: boolean) {
+export function sfx(kind: "pop" | "whoosh" | "chime" | "tada", on: boolean) {
   if (!on || typeof window === "undefined") return;
   try {
     const AC = window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
@@ -77,7 +77,7 @@ function narrate(s: Scene, lang: "ar" | "en", onEnd: () => void, onWord: (i: num
 
 /* ---------- pieces ---------- */
 /** Sky, sun rays, drifting clouds, twinkles and rolling hills. */
-function Backdrop({ p, seed }: { p: Pal; seed: number }) {
+export function Backdrop({ p, seed }: { p: Pal; seed: number }) {
   const stars = useMemo(() => [...Array(9)].map((_, i) => ({ x: (i * 47 + seed * 31) % 400, y: 14 + ((i * 29 + seed * 17) % 110), d: (i % 5) * 0.45, r: 4 + (i % 3) * 2 })), [seed]);
   return (
     <svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" className="pointer-events-none absolute inset-0 h-full w-full" aria-hidden>
@@ -115,7 +115,7 @@ function Backdrop({ p, seed }: { p: Pal; seed: number }) {
 }
 
 /** قيرا: QAIRA's round owl friend. Talks (beak moves) while narration plays; waves and hops when cheering. */
-function Mascot({ talking, cheer, className = "", style }: { talking?: boolean; cheer?: boolean; className?: string; style?: CSSProperties }) {
+export function Mascot({ talking, cheer, className = "", style }: { talking?: boolean; cheer?: boolean; className?: string; style?: CSSProperties }) {
   return (
     <div className={`${className} ${talking ? "kv-talking" : ""}`} style={style} aria-hidden>
       <div className={cheer ? "kv-hop" : "kv-bob"}>
@@ -141,7 +141,7 @@ function Mascot({ talking, cheer, className = "", style }: { talking?: boolean; 
 }
 
 const CONF = ["#ff4f8b", "#ffd23f", "#3ec7a6", "#2f9bff", "#9b5de5", "#ff8a3d"];
-function Confetti({ n = 36, delay = 0 }: { n?: number; delay?: number }) {
+export function Confetti({ n = 36, delay = 0 }: { n?: number; delay?: number }) {
   const bits = useMemo(() => [...Array(n)].map((_, i) => {
     const a = (i / n) * Math.PI * 2 + (i % 3) * 0.3, r = 30 + ((i * 37) % 45);
     return { x: `${Math.cos(a) * r * 1.6}cqh`, y: `${Math.sin(a) * r - 10 + ((i * 13) % 30)}cqh`, rot: `${(i * 97) % 720 - 360}deg`, d: `${1.3 + (i % 5) * 0.2}s`, c: CONF[i % CONF.length], round: i % 4 === 0 };
@@ -156,7 +156,7 @@ function Confetti({ n = 36, delay = 0 }: { n?: number; delay?: number }) {
 }
 
 /** A round white sticker with a colored ring, for emoji. */
-const Sticker = ({ e, ring, size, className = "", style }: { e: string; ring: string; size: number; className?: string; style?: CSSProperties }) => (
+export const Sticker = ({ e, ring, size, className = "", style }: { e: string; ring: string; size: number; className?: string; style?: CSSProperties }) => (
   <span className={`relative flex items-center justify-center rounded-full bg-white ${className}`}
     style={{ width: `${size}cqh`, height: `${size}cqh`, boxShadow: `0 0 0 ${size * 0.05}cqh ${ring}, 0 ${size * 0.08}cqh 0 ${size * 0.05}cqh rgba(0,0,0,.12)`, ...style }}>
     <span className="kv-wiggle inline-block leading-none" style={{ fontSize: `${size * 0.58}cqh` }}>{e}</span>
@@ -246,7 +246,7 @@ function Caption({ text, at, p }: { text: string; at: number; p: Pal }) {
   );
 }
 
-const RoundBtn = ({ children, color, ...rest }: { children: ReactNode; color: string } & React.ButtonHTMLAttributes<HTMLButtonElement>) => (
+export const RoundBtn = ({ children, color, ...rest }: { children: ReactNode; color: string } & React.ButtonHTMLAttributes<HTMLButtonElement>) => (
   <button type="button" {...rest}
     className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full text-xl text-white transition hover:scale-110 active:scale-95 disabled:opacity-40 disabled:hover:scale-100"
     style={{ background: color, boxShadow: "inset 0 -4px 0 rgba(0,0,0,.18), 0 3px 0 rgba(0,0,0,.12)" }}>{children}</button>

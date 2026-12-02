@@ -3,7 +3,7 @@
     python3 scripts/content/g1ar-t1/audio_attach.py [folder-with-new-mp3s ...]
 
 Recordings are named by the ids of the recording script (audio_script.py / content/grade1-arabic-t1/audio-script.json):
-a0001.mp3 ... and praise-1..6 / retry-1..4. Any folders given are first copied into public/lessons/1-arabic/g1t1/
+a0001.mp3 ... and praise-1..6 / retry-1..4; songs are song-uU-lNN.mp3 / song-uU-unit.mp3 (then run songs.py). Any folders given are first copied into public/lessons/1-arabic/g1t1/
 (praise/retry into public/lessons/_shared/). Then every lesson JSON gets the `audio` URL on each say card, video shot,
 question and answer piece whose clip exists, and its .sql is refreshed. index.py runs this too, so rebuilding a unit
 with its builder never loses the audio.
@@ -23,9 +23,11 @@ def import_folders(folders):
     for fo in folders:
         for dp, _, fs in os.walk(fo):
             for f in fs:
-                m = re.fullmatch(r"(a\d{4}|praise-\d+|retry-\d+)\.mp3", f.lower())
+                m = re.fullmatch(r"(a\d{4}|praise-\d+|retry-\d+|song-u\d-(?:l\d\d|unit))\.mp3", f.lower())
                 if not m: continue
-                dst = (SHARED if not f.lower().startswith("a") else PUB) + m.group(0)
+                name = m.group(0)
+                dst = (PUB + "songs/" if name.startswith("song-") else PUB if name.startswith("a") else SHARED) + name
+                os.makedirs(os.path.dirname(dst), exist_ok=True)
                 shutil.copyfile(os.path.join(dp, f), dst); n += 1
     return n
 
@@ -79,3 +81,4 @@ def attach():
 if __name__ == "__main__":
     if sys.argv[1:]: print("imported", import_folders(sys.argv[1:]), "files")
     attach()
+    import songs; songs.build()  # picks up any song recordings
