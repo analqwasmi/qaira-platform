@@ -7,6 +7,7 @@ import type { Question, Scene, Step } from "./schema";
 import QuestionView from "./Question";
 import { stopSpeaking } from "./speak";
 import { Art } from "./art";
+import { Hl } from "./Hl";
 import "./kids-video.css";
 
 const L = (lang: "ar" | "en", ar: string, en: string) => (lang === "ar" ? ar : en);
@@ -75,36 +76,6 @@ function narrate(s: Scene, lang: "ar" | "en", onEnd: () => void, onWord: (i: num
 }
 
 /* ---------- pieces ---------- */
-const MARK = /[\u064B-\u065F\u0670]/;                    // harakat: they don't affect joining
-const NO_LEFT = "اأإآٱءؤدذرزوةى";                         // letters that never join the letter after them
-const isLetter = (c?: string) => !!c && /[\u0621-\u064A\u0671-\u06D3]/.test(c);
-const lastLetter = (t: string) => { for (let i = t.length - 1; i >= 0; i--) if (!MARK.test(t[i])) return t[i]; return undefined; };
-const firstLetter = (t: string) => { for (const c of t) if (!MARK.test(c)) return c; return undefined; };
-const joinsLeft = (c?: string) => isLetter(c) && c !== "ء" && !NO_LEFT.includes(c!);
-const ZWJ = "\u200D";
-/** Colors `hl` wherever it appears, keeping the letter in the exact shape it has in the word:
- *  zero-width joiners carry the joining across the color change only where the letters really join
- *  (e.g. ثَعْلَب joins on both sides, شَارِع does not join to the ر). A letter standing alone also jiggles. */
-function Hl({ text, hl }: { text: string; hl?: string }) {
-  if (!hl || !text.includes(hl)) return <>{text}</>;
-  const parts = text.split(hl);
-  // the harakat right after the letter belong to it: color them with it, and never split a letter from its marks
-  const marks = parts.map((p) => p.match(/^[\u064B-\u065F\u0670]*/)![0]);
-  return <>{parts.map((raw, i) => {
-    const p = i > 0 ? raw.slice(marks[i].length) : raw;
-    if (i === parts.length - 1) return <span key={i}>{p}</span>;
-    const prev = lastLetter(p), next = firstLetter(parts[i + 1]);
-    const before = joinsLeft(prev) && isLetter(firstLetter(hl));          // previous letter reaches into hl
-    const after = joinsLeft(lastLetter(hl)) && isLetter(next);           // hl reaches into the next letter
-    const inWord = isLetter(prev) || isLetter(next);
-    return (
-      <span key={i}>{p}{before ? ZWJ : ""}
-        <span className={inWord ? "kv-hi-in" : "kv-hi"}>{before ? ZWJ : ""}{hl}{marks[i + 1]}{after ? ZWJ : ""}</span>{after ? ZWJ : ""}
-      </span>
-    );
-  })}</>;
-}
-
 /** Sky, sun rays, drifting clouds, twinkles and rolling hills. */
 function Backdrop({ p, seed }: { p: Pal; seed: number }) {
   const stars = useMemo(() => [...Array(9)].map((_, i) => ({ x: (i * 47 + seed * 31) % 400, y: 14 + ((i * 29 + seed * 17) % 110), d: (i % 5) * 0.45, r: 4 + (i % 3) * 2 })), [seed]);
@@ -200,7 +171,7 @@ function Shot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
       {s.text && (
         <span className="kv-drop kv-txt absolute inset-x-0 top-[4cqh] mx-auto w-fit rounded-full px-[5cqh] py-[1cqh] text-[8.5cqh] leading-tight"
           style={{ background: "#fff", boxShadow: `0 0 0 .9cqh ${p.tiles[0]}, 0 1.6cqh 0 .9cqh rgba(0,0,0,.15)`, animationDelay: ".35s", textShadow: "none" }}>
-          {s.emoji && <span className="me-[1.5cqh]">{s.emoji}</span>}<Hl text={s.text} hl={s.hl} />
+          {s.emoji && <span className="me-[1.5cqh]">{s.emoji}</span>}<Hl text={s.text} hl={s.hl ?? ""} />
         </span>
       )}
     </div>
@@ -222,7 +193,7 @@ function Shot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
   if (s.kind === "word") return (
     <div className="flex h-full flex-col items-center justify-center gap-[3cqh]">
       {s.emoji && <div className="kv-bob"><Sticker e={s.emoji} ring={p.tiles[i % 4]} size={36} className="kv-pop" /></div>}
-      <span className="kv-rise kv-txt text-[15cqh] leading-tight" style={{ animationDelay: ".5s" }}><Hl text={s.text ?? ""} hl={s.hl} /></span>
+      <span className="kv-rise kv-txt text-[15cqh] leading-tight" style={{ animationDelay: ".5s" }}><Hl text={s.text ?? ""} hl={s.hl} outlined /></span>
     </div>
   );
   if (s.kind === "build") {
@@ -237,7 +208,7 @@ function Shot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
         </div></div>
         <div className="av-after absolute flex flex-col items-center gap-[2cqh]" style={{ animationDelay: `${revealAt}s` }}>
           {s.emoji && <Sticker e={s.emoji} ring={p.hi} size={30} className="kv-flash" style={{ animationDelay: `${revealAt}s` }} />}
-          <span className="kv-txt text-[15cqh] leading-tight">{s.text}</span>
+          <span className="kv-txt text-[15cqh] leading-tight"><Hl text={s.text ?? ""} hl={s.hl} outlined /></span>
         </div>
         <Confetti n={28} delay={revealAt} />
       </div>
@@ -258,7 +229,7 @@ function Shot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
   return (
     <div className="flex h-full flex-col items-center justify-center gap-[3cqh] px-6 text-center">
       {s.emoji && <div className="kv-bob"><Sticker e={s.emoji} ring={p.tiles[i % 4]} size={i === 0 ? 34 : 32} className={`kv-pop ${praise ? "kv-wiggle" : ""}`} /></div>}
-      {s.text && <span className="kv-rise kv-txt text-[13cqh] leading-tight" style={{ animationDelay: ".4s" }}><Hl text={s.text} hl={s.hl} /></span>}
+      {s.text && <span className="kv-rise kv-txt text-[13cqh] leading-tight" style={{ animationDelay: ".4s" }}><Hl text={s.text} hl={s.hl ?? ""} outlined /></span>}
       {(i === 0 || praise) && <Confetti n={praise ? 40 : 26} delay={0.3} />}
     </div>
   );

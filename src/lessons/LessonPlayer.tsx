@@ -1,12 +1,13 @@
 "use client";
 /* eslint-disable @next/next/no-img-element */
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import type { Lesson, Question, Step } from "./schema";
 import { allQuestions, reviewable } from "./schema";
 import QuestionView, { SpeakButton } from "./Question";
 import { speak, stopSpeaking } from "./speak";
 import AnimStep from "./AnimVideo";
 import { Art } from "./art";
+import { Hl } from "./Hl";
 import type { LabProps } from "@/labs/types";
 
 const L = (lang: "ar" | "en", ar: string, en: string) => (lang === "ar" ? ar : en);
@@ -153,6 +154,8 @@ function StepView({ s, lang, onNext, record, shot, unlocked }: { s: Step; lang: 
   return <QuizStep s={s} lang={lang} onNext={onNext} record={record} />;
 }
 
+const isWordCard = (t: string) => t.trim().split(/\s+/).filter((w) => /\p{L}/u.test(w)).length <= 4 && !/[:!؟?.،]/.test(t);
+
 function SayStep({ s, lang, onNext }: { s: Extract<Step, { type: "say" }>; lang: "ar" | "en"; onNext: () => void }) {
   useEffect(() => { speak(s.say ?? s.text, lang, s.audio); }, [s]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
@@ -161,7 +164,10 @@ function SayStep({ s, lang, onNext }: { s: Extract<Step, { type: "say" }>; lang:
       {s.title && <h3 className="display mt-6 text-center text-4xl">{s.title}</h3>}
       <div className="mt-6 flex items-start justify-center gap-4">
         <SpeakButton text={s.say ?? s.text} lang={lang} audio={s.audio} />
-        <p className="pt-1 text-2xl leading-[1.9] md:text-[1.7rem]">{s.text}</p>
+        <p className={isWordCard(s.text) ? "kv-font pt-1 text-5xl font-bold leading-[1.6] md:text-6xl" : "pt-1 text-2xl leading-[1.9] md:text-[1.7rem]"} style={{ "--kv-hi": "#ff3d8b" } as CSSProperties}>
+          {/* short word cards (أردّد، المقاطع) color the lesson's letter; sentences stay plain */}
+          {isWordCard(s.text) ? <Hl text={s.text} /> : s.text}
+        </p>
       </div>
       <div className="mt-10 text-center"><button type="button" onClick={onNext} className="btn btn-ink !px-10 !py-3.5 text-lg">{L(lang, "التالي", "Next")}</button></div>
     </div>

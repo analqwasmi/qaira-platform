@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import LessonPlayer from "../LessonPlayer";
+import { HlProvider } from "../Hl";
 import type { LabProps } from "@/labs/types";
 import { G1AR_T1, type G1Lesson } from "./g1ar-t1";
 
@@ -12,6 +13,13 @@ const UNIT_COLOR = ["#ff6b9a", "#2f9bff", "#3ec7a6", "#9b5de5", "#ff9f1c"];
 const AR_NUM = (n: number) => n.toLocaleString("ar-EG");
 const keyOf = (l: G1Lesson) => `u${l.unit}-l${l.no}`;
 const DONE_KEY = "qaira-done:g1ar-t1";
+/** The letter each lesson teaches (by the end of its slug): its text colors that letter in every word. */
+const LETTERS: Record<string, string> = {
+  alif: "اى", "u1-04-waw": "و", yaa: "ي", baa: "ب", mim: "م", lam: "ل", dal: "د", nun: "ن", raa: "ر", sin: "س",
+  fa: "ف", sad: "ص", qaf: "ق", ha: "ح", zay: "ز", ta: "ت", "ta-marbuta": "ة", shin: "ش", taa: "ط", jim: "ج",
+  dad: "ض", ain: "ع", kaf: "ك", "u5-07-waw": "و", ya: "ي",
+};
+const lettersOf = (slug: string) => LETTERS[slug] ?? LETTERS[slug.replace(/^u\d-\d\d-/, "")];
 
 function kindOf(title: string): { icon: string; label: string } {
   if (title.startsWith("أستمع")) return { icon: "🎧", label: "استماع" };
@@ -63,8 +71,10 @@ export default function G1ArabicBook(p: LabProps) {
           <span className="text-slate">›</span>
           <span className="font-semibold">{cur.title}</span>
         </nav>
-        <LessonPlayer key={open} lessonKey={`g1ar-t1:${open}`} lesson={cur.lesson}
-          onComplete={(r) => { markDone(open!); p.onComplete?.(r); }} />
+        <HlProvider letters={lettersOf(cur.slug)}>
+          <LessonPlayer key={open} lessonKey={`g1ar-t1:${open}`} lesson={cur.lesson}
+            onComplete={(r) => { markDone(open!); p.onComplete?.(r); }} />
+        </HlProvider>
         <div className="mt-10 flex flex-wrap justify-between gap-3 border-t border-line pt-6">
           {prev ? <button type="button" onClick={() => go(keyOf(prev))} className="btn btn-line">→ الدرس السابق: {prev.title}</button> : <span />}
           {next && <button type="button" onClick={() => go(keyOf(next))} className="btn btn-line">الدرس التالي: {next.title} ←</button>}

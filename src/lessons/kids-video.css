@@ -105,3 +105,8 @@
   .kv *, .kv { animation-duration: .01s !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; }
   .kv-draw { stroke-dashoffset: 0; fill-opacity: 1; }
 }
+
+/* highlighted words: outline drawn once from the whole word, underneath the colored letters */
+.kv-stack { display: inline-grid; }
+.kv-stack > span { grid-area: 1 / 1; }
+.kv-stack-fg { text-shadow: none; }
