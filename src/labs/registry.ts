@@ -47,6 +47,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g1-science-t2", format: "lesson", title: { ar: "العلوم · الصف الأول · الفصل الثاني", en: "Grade 1 Science · Term 2" }, subject: { ar: "علوم", en: "Science" },
+    grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 240,
+    summary: { ar: "كتاب العلوم للصف الأول، الفصل الثاني، بالترتيب: الحركة والقوّة، وعلوم الأرض والفضاء، والمادّة في عالمنا. في كلّ درس مختبر افتراضيّ يجرّب فيه الطفل بنفسه: يدفع السيّارة ويسحبها، ويقرّب المغناطيسين، ويقلّب الفصول على شجرة، ويصنع كثباناً رمليّة، ويختبر الموادّ بالماء والمغناطيس، ويضع الصلب والسائل والغاز في أوعية مختلفة، وكلّ درس بفيديو من QAIRA.", en: "The Jordanian Grade 1 science book, term 2, in order: motion and forces, Earth and space, and materials. Every lesson has a virtual lab the child runs: push, pull and stop a car, bring magnets together, flip a tree through the seasons, blow sand into dunes, test materials with water and a magnet, and pour solids, liquids and gases into different containers, with a QAIRA-made video per lesson (Arabic only)." },
+    objectives: [{ ar: "يميّز الدفع والسحب والتجاذب والتنافر", en: "Push, pull, attraction and repulsion" }, { ar: "يصف الفصول الأربعة والأرض والشمس والقمر", en: "The seasons, Earth, Sun and Moon" }, { ar: "يصنّف الموادّ وحالاتها", en: "Classify materials and their states" }],
+    sample: true,
+  },
+  {
     slug: "g1-islamic-t2", format: "lesson", title: { ar: "التربية الإسلاميّة · الصف الأول · الفصل الثاني", en: "Grade 1 Islamic Studies · Term 2" }, subject: { ar: "تربية إسلامية", en: "Islamic studies" },
     grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 260,
     summary: { ar: "كتاب التربية الإسلاميّة للصف الأول، الفصل الثاني، بالترتيب: سور الإخلاص والفلق والكوثر والناس مع قارئ المصحف (أستمع، أردّد، أحفظ) وتسميع بالميكروفون تضيء فيه الكلمات، وأركان الإسلام، والسيرة، والحديث الشريف، والأخلاق، وكلّ درس بفيديو من QAIRA.", en: "The Jordanian Grade 1 Islamic studies book, term 2, in order: four surahs on a Quran reader (listen, repeat, memorise) with a microphone recitation check that lights up each word, the pillars of Islam, the Prophet's life, a hadith and manners, with a QAIRA-made video per lesson (Arabic only)." },

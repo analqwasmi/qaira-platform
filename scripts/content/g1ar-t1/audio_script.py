@@ -124,6 +124,9 @@ def main():
         for si, s in enumerate(lesson["steps"]):
             reg = "jo" if s.get("dialect") == "jo" else "fusha"
             if s["type"] == "say": add(s.get("say") or s["text"], reg, "بطاقة", s.get("title", ""), s.get("emoji"))
+            if s["type"] == "lab":   # science virtual lab: its intro and every line it says
+                add(s["say"], "fusha", "مختبر", s["title"])
+                for k, t in s["msgs"].items(): add(t, "fusha", "مختبر", f"{s['title']} · {k}")
             if s["type"] == "anim":
                 for n, sc in enumerate(s["scenes"]):
                     if sc.get("say"): add(sc["say"], "jo" if sc.get("dialect") == "jo" else "fusha", "فيديو", f"مشهد {n + 1}" + (f" «{sc.get('text') or sc.get('letter')}»" if (sc.get('text') or sc.get('letter')) else ""), sc.get("emoji"))

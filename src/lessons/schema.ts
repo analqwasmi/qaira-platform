@@ -88,6 +88,8 @@ export type Step =
    *  instrumental backing made in the browser and moves through the lines on the beat. */
   /** A surah shown in Uthmani script: listen ayah by ayah, repeat after each ayah, or memorise with hidden words. */
   | { type: "quran"; title?: string; surah: number; name: string; ref?: string; ayahs: { s: number; a: number; text: string; audio?: string }[]; mode?: "listen" | "repeat" | "memorize"; bismillah?: boolean }
+  /** Science: a virtual lab the child does on screen (src/lessons/science/Labs.tsx). msgs = every line the lab says, by key. */
+  | { type: "lab"; kind: "motion" | "force" | "magnet" | "sky" | "seasons" | "dune" | "tap" | "material" | "states"; title: string; say: string; audio?: string; msgs: Record<string, string>; msgsAudio?: Record<string, string>; tasks: { id: string; t: string }[] }
   | { type: "song"; title: string; kind: "lesson" | "unit"; lines: { t: string; chorus?: boolean }[]; bpm: number; audio?: string; times?: number[] };
 
 export type Lesson = { v: 1; lang: "ar" | "en"; objectives?: string[]; steps: Step[] };
@@ -112,7 +114,7 @@ export function validateLesson(x: unknown): string | null {
   if (!l || typeof l !== "object" || !Array.isArray(l.steps) || l.steps.length === 0) return "steps[] is required";
   const ids = new Set<string>();
   for (const [i, s] of l.steps.entries()) {
-    if (!["say", "video", "anim", "question", "quiz", "song", "quran"].includes(s.type)) return `step ${i + 1}: unknown type`;
+    if (!["say", "video", "anim", "question", "quiz", "song", "quran", "lab"].includes(s.type)) return `step ${i + 1}: unknown type`;
     const qs = s.type === "question" ? [s.q] : s.type === "quiz" ? s.questions : s.type === "video" ? s.stops.map((t) => t.q) : s.type === "anim" ? s.scenes.flatMap((t) => (t.stop ? [t.stop] : [])) : [];
     if (s.type === "anim" && (!Array.isArray(s.scenes) || !s.scenes.length)) return `step ${i + 1}: anim needs scenes[]`;
     for (const q of qs) {
