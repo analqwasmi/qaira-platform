@@ -1,0 +1,404 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يطرح عددين مستعملاً الضِّعف"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلين! بتتذكّر الضِّعف؟ 5 + 5 = 10. هلّق رح نستعمله بالطرح: 10 - 5 = 5. سهلة كتير!",
+   "title": "الطَّرْحُ بِاسْتِعْمالِ الضِّعْفِ",
+   "emoji": "🚂",
+   "dialect": "jo"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: الطرح باستعمال الضعف",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "الطرح بالضِّعف",
+     "say": "يلّا نتفرّج! قطارٌ فيه أربعَ عشرةَ عربة.",
+     "emoji": "🚂",
+     "dialect": "jo"
+    },
+    {
+     "kind": "train",
+     "a": 5,
+     "b": 5,
+     "say": "تعلّمتُ سابقاً إيجادَ ضِعفِ عدد: خمسة زائد خمسة يساوي عشرة.",
+     "dur": 6.0,
+     "text": "5 + 5 = 10"
+    },
+    {
+     "kind": "eq",
+     "a": 10,
+     "op": "-",
+     "b": 5,
+     "emoji": "🟥",
+     "say": "ويمكنني أيضاً استعمالُ الضِّعفِ لإيجادِ ناتجِ الطرح: عشرة ناقص خمسة يساوي خمسة.",
+     "dur": 8.25,
+     "text": "10 - 5 = 5"
+    },
+    {
+     "kind": "train",
+     "a": 7,
+     "b": 7,
+     "say": "سبعة زائد سبعة يساوي أربعةَ عشر، إذن أربعةَ عشرَ ناقص سبعة يساوي سبعة.",
+     "dur": 7.2,
+     "stop": {
+      "id": "g1ma1-subdoubles-v1",
+      "type": "number",
+      "prompt": "إذا كان 8 + 8 = 16 ، فإنّ:",
+      "answer": 8,
+      "expr": "16 - 8 = ?"
+     },
+     "text": "14 - 7 = 7"
+    },
+    {
+     "kind": "title",
+     "text": "أحسنت!",
+     "say": "برافو! الضّعف بيساعدنا بالطرح.",
+     "emoji": "🌟",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "مع مها لعبةُ قطارٍ يتكوّنُ من 14 عربة. إذا فصلت منه 7 عربات، فكم عربةً تبقى في القطار؟",
+   "title": "أَسْتَكْشِفُ",
+   "emoji": "🔎"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم عربة تبقى؟ 🚃",
+    "answer": 7,
+    "expr": "14 - 7 = ?",
+    "train": {
+     "a": 7,
+     "b": 7
+    },
+    "id": "g1ma1-subdoubles-explore-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أستعملُ الضِّعفَ لأجدَ ناتجَ 10 - 5 : أعرفُ أنّ 5 + 5 = 10 ، إذن 10 - 5 = 5",
+   "title": "أَتَعَلَّمُ",
+   "emoji": "✏️",
+   "say": "أستعملُ الضِّعفَ لأجدَ ناتجَ عشرة ناقص خمسة: أعرفُ أنّ خمسة زائد خمسة يساوي عشرة، إذن عشرة ناقص خمسة يساوي خمسة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 10,
+    "expr": "5 + 5 = ?",
+    "id": "g1ma1-subdoubles-learn-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "إذن:",
+    "answer": 5,
+    "expr": "10 - 5 = ?",
+    "id": "g1ma1-subdoubles-learn-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "كيف أستفيدُ من الضِّعفِ في إيجادِ ناتجِ 8 - 4 ؟ 4 + 4 = 8 ، إذن 8 - 4 = 4",
+   "title": "أَتَحَدَّثُ",
+   "emoji": "🗣️",
+   "say": "كيف أستفيدُ من الضِّعفِ في إيجادِ ثمانية ناقص أربعة؟ أربعة زائد أربعة ثمانية، إذن ثمانية ناقص أربعة أربعة."
+  },
+  {
+   "type": "say",
+   "text": "أجدُ ناتجَ الطرحِ مستعملاً الضِّعف.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الضِّعف",
+    "answer": 4,
+    "expr": "2 + 2 = ?",
+    "train": {
+     "a": 2,
+     "b": 2
+    },
+    "id": "g1ma1-subdoubles-check-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "إذن:",
+    "answer": 2,
+    "expr": "4 - 2 = ?",
+    "id": "g1ma1-subdoubles-check-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الضِّعف",
+    "answer": 8,
+    "expr": "4 + 4 = ?",
+    "train": {
+     "a": 4,
+     "b": 4
+    },
+    "id": "g1ma1-subdoubles-check-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "إذن:",
+    "answer": 4,
+    "expr": "8 - 4 = ?",
+    "id": "g1ma1-subdoubles-check-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الضِّعف",
+    "answer": 16,
+    "expr": "8 + 8 = ?",
+    "id": "g1ma1-subdoubles-check-5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "إذن:",
+    "answer": 8,
+    "expr": "16 - 8 = ?",
+    "id": "g1ma1-subdoubles-check-6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الضِّعف",
+    "answer": 20,
+    "expr": "10 + 10 = ?",
+    "id": "g1ma1-subdoubles-check-7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "إذن:",
+    "answer": 10,
+    "expr": "20 - 10 = ?",
+    "id": "g1ma1-subdoubles-check-8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الضِّعف",
+    "answer": 18,
+    "expr": "9 + 9 = ?",
+    "id": "g1ma1-subdoubles-check-9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "إذن:",
+    "answer": 9,
+    "expr": "18 - 9 = ?",
+    "id": "g1ma1-subdoubles-check-10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الضِّعف",
+    "answer": 6,
+    "expr": "3 + 3 = ?",
+    "train": {
+     "a": 3,
+     "b": 3
+    },
+    "id": "g1ma1-subdoubles-check-11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "إذن:",
+    "answer": 3,
+    "expr": "6 - 3 = ?",
+    "id": "g1ma1-subdoubles-check-12"
+   }
+  },
+  {
+   "type": "say",
+   "text": "مع أنسام 12 ديناراً، اشترت منها حقيبةً ثمنُها 6 دنانير. كم ديناراً بقي معها؟",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🧩",
+   "say": "مع أنسام اثنا عشرَ ديناراً، اشترت منها حقيبةً ثمنُها ستّةُ دنانير. كم ديناراً بقي معها؟"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم ديناراً بقي مع أنسام؟ 🎒",
+    "answer": 6,
+    "expr": "12 - 6 = ?",
+    "id": "g1ma1-subdoubles-problem-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد ناتج الطرح",
+    "answer": 3,
+    "expr": "6 - 3 = ?",
+    "id": "g1ma1-subdoubles-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد ناتج الطرح",
+    "answer": 7,
+    "expr": "14 - 7 = ?",
+    "id": "g1ma1-subdoubles-ex-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد ناتج الطرح",
+    "answer": 10,
+    "expr": "20 - 10 = ?",
+    "id": "g1ma1-subdoubles-ex-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد ناتج الطرح",
+    "answer": 1,
+    "expr": "2 - 1 = ?",
+    "id": "g1ma1-subdoubles-ex-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد ناتج الطرح",
+    "answer": 8,
+    "expr": "16 - 8 = ?",
+    "id": "g1ma1-subdoubles-ex-5"
+   }
+  },
+  {
+   "type": "say",
+   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
+   "title": "جاهز للاختبار؟",
+   "emoji": "📝",
+   "dialect": "jo"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار الطرح بالضِّعف",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "number",
+     "prompt": "أجد الناتج",
+     "answer": 6,
+     "expr": "12 - 6 = ?",
+     "id": "g1ma1-subdoubles-quiz-1"
+    },
+    {
+     "type": "number",
+     "prompt": "أجد الناتج",
+     "answer": 9,
+     "expr": "18 - 9 = ?",
+     "id": "g1ma1-subdoubles-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "لأجد 14 - 7 أتذكّر:",
+     "options": [
+      {
+       "text": "7 + 7 = 14"
+      },
+      {
+       "text": "7 + 6 = 13"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ma1-subdoubles-quiz-3"
+    },
+    {
+     "type": "number",
+     "prompt": "أجد الناتج",
+     "answer": 5,
+     "expr": "10 - 5 = ?",
+     "id": "g1ma1-subdoubles-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "8 - 4 = 4",
+     "answer": true,
+     "id": "g1ma1-subdoubles-quiz-5"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "اطلب إلى طفلك إيجاد ناتج 14 - 7 باستعمال الضِّعف، وأن يشرح لك كيف فكّر.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: اطلب إلى طفلك إيجاد ناتج 14 - 7 باستعمال الضِّعف، وأن يشرح لك كيف فكّر."
+  },
+  {
+   "type": "say",
+   "text": "برافو! الضِّعف صار يساعدك بالطرح.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo"
+  }
+ ]
+}

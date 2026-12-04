@@ -36,6 +36,13 @@ import L31 from "../../../content/grade1-math-t1/u3-06-properties.json";
 import L32 from "../../../content/grade1-math-t1/u3-07-add-three.json";
 import L33 from "../../../content/grade1-math-t1/u3-08-game-add.json";
 import L34 from "../../../content/grade1-math-t1/u3-09-unit-test.json";
+import L35 from "../../../content/grade1-math-t1/u4-01-sub-number-line.json";
+import L36 from "../../../content/grade1-math-t1/u4-02-sub-doubles.json";
+import L37 from "../../../content/grade1-math-t1/u4-03-sub-ten.json";
+import L38 from "../../../content/grade1-math-t1/u4-04-related-facts.json";
+import L39 from "../../../content/grade1-math-t1/u4-05-missing-number.json";
+import L40 from "../../../content/grade1-math-t1/u4-06-game-sub.json";
+import L41 from "../../../content/grade1-math-t1/u4-07-unit-test.json";
 export const G1MA_T1: BookLesson[] = [
   { unit: 0, unitTitle: "الأعداد حتى 10", no: 1, title: "الموقع والاتجاه", slug: "u0-01-position", pages: "8–9", summary: "فوق، تحت، أمام، خلف، يمين ويسار مع البومة والقرد.", lesson: L0 as unknown as Lesson },
   { unit: 0, unitTitle: "الأعداد حتى 10", no: 2, title: "الأعداد: 1 , 2 , 3", slug: "u0-02-numbers-1-3", pages: "10–11", summary: "نعدّ ونقرأ ونكتب 1 و2 و3 بإطار العشرة وتتبّع الأرقام.", lesson: L1 as unknown as Lesson },
@@ -72,4 +79,11 @@ export const G1MA_T1: BookLesson[] = [
   { unit: 3, unitTitle: "الجمع", no: 7, title: "جمع ثلاثة أعداد", slug: "u3-07-add-three", pages: "78–79", summary: "نبحث عن العشرة، ثمّ نضيف الثالث.", lesson: L32 as unknown as Lesson },
   { unit: 3, unitTitle: "الجمع", no: 8, title: "لنلعب معاً: لعبة الجمع", slug: "u3-08-game-add", pages: "80–81", summary: "لعبة: تحرّك وأجد ناتج الجمع.", lesson: L33 as unknown as Lesson },
   { unit: 3, unitTitle: "الجمع", no: 9, title: "اختبار نهاية الوحدة", slug: "u3-09-unit-test", pages: "82–83", summary: "مراجعة وحدة الجمع واختبارها.", lesson: L34 as unknown as Lesson },
+  { unit: 4, unitTitle: "الطرح", no: 1, title: "الطرح باستعمال خطّ الأعداد", slug: "u4-01-sub-number-line", pages: "86–87", summary: "نقفز إلى الخلف على خطّ الأعداد لنطرح.", lesson: L35 as unknown as Lesson },
+  { unit: 4, unitTitle: "الطرح", no: 2, title: "الطرح باستعمال الضِّعف", slug: "u4-02-sub-doubles", pages: "88–89", summary: "5 + 5 = 10 ، إذن 10 - 5 = 5", lesson: L36 as unknown as Lesson },
+  { unit: 4, unitTitle: "الطرح", no: 3, title: "الطرح بإيجاد عشرة", slug: "u4-03-sub-ten", pages: "90–91", summary: "ننزل إلى العشرة أوّلاً ثمّ نكمل الطرح.", lesson: L37 as unknown as Lesson },
+  { unit: 4, unitTitle: "الطرح", no: 4, title: "الحقائق المترابطة", slug: "u4-04-related-facts", pages: "92–93", summary: "جملتا جمع وجملتا طرح من ثلاثة أعداد.", lesson: L38 as unknown as Lesson },
+  { unit: 4, unitTitle: "الطرح", no: 5, title: "العدد المفقود", slug: "u4-05-missing-number", pages: "94–95", summary: "نكشف العدد المختبئ بالحقائق المترابطة.", lesson: L39 as unknown as Lesson },
+  { unit: 4, unitTitle: "الطرح", no: 6, title: "لنلعب معاً: لعبة الطرح", slug: "u4-06-game-sub", pages: "96–97", summary: "لعبة: تحرّك وأجد ناتج الطرح.", lesson: L40 as unknown as Lesson },
+  { unit: 4, unitTitle: "الطرح", no: 7, title: "اختبار نهاية الوحدة", slug: "u4-07-unit-test", pages: "98–99", summary: "مراجعة وحدة الطرح واختبارها.", lesson: L41 as unknown as Lesson },
 ];
