@@ -1,10 +1,11 @@
 "use client";
 /* eslint-disable @next/next/no-img-element */
-import { useEffect, useMemo, useRef, useState } from "react";
+import { createContext, useContext, useEffect, useMemo, useRef, useState } from "react";
 import type { Question, Choice } from "./schema";
 import { speak, chime, feedback } from "./speak";
 import { mathBody, Blocks, CubeTrain, Chart } from "./math/MathQ";
 import { T2Extras } from "./math/MathT2";
+import { ReciteQ, QFONT } from "./quran/Quran";
 
 type Props = { q: Question; lang: "ar" | "en"; onDone: (firstTry: boolean) => void; autoSpeak?: boolean };
 
@@ -28,8 +29,11 @@ function shuffle<T>(a: T[], seed: string) {
 }
 
 /** Small speaker that reads one option aloud (recorded clip, else device voice). */
+/** Off inside Quran-text questions: ayahs are never read by the device voice. */
+const NoEar = createContext(false);
 function Ear({ text, audio, lang, className = "" }: { text?: string; audio?: string; lang: "ar" | "en"; className?: string }) {
-  if (!text && !audio) return null;
+  const off = useContext(NoEar);
+  if (off || (!text && !audio)) return null;
   return (
     <button type="button" aria-label={L(lang, "استمع", "Listen")} onClick={(e) => { e.stopPropagation(); speak(text, lang, audio); }}
       className={`grid h-8 w-8 place-items-center rounded-full bg-gold/15 text-ink transition hover:bg-gold/35 ${className}`}>
@@ -82,7 +86,7 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
           </div>
         )}
         {q.type === "fill" && (
-          <p className="text-center text-3xl leading-relaxed">
+          <p className={q.quran ? "text-center text-[2.2rem] leading-[2.3]" : "text-center text-3xl leading-relaxed"} style={q.quran ? QFONT : undefined}>
             {q.sentence.split("___").map((part, i, arr) => (
               <span key={i}>{part}{i < arr.length - 1 && <span className={`mx-2 inline-block min-w-16 border-b-2 ${solved || reveal ? "border-ok text-ok" : "border-ink"}`}>{solved || reveal ? q.options[q.answer] : " "}</span>}</span>
             ))}
@@ -101,6 +105,8 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
     body = <OrderQ items={q.items} audio={q.itemsAudio} lang={lang} seed={q.id} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
   } else if (q.type === "match") {
     body = <MatchQ pairs={q.pairs} audio={q.pairsAudio} lang={lang} seed={q.id} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
+  } else if (q.type === "recite") {
+    body = <ReciteQ q={q} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
   } else if (q.type === "trace") {
     body = <TraceQ letter={q.letter} lang={lang} onRight={right} onWrong={() => wrong()} />;
   } else {
@@ -120,7 +126,7 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
       {q.train && <div className="mt-5"><CubeTrain {...q.train} /></div>}
       {q.chart && <div className="mt-5"><Chart c={q.chart} /></div>}
       <T2Extras q={q} />
-      <div className="mt-6">{body}</div>
+      <div className={q.quran ? "mt-6 text-[1.35em]" : "mt-6"} style={q.quran ? QFONT : undefined}><NoEar.Provider value={!!q.quran}>{body}</NoEar.Provider></div>
       {(solved || reveal) && (
         <div className={`mt-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl p-5 ${solved ? "bg-ok/10" : "bg-gold/10"}`}>
           <p className="text-lg">{solved ? L(lang, "أحسنت! 🌟", "Well done! 🌟") : L(lang, "هذه هي الإجابة الصحيحة. لنتابع.", "Here’s the right answer. Let’s keep going.")}{q.explain && <span className="mt-1 block text-base text-slate">{q.explain}</span>}</p>

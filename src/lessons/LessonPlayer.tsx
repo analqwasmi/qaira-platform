@@ -6,6 +6,7 @@ import { allQuestions, reviewable } from "./schema";
 import QuestionView, { SpeakButton } from "./Question";
 import { speak, stopSpeaking } from "./speak";
 import AnimStep from "./AnimVideo";
+import { QuranStepView } from "./quran/Quran";
 import SongStep from "./SongVideo";
 import { Art } from "./art";
 import { Hl } from "./Hl";
@@ -23,6 +24,7 @@ function sectionsOf(steps: Step[]): Section[] {
     const last = out[out.length - 1];
     const add = (title: string, icon: string, shots?: string[]) => out.push({ title, start: i, icon, shots });
     if (s.type === "song") add(s.title, "🎵");
+    else if (s.type === "quran") add(s.title ?? `سورة ${s.name}`, "📖");
     else if (s.type === "anim") add(s.title ?? "الفيديو", "🎬", s.scenes.map((x, n) => x.text || x.letter || (x.n !== undefined ? String(x.n) : x.a !== undefined ? `${x.a} ${x.op ?? "؟"} ${x.b}` : "") || x.items?.map((it) => it.text).filter(Boolean).join("، ") || x.emoji || `${n + 1}`));
     else if (s.type === "video") add("الفيديو", "🎬");
     else if (s.type === "quiz") add(s.title ?? "الاختبار", "📝");
@@ -153,6 +155,7 @@ function StepView({ s, lang, onNext, record, shot, unlocked }: { s: Step; lang: 
   if (s.type === "question") return <QuestionView q={s.q} lang={lang} onDone={(ok) => { record(s.q, ok); onNext(); }} />;
   if (s.type === "anim") return <AnimStep s={s} lang={lang} onNext={() => onNext()} record={record} start={shot} unlocked={unlocked} />;
   if (s.type === "song") return <SongStep s={s} lang={lang} onNext={() => onNext()} />;
+  if (s.type === "quran") return <QuranStepView s={s} lang={lang} onNext={() => onNext()} />;
   if (s.type === "video") return <VideoStep s={s} lang={lang} onNext={() => onNext()} record={record} />;
   return <QuizStep s={s} lang={lang} onNext={onNext} record={record} />;
 }

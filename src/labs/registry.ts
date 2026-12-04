@@ -47,6 +47,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g1-islamic-t2", format: "lesson", title: { ar: "التربية الإسلاميّة · الصف الأول · الفصل الثاني", en: "Grade 1 Islamic Studies · Term 2" }, subject: { ar: "تربية إسلامية", en: "Islamic studies" },
+    grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 260,
+    summary: { ar: "كتاب التربية الإسلاميّة للصف الأول، الفصل الثاني، بالترتيب: سور الإخلاص والفلق والكوثر والناس مع قارئ المصحف (أستمع، أردّد، أحفظ) وتسميع بالميكروفون تضيء فيه الكلمات، وأركان الإسلام، والسيرة، والحديث الشريف، والأخلاق، وكلّ درس بفيديو من QAIRA.", en: "The Jordanian Grade 1 Islamic studies book, term 2, in order: four surahs on a Quran reader (listen, repeat, memorise) with a microphone recitation check that lights up each word, the pillars of Islam, the Prophet's life, a hadith and manners, with a QAIRA-made video per lesson (Arabic only)." },
+    objectives: [{ ar: "يتلو السور المقرّرة ويحفظها غيباً", en: "Recite and memorise the set surahs" }, { ar: "يعدّد أركان الإسلام", en: "Name the five pillars of Islam" }, { ar: "يقتدي بأخلاق النبيّ ﷺ", en: "Follow the Prophet's manners" }],
+    sample: true,
+  },
+  {
     slug: "g1-math-t2", format: "lesson", title: { ar: "الرياضيات · الصف الأول · الفصل الثاني", en: "Grade 1 Maths · Term 2" }, subject: { ar: "رياضيات", en: "Mathematics" },
     grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 160,
     summary: { ar: "كتاب الرياضيات للصف الأول، الفصل الثاني، بالترتيب: الجمع والطرح ضمن منزلتين، والأشكال الهندسيّة، والكسور، والساعة والقطع النقديّة الأردنيّة، والقياس، وكلّ درس بفيديو من QAIRA.", en: "The Jordanian Grade 1 maths book, term 2, in order: two-digit adding and subtracting, shapes and solids, halves and quarters, clocks and Jordanian coins, and measuring, with a QAIRA-made video per lesson (Arabic only)." },

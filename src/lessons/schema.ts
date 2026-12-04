@@ -11,7 +11,8 @@ type QBase = { id: string; prompt: string; say?: string; audio?: string; image?:
   frac?: Frac;                                       /* a shape cut into parts, some shaded */
   coins?: number[];                                  /* Jordanian coins in piastres: 1, 5, 10, 25, 50 */
   measure?: Measure;                                 /* lengths, a balance, or containers */
-  row?: Item[];                                      /* a row of pictures / shapes, e.g. a pattern with a ❓ */ };
+  row?: Item[];                                      /* a row of pictures / shapes, e.g. a pattern with a ❓ */
+  quran?: boolean;                                   /* Islamic: options / sentence / order items are Quran text (Amiri Quran) */ };
 /** Something to sort: an emoji or a drawn shape, with a colour and a size (s/m/l). */
 export type Item = { e?: string; shape?: "circle" | "square" | "triangle" | "rect" | "star" | "hexagon" | "cube" | "cuboid" | "sphere" | "cylinder" | "cone" | "pyramid"; color?: string; size?: "s" | "m" | "l" };
 /** A shape cut into `parts` (equal unless `unequal`), with the parts in `shaded` coloured. */
@@ -43,7 +44,9 @@ export type Question =
   | (QBase & { type: "hundred"; answer: number; mark?: number[]; hide?: number[] }) // 0-99 chart: tap the answer (mark = cells shown coloured, hide = cells left blank)
   | (QBase & { type: "clockset"; h: number; m: number })                         // move the clock hands to h:m (m = 0 or 30)
   | (QBase & { type: "shade"; shape: "circle" | "rect" | "square"; parts: number; need: number }) // tap parts to colour exactly `need` of them
-  | (QBase & { type: "coins"; target: number; avail: number[] });                 // tap coins into the purse to pay exactly `target` piastres
+  | (QBase & { type: "coins"; target: number; avail: number[] })                  // tap coins into the purse to pay exactly `target` piastres
+  /* ---- Islamic education (src/lessons/quran) ---- */
+  | (QBase & { type: "recite"; ayahs: { s: number; a: number; text: string }[]; hidden?: boolean }); // recite into the microphone; words light up as heard                 // tap coins into the purse to pay exactly `target` piastres
 
 /** One shot of a code-made animated video ("anim" step). The narration (say/audio) drives the timing. */
 export type Scene = {
@@ -83,6 +86,8 @@ export type Step =
   | { type: "quiz"; title?: string; questions: Question[]; pass?: number }
   /** A sung song shown as an animated lyric video (lesson opener / unit review). Without `audio` it plays an
    *  instrumental backing made in the browser and moves through the lines on the beat. */
+  /** A surah shown in Uthmani script: listen ayah by ayah, repeat after each ayah, or memorise with hidden words. */
+  | { type: "quran"; title?: string; surah: number; name: string; ref?: string; ayahs: { s: number; a: number; text: string; audio?: string }[]; mode?: "listen" | "repeat" | "memorize"; bismillah?: boolean }
   | { type: "song"; title: string; kind: "lesson" | "unit"; lines: { t: string; chorus?: boolean }[]; bpm: number; audio?: string; times?: number[] };
 
 export type Lesson = { v: 1; lang: "ar" | "en"; objectives?: string[]; steps: Step[] };
@@ -99,7 +104,7 @@ export function allQuestions(l: Lesson): Question[] {
   return out;
 }
 
-export const reviewable = (q: Question) => q.review !== false && q.type !== "trace";
+export const reviewable = (q: Question) => q.review !== false && q.type !== "trace" && q.type !== "recite";
 
 /** Light structural check for lessons pasted in the admin. Returns an error message or null. */
 export function validateLesson(x: unknown): string | null {
@@ -107,7 +112,7 @@ export function validateLesson(x: unknown): string | null {
   if (!l || typeof l !== "object" || !Array.isArray(l.steps) || l.steps.length === 0) return "steps[] is required";
   const ids = new Set<string>();
   for (const [i, s] of l.steps.entries()) {
-    if (!["say", "video", "anim", "question", "quiz"].includes(s.type)) return `step ${i + 1}: unknown type`;
+    if (!["say", "video", "anim", "question", "quiz", "song", "quran"].includes(s.type)) return `step ${i + 1}: unknown type`;
     const qs = s.type === "question" ? [s.q] : s.type === "quiz" ? s.questions : s.type === "video" ? s.stops.map((t) => t.q) : s.type === "anim" ? s.scenes.flatMap((t) => (t.stop ? [t.stop] : [])) : [];
     if (s.type === "anim" && (!Array.isArray(s.scenes) || !s.scenes.length)) return `step ${i + 1}: anim needs scenes[]`;
     for (const q of qs) {

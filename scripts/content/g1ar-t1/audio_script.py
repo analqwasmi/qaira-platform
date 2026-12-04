@@ -100,6 +100,7 @@ def tone_for(where, text, reg, kind, emoji=None, is_letter_name=False, qtype=Non
 TITLE = "سكربت تسجيل الصوت — العربيّة لغتي، الصفّ الأوّل، الفصل الأوّل (٤٩ درساً)"
 PREFIX, FNAME, SHARED = "a", "سكربت-التسجيل-الفصل-الأول.xlsx", True   # term 2 overrides these (g1ar-t2/audio_script.py)
 EXTRA_INTRO = []
+EXTRA_SHEETS = []   # callables (wb, table) adding more sheets (Islamic studies: the Quran recitations)
 
 def main():
     m = json.load(open(D + "manifest.json"))
@@ -131,6 +132,7 @@ def main():
             for q in qs:
                 qreg = "jo" if q.get("dialect") == "jo" else reg
                 add(q.get("say") or q["prompt"], qreg, "سؤال", "", qtype=q["type"])
+                if q.get("quran"): continue   # Quran-text tiles are never voiced (Islamic studies)
                 if q["type"] == "choice":
                     for o in q["options"]:
                         if o.get("text"): add(o["text"], "fusha", "خيار", f"جواب لسؤال «{q['prompt'][:40]}»")
@@ -237,6 +239,7 @@ def main():
     for row in ws4.iter_rows(min_row=2):
         row[0].font = Font(bold=True); row[3].font = Font()
 
+    for extra in EXTRA_SHEETS: extra(wb, table)
     os.makedirs(OUT, exist_ok=True) if os.path.isdir("/mnt/project-files") else None
     path = OUT + FNAME if os.path.isdir(OUT) else D + "audio-script.xlsx"
     wb.save(path)

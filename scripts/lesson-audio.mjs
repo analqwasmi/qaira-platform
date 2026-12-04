@@ -36,6 +36,7 @@ for (const s of lesson.steps) {
   const qs = s.type === "question" ? [s.q] : s.type === "quiz" ? s.questions : s.type === "video" ? s.stops.map((x) => x.q) : s.type === "anim" ? s.scenes.flatMap((x) => (x.stop ? [x.stop] : [])) : [];
   for (const q of qs) {
     items.push([q, q.say ?? q.prompt, q.dialect === "jo" ? "jo" : reg]);
+    if (q.quran) continue; // Quran text is never read by the device voice
     // Tile clips so children who can't read yet hear each option (always Fusha: these are lesson words).
     if (q.type === "choice") for (const o of q.options) if (o.text) items.push([o, o.text, "fusha"]);
     if (q.type === "fill") { q.optionsAudio = q.options.map(() => null); q.options.forEach((t, i) => items.push([{ set: (u) => (q.optionsAudio[i] = u) }, t, "fusha"])); }
