@@ -60,25 +60,25 @@ export default function OhmsLawLab({ onComplete }: LabProps) {
     <div className="grid gap-6 lg:grid-cols-[1.5fr_1fr]">
       <Panel>
         <svg viewBox="0 0 520 360" className="block w-full">
-          <rect x="80" y="70" width="360" height="220" fill="none" stroke="#F3EEE4" strokeOpacity=".5" strokeWidth="2" />
-          {dots.map(([x, y], i) => <circle key={i} cx={x} cy={y} r="2.2" fill="#D9BC85" fillOpacity={V === 0 ? 0 : 0.9} />)}
+          <rect x="80" y="70" width="360" height="220" fill="none" stroke="#F1FBF4" strokeOpacity=".5" strokeWidth="2" />
+          {dots.map(([x, y], i) => <circle key={i} cx={x} cy={y} r="2.2" fill="#FFB066" fillOpacity={V === 0 ? 0 : 0.9} />)}
           {/* battery on left side */}
-          <rect x="62" y="150" width="36" height="60" fill="#0C121C" />
-          <line x1="64" y1="168" x2="96" y2="168" stroke="#F3EEE4" strokeWidth="3" />
-          <line x1="70" y1="180" x2="90" y2="180" stroke="#F3EEE4" strokeWidth="3" />
-          <line x1="64" y1="192" x2="96" y2="192" stroke="#F3EEE4" strokeWidth="3" />
-          <text x="40" y="184" fill="#D9BC85" fontSize="13" textAnchor="end" className="num">{V.toFixed(1)}V</text>
+          <rect x="62" y="150" width="36" height="60" fill="#0A5530" />
+          <line x1="64" y1="168" x2="96" y2="168" stroke="#F1FBF4" strokeWidth="3" />
+          <line x1="70" y1="180" x2="90" y2="180" stroke="#F1FBF4" strokeWidth="3" />
+          <line x1="64" y1="192" x2="96" y2="192" stroke="#F1FBF4" strokeWidth="3" />
+          <text x="40" y="184" fill="#FFB066" fontSize="13" textAnchor="end" className="num">{V.toFixed(1)}V</text>
           {/* resistor on top */}
-          <rect x="210" y="56" width="100" height="28" fill="#0C121C" />
-          <polyline points="210,70 220,58 235,82 250,58 265,82 280,58 295,82 310,70" fill="none" stroke="#D9BC85" strokeWidth="2" />
-          <text x="260" y="44" fill="#F3EEE4" fontSize="13" textAnchor="middle">{res.key === "rx" ? "R = ?" : `R = ${R} Ω`}</text>
+          <rect x="210" y="56" width="100" height="28" fill="#0A5530" />
+          <polyline points="210,70 220,58 235,82 250,58 265,82 280,58 295,82 310,70" fill="none" stroke="#FFB066" strokeWidth="2" />
+          <text x="260" y="44" fill="#F1FBF4" fontSize="13" textAnchor="middle">{res.key === "rx" ? "R = ?" : `R = ${R} Ω`}</text>
           {/* ammeter right side */}
-          <circle cx="440" cy="180" r="24" fill="#0C121C" stroke="#F3EEE4" strokeOpacity=".7" />
-          <text x="440" y="186" fill="#F3EEE4" fontSize="16" textAnchor="middle">A</text>
+          <circle cx="440" cy="180" r="24" fill="#0A5530" stroke="#F1FBF4" strokeOpacity=".7" />
+          <text x="440" y="186" fill="#F1FBF4" fontSize="16" textAnchor="middle">A</text>
           {/* voltmeter across resistor */}
-          <path d="M210 70 V130 H238 M310 70 V130 H282" fill="none" stroke="#F3EEE4" strokeOpacity=".35" strokeDasharray="4 4" />
-          <circle cx="260" cy="130" r="22" fill="#0C121C" stroke="#F3EEE4" strokeOpacity=".7" />
-          <text x="260" y="136" fill="#F3EEE4" fontSize="16" textAnchor="middle">V</text>
+          <path d="M210 70 V130 H238 M310 70 V130 H282" fill="none" stroke="#F1FBF4" strokeOpacity=".35" strokeDasharray="4 4" />
+          <circle cx="260" cy="130" r="22" fill="#0A5530" stroke="#F1FBF4" strokeOpacity=".7" />
+          <text x="260" y="136" fill="#F1FBF4" fontSize="16" textAnchor="middle">V</text>
         </svg>
         <div className="grid grid-cols-3 gap-4 px-5 pb-5">
           <Readout label="voltmeter" value={(V * noise).toFixed(2)} unit="V" />
@@ -106,13 +106,13 @@ export default function OhmsLawLab({ onComplete }: LabProps) {
           </button>
           {/* V-I graph */}
           <svg viewBox="0 0 300 180" className="w-full" direction="ltr">
-            <line x1="30" y1="160" x2="290" y2="160" stroke="#121C2B" strokeOpacity=".4" />
-            <line x1="30" y1="10" x2="30" y2="160" stroke="#121C2B" strokeOpacity=".4" />
-            <text x="290" y="175" fontSize="9" textAnchor="end" fill="#5B6575">I (A)</text>
-            <text x="4" y="14" fontSize="9" fill="#5B6575">V</text>
+            <line x1="30" y1="160" x2="290" y2="160" stroke="#10291C" strokeOpacity=".4" />
+            <line x1="30" y1="10" x2="30" y2="160" stroke="#10291C" strokeOpacity=".4" />
+            <text x="290" y="175" fontSize="9" textAnchor="end" fill="#4A6657">I (A)</text>
+            <text x="4" y="14" fontSize="9" fill="#4A6657">V</text>
             {points.map((p, i) => (
               <circle key={i} cx={30 + (p.I / maxI) * 250} cy={160 - (p.V / 12) * 145} r="3.2"
-                fill={p.key === res.key ? "#B08D57" : "#121C2B"} fillOpacity={p.key === res.key ? 1 : 0.25} />
+                fill={p.key === res.key ? "#FF8A1F" : "#10291C"} fillOpacity={p.key === res.key ? 1 : 0.25} />
             ))}
           </svg>
         </div>

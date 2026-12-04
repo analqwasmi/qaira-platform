@@ -40,7 +40,7 @@ export default function LessonPlayer({ lesson, onComplete }: { lesson: Lesson } 
       <div className="mx-auto max-w-xl rounded-3xl border border-line bg-white p-10 text-center" dir={lang === "ar" ? "rtl" : "ltr"}>
         <p className="text-6xl">{pct >= 80 ? "🏆" : pct >= 50 ? "⭐" : "💪"}</p>
         <h3 className="display mt-4 text-4xl">{pct >= 80 ? L(lang, "رائع! أنهيت الدرس", "Brilliant! Lesson complete") : L(lang, "أنهيت الدرس", "Lesson complete")}</h3>
-        <p className="num mt-3 text-5xl text-gold">{pct}%</p>
+        <p className="num mt-3 text-5xl text-green">{pct}%</p>
         <p className="mt-4 text-slate">{L(lang, "ستعود إليك بعض الأسئلة في «مراجعة اليوم» حتى تثبت في ذاكرتك.", "Some questions will come back in “Today’s review” so they stick.")}</p>
         <button type="button" onClick={() => { setI(0); firstRef.current = {}; setFirst({}); setQuizScore(null); setDone(false); }} className="btn btn-line mt-8">{L(lang, "أعد الدرس", "Replay lesson")}</button>
       </div>
@@ -51,8 +51,8 @@ export default function LessonPlayer({ lesson, onComplete }: { lesson: Lesson } 
   return (
     <div dir={lang === "ar" ? "rtl" : "ltr"} lang={lang}>
       <div className="mb-8 flex items-center gap-3">
-        <div className="h-3 flex-1 overflow-hidden rounded-full bg-bone">
-          <div className="h-full rounded-full bg-gold transition-all duration-500" style={{ width: `${(i / steps.length) * 100}%` }} />
+        <div className="h-3 flex-1 overflow-hidden rounded-full bg-sage">
+          <div className="h-full rounded-full bg-orange transition-all duration-500" style={{ width: `${(i / steps.length) * 100}%` }} />
         </div>
         <span className="num text-sm text-slate">{i + 1}/{steps.length}</span>
       </div>
@@ -101,11 +101,11 @@ function VideoStep({ s, lang, onNext, record }: { s: Extract<Step, { type: "vide
 
   return (
     <div className="mx-auto max-w-4xl">
-      <div className="relative overflow-hidden rounded-3xl bg-night">
+      <div className="relative overflow-hidden rounded-3xl bg-forest">
         <video ref={v} src={s.src} poster={s.poster} controls playsInline className="aspect-video w-full" onTimeUpdate={onTime} onSeeking={onSeek} onEnded={() => setEnded(true)} />
         {active !== null && (
           <div className="absolute inset-0 overflow-y-auto bg-paper/97 p-6 md:p-10">
-            <p className="mb-4 text-sm text-gold">{L(lang, "وقفة: سؤال", "Pause: a question")}</p>
+            <p className="mb-4 text-sm text-green">{L(lang, "وقفة: سؤال", "Pause: a question")}</p>
             <QuestionView q={stops[active].q} lang={lang} onDone={(ok) => {
               record(stops[active].q, ok);
               setAnswered((a) => new Set(a).add(active)); setActive(null);
@@ -132,7 +132,7 @@ function QuizStep({ s, lang, onNext, record }: { s: Extract<Step, { type: "quiz"
       <p className="text-6xl">📝</p>
       <h3 className="display mt-4 text-4xl">{s.title ?? L(lang, "اختبار قصير", "Quick quiz")}</h3>
       <p className="mt-3 text-lg text-slate">{L(lang, `${s.questions.length} أسئلة`, `${s.questions.length} questions`)}</p>
-      <button type="button" onClick={() => setK(0)} className="btn btn-gold mt-8 !px-10 !py-3.5 text-lg">{L(lang, "ابدأ", "Start")}</button>
+      <button type="button" onClick={() => setK(0)} className="btn btn-orange mt-8 !px-10 !py-3.5 text-lg">{L(lang, "ابدأ", "Start")}</button>
     </div>
   );
   const q = s.questions[k];

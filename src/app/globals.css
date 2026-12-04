@@ -1,33 +1,35 @@
 @import "tailwindcss";
 
+/* QAIRA "Sprout" identity (Dec 2026): green + white primary, orange secondary.
+   Logo source: scripts/brand/build_logo.py. Fonts: Baloo Bhaijaan 2 (display) + Rubik (text), both free (OFL) with Arabic + Latin. */
 @theme {
-  --color-ink: #121C2B;
-  --color-night: #0C121C;
-  --color-night-2: #111a27;
-  --color-gold: #B08D57;
-  --color-gold-soft: #D9BC85;
-  --color-ivory: #F6F3EC;
-  --color-paper: #FBFAF6;
-  --color-bone: #ECE7DC;
-  --color-mist: #F3EEE4;
-  --color-slate: #5B6575;
-  --color-line: #DCD5C6;
-  --color-ok: #2F6B4F;
-  --color-bad: #9A3B32;
+  --color-leaf: #18A957;      /* brand green: fills, icons, progress */
+  --color-green: #0E8A47;     /* brand green for text on white (AA) */
+  --color-forest: #0B5E35;    /* deep green: dark bands, primary buttons */
+  --color-forest-2: #0E6B3D;
+  --color-mint: #E7F7EE;      /* pale green surfaces */
+  --color-sage: #CFEBDA;
+  --color-orange: #FF8A1F;    /* secondary: highlights, CTAs, the sun */
+  --color-peach: #FFB066;     /* orange on dark green */
+  --color-ink: #10291C;       /* body text */
+  --color-paper: #FFFFFF;
+  --color-snow: #F1FBF4;      /* text on dark green */
+  --color-slate: #4A6657;     /* muted text */
+  --color-line: #D5E8DC;
+  --color-ok: #18A957;
+  --color-bad: #D64527;
   --font-sans: var(--sans);
   --font-display: var(--display);
-  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --font-mono: "Rubik", ui-monospace, monospace;
 }
 
 html { scroll-behavior: smooth; }
-@font-face { font-family: "Alilato"; src: url("/fonts/alilato-extralight.woff2") format("woff2"); font-weight: 200 400; font-style: normal; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF; }
-html[lang="ar"] { --sans: "IBM Plex Sans Arabic", "IBM Plex Sans", system-ui, sans-serif; --display: "Alilato", "Noto Naskh Arabic", "Instrument Serif", serif; }
-html[lang="en"] { --sans: "IBM Plex Sans", "IBM Plex Sans Arabic", system-ui, sans-serif; --display: "Instrument Serif", "Noto Naskh Arabic", serif; }
-.display { font-family: var(--display); font-weight: 400; letter-spacing: -0.01em; }
-html[lang="en"] .display { letter-spacing: -0.02em; line-height: 1.02; }
-html[lang="ar"] .display { line-height: 1.1; letter-spacing: 0; }
-.display em { font-style: italic; color: var(--color-gold); }
-html[lang="ar"] .display em { font-style: normal; }
+html { --sans: "Rubik", system-ui, sans-serif; --display: "Baloo Bhaijaan 2", "Rubik", system-ui, sans-serif; }
+.display { font-family: var(--display); font-weight: 700; letter-spacing: -0.01em; line-height: 1.15; }
+html[lang="en"] .display { letter-spacing: -0.015em; }
+html[lang="ar"] .display { letter-spacing: 0; line-height: 1.25; }
+.display em { font-style: normal; color: var(--color-orange); }
+h1, h2, h3 { text-wrap: balance; }
 body {
   background: var(--color-paper);
   color: var(--color-ink);
@@ -35,30 +37,33 @@ body {
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
-::selection { background: var(--color-gold); color: var(--color-paper); }
+::selection { background: var(--color-orange); color: var(--color-ink); }
 
 @layer components {
+.cards > * { border-radius: 1.5rem; border: 1px solid var(--color-line); background-color: var(--color-paper); transition: border-color .2s, transform .2s; }
+.cards > *:hover { border-color: var(--color-leaf); }
+.cards-dark > * { border-radius: 1.5rem; background-color: rgb(255 255 255 / .07); }
 .hairline { border-color: var(--color-line); }
 .eyebrow {
-  font-size: 0.8rem;
-  letter-spacing: 0.02em;
-  color: var(--color-gold);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-green);
 }
 .grid-paper {
   background-image:
-    linear-gradient(to right, rgb(18 28 43 / 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(18 28 43 / 0.05) 1px, transparent 1px);
+    linear-gradient(to right, rgb(11 94 53 / 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(11 94 53 / 0.06) 1px, transparent 1px);
   background-size: 28px 28px;
 }
-.grid-night {
+.grid-forest {
   background-image:
-    linear-gradient(to right, rgb(243 238 228 / 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(243 238 228 / 0.05) 1px, transparent 1px);
+    linear-gradient(to right, rgb(241 251 244 / 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(241 251 244 / 0.06) 1px, transparent 1px);
   background-size: 28px 28px;
 }
 .num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
 
-input[type="range"] { accent-color: var(--color-gold); }
+input[type="range"] { accent-color: var(--color-orange); }
 
 .field {
   width: 100%;
@@ -70,25 +75,40 @@ input[type="range"] { accent-color: var(--color-gold); }
   outline: none;
   transition: border-color .15s;
 }
-.field:focus { border-color: var(--color-ink); }
+.field:focus { border-color: var(--color-leaf); box-shadow: 0 0 0 3px rgb(24 169 87 / .18); }
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
-  padding: .7rem 1.2rem; font-size: .92rem; border-radius: 999px;
-  transition: background .15s, color .15s, border-color .15s;
+  padding: .7rem 1.3rem; font-size: .95rem; font-weight: 600; border-radius: 999px;
+  transition: background .15s, color .15s, border-color .15s, transform .15s;
   cursor: pointer;
 }
-.btn-ink { background: var(--color-ink); color: var(--color-paper); }
-.btn-ink:hover { background: #0a111c; }
-.btn-line { border: 1px solid var(--color-ink); color: var(--color-ink); }
-.btn-line:hover { background: var(--color-ink); color: var(--color-paper); }
-.btn-gold { background: var(--color-gold); color: var(--color-night); }
-.btn-gold:hover { background: var(--color-gold-soft); }
+.btn:not(:disabled):hover { transform: translateY(-2px); }
+.btn:not(:disabled):active { transform: translateY(0) scale(.98); }
+.btn-ink { background: var(--color-forest); color: #fff; }
+.btn-ink:hover { background: var(--color-leaf); }
+.btn-line { border: 2px solid var(--color-forest); color: var(--color-forest); }
+.btn-line:hover { background: var(--color-forest); color: #fff; }
+.btn-orange { background: var(--color-orange); color: var(--color-ink); }
+.btn-orange:hover { background: var(--color-peach); }
 .btn:disabled { opacity: .5; cursor: not-allowed; }
 
 }
 
+.stem-grow { transform-origin: bottom; animation: stem-grow 1.4s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes stem-grow { from { transform: scaleY(0); } }
+@media (prefers-reduced-motion: reduce) { .stem-grow { animation: none; } }
+
+/* logo: letters pop out of the q mark and fold back in */
+.logo-letter { transform-box: fill-box; transform-origin: 50% 70%; transition: transform .55s cubic-bezier(.34,1.45,.64,1), opacity .3s ease; }
+.logo-mark { transform-box: fill-box; transform-origin: 50% 60%; }
+.logo-mark-pop { animation: mark-pop .5s ease .1s; }
+.logo-mark-pop-2 { animation: mark-pop-2 .5s ease .25s; }
+@keyframes mark-pop { 40% { transform: scale(1.1) rotate(-4deg); } }
+@keyframes mark-pop-2 { 40% { transform: scale(1.1) rotate(4deg); } }
+@media (prefers-reduced-motion: reduce) { .logo-letter { transition: none; } .logo-mark-pop, .logo-mark-pop-2 { animation: none; } }
+
 @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 .rise { animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
 .rise-2 { animation-delay: .12s; } .rise-3 { animation-delay: .24s; } .rise-4 { animation-delay: .36s; }
-@media (prefers-reduced-motion: reduce) { .rise { animation: none; } html { scroll-behavior: auto; } }
+@media (prefers-reduced-motion: reduce) { .rise { animation: none; } html { scroll-behavior: auto; } .btn:not(:disabled):hover { transform: none; } }
 @keyframes shake { 0%,100% { transform: none; } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }

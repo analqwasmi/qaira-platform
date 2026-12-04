@@ -56,28 +56,28 @@ export default function ProjectileLab({ onComplete }: LabProps) {
     <div className="grid gap-6 lg:grid-cols-[1.5fr_1fr]">
       <Panel>
         <svg viewBox={`0 0 ${W} ${H}`} className="block w-full">
-          <line x1="0" y1={Y0} x2={W} y2={Y0} stroke="#F3EEE4" strokeOpacity=".5" />
+          <line x1="0" y1={Y0} x2={W} y2={Y0} stroke="#F1FBF4" strokeOpacity=".5" />
           {Array.from({ length: 11 }).map((_, i) => (
             <g key={i}>
-              <line x1={X0 + i * 5 * sx} y1={Y0} x2={X0 + i * 5 * sx} y2={Y0 + 6} stroke="#F3EEE4" strokeOpacity=".4" />
-              <text x={X0 + i * 5 * sx} y={Y0 + 18} fontSize="9" fill="#F3EEE4" fillOpacity=".45" textAnchor="middle">{i * 5}</text>
+              <line x1={X0 + i * 5 * sx} y1={Y0} x2={X0 + i * 5 * sx} y2={Y0 + 6} stroke="#F1FBF4" strokeOpacity=".4" />
+              <text x={X0 + i * 5 * sx} y={Y0 + 18} fontSize="9" fill="#F1FBF4" fillOpacity=".45" textAnchor="middle">{i * 5}</text>
             </g>
           ))}
           {/* target */}
-          <rect x={X0 + (target - 0.8) * sx} y={Y0 - 4} width={1.6 * sx} height="4" fill="#D9BC85" />
-          <line x1={X0 + target * sx} y1={Y0 - 4} x2={X0 + target * sx} y2={Y0 - 34} stroke="#D9BC85" />
-          <path d={`M ${X0 + target * sx} ${Y0 - 34} l 14 5 l -14 5 z`} fill="#D9BC85" />
+          <rect x={X0 + (target - 0.8) * sx} y={Y0 - 4} width={1.6 * sx} height="4" fill="#FFB066" />
+          <line x1={X0 + target * sx} y1={Y0 - 4} x2={X0 + target * sx} y2={Y0 - 34} stroke="#FFB066" />
+          <path d={`M ${X0 + target * sx} ${Y0 - 34} l 14 5 l -14 5 z`} fill="#FFB066" />
           {/* platform */}
-          {h0 > 0 && <rect x={X0 - 20} y={cy} width="24" height={Y0 - cy} fill="#F3EEE4" fillOpacity=".12" />}
+          {h0 > 0 && <rect x={X0 - 20} y={cy} width="24" height={Y0 - cy} fill="#F1FBF4" fillOpacity=".12" />}
           {shots.map((s, i) => (
-            <polyline key={i} fill="none" stroke="#F3EEE4" strokeOpacity={0.15 + (0.6 * (i + 1)) / shots.length}
+            <polyline key={i} fill="none" stroke="#F1FBF4" strokeOpacity={0.15 + (0.6 * (i + 1)) / shots.length}
               strokeDasharray={i === shots.length - 1 ? "" : "3 4"}
               points={s.pts.map(([x, y]) => toPx(x, y).join(",")).join(" ")} />
           ))}
           {/* cannon */}
-          <line x1={cx} y1={cy} x2={cx + Math.cos(a) * 30} y2={cy - Math.sin(a) * 30} stroke="#F3EEE4" strokeWidth="7" strokeLinecap="round" />
-          <circle cx={cx} cy={cy} r="8" fill="#F3EEE4" />
-          {flying && <circle cx={toPx(...flying)[0]} cy={toPx(...flying)[1]} r="5" fill="#D9BC85" />}
+          <line x1={cx} y1={cy} x2={cx + Math.cos(a) * 30} y2={cy - Math.sin(a) * 30} stroke="#F1FBF4" strokeWidth="7" strokeLinecap="round" />
+          <circle cx={cx} cy={cy} r="8" fill="#F1FBF4" />
+          {flying && <circle cx={toPx(...flying)[0]} cy={toPx(...flying)[1]} r="5" fill="#FFB066" />}
         </svg>
         <div className="grid grid-cols-4 gap-4 px-5 pb-5">
           <Readout label="range" value={last ? last.range.toFixed(2) : "—"} unit="m" />
@@ -94,7 +94,7 @@ export default function ProjectileLab({ onComplete }: LabProps) {
           <button className="btn btn-ink w-full" onClick={fire} disabled={!!flying}>{tr("أطلق", "Fire")}</button>
           {msg && <p className={`text-sm ${msg.ok ? "text-ok" : "text-bad"}`}>{msg.text}</p>}
           <p className="text-xs leading-6 text-slate">
-            {tr("المهمة: أصب الهدف الذهبي على بعد", "Mission: hit the gold target at")} <span className="num">{target} m</span> {tr("بأقل عدد من المحاولات. احسب قبل الإطلاق: R = v²·sin(2θ)/g عندما يكون الارتفاع صفراً.", "in as few shots as possible. Calculate first: R = v²·sin(2θ)/g when height is zero.")}
+            {tr("المهمة: أصب الهدف البرتقالي على بعد", "Mission: hit the orange target at")} <span className="num">{target} m</span> {tr("بأقل عدد من المحاولات. احسب قبل الإطلاق: R = v²·sin(2θ)/g عندما يكون الارتفاع صفراً.", "in as few shots as possible. Calculate first: R = v²·sin(2θ)/g when height is zero.")}
           </p>
         </div>
         <DataTable cols={["θ (°)", "v (m/s)", "R (m)", "H (m)"]}

@@ -33,7 +33,7 @@ export default function Harmonograph({ className }: { className?: string }) {
     if (reduce) { draw(900); return; }
     const loop = () => {
       const [x, y] = draw(t + 0.9);
-      ctx.fillStyle = "#D9BC85"; ctx.beginPath(); ctx.arc(x, y, 1.6 * dpr, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = "#FFB066"; ctx.beginPath(); ctx.arc(x, y, 1.6 * dpr, 0, Math.PI * 2); ctx.fill();
       if (t < 1100) raf = requestAnimationFrame(loop);
     };
     raf = requestAnimationFrame(loop);

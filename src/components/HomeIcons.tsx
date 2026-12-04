@@ -1,7 +1,7 @@
-/* Two-tone line icons drawn for QAIRA: ink strokes, gold accent. */
+/* Two-tone line icons drawn for QAIRA: ink strokes, orange accent. */
 type P = { className?: string };
 const S = { fill: "none", stroke: "currentColor", strokeWidth: 1.8, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
-const G = "var(--color-gold)";
+const G = "var(--color-orange)";
 
 export const IconFlask = ({ className }: P) => (
   <svg viewBox="0 0 48 48" className={className} aria-hidden><g {...S}><path d="M19 6h10M21 6v12L10 38a3 3 0 0 0 2.6 4.5h22.8A3 3 0 0 0 38 38L27 18V6" /></g><path d="M14.5 31h19l3.2 6.3a2 2 0 0 1-1.8 2.9H13.1a2 2 0 0 1-1.8-2.9z" fill={G} opacity=".9" /><circle cx="24" cy="25" r="1.6" fill={G} /></svg>
