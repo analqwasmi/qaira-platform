@@ -19,6 +19,14 @@ import L14 from "../../../content/grade1-math-t1/u1-06-even-odd.json";
 import L15 from "../../../content/grade1-math-t1/u1-07-hundred-chart.json";
 import L16 from "../../../content/grade1-math-t1/u1-08-game-fisher.json";
 import L17 from "../../../content/grade1-math-t1/u1-09-unit-test.json";
+import L18 from "../../../content/grade1-math-t1/u2-01-count-on-back.json";
+import L19 from "../../../content/grade1-math-t1/u2-02-skip-count.json";
+import L20 from "../../../content/grade1-math-t1/u2-03-before-after.json";
+import L21 from "../../../content/grade1-math-t1/u2-04-compare.json";
+import L22 from "../../../content/grade1-math-t1/u2-05-ordering.json";
+import L23 from "../../../content/grade1-math-t1/u2-06-estimate.json";
+import L24 from "../../../content/grade1-math-t1/u2-07-game-missing.json";
+import L25 from "../../../content/grade1-math-t1/u2-08-unit-test.json";
 export const G1MA_T1: BookLesson[] = [
   { unit: 0, unitTitle: "الأعداد حتى 10", no: 1, title: "الموقع والاتجاه", slug: "u0-01-position", pages: "8–9", summary: "فوق، تحت، أمام، خلف، يمين ويسار مع البومة والقرد.", lesson: L0 as unknown as Lesson },
   { unit: 0, unitTitle: "الأعداد حتى 10", no: 2, title: "الأعداد: 1 , 2 , 3", slug: "u0-02-numbers-1-3", pages: "10–11", summary: "نعدّ ونقرأ ونكتب 1 و2 و3 بإطار العشرة وتتبّع الأرقام.", lesson: L1 as unknown as Lesson },
@@ -38,4 +46,12 @@ export const G1MA_T1: BookLesson[] = [
   { unit: 1, unitTitle: "الأعداد ضمن منزلتين", no: 7, title: "لوحة الأعداد", slug: "u1-07-hundred-chart", pages: "40–41", summary: "يمين ويسار ±1، تحت وفوق ±10.", lesson: L15 as unknown as Lesson },
   { unit: 1, unitTitle: "الأعداد ضمن منزلتين", no: 8, title: "لنلعب معاً: أساعد الصيّاد", slug: "u1-08-game-fisher", pages: "42–43", summary: "لعبة: اصطد السمكة بحلّ سؤالها.", lesson: L16 as unknown as Lesson },
   { unit: 1, unitTitle: "الأعداد ضمن منزلتين", no: 9, title: "اختبار نهاية الوحدة", slug: "u1-09-unit-test", pages: "44–45", summary: "مراجعة الوحدة الأولى واختبارها.", lesson: L17 as unknown as Lesson },
+  { unit: 2, unitTitle: "مقارنة الأعداد وترتيبها", no: 1, title: "العدّ تصاعدياً وتنازلياً", slug: "u2-01-count-on-back", pages: "48–49", summary: "نقفز مع الكنغر على خطّ الأعداد لقدّام ولورا.", lesson: L18 as unknown as Lesson },
+  { unit: 2, unitTitle: "مقارنة الأعداد وترتيبها", no: 2, title: "العدّ القفزي", slug: "u2-02-skip-count", pages: "50–51", summary: "نقفز مع الضفدع: 2، 5، 10.", lesson: L19 as unknown as Lesson },
+  { unit: 2, unitTitle: "مقارنة الأعداد وترتيبها", no: 3, title: "العدد السابق والعدد التالي", slug: "u2-03-before-after", pages: "52–53", summary: "سباق السيارات: مَن قبل ومَن بعد ومَن بينهما.", lesson: L20 as unknown as Lesson },
+  { unit: 2, unitTitle: "مقارنة الأعداد وترتيبها", no: 4, title: "مقارنة الأعداد", slug: "u2-04-compare", pages: "54–55", summary: "أكبر من، أصغر من، يساوي: العشرات أوّلاً.", lesson: L21 as unknown as Lesson },
+  { unit: 2, unitTitle: "مقارنة الأعداد وترتيبها", no: 5, title: "ترتيب الأعداد", slug: "u2-05-ordering", pages: "56–57", summary: "نرتّب الأعداد تصاعدياً وتنازلياً.", lesson: L22 as unknown as Lesson },
+  { unit: 2, unitTitle: "مقارنة الأعداد وترتيبها", no: 6, title: "التقدير", slug: "u2-06-estimate", pages: "58–59", summary: "كم تقريباً؟ نحوّط عشرة ثمّ نقدّر.", lesson: L23 as unknown as Lesson },
+  { unit: 2, unitTitle: "مقارنة الأعداد وترتيبها", no: 7, title: "لنلعب معاً: العدد المفقود", slug: "u2-07-game-missing", pages: "60–61", summary: "لعبة: تحرّك واكتب العدد المفقود.", lesson: L24 as unknown as Lesson },
+  { unit: 2, unitTitle: "مقارنة الأعداد وترتيبها", no: 8, title: "اختبار نهاية الوحدة", slug: "u2-08-unit-test", pages: "62–63", summary: "مراجعة الوحدة الثانية واختبارها.", lesson: L25 as unknown as Lesson },
 ];

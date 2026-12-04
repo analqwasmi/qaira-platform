@@ -80,7 +80,7 @@ export default function MathShot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
       );
     }
     case "line": {
-      const min = s.min ?? 0, max = s.max ?? 10, cnt = max - min + 1, W = 100 / cnt, x = (v: number) => (v - min + 0.5) * W;
+      const min = s.min ?? 0, max = s.max ?? 10, cnt = max - min + 1, W = 100 / cnt, cs = Math.min(9, 140 / cnt), x = (v: number) => (v - min + 0.5) * W;
       let at = s.start ?? min;
       const arcs = (s.jumps ?? []).map((h) => { const a = at; at += h; return [a, at] as const; });
       return (
@@ -98,8 +98,8 @@ export default function MathShot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
               return (
                 <div key={v} className="flex flex-col items-center" style={{ width: `${W}%` }}>
                   <span className="h-[3.5cqh] w-[.8cqh] rounded" style={{ background: p.ink }} />
-                  <span className={`num mt-[1cqh] grid h-[9cqh] w-[9cqh] place-items-center rounded-full text-[6cqh] font-extrabold ${isEnd ? "kv-pop" : ""}`}
-                    style={{ background: isEnd ? p.hi : isStart ? "#ffd23f" : "#fff", color: isEnd ? "#fff" : p.ink, ...(isEnd ? d(1 + arcs.length * 0.9) : {}) }}>{v}</span>
+                  <span className={`num mt-[1cqh] grid shrink-0 place-items-center rounded-full font-extrabold ${isEnd ? "kv-pop" : ""}`}
+                    style={{ width: `${cs}cqh`, height: `${cs}cqh`, fontSize: `${cs * 0.62}cqh`, background: isEnd ? p.hi : isStart ? "#ffd23f" : "#fff", color: isEnd ? "#fff" : p.ink, ...(isEnd ? d(1 + arcs.length * 0.9) : {}) }}>{v}</span>
                 </div>
               );
             })}
