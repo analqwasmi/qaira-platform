@@ -36,11 +36,11 @@ export function Monogram({ className, tone = "light", title = "QAIRA" }: { class
  * Full logo: the mark plays the q, followed by "aira".
  * `open` controls whether the letters are out; when it changes they pop out of (or fold back into) the mark.
  */
-export function Logo({ className, tone = "light", open = true }: { className?: string; tone?: Tone; open?: boolean }) {
+export function Logo({ className, tone = "light", open = true, style }: { className?: string; tone?: Tone; open?: boolean; style?: React.CSSProperties }) {
   const p = palette(tone);
   const n = LOGO.letters.length;
   return (
-    <svg viewBox={LOGO.viewBox} className={className} role="img" aria-label="QAIRA">
+    <svg viewBox={LOGO.viewBox} className={className} style={style} role="img" aria-label="QAIRA">
       {LOGO.letters.map((l, i) => (
         <g
           key={i}
@@ -62,8 +62,15 @@ export function Logo({ className, tone = "light", open = true }: { className?: s
   );
 }
 
-/** Logo that starts as the mark alone, lets the letters pop out, and folds them back in while the page is scrolled. */
-export function AnimatedLogo({ className, tone = "light", foldOnScroll = false }: { className?: string; tone?: Tone; foldOnScroll?: boolean }) {
+const [, , VBW, VBH] = LOGO.viewBox.split(" ").map(Number);
+// Right edge of the mark (leaf tip) in logo units, plus a little air.
+const MARK_W = 107.5 * LOGO.icon.s + LOGO.icon.tx + 12;
+
+/**
+ * Logo that starts as the mark alone, lets the letters pop out, and folds them back in while the page is scrolled.
+ * The box shrinks to the mark when folded, so in Arabic (RTL) the q slides into the corner instead of floating.
+ */
+export function AnimatedLogo({ height = 40, tone = "light", foldOnScroll = false }: { height?: number; tone?: Tone; foldOnScroll?: boolean }) {
   const [open, setOpen] = useState(false);
   useEffect(() => {
     const id = window.setTimeout(() => setOpen(window.scrollY < 120 || !foldOnScroll), 350);
@@ -72,7 +79,12 @@ export function AnimatedLogo({ className, tone = "light", foldOnScroll = false }
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => { window.clearTimeout(id); window.removeEventListener("scroll", onScroll); };
   }, [foldOnScroll]);
-  return <Logo className={className} tone={tone} open={open} />;
+  const full = (height * VBW) / VBH;
+  return (
+    <span className="logo-box relative inline-block shrink-0 overflow-hidden" dir="ltr" style={{ height, width: open ? full : (height * MARK_W) / VBH }}>
+      <Logo className="absolute left-0 top-0" tone={tone} open={open} style={{ height, width: full }} />
+    </span>
+  );
 }
 
 /** Kept for existing call sites: the full logo, static. */

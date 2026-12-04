@@ -18,7 +18,7 @@ export async function SiteHeader() {
     <header className="sticky top-0 z-30 border-b border-line bg-white/90 text-ink backdrop-blur">
       <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between gap-6 px-5 md:px-10">
         <Link href="/" aria-label="QAIRA" className="flex items-center gap-4">
-          <AnimatedLogo className="h-10 w-auto" foldOnScroll />
+          <AnimatedLogo height={40} foldOnScroll />
           <span className="hidden border-s border-line ps-4 text-[11px] leading-4 text-slate xl:block">{t("محتوى تعليمي تفاعلي", "Interactive learning")}<br />{t("للمدارس الخاصة", "for private schools")}</span>
         </Link>
         <nav className="hidden items-center gap-7 text-[0.92rem] lg:flex"><NavLinks items={nav} /></nav>

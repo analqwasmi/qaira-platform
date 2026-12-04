@@ -100,12 +100,13 @@ input[type="range"] { accent-color: var(--color-orange); }
 
 /* logo: letters pop out of the q mark and fold back in */
 .logo-letter { transform-box: fill-box; transform-origin: 50% 70%; transition: transform .55s cubic-bezier(.34,1.45,.64,1), opacity .3s ease; }
+.logo-box { transition: width .55s cubic-bezier(.34,1.2,.64,1); }
 .logo-mark { transform-box: fill-box; transform-origin: 50% 60%; }
 .logo-mark-pop { animation: mark-pop .5s ease .1s; }
 .logo-mark-pop-2 { animation: mark-pop-2 .5s ease .25s; }
 @keyframes mark-pop { 40% { transform: scale(1.1) rotate(-4deg); } }
 @keyframes mark-pop-2 { 40% { transform: scale(1.1) rotate(4deg); } }
-@media (prefers-reduced-motion: reduce) { .logo-letter { transition: none; } .logo-mark-pop, .logo-mark-pop-2 { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .logo-letter, .logo-box { transition: none; } .logo-mark-pop, .logo-mark-pop-2 { animation: none; } }
 
 @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 .rise { animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
