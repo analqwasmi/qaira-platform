@@ -181,6 +181,25 @@ export default function MathShot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
         {s.text && <span className="kv-pop kv-font rounded-[3cqh] px-[4cqh] text-[9cqh] font-extrabold text-white" style={{ background: p.hi, boxShadow: tileShadow, ...d(0.8) }}>{s.text}</span>}
       </div>
     );
+    case "chart": {
+      // 0-99 chart; `start` lights up, then each jump moves the light (e.g. +1, -1, +10, -10)
+      let at = s.start ?? 0;
+      const path = [at, ...(s.jumps ?? []).map((j) => (at += j))];
+      return (
+        <div className="flex h-full items-center justify-center gap-[4cqh] pl-[24cqh] pr-[3cqh]" dir="ltr">
+          <div className="kv-pop grid grid-cols-10 gap-[.4cqh] rounded-[2cqh] p-[.6cqh]" style={{ background: p.ink, width: "64cqh" }}>
+            {[...Array(100)].map((_, k) => {
+              const step = path.indexOf(k);
+              return (
+                <span key={k} className={`num grid aspect-square place-items-center rounded-[.6cqh] text-[2.6cqh] font-bold ${step >= 0 ? "kv-flash" : ""}`}
+                  style={{ background: step === 0 ? "#ffd23f" : step > 0 ? p.tiles[step % 4] : "#fff", color: step > 0 ? "#fff" : p.ink, ...(step >= 0 ? { animation: `kv-pop .6s ease ${0.6 + step * 1}s both` } : {}) }}>{k}</span>
+              );
+            })}
+          </div>
+          {s.text && <Big p={p} delay={0.8 + path.length}>{s.text}</Big>}
+        </div>
+      );
+    }
     default: return null;
   }
 }

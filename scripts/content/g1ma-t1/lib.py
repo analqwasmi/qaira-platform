@@ -9,7 +9,11 @@ CONTENT = os.path.join(ROOT, "content/grade1-math-t1") + "/"
 SUBJECT = "رياضيات"
 WORDS = ["صفر", "واحد", "اثنان", "ثلاثة", "أربعة", "خمسة", "ستة", "سبعة", "ثمانية", "تسعة", "عشرة", "أحد عشر", "اثنا عشر", "ثلاثة عشر",
          "أربعة عشر", "خمسة عشر", "ستة عشر", "سبعة عشر", "ثمانية عشر", "تسعة عشر", "عشرون"]
-def w(n): return WORDS[n] if 0 <= n < len(WORDS) else str(n)
+TENS = ["", "عشرة", "عشرون", "ثلاثون", "أربعون", "خمسون", "ستون", "سبعون", "ثمانون", "تسعون"]
+def w(n):
+    if 0 <= n < len(WORDS): return WORDS[n]
+    if n < 100: return f"{WORDS[n % 10]} و{TENS[n // 10]}" if n % 10 else TENS[n // 10]
+    return str(n)
 
 def _opts(o): return [{"emoji": x[0], "text": x[1]} if isinstance(x, tuple) else ({"text": str(x)}) for x in o]
 
@@ -65,6 +69,11 @@ class M:
     def missing(s, i, prompt, seq, hide, **k): s.q(i, type="missing", prompt=prompt, seq=seq, hide=hide, **k)
     def position(s, i, prompt, prop, emoji, answer, **k): s.q(i, type="position", prompt=prompt, scene=prop, emoji=emoji, answer=answer, **k)
     def tapcount(s, i, emoji, n, total, prompt=None, **k): s.q(i, type="tapcount", prompt=prompt or f"المس {n} فقط", emoji=emoji, n=n, total=total, say=k.pop("say", f"المس {w(n)} فقط."), **k)
+    def hundred(s, i, prompt, answer, mark=None, hide=None, **k):
+        d = dict(type="hundred", prompt=prompt, answer=answer)
+        if mark: d["mark"] = mark
+        if hide: d["hide"] = hide
+        s.q(i, **d, **k)
     def quiz(s, title, qs, pass_=60):
         s.steps.append({"type": "quiz", "title": title, "pass": pass_, "questions": [s._q(i, **k) for i, k in qs]})
 
@@ -103,6 +112,12 @@ def Eq(a, op, b, emoji, say, **k): return dict(kind="eq", a=a, op=op, b=b, emoji
 def Cm(a, b, emoji, say, **k): return dict(kind="cmp", a=a, b=b, emoji=emoji, say=say, dur=k.pop("dur", 3 + (a + b) * 0.25), **k)
 def Bl(n, say, **k): return dict(kind="blocks", n=n, say=say, dur=k.pop("dur", 3 + n * 0.1), **k)
 def Ps(emoji, where, prop, text, say, **k): return dict(kind="pos", emoji=emoji, where=where, prop=prop, text=text, say=say, **k)
+def Ch(start, jumps, say, text=None, **k):
+    d = dict(kind="chart", start=start, jumps=jumps, say=say, dur=k.pop("dur", 2 + len(jumps) * 1.1), **k)
+    if text: d["text"] = text
+    return d
+def QBl(target, prompt=None, **k): return dict(type="blocks", prompt=prompt or f"كوِّن العدد {target}", target=target, **k)
+def QHund(prompt, answer, **k): return dict(type="hundred", prompt=prompt, answer=answer, **k)
 def Q(i, prompt, opts, ans, **k): return dict(id=i, type="choice", prompt=prompt, options=_opts(opts), answer=ans, **k)
 def anim(title, scenes): return {"type": "anim", "title": title, "scenes": scenes}
 

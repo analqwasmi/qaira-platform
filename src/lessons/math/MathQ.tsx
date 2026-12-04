@@ -10,7 +10,8 @@ type Q<T extends Question["type"]> = Extract<Question, { type: T }>;
 type P<T extends Question["type"]> = { q: Q<T>; lang: "ar" | "en"; done: boolean; onRight: () => void; onWrong: () => void };
 const L = (lang: "ar" | "en", ar: string, en: string) => (lang === "ar" ? ar : en);
 const AR_NUM = ["صفر", "واحد", "اثنان", "ثلاثة", "أربعة", "خمسة", "ستة", "سبعة", "ثمانية", "تسعة", "عشرة", "أحد عشر", "اثنا عشر", "ثلاثة عشر", "أربعة عشر", "خمسة عشر", "ستة عشر", "سبعة عشر", "ثمانية عشر", "تسعة عشر", "عشرون"];
-export const numWord = (n: number) => AR_NUM[n] ?? String(n);
+const TENS = ["", "عشرة", "عشرون", "ثلاثون", "أربعون", "خمسون", "ستون", "سبعون", "ثمانون", "تسعون"];
+export const numWord = (n: number) => AR_NUM[n] ?? (n < 100 ? (n % 10 ? `${AR_NUM[n % 10]} و${TENS[Math.floor(n / 10)]}` : TENS[n / 10]) : String(n));
 const say = (n: number, lang: "ar" | "en") => speak(lang === "ar" ? numWord(n) : String(n), lang);
 
 const CHECK = ({ onClick, children, disabled }: { onClick: () => void; children: ReactNode; disabled?: boolean }) => (
@@ -333,6 +334,29 @@ export function TapCountQ({ q, lang, done, onRight, onWrong }: P<"tapcount">) {
   );
 }
 
+/* ---------- hundred chart (لوحة الأعداد) ---------- */
+export function HundredChart({ mark = [], hide = [], ok, bad, onTap, light = [] }: { mark?: number[]; hide?: number[]; ok?: number; bad?: number | null; onTap?: (n: number) => void; light?: number[] }) {
+  return (
+    <div className="mx-auto grid w-full max-w-xl grid-cols-10 gap-[3px] rounded-2xl bg-ink p-[3px]" dir="ltr">
+      {[...Array(100)].map((_, n) => {
+        const blank = hide.includes(n) && n !== ok;
+        return (
+          <button key={n} type="button" disabled={!onTap} onClick={() => onTap?.(n)}
+            className={`num aspect-square rounded-[4px] text-[11px] font-bold transition sm:text-sm
+              ${n === ok ? "bg-ok text-white" : n === bad ? "bg-bad/30" : light.includes(n) ? "bg-[#ffd23f]" : mark.includes(n) ? "bg-[#8cc8ff]" : "bg-white"} ${onTap ? "hover:bg-[#fff0f5]" : ""}`}>
+            {blank ? "" : n}
+          </button>
+        );
+      })}
+    </div>
+  );
+}
+export function HundredQ({ q, done, onRight, onWrong }: P<"hundred">) {
+  const [bad, setBad] = useState<number | null>(null);
+  return <HundredChart mark={q.mark} hide={q.hide} ok={done ? q.answer : undefined} bad={bad}
+    onTap={done ? undefined : (n) => { if (n === q.answer) onRight(); else { setBad(n); onWrong(); setTimeout(() => setBad(null), 600); } }} />;
+}
+
 /** Renders a maths question body, or null for other types. */
 export function mathBody(q: Question, lang: "ar" | "en", done: boolean, onRight: () => void, onWrong: () => void): ReactNode | null {
   const p = { lang, done, onRight, onWrong };
@@ -346,6 +370,7 @@ export function mathBody(q: Question, lang: "ar" | "en", done: boolean, onRight:
     case "missing": return <MissingQ q={q} {...p} />;
     case "position": return <PositionQ q={q} {...p} />;
     case "tapcount": return <TapCountQ q={q} {...p} />;
+    case "hundred": return <HundredQ q={q} {...p} />;
     default: return null;
   }
 }

@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Question, Choice } from "./schema";
 import { speak, chime, feedback } from "./speak";
-import { mathBody } from "./math/MathQ";
+import { mathBody, Blocks } from "./math/MathQ";
 
 type Props = { q: Question; lang: "ar" | "en"; onDone: (firstTry: boolean) => void; autoSpeak?: boolean };
 
@@ -113,8 +113,9 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
         <h3 className="pt-2 text-2xl leading-snug md:text-3xl">{q.prompt}</h3>
       </div>
       {(q.image || (q.emoji && !["count", "tapcount", "number", "tenframe", "compare", "position"].includes(q.type))) && (
-        <div className="mt-5 flex justify-center">{q.image ? <img src={q.image} alt="" className="max-h-56 rounded-2xl object-contain" /> : <span className="text-7xl">{q.emoji}</span>}</div>
+        <div className="mt-5 flex justify-center">{q.image ? <img src={q.image} alt="" className="max-h-56 rounded-2xl object-contain" /> : <span className={[...(q.emoji ?? "")].length > 6 ? "max-w-xl text-center text-4xl leading-snug tracking-widest" : "text-7xl"}>{q.emoji}</span>}</div>
       )}
+      {q.model !== undefined && q.type !== "blocks" && <div className="mt-5"><Blocks tens={Math.floor(q.model / 10)} ones={q.model % 10} /></div>}
       <div className="mt-6">{body}</div>
       {(solved || reveal) && (
         <div className={`mt-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl p-5 ${solved ? "bg-ok/10" : "bg-gold/10"}`}>

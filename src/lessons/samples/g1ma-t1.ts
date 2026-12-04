@@ -10,6 +10,15 @@ import L5 from "../../../content/grade1-math-t1/u0-06-numbers-9-10.json";
 import L6 from "../../../content/grade1-math-t1/u0-07-ordinal.json";
 import L7 from "../../../content/grade1-math-t1/u0-08-game-train.json";
 import L8 from "../../../content/grade1-math-t1/u0-09-unit-test.json";
+import L9 from "../../../content/grade1-math-t1/u1-01-tens.json";
+import L10 from "../../../content/grade1-math-t1/u1-02-ones-tens.json";
+import L11 from "../../../content/grade1-math-t1/u1-03-modeling.json";
+import L12 from "../../../content/grade1-math-t1/u1-04-place-value.json";
+import L13 from "../../../content/grade1-math-t1/u1-05-read-write.json";
+import L14 from "../../../content/grade1-math-t1/u1-06-even-odd.json";
+import L15 from "../../../content/grade1-math-t1/u1-07-hundred-chart.json";
+import L16 from "../../../content/grade1-math-t1/u1-08-game-fisher.json";
+import L17 from "../../../content/grade1-math-t1/u1-09-unit-test.json";
 export const G1MA_T1: BookLesson[] = [
   { unit: 0, unitTitle: "الأعداد حتى 10", no: 1, title: "الموقع والاتجاه", slug: "u0-01-position", pages: "8–9", summary: "فوق، تحت، أمام، خلف، يمين ويسار مع البومة والقرد.", lesson: L0 as unknown as Lesson },
   { unit: 0, unitTitle: "الأعداد حتى 10", no: 2, title: "الأعداد: 1 , 2 , 3", slug: "u0-02-numbers-1-3", pages: "10–11", summary: "نعدّ ونقرأ ونكتب 1 و2 و3 بإطار العشرة وتتبّع الأرقام.", lesson: L1 as unknown as Lesson },
@@ -20,4 +29,13 @@ export const G1MA_T1: BookLesson[] = [
   { unit: 0, unitTitle: "الأعداد حتى 10", no: 7, title: "العدّ الترتيبي", slug: "u0-07-ordinal", pages: "20–21", summary: "الأوّل حتى العاشر: طابور الحافلة وصفّ الحيوانات.", lesson: L6 as unknown as Lesson },
   { unit: 0, unitTitle: "الأعداد حتى 10", no: 8, title: "لنلعب معاً: قطار الأعداد", slug: "u0-08-game-train", pages: "22–23", summary: "لعبة: اسحب بطاقة وابحث عن عددها في القطار.", lesson: L7 as unknown as Lesson },
   { unit: 0, unitTitle: "الأعداد حتى 10", no: 9, title: "اختبار نهاية الوحدة", slug: "u0-09-unit-test", pages: "24–25", summary: "مراجعة الوحدة التمهيدية واختبارها.", lesson: L8 as unknown as Lesson },
+  { unit: 1, unitTitle: "الأعداد ضمن منزلتين", no: 1, title: "العشرات", slug: "u1-01-tens", pages: "28–29", summary: "10 آحاد = عشرة، والعدّ بالعشرات حتى 90.", lesson: L9 as unknown as Lesson },
+  { unit: 1, unitTitle: "الأعداد ضمن منزلتين", no: 2, title: "الآحاد والعشرات", slug: "u1-02-ones-tens", pages: "30–31", summary: "38 = 3 عشرات و8 آحاد: نفكّك الأعداد.", lesson: L10 as unknown as Lesson },
+  { unit: 1, unitTitle: "الأعداد ضمن منزلتين", no: 3, title: "تمثيل الأعداد ضمن منزلتين", slug: "u1-03-modeling", pages: "32–33", summary: "نبني الأعداد بأعمدة العشرات ومكعّبات الآحاد.", lesson: L11 as unknown as Lesson },
+  { unit: 1, unitTitle: "الأعداد ضمن منزلتين", no: 4, title: "القيمة المنزلية", slug: "u1-04-place-value", pages: "34–35", summary: "منزلة الآحاد ومنزلة العشرات، و42 = 40 + 2.", lesson: L12 as unknown as Lesson },
+  { unit: 1, unitTitle: "الأعداد ضمن منزلتين", no: 5, title: "قراءة الأعداد وكتابتها", slug: "u1-05-read-write", pages: "36–37", summary: "الآحاد أوّلاً ثمّ العشرات: نقرأ ونكتب حتى 99.", lesson: L13 as unknown as Lesson },
+  { unit: 1, unitTitle: "الأعداد ضمن منزلتين", no: 6, title: "الأعداد الزوجية والأعداد الفردية", slug: "u1-06-even-odd", pages: "38–39", summary: "لعبة الأزواج: زوجي أم فردي؟", lesson: L14 as unknown as Lesson },
+  { unit: 1, unitTitle: "الأعداد ضمن منزلتين", no: 7, title: "لوحة الأعداد", slug: "u1-07-hundred-chart", pages: "40–41", summary: "يمين ويسار ±1، تحت وفوق ±10.", lesson: L15 as unknown as Lesson },
+  { unit: 1, unitTitle: "الأعداد ضمن منزلتين", no: 8, title: "لنلعب معاً: أساعد الصيّاد", slug: "u1-08-game-fisher", pages: "42–43", summary: "لعبة: اصطد السمكة بحلّ سؤالها.", lesson: L16 as unknown as Lesson },
+  { unit: 1, unitTitle: "الأعداد ضمن منزلتين", no: 9, title: "اختبار نهاية الوحدة", slug: "u1-09-unit-test", pages: "44–45", summary: "مراجعة الوحدة الأولى واختبارها.", lesson: L17 as unknown as Lesson },
 ];
