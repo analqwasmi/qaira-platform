@@ -64,25 +64,34 @@ export function Logo({ className, tone = "light", open = true, style }: { classN
 
 const [, , VBW, VBH] = LOGO.viewBox.split(" ").map(Number);
 // Right edge of the mark (leaf tip) in logo units, plus a little air.
+const OPEN_MS = 4200, CLOSED_MS = 1600;
 const MARK_W = 107.5 * LOGO.icon.s + LOGO.icon.tx + 12;
 
 /**
- * Logo that starts as the mark alone, lets the letters pop out, and folds them back in while the page is scrolled.
+ * Logo that loops on its own: the letters pop out of the q mark, stay a while, then fold back into it.
  * The box shrinks to the mark when folded, so in Arabic (RTL) the q slides into the corner instead of floating.
  */
-export function AnimatedLogo({ height = 40, tone = "light", foldOnScroll = false }: { height?: number; tone?: Tone; foldOnScroll?: boolean }) {
+export function AnimatedLogo({ height = 40, tone = "light" }: { height?: number; tone?: Tone }) {
   const [open, setOpen] = useState(false);
   useEffect(() => {
-    const id = window.setTimeout(() => setOpen(window.scrollY < 120 || !foldOnScroll), 350);
-    if (!foldOnScroll) return () => window.clearTimeout(id);
-    const onScroll = () => setOpen(window.scrollY < 120);
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => { window.clearTimeout(id); window.removeEventListener("scroll", onScroll); };
-  }, [foldOnScroll]);
+    // Keep breathing: letters out for a while, folded into the q for a moment, again and again.
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { setOpen(true); return; }
+    let on = false, id = 0;
+    const step = () => {
+      on = !on;
+      setOpen(on);
+      id = window.setTimeout(step, on ? OPEN_MS : CLOSED_MS);
+    };
+    id = window.setTimeout(step, 400);
+    return () => window.clearTimeout(id);
+  }, []);
   const full = (height * VBW) / VBH;
   return (
-    <span className="logo-box relative inline-block shrink-0 overflow-hidden" dir="ltr" style={{ height, width: open ? full : (height * MARK_W) / VBH }}>
-      <Logo className="absolute left-0 top-0" tone={tone} open={open} style={{ height, width: full }} />
+    // The outer box keeps the full width so nothing around the logo jumps; the inner box hugs the start edge.
+    <span className="inline-flex shrink-0" style={{ height, width: full }}>
+      <span className="logo-box relative inline-block overflow-hidden" dir="ltr" style={{ height, width: open ? full : (height * MARK_W) / VBH }}>
+        <Logo className="absolute left-0 top-0" tone={tone} open={open} style={{ height, width: full }} />
+      </span>
     </span>
   );
 }
