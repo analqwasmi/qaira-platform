@@ -18,6 +18,25 @@ import L13 from "../../../content/grade1-arabic-t2/u7-04-read.json";
 import L14 from "../../../content/grade1-arabic-t2/u7-05-nasheed.json";
 import L15 from "../../../content/grade1-arabic-t2/u7-06-write.json";
 import L16 from "../../../content/grade1-arabic-t2/u7-07-language.json";
+import L17 from "../../../content/grade1-arabic-t2/u8-01-listen.json";
+import L18 from "../../../content/grade1-arabic-t2/u8-02-speak.json";
+import L19 from "../../../content/grade1-arabic-t2/u8-03-read.json";
+import L20 from "../../../content/grade1-arabic-t2/u8-04-nasheed.json";
+import L21 from "../../../content/grade1-arabic-t2/u8-05-write.json";
+import L22 from "../../../content/grade1-arabic-t2/u8-06-language.json";
+import L23 from "../../../content/grade1-arabic-t2/u9-01-listen.json";
+import L24 from "../../../content/grade1-arabic-t2/u9-02-speak.json";
+import L25 from "../../../content/grade1-arabic-t2/u9-03-read.json";
+import L26 from "../../../content/grade1-arabic-t2/u9-04-nasheed.json";
+import L27 from "../../../content/grade1-arabic-t2/u9-05-write.json";
+import L28 from "../../../content/grade1-arabic-t2/u9-06-language.json";
+import L29 from "../../../content/grade1-arabic-t2/u10-01-listen.json";
+import L30 from "../../../content/grade1-arabic-t2/u10-02-speak.json";
+import L31 from "../../../content/grade1-arabic-t2/u10-03-read.json";
+import L32 from "../../../content/grade1-arabic-t2/u10-04-nasheed.json";
+import L33 from "../../../content/grade1-arabic-t2/u10-05-write.json";
+import L34 from "../../../content/grade1-arabic-t2/u10-06-language.json";
+import L35 from "../../../content/grade1-arabic-t2/u10-07-review.json";
 export const G1AR_T2: G1Lesson[] = [
   { unit: 6, unitTitle: "مدرستي", no: 1, title: "أستمع بانتباه وتركيز: مسابقة الخطّ العربيّ", slug: "u6-01-listen", lesson: L0 as unknown as Lesson },
   { unit: 6, unitTitle: "مدرستي", no: 2, title: "أتحدّث بطلاقة: يومي الأوّل في المدرسة", slug: "u6-02-speak", lesson: L1 as unknown as Lesson },
@@ -36,4 +55,23 @@ export const G1AR_T2: G1Lesson[] = [
   { unit: 7, unitTitle: "علم بلادي", no: 5, title: "أنشد: عَلَمُ الْأُرْدُنِّ", slug: "u7-05-nasheed", lesson: L14 as unknown as Lesson },
   { unit: 7, unitTitle: "علم بلادي", no: 6, title: "أكتب: الشدّة", slug: "u7-06-write", lesson: L15 as unknown as Lesson },
   { unit: 7, unitTitle: "علم بلادي", no: 7, title: "أبني لغتي: تاء التأنيث الساكنة", slug: "u7-07-language", lesson: L16 as unknown as Lesson },
+  { unit: 8, unitTitle: "السماء وما فيها", no: 1, title: "أستمع بانتباه وتركيز: قصّة المطر", slug: "u8-01-listen", lesson: L17 as unknown as Lesson },
+  { unit: 8, unitTitle: "السماء وما فيها", no: 2, title: "أتحدّث بطلاقة: نتأمّل السماء", slug: "u8-02-speak", lesson: L18 as unknown as Lesson },
+  { unit: 8, unitTitle: "السماء وما فيها", no: 3, title: "أقرأ بطلاقة وفهم: نجمة من السماء", slug: "u8-03-read", lesson: L19 as unknown as Lesson },
+  { unit: 8, unitTitle: "السماء وما فيها", no: 4, title: "أنشد: النُّجُومُ", slug: "u8-04-nasheed", lesson: L20 as unknown as Lesson },
+  { unit: 8, unitTitle: "السماء وما فيها", no: 5, title: "أكتب: التنوين", slug: "u8-05-write", lesson: L21 as unknown as Lesson },
+  { unit: 8, unitTitle: "السماء وما فيها", no: 6, title: "أبني لغتي: هو، هي", slug: "u8-06-language", lesson: L22 as unknown as Lesson },
+  { unit: 9, unitTitle: "أشخاص أحبّهم", no: 1, title: "أستمع بانتباه وتركيز: معلّمتي فاطمة", slug: "u9-01-listen", lesson: L23 as unknown as Lesson },
+  { unit: 9, unitTitle: "أشخاص أحبّهم", no: 2, title: "أتحدّث بطلاقة: عامل الوطن", slug: "u9-02-speak", lesson: L24 as unknown as Lesson },
+  { unit: 9, unitTitle: "أشخاص أحبّهم", no: 3, title: "أقرأ بطلاقة وفهم: صديقي الجديد", slug: "u9-03-read", lesson: L25 as unknown as Lesson },
+  { unit: 9, unitTitle: "أشخاص أحبّهم", no: 4, title: "أنشد: جَدِّي", slug: "u9-04-nasheed", lesson: L26 as unknown as Lesson },
+  { unit: 9, unitTitle: "أشخاص أحبّهم", no: 5, title: "أكتب: اللام الشمسيّة واللام القمريّة", slug: "u9-05-write", lesson: L27 as unknown as Lesson },
+  { unit: 9, unitTitle: "أشخاص أحبّهم", no: 6, title: "أبني لغتي: أنتَ، أنتِ", slug: "u9-06-language", lesson: L28 as unknown as Lesson },
+  { unit: 10, unitTitle: "رياضتي المفضّلة", no: 1, title: "أستمع بانتباه وتركيز: منتخبنا الوطنيّ", slug: "u10-01-listen", lesson: L29 as unknown as Lesson },
+  { unit: 10, unitTitle: "رياضتي المفضّلة", no: 2, title: "أتحدّث بطلاقة: رياضتي المفضّلة", slug: "u10-02-speak", lesson: L30 as unknown as Lesson },
+  { unit: 10, unitTitle: "رياضتي المفضّلة", no: 3, title: "أقرأ بطلاقة وفهم: أدافع عن نفسي", slug: "u10-03-read", lesson: L31 as unknown as Lesson },
+  { unit: 10, unitTitle: "رياضتي المفضّلة", no: 4, title: "أنشد: كُرَتِي", slug: "u10-04-nasheed", lesson: L32 as unknown as Lesson },
+  { unit: 10, unitTitle: "رياضتي المفضّلة", no: 5, title: "أكتب: التاء المفتوحة والتاء المربوطة", slug: "u10-05-write", lesson: L33 as unknown as Lesson },
+  { unit: 10, unitTitle: "رياضتي المفضّلة", no: 6, title: "أبني لغتي: صباحاً، مساءً", slug: "u10-06-language", lesson: L34 as unknown as Lesson },
+  { unit: 10, unitTitle: "رياضتي المفضّلة", no: 7, title: "مراجعة الفصل الثاني وختام السنة", slug: "u10-07-review", lesson: L35 as unknown as Lesson },
 ];
