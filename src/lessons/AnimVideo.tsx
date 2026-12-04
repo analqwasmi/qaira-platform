@@ -8,7 +8,10 @@ import QuestionView from "./Question";
 import { stopSpeaking } from "./speak";
 import { Art } from "./art";
 import { Hl } from "./Hl";
+import MathShot from "./math/MathShot";
 import "./kids-video.css";
+
+const MATH_KINDS = new Set(["digit", "count", "frame", "line", "eq", "cmp", "blocks", "pos"]);
 
 const L = (lang: "ar" | "en", ar: string, en: string) => (lang === "ar" ? ar : en);
 const words = (t?: string) => (t ?? "").split(/\s+/).filter(Boolean);
@@ -164,6 +167,7 @@ export const Sticker = ({ e, ring, size, className = "", style }: { e: string; r
 );
 
 function Shot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
+  if (MATH_KINDS.has(s.kind)) return <MathShot s={s} p={p} i={i} />;
   if (s.art) return (
     <div className="absolute inset-0 overflow-clip">
       <div className={`absolute inset-0 ${s.focus ? "kv-kb-in" : i % 2 ? "kv-kb-b" : "kv-kb-a"}`} style={s.focus ? { transformOrigin: s.focus } : undefined}><Art name={s.art} className="absolute inset-0" /></div>

@@ -1,0 +1,388 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يراجع الأعداد حتى 10: عدّاً وقراءةً وكتابةً",
+  "يراجع المواقع والعدّ الترتيبي"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "وصلنا لاختبار نهاية الوحدة التمهيدية. خذ وقتك، وعدّ على مهلك. إنت قدّها!",
+   "title": "اخْتِبارُ نِهايَةِ الْوَحْدَةِ",
+   "emoji": "📝",
+   "dialect": "jo"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: مراجعة الأعداد حتى 10",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "مراجعة الوحدة",
+     "say": "يلّا نراجع كل اللي تعلّمناه بالوحدة!",
+     "emoji": "🎬",
+     "dialect": "jo"
+    },
+    {
+     "kind": "pos",
+     "emoji": "🦉",
+     "where": "above",
+     "prop": "box",
+     "text": "فَوْقَ",
+     "say": "البومةُ فوقَ الصندوق."
+    },
+    {
+     "kind": "frame",
+     "n": 10,
+     "say": "إطارُ العشرة ممتلئ: عشرة.",
+     "dur": 6.0,
+     "emoji": "🍓"
+    },
+    {
+     "kind": "line",
+     "min": 0,
+     "max": 10,
+     "start": 0,
+     "jumps": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "say": "من صفر إلى عشرة.",
+     "dur": 8
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🥇",
+       "text": "الأوّل"
+      },
+      {
+       "emoji": "🥈",
+       "text": "الثاني"
+      },
+      {
+       "emoji": "🥉",
+       "text": "الثالث"
+      }
+     ],
+     "say": "الأوّل، الثاني، الثالث."
+    },
+    {
+     "kind": "title",
+     "text": "جاهز؟",
+     "say": "جاهز للاختبار؟ يلّا!",
+     "emoji": "💪",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "أعدُّ الأشياء، وأقرأُ العدد، ثمّ أكتبه.",
+   "title": "أَعُدُّ وَأَكْتُبُ",
+   "emoji": "✏️"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عُدَّ، ثمّ اكتب العدد",
+    "answer": 5,
+    "emoji": "🍍",
+    "n": 5,
+    "id": "g1ma1-test-count-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عُدَّ، ثمّ اكتب العدد",
+    "answer": 2,
+    "emoji": "🍓",
+    "n": 2,
+    "id": "g1ma1-test-count-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عُدَّ، ثمّ اكتب العدد",
+    "answer": 7,
+    "emoji": "🍌",
+    "n": 7,
+    "id": "g1ma1-test-count-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عُدَّ، ثمّ اكتب العدد",
+    "answer": 6,
+    "emoji": "🍊",
+    "n": 6,
+    "id": "g1ma1-test-count-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عُدَّ، ثمّ اكتب العدد",
+    "answer": 4,
+    "emoji": "🍏",
+    "n": 4,
+    "id": "g1ma1-test-count-5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عُدَّ، ثمّ اكتب العدد",
+    "answer": 10,
+    "emoji": "🫐",
+    "n": 10,
+    "id": "g1ma1-test-count-6"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أختارُ نجوماً بحسبِ العدد.",
+   "title": "أَرْسُمُ بِحَسَبِ الْعَدَدِ",
+   "emoji": "⭐"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "tapcount",
+    "prompt": "المس 5 فقط",
+    "emoji": "⭐",
+    "n": 5,
+    "total": 10,
+    "say": "المس خمسة فقط.",
+    "id": "g1ma1-test-draw-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "tapcount",
+    "prompt": "المس 3 فقط",
+    "emoji": "⭐",
+    "n": 3,
+    "total": 10,
+    "say": "المس ثلاثة فقط.",
+    "id": "g1ma1-test-draw-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "tapcount",
+    "prompt": "المس 1 فقط",
+    "emoji": "⭐",
+    "n": 1,
+    "total": 10,
+    "say": "المس واحد فقط.",
+    "id": "g1ma1-test-draw-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "tapcount",
+    "prompt": "المس 8 فقط",
+    "emoji": "⭐",
+    "n": 8,
+    "total": 10,
+    "say": "المس ثمانية فقط.",
+    "id": "g1ma1-test-draw-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "missing",
+    "prompt": "اكتب العدد المفقود",
+    "seq": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "hide": [
+     1,
+     2,
+     4,
+     5,
+     6
+    ],
+    "id": "g1ma1-test-missing-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "count",
+    "prompt": "أحوّط العدد المناسب: كم دعسوقة؟",
+    "emoji": "🐞",
+    "n": 9,
+    "options": [
+     8,
+     9,
+     10
+    ],
+    "latin": true,
+    "id": "g1ma1-test-circle-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "position",
+    "prompt": "أين القطة؟",
+    "scene": "table",
+    "emoji": "🐱",
+    "answer": "under",
+    "id": "g1ma1-test-pos-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🏁 🐎🐄🐑 — ما ترتيب البقرة 🐄؟",
+    "options": [
+     {
+      "text": "الأوّل"
+     },
+     {
+      "text": "الثاني"
+     },
+     {
+      "text": "الثالث"
+     }
+    ],
+    "answer": 1,
+    "id": "g1ma1-test-ord-1"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار نهاية الوحدة التمهيدية",
+   "pass": 70,
+   "questions": [
+    {
+     "type": "count",
+     "prompt": "كم عددها؟",
+     "emoji": "🍇",
+     "n": 8,
+     "options": [
+      7,
+      8,
+      9
+     ],
+     "latin": true,
+     "id": "g1ma1-test-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "كم تفاحة في السلّة الفارغة؟",
+     "options": [
+      {
+       "text": "0"
+      },
+      {
+       "text": "1"
+      },
+      {
+       "text": "10"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ma1-test-quiz-2"
+    },
+    {
+     "type": "missing",
+     "prompt": "اكتب العدد المفقود",
+     "seq": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "hide": [
+      1
+     ],
+     "id": "g1ma1-test-quiz-3"
+    },
+    {
+     "type": "tapcount",
+     "prompt": "المس 6 فقط",
+     "say": "المس ستة فقط.",
+     "emoji": "🎈",
+     "n": 6,
+     "total": 8,
+     "id": "g1ma1-test-quiz-4"
+    },
+    {
+     "type": "position",
+     "prompt": "أين الكتاب؟",
+     "scene": "table",
+     "emoji": "📘",
+     "answer": "above",
+     "id": "g1ma1-test-quiz-5"
+    },
+    {
+     "type": "choice",
+     "prompt": "ما الترتيب الذي يأتي بعد الرابع؟",
+     "options": [
+      {
+       "text": "الثالث"
+      },
+      {
+       "text": "الخامس"
+      },
+      {
+       "text": "السادس"
+      }
+     ],
+     "answer": 1,
+     "id": "g1ma1-test-quiz-6"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "أعطِ طفلك حفنة من حبوب الفاصولياء لا تزيد على 10 حبّات، واطلب إليه أن يعدّها ويقرأ العدد ويكتبه. كرّر النشاط بأعداد أخرى. ومشروع الوحدة: اصنعا معاً «أخطبوط الأعداد» من طبقٍ ورقيّ وخيوطٍ وخرز.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: أعطِ طفلك حفنة من حبوب الفاصولياء لا تزيد على 10 حبّات، واطلب إليه أن يعدّها ويقرأ العدد ويكتبه. كرّر النشاط بأعداد أخرى. ومشروع الوحدة: اصنعا معاً «أخطبوط الأعداد» من طبقٍ ورقيّ وخيوطٍ وخرز."
+  },
+  {
+   "type": "say",
+   "text": "مبروك! أنهيت الوحدة التمهيدية: الأعداد حتى 10. الوحدة الجاية: الأعداد ضمن منزلتين!",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo"
+  }
+ ]
+}

@@ -1,0 +1,351 @@
+"use client";
+/* Mathematics question types for QAIRA lessons: ten-frame, number line, keypad answers, comparing, base-ten blocks,
+ * number bonds, missing numbers, position words and "tap exactly n". Built for small fingers: big targets, instant
+ * feedback, and the right answer is shown after two tries (`done`). Digits are 0-9, as in the Jordanian maths books. */
+import { useEffect, useMemo, useState, type ReactNode } from "react";
+import type { Question } from "../schema";
+import { speak } from "../speak";
+
+type Q<T extends Question["type"]> = Extract<Question, { type: T }>;
+type P<T extends Question["type"]> = { q: Q<T>; lang: "ar" | "en"; done: boolean; onRight: () => void; onWrong: () => void };
+const L = (lang: "ar" | "en", ar: string, en: string) => (lang === "ar" ? ar : en);
+const AR_NUM = ["صفر", "واحد", "اثنان", "ثلاثة", "أربعة", "خمسة", "ستة", "سبعة", "ثمانية", "تسعة", "عشرة", "أحد عشر", "اثنا عشر", "ثلاثة عشر", "أربعة عشر", "خمسة عشر", "ستة عشر", "سبعة عشر", "ثمانية عشر", "تسعة عشر", "عشرون"];
+export const numWord = (n: number) => AR_NUM[n] ?? String(n);
+const say = (n: number, lang: "ar" | "en") => speak(lang === "ar" ? numWord(n) : String(n), lang);
+
+const CHECK = ({ onClick, children, disabled }: { onClick: () => void; children: ReactNode; disabled?: boolean }) => (
+  <button type="button" onClick={onClick} disabled={disabled} className="btn btn-ink !px-8 !py-3 text-lg disabled:opacity-40">{children}</button>
+);
+const Num = ({ children, className = "" }: { children: ReactNode; className?: string }) => <span dir="ltr" className={`num tabular-nums ${className}`}>{children}</span>;
+
+/* ---------- ten-frame: tap cells to place counters ---------- */
+export function TenFrame({ filled, size = 2, emoji, onTap, highlight }: { filled: number; size?: number; emoji?: string; onTap?: (i: number) => void; highlight?: boolean }) {
+  const frames = Math.max(1, Math.ceil(Math.max(filled, size) / 10));
+  return (
+    <div className="flex flex-wrap justify-center gap-4" dir="ltr">
+      {[...Array(frames)].map((_, f) => (
+        <div key={f} className={`grid grid-cols-5 gap-1.5 rounded-2xl border-4 p-2 ${highlight ? "border-ok bg-ok/5" : "border-[#2f9bff] bg-white"}`}>
+          {[...Array(10)].map((_, c) => {
+            const i = f * 10 + c, on = i < filled;
+            return (
+              <button key={c} type="button" disabled={!onTap} onClick={() => onTap?.(i)} aria-label={`cell ${i + 1}`}
+                className="grid h-12 w-12 place-items-center rounded-lg border-2 border-[#cfe3ff] bg-[#f5f9ff] text-3xl transition active:scale-90 md:h-14 md:w-14">
+                {on && <span className="animate-[kv-pop_.4s_ease_both]">{emoji ?? <span className="block h-8 w-8 rounded-full bg-[#ff4f8b] shadow-[inset_0_-4px_0_rgba(0,0,0,.18)] md:h-9 md:w-9" />}</span>}
+              </button>
+            );
+          })}
+        </div>
+      ))}
+    </div>
+  );
+}
+export function TenFrameQ({ q, lang, done, onRight, onWrong }: P<"tenframe">) {
+  const [n, setN] = useState(0);
+  const shown = done ? q.target : n;
+  const tap = (i: number) => { if (done) return; const v = i < n ? i : n + 1; setN(v); say(v, lang); };
+  return (
+    <div className="flex flex-col items-center gap-5">
+      <TenFrame filled={shown} size={q.target > 10 ? 20 : 10} emoji={q.emoji} onTap={done ? undefined : tap} highlight={done} />
+      <p className="text-xl">{L(lang, "وضعتَ", "You placed")} <Num className="text-3xl font-bold text-[#ff4f8b]">{shown}</Num></p>
+      {!done && <div className="flex gap-3">
+        <button type="button" onClick={() => setN(0)} className="btn btn-line !py-3">{L(lang, "ابدأ من جديد", "Start again")}</button>
+        <CHECK onClick={() => (n === q.target ? onRight() : (onWrong(), setN(0)))}>{L(lang, "انتهيت", "Done")}</CHECK>
+      </div>}
+    </div>
+  );
+}
+
+/* ---------- number line ---------- */
+export function NumberLine({ min, max, mark, start, hops, onTap, picked }: { min: number; max: number; mark?: number; start?: number; hops?: number[]; onTap?: (n: number) => void; picked?: number | null }) {
+  const n = max - min, W = 100 / (n + 1);
+  const x = (v: number) => (v - min + 0.5) * W;
+  let at = start ?? 0;
+  const arcs = (hops ?? []).map((h) => { const a = at; at += h; return [a, at] as const; });
+  return (
+    <div className="relative mx-auto w-full max-w-3xl select-none pt-14" dir="ltr">
+      <svg viewBox="0 0 100 14" className="absolute inset-x-0 top-0 h-14 w-full overflow-visible" preserveAspectRatio="none">
+        {arcs.map(([a, b], i) => (
+          <path key={i} d={`M${x(a)} 13 Q${(x(a) + x(b)) / 2} ${-2} ${x(b)} 13`} fill="none" stroke="#ff8a3d" strokeWidth="0.9" vectorEffect="non-scaling-stroke"
+            style={{ strokeWidth: 3, strokeDasharray: 200, strokeDashoffset: 200, animation: `kv-stroke .7s ease ${i * 0.55}s forwards` }} />
+        ))}
+      </svg>
+      <div className="relative h-2 rounded-full bg-ink" />
+      <div className="relative -mt-3 flex">
+        {[...Array(n + 1)].map((_, i) => {
+          const v = min + i, isStart = v === start, isMark = v === mark, isPick = v === picked;
+          return (
+            <button key={v} type="button" disabled={!onTap} onClick={() => onTap?.(v)} style={{ width: `${W}%` }} className="group flex flex-col items-center">
+              <span className={`h-4 w-1 rounded ${isMark ? "bg-ok" : "bg-ink"}`} />
+              <span className={`mt-1 grid h-11 w-11 place-items-center rounded-full text-xl font-bold transition md:h-12 md:w-12 md:text-2xl
+                ${isMark ? "bg-ok text-white" : isPick ? "bg-bad/15 text-bad" : isStart ? "bg-[#ffd23f]" : onTap ? "bg-white ring-2 ring-line group-hover:ring-ink" : ""}`}>{v}</span>
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+export function NumberLineQ({ q, done, onRight, onWrong }: P<"numberline">) {
+  const [bad, setBad] = useState<number | null>(null);
+  const hops = q.start !== undefined && q.jump ? [...Array(Math.abs(q.jump))].map(() => Math.sign(q.jump!)) : undefined;
+  return (
+    <NumberLine min={q.min} max={q.max} start={q.start} mark={done ? q.answer : undefined} hops={done ? hops : undefined} picked={bad}
+      onTap={done ? undefined : (v) => { if (v === q.answer) onRight(); else { setBad(v); onWrong(); setTimeout(() => setBad(null), 600); } }} />
+  );
+}
+
+/* ---------- keypad answer ---------- */
+function Keypad({ value, onKey, max = 2 }: { value: string; onKey: (v: string) => void; max?: number }) {
+  return (
+    <div className="mx-auto grid w-full max-w-xs grid-cols-5 gap-2" dir="ltr">
+      {["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"].map((d) => (
+        <button key={d} type="button" disabled={value.length >= max} onClick={() => onKey(value + d)}
+          className="h-14 rounded-xl border-2 border-line bg-white text-2xl font-bold transition hover:border-ink active:scale-95 disabled:opacity-40">{d}</button>
+      ))}
+      <button type="button" onClick={() => onKey(value.slice(0, -1))} className="col-span-5 h-11 rounded-xl bg-ivory text-lg">⌫</button>
+    </div>
+  );
+}
+export function Groups({ groups, emoji }: { groups: number[]; emoji: string }) {
+  return (
+    <div className="flex flex-wrap items-center justify-center gap-4" dir="ltr">
+      {groups.map((g, i) => (
+        <div key={i} className="flex max-w-[16rem] flex-wrap justify-center gap-1.5 rounded-2xl bg-ivory p-3 text-4xl">
+          {[...Array(g)].map((_, k) => <span key={k}>{emoji}</span>)}
+        </div>
+      ))}
+    </div>
+  );
+}
+export function NumberQ({ q, lang, done, onRight, onWrong }: P<"number">) {
+  const [v, setV] = useState("");
+  const shown = done ? String(q.answer) : v;
+  const box = <span className={`inline-grid min-w-16 place-items-center rounded-xl border-2 px-3 ${done ? "border-ok bg-ok/10 text-ok" : "border-ink bg-white"}`}>{shown || " "}</span>;
+  return (
+    <div className="flex flex-col items-center gap-5">
+      {q.emoji && (q.groups || q.n !== undefined) && <Groups groups={q.groups ?? [q.n!]} emoji={q.emoji} />}
+      <p className="num text-5xl font-bold" dir="ltr">
+        {q.expr ? q.expr.split("?").map((part, i, a) => <span key={i}>{part}{i < a.length - 1 && box}</span>) : box}
+      </p>
+      {!done && <>
+        <Keypad value={v} onKey={setV} max={String(q.answer).length + 1} />
+        <CHECK disabled={!v} onClick={() => (Number(v) === q.answer ? onRight() : (onWrong(), setV("")))}>{L(lang, "تحقّق", "Check")}</CHECK>
+      </>}
+    </div>
+  );
+}
+
+/* ---------- compare ---------- */
+export function CompareQ({ q, lang, done, onRight, onWrong }: P<"compare">) {
+  const right = q.a > q.b ? ">" : q.a < q.b ? "<" : "=";
+  const [bad, setBad] = useState<string | null>(null);
+  const side = (n: number) => (
+    <div className="flex min-h-40 flex-1 flex-col items-center justify-center gap-3 rounded-3xl bg-ivory p-4">
+      {q.emoji && <div className="flex max-w-[14rem] flex-wrap justify-center gap-1.5 text-4xl">{[...Array(n)].map((_, k) => <span key={k}>{q.emoji}</span>)}</div>}
+      <Num className="text-5xl font-bold">{n}</Num>
+    </div>
+  );
+  const pick = (s: string) => { if (s === right) onRight(); else { setBad(s); onWrong(); setTimeout(() => setBad(null), 500); } };
+  if (!q.symbols) {
+    // "which group has more / fewer?": tap the side. answer side = the bigger one (prompt says more), `=` button if equal
+    return (
+      <div className="flex flex-col items-center gap-4">
+        <div className="flex w-full gap-4" dir="ltr">
+          {[q.a, q.b].map((n, i) => (
+            <button key={i} type="button" disabled={done} onClick={() => pick(i === 0 ? ">" : "<")}
+              className={`flex flex-1 rounded-3xl border-4 transition ${done && ((i === 0 && right === ">") || (i === 1 && right === "<")) ? "border-ok" : bad === (i === 0 ? ">" : "<") ? "border-bad" : "border-transparent hover:border-ink"}`}>{side(n)}</button>
+          ))}
+        </div>
+        <button type="button" disabled={done} onClick={() => pick("=")} className={`rounded-full border-2 px-6 py-2 text-xl ${done && right === "=" ? "border-ok bg-ok/10" : "border-line bg-white"}`}>{L(lang, "متساويتان", "The same")} =</button>
+      </div>
+    );
+  }
+  return (
+    <div className="flex flex-col items-center gap-5">
+      <div className="flex w-full items-center gap-4" dir="ltr">
+        {side(q.a)}
+        <span className={`grid h-20 w-20 shrink-0 place-items-center rounded-full border-4 text-5xl font-bold ${done ? "border-ok bg-ok/10 text-ok" : "border-dashed border-ink"}`}>{done ? right : "?"}</span>
+        {side(q.b)}
+      </div>
+      {!done && <div className="flex gap-3" dir="ltr">
+        {[">", "<", "="].map((s) => (
+          <button key={s} type="button" onClick={() => pick(s)} className={`h-16 w-16 rounded-2xl border-2 text-4xl font-bold ${bad === s ? "border-bad bg-bad/10" : "border-line bg-white hover:border-ink"}`}>{s}</button>
+        ))}
+      </div>}
+    </div>
+  );
+}
+
+/* ---------- base-ten blocks ---------- */
+export function Blocks({ tens, ones }: { tens: number; ones: number }) {
+  return (
+    <div className="flex min-h-48 items-end justify-center gap-8" dir="ltr">
+      <div className="flex items-end gap-1.5">
+        {[...Array(tens)].map((_, i) => (
+          <div key={i} className="flex w-7 animate-[kv-pop_.4s_ease_both] flex-col gap-px rounded bg-[#2f9bff] p-px shadow-[inset_-3px_0_0_rgba(0,0,0,.15)]">
+            {[...Array(10)].map((_, k) => <span key={k} className="h-3.5 rounded-[2px] bg-[#6fbcff]" />)}
+          </div>
+        ))}
+      </div>
+      <div className="grid grid-cols-3 content-end gap-1.5">
+        {[...Array(ones)].map((_, i) => <span key={i} className="h-7 w-7 animate-[kv-pop_.4s_ease_both] rounded bg-[#53d769] shadow-[inset_-3px_-3px_0_rgba(0,0,0,.15)]" />)}
+      </div>
+    </div>
+  );
+}
+export function BlocksQ({ q, lang, done, onRight, onWrong }: P<"blocks">) {
+  const [t, setT] = useState(0), [o, setO] = useState(0);
+  const tens = done ? Math.floor(q.target / 10) : t, ones = done ? q.target % 10 : o;
+  const btn = "rounded-xl border-2 border-line bg-white px-4 py-2 text-lg transition hover:border-ink disabled:opacity-30";
+  return (
+    <div className="flex flex-col items-center gap-4">
+      <Blocks tens={tens} ones={ones} />
+      <div className="flex items-center gap-6 text-xl">
+        <span>{L(lang, "آحاد", "ones")}: <Num className="text-3xl font-bold text-[#2c9c3f]">{ones}</Num></span>
+        <span>{L(lang, "عشرات", "tens")}: <Num className="text-3xl font-bold text-[#2f9bff]">{tens}</Num></span>
+      </div>
+      {!done && <>
+        <div className="flex flex-wrap justify-center gap-2">
+          <button type="button" className={btn} disabled={t >= 9} onClick={() => setT(t + 1)}>+ {L(lang, "عشرة", "ten")} ▮</button>
+          <button type="button" className={btn} disabled={t <= 0} onClick={() => setT(t - 1)}>− {L(lang, "عشرة", "ten")}</button>
+          <button type="button" className={btn} disabled={o >= 9} onClick={() => setO(o + 1)}>+ {L(lang, "واحد", "one")} ■</button>
+          <button type="button" className={btn} disabled={o <= 0} onClick={() => setO(o - 1)}>− {L(lang, "واحد", "one")}</button>
+        </div>
+        <CHECK onClick={() => (t * 10 + o === q.target ? onRight() : onWrong())}>{L(lang, "انتهيت", "Done")}</CHECK>
+      </>}
+    </div>
+  );
+}
+
+/* ---------- number bond (part-part-whole) ---------- */
+export function BondQ({ q, lang, done, onRight, onWrong }: P<"bond">) {
+  const vals = [q.whole, q.parts[0], q.parts[1]], answer = vals[q.hide];
+  const [v, setV] = useState("");
+  const cell = (k: number, cls: string) => (
+    <div className={`grid h-24 w-24 place-items-center rounded-full border-4 text-4xl font-bold ${cls} ${k === q.hide ? (done ? "border-ok bg-ok/10 text-ok" : "border-dashed border-[#ff4f8b] bg-white") : "border-[#2f9bff] bg-[#eaf4ff]"}`}>
+      <Num>{k === q.hide ? (done ? answer : v || "?") : vals[k]}</Num>
+    </div>
+  );
+  return (
+    <div className="flex flex-col items-center gap-5">
+      <div className="relative flex flex-col items-center" dir="ltr">
+        {cell(0, "")}
+        <svg viewBox="0 0 200 50" className="h-12 w-56"><path d="M100 0 L40 50 M100 0 L160 50" stroke="#121C2B" strokeWidth="4" strokeLinecap="round" /></svg>
+        <div className="flex gap-16">{cell(1, "")}{cell(2, "")}</div>
+      </div>
+      {!done && <>
+        <Keypad value={v} onKey={setV} max={2} />
+        <CHECK disabled={!v} onClick={() => (Number(v) === answer ? onRight() : (onWrong(), setV("")))}>{L(lang, "تحقّق", "Check")}</CHECK>
+      </>}
+    </div>
+  );
+}
+
+/* ---------- missing numbers in a row ---------- */
+export function MissingQ({ q, lang, done, onRight, onWrong }: P<"missing">) {
+  const [vals, setVals] = useState<Record<number, string>>({});
+  const [cur, setCur] = useState(q.hide[0]);
+  const all = q.hide.every((i) => vals[i]);
+  useEffect(() => { setVals({}); setCur(q.hide[0]); }, [q.id]); // eslint-disable-line react-hooks/exhaustive-deps
+  const check = () => {
+    const wrong = q.hide.filter((i) => Number(vals[i]) !== q.seq[i]);
+    if (!wrong.length) onRight(); else { onWrong(); const v = { ...vals }; wrong.forEach((i) => delete v[i]); setVals(v); setCur(wrong[0]); }
+  };
+  return (
+    <div className="flex flex-col items-center gap-5">
+      <div className="flex flex-wrap justify-center" dir="ltr">
+        {q.seq.map((n, i) => {
+          const hidden = q.hide.includes(i);
+          return (
+            <button key={i} type="button" disabled={!hidden || done} onClick={() => setCur(i)}
+              className={`num -ms-[2px] grid h-16 w-14 place-items-center border-2 text-3xl font-bold md:w-16
+                ${hidden ? (done ? "border-ok bg-ok/10 text-ok" : cur === i ? "z-10 border-[#ff4f8b] bg-[#fff0f5]" : "border-ink bg-white") : "border-ink bg-ivory"}`}>
+              {hidden ? (done ? n : vals[i] ?? "") : n}
+            </button>
+          );
+        })}
+      </div>
+      {!done && <>
+        <Keypad value={vals[cur] ?? ""} max={2} onKey={(x) => {
+          const v = { ...vals, [cur]: x }; setVals(v);
+          if (x.length >= String(q.seq[cur]).length) { const nx = q.hide.find((i) => !v[i]); if (nx !== undefined) setCur(nx); }
+        }} />
+        <CHECK disabled={!all} onClick={check}>{L(lang, "تحقّق", "Check")}</CHECK>
+      </>}
+    </div>
+  );
+}
+
+/* ---------- position words ---------- */
+const POS: Record<string, { ar: string; en: string }> = {
+  above: { ar: "فوق", en: "above" }, under: { ar: "تحت", en: "under" }, front: { ar: "أمام", en: "in front" },
+  behind: { ar: "خلف", en: "behind" }, left: { ar: "يسار", en: "left" }, right: { ar: "يمين", en: "right" },
+};
+/** A table (or box / tree) with the thing placed relative to it. Shared with the video shot. */
+export function PosScene({ scene, emoji, where, className = "" }: { scene: "tree" | "table" | "box"; emoji: string; where: string; className?: string }) {
+  const top = scene === "tree" ? 22 : scene === "box" ? 36 : 50;
+  const thing = { above: [100, top], under: [100, 116], front: [100, 118], behind: [100, scene === "box" ? 60 : 64], left: [30, 104], right: [170, 104] }[where] ?? [100, 100];
+  const behind = where === "behind", fs = where === "under" ? 34 : where === "front" ? 58 : 44;
+  return (
+    <svg viewBox="0 0 200 150" className={className}>
+      {behind && <text x={thing[0]} y={thing[1]} fontSize={fs} textAnchor="middle" dominantBaseline="middle" opacity=".95">{emoji}</text>}
+      {scene === "table" && <g><rect x="45" y="72" width="110" height="12" rx="3" fill="#b5651d" /><rect x="52" y="84" width="9" height="50" fill="#8b4513" /><rect x="139" y="84" width="9" height="50" fill="#8b4513" /></g>}
+      {scene === "box" && <g><rect x="62" y="70" width="76" height="64" rx="6" fill="#7a6cff" /><path d="M62 70 L80 58 L156 58 L138 70Z" fill="#9b8fff" /><path d="M138 70 L156 58 L156 122 L138 134Z" fill="#5a4ed6" /></g>}
+      {scene === "tree" && <g><rect x="92" y="80" width="16" height="56" fill="#8b5a2b" /><circle cx="100" cy="66" r="36" fill="#43b54a" /><circle cx="76" cy="80" r="20" fill="#5cc35a" /><circle cx="124" cy="80" r="20" fill="#5cc35a" /></g>}
+      <path d="M10 136 H190" stroke="#8ee07a" strokeWidth="6" strokeLinecap="round" />
+      {!behind && <text x={thing[0]} y={thing[1]} fontSize={fs} textAnchor="middle" dominantBaseline="middle">{emoji}</text>}
+    </svg>
+  );
+}
+export function PositionQ({ q, lang, done, onRight, onWrong }: P<"position">) {
+  const opts = (["left", "right"].includes(q.answer) ? ["right", "left"] : ["above", "under", "front", "behind"]) as (keyof typeof POS)[];
+  const [bad, setBad] = useState<string | null>(null);
+  return (
+    <div className="flex flex-col items-center gap-5">
+      <PosScene scene={q.scene} emoji={q.emoji} where={q.answer} className="h-56 w-auto" />
+      <div className="grid w-full max-w-xl grid-cols-2 gap-3 md:grid-cols-4">
+        {opts.map((o) => (
+          <button key={o} type="button" disabled={done} onClick={() => { if (o === q.answer) onRight(); else { setBad(o); onWrong(); setTimeout(() => setBad(null), 500); } }}
+            className={`rounded-2xl border-2 px-4 py-4 text-2xl transition ${done && o === q.answer ? "border-ok bg-ok/10" : bad === o ? "border-bad bg-bad/10" : "border-line bg-white hover:border-ink"}`}>
+            {o === "left" ? "⬅️ " : o === "right" ? "➡️ " : ""}{POS[o][lang]}
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+/* ---------- tap exactly n of the pictures ---------- */
+export function TapCountQ({ q, lang, done, onRight, onWrong }: P<"tapcount">) {
+  const [on, setOn] = useState<Set<number>>(new Set());
+  const shown = useMemo(() => (done ? new Set([...Array(q.n)].map((_, i) => i)) : on), [done, on, q.n]);
+  return (
+    <div className="flex flex-col items-center gap-5">
+      <div className="flex max-w-xl flex-wrap justify-center gap-3" dir="ltr">
+        {[...Array(q.total)].map((_, i) => (
+          <button key={i} type="button" disabled={done} onClick={() => { const s = new Set(on); if (s.has(i)) s.delete(i); else s.add(i); setOn(s); say(s.size, lang); }}
+            className={`grid h-16 w-16 place-items-center rounded-2xl border-4 text-4xl transition active:scale-90 ${shown.has(i) ? "border-[#ff4f8b] bg-[#fff0f5]" : "border-transparent bg-ivory"}`}>{q.emoji}</button>
+        ))}
+      </div>
+      <p className="text-xl">{L(lang, "اخترتَ", "Chosen")} <Num className="text-3xl font-bold text-[#ff4f8b]">{shown.size}</Num></p>
+      {!done && <CHECK disabled={!on.size} onClick={() => (on.size === q.n ? onRight() : (onWrong(), setOn(new Set())))}>{L(lang, "انتهيت", "Done")}</CHECK>}
+    </div>
+  );
+}
+
+/** Renders a maths question body, or null for other types. */
+export function mathBody(q: Question, lang: "ar" | "en", done: boolean, onRight: () => void, onWrong: () => void): ReactNode | null {
+  const p = { lang, done, onRight, onWrong };
+  switch (q.type) {
+    case "tenframe": return <TenFrameQ q={q} {...p} />;
+    case "numberline": return <NumberLineQ q={q} {...p} />;
+    case "number": return <NumberQ q={q} {...p} />;
+    case "compare": return <CompareQ q={q} {...p} />;
+    case "blocks": return <BlocksQ q={q} {...p} />;
+    case "bond": return <BondQ q={q} {...p} />;
+    case "missing": return <MissingQ q={q} {...p} />;
+    case "position": return <PositionQ q={q} {...p} />;
+    case "tapcount": return <TapCountQ q={q} {...p} />;
+    default: return null;
+  }
+}

@@ -23,7 +23,7 @@ function sectionsOf(steps: Step[]): Section[] {
     const last = out[out.length - 1];
     const add = (title: string, icon: string, shots?: string[]) => out.push({ title, start: i, icon, shots });
     if (s.type === "song") add(s.title, "🎵");
-    else if (s.type === "anim") add(s.title ?? "الفيديو", "🎬", s.scenes.map((x, n) => x.text || x.letter || x.items?.map((it) => it.text).filter(Boolean).join("، ") || x.emoji || `${n + 1}`));
+    else if (s.type === "anim") add(s.title ?? "الفيديو", "🎬", s.scenes.map((x, n) => x.text || x.letter || (x.n !== undefined ? String(x.n) : x.a !== undefined ? `${x.a} ${x.op ?? "؟"} ${x.b}` : "") || x.items?.map((it) => it.text).filter(Boolean).join("، ") || x.emoji || `${n + 1}`));
     else if (s.type === "video") add("الفيديو", "🎬");
     else if (s.type === "quiz") add(s.title ?? "الاختبار", "📝");
     else if (s.type === "say" && s.title && (!last || strip(last.title) !== strip(s.title))) add(s.title, i === steps.length - 1 ? "🏁" : "📖");

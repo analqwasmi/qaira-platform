@@ -33,6 +33,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g1-math-t1", format: "lesson", title: { ar: "الرياضيات · الصف الأول · الفصل الأول", en: "Grade 1 Maths · Term 1" }, subject: { ar: "رياضيات", en: "Mathematics" },
+    grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 160,
+    summary: { ar: "كتاب الرياضيات للصف الأول بالترتيب: إطار العشرة، وخطّ الأعداد، ولوحة الأرقام، والعشرات والآحاد، والمقارنة، وكلّ درس بفيديو من QAIRA.", en: "The Jordanian Grade 1 maths book in order, with ten-frames, number lines, a number keypad, tens and ones, comparing, and a QAIRA-made video per lesson (Arabic only)." },
+    objectives: [{ ar: "يعدّ ويقرأ ويكتب الأعداد حتى 10", en: "Count, read and write numbers to 10" }, { ar: "يحدّد المواقع والاتجاهات", en: "Position and direction" }, { ar: "يستعمل العدّ الترتيبي", en: "Ordinal numbers" }],
+    sample: true,
+  },
+  {
     slug: "g1-arabic-alif", format: "lesson", title: { ar: "حرف المدّ الألف (ا، ى)", en: "The long vowel Alif (ا، ى)" }, subject: { ar: "لغة عربية", en: "Arabic" },
     grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 20,
     summary: { ar: "من كتاب «العربية لغتي» للصف الأول، الوحدة الأولى: يسمع الطفل صوت الألف ويميّزه ويجرّده ويكتبه بإصبعه، ثم تمارين إضافية واختبار.", en: "From the Jordanian Grade 1 Arabic book, unit 1: children hear, spot, isolate and finger-write the long vowel Alif, then practise and take a short quiz (Arabic only)." },

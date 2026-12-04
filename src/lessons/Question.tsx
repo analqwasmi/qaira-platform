@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Question, Choice } from "./schema";
 import { speak, chime, feedback } from "./speak";
+import { mathBody } from "./math/MathQ";
 
 type Props = { q: Question; lang: "ar" | "en"; onDone: (firstTry: boolean) => void; autoSpeak?: boolean };
 
@@ -68,7 +69,7 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
   let body: React.ReactNode = null;
   if (q.type === "choice" || q.type === "count" || q.type === "truefalse" || q.type === "fill") {
     const opts: Choice[] = q.type === "choice" ? q.options
-      : q.type === "count" ? q.options.map((n) => ({ text: lang === "ar" ? n.toLocaleString("ar-EG") : String(n) }))
+      : q.type === "count" ? q.options.map((n) => ({ text: lang === "ar" && !q.latin ? n.toLocaleString("ar-EG") : String(n) }))
       : q.type === "fill" ? q.options.map((text, k) => ({ text, audio: q.optionsAudio?.[k] }))
       : [{ text: L(lang, "صح ✓", "True ✓") }, { text: L(lang, "خطأ ✗", "False ✗") }];
     const answer = q.type === "choice" || q.type === "fill" ? q.answer : q.type === "count" ? q.options.indexOf(q.n) : q.answer ? 0 : 1;
@@ -101,6 +102,8 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
     body = <MatchQ pairs={q.pairs} audio={q.pairsAudio} lang={lang} seed={q.id} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
   } else if (q.type === "trace") {
     body = <TraceQ letter={q.letter} lang={lang} onRight={right} onWrong={() => wrong()} />;
+  } else {
+    body = mathBody(q, lang, solved || reveal, right, () => wrong());
   }
 
   return (
@@ -109,7 +112,7 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
         <SpeakButton text={q.say ?? q.prompt} lang={lang} audio={q.audio} />
         <h3 className="pt-2 text-2xl leading-snug md:text-3xl">{q.prompt}</h3>
       </div>
-      {(q.image || (q.emoji && q.type !== "count")) && (
+      {(q.image || (q.emoji && !["count", "tapcount", "number", "tenframe", "compare", "position"].includes(q.type))) && (
         <div className="mt-5 flex justify-center">{q.image ? <img src={q.image} alt="" className="max-h-56 rounded-2xl object-contain" /> : <span className="text-7xl">{q.emoji}</span>}</div>
       )}
       <div className="mt-6">{body}</div>
@@ -186,7 +189,7 @@ function TraceQ({ letter, lang, onRight, onWrong }: { letter: string; lang: "ar"
   const drawing = useRef(false);
   const [msg, setMsg] = useState<string | null>(null);
   const W = 360, H = 360, BRUSH = 26;
-  const font = `300px ${lang === "ar" ? '"IBM Plex Sans Arabic"' : '"IBM Plex Sans"'}, sans-serif`;
+  const font = `${letter.length > 1 ? 190 : 300}px ${lang === "ar" ? '"IBM Plex Sans Arabic"' : '"IBM Plex Sans"'}, sans-serif`;
 
   const guide = () => {
     const c = ref.current!, g = c.getContext("2d")!;

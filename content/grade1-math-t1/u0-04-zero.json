@@ -1,0 +1,515 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يقرأ العدد صفر ويكتبه",
+  "يعبّر بالصفر عن مجموعة فارغة"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! اليوم رح نتعرّف على عدد غريب شوي: الصفر. الصفر يعني ما في ولا شي!",
+   "title": "الْعَدَدُ صِفْرٌ",
+   "emoji": "0️⃣",
+   "dialect": "jo"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: العدد صفر",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "العدد صفر",
+     "say": "يلّا نتفرّج! شو يعني صفر؟",
+     "emoji": "🎬",
+     "dialect": "jo"
+    },
+    {
+     "kind": "count",
+     "n": 3,
+     "emoji": "🐦",
+     "say": "في القفصِ ثلاثةُ عصافير.",
+     "dur": 3.3
+    },
+    {
+     "kind": "count",
+     "n": 2,
+     "emoji": "🐦",
+     "say": "طارَ عصفور، بقيَ عصفوران.",
+     "dur": 2.7
+    },
+    {
+     "kind": "count",
+     "n": 1,
+     "emoji": "🐦",
+     "say": "طارَ عصفورٌ آخر، بقيَ عصفورٌ واحد.",
+     "dur": 2.1
+    },
+    {
+     "kind": "digit",
+     "n": 0,
+     "word": "صفر",
+     "emoji": "🐦",
+     "say": "طارَ العصفورُ الأخير. لا توجدُ عصافيرُ في القفص. نقول: عددُها صفر، ونكتبُه هكذا.",
+     "dur": 6,
+     "stop": {
+      "id": "g1ma1-zero-v1",
+      "type": "count",
+      "prompt": "كم عصفوراً في القفص الآن؟",
+      "emoji": "🐦",
+      "n": 0,
+      "options": [
+       0,
+       1,
+       2
+      ],
+      "latin": true
+     }
+    },
+    {
+     "kind": "title",
+     "text": "السلة فارغة = 0",
+     "say": "السلةُ الفارغةُ فيها صفرُ تفاحات.",
+     "emoji": "🧺"
+    },
+    {
+     "kind": "title",
+     "text": "أحسنت!",
+     "say": "برافو! الصفر يعني ما في شي.",
+     "emoji": "🌟",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "كم تفاحةً في السلّة؟ السلّةُ فارغة!",
+   "title": "أَسْتَكْشِفُ",
+   "emoji": "🧺"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "count",
+    "prompt": "كم تفاحة في السلّة؟",
+    "emoji": "🍎",
+    "n": 0,
+    "options": [
+     0,
+     1,
+     2
+    ],
+    "latin": true,
+    "say": "كم تفاحةً في السلّة؟",
+    "id": "g1ma1-zero-explore-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "كم عصفوراً في القفص؟ عندما لا توجدُ عصافيرُ في القفص، أقول: إنّ عددَها صفر، ثمّ أكتبه: 0",
+   "title": "أَتَعَلَّمُ",
+   "emoji": "✏️",
+   "say": "عندما لا توجدُ عصافيرُ في القفص، أقول: إنّ عددَها صفر، ثمّ أكتبه."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "count",
+    "prompt": "كم عصفوراً في القفص؟",
+    "emoji": "🐦",
+    "n": 3,
+    "options": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "latin": true,
+    "id": "g1ma1-zero-learn-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "count",
+    "prompt": "كم عصفوراً في القفص؟",
+    "emoji": "🐦",
+    "n": 2,
+    "options": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "latin": true,
+    "id": "g1ma1-zero-learn-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "count",
+    "prompt": "كم عصفوراً في القفص؟",
+    "emoji": "🐦",
+    "n": 1,
+    "options": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "latin": true,
+    "id": "g1ma1-zero-learn-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "count",
+    "prompt": "كم عصفوراً في القفص؟",
+    "emoji": "🐦",
+    "n": 0,
+    "options": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "latin": true,
+    "id": "g1ma1-zero-learn-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "trace",
+    "prompt": "اكتب الصفر بإصبعك",
+    "letter": "0",
+    "review": false,
+    "say": "اكتب العدد صفر بإصبعك",
+    "id": "g1ma1-zero-trace-0"
+   }
+  },
+  {
+   "type": "say",
+   "text": "في وعاءٍ كُرتان. ماذا أفعلُ حتى يصبحَ عددُ الكراتِ في الوعاءِ صفراً؟ أُخرجُ الكرتين!",
+   "title": "أَتَحَدَّثُ",
+   "emoji": "🗣️"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "في الوعاء كرتان ⚽⚽. كيف يصبح عددها صفراً؟",
+    "options": [
+     {
+      "text": "أُخرج الكرتين"
+     },
+     {
+      "text": "أضع كرة أخرى"
+     },
+     {
+      "text": "أترك الكرتين"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ma1-zero-speak-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أعدُّ الأشياء، وأقرأُ العدد، ثمّ أكتبه.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم حبّة برتقال في الوعاء الفارغ؟",
+    "answer": 0,
+    "say": "الوعاءُ فارغ. كم حبّةَ برتقال فيه؟",
+    "id": "g1ma1-zero-check-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عُدَّ حبّات البرتقال، ثمّ اكتب العدد",
+    "answer": 4,
+    "emoji": "🍊",
+    "n": 4,
+    "id": "g1ma1-zero-check-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عُدَّ السمكات في الحوض، ثمّ اكتب العدد",
+    "answer": 1,
+    "emoji": "🐟",
+    "n": 1,
+    "id": "g1ma1-zero-check-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "حوض السمك فارغ. كم سمكة فيه؟",
+    "answer": 0,
+    "id": "g1ma1-zero-check-4"
+   }
+  },
+  {
+   "type": "say",
+   "text": "الحسُّ العدديّ: أعدُّ حبّاتِ الخوخِ على كلِّ غصن، وأكتبُ العدد.",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🧩"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم حبّة على هذا الغصن؟",
+    "answer": 3,
+    "emoji": "🍑",
+    "n": 3,
+    "id": "g1ma1-zero-problem-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم حبّة على هذا الغصن؟",
+    "answer": 0,
+    "say": "هذا الغصنُ ليس عليه حبّات. كم حبّةً عليه؟",
+    "id": "g1ma1-zero-problem-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم حبّة على هذا الغصن؟",
+    "answer": 2,
+    "emoji": "🍑",
+    "n": 2,
+    "id": "g1ma1-zero-problem-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم حبّة على هذا الغصن؟",
+    "answer": 1,
+    "emoji": "🍑",
+    "n": 1,
+    "id": "g1ma1-zero-problem-4"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يلّا نتدرّب كمان من كتاب التمارين!",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عُدَّ حبّات التفاح في السلّة، ثمّ اكتب العدد",
+    "answer": 3,
+    "emoji": "🍎",
+    "n": 3,
+    "id": "g1ma1-zero-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عُدَّ حبّات التفاح في السلّة، ثمّ اكتب العدد",
+    "answer": 0,
+    "say": "السلّةُ فارغة. اكتب العدد.",
+    "id": "g1ma1-zero-ex-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عُدَّ حبّات التفاح في السلّة، ثمّ اكتب العدد",
+    "answer": 1,
+    "emoji": "🍎",
+    "n": 1,
+    "id": "g1ma1-zero-ex-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عُدَّ حبّات التفاح في السلّة، ثمّ اكتب العدد",
+    "answer": 2,
+    "emoji": "🍎",
+    "n": 2,
+    "id": "g1ma1-zero-ex-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "في المزهرية الأولى زهرة 🌻، والثانية فارغة. كم زهرة في الفارغة؟",
+    "options": [
+     {
+      "text": "0"
+     },
+     {
+      "text": "1"
+     },
+     {
+      "text": "2"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ma1-zero-ex-5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيّ شكلٍ عددُ مربعاته الملوّنة صفر؟",
+    "options": [
+     {
+      "text": "⬛⬛⬜"
+     },
+     {
+      "text": "⬜⬜⬜"
+     },
+     {
+      "text": "⬜⬛⬜"
+     }
+    ],
+    "answer": 1,
+    "id": "g1ma1-zero-ex-6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "في كوبٍ ملعقتان 🥄🥄. ماذا أفعل ليصبح عددهما صفراً؟",
+    "options": [
+     {
+      "text": "أُخرج الملعقتين"
+     },
+     {
+      "text": "أُخرج ملعقة واحدة"
+     },
+     {
+      "text": "أضع ملعقة"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ma1-zero-ex-7"
+   }
+  },
+  {
+   "type": "say",
+   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
+   "title": "جاهز للاختبار؟",
+   "emoji": "📝",
+   "dialect": "jo"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار العدد صفر",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "كم قطعة حلوى في العلبة الفارغة؟",
+     "options": [
+      {
+       "text": "0"
+      },
+      {
+       "text": "1"
+      },
+      {
+       "text": "2"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ma1-zero-quiz-1"
+    },
+    {
+     "type": "count",
+     "prompt": "كم عددها؟",
+     "emoji": "🐟",
+     "n": 2,
+     "options": [
+      0,
+      1,
+      2
+     ],
+     "latin": true,
+     "id": "g1ma1-zero-quiz-2"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "الصفر يعني أنّه لا يوجد شيء",
+     "answer": true,
+     "id": "g1ma1-zero-quiz-3"
+    },
+    {
+     "type": "number",
+     "prompt": "في الطبق 1 كعكة 🍪 أكلتها. كم بقي؟",
+     "answer": 0,
+     "say": "في الطبقِ كعكةٌ واحدة، أكلتُها. كم بقي؟",
+     "id": "g1ma1-zero-quiz-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "أيّ عددٍ يأتي قبل 1؟",
+     "options": [
+      {
+       "text": "0"
+      },
+      {
+       "text": "2"
+      },
+      {
+       "text": "3"
+      }
+     ],
+     "answer": 0,
+     "say": "أيُّ عددٍ يأتي قبلَ واحد؟",
+     "id": "g1ma1-zero-quiz-5"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "اطرح على طفلك أسئلة إجاباتها صفر، مثل: ما عدد الأسود في بيتنا؟ ما عدد الفيلة في المطبخ؟",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: اطرح على طفلك أسئلة إجاباتها صفر، مثل: ما عدد الأسود في بيتنا؟ ما عدد الفيلة في المطبخ؟"
+  },
+  {
+   "type": "say",
+   "text": "برافو! عرفت إنّ الصفر يعني ما في شي، وصرت تكتبه.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo"
+  }
+ ]
+}

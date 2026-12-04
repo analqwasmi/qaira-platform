@@ -7,13 +7,23 @@ export type Question =
   | (QBase & { type: "truefalse"; answer: boolean })
   | (QBase & { type: "order"; items: string[]; itemsAudio?: string[] })   // items in the correct order
   | (QBase & { type: "match"; pairs: [string, string][]; pairsAudio?: [string | null, string | null][] })
-  | (QBase & { type: "count"; emoji: string; n: number; options: number[] })
+  | (QBase & { type: "count"; emoji: string; n: number; options: number[]; latin?: boolean })
   | (QBase & { type: "trace"; letter: string })
-  | (QBase & { type: "fill"; sentence: string; options: string[]; optionsAudio?: string[]; answer: number }); // sentence contains ___
+  | (QBase & { type: "fill"; sentence: string; options: string[]; optionsAudio?: string[]; answer: number }) // sentence contains ___
+  /* ---- mathematics (src/lessons/math): digits are shown as 0-9 like the Jordanian maths books ---- */
+  | (QBase & { type: "tenframe"; target: number; emoji?: string })            // tap the frame to place exactly `target` counters
+  | (QBase & { type: "numberline"; min: number; max: number; answer: number; start?: number; jump?: number }) // tap the right point; start+jump draws the hop
+  | (QBase & { type: "number"; answer: number; expr?: string; emoji?: string; n?: number; groups?: number[] }) // type the answer on a big keypad
+  | (QBase & { type: "compare"; a: number; b: number; emoji?: string; symbols?: boolean }) // which is more? (or > < = when symbols)
+  | (QBase & { type: "blocks"; target: number })                              // build a number from tens rods and ones cubes
+  | (QBase & { type: "bond"; whole: number; parts: [number, number]; hide: 0 | 1 | 2 }) // part-part-whole; hide 0 = the whole
+  | (QBase & { type: "missing"; seq: number[]; hide: number[] })              // fill the hidden boxes of a number row
+  | (QBase & { type: "position"; scene: "tree" | "table" | "box"; emoji: string; answer: "above" | "under" | "front" | "behind" | "left" | "right" }) // where is it?
+  | (QBase & { type: "tapcount"; emoji: string; n: number; total: number });   // tap exactly n of the pictures
 
 /** One shot of a code-made animated video ("anim" step). The narration (say/audio) drives the timing. */
 export type Scene = {
-  kind: "title" | "letter" | "word" | "build" | "row";
+  kind: "title" | "letter" | "word" | "build" | "row" | MathKind;
   say?: string; audio?: string; dialect?: "jo"; dur?: number; // dur = minimum seconds on screen
   text?: string; emoji?: string;          // title, word, build (the joined word)
   art?: string;                           // title: a full-stage QAIRA illustration instead of the emoji
@@ -23,7 +33,14 @@ export type Scene = {
   parts?: string[];                       // build: syllables that slide together into `text`
   items?: { emoji?: string; text?: string }[]; // row
   stop?: Question;                        // pause after this shot and ask
+  /* maths shots (src/lessons/math/MathShot.tsx) */
+  n?: number;                             // digit, count, frame, blocks, pos
+  a?: number; b?: number; op?: "+" | "-"; // eq (a op b), cmp (a ? b)
+  min?: number; max?: number; start?: number; jumps?: number[]; // line: hops from start
+  word?: string;                          // digit: the number word (ثلاثة)
+  where?: "above" | "under" | "front" | "behind" | "left" | "right"; prop?: "tree" | "table" | "box"; // pos
 };
+export type MathKind = "digit" | "count" | "frame" | "line" | "eq" | "cmp" | "blocks" | "pos";
 
 export type Step =
   | { type: "say"; title?: string; text: string; say?: string; audio?: string; image?: string; emoji?: string; art?: string } // art = name of a QAIRA illustration (src/lessons/art)
