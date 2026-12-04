@@ -97,6 +97,10 @@ def tone_for(where, text, reg, kind, emoji=None, is_letter_name=False, qtype=Non
     elif ":" in text: note = "وقفة قصيرة بعد النقطتين (:)."
     return voice, "معلّمة لطيفة وواضحة، تشرح لطفل" + (" — " + "، ".join(feel) if feel else ""), note
 
+TITLE = "سكربت تسجيل الصوت — العربيّة لغتي، الصفّ الأوّل، الفصل الأوّل (٤٩ درساً)"
+PREFIX, FNAME, SHARED = "a", "سكربت-التسجيل-الفصل-الأول.xlsx", True   # term 2 overrides these (g1ar-t2/audio_script.py)
+EXTRA_INTRO = []
+
 def main():
     m = json.load(open(D + "manifest.json"))
     files = sorted(m, key=lambda f: (m[f]["unit_no"], m[f]["lesson_no"]))
@@ -141,8 +145,9 @@ def main():
               ("praise", "والله إنك بطل!"), ("praise", "أحسنت، جواب صح!"),
               ("retry", "قرّبت! جرّب كمان مرة."), ("retry", "ولا يهمك، حاول مرة ثانية."), ("retry", "مش هاي، فكّر شوي وجرّب."), ("retry", "يلّا، جرّب مرة كمان!")]
     rows = list(clips.values())
-    for i, r in enumerate(rows, 1): r["id"] = f"a{i:04d}"
+    for i, r in enumerate(rows, 1): r["id"] = f"{PREFIX}{i:04d}"
     shared_rows = []
+    if not SHARED: shared = []
     counts = {"praise": 0, "retry": 0}
     for k, t in shared:
         counts[k] += 1
@@ -163,10 +168,10 @@ def main():
     ws = wb.active; ws.title = "اقرأني أوّلاً"; ws.sheet_view.rightToLeft = True
     jo_n = sum(1 for r in rows if r["reg"] == "jo"); fu_n = len(rows) - jo_n
     intro = [
-        ("سكربت تسجيل الصوت — العربيّة لغتي، الصفّ الأوّل، الفصل الأوّل (٤٩ درساً)", True),
+        (TITLE, True),
         ("", False),
         (f"عدد التسجيلات المطلوبة: {len(rows) + len(shared_rows)} ملفاً", True),
-        (f"• {fu_n} بالفصحى، و{jo_n} باللهجة الأردنيّة (ترحيب وتشجيع وأسئلة مفتوحة)، و{len(shared_rows)} عبارات مديح وتشجيع عامّة تتكرّر بكل الدروس.", False),
+        (f"• {fu_n} بالفصحى، و{jo_n} باللهجة الأردنيّة (ترحيب وتشجيع وأسئلة مفتوحة)" + (f"، و{len(shared_rows)} عبارات مديح وتشجيع عامّة تتكرّر بكل الدروس." if shared_rows else ". عبارات المديح العامّة (برافو، جرّب كمان مرة…) سجّلتها مع الفصل الأوّل، فما في داعي تعيدها."), False),
         ("• كل جملة مكتوبة مرّة واحدة حتى لو تكرّرت بأكثر من درس؛ نفس الملف بينستخدم بكل مكان.", False),
         ("", False),
         ("طريقة التسجيل", True),
@@ -183,6 +188,7 @@ def main():
         ("ألوان الصفوف بورقة «التسجيلات»", True),
         ("برتقالي فاتح = لهجة أردنيّة · بنفسجي فاتح = نشيد · أزرق فاتح = قصّة · أبيض = فصحى (شرح، أسئلة، كلمات، مقاطع)", False),
         ("", False),
+        *EXTRA_INTRO,
         ("لمّا تجهز الملفات، ابعتها كلها (أو وحدة وحدة)، وأنا بربطها بالدروس وبفحص إنّ كل ملف بمكانه.", True),
     ]
     for i, (t, b) in enumerate(intro, 1):
@@ -217,8 +223,8 @@ def main():
         return None
     table(ws2, cols, data, fill_of)
 
-    ws3 = wb.create_sheet("عبارات المديح العامّة")
-    table(ws3, [("رقم الملف", 11), ("", 2), ("", 2), ("النص المطلوب قراءته", 40), ("اللغة", 12), ("الصوت", 18), ("النبرة والمشاعر", 40), ("ملاحظات النطق", 50)],
+    ws3 = wb.create_sheet("عبارات المديح العامّة") if shared_rows else None
+    if ws3: table(ws3, [("رقم الملف", 11), ("", 2), ("", 2), ("النص المطلوب قراءته", 40), ("اللغة", 12), ("الصوت", 18), ("النبرة والمشاعر", 40), ("ملاحظات النطق", 50)],
           [(r["id"], "", "", r["text"], "لهجة أردنيّة", r["voice"], r["tone"], r["note"]) for r in shared_rows], lambda k: jo_fill)
 
     ws4 = wb.create_sheet("ملخّص الدروس")
@@ -232,7 +238,7 @@ def main():
         row[0].font = Font(bold=True); row[3].font = Font()
 
     os.makedirs(OUT, exist_ok=True) if os.path.isdir("/mnt/project-files") else None
-    path = OUT + "سكربت-التسجيل-الفصل-الأول.xlsx" if os.path.isdir(OUT) else D + "audio-script.xlsx"
+    path = OUT + FNAME if os.path.isdir(OUT) else D + "audio-script.xlsx"
     wb.save(path)
     print(len(rows), "lesson clips +", len(shared_rows), "shared;", fu_n, "fusha,", jo_n, "jo ->", path)
 
