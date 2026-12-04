@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Monogram, Wordmark } from "@/components/Logo";
+import { AnimatedLogo, Monogram } from "@/components/Logo";
 import LoginForm from "./LoginForm";
 import { getT } from "@/i18n/server";
 import { LangSwitch } from "@/i18n/client";
@@ -14,8 +14,7 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
       <section className="flex flex-col justify-between p-8 md:p-14">
         <div className="flex items-center justify-between">
         <Link href="/" className="flex items-center gap-3" dir="ltr">
-          <Monogram className="h-10 w-10" tone="dark" />
-          <Wordmark className="h-7 w-auto text-white" />
+          <AnimatedLogo className="h-10 w-auto" tone="dark" />
         </Link>
         <LangSwitch />
         </div>

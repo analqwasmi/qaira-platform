@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Monogram, Wordmark } from "./Logo";
+import { AnimatedLogo, Logo } from "./Logo";
 import { signOut } from "@/app/login/actions";
 import { getT } from "@/i18n/server";
 import { LangSwitch } from "@/i18n/client";
@@ -30,8 +30,7 @@ export async function AppShell({
         ) : (
           <div className="flex items-center justify-between gap-3 border-b border-white/10 p-5 md:block">
             <Link href="/" className="inline-flex items-center gap-2.5" dir="ltr">
-              <Monogram className="h-8 w-8" tone="dark" />
-              <Wordmark className="h-6 w-auto text-white" />
+              <AnimatedLogo className="h-9 w-auto" tone="dark" />
             </Link>
             {schoolName && <p className="text-xs text-snow/50 md:mt-5">{schoolName}</p>}
           </div>
@@ -52,7 +51,7 @@ export async function AppShell({
           </div>
           {brand && (
             <p className="mt-5 inline-flex items-center gap-1.5 text-[10px] text-snow/40" dir="ltr">
-              <span>Powered by</span><Monogram className="h-4 w-4" tone="mono" /><Wordmark className="h-3 w-auto" sun="currentColor" />
+              <span>Powered by</span><Logo className="h-4 w-auto" tone="mono" />
             </p>
           )}
         </div>

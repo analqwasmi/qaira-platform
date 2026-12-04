@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { SiteHeader } from "@/components/SiteHeader";
-import { IconFlask, IconStory, IconMemory, IconIdentity, IconDash, IconGrades, IconGlobe, IconPlay } from "@/components/HomeIcons";
+import { IconPlay } from "@/components/HomeIcons";
+import { G1_ARABIC_T1, GRADE_NAMES, GRADE_SAMPLES } from "@/content/curriculum";
 import { LABS } from "@/labs/registry";
 import LiveDemo from "@/components/LiveDemo";
 import { FORMAT } from "@/labs/registry";
@@ -15,165 +16,143 @@ export default async function Home() {
     <main>
       <SiteHeader />
 
-      {/* HERO */}
-      <section className="relative overflow-hidden bg-forest text-snow md:bg-mint">
-        {/* forest panel with a curved orange edge (mirrors for RTL) */}
-        <svg className="pointer-events-none absolute inset-y-0 start-0 hidden h-full w-[60%] rtl:-scale-x-100 md:block" viewBox="0 0 1000 700" preserveAspectRatio="none" aria-hidden>
-          <path d="M0 0H900C780 170 1010 460 880 700H0Z" fill="var(--color-forest)" />
-          <path d="M900 0C780 170 1010 460 880 700" fill="none" stroke="var(--color-orange)" strokeWidth="5" vectorEffect="non-scaling-stroke" />
-        </svg>
-        <div className="pointer-events-none absolute start-6 top-8 hidden grid-cols-6 gap-3 opacity-60 md:grid" aria-hidden>
-          {Array.from({ length: 24 }).map((_, i) => <span key={i} className="h-1 w-1 rounded-full bg-orange" />)}
-        </div>
-
-        <div className="relative mx-auto grid max-w-7xl items-center gap-16 px-5 pb-32 pt-14 md:grid-cols-[1fr_1.05fr] md:px-10 md:pb-36 md:pt-20">
-          <div className="md:pe-10">
-            <p className="rise inline-flex items-center gap-2 rounded-full border border-peach/30 px-3 py-1 text-xs text-peach">
-              <span className="h-1.5 w-1.5 rounded-full bg-peach" />{t("لكل المواد · من الصف الأول حتى الثاني عشر", "Every subject · Grades 1 to 12")}
-            </p>
-            <h1 className={`display rise rise-2 mt-7 ${locale === "ar" ? "text-[2.6rem] md:text-[3.9rem]" : "text-[2.9rem] md:text-[4.6rem]"}`}>
+      {/* HERO: the Grade 1 to Tawjihi ladder, with the real samples placed on it */}
+      <section className="border-b border-line">
+        <div className="mx-auto grid max-w-7xl gap-12 px-5 pb-16 pt-12 md:grid-cols-[1.05fr_1fr] md:items-center md:px-10 md:pb-24 md:pt-16">
+          <div>
+            <p className="rise text-sm font-medium text-green">{t("المنهاج الأردني · عربي وإنجليزي", "Jordanian national curriculum · Arabic and English")}</p>
+            <h1 className={`display rise rise-2 mt-5 ${locale === "ar" ? "text-[2.5rem] md:text-[3.6rem]" : "text-[2.6rem] md:text-[4rem]"}`}>
               {locale === "ar"
-                ? (<>منصة تعليمية تفاعلية<br /><span className="text-peach">بهوية مدرستك</span></>)
-                : (<>Interactive learning,<br /><span className="text-peach">in your school’s colours</span></>)}
+                ? (<>كل درس في الكتاب،<br />تفاعلي، من الصف الأول <span className="text-orange">للتوجيهي</span>.</>)
+                : (<>Every lesson in the book, made interactive, from Grade 1 to <span className="text-orange">Tawjihi</span>.</>)}
             </h1>
-            <p className="rise rise-3 mt-7 max-w-xl text-[1.06rem] leading-8 text-snow/75">
+            <p className="rise rise-3 mt-6 max-w-xl text-[1.06rem] leading-8 text-slate">
               {t(
-                "مختبرات افتراضية للعلوم، قصص تفاعلية للتاريخ والأدب، ومدرّبات حفظ للمواد الحفظية. تصل لطلابك على منصة تحمل شعار مدرستك وألوانها، ويتابع فيها المعلم أثر كل طالب.",
-                "Virtual labs for the sciences, interactive stories for history and literature, and memory trainers for memorisation-heavy subjects — delivered on a platform that carries your school’s logo and colours, where teachers follow every student.",
+                "نحوّل كتب المنهاج إلى دروس يعيشها الطالب: فيديو يتوقف ويسأله، مختبر يجرّب فيه بيده، قصة يقرر فيها، ومراجعة ترجع له بعد أيام حتى يثبت. للمدارس الخاصة فقط، وبهوية مدرستك.",
+                "We turn the curriculum books into lessons students live: a video that stops to ask them, a lab they run by hand, a story where they decide, and review that comes back days later until it sticks. For private schools only, in your school’s identity.",
               )}
             </p>
-            <div className="rise rise-4 mt-10 flex flex-wrap items-center gap-4">
-              <Link href="/contact" className="btn btn-orange !px-7 !py-3.5 text-[1rem]">{t("اطلب عرضاً تجريبياً", "Book a live demo")}</Link>
-              <Link href="#try" className="btn !border !border-snow/40 !px-6 !py-3.5 text-snow hover:!border-peach hover:text-peach">
-                <IconPlay className="h-5 w-5" />{t("جرّب نموذجاً الآن", "Try a sample now")}
-              </Link>
+            <div className="rise rise-4 mt-9 flex flex-wrap items-center gap-3">
+              <Link href="#try" className="btn btn-ink !px-7 !py-3.5 text-[1rem]"><IconPlay className="h-5 w-5" />{t("جرّب درساً الآن", "Try a lesson now")}</Link>
+              <Link href="/contact" className="btn btn-orange !px-7 !py-3.5 text-[1rem]">{t("اطلب عرضاً لمدرستك", "Book a school demo")}</Link>
             </div>
           </div>
 
-          {/* Real product UI, not stock imagery */}
-          <div className="relative mx-auto w-full max-w-[640px]">
-            <div className="rounded-t-[18px] border border-[#13703F] bg-[#08472A] p-2.5 pb-3 shadow-[0_40px_80px_-30px_rgba(12,18,28,.55)]">
-              <div className="mb-2 flex items-center gap-1.5 px-1" dir="ltr">
-                <span className="h-2 w-2 rounded-full bg-white/15" /><span className="h-2 w-2 rounded-full bg-white/15" /><span className="h-2 w-2 rounded-full bg-white/15" />
-              </div>
-              <div className="aspect-[16/10] overflow-hidden rounded-md bg-paper">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={`/hero/lab-${locale}.png`} alt={t("مختبر قانون أوم داخل منصة QAIRA", "Ohm’s law lab inside QAIRA")} className="h-full w-full object-cover object-top" />
-              </div>
-            </div>
-            <div className="relative -mx-[3%] h-3.5 md:-mx-[6%] rounded-b-[14px] bg-gradient-to-b from-[#c9ced6] to-[#9aa1ab]">
-              <span className="absolute left-1/2 top-0 h-1.5 w-20 -translate-x-1/2 rounded-b-md bg-[#8b929c]" />
-            </div>
-            <div className="absolute -bottom-16 end-[-6px] hidden w-[24%] sm:block min-w-[104px] rounded-[20px] border border-[#13703F] bg-[#08472A] p-1.5 shadow-2xl md:end-[-34px]">
-              <div className="aspect-[9/17] overflow-hidden rounded-[17px] bg-paper">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={`/hero/story-${locale}.png`} alt={t("قصة تفاعلية: يوم في بيت الحكمة", "Interactive story: A Day at the House of Wisdom")} className="h-full w-full object-cover object-top" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* FACTS STRIP — true statements, no inflated numbers */}
-      <div className="relative z-10 mx-auto -mt-14 max-w-6xl px-5 md:px-10">
-        <dl className="grid grid-cols-2 rounded-2xl border border-line bg-white shadow-[0_20px_50px_-25px_rgba(12,18,28,.35)] md:grid-cols-4">
-          {[
-            [IconFlask, "4", t("صيغ تفاعلية: مختبر، قصة، حفظ، خط زمني", "Interactive formats: lab, story, memory, timeline")],
-            [IconStory, t("كل المواد", "Every subject"), t("علمية وأدبية وحفظية", "Sciences, humanities, languages")],
-            [IconGrades, "1–12", t("من الصف الأول حتى الثاني عشر", "From grade 1 to grade 12")],
-            [IconGlobe, "AR · EN", t("المنصة كاملة بالعربي والإنجليزي", "Fully Arabic and English")],
-          ].map(([Ic, v, s], i) => {
-            const I = Ic as typeof IconFlask;
-            return (
-              <div key={i} className={`flex flex-col items-start gap-3 p-5 sm:flex-row sm:items-center sm:gap-4 md:p-7 ${i % 2 ? "border-s border-line" : ""} ${i === 2 ? "md:border-s" : ""} ${i > 1 ? "border-t border-line md:border-t-0" : ""}`}>
-                <I className="h-9 w-9 shrink-0 text-ink sm:h-11 sm:w-11" />
-                <div>
-                  <dd className="text-2xl font-semibold leading-none text-ink"><bdi dir="ltr">{v as string}</bdi></dd>
-                  <dt className="mt-1.5 text-xs leading-5 text-slate">{s as string}</dt>
-                </div>
-              </div>
-            );
-          })}
-        </dl>
-      </div>
-
-      {/* WHAT THE PLATFORM OFFERS */}
-      <section className="mx-auto max-w-7xl px-5 pb-8 pt-24 md:px-10">
-        <div className="flex items-center justify-center gap-5">
-          <span className="h-px w-16 bg-orange md:w-24" />
-          <h2 className="display text-center text-3xl md:text-5xl">{t("ماذا تقدم المنصة؟", "What the platform offers")}</h2>
-          <span className="h-px w-16 bg-orange md:w-24" />
-        </div>
-        <div className="mt-12 grid grid-cols-2 gap-3 md:gap-4 lg:grid-cols-5">
-          {[
-            [IconFlask, t("مختبرات افتراضية", "Virtual labs"), t("تجارب علمية تعمل بمعادلاتها الحقيقية، آمنة ومتاحة في كل حصة.", "Science experiments running on real equations — safe, and there for every lesson.")],
-            [IconStory, t("قصص تفاعلية", "Interactive stories"), t("التاريخ والأدب يعيشه الطالب من الداخل ويتخذ فيه القرار.", "History and literature lived from the inside, with the student making the calls.")],
-            [IconMemory, t("مدرّبات حفظ", "Memory trainers"), t("للشعر والنصوص والتعريفات: استرجاع متدرج حتى يثبت الحفظ.", "For poetry, texts and definitions: gradual retrieval until it sticks.")],
-            [IconIdentity, t("بهوية مدرستك", "In your identity"), t("البوابة بشعار مدرستك وألوانها واسمها، لا بشعارنا.", "The portal carries your logo, colours and name — not ours.")],
-            [IconDash, t("متابعة وتقارير", "Insight & reports"), t("تكليفات للمعلم، نتائج كل طالب، وتقارير للإدارة حسب المادة.", "Teacher assignments, every student’s results, and subject-level reports for leaders.")],
-          ].map(([Ic, h, d], i) => {
-            const I = Ic as typeof IconFlask;
-            return (
-              <div key={i} className="group rounded-2xl border border-line bg-white p-5 text-center last:col-span-2 md:p-7 lg:last:col-span-1 transition hover:-translate-y-0.5 hover:border-orange/50 hover:shadow-[0_18px_40px_-24px_rgba(12,18,28,.35)]">
-                <I className="mx-auto h-11 w-11 text-ink md:h-14 md:w-14" />
-                <h3 className="mt-5 text-[1.05rem] font-medium">{h as string}</h3>
-                <p className="mt-2 text-sm leading-6 text-slate">{d as string}</p>
-              </div>
-            );
-          })}
-        </div>
-      </section>
-
-      {/* LIVE LAB */}
-      <section id="try" className="scroll-mt-6 border-b border-line">
-        <div className="mx-auto max-w-7xl px-5 py-24 md:px-10 md:py-32">
-          <div className="grid gap-10 md:grid-cols-[1fr_1.3fr] md:items-end">
-            <div>
-              <Eyebrow n="01">{t("جرّبها هنا", "Try it here")}</Eyebrow>
-              <h2 className="display mt-5 text-4xl md:text-6xl">{t("تجربة حقيقية، لا صورة عنها.", "The real thing, not a picture of it.")}</h2>
-            </div>
-            <p className="max-w-lg leading-8 text-slate md:justify-self-end">
-              {t(
-                "ثلاث عينات تعمل الآن في متصفحك: مختبر فيزياء، قصة تاريخية تفاعلية، ومدرّب لحفظ الشعر. هذا ما يجده طلاب مدارسنا داخل المنصة، في كل مادة.",
-                "Three samples running live in your browser: a physics lab, an interactive history story, and a poetry memory trainer. This is what our schools’ students find inside the platform, in every subject.",
-              )}
+          <div className="rounded-[2rem] bg-mint p-5 md:p-7">
+            <p className="mb-4 text-sm text-forest">{t("عيّنات منشورة الآن، كل واحدة عند صفها", "Samples live today, each at its grade")}</p>
+            <ol className="relative" aria-label={t("الصفوف من الأول حتى التوجيهي", "Grades 1 to Tawjihi")}>
+              <span aria-hidden className="stem-grow absolute bottom-3 top-3 w-1.5 rounded-full bg-leaf start-[calc(6.5rem-3px)] md:start-[calc(7rem-3px)]" />
+              {GRADE_NAMES.map((g, i) => ({ g, n: i + 1 })).reverse().map(({ g, n }) => {
+                const items = (GRADE_SAMPLES[n] ?? []).map((slug) => LABS.find((l) => l.slug === slug)!).filter(Boolean);
+                const top = n === 12;
+                return (
+                  <li key={n} className={`relative grid grid-cols-[5rem_2rem_minmax(0,1fr)] items-center gap-2 md:grid-cols-[5.5rem_2rem_minmax(0,1fr)] ${items.length ? "py-1.5" : "py-0.5"}`}>
+                    <span className={`text-end text-[13px] leading-5 ${items.length || top ? "font-semibold text-forest" : "text-slate"}`}>{g[locale]}</span>
+                    <span className="relative z-10 grid place-items-center">
+                      {top ? <span className="h-6 w-6 rounded-full bg-orange ring-4 ring-mint" /> : (
+                        <svg viewBox="0 0 32 32" className="h-8 w-8 overflow-visible" aria-hidden>
+                          <g style={{ transform: `scale(${0.7 + n * 0.04})`, transformOrigin: "16px 16px" }}>
+                            {n % 2 ? <path d="M16 15C16 9 20 4 29 2C30 10 25 15 16 15Z" fill="var(--color-forest)" /> : <path d="M16 15C16 9 12 4 3 2C2 10 7 15 16 15Z" fill="var(--color-forest)" />}
+                          </g>
+                          <circle cx="16" cy="16" r={items.length ? 5.5 : 4} fill="var(--color-leaf)" stroke="var(--color-mint)" strokeWidth="2.5" />
+                        </svg>
+                      )}
+                    </span>
+                    <span className="flex min-w-0 flex-wrap gap-1.5">
+                      {items.map((l) => (
+                        <Link key={l.slug} href={l.sample ? `/labs/${l.slug}` : "/labs"} className="inline-flex max-w-full items-center gap-1.5 rounded-full bg-white px-3 py-1 text-[13px] text-ink shadow-[0_1px_0_var(--color-sage)] transition hover:bg-forest hover:text-white">
+                          <span className={`h-2 w-2 shrink-0 rounded-full ${l.format === "lab" ? "bg-orange" : l.format === "lesson" ? "bg-leaf" : "bg-forest"}`} />
+                          <span className="truncate">{l.title[locale]}</span>
+                        </Link>
+                      ))}
+                    </span>
+                  </li>
+                );
+              })}
+            </ol>
+            <p className="mt-4 flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate">
+              <span className="inline-flex items-center gap-1.5"><span className="h-2 w-2 rounded-full bg-leaf" />{t("درس", "Lesson")}</span>
+              <span className="inline-flex items-center gap-1.5"><span className="h-2 w-2 rounded-full bg-orange" />{t("مختبر", "Lab")}</span>
+              <span className="inline-flex items-center gap-1.5"><span className="h-2 w-2 rounded-full bg-forest" />{t("قصة، حفظ، خط زمني", "Story, memory, timeline")}</span>
             </p>
           </div>
-          <div className="mt-14"><LiveDemo /></div>
         </div>
       </section>
 
-      {/* APPROACH */}
+      {/* LIVE LESSON */}
+      <section id="try" className="scroll-mt-24 bg-forest text-snow">
+        <div className="mx-auto max-w-7xl px-5 py-20 md:px-10 md:py-24">
+          <div className="grid gap-6 md:grid-cols-[1fr_1fr] md:items-end">
+            <h2 className="display text-4xl md:text-5xl">{t("جرّبه بنفسك، هنا.", "Try it yourself, right here.")}</h2>
+            <p className="max-w-lg leading-8 text-snow/75 md:justify-self-end">
+              {t("هذه نفس الدروس التي يفتحها الطالب داخل المنصة. ابدأ بدرس الصف الأول، ثم جرّب مختبر قانون أوم أو قصة بيت الحكمة.", "These are the same lessons a student opens inside the platform. Start with the Grade 1 lesson, then try the Ohm’s law lab or the House of Wisdom story.")}
+            </p>
+          </div>
+          <div className="mt-10 rounded-[2rem] bg-paper p-4 text-ink md:p-8"><LiveDemo /></div>
+        </div>
+      </section>
+
+      {/* GRADE 1 ARABIC, TERM 1: the real table of contents */}
       <Section>
-        <div className="grid gap-16 md:grid-cols-[1fr_1.6fr]">
-          <div className="md:sticky md:top-10 md:self-start">
-            <Eyebrow n="02">{t("المنهجية", "Approach")}</Eyebrow>
-            <h2 className="display mt-5 text-4xl md:text-6xl">{t("كل مادة لها طريقتها في أن تُفهم.", "Every subject has its own way to be understood.")}</h2>
+        <div className="flex flex-wrap items-end justify-between gap-6">
+          <div className="max-w-2xl">
+            <p className="text-sm font-medium text-green">{t("اللغة العربية · الصف الأول · الفصل الأول", "Arabic · Grade 1 · Term 1")}</p>
+            <h2 className="display mt-4 text-4xl md:text-5xl">{t("الكتاب كاملاً: ٥ وحدات، ٤٩ درساً.", "The whole book: 5 units, 49 lessons.")}</h2>
+            <p className="mt-4 leading-8 text-slate">{t("كل حرف في كتاب الطالب له درس: يسمعه الطفل بصوت واضح، يشوفه بأشكاله، يكتبه بإصبعه، ويرجع يراجعه. وكتاب التمارين إثراء فوقه.", "Every letter in the student book gets a lesson: the child hears it clearly, sees its forms, traces it with a finger, and meets it again in review. The exercise book adds enrichment on top.")}</p>
           </div>
-          <div className="grid gap-x-12 gap-y-14 sm:grid-cols-2">
-            {[
-              [t("العلوم: نجرّب", "Sciences: experiment"), t("مختبرات تعمل بمعادلاتها الحقيقية. البندول يتأرجح وفق معادلته، والمعايرة تحسب الـ pH من التراكيز، والطالب يجرّب ما لا يسمح به مختبر المدرسة.", "Labs that run on real equations. The pendulum obeys its physics, the titration computes pH from concentrations, and students try what a school lab can’t allow.")],
-              [t("التاريخ والأدب: نعيش", "History & literature: live it"), t("قصص تفاعلية يكون فيها الطالب داخل الحدث. يتخذ قرارات، ويتلقى تغذية راجعة تشرح السبب، فيتذكر لأنه عاش لا لأنه كرر.", "Interactive stories that put students inside the event. They make decisions and get feedback that explains why, so they remember because they lived it, not because they repeated it.")],
-              [t("المواد الحفظية: نسترجع", "Memory subjects: retrieve"), t("مدرّبات حفظ بالاسترجاع المتدرج وخطوط زمنية للترتيب. تصلح للشعر والنصوص والتعريفات والتواريخ والمفردات.", "Memory trainers built on gradual retrieval, and timelines for sequencing. For poetry, set texts, definitions, dates and vocabulary.")],
-              [t("قياس قبل الإجابة", "Measure before you answer"), t("كل مختبر ينتهي بتحدٍّ قيمه عشوائية لكل طالب. لا تُنسخ الإجابة، بل تُستنتج من البيانات التي جمعها بنفسه.", "Every lab ends in a challenge with values randomised per student. Answers can't be copied — only derived from data they gathered themselves.")],
-              [t("مصمم مع منهاجك", "Built around your curriculum"), t("نطوّر المحتوى مع معلمي المدرسة لكل مادة وصف، ونقيس الفهم بتحديات قيمها مختلفة لكل طالب فلا تُنسخ الإجابة.", "We develop content with your teachers for every subject and grade, and check understanding with challenges randomised per student so answers can’t be copied.")],
-            ].map(([h, d], i) => (
-              <div key={h} className="border-t border-line pt-6">
-                <span className="num text-xs text-green">0{i + 1}</span>
-                <h3 className="mt-3 text-lg font-medium">{h}</h3>
-                <p className="mt-3 text-[0.96rem] leading-8 text-slate">{d}</p>
+        </div>
+        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+          {G1_ARABIC_T1.map((u, i) => (
+            <article key={i} className="flex flex-col rounded-[1.5rem] border border-line bg-white p-5">
+              <p className="text-xs text-slate">{t(`الوحدة ${["الأولى", "الثانية", "الثالثة", "الرابعة", "الخامسة"][i]}`, `Unit ${i + 1}`)}</p>
+              <h3 className="display mt-1 text-xl">{u.title[locale]}</h3>
+              <div className="mt-4 grid grid-cols-5 gap-1.5" dir="rtl">
+                {u.letters.map((l, j) => (
+                  <span key={j} className={`display grid aspect-square place-items-center rounded-xl text-2xl ${j === 0 && i === 0 ? "bg-orange text-ink" : "bg-mint text-forest"}`} lang="ar">{l}</span>
+                ))}
               </div>
-            ))}
-          </div>
+              <ul className="mt-4 space-y-1 text-[13px] text-slate">
+                {u.extras.map((x) => <li key={x.en}>{x[locale]}</li>)}
+              </ul>
+              <p className="mt-auto pt-4 text-sm font-medium text-forest">{t(`${u.lessons} دروس`, `${u.lessons} lessons`)}</p>
+            </article>
+          ))}
         </div>
       </Section>
+
+      {/* LESSON ANATOMY */}
+      <section className="bg-mint">
+        <div className="mx-auto max-w-7xl px-5 py-20 md:px-10 md:py-28">
+          <h2 className="display max-w-2xl text-4xl md:text-5xl">{t("هيك بنبني كل درس.", "How every lesson is built.")}</h2>
+          <ol className="mt-12 grid gap-4 md:grid-cols-5">
+            {[
+              { h: t("فيديو يوقف ويسأل", "A video that stops to ask"), p: t("الشرح متحرك، وكل شوي يوقف ويسأل الطالب قبل ما يكمّل.", "Animated explanation that pauses for a question before it carries on."),
+                pic: <div className="relative mt-5 h-2 rounded-full bg-sage" dir="ltr"><div className="h-2 w-[58%] rounded-full bg-leaf" />{[22, 58, 84].map((x) => <span key={x} className="absolute -top-1.5 h-5 w-5 rounded-full border-4 border-white bg-orange" style={{ left: `calc(${x}% - 10px)` }} />)}</div> },
+              { h: t("أسئلة بتنسمع", "Questions you can hear"), p: t("كل سؤال وكل خيار مقروء بصوت، ومعه مديح يفرّح الطفل: «برافو عليك!»", "Every question and option is read aloud, with praise that makes a child smile."),
+                pic: <p className="mt-5 inline-flex items-center gap-2 rounded-full bg-white px-3 py-1.5 text-sm text-forest"><span className="grid h-6 w-6 place-items-center rounded-full bg-orange text-[11px] text-ink">▶</span>{t("برافو عليك!", "Brilliant!")}</p> },
+              { h: t("كتابة بالإصبع", "Finger tracing"), p: t("الطفل يكتب الحرف أو الرقم على الشاشة، والمنصة تتأكد إنه غطّى الشكل.", "Children trace the letter or number on screen, and the platform checks the shape is covered."),
+                pic: <svg viewBox="0 0 120 70" className="mt-4 h-16 w-auto" aria-hidden><path d="M12 12c0 22 14 30 48 30s48-8 48-30" fill="none" stroke="var(--color-sage)" strokeWidth="14" strokeLinecap="round" /><path d="M12 12c0 22 14 30 48 30s22-2 30-6" fill="none" stroke="var(--color-orange)" strokeWidth="7" strokeLinecap="round" /><circle cx="60" cy="60" r="6.5" fill="var(--color-forest)" /><circle cx="90" cy="36" r="7" fill="var(--color-orange)" stroke="#fff" strokeWidth="3" /></svg> },
+              { h: t("بطاقة خروج", "Exit card"), p: t("سؤالين ثلاثة بآخر الدرس، والمعلم يشوف مين فهم ومين بدّه مساعدة.", "Two or three questions at the end, so the teacher sees who got it and who needs help."),
+                pic: <div className="mt-5 flex gap-1.5">{["✓", "✓", "✗"].map((x, k) => <span key={k} className={`grid h-8 w-8 place-items-center rounded-lg text-sm font-semibold ${x === "✓" ? "bg-leaf text-white" : "bg-orange text-ink"}`}>{x}</span>)}</div> },
+              { h: t("مراجعة متباعدة", "Spaced review"), p: t("الأسئلة ترجع للطالب بعد يوم، يومين، أربعة، وأسبوع حتى تثبت.", "Questions come back after one, two, four and seven days until they stick."),
+                pic: <div className="mt-5 flex items-end gap-2" dir="ltr">{[1, 2, 4, 7].map((d) => <span key={d} className="grid place-items-end whitespace-nowrap rounded-lg bg-white px-2 pb-1 text-xs text-forest" style={{ height: 22 + d * 6 }}>{t(`يوم ${d}`, `Day ${d}`)}</span>)}</div> },
+            ].map((s, i) => (
+              <li key={i} className="flex flex-col rounded-[1.5rem] bg-white/70 p-5">
+                <h3 className="text-lg font-semibold text-forest">{s.h}</h3>
+                <p className="mt-2 text-sm leading-6 text-slate">{s.p}</p>
+                <div className="mt-auto">{s.pic}</div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
 
       {/* LABS */}
       <section className="bg-mint">
         <div className="mx-auto max-w-7xl px-5 py-24 md:px-10 md:py-32">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <div>
-              <Eyebrow n="03">{t("المكتبة", "The library")}</Eyebrow>
+              <Eyebrow>{t("المكتبة", "The library")}</Eyebrow>
               <h2 className="display mt-5 text-4xl md:text-6xl">{t("مكتبة تنمو كل فصل.", "A library that grows every term.")}</h2>
             </div>
             <Link href="/labs" className="inline-flex items-center gap-2 text-sm underline decoration-orange underline-offset-8">{t("المكتبة كاملة", "Full library")} <Arrow /></Link>
@@ -181,7 +160,7 @@ export default async function Home() {
           <ol className="mt-16 border-t border-ink/80">
             {LABS.map((l, i) => (
               <li key={l.slug} className="grid grid-cols-[3rem_1fr] items-baseline gap-4 border-b border-line py-8 md:grid-cols-[4rem_1.2fr_2fr_auto] md:gap-8">
-                <span className="num text-sm text-green">{String(i + 1).padStart(2, "0")}</span>
+                <span className="display text-2xl text-leaf">{i + 1}</span>
                 <div>
                   <h3 className="display text-2xl">{l.title[locale]}</h3>
                   <p className="mt-1 text-xs text-slate">{FORMAT[l.format][locale]} · {l.subject[locale]} · {l.grades[locale]}</p>
@@ -202,7 +181,7 @@ export default async function Home() {
 
       {/* PLATFORM */}
       <Section>
-        <Eyebrow n="04">{t("المنصة", "Platform")}</Eyebrow>
+        <Eyebrow>{t("المنصة", "Platform")}</Eyebrow>
         <h2 className="display mt-5 max-w-3xl text-4xl md:text-6xl">{t("ثلاث نوافذ على المحتوى نفسه.", "Three windows onto the same content.")}</h2>
         <div className="mt-16 grid gap-4 cards md:grid-cols-3">
           {[
@@ -233,7 +212,7 @@ export default async function Home() {
       <section className="bg-forest text-snow grid-forest">
         <div className="mx-auto grid max-w-7xl gap-16 px-5 py-24 md:grid-cols-[1fr_1.4fr] md:px-10 md:py-32">
           <div>
-            <Eyebrow n="05" dark>{t("للمدارس", "For schools")}</Eyebrow>
+            <Eyebrow dark>{t("للمدارس", "For schools")}</Eyebrow>
             <h2 className="display mt-5 text-4xl md:text-6xl">{t("منصة مغلقة، بقرار.", "Closed by design.")}</h2>
             <p className="mt-6 max-w-md leading-8 text-snow/65">
               {t("لا يوجد تسجيل فردي للطلاب. تشترك المدرسة، وننشئ نحن حسابات طلابها ومعلميها، ونفتح لكل صف المحتوى المخصص له.", "There is no individual sign-up. A school subscribes; we create its students' and teachers' accounts and open each grade's content to it.")}
@@ -248,7 +227,7 @@ export default async function Home() {
               [t("المتابعة", "Support"), t("تقارير دورية للإدارة ودعم مستمر للمعلمين.", "Regular reports for leadership and ongoing support for teachers.")],
             ].map(([h, d], i) => (
               <li key={h} className="grid grid-cols-[3rem_1fr] gap-4 border-t border-white/10 py-7">
-                <span className="num text-peach">{String(i + 1).padStart(2, "0")}</span>
+                <span className="display text-3xl leading-none text-peach">{i + 1}</span>
                 <div><h3 className="display text-2xl">{h}</h3><p className="mt-1 text-sm leading-7 text-snow/55">{d}</p></div>
               </li>
             ))}
@@ -260,34 +239,37 @@ export default async function Home() {
       <Section>
         <div className="grid items-center gap-16 md:grid-cols-[1fr_1.2fr]">
           <div>
-            <Eyebrow n="06">{t("بهوية مدرستك", "In your school’s identity")}</Eyebrow>
+            <Eyebrow>{t("بهوية مدرستك", "In your school’s identity")}</Eyebrow>
             <h2 className="display mt-5 text-4xl md:text-6xl">{t("طلابك يرون مدرستهم، لا منصة غريبة.", "Your students see their school, not someone else’s platform.")}</h2>
             <p className="mt-6 max-w-lg leading-8 text-slate">{t("حين تشترك، تظهر المنصة لطلابك ومعلميك بشعار مدرستك وألوانها واسمها. QAIRA تعمل في الخلفية، ومدرستك في الواجهة.", "When you subscribe, the platform appears to your students and teachers with your school’s logo, colours and name. QAIRA works behind the scenes; your school stays in front.")}</p>
             <ul className="mt-8 space-y-3 text-[0.96rem]">
               {[t("شعار المدرسة في البوابة", "Your logo across the portal"), t("ألوان المدرسة في كل الواجهات", "Your colours on every screen"), t("اسم المدرسة في كل صفحة", "Your school’s name on every page")].map((x) => (
-                <li key={x} className="flex gap-3"><span className="mt-3 h-px w-4 shrink-0 bg-orange" />{x}</li>
+                <li key={x} className="flex items-center gap-3"><span className="h-2.5 w-2.5 shrink-0 rounded-full bg-orange" />{x}</li>
               ))}
             </ul>
           </div>
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid gap-4 sm:grid-cols-2">
             {[
-              { name: t("مدرسة الريادة", "Al-Riyada School"), c: "#1F4D3A", a: "#FF8A1F", init: "R" },
-              { name: t("أكاديمية الأفق", "Horizon Academy"), c: "#5A1E2B", a: "#FFB066", init: "H" },
+              { name: t("مدرسة الريادة", "Al-Riyada School"), c: "#1E4E8C", a: "#F2C14E", init: t("ر", "R"), kid: t("ليان", "Layan"), g: t("الصف الأول", "Grade 1"), lesson: t("حرف الباء", "The letter Baa"), done: 62, rev: 4 },
+              { name: t("أكاديمية الأفق", "Horizon Academy"), c: "#7A1F3D", a: "#F4A6B8", init: t("أ", "H"), kid: t("عمر", "Omar"), g: t("الصف العاشر", "Grade 10"), lesson: t("قانون أوم", "Ohm’s law"), done: 35, rev: 7 },
             ].map((s) => (
-              <div key={s.init} className="overflow-hidden border border-line bg-white shadow-sm">
+              <div key={s.name} className="overflow-hidden rounded-[1.5rem] border border-line bg-white shadow-sm">
                 <div className="flex items-center gap-2 p-4" style={{ background: s.c }}>
-                  <span className="grid h-7 w-7 place-items-center rounded-full text-xs font-medium" style={{ background: s.a, color: s.c }}>{s.init}</span>
-                  <span className="text-xs text-white/90">{s.name}</span>
+                  <span className="grid h-8 w-8 place-items-center rounded-full text-sm font-semibold" style={{ background: s.a, color: s.c }}>{s.init}</span>
+                  <span className="text-sm text-white">{s.name}</span>
                 </div>
-                <div className="space-y-2 p-4">
-                  <div className="h-2 w-2/3 bg-sage" />
-                  <div className="h-2 w-1/2 bg-sage" />
-                  <div className="mt-4 grid grid-cols-2 gap-2">
-                    <div className="h-12 border border-line" /><div className="h-12 border border-line" />
+                <div className="space-y-3 p-4 text-sm">
+                  <p className="font-semibold">{t(`أهلاً يا ${s.kid}`, `Hi ${s.kid}`)} <span className="font-normal text-slate">· {s.g}</span></p>
+                  <div className="rounded-xl border border-line p-3">
+                    <p className="text-xs text-slate">{t("تكمل من حيث وقفت", "Pick up where you left off")}</p>
+                    <p className="mt-1 font-medium">{s.lesson}</p>
+                    <div className="mt-2 h-1.5 rounded-full bg-sage"><div className="h-1.5 rounded-full" style={{ width: `${s.done}%`, background: s.c }} /></div>
                   </div>
-                  <div className="mt-3 h-7 w-20" style={{ background: s.c }} />
+                  <p className="flex items-center justify-between rounded-xl px-3 py-2 text-white" style={{ background: s.c }}>
+                    {t("مراجعة اليوم", "Today’s review")}<span className="rounded-full bg-white/20 px-2 text-xs">{s.rev}</span>
+                  </p>
                 </div>
-                <p className="border-t border-line px-4 py-2 text-[10px] text-slate">{t("بدعم من QAIRA", "Powered by QAIRA")}</p>
+                <p className="border-t border-line px-4 py-2 text-[11px] text-slate">{t("بدعم من QAIRA", "Powered by QAIRA")}</p>
               </div>
             ))}
           </div>
@@ -298,7 +280,7 @@ export default async function Home() {
       <Section>
         <div className="grid gap-12 md:grid-cols-[1fr_1.6fr]">
           <div>
-            <Eyebrow n="07">{t("أسئلة شائعة", "Questions")}</Eyebrow>
+            <Eyebrow>{t("أسئلة شائعة", "Questions")}</Eyebrow>
             <h2 className="display mt-5 text-4xl md:text-5xl">{t("ما يسأله مديرو المدارس عادةً.", "What school leaders usually ask.")}</h2>
             <Link href="/faq" className="mt-8 inline-flex items-center gap-2 text-sm underline decoration-orange underline-offset-8">{t("كل الأسئلة", "All questions")} <Arrow /></Link>
           </div>
@@ -319,7 +301,7 @@ export default async function Home() {
       {/* CTA */}
       <section className="border-t border-line">
         <div className="mx-auto max-w-7xl px-5 py-28 text-center md:px-10">
-          <h2 className="display mx-auto max-w-3xl text-4xl md:text-6xl">{t("لنصمم مختبرات مدرستك معاً.", "Let's design your school's labs together.")}</h2>
+          <h2 className="display mx-auto max-w-3xl text-4xl md:text-6xl">{t("خلّينا نوريك المنصة على كتب مدرستك.", "Let us show you the platform on your school’s own books.")}</h2>
           <p className="mx-auto mt-6 max-w-lg leading-8 text-slate">{t("احجز عرضاً لفريقك الأكاديمي، ونريكم المنصة على منهاجكم.", "Book a session for your academic team and we'll show you the platform on your own curriculum.")}</p>
           <Link href="/contact" className="btn btn-ink mt-10">{t("اطلب عرضاً", "Book a demo")}</Link>
         </div>

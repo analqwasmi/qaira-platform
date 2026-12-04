@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Monogram, Wordmark } from "./Logo";
+import { Logo } from "./Logo";
 import { getT } from "@/i18n/server";
 import { LangSwitch } from "@/i18n/client";
 
@@ -16,10 +16,9 @@ export async function SiteFooter() {
         <div className="grid gap-14 border-b border-white/10 pb-16 md:grid-cols-[1.5fr_1fr_1fr_1fr]">
           <div>
             <div className="inline-flex items-center gap-3" dir="ltr">
-              <Monogram className="h-11 w-11" tone="dark" />
-              <Wordmark className="h-8 w-auto text-white" />
+              <Logo className="h-11 w-auto" tone="dark" />
             </div>
-            <p className="display mt-8 max-w-xs text-2xl text-snow/90">{t("التعلّم يبقى حين يُعاش.", "Learning lasts when it’s lived.")}</p>
+            <p className="display mt-8 max-w-xs text-2xl text-snow/90">{t("من الصف الأول للتوجيهي، على المنهاج الأردني.", "Grade 1 to Tawjihi, on the Jordanian curriculum.")}</p>
             <p className="mt-4 max-w-sm text-sm leading-7 text-snow/50">
               {t("محتوى تعليمي تفاعلي لكل المواد، على منصة تحمل هوية مدرستك. متاحة حصرياً للمدارس المشتركة.", "Interactive learning content for every subject, on a platform that wears your school’s identity. Available exclusively to subscribed schools.")}
             </p>

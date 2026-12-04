@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Lockup } from "./Logo";
+import { AnimatedLogo } from "./Logo";
 import NavLinks from "./NavLinks";
 import { getT } from "@/i18n/server";
 import { LangSwitch } from "@/i18n/client";
@@ -15,10 +15,10 @@ export async function SiteHeader() {
     { href: "/contact", label: t("تواصل معنا", "Contact") },
   ];
   return (
-    <header className="relative z-20 border-b border-line bg-white text-ink">
+    <header className="sticky top-0 z-30 border-b border-line bg-white/90 text-ink backdrop-blur">
       <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between gap-6 px-5 md:px-10">
         <Link href="/" aria-label="QAIRA" className="flex items-center gap-4">
-          <Lockup />
+          <AnimatedLogo className="h-10 w-auto" foldOnScroll />
           <span className="hidden border-s border-line ps-4 text-[11px] leading-4 text-slate xl:block">{t("محتوى تعليمي تفاعلي", "Interactive learning")}<br />{t("للمدارس الخاصة", "for private schools")}</span>
         </Link>
         <nav className="hidden items-center gap-7 text-[0.92rem] lg:flex"><NavLinks items={nav} /></nav>
