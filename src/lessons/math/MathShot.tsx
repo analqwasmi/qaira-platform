@@ -5,7 +5,7 @@
 import type { CSSProperties } from "react";
 import type { Scene } from "../schema";
 import type { Pal } from "../AnimVideo";
-import { PosScene, CubeTrain } from "./MathQ";
+import { PosScene, CubeTrain, Chart, ItemView } from "./MathQ";
 
 const tileShadow = "inset 0 -1.2cqh 0 rgba(0,0,0,.16), 0 1cqh 0 rgba(0,0,0,.12)";
 const d = (s: number): CSSProperties => ({ animationDelay: `${s}s` });
@@ -188,6 +188,29 @@ export default function MathShot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
           {s.text && <Big p={p} delay={0.8 + ((s.a ?? 0) + (s.b ?? 0)) * 0.25}>{s.text}</Big>}
         </div>
       );
+    case "pict":
+      return (
+        <div className="flex h-full items-center justify-center pl-[22cqh] pr-[3cqh]">
+          {s.chart && <div className="kv-pop origin-center" style={{ transform: "scale(1.3)" }}><Chart c={s.chart} delay={0.6} /></div>}
+        </div>
+      );
+    case "sort": {
+      const so = s.sort;
+      if (!so) return null;
+      return (
+        <div className="flex h-full flex-col items-center justify-center gap-[4cqh] pl-[22cqh] pr-[3cqh]">
+          <div className="flex flex-wrap items-center justify-center gap-[2.5cqh]" dir="ltr">
+            {so.sample && <><div className="kv-pop grid place-items-center rounded-[3cqh] bg-[#fff6d6] p-[2cqh]" style={{ boxShadow: "0 0 0 .8cqh #ffd23f" }}><ItemView it={so.sample} scale={1.5} /></div><span className="h-[22cqh] w-[1cqh] rounded bg-[#1d1b3a]" /></>}
+            {so.items.map((it, k) => (
+              <div key={k} className="kv-pop grid place-items-center rounded-[3cqh] bg-white/70 p-[2cqh]" style={{ ...d(0.3 + k * 0.25), ...(so.answer.includes(k) ? { outline: ".8cqh dashed #ff4f8b", outlineOffset: "-.4cqh", animation: `kv-pop .4s ease ${0.3 + k * 0.25}s both, kv-flash 1s ease ${2 + so.answer.indexOf(k) * 0.6}s both` } : {}) }}>
+                <ItemView it={it} scale={1.5} />
+              </div>
+            ))}
+          </div>
+          {s.text && <Big p={p} delay={2.5 + so.answer.length * 0.6}>{s.text}</Big>}
+        </div>
+      );
+    }
     case "chart": {
       // 0-99 chart; `start` lights up, then each jump moves the light (e.g. +1, -1, +10, -10)
       let at = s.start ?? 0;

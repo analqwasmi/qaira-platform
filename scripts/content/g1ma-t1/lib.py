@@ -157,3 +157,29 @@ def Tr(a, b, say, ten=False, text=None, **k):
     if text: d["text"] = text
     return d
 def TR(a, b, ten=False): return dict(a=a, b=b, ten=True) if ten else dict(a=a, b=b)
+
+# ---- data handling (unit 5)
+COL = dict(red="#e63946", blue="#2f6fde", yellow="#ffc61a", green="#2fbf5b", pink="#ff4fa3", orange="#ff8c1a", purple="#8e44ad", sky="#38b6ff", navy="#1d3b8f")
+def S(shape, color, size="m"): return dict(shape=shape, color=COL.get(color, color), size=size)
+def E(e, size="m"): return dict(e=e, size=size)
+def CH(title, rows, sym=None, key=None):
+    d = dict(title=title, rows=[dict(e=e, t=t, n=n) for e, t, n in rows])
+    if sym: d["sym"] = sym
+    if key: d["key"] = key
+    return d
+def _classify(s, i, prompt, items, answer, sample=None, **k):
+    d = dict(type="classify", prompt=prompt, items=items, answer=sorted(answer))
+    if sample: d["sample"] = sample
+    s.q(i, **d, **k)
+def _pict(s, i, prompt, title, sym, rows, **k): s.q(i, type="pictograph", prompt=prompt, title=title, sym=sym, rows=[dict(e=e, t=t, n=n) for e, t, n in rows], **k)
+M.classify = _classify; M.pict = _pict
+def QCl(prompt, items, answer, sample=None, **k):
+    d = dict(type="classify", prompt=prompt, items=items, answer=sorted(answer), **k)
+    if sample: d["sample"] = sample
+    return d
+def Pi(chart, say, **k): return dict(kind="pict", chart=chart, say=say, dur=k.pop("dur", 3 + sum(r["n"] for r in chart["rows"]) * 0.2 + len(chart["rows"]) * 1.2), **k)
+def So(items, answer, say, sample=None, text=None, **k):
+    d = dict(kind="sort", sort=dict(items=items, answer=sorted(answer)), say=say, dur=k.pop("dur", 4 + len(answer) * 0.6), **k)
+    if sample: d["sort"]["sample"] = sample
+    if text: d["text"] = text
+    return d

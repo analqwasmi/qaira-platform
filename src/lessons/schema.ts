@@ -3,7 +3,12 @@ export type Choice = { text?: string; image?: string; emoji?: string; audio?: st
 
 type QBase = { id: string; prompt: string; say?: string; audio?: string; image?: string; emoji?: string; explain?: string; review?: boolean;
   model?: number; /* maths: show this number as tens rods and ones cubes above the question */
-  train?: { a: number; b: number; ten?: boolean }; /* maths: a red + b green linking cubes above the question; ten = split after the 10th cube */ };
+  train?: { a: number; b: number; ten?: boolean }; /* maths: a red + b green linking cubes above the question; ten = split after the 10th cube */
+  chart?: DataChart; /* maths: a pictograph (sym set) or a data table (no sym) shown above the question */ };
+/** Something to sort: an emoji or a drawn shape, with a colour and a size (s/m/l). */
+export type Item = { e?: string; shape?: "circle" | "square" | "triangle" | "rect" | "star" | "hexagon"; color?: string; size?: "s" | "m" | "l" };
+/** Data handling: a titled table of rows (picture, label, count). With sym it is drawn as a pictograph (one sym per unit). */
+export type DataChart = { title: string; sym?: string; rows: { e: string; t: string; n: number }[]; key?: string };
 export type Question =
   | (QBase & { type: "choice"; options: Choice[]; answer: number })
   | (QBase & { type: "truefalse"; answer: boolean })
@@ -22,6 +27,8 @@ export type Question =
   | (QBase & { type: "missing"; seq: number[]; hide: number[] })              // fill the hidden boxes of a number row
   | (QBase & { type: "position"; scene: "tree" | "table" | "box"; emoji: string; answer: "above" | "under" | "front" | "behind" | "left" | "right" }) // where is it?
   | (QBase & { type: "tapcount"; emoji: string; n: number; total: number })    // tap exactly n of the pictures
+  | (QBase & { type: "classify"; items: Item[]; sample?: Item; answer: number[] })   // tap every item that matches the sample / rule
+  | (QBase & { type: "pictograph"; title: string; sym: string; rows: { e: string; t: string; n: number }[]; max?: number }) // tap cells to draw each row's count
   | (QBase & { type: "hundred"; answer: number; mark?: number[]; hide?: number[] }); // 0-99 chart: tap the answer (mark = cells shown coloured, hide = cells left blank)
 
 /** One shot of a code-made animated video ("anim" step). The narration (say/audio) drives the timing. */
@@ -41,10 +48,12 @@ export type Scene = {
   a?: number; b?: number; op?: "+" | "-"; // eq (a op b), cmp (a ? b)
   min?: number; max?: number; start?: number; jumps?: number[]; // line: hops from start; chart: start then each jump lights a cell
   word?: string;                          // digit: the number word (ثلاثة)
+  chart?: DataChart;                      // pict: pictograph / table filling row by row
+  sort?: { items: Item[]; sample?: Item; answer: number[] }; // sort: the matching items get circled
   ten?: boolean;                          // train: split the cubes after the 10th (making ten)
   where?: "above" | "under" | "front" | "behind" | "left" | "right"; prop?: "tree" | "table" | "box"; // pos
 };
-export type MathKind = "digit" | "count" | "frame" | "line" | "eq" | "cmp" | "blocks" | "pos" | "chart" | "train";
+export type MathKind = "digit" | "count" | "frame" | "line" | "eq" | "cmp" | "blocks" | "pos" | "chart" | "train" | "pict" | "sort";
 
 export type Step =
   | { type: "say"; title?: string; text: string; say?: string; audio?: string; image?: string; emoji?: string; art?: string } // art = name of a QAIRA illustration (src/lessons/art)

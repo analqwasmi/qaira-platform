@@ -3,7 +3,7 @@
  * number bonds, missing numbers, position words and "tap exactly n". Built for small fingers: big targets, instant
  * feedback, and the right answer is shown after two tries (`done`). Digits are 0-9, as in the Jordanian maths books. */
 import { useEffect, useMemo, useState, type ReactNode } from "react";
-import type { Question } from "../schema";
+import type { Question, Item, DataChart } from "../schema";
 import { speak } from "../speak";
 
 type Q<T extends Question["type"]> = Extract<Question, { type: T }>;
@@ -380,6 +380,81 @@ export function HundredQ({ q, done, onRight, onWrong }: P<"hundred">) {
 }
 
 /** Renders a maths question body, or null for other types. */
+/* ---------- data handling: items to sort, pictographs and data tables ---------- */
+const SZ = { s: 30, m: 46, l: 66 };
+export function ItemView({ it, scale = 1 }: { it: Item; scale?: number }) {
+  const z = SZ[it.size ?? "m"] * scale, c = it.color ?? "#2f6fde";
+  if (it.e) return <span className="leading-none" style={{ fontSize: z * 0.9 }}>{it.e}</span>;
+  const shape = (() => {
+    switch (it.shape) {
+      case "circle": return <circle cx="50" cy="50" r="46" />;
+      case "triangle": return <polygon points="50,6 95,92 5,92" />;
+      case "rect": return <rect x="2" y="28" width="96" height="44" rx="4" />;
+      case "star": return <polygon points="50,4 61,37 96,37 68,58 78,92 50,71 22,92 32,58 4,37 39,37" />;
+      case "hexagon": return <polygon points="27,6 73,6 96,50 73,94 27,94 4,50" />;
+      default: return <rect x="6" y="6" width="88" height="88" rx="6" />;
+    }
+  })();
+  return <svg viewBox="0 0 100 100" width={z} height={z} fill={c} style={{ filter: "drop-shadow(0 3px 0 rgba(0,0,0,.15))" }}>{shape}</svg>;
+}
+export function ClassifyQ({ q, lang, done, onRight, onWrong }: P<"classify">) {
+  const [on, setOn] = useState<Set<number>>(new Set());
+  const shown = done ? new Set(q.answer) : on;
+  const check = () => (on.size === q.answer.length && q.answer.every((i) => on.has(i)) ? onRight() : (onWrong(), setOn(new Set())));
+  return (
+    <div className="flex flex-col items-center gap-5">
+      <div className="flex flex-wrap items-center justify-center gap-3" dir="ltr">
+        {q.sample && <><div className="grid h-24 min-w-24 place-items-center rounded-2xl bg-[#fff6d6] p-2 ring-4 ring-[#ffd23f]"><ItemView it={q.sample} /></div><span className="mx-1 h-20 w-1.5 rounded bg-ink" /></>}
+        {q.items.map((it, i) => (
+          <button key={i} type="button" disabled={done} onClick={() => { const s = new Set(on); if (s.has(i)) s.delete(i); else s.add(i); setOn(s); }}
+            className={`grid h-24 min-w-24 place-items-center rounded-2xl border-4 border-dashed p-2 transition active:scale-90 ${shown.has(i) ? "border-[#ff4f8b] bg-[#fff0f5]" : "border-transparent bg-ivory"}`}>
+            <ItemView it={it} />
+          </button>
+        ))}
+      </div>
+      {!done && <CHECK disabled={!on.size} onClick={check}>{L(lang, "انتهيت", "Done")}</CHECK>}
+    </div>
+  );
+}
+export function Chart({ c, fill, onTap, ok, delay }: { c: DataChart; fill?: number[]; onTap?: (row: number, n: number) => void; ok?: boolean; delay?: number }) {
+  const max = Math.max(...c.rows.map((r) => r.n), ...(fill ?? []), onTap ? 8 : 0);
+  return (
+    <div className={`mx-auto w-fit max-w-full overflow-hidden rounded-2xl border-4 bg-white ${ok ? "border-ok" : "border-[#e8c547]"}`}>
+      <div className="bg-[#fff3b0] px-4 py-1.5 text-center text-lg font-bold">{c.title}</div>
+      {c.rows.map((r, ri) => {
+        const n = fill ? fill[ri] : r.n;
+        return (
+          <div key={ri} className="flex items-stretch border-t-2 border-[#f0e2a0]">
+            <div className="flex w-28 shrink-0 items-center gap-1.5 border-l-2 border-[#f0e2a0] bg-[#fffbe6] px-2 py-1"><span className="text-3xl">{r.e}</span><span className="text-sm font-semibold">{r.t}</span></div>
+            {c.sym ? (
+              <div className="flex flex-wrap items-center gap-0.5 px-1.5 py-1" dir="rtl">
+                {[...Array(max)].map((_, k) => (
+                  <button key={k} type="button" disabled={!onTap} onClick={() => onTap?.(ri, k + 1 === n ? k : k + 1)}
+                    className={`grid h-10 w-10 place-items-center rounded-md text-2xl ${onTap ? "border-2 border-dashed border-[#e8dca0]" : ""}`}>
+                    {k < n && <span className="animate-[kv-pop_.35s_ease_both]" style={delay !== undefined ? { animationDelay: `${delay + ri * 1.2 + k * 0.15}s` } : undefined}>{c.sym}</span>}
+                  </button>
+                ))}
+              </div>
+            ) : <div className="num grid w-20 place-items-center text-2xl font-bold">{n}</div>}
+          </div>
+        );
+      })}
+      {c.sym && <div className="border-t-2 border-[#f0e2a0] bg-[#fff3b0] px-4 py-1 text-center text-sm">{c.key ?? `المفتاح: كلّ ${c.sym} يمثّل شخصاً`}</div>}
+    </div>
+  );
+}
+export function PictographQ({ q, lang, done, onRight, onWrong }: P<"pictograph">) {
+  const [fill, setFill] = useState<number[]>(q.rows.map(() => 0));
+  const c: DataChart = { title: q.title, sym: q.sym, rows: q.rows };
+  const right = fill.every((n, i) => n === q.rows[i].n);
+  return (
+    <div className="flex flex-col items-center gap-4">
+      <Chart c={c} fill={done ? q.rows.map((r) => r.n) : fill} ok={done} onTap={done ? undefined : (ri, n) => { const f = [...fill]; f[ri] = n; setFill(f); say(n, lang); }} />
+      {!done && <CHECK disabled={fill.every((n) => !n)} onClick={() => (right ? onRight() : onWrong())}>{L(lang, "تحقّق", "Check")}</CHECK>}
+    </div>
+  );
+}
+
 export function mathBody(q: Question, lang: "ar" | "en", done: boolean, onRight: () => void, onWrong: () => void): ReactNode | null {
   const p = { lang, done, onRight, onWrong };
   switch (q.type) {
@@ -393,6 +468,8 @@ export function mathBody(q: Question, lang: "ar" | "en", done: boolean, onRight:
     case "position": return <PositionQ q={q} {...p} />;
     case "tapcount": return <TapCountQ q={q} {...p} />;
     case "hundred": return <HundredQ q={q} {...p} />;
+    case "classify": return <ClassifyQ q={q} {...p} />;
+    case "pictograph": return <PictographQ q={q} {...p} />;
     default: return null;
   }
 }

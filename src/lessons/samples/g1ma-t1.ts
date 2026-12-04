@@ -43,6 +43,13 @@ import L38 from "../../../content/grade1-math-t1/u4-04-related-facts.json";
 import L39 from "../../../content/grade1-math-t1/u4-05-missing-number.json";
 import L40 from "../../../content/grade1-math-t1/u4-06-game-sub.json";
 import L41 from "../../../content/grade1-math-t1/u4-07-unit-test.json";
+import L42 from "../../../content/grade1-math-t1/u5-01-sort-one.json";
+import L43 from "../../../content/grade1-math-t1/u5-02-sort-two.json";
+import L44 from "../../../content/grade1-math-t1/u5-03-data-tables.json";
+import L45 from "../../../content/grade1-math-t1/u5-04-pictographs.json";
+import L46 from "../../../content/grade1-math-t1/u5-05-read-pictographs.json";
+import L47 from "../../../content/grade1-math-t1/u5-06-game-color.json";
+import L48 from "../../../content/grade1-math-t1/u5-07-unit-test.json";
 export const G1MA_T1: BookLesson[] = [
   { unit: 0, unitTitle: "الأعداد حتى 10", no: 1, title: "الموقع والاتجاه", slug: "u0-01-position", pages: "8–9", summary: "فوق، تحت، أمام، خلف، يمين ويسار مع البومة والقرد.", lesson: L0 as unknown as Lesson },
   { unit: 0, unitTitle: "الأعداد حتى 10", no: 2, title: "الأعداد: 1 , 2 , 3", slug: "u0-02-numbers-1-3", pages: "10–11", summary: "نعدّ ونقرأ ونكتب 1 و2 و3 بإطار العشرة وتتبّع الأرقام.", lesson: L1 as unknown as Lesson },
@@ -86,4 +93,11 @@ export const G1MA_T1: BookLesson[] = [
   { unit: 4, unitTitle: "الطرح", no: 5, title: "العدد المفقود", slug: "u4-05-missing-number", pages: "94–95", summary: "نكشف العدد المختبئ بالحقائق المترابطة.", lesson: L39 as unknown as Lesson },
   { unit: 4, unitTitle: "الطرح", no: 6, title: "لنلعب معاً: لعبة الطرح", slug: "u4-06-game-sub", pages: "96–97", summary: "لعبة: تحرّك وأجد ناتج الطرح.", lesson: L40 as unknown as Lesson },
   { unit: 4, unitTitle: "الطرح", no: 7, title: "اختبار نهاية الوحدة", slug: "u4-07-unit-test", pages: "98–99", summary: "مراجعة وحدة الطرح واختبارها.", lesson: L41 as unknown as Lesson },
+  { unit: 5, unitTitle: "معالجة البيانات", no: 1, title: "التصنيف وفق خاصّيّة واحدة", slug: "u5-01-sort-one", pages: "102–103", summary: "نصنّف بحسب اللون أو الشكل أو المقاس.", lesson: L42 as unknown as Lesson },
+  { unit: 5, unitTitle: "معالجة البيانات", no: 2, title: "التصنيف وفق أكثر من خاصّيّة", slug: "u5-02-sort-two", pages: "104–105", summary: "اللون والشكل والمقاس معاً.", lesson: L43 as unknown as Lesson },
+  { unit: 5, unitTitle: "معالجة البيانات", no: 3, title: "جداول البيانات", slug: "u5-03-data-tables", pages: "106–107", summary: "ننظّم البيانات في جدول ونقرؤها.", lesson: L44 as unknown as Lesson },
+  { unit: 5, unitTitle: "معالجة البيانات", no: 4, title: "تمثيل البيانات بالصور", slug: "u5-04-pictographs", pages: "108–109", summary: "كلّ صورة تمثّل شخصاً.", lesson: L45 as unknown as Lesson },
+  { unit: 5, unitTitle: "معالجة البيانات", no: 5, title: "تفسير بيانات ممثّلة بالصور", slug: "u5-05-read-pictographs", pages: "110–111", summary: "مَن الأكثر؟ مَن الأقلّ؟ كم الفرق؟", lesson: L46 as unknown as Lesson },
+  { unit: 5, unitTitle: "معالجة البيانات", no: 6, title: "لنلعب معاً: اللون المفضّل", slug: "u5-06-game-color", pages: "112–113", summary: "لعبة: دوّر المؤشّر ومثّل النتائج.", lesson: L47 as unknown as Lesson },
+  { unit: 5, unitTitle: "معالجة البيانات", no: 7, title: "اختبار نهاية الوحدة", slug: "u5-07-unit-test", pages: "114–115", summary: "مراجعة وحدة معالجة البيانات واختبارها.", lesson: L48 as unknown as Lesson },
 ];
