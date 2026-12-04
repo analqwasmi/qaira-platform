@@ -6,6 +6,7 @@ import type { CSSProperties } from "react";
 import type { Scene } from "../schema";
 import type { Pal } from "../AnimVideo";
 import { PosScene, CubeTrain, Chart, ItemView } from "./MathQ";
+import { ColSum, Clock, FracShape, Coins, MeasureView } from "./MathT2";
 
 const tileShadow = "inset 0 -1.2cqh 0 rgba(0,0,0,.16), 0 1cqh 0 rgba(0,0,0,.12)";
 const d = (s: number): CSSProperties => ({ animationDelay: `${s}s` });
@@ -230,6 +231,52 @@ export default function MathShot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
         </div>
       );
     }
+    case "col":
+      return (
+        <div className="flex h-full items-center justify-center gap-[5cqh] pl-[22cqh] pr-[3cqh]">
+          <div className="kv-pop"><ColSum a={s.a ?? 0} b={s.b ?? 0} op={s.op ?? "+"} big /></div>
+          {s.text && <Big p={p} delay={5.6}>{s.text}</Big>}
+        </div>
+      );
+    case "clock":
+      return s.clock ? (
+        <div className="flex h-full items-center justify-center gap-[5cqh] pl-[22cqh] pr-[3cqh]">
+          <div className="kv-pop"><Clock h={s.clock.h} m={s.clock.m} digital={s.clock.digital} size={320} animate={0.9} /></div>
+          {s.text && <span className="kv-pop kv-font rounded-[3cqh] px-[4cqh] text-[8cqh] font-extrabold text-white" style={{ background: p.hi, boxShadow: tileShadow, ...d(3.2) }}>{s.text}</span>}
+        </div>
+      ) : null;
+    case "frac":
+      return s.frac ? (
+        <div className="flex h-full items-center justify-center gap-[5cqh] pl-[22cqh] pr-[3cqh]">
+          <div className="kv-pop"><FracShape f={s.frac} size={300} delay={1} /></div>
+          {s.text && <Big p={p} delay={1.6 + s.frac.shaded.length * 0.4}>{s.text}</Big>}
+        </div>
+      ) : null;
+    case "coins":
+      return s.coins ? (
+        <div className="flex h-full flex-col items-center justify-center gap-[4cqh] pl-[22cqh] pr-[3cqh]">
+          <Coins coins={s.coins} size={150} delay={0.5} />
+          {s.text && <Big p={p} delay={0.8 + s.coins.length * 0.5}>{s.text}</Big>}
+        </div>
+      ) : null;
+    case "measure":
+      return s.measure ? (
+        <div className="flex h-full flex-col items-center justify-center gap-[4cqh] pl-[22cqh] pr-[3cqh]">
+          <MeasureView ms={s.measure} big delay={0.6} />
+          {s.text && <span className="kv-pop kv-font rounded-[3cqh] px-[4cqh] text-[7cqh] font-extrabold text-white" style={{ background: p.hi, boxShadow: tileShadow, ...d(2.8) }}>{s.text}</span>}
+        </div>
+      ) : null;
+    case "shapes":
+      return (
+        <div className="flex h-full flex-col items-center justify-center gap-[4cqh] pl-[22cqh] pr-[3cqh]">
+          <div className="flex flex-wrap items-center justify-center gap-[3cqh]" dir="ltr">
+            {(s.row ?? []).map((it, k) => (
+              <div key={k} className="kv-pop grid place-items-center rounded-[3cqh] bg-white/75 p-[2cqh]" style={{ ...d(0.4 + k * 0.35), ...(it.e === "❓" ? { outline: ".7cqh dashed #ffd23f" } : {}) }}><ItemView it={it} scale={1.9} /></div>
+            ))}
+          </div>
+          {s.text && <span className="kv-pop kv-font rounded-[3cqh] px-[4cqh] text-[7.5cqh] font-extrabold text-white" style={{ background: p.hi, boxShadow: tileShadow, ...d(0.8 + (s.row?.length ?? 0) * 0.35) }}>{s.text}</span>}
+        </div>
+      );
     default: return null;
   }
 }

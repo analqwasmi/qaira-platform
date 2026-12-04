@@ -1,0 +1,342 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يطرح العشرات مستعملاً حقائق الطرح"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا بالبطل! بتعرف 5 - 2؟ إذا بتعرفها، فإنت بتعرف 50 - 20 كمان. يلّا نجرّب!",
+   "title": "طَرْحُ الْعَشَرَاتِ",
+   "emoji": "➖",
+   "dialect": "jo"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: طرح العشرات",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "80 - 30",
+     "say": "في خليّةِ نحلٍ ثمانون نحلة، طارَ منها ثلاثون نحلة. كم نحلةً بقيتْ في الخليّة؟",
+     "emoji": "🐝",
+     "dialect": "jo"
+    },
+    {
+     "kind": "blocks",
+     "n": 50,
+     "say": "هذه خمسُ عشرات: خمسون.",
+     "dur": 8.0
+    },
+    {
+     "kind": "blocks",
+     "n": 30,
+     "say": "نأخذُ منها عشرتين. خمسُ عشراتٍ ناقص عشرتين تساوي ثلاثَ عشرات: ثلاثون.",
+     "dur": 6.0,
+     "stop": {
+      "id": "g1ma2-subtens-v1",
+      "type": "number",
+      "prompt": "كم عشرة بقيت؟",
+      "answer": 3,
+      "model": 30
+     }
+    },
+    {
+     "kind": "title",
+     "text": "5 - 2 = 3\n50 - 20 = 30",
+     "say": "حقيقةُ الطرح: خمسة ناقص اثنين يساوي ثلاثة. إذن: خمسون ناقص عشرين يساوي ثلاثين.",
+     "emoji": "💡"
+    },
+    {
+     "kind": "title",
+     "text": "80 - 30 = 50",
+     "say": "ثماني عشراتٍ ناقص ثلاثِ عشراتٍ تساوي خمسَ عشرات. بقيتْ في الخليّةِ خمسون نحلة.",
+     "emoji": "🐝"
+    },
+    {
+     "kind": "title",
+     "text": "أحسنت!",
+     "say": "برافو! طرح العشرات سهل متل طرح الآحاد.",
+     "emoji": "🌟",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "في خليّةِ نحلٍ 80 نحلة، طارَ منها 30 نحلة. كم نحلةً بقيتْ في الخليّة؟",
+   "title": "أَسْتَكْشِفُ",
+   "emoji": "🐝",
+   "say": "في خليّةِ نحلٍ ثمانون نحلة، طارَ منها ثلاثون نحلة. كم نحلةً بقيتْ في الخليّة؟"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 50,
+    "expr": "80 - 30 = ?",
+    "model": 80,
+    "id": "g1ma2-subtens-explore-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "لأجدَ ناتجَ 50 - 20 أطرحُ العشرات: 5 عشرات - 2 عشرات = 3 عشرات، إذن 50 - 20 = 30. أستعملُ حقيقةَ الطرحِ 5 - 2",
+   "title": "أَتَعَلَّمُ",
+   "emoji": "✏️",
+   "say": "لأجدَ ناتجَ خمسين ناقص عشرين أطرحُ العشرات: خمسُ عشراتٍ ناقص عشرتين تساوي ثلاثَ عشرات، إذن الناتجُ ثلاثون."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 3,
+    "expr": "5 - 2 = ?",
+    "id": "g1ma2-subtens-learn-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 30,
+    "expr": "50 - 20 = ?",
+    "model": 50,
+    "id": "g1ma2-subtens-learn-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "كيف تُساعدُني حقيقةُ الطرح 9 - 4 على إيجادِ ناتجِ 90 - 40 ؟",
+   "title": "أَتَحَدَّثُ",
+   "emoji": "🗣️",
+   "say": "كيف تُساعدُني حقيقةُ الطرحِ تسعة ناقص أربعة على إيجادِ ناتجِ تسعين ناقص أربعين؟"
+  },
+  {
+   "type": "say",
+   "text": "أجدُ ناتجَ الطرح.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "معي 6 عشرات، أخذتُ منها 3 عشرات. كم عشرةً بقيت؟",
+    "answer": 3,
+    "model": 60,
+    "id": "g1ma2-subtens-check-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 30,
+    "expr": "60 - 30 = ?",
+    "id": "g1ma2-subtens-check-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 50,
+    "expr": "70 - 20 = ?",
+    "id": "g1ma2-subtens-check-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 20,
+    "expr": "80 - 60 = ?",
+    "id": "g1ma2-subtens-check-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 10,
+    "expr": "50 - 40 = ?",
+    "id": "g1ma2-subtens-check-5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 40,
+    "expr": "90 - 50 = ?",
+    "id": "g1ma2-subtens-check-6"
+   }
+  },
+  {
+   "type": "say",
+   "text": "الحسُّ العدديّ: أجدُ العددَ المفقود، ثمّ أذكرُ حقيقةَ الطرحِ التي ساعدتْني.",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🧩"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 40,
+    "expr": "80 - ? = 40",
+    "id": "g1ma2-subtens-problem-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ حقيقةٍ ساعدتْني؟",
+    "options": [
+     {
+      "text": "8 - 4 = 4"
+     },
+     {
+      "text": "8 - 0 = 8"
+     },
+     {
+      "text": "4 - 0 = 4"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ma2-subtens-problem-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 30,
+    "expr": "40 - 10 = ?",
+    "id": "g1ma2-subtens-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 0,
+    "expr": "70 - 70 = ?",
+    "id": "g1ma2-subtens-ex-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 30,
+    "expr": "90 - 60 = ?",
+    "id": "g1ma2-subtens-ex-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "معَ سلمى 60 ملصقاً، أعطتْ صديقتَها 20 ملصقاً. كم ملصقاً بقيَ معها؟",
+    "answer": 40,
+    "emoji": "⭐",
+    "id": "g1ma2-subtens-ex-4"
+   }
+  },
+  {
+   "type": "say",
+   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
+   "title": "جاهز للاختبار؟",
+   "emoji": "📝",
+   "dialect": "jo"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار طرح العشرات",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 30,
+     "expr": "70 - 40 = ?",
+     "id": "g1ma2-subtens-quiz-1"
+    },
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 70,
+     "expr": "90 - 20 = ?",
+     "id": "g1ma2-subtens-quiz-2"
+    },
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 10,
+     "expr": "60 - 50 = ?",
+     "id": "g1ma2-subtens-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "8 - 5 = 3 إذن 80 - 50 =",
+     "options": [
+      {
+       "text": "30"
+      },
+      {
+       "text": "3"
+      },
+      {
+       "text": "35"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ma2-subtens-quiz-4"
+    },
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 30,
+     "expr": "50 - ? = 20",
+     "id": "g1ma2-subtens-quiz-5"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "ضع أمام طفلك 40 زرّاً، ثمّ أزل منها 30 زرّاً، واطلب إليه أن يحدّد عدد الأزرار المتبقّية ويكتب جملة الطرح.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: ضع أمام طفلك 40 زرّاً، ثمّ أزل منها 30 زرّاً، واطلب إليه أن يحدّد عدد الأزرار المتبقّية ويكتب جملة الطرح."
+  },
+  {
+   "type": "say",
+   "text": "برافو! صرت تطرح العشرات بسهولة.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo"
+  }
+ ]
+}

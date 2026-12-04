@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import type { Question, Choice } from "./schema";
 import { speak, chime, feedback } from "./speak";
 import { mathBody, Blocks, CubeTrain, Chart } from "./math/MathQ";
+import { T2Extras } from "./math/MathT2";
 
 type Props = { q: Question; lang: "ar" | "en"; onDone: (firstTry: boolean) => void; autoSpeak?: boolean };
 
@@ -118,6 +119,7 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
       {q.model !== undefined && q.type !== "blocks" && <div className="mt-5"><Blocks tens={Math.floor(q.model / 10)} ones={q.model % 10} /></div>}
       {q.train && <div className="mt-5"><CubeTrain {...q.train} /></div>}
       {q.chart && <div className="mt-5"><Chart c={q.chart} /></div>}
+      <T2Extras q={q} />
       <div className="mt-6">{body}</div>
       {(solved || reveal) && (
         <div className={`mt-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl p-5 ${solved ? "bg-ok/10" : "bg-gold/10"}`}>
@@ -191,8 +193,10 @@ function TraceQ({ letter, lang, onRight, onWrong }: { letter: string; lang: "ar"
   const ref = useRef<HTMLCanvasElement>(null);
   const drawing = useRef(false);
   const [msg, setMsg] = useState<string | null>(null);
-  const W = 360, H = 360, BRUSH = 26;
-  const font = `${letter.length > 1 ? 190 : 300}px ${lang === "ar" ? '"IBM Plex Sans Arabic"' : '"IBM Plex Sans"'}, sans-serif`;
+  // A whole word (3+ base letters, harakat not counted) gets a wide board and a smaller glyph so it fits.
+  const base = letter.replace(/[\u064B-\u0652\u0670\u0640]/g, "").length, word = base >= 3;
+  const W = word ? 600 : 360, H = word ? 300 : 360, BRUSH = word ? 22 : 26;
+  const font = `${word ? 150 : letter.length > 1 ? 190 : 300}px ${lang === "ar" ? '"IBM Plex Sans Arabic"' : '"IBM Plex Sans"'}, sans-serif`;
 
   const guide = () => {
     const c = ref.current!, g = c.getContext("2d")!;
@@ -225,7 +229,7 @@ function TraceQ({ letter, lang, onRight, onWrong }: { letter: string; lang: "ar"
   return (
     <div className="flex flex-col items-center gap-4">
       <canvas ref={ref} width={W} height={H} onPointerDown={down} onPointerMove={move} onPointerUp={() => (drawing.current = false)}
-        className="aspect-square w-full max-w-[360px] touch-none rounded-3xl border-2 border-line bg-white" />
+        className={`${word ? "aspect-[2/1] max-w-[600px]" : "aspect-square max-w-[360px]"} w-full touch-none rounded-3xl border-2 border-line bg-white`} />
       {msg && <p className="text-bad">{msg}</p>}
       <div className="flex gap-3">
         <button type="button" onClick={guide} className="btn btn-line !py-3">{L(lang, "امسح", "Clear")}</button>

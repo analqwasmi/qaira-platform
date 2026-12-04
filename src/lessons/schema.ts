@@ -4,9 +4,20 @@ export type Choice = { text?: string; image?: string; emoji?: string; audio?: st
 type QBase = { id: string; prompt: string; say?: string; audio?: string; image?: string; emoji?: string; explain?: string; review?: boolean;
   model?: number; /* maths: show this number as tens rods and ones cubes above the question */
   train?: { a: number; b: number; ten?: boolean }; /* maths: a red + b green linking cubes above the question; ten = split after the 10th cube */
-  chart?: DataChart; /* maths: a pictograph (sym set) or a data table (no sym) shown above the question */ };
+  chart?: DataChart; /* maths: a pictograph (sym set) or a data table (no sym) shown above the question */
+  /* term 2 maths pictures above the question (src/lessons/math/MathT2.tsx) */
+  col?: { a: number; b: number; op: "+" | "-" };   /* a ± b written in a tens / ones table */
+  clock?: { h: number; m: number; digital?: boolean }; /* analog clock (and digital) showing h:m */
+  frac?: Frac;                                       /* a shape cut into parts, some shaded */
+  coins?: number[];                                  /* Jordanian coins in piastres: 1, 5, 10, 25, 50 */
+  measure?: Measure;                                 /* lengths, a balance, or containers */
+  row?: Item[];                                      /* a row of pictures / shapes, e.g. a pattern with a ❓ */ };
 /** Something to sort: an emoji or a drawn shape, with a colour and a size (s/m/l). */
-export type Item = { e?: string; shape?: "circle" | "square" | "triangle" | "rect" | "star" | "hexagon"; color?: string; size?: "s" | "m" | "l" };
+export type Item = { e?: string; shape?: "circle" | "square" | "triangle" | "rect" | "star" | "hexagon" | "cube" | "cuboid" | "sphere" | "cylinder" | "cone" | "pyramid"; color?: string; size?: "s" | "m" | "l" };
+/** A shape cut into `parts` (equal unless `unequal`), with the parts in `shaded` coloured. */
+export type Frac = { shape: "circle" | "rect" | "square"; parts: number; shaded: number[]; unequal?: boolean; color?: string };
+/** len: bars (and `unit` pictures under them); mass: a balance (items[1], or v units on the right pan); cap: containers filled to v. */
+export type Measure = { kind: "len" | "mass" | "cap"; items: { e: string; v: number; t?: string }[]; unit?: string };
 /** Data handling: a titled table of rows (picture, label, count). With sym it is drawn as a pictograph (one sym per unit). */
 export type DataChart = { title: string; sym?: string; rows: { e: string; t: string; n: number }[]; key?: string };
 export type Question =
@@ -29,7 +40,10 @@ export type Question =
   | (QBase & { type: "tapcount"; emoji: string; n: number; total: number })    // tap exactly n of the pictures
   | (QBase & { type: "classify"; items: Item[]; sample?: Item; answer: number[] })   // tap every item that matches the sample / rule
   | (QBase & { type: "pictograph"; title: string; sym: string; rows: { e: string; t: string; n: number }[]; max?: number }) // tap cells to draw each row's count
-  | (QBase & { type: "hundred"; answer: number; mark?: number[]; hide?: number[] }); // 0-99 chart: tap the answer (mark = cells shown coloured, hide = cells left blank)
+  | (QBase & { type: "hundred"; answer: number; mark?: number[]; hide?: number[] }) // 0-99 chart: tap the answer (mark = cells shown coloured, hide = cells left blank)
+  | (QBase & { type: "clockset"; h: number; m: number })                         // move the clock hands to h:m (m = 0 or 30)
+  | (QBase & { type: "shade"; shape: "circle" | "rect" | "square"; parts: number; need: number }) // tap parts to colour exactly `need` of them
+  | (QBase & { type: "coins"; target: number; avail: number[] });                 // tap coins into the purse to pay exactly `target` piastres
 
 /** One shot of a code-made animated video ("anim" step). The narration (say/audio) drives the timing. */
 export type Scene = {
@@ -52,8 +66,14 @@ export type Scene = {
   sort?: { items: Item[]; sample?: Item; answer: number[] }; // sort: the matching items get circled
   ten?: boolean;                          // train: split the cubes after the 10th (making ten)
   where?: "above" | "under" | "front" | "behind" | "left" | "right"; prop?: "tree" | "table" | "box"; // pos
+  clock?: { h: number; m: number; digital?: boolean }; // clock: the hands turn from 12:00 to h:m
+  frac?: Frac;                            // frac: the shape is cut, then the shaded parts flash
+  coins?: number[];                       // coins: coins pop in one by one (text = the total)
+  measure?: Measure;                      // measure: bars grow / the balance tips / containers fill
+  row?: Item[];                           // shapes: a row of shapes or solids pops in (patterns)
 };
-export type MathKind = "digit" | "count" | "frame" | "line" | "eq" | "cmp" | "blocks" | "pos" | "chart" | "train" | "pict" | "sort";
+export type MathKind = "digit" | "count" | "frame" | "line" | "eq" | "cmp" | "blocks" | "pos" | "chart" | "train" | "pict" | "sort"
+  | "col" | "clock" | "frac" | "coins" | "measure" | "shapes";
 
 export type Step =
   | { type: "say"; title?: string; text: string; say?: string; audio?: string; image?: string; emoji?: string; art?: string } // art = name of a QAIRA illustration (src/lessons/art)

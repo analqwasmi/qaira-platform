@@ -1,0 +1,398 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يجمع عدداً من منزلتين مع آحاد أو عشرات ذهنياً"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلين! اليوم رح نجمع بعقلنا بدون ورقة وقلم، ونعدّ قفزات على خطّ الأعداد. جاهز؟",
+   "title": "الْجَمْعُ الذِّهْنِيُّ",
+   "emoji": "🧠",
+   "dialect": "jo"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: الجمع الذهني",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "52 + 5",
+     "say": "اشترى أحمدُ كيساً فيه اثنتان وخمسون حبّةَ بطاطا، ثمّ اشترى خمسَ حبّاتٍ إضافيّة. كم حبّةً معه؟",
+     "emoji": "🥔",
+     "dialect": "jo"
+    },
+    {
+     "kind": "line",
+     "min": 24,
+     "max": 28,
+     "start": 24,
+     "jumps": [
+      1,
+      1,
+      1
+     ],
+     "say": "لأجدَ أربعةً وعشرين زائد ثلاثة، أبدأُ بأربعةٍ وعشرين وأعدُّ ثلاثةَ آحاد: خمسةٌ وعشرون، ستّةٌ وعشرون، سبعةٌ وعشرون.",
+     "dur": 4.7,
+     "text": "24 + 3 = 27"
+    },
+    {
+     "kind": "line",
+     "min": 24,
+     "max": 54,
+     "start": 24,
+     "jumps": [
+      10,
+      10,
+      10
+     ],
+     "say": "ولأجدَ أربعةً وعشرين زائد ثلاثين، أعدُّ ثلاثَ عشرات: أربعةٌ وثلاثون، أربعةٌ وأربعون، أربعةٌ وخمسون.",
+     "dur": 4.7,
+     "stop": {
+      "id": "g1ma2-mental-v1",
+      "type": "number",
+      "prompt": "24 + 30 = ?",
+      "answer": 54
+     },
+     "text": "24 + 30 = 54"
+    },
+    {
+     "kind": "title",
+     "text": "3 = 3 آحاد\n30 = 3 عشرات",
+     "say": "تذكّر: ثلاثةٌ تعني ثلاثةَ آحاد، وثلاثون تعني ثلاثَ عشرات.",
+     "emoji": "💡"
+    },
+    {
+     "kind": "title",
+     "text": "أحسنت!",
+     "say": "برافو! صار عقلك آلة حاسبة.",
+     "emoji": "🌟",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "اشترى أحمدُ كيساً من البطاطا فيه 52 حبّة، ثمّ اشترى 5 حبّاتٍ إضافيّة. كم حبّةَ بطاطا اشترى أحمد؟",
+   "title": "أَسْتَكْشِفُ",
+   "emoji": "🥔",
+   "say": "اشترى أحمدُ كيساً من البطاطا فيه اثنتان وخمسون حبّة، ثمّ اشترى خمسَ حبّاتٍ إضافيّة. كم حبّةً اشترى أحمد؟"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "numberline",
+    "prompt": "ابدأ من 52 وعُدَّ 5 آحاد: أين تقف؟",
+    "min": 50,
+    "max": 60,
+    "answer": 57,
+    "start": 52,
+    "jump": 5,
+    "id": "g1ma2-mental-explore-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "لأجمعَ آحاداً: أبدأُ بالعددِ الكبير وأعدُّ الآحادَ تصاعديّاً. ولأجمعَ عشراتٍ: أعدُّ العشراتِ تصاعديّاً.",
+   "title": "أَتَعَلَّمُ",
+   "emoji": "✏️"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "numberline",
+    "prompt": "24 + 3: ابدأ بـ 24 وعُدَّ 3 آحاد",
+    "min": 20,
+    "max": 30,
+    "answer": 27,
+    "start": 24,
+    "jump": 3,
+    "say": "ابدأ بأربعةٍ وعشرين وعُدَّ ثلاثةَ آحاد.",
+    "id": "g1ma2-mental-learn-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "missing",
+    "prompt": "24 + 30: عُدَّ 3 عشرات",
+    "seq": [
+     24,
+     34,
+     44,
+     54
+    ],
+    "hide": [
+     1,
+     2,
+     3
+    ],
+    "id": "g1ma2-mental-learn-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "فيمَ يختلفُ 58 + 4 عن 58 + 40 ؟ في الأولى أعدُّ آحاداً، وفي الثانية أعدُّ عشرات.",
+   "title": "أَتَحَدَّثُ",
+   "emoji": "🗣️",
+   "say": "فيمَ يختلفُ ثمانيةٌ وخمسون زائد أربعة، عن ثمانيةٍ وخمسين زائد أربعين؟"
+  },
+  {
+   "type": "say",
+   "text": "أجدُ ناتجَ الجمعِ ذهنيّاً.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 25,
+    "expr": "21 + 4 = ?",
+    "id": "g1ma2-mental-check-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 97,
+    "expr": "90 + 7 = ?",
+    "id": "g1ma2-mental-check-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 47,
+    "expr": "42 + 5 = ?",
+    "id": "g1ma2-mental-check-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 44,
+    "expr": "14 + 30 = ?",
+    "id": "g1ma2-mental-check-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 92,
+    "expr": "72 + 20 = ?",
+    "id": "g1ma2-mental-check-5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 89,
+    "expr": "59 + 30 = ?",
+    "id": "g1ma2-mental-check-6"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أجدُ العددَ المفقود.",
+   "title": "الْعَدَدُ الْمَفْقُودُ",
+   "emoji": "❓"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 20,
+    "expr": "52 + ? = 72",
+    "id": "g1ma2-mental-miss-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 6,
+    "expr": "60 + ? = 66",
+    "id": "g1ma2-mental-miss-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 91,
+    "expr": "? + 4 = 95",
+    "id": "g1ma2-mental-miss-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 36,
+    "expr": "? + 50 = 86",
+    "id": "g1ma2-mental-miss-4"
+   }
+  },
+  {
+   "type": "say",
+   "text": "الحسُّ العدديّ: أملأُ الفراغَ بإضافةِ 20 كلَّ مرّة.",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🧩",
+   "say": "الحسُّ العدديّ: أملأُ الفراغَ بإضافةِ عشرين كلَّ مرّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "missing",
+    "prompt": "أضف 20 كلّ مرّة",
+    "seq": [
+     15,
+     35,
+     55,
+     75,
+     95
+    ],
+    "hide": [
+     2,
+     3,
+     4
+    ],
+    "id": "g1ma2-mental-problem-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 39,
+    "expr": "33 + 6 = ?",
+    "id": "g1ma2-mental-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 85,
+    "expr": "45 + 40 = ?",
+    "id": "g1ma2-mental-ex-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 69,
+    "expr": "61 + 8 = ?",
+    "id": "g1ma2-mental-ex-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 87,
+    "expr": "17 + 70 = ?",
+    "id": "g1ma2-mental-ex-4"
+   }
+  },
+  {
+   "type": "say",
+   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
+   "title": "جاهز للاختبار؟",
+   "emoji": "📝",
+   "dialect": "jo"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار الجمع الذهني",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 68,
+     "expr": "63 + 5 = ?",
+     "id": "g1ma2-mental-quiz-1"
+    },
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 86,
+     "expr": "26 + 60 = ?",
+     "id": "g1ma2-mental-quiz-2"
+    },
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 7,
+     "expr": "40 + ? = 47",
+     "id": "g1ma2-mental-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "لأجمع 58 + 40 أعدّ…",
+     "options": [
+      {
+       "text": "4 عشرات"
+      },
+      {
+       "text": "4 آحاد"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ma2-mental-quiz-4"
+    },
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 51,
+     "expr": "31 + 20 = ?",
+     "id": "g1ma2-mental-quiz-5"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "اطلب إلى طفلك إضافة 30 إلى كلّ عدد من الأعداد: 25، 53، 28، 64، 19، بالعدّ بالعشرات ذهنياً.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: اطلب إلى طفلك إضافة 30 إلى كلّ عدد من الأعداد: 25، 53، 28، 64، 19، بالعدّ بالعشرات ذهنياً."
+  },
+  {
+   "type": "say",
+   "text": "برافو! جمعت بعقلك بسرعة.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo"
+  }
+ ]
+}

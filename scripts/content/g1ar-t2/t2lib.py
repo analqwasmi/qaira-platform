@@ -60,7 +60,7 @@ def run(c, items):
     """Add steps from compact tuples:
     ("s", text, title, emoji[, say|None[, jo]])  ("j", text, title, emoji) = Jordanian say card
     ("c", id, prompt, opts, ans[, kw])  ("t", id, prompt, ans)  ("m", id, prompt, pairs)  ("o", id, prompt, items)
-    ("f", id, prompt, sentence, opts, ans)  ("d", id, word, parts[, emoji]) dictation"""
+    ("f", id, prompt, sentence, opts, ans)  ("d", id, word, parts[, emoji]) dictation  ("w", id, word[, prompt]) trace a word"""
     for it in items:
         k, a = it[0], it[1:]
         if k == "s": c.say(a[0], title=a[1], emoji=a[2], say=a[3] if len(a) > 3 else None, jo=len(a) > 4 and a[4])
@@ -71,6 +71,7 @@ def run(c, items):
         elif k == "o": c.order(a[0], a[1], a[2])
         elif k == "f": c.fill(a[0], a[1], a[2], a[3], a[4])
         elif k == "d": spell(c, a[0], a[1], a[2], a[3] if len(a) > 3 else None)
+        elif k == "w": c.trace(a[0], a[1], prompt=a[2] if len(a) > 2 else f"اكتب كلمة «{a[1]}» بإصبعك")
         else: raise ValueError(k)
 
 def lesson(U, lesson_no, file, key, title, items, quiz, video_title, scenes, stops, objectives, summary, pages, minutes=15):

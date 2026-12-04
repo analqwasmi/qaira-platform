@@ -1,0 +1,405 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يراجع جمع العشرات والجمع الذهني وجمع عددين من منزلتين"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "اختبار نهاية الوحدة السادسة. ركّز، وخذ وقتك!",
+   "title": "اخْتِبارُ نِهايَةِ الْوَحْدَةِ",
+   "emoji": "📝",
+   "dialect": "jo"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: مراجعة الجمع ضمن منزلتين",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "مراجعة الوحدة 6",
+     "say": "يلّا نراجع الوحدة السادسة!",
+     "emoji": "🎬",
+     "dialect": "jo"
+    },
+    {
+     "kind": "blocks",
+     "n": 60,
+     "say": "خمسون زائد عشرة يساوي ستّين: نجمعُ العشرات.",
+     "dur": 9.0
+    },
+    {
+     "kind": "line",
+     "min": 52,
+     "max": 55,
+     "start": 52,
+     "jumps": [
+      1,
+      1,
+      1
+     ],
+     "say": "اثنان وخمسون زائد ثلاثة: نعدُّ ثلاثةَ آحاد. خمسةٌ وخمسون.",
+     "dur": 4.7
+    },
+    {
+     "kind": "col",
+     "a": 82,
+     "b": 16,
+     "op": "+",
+     "say": "اثنان وثمانون زائد ستّةَ عشر: الآحادُ ثمانية، والعشراتُ تسعة. ثمانيةٌ وتسعون.",
+     "dur": 8,
+     "text": "98"
+    },
+    {
+     "kind": "title",
+     "text": "جاهز؟",
+     "say": "يلّا على الاختبار!",
+     "emoji": "💪",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 60,
+    "expr": "30 + 30 = ?",
+    "id": "g1ma2-test-q-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 90,
+    "expr": "80 + 10 = ?",
+    "id": "g1ma2-test-q-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 70,
+    "expr": "50 + 20 = ?",
+    "id": "g1ma2-test-q-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 80,
+    "expr": "40 + 40 = ?",
+    "id": "g1ma2-test-q-4"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أجدُ ناتجَ الجمعِ ذهنيّاً.",
+   "title": "الْجَمْعُ الذِّهْنِيُّ",
+   "emoji": "🧠"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 55,
+    "expr": "52 + 3 = ?",
+    "id": "g1ma2-test-m-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 96,
+    "expr": "91 + 5 = ?",
+    "id": "g1ma2-test-m-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 84,
+    "expr": "64 + 20 = ?",
+    "id": "g1ma2-test-m-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 73,
+    "expr": "33 + 40 = ?",
+    "id": "g1ma2-test-m-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد ناتج الجمع",
+    "answer": 98,
+    "col": {
+     "a": 82,
+     "b": 16,
+     "op": "+"
+    },
+    "id": "g1ma2-test-c-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد ناتج الجمع",
+    "answer": 79,
+    "col": {
+     "a": 43,
+     "b": 36,
+     "op": "+"
+    },
+    "id": "g1ma2-test-c-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 56,
+    "expr": "25 + 31 = ?",
+    "id": "g1ma2-test-c-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 56,
+    "expr": "32 + 24 = ?",
+    "id": "g1ma2-test-c-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 60,
+    "expr": "10 + ? = 70",
+    "id": "g1ma2-test-f-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 32,
+    "expr": "65 + ? = 97",
+    "id": "g1ma2-test-f-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أحرزتْ ديمةُ 36 نقطةً في المسابقةِ الثقافيّة، و21 نقطةً في المسابقةِ العلميّة. كم نقطةً حصلتْ عليها؟",
+    "answer": 57,
+    "emoji": "🏅",
+    "id": "g1ma2-test-w-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "سجّلَ فريقُ كرةِ السلّةِ 30 نقطةً في الشوطِ الأوّل، و17 نقطةً في الشوطِ الثاني. كم نقطةً سجّلَ الفريق؟",
+    "answer": 47,
+    "emoji": "🏀",
+    "id": "g1ma2-test-w-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "تدريبٌ على الاختباراتِ الدوليّة.",
+   "title": "تَدْريبٌ عَلى الِاخْتِباراتِ الدَّوْلِيَّةِ",
+   "emoji": "🌍"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ناتج جمع العددين 29 و 30 هو:",
+    "options": [
+     {
+      "text": "69"
+     },
+     {
+      "text": "59"
+     },
+     {
+      "text": "49"
+     },
+     {
+      "text": "79"
+     }
+    ],
+    "answer": 1,
+    "id": "g1ma2-test-intl-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "العدد المفقود في جملة الجمع: 48 = ? + 24",
+    "options": [
+     {
+      "text": "20"
+     },
+     {
+      "text": "14"
+     },
+     {
+      "text": "24"
+     },
+     {
+      "text": "10"
+     }
+    ],
+    "answer": 2,
+    "id": "g1ma2-test-intl-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أسئلةٌ تراكميّة.",
+   "title": "أَسْئِلَةٌ تَراكُمِيَّةٌ",
+   "emoji": "🔁"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 8,
+    "expr": "78 = 70 + ?",
+    "id": "g1ma2-test-cum-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 90,
+    "expr": "95 = ? + 5",
+    "id": "g1ma2-test-cum-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "قارن",
+    "a": 38,
+    "b": 37,
+    "symbols": true,
+    "id": "g1ma2-test-cum-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "قارن",
+    "a": 81,
+    "b": 81,
+    "symbols": true,
+    "id": "g1ma2-test-cum-4"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار نهاية الوحدة 6",
+   "pass": 70,
+   "questions": [
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 80,
+     "expr": "20 + 60 = ?",
+     "id": "g1ma2-test-quiz-1"
+    },
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 49,
+     "expr": "47 + 2 = ?",
+     "id": "g1ma2-test-quiz-2"
+    },
+    {
+     "type": "number",
+     "prompt": "أجد ناتج الجمع",
+     "answer": 88,
+     "col": {
+      "a": 53,
+      "b": 35,
+      "op": "+"
+     },
+     "id": "g1ma2-test-quiz-3"
+    },
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 45,
+     "expr": "? + 30 = 75",
+     "id": "g1ma2-test-quiz-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "أجمع أوّلاً…",
+     "options": [
+      {
+       "text": "الآحاد"
+      },
+      {
+       "text": "العشرات"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ma2-test-quiz-5"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "ضع أمام طفلك مجموعتين من الأزرار (8 و7)، واطلب إليه جمعهما وكتابة جملة الجمع، ثمّ كرّرا ذلك بأعداد أخرى.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: ضع أمام طفلك مجموعتين من الأزرار (8 و7)، واطلب إليه جمعهما وكتابة جملة الجمع، ثمّ كرّرا ذلك بأعداد أخرى."
+  },
+  {
+   "type": "say",
+   "text": "مبروك! أنهيت وحدة الجمع. الوحدة الجاية: الطرح! ➖",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo"
+  }
+ ]
+}

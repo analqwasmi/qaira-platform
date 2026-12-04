@@ -5,6 +5,7 @@
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import type { Question, Item, DataChart } from "../schema";
 import { speak } from "../speak";
+import { t2Body } from "./MathT2";
 
 type Q<T extends Question["type"]> = Extract<Question, { type: T }>;
 type P<T extends Question["type"]> = { q: Q<T>; lang: "ar" | "en"; done: boolean; onRight: () => void; onWrong: () => void };
@@ -382,9 +383,21 @@ export function HundredQ({ q, done, onRight, onWrong }: P<"hundred">) {
 /** Renders a maths question body, or null for other types. */
 /* ---------- data handling: items to sort, pictographs and data tables ---------- */
 const SZ = { s: 30, m: 46, l: 66 };
+/* 3-D solids drawn with a light face, the base colour and a dark face */
+const shade = (c: string, k: number) => { const n = parseInt(c.slice(1), 16), f = (x: number) => Math.max(0, Math.min(255, Math.round(x * k))); return `rgb(${f(n >> 16)},${f((n >> 8) & 255)},${f(n & 255)})`; };
+const SOLIDS: Record<string, (c: string) => ReactNode> = {
+  cube: (c) => <><polygon points="20,32 62,32 62,90 20,90" fill={c} /><polygon points="20,32 40,12 82,12 62,32" fill={shade(c, 1.3)} /><polygon points="62,32 82,12 82,70 62,90" fill={shade(c, 0.7)} /></>,
+  cuboid: (c) => <><polygon points="6,42 70,42 70,88 6,88" fill={c} /><polygon points="6,42 26,24 92,24 70,42" fill={shade(c, 1.3)} /><polygon points="70,42 92,24 92,70 70,88" fill={shade(c, 0.7)} /></>,
+  sphere: (c) => <><defs><radialGradient id={`sp${c.slice(1)}`} cx=".35" cy=".3" r=".75"><stop offset="0" stopColor={shade(c, 1.6)} /><stop offset=".55" stopColor={c} /><stop offset="1" stopColor={shade(c, 0.6)} /></radialGradient></defs><circle cx="50" cy="52" r="42" fill={`url(#sp${c.slice(1)})`} /></>,
+  cylinder: (c) => <><path d="M18 22v58a32 10 0 0 0 64 0V22Z" fill={c} /><path d="M66 22v58a32 10 0 0 0 16 -8V22Z" fill={shade(c, 0.75)} /><ellipse cx="50" cy="22" rx="32" ry="10" fill={shade(c, 1.35)} /></>,
+  cone: (c) => <><path d="M50 8L16 80a34 11 0 0 0 68 0Z" fill={c} /><path d="M50 8L84 80a34 11 0 0 1 -18 9Z" fill={shade(c, 0.72)} /></>,
+  pyramid: (c) => <><polygon points="50,8 12,82 58,92" fill={c} /><polygon points="50,8 58,92 90,74" fill={shade(c, 0.7)} /></>,
+};
 export function ItemView({ it, scale = 1 }: { it: Item; scale?: number }) {
   const z = SZ[it.size ?? "m"] * scale, c = it.color ?? "#2f6fde";
   if (it.e) return <span className="leading-none" style={{ fontSize: z * 0.9 }}>{it.e}</span>;
+  const solid = SOLIDS[it.shape ?? ""];
+  if (solid) return <svg viewBox="0 0 100 100" width={z * 1.15} height={z * 1.15} style={{ filter: "drop-shadow(0 3px 0 rgba(0,0,0,.15))" }}>{solid(c)}</svg>;
   const shape = (() => {
     switch (it.shape) {
       case "circle": return <circle cx="50" cy="50" r="46" />;
@@ -470,6 +483,6 @@ export function mathBody(q: Question, lang: "ar" | "en", done: boolean, onRight:
     case "hundred": return <HundredQ q={q} {...p} />;
     case "classify": return <ClassifyQ q={q} {...p} />;
     case "pictograph": return <PictographQ q={q} {...p} />;
-    default: return null;
+    default: return t2Body(q, lang, done, onRight, onWrong);
   }
 }
