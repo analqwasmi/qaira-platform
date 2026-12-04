@@ -6,6 +6,7 @@ const map: Record<string, React.ComponentType<LabProps>> = {
   "lesson-demo": dynamic(() => import("@/lessons/DemoLesson"), { ssr: false }),
   "g1-arabic-alif": dynamic(() => import("@/lessons/samples/G1ArabicAlif"), { ssr: false }),
   "g1-arabic-u1": dynamic(() => import("@/lessons/samples/G1ArabicUnit1"), { ssr: false }),
+  "g1-arabic-t2": dynamic(() => import("@/lessons/samples/G1ArabicT2"), { ssr: false }),
   "g1-math-t1": dynamic(() => import("@/lessons/samples/G1MathT1"), { ssr: false }),
   pendulum: dynamic(() => import("./Pendulum"), { ssr: false }),
   "ohms-law": dynamic(() => import("./OhmsLaw"), { ssr: false }),

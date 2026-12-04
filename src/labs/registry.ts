@@ -33,6 +33,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g1-arabic-t2", format: "lesson", title: { ar: "العربية لغتي · الصف الأول · الفصل الثاني", en: "Grade 1 Arabic · Term 2" }, subject: { ar: "لغة عربية", en: "Arabic" },
+    grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 150,
+    summary: { ar: "الفصل الثاني من «العربية لغتي» بالترتيب: بقيّة الحروف، والشدّة والتنوين، وقصص القراءة بطلاقة وفهم، والأناشيد، والكتابة والإملاء، وأبني لغتي. كل درس بفيديو من QAIRA.", en: "Term 2 of the Jordanian Grade 1 Arabic book: the remaining letters, shadda and tanween, reading stories, songs, writing and dictation, and grammar patterns, each with a QAIRA-made video (Arabic only)." },
+    objectives: [{ ar: "يقرأ الحروف خ ذ غ ث ه ظ ء", en: "Read the letters خ ذ غ ث ه ظ ء" }, { ar: "يقرأ قصصاً قصيرة بطلاقة وفهم", en: "Read short stories fluently" }, { ar: "يكتب الشدّة والتنوين والتاء", en: "Write shadda, tanween and taa" }],
+    sample: true,
+  },
+  {
     slug: "g1-math-t1", format: "lesson", title: { ar: "الرياضيات · الصف الأول · الفصل الأول", en: "Grade 1 Maths · Term 1" }, subject: { ar: "رياضيات", en: "Mathematics" },
     grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 160,
     summary: { ar: "كتاب الرياضيات للصف الأول بالترتيب: إطار العشرة، وخطّ الأعداد، ولوحة الأرقام، والعشرات والآحاد، والمقارنة، وكلّ درس بفيديو من QAIRA.", en: "The Jordanian Grade 1 maths book in order, with ten-frames, number lines, a number keypad, tens and ones, comparing, and a QAIRA-made video per lesson (Arabic only)." },
