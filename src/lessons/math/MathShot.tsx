@@ -5,7 +5,7 @@
 import type { CSSProperties } from "react";
 import type { Scene } from "../schema";
 import type { Pal } from "../AnimVideo";
-import { PosScene } from "./MathQ";
+import { PosScene, CubeTrain } from "./MathQ";
 
 const tileShadow = "inset 0 -1.2cqh 0 rgba(0,0,0,.16), 0 1cqh 0 rgba(0,0,0,.12)";
 const d = (s: number): CSSProperties => ({ animationDelay: `${s}s` });
@@ -181,6 +181,13 @@ export default function MathShot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
         {s.text && <span className="kv-pop kv-font rounded-[3cqh] px-[4cqh] text-[9cqh] font-extrabold text-white" style={{ background: p.hi, boxShadow: tileShadow, ...d(0.8) }}>{s.text}</span>}
       </div>
     );
+    case "train":
+      return (
+        <div className="flex h-full flex-col items-center justify-center gap-[5cqh] pl-[22cqh] pr-[4cqh]">
+          <CubeTrain a={s.a ?? 0} b={s.b ?? 0} ten={s.ten} u={(s.a ?? 0) + (s.b ?? 0) > 14 ? "7cqh" : "9cqh"} step={0.25} />
+          {s.text && <Big p={p} delay={0.8 + ((s.a ?? 0) + (s.b ?? 0)) * 0.25}>{s.text}</Big>}
+        </div>
+      );
     case "chart": {
       // 0-99 chart; `start` lights up, then each jump moves the light (e.g. +1, -1, +10, -10)
       let at = s.start ?? 0;

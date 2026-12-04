@@ -1,0 +1,425 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يجد أزواج الأعداد التي تكوّن العدد 10"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلين! كل ولدين مع بعض مجموعهم 10! العشرة إلها أصحاب كتير. يلّا نتعرّف عليهم!",
+   "title": "مُكَوِّناتُ الْعَدَدِ 10",
+   "emoji": "🔟",
+   "dialect": "jo"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: مكوّنات العدد 10",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "أصحاب العشرة",
+     "say": "يلّا نتفرّج! يمكنني تكوينُ العشرة بطرائقَ مختلفة.",
+     "emoji": "🔟",
+     "dialect": "jo"
+    },
+    {
+     "kind": "train",
+     "a": 10,
+     "b": 0,
+     "say": "عشرة زائد صفر يساوي عشرة.",
+     "dur": 4,
+     "text": "10 + 0 = 10"
+    },
+    {
+     "kind": "train",
+     "a": 9,
+     "b": 1,
+     "say": "تسعة زائد واحد يساوي عشرة.",
+     "dur": 4,
+     "text": "9 + 1 = 10"
+    },
+    {
+     "kind": "train",
+     "a": 7,
+     "b": 3,
+     "say": "سبعة زائد ثلاثة يساوي عشرة.",
+     "dur": 4,
+     "text": "7 + 3 = 10"
+    },
+    {
+     "kind": "train",
+     "a": 5,
+     "b": 5,
+     "say": "خمسة زائد خمسة يساوي عشرة.",
+     "dur": 4,
+     "stop": {
+      "id": "g1ma1-bonds10-v1",
+      "type": "number",
+      "prompt": "أكمل",
+      "answer": 4,
+      "expr": "6 + ? = 10"
+     },
+     "text": "5 + 5 = 10"
+    },
+    {
+     "kind": "train",
+     "a": 2,
+     "b": 8,
+     "say": "اثنان زائد ثمانية يساوي عشرة.",
+     "dur": 4,
+     "text": "2 + 8 = 10"
+    },
+    {
+     "kind": "title",
+     "text": "أحسنت!",
+     "say": "برافو! عرفت أصحاب العشرة.",
+     "emoji": "🌟",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "ما مجموعُ العددين على قميصَي كلِّ طفلين متجاورين؟ 4 و 6 ، 7 و 3",
+   "title": "أَسْتَكْشِفُ",
+   "emoji": "🔎"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "ما مجموع العددين؟ 👕",
+    "answer": 10,
+    "expr": "4 + 6 = ?",
+    "id": "g1ma1-bonds10-explore-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "ما مجموع العددين؟ 👕",
+    "answer": 10,
+    "expr": "7 + 3 = ?",
+    "id": "g1ma1-bonds10-explore-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يمكنني تكوينُ العدد 10 بطرائقَ مختلفة: 10 + 0 ، 9 + 1 ، 8 + 2 ، 7 + 3 ، 6 + 4 ، 5 + 5 ، 4 + 6 ، 3 + 7 ، 2 + 8 ، 1 + 9 ، 0 + 10",
+   "title": "أَتَعَلَّمُ",
+   "emoji": "✏️",
+   "say": "يمكنني تكوينُ العددِ عشرة بطرائقَ مختلفة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "tenframe",
+    "prompt": "املأ إطار العشرة: كم يلزم لـ 10؟",
+    "target": 10,
+    "say": "المس الإطار لتضع عشرة.",
+    "id": "g1ma1-bonds10-learn-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bond",
+    "prompt": "أكمل مكوّنات العدد 10",
+    "whole": 10,
+    "parts": [
+     8,
+     2
+    ],
+    "hide": 1,
+    "id": "g1ma1-bonds10-learn-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bond",
+    "prompt": "أكمل مكوّنات العدد 10",
+    "whole": 10,
+    "parts": [
+     3,
+     7
+    ],
+    "hide": 1,
+    "id": "g1ma1-bonds10-learn-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bond",
+    "prompt": "أكمل مكوّنات العدد 10",
+    "whole": 10,
+    "parts": [
+     6,
+     4
+    ],
+    "hide": 2,
+    "id": "g1ma1-bonds10-learn-4"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أكوّنُ العدد 10 باستعمالِ عددين بثلاثِ طرائقَ مختلفة.",
+   "title": "أَتَحَدَّثُ",
+   "emoji": "🗣️"
+  },
+  {
+   "type": "say",
+   "text": "أستعملُ اللونين الأحمر والأخضر لأكوّنَ العدد 10 ، ثمّ أُكملُ جملةَ الجمع.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل جملة الجمع",
+    "answer": 8,
+    "expr": "2 + ? = 10",
+    "train": {
+     "a": 2,
+     "b": 8
+    },
+    "id": "g1ma1-bonds10-check-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل جملة الجمع",
+    "answer": 3,
+    "expr": "7 + ? = 10",
+    "train": {
+     "a": 7,
+     "b": 3
+    },
+    "id": "g1ma1-bonds10-check-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل جملة الجمع",
+    "answer": 5,
+    "expr": "5 + ? = 10",
+    "train": {
+     "a": 5,
+     "b": 5
+    },
+    "id": "g1ma1-bonds10-check-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل جملة الجمع",
+    "answer": 7,
+    "expr": "3 + ? = 10",
+    "id": "g1ma1-bonds10-check-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل جملة الجمع",
+    "answer": 4,
+    "expr": "? + 6 = 10",
+    "id": "g1ma1-bonds10-check-5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل جملة الجمع",
+    "answer": 1,
+    "expr": "9 + ? = 10",
+    "id": "g1ma1-bonds10-check-6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل جملة الجمع",
+    "answer": 5,
+    "expr": "5 + ? = 10",
+    "id": "g1ma1-bonds10-check-7"
+   }
+  },
+  {
+   "type": "say",
+   "text": "لدى زينة وعليٍّ 10 قصص. إذا كانَ لدى زينة 6 قصص، فكم قصّةً يملكُ عليّ؟",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🧩"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم قصّة مع عليّ؟ 📚",
+    "answer": 4,
+    "expr": "6 + ? = 10",
+    "id": "g1ma1-bonds10-problem-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "صِل كلّ عدد بالعدد الذي يكوّن معه 10",
+    "pairs": [
+     {
+      "a": "1",
+      "b": "9"
+     },
+     {
+      "a": "4",
+      "b": "6"
+     },
+     {
+      "a": "2",
+      "b": "8"
+     },
+     {
+      "a": "0",
+      "b": "10"
+     }
+    ],
+    "id": "g1ma1-bonds10-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bond",
+    "prompt": "أكمل",
+    "whole": 10,
+    "parts": [
+     7,
+     3
+    ],
+    "hide": 2,
+    "id": "g1ma1-bonds10-ex-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bond",
+    "prompt": "أكمل",
+    "whole": 10,
+    "parts": [
+     4,
+     6
+    ],
+    "hide": 2,
+    "id": "g1ma1-bonds10-ex-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bond",
+    "prompt": "أكمل",
+    "whole": 10,
+    "parts": [
+     0,
+     10
+    ],
+    "hide": 2,
+    "id": "g1ma1-bonds10-ex-4"
+   }
+  },
+  {
+   "type": "say",
+   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
+   "title": "جاهز للاختبار؟",
+   "emoji": "📝",
+   "dialect": "jo"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار مكوّنات العدد 10",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 2,
+     "expr": "8 + ? = 10",
+     "id": "g1ma1-bonds10-quiz-1"
+    },
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 3,
+     "expr": "? + 7 = 10",
+     "id": "g1ma1-bonds10-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "أيّ زوج يكوّن 10؟",
+     "options": [
+      {
+       "text": "4 و 5"
+      },
+      {
+       "text": "6 و 4"
+      },
+      {
+       "text": "3 و 6"
+      }
+     ],
+     "answer": 1,
+     "id": "g1ma1-bonds10-quiz-3"
+    },
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 10,
+     "expr": "0 + ? = 10",
+     "id": "g1ma1-bonds10-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "5 + 5 = 10",
+     "answer": true,
+     "id": "g1ma1-bonds10-quiz-5"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "أعطِ طفلك 10 قطع نقدية، ثمّ اطلب إليه أن يفصل القطع إلى مجموعتين بطرائق مختلفة، ويكتب جملة الجمع لكلّ طريقة.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: أعطِ طفلك 10 قطع نقدية، ثمّ اطلب إليه أن يفصل القطع إلى مجموعتين بطرائق مختلفة، ويكتب جملة الجمع لكلّ طريقة."
+  },
+  {
+   "type": "say",
+   "text": "برافو! صرت تعرف كل أصحاب العشرة.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo"
+  }
+ ]
+}

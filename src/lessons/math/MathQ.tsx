@@ -177,6 +177,28 @@ export function CompareQ({ q, lang, done, onRight, onWrong }: P<"compare">) {
   );
 }
 
+/* ---------- linking-cube train: a red cubes then b green cubes; ten = gap after the 10th cube ---------- */
+export function CubeTrain({ a, b, ten, u = "2.25rem", step = 0 }: { a: number; b: number; ten?: boolean; u?: string; step?: number }) {
+  const cube = (k: number) => (
+    <span key={k} className="relative animate-[kv-pop_.4s_ease_both] rounded-[18%]"
+      style={{ width: u, height: u, background: k < a ? "#ff5a5f" : "#3ccf6e", boxShadow: "inset -0.18em -0.18em 0 rgba(0,0,0,.18)", fontSize: u, animationDelay: `${step * k}s` }}>
+      <span className="absolute inset-[30%] rounded-full bg-white/35" />
+    </span>
+  );
+  const all = [...Array(a + b)].map((_, k) => k);
+  const cut = ten && a + b > 10 ? 10 : a;
+  return (
+    <div className="flex flex-wrap items-end justify-center" dir="ltr" style={{ gap: `calc(${u} * .55)` }}>
+      {[all.slice(0, cut), all.slice(cut)].filter((g) => g.length).map((g, i) => (
+        <div key={i} className="flex flex-col items-center" style={{ gap: `calc(${u} * .15)` }}>
+          {ten && i === 0 && cut === 10 && <span className="num font-black text-[#7c5cff]" style={{ fontSize: `calc(${u} * .7)` }}>10</span>}
+          <div className="flex rounded-[.3em] p-[2px]" style={{ gap: 2, boxShadow: ten && i === 0 && cut === 10 ? "0 0 0 3px #7c5cff" : undefined }}>{g.map(cube)}</div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
 /* ---------- base-ten blocks ---------- */
 export function Blocks({ tens, ones }: { tens: number; ones: number }) {
   return (

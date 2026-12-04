@@ -1,0 +1,402 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يتعرّف أنّ ترتيب الجمع لا يغيّر الناتج",
+  "يتعرّف أنّ ناتج جمع الصفر مع عدد هو العدد نفسه"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلين! 3 + 9 و 9 + 3: مين أكبر؟ ولما نجمع صفر شو بيصير؟ يلّا نكتشف أسرار الجمع!",
+   "title": "خَصائِصُ عَمَلِيَّةِ الْجَمْعِ",
+   "emoji": "🫧",
+   "dialect": "jo"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: خصائص عملية الجمع",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "أسرار الجمع",
+     "say": "يلّا نتفرّج! سرّان مهمّان في الجمع.",
+     "emoji": "🫧",
+     "dialect": "jo"
+    },
+    {
+     "kind": "train",
+     "a": 3,
+     "b": 6,
+     "say": "ثلاثة زائد ستّة يساوي تسعة.",
+     "dur": 4,
+     "text": "3 + 6 = 9"
+    },
+    {
+     "kind": "train",
+     "a": 6,
+     "b": 3,
+     "say": "ستّة زائد ثلاثة يساوي تسعة أيضاً! عندما أجمعُ عددين بأيِّ ترتيب، فإنّ الناتجَ لا يتغيّر.",
+     "dur": 5.699999999999999,
+     "stop": {
+      "id": "g1ma1-addprops-v1",
+      "type": "number",
+      "prompt": "إذا كان 2 + 7 = 9 ، فإنّ:",
+      "answer": 9,
+      "expr": "7 + 2 = ?"
+     },
+     "text": "6 + 3 = 9"
+    },
+    {
+     "kind": "eq",
+     "a": 5,
+     "op": "+",
+     "b": 0,
+     "emoji": "🎲",
+     "say": "خمسة زائد صفر يساوي خمسة. عندما أجمعُ صفراً مع عدد، فإنّ الناتجَ هو العددُ نفسُه.",
+     "dur": 5
+    },
+    {
+     "kind": "title",
+     "text": "أحسنت!",
+     "say": "برافو! عرفت أسرار الجمع.",
+     "emoji": "🌟",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "كيف أجدُ مجموعَ 3 + 9 و 9 + 3 ؟",
+   "title": "أَسْتَكْشِفُ",
+   "emoji": "🔎"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج",
+    "answer": 12,
+    "expr": "3 + 9 = ?",
+    "id": "g1ma1-addprops-explore-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج",
+    "answer": 12,
+    "expr": "9 + 3 = ?",
+    "id": "g1ma1-addprops-explore-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "الجمعُ بأيِّ ترتيب: عندما أجمعُ عددين بأيِّ ترتيب، فإنّ الناتجَ لا يتغيّر: 3 + 6 = 9 و 6 + 3 = 9 .  الجمعُ مع الصفر: عندما أجمعُ صفراً مع عدد، فإنّ الناتجَ هو العددُ نفسُه: 0 + 3 = 3 ، 5 + 0 = 5",
+   "title": "أَتَعَلَّمُ",
+   "emoji": "✏️",
+   "say": "عندما أجمعُ عددين بأيِّ ترتيب، فإنّ الناتجَ لا يتغيّر. وعندما أجمعُ صفراً مع عدد، فإنّ الناتجَ هو العددُ نفسُه."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 3,
+    "expr": "6 + 3 = ? + 6",
+    "train": {
+     "a": 6,
+     "b": 3
+    },
+    "id": "g1ma1-addprops-learn-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 3,
+    "expr": "0 + 3 = ?",
+    "id": "g1ma1-addprops-learn-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 5,
+    "expr": "5 + 0 = ?",
+    "id": "g1ma1-addprops-learn-3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "كيف أستفيدُ من ناتجِ جمعِ 6 + 8 في إيجادِ ناتجِ 8 + 6 ؟ الناتجُ نفسُه: 14",
+   "title": "أَتَحَدَّثُ",
+   "emoji": "🗣️",
+   "say": "كيف أستفيدُ من ستّة زائد ثمانية في إيجادِ ثمانية زائد ستّة؟ الناتجُ نفسُه: أربعةَ عشر."
+  },
+  {
+   "type": "say",
+   "text": "أجدُ ناتجَ الجمع.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج",
+    "answer": 8,
+    "expr": "3 + 5 = ?",
+    "train": {
+     "a": 3,
+     "b": 5
+    },
+    "id": "g1ma1-addprops-check-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج",
+    "answer": 8,
+    "expr": "5 + 3 = ?",
+    "train": {
+     "a": 5,
+     "b": 3
+    },
+    "id": "g1ma1-addprops-check-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج",
+    "answer": 11,
+    "expr": "7 + 4 = ?",
+    "id": "g1ma1-addprops-check-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج",
+    "answer": 11,
+    "expr": "4 + 7 = ?",
+    "id": "g1ma1-addprops-check-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج",
+    "answer": 9,
+    "expr": "9 + 0 = ?",
+    "id": "g1ma1-addprops-check-5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج",
+    "answer": 9,
+    "expr": "0 + 9 = ?",
+    "id": "g1ma1-addprops-check-6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج",
+    "answer": 11,
+    "expr": "10 + 1 = ?",
+    "id": "g1ma1-addprops-check-7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج",
+    "answer": 11,
+    "expr": "1 + 10 = ?",
+    "id": "g1ma1-addprops-check-8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج",
+    "answer": 13,
+    "expr": "5 + 8 = ?",
+    "id": "g1ma1-addprops-check-9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج",
+    "answer": 13,
+    "expr": "8 + 5 = ?",
+    "id": "g1ma1-addprops-check-10"
+   }
+  },
+  {
+   "type": "say",
+   "text": "مع ليلى 6 أقلامِ تلوين، ومع أخيها 8 أقلامٍ أخرى. كم قلماً معهما؟ أحلُّ المسألةَ بطريقتين.",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🧩"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الطريقة الأولى ✏️",
+    "answer": 14,
+    "expr": "6 + 8 = ?",
+    "id": "g1ma1-addprops-problem-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الطريقة الثانية ✏️",
+    "answer": 14,
+    "expr": "8 + 6 = ?",
+    "id": "g1ma1-addprops-problem-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "صِل الجمل المتساوية",
+    "pairs": [
+     {
+      "a": "2 + 9",
+      "b": "9 + 2"
+     },
+     {
+      "a": "4 + 6",
+      "b": "6 + 4"
+     },
+     {
+      "a": "0 + 7",
+      "b": "7"
+     }
+    ],
+    "id": "g1ma1-addprops-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "8 + 3 = 3 + 8",
+    "answer": true,
+    "id": "g1ma1-addprops-ex-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "6 + 0 = 0",
+    "answer": false,
+    "id": "g1ma1-addprops-ex-3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
+   "title": "جاهز للاختبار؟",
+   "emoji": "📝",
+   "dialect": "jo"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار خصائص الجمع",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 9,
+     "expr": "4 + 9 = ? + 4",
+     "id": "g1ma1-addprops-quiz-1"
+    },
+    {
+     "type": "number",
+     "prompt": "أجد الناتج",
+     "answer": 12,
+     "expr": "12 + 0 = ?",
+     "id": "g1ma1-addprops-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "إذا كان 5 + 7 = 12 فإنّ 7 + 5 =",
+     "options": [
+      {
+       "text": "12"
+      },
+      {
+       "text": "75"
+      },
+      {
+       "text": "2"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ma1-addprops-quiz-3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "0 + 8 = 8",
+     "answer": true,
+     "id": "g1ma1-addprops-quiz-4"
+    },
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 0,
+     "expr": "6 + ? = 6",
+     "id": "g1ma1-addprops-quiz-5"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "اطلب إلى طفلك ذكر عددين ضمن العدد 10، ثمّ كتابة جملتَي جمع لهما بترتيبين مختلفين.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: اطلب إلى طفلك ذكر عددين ضمن العدد 10، ثمّ كتابة جملتَي جمع لهما بترتيبين مختلفين."
+  },
+  {
+   "type": "say",
+   "text": "برافو! صرت تعرف أسرار الجمع.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo"
+  }
+ ]
+}

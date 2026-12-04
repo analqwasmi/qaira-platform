@@ -54,6 +54,7 @@ class M:
         if jump: d["jump"] = jump
         s.q(i, **d, **k)
     def number(s, i, prompt, answer, expr=None, emoji=None, n=None, groups=None, **k):
+        if not expr and "?" in prompt and "؟" not in prompt: expr, prompt = prompt, "أكمل"
         d = dict(type="number", prompt=prompt, answer=answer)
         if expr: d["expr"] = expr
         if emoji: d["emoji"] = emoji
@@ -79,7 +80,9 @@ class M:
 
 # quiz item builders (dicts without id)
 def QC(prompt, opts, answer, **k): return dict(type="choice", prompt=prompt, options=_opts(opts), answer=answer, **k)
-def QN(prompt, answer, **k): return dict(type="number", prompt=prompt, answer=answer, **k)
+def QN(prompt, answer, **k):
+    if "expr" not in k and "?" in prompt and "؟" not in prompt: k["expr"], prompt = prompt, "أكمل"
+    return dict(type="number", prompt=prompt, answer=answer, **k)
 def QCount(emoji, n, options, prompt="كم عددها؟", **k): return dict(type="count", prompt=prompt, emoji=emoji, n=n, options=options, latin=True, **k)
 def QTap(emoji, n, total, **k): return dict(type="tapcount", prompt=f"المس {n} فقط", say=f"المس {w(n)} فقط.", emoji=emoji, n=n, total=total, **k)
 def QTF(prompt, ans, **k): return dict(type="truefalse", prompt=prompt, answer=ans, **k)
@@ -146,3 +149,11 @@ def finish(m, video, objectives, file, title, unit_no, unit_title, lesson_no, mi
     man[file] = dict(title=title, unit_no=unit_no, unit_title=unit_title, lesson_no=lesson_no, pages=pages, summary=summary)
     json.dump(dict(sorted(man.items())), open(mp, "w"), ensure_ascii=False, indent=1)
     return l
+
+def Tr(a, b, say, ten=False, text=None, **k):
+    """Linking-cube train scene: a red + b green cubes; ten splits after the 10th cube (making ten)."""
+    d = dict(kind="train", a=a, b=b, say=say, dur=k.pop("dur", 3 + (a + b) * 0.3), **k)
+    if ten: d["ten"] = True
+    if text: d["text"] = text
+    return d
+def TR(a, b, ten=False): return dict(a=a, b=b, ten=True) if ten else dict(a=a, b=b)

@@ -2,7 +2,8 @@
 export type Choice = { text?: string; image?: string; emoji?: string; audio?: string };
 
 type QBase = { id: string; prompt: string; say?: string; audio?: string; image?: string; emoji?: string; explain?: string; review?: boolean;
-  model?: number; /* maths: show this number as tens rods and ones cubes above the question */ };
+  model?: number; /* maths: show this number as tens rods and ones cubes above the question */
+  train?: { a: number; b: number; ten?: boolean }; /* maths: a red + b green linking cubes above the question; ten = split after the 10th cube */ };
 export type Question =
   | (QBase & { type: "choice"; options: Choice[]; answer: number })
   | (QBase & { type: "truefalse"; answer: boolean })
@@ -40,9 +41,10 @@ export type Scene = {
   a?: number; b?: number; op?: "+" | "-"; // eq (a op b), cmp (a ? b)
   min?: number; max?: number; start?: number; jumps?: number[]; // line: hops from start; chart: start then each jump lights a cell
   word?: string;                          // digit: the number word (ثلاثة)
+  ten?: boolean;                          // train: split the cubes after the 10th (making ten)
   where?: "above" | "under" | "front" | "behind" | "left" | "right"; prop?: "tree" | "table" | "box"; // pos
 };
-export type MathKind = "digit" | "count" | "frame" | "line" | "eq" | "cmp" | "blocks" | "pos" | "chart";
+export type MathKind = "digit" | "count" | "frame" | "line" | "eq" | "cmp" | "blocks" | "pos" | "chart" | "train";
 
 export type Step =
   | { type: "say"; title?: string; text: string; say?: string; audio?: string; image?: string; emoji?: string; art?: string } // art = name of a QAIRA illustration (src/lessons/art)

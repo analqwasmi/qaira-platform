@@ -1,0 +1,407 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يجمع عددين متتاليين باستعمال الضِّعف مضافاً إليه 1"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! بسلّة 3 قطط وبالتانية 4. الأعداد قريبة من بعض! في حيلة ذكية: الضّعف وزيادة واحد.",
+   "title": "الضِّعْفُ مُضافاً إِلَيْهِ 1",
+   "emoji": "🐱",
+   "dialect": "jo"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: الضعف مضافاً إليه 1",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "الضِّعف + 1",
+     "say": "يلّا نتفرّج! عددان متتاليان: ثلاثة وأربعة.",
+     "emoji": "🐱",
+     "dialect": "jo"
+    },
+    {
+     "kind": "train",
+     "a": 3,
+     "b": 4,
+     "say": "أربعة هي ثلاثة وزيادة واحد. إذن ثلاثة زائد أربعة يساوي ثلاثة زائد ثلاثة زائد واحد.",
+     "dur": 5.1,
+     "text": "3 + 4 = 3 + 3 + 1"
+    },
+    {
+     "kind": "train",
+     "a": 3,
+     "b": 4,
+     "say": "ضِعفُ الثلاثة ستّة، وزيادةُ واحدٍ تصبحُ سبعة.",
+     "dur": 5.1,
+     "stop": {
+      "id": "g1ma1-nearDouble-v1",
+      "type": "number",
+      "prompt": "5 + 6 = 5 + 5 + 1 = ?",
+      "answer": 11
+     },
+     "text": "6 + 1 = 7"
+    },
+    {
+     "kind": "title",
+     "text": "أحسنت!",
+     "say": "برافو! الضعف وزيادة واحد.",
+     "emoji": "🌟",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "كم قطّاً في كلِّ سلّة؟ 🐱🐱🐱 و 🐱🐱🐱🐱 . ما عددُ القطط جميعِها؟",
+   "title": "أَسْتَكْشِفُ",
+   "emoji": "🔎"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم قطّاً في السلّتين؟",
+    "answer": 7,
+    "expr": "3 + 4 = ?",
+    "emoji": "🐱",
+    "groups": [
+     3,
+     4
+    ],
+    "id": "g1ma1-nearDouble-explore-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "إذا زادَ أحدُ العددين بمقدارِ 1 عن العددِ الآخرِ في جملةِ جمع، فيمكنني إيجادُ ناتجِ الجمعِ باستعمالِ الضِّعفِ مضافاً إليه 1 .  3 + 4 = 3 + 3 + 1 = 6 + 1 = 7",
+   "title": "أَتَعَلَّمُ",
+   "emoji": "✏️",
+   "say": "إذا زادَ أحدُ العددين واحداً عن الآخر، أجدُ الناتجَ بالضِّعفِ مضافاً إليه واحد. ثلاثة زائد أربعة، يساوي ثلاثة زائد ثلاثة زائد واحد، يساوي سبعة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 6,
+    "expr": "3 + 4 = 3 + 3 + 1 = ? + 1",
+    "train": {
+     "a": 3,
+     "b": 4
+    },
+    "id": "g1ma1-nearDouble-learn-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 7,
+    "expr": "3 + 4 = ?",
+    "train": {
+     "a": 3,
+     "b": 4
+    },
+    "id": "g1ma1-nearDouble-learn-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "كيف أستفيدُ من ناتجِ جمعِ 7 + 7 في إيجادِ ناتجِ 8 + 7 ؟ 7 + 7 = 14 ، وزيادةُ واحد: 15",
+   "title": "أَتَحَدَّثُ",
+   "emoji": "🗣️",
+   "say": "كيف أستفيدُ من سبعة زائد سبعة في إيجادِ ثمانية زائد سبعة؟ سبعة زائد سبعة أربعةَ عشر، وزيادةُ واحدٍ خمسةَ عشر."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "إذا كان 7 + 7 = 14 ، فإنّ:",
+    "answer": 15,
+    "expr": "8 + 7 = ?",
+    "id": "g1ma1-nearDouble-speak-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أجدُ ناتجَ الجمعِ مستعملاً الضِّعفَ مضافاً إليه 1 .",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج",
+    "answer": 9,
+    "expr": "4 + 5 = ?",
+    "train": {
+     "a": 4,
+     "b": 5
+    },
+    "id": "g1ma1-nearDouble-check-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج",
+    "answer": 9,
+    "expr": "5 + 4 = ?",
+    "train": {
+     "a": 5,
+     "b": 4
+    },
+    "id": "g1ma1-nearDouble-check-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج",
+    "answer": 5,
+    "expr": "2 + 3 = ?",
+    "train": {
+     "a": 2,
+     "b": 3
+    },
+    "id": "g1ma1-nearDouble-check-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج",
+    "answer": 5,
+    "expr": "3 + 2 = ?",
+    "train": {
+     "a": 3,
+     "b": 2
+    },
+    "id": "g1ma1-nearDouble-check-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج",
+    "answer": 11,
+    "expr": "5 + 6 = ?",
+    "id": "g1ma1-nearDouble-check-5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج",
+    "answer": 13,
+    "expr": "6 + 7 = ?",
+    "id": "g1ma1-nearDouble-check-6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج",
+    "answer": 19,
+    "expr": "9 + 10 = ?",
+    "id": "g1ma1-nearDouble-check-7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج",
+    "answer": 15,
+    "expr": "7 + 8 = ?",
+    "id": "g1ma1-nearDouble-check-8"
+   }
+  },
+  {
+   "type": "say",
+   "text": "ساعدت هبةُ والدتَها على إعدادِ الفطائر، فأعدّت 4 فطائر، ثمّ أعدّت 5 فطائرَ أخرى. كم فطيرةً أعدّت هبةُ ووالدتُها؟",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🧩"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم فطيرة؟",
+    "answer": 9,
+    "expr": "4 + 5 = ?",
+    "emoji": "🥧",
+    "groups": [
+     4,
+     5
+    ],
+    "id": "g1ma1-nearDouble-problem-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج بالضِّعف + 1",
+    "answer": 3,
+    "expr": "1 + 2 = ?",
+    "id": "g1ma1-nearDouble-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج بالضِّعف + 1",
+    "answer": 17,
+    "expr": "8 + 9 = ?",
+    "id": "g1ma1-nearDouble-ex-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج بالضِّعف + 1",
+    "answer": 11,
+    "expr": "6 + 5 = ?",
+    "id": "g1ma1-nearDouble-ex-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد الناتج بالضِّعف + 1",
+    "answer": 21,
+    "expr": "10 + 11 = ?",
+    "id": "g1ma1-nearDouble-ex-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيّ جملة يمكن حلّها بالضِّعف مضافاً إليه 1؟",
+    "options": [
+     {
+      "text": "9 + 5"
+     },
+     {
+      "text": "6 + 7"
+     },
+     {
+      "text": "8 + 10"
+     }
+    ],
+    "answer": 1,
+    "id": "g1ma1-nearDouble-ex-5"
+   }
+  },
+  {
+   "type": "say",
+   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
+   "title": "جاهز للاختبار؟",
+   "emoji": "📝",
+   "dialect": "jo"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار الضِّعف مضافاً إليه 1",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "number",
+     "prompt": "أجد الناتج",
+     "answer": 15,
+     "expr": "7 + 8 = ?",
+     "id": "g1ma1-nearDouble-quiz-1"
+    },
+    {
+     "type": "number",
+     "prompt": "أجد الناتج",
+     "answer": 11,
+     "expr": "6 + 5 = ?",
+     "id": "g1ma1-nearDouble-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "9 + 10 = 9 + 9 + ؟",
+     "options": [
+      {
+       "text": "1"
+      },
+      {
+       "text": "2"
+      },
+      {
+       "text": "10"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ma1-nearDouble-quiz-3"
+    },
+    {
+     "type": "number",
+     "prompt": "أجد الناتج",
+     "answer": 13,
+     "expr": "6 + 7 = ?",
+     "id": "g1ma1-nearDouble-quiz-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "أيّ الجمل يمكن إيجاد ناتجها بالضِّعف مضافاً إليه 1؟",
+     "options": [
+      {
+       "text": "9 + 5"
+      },
+      {
+       "text": "8 + 10"
+      },
+      {
+       "text": "6 + 7"
+      },
+      {
+       "text": "7 + 0"
+      }
+     ],
+     "answer": 2,
+     "id": "g1ma1-nearDouble-quiz-5"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "ضع أمام طفلك مجموعتين من المكعّبات (4 و 5 مثلاً)، واطلب إليه إيجاد مجموعهما مستعملاً الضِّعف مضافاً إليه 1.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: ضع أمام طفلك مجموعتين من المكعّبات (4 و 5 مثلاً)، واطلب إليه إيجاد مجموعهما مستعملاً الضِّعف مضافاً إليه 1."
+  },
+  {
+   "type": "say",
+   "text": "برافو! حيلة الضِّعف وزيادة واحد صارت إلك.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo"
+  }
+ ]
+}

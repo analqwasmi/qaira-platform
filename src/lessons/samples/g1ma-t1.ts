@@ -27,6 +27,15 @@ import L22 from "../../../content/grade1-math-t1/u2-05-ordering.json";
 import L23 from "../../../content/grade1-math-t1/u2-06-estimate.json";
 import L24 from "../../../content/grade1-math-t1/u2-07-game-missing.json";
 import L25 from "../../../content/grade1-math-t1/u2-08-unit-test.json";
+import L26 from "../../../content/grade1-math-t1/u3-01-add-number-line.json";
+import L27 from "../../../content/grade1-math-t1/u3-02-doubles.json";
+import L28 from "../../../content/grade1-math-t1/u3-03-near-doubles.json";
+import L29 from "../../../content/grade1-math-t1/u3-04-make-ten-pairs.json";
+import L30 from "../../../content/grade1-math-t1/u3-05-make-ten.json";
+import L31 from "../../../content/grade1-math-t1/u3-06-properties.json";
+import L32 from "../../../content/grade1-math-t1/u3-07-add-three.json";
+import L33 from "../../../content/grade1-math-t1/u3-08-game-add.json";
+import L34 from "../../../content/grade1-math-t1/u3-09-unit-test.json";
 export const G1MA_T1: BookLesson[] = [
   { unit: 0, unitTitle: "الأعداد حتى 10", no: 1, title: "الموقع والاتجاه", slug: "u0-01-position", pages: "8–9", summary: "فوق، تحت، أمام، خلف، يمين ويسار مع البومة والقرد.", lesson: L0 as unknown as Lesson },
   { unit: 0, unitTitle: "الأعداد حتى 10", no: 2, title: "الأعداد: 1 , 2 , 3", slug: "u0-02-numbers-1-3", pages: "10–11", summary: "نعدّ ونقرأ ونكتب 1 و2 و3 بإطار العشرة وتتبّع الأرقام.", lesson: L1 as unknown as Lesson },
@@ -54,4 +63,13 @@ export const G1MA_T1: BookLesson[] = [
   { unit: 2, unitTitle: "مقارنة الأعداد وترتيبها", no: 6, title: "التقدير", slug: "u2-06-estimate", pages: "58–59", summary: "كم تقريباً؟ نحوّط عشرة ثمّ نقدّر.", lesson: L23 as unknown as Lesson },
   { unit: 2, unitTitle: "مقارنة الأعداد وترتيبها", no: 7, title: "لنلعب معاً: العدد المفقود", slug: "u2-07-game-missing", pages: "60–61", summary: "لعبة: تحرّك واكتب العدد المفقود.", lesson: L24 as unknown as Lesson },
   { unit: 2, unitTitle: "مقارنة الأعداد وترتيبها", no: 8, title: "اختبار نهاية الوحدة", slug: "u2-08-unit-test", pages: "62–63", summary: "مراجعة الوحدة الثانية واختبارها.", lesson: L25 as unknown as Lesson },
+  { unit: 3, unitTitle: "الجمع", no: 1, title: "الجمع باستعمال خطّ الأعداد", slug: "u3-01-add-number-line", pages: "66–67", summary: "نقفز على خطّ الأعداد لنجمع.", lesson: L26 as unknown as Lesson },
+  { unit: 3, unitTitle: "الجمع", no: 2, title: "الضِّعف", slug: "u3-02-doubles", pages: "68–69", summary: "العدد مع نفسه: الضِّعف.", lesson: L27 as unknown as Lesson },
+  { unit: 3, unitTitle: "الجمع", no: 3, title: "الضِّعف مضافاً إليه 1", slug: "u3-03-near-doubles", pages: "70–71", summary: "3 + 4 = 3 + 3 + 1", lesson: L28 as unknown as Lesson },
+  { unit: 3, unitTitle: "الجمع", no: 4, title: "مكوّنات العدد 10", slug: "u3-04-make-ten-pairs", pages: "72–73", summary: "أزواج الأعداد التي مجموعها عشرة.", lesson: L29 as unknown as Lesson },
+  { unit: 3, unitTitle: "الجمع", no: 5, title: "الجمع بالإكمال إلى العشرة", slug: "u3-05-make-ten", pages: "74–75", summary: "نكمّل العشرة أوّلاً ثمّ نزيد الباقي.", lesson: L30 as unknown as Lesson },
+  { unit: 3, unitTitle: "الجمع", no: 6, title: "خصائص عملية الجمع", slug: "u3-06-properties", pages: "76–77", summary: "الجمع بأيّ ترتيب، والجمع مع الصفر.", lesson: L31 as unknown as Lesson },
+  { unit: 3, unitTitle: "الجمع", no: 7, title: "جمع ثلاثة أعداد", slug: "u3-07-add-three", pages: "78–79", summary: "نبحث عن العشرة، ثمّ نضيف الثالث.", lesson: L32 as unknown as Lesson },
+  { unit: 3, unitTitle: "الجمع", no: 8, title: "لنلعب معاً: لعبة الجمع", slug: "u3-08-game-add", pages: "80–81", summary: "لعبة: تحرّك وأجد ناتج الجمع.", lesson: L33 as unknown as Lesson },
+  { unit: 3, unitTitle: "الجمع", no: 9, title: "اختبار نهاية الوحدة", slug: "u3-09-unit-test", pages: "82–83", summary: "مراجعة وحدة الجمع واختبارها.", lesson: L34 as unknown as Lesson },
 ];
