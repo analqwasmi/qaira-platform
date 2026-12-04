@@ -30,7 +30,7 @@ export async function AppShell({
         ) : (
           <div className="flex items-center justify-between gap-3 border-b border-white/10 p-5 md:block">
             <Link href="/" className="inline-flex items-center gap-2.5" dir="ltr">
-              <AnimatedLogo className="h-9 w-auto" tone="dark" />
+              <AnimatedLogo height={36} tone="dark" />
             </Link>
             {schoolName && <p className="text-xs text-snow/50 md:mt-5">{schoolName}</p>}
           </div>
