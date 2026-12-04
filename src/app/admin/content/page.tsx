@@ -87,7 +87,7 @@ export default async function ContentPage({ searchParams }: { searchParams: Prom
               <div className="mt-4 space-y-4">
                 {g.units.map((u) => (
                   <div key={u.key} className="overflow-hidden rounded-xl border border-line bg-white">
-                    <p className="border-b border-line bg-ivory px-5 py-2.5 text-sm">
+                    <p className="border-b border-line bg-mint px-5 py-2.5 text-sm">
                       {u.no ? t(`الوحدة ${u.no}`, `Unit ${u.no}`) : t("بدون وحدة", "No unit")}{u.title ? `: ${u.title}` : ""}
                       {u.term && <span className="text-xs text-slate"> · {t(`الفصل ${u.term === 1 ? "الأول" : "الثاني"}`, `Term ${u.term}`)}</span>}
                     </p>
@@ -95,7 +95,7 @@ export default async function ContentPage({ searchParams }: { searchParams: Prom
                       {(u.items as Row[]).map((c) => (
                         <li key={c.id} className="flex items-center gap-4 px-5 py-3">
                           <span className="num w-6 text-slate">{c.lesson_no ?? "–"}</span>
-                          <span className="min-w-0 flex-1">{ctitle(c, locale)} <span className="text-xs text-slate">· {KIND[c.kind]?.split(" (")[0]}{c.grade_min !== c.grade_max ? ` · ${c.grade_min}–${c.grade_max}` : ""}</span>{c.is_public_sample && <span className="text-xs text-gold"> · {t("عينة عامة", "public sample")}</span>}</span>
+                          <span className="min-w-0 flex-1">{ctitle(c, locale)} <span className="text-xs text-slate">· {KIND[c.kind]?.split(" (")[0]}{c.grade_min !== c.grade_max ? ` · ${c.grade_min}–${c.grade_max}` : ""}</span>{c.is_public_sample && <span className="text-xs text-green"> · {t("عينة عامة", "public sample")}</span>}</span>
                           <form action={togglePublished}><input type="hidden" name="id" value={c.id} /><input type="hidden" name="published" value={String(!c.published)} />
                             <button className={`text-xs ${c.published ? "text-ok" : "text-bad"}`}>{c.published ? t("منشور", "Published") : t("مخفي", "Hidden")}</button></form>
                         </li>

@@ -9,9 +9,9 @@ export function Section({ children, className = "" }: { children: React.ReactNod
 }
 export function Eyebrow({ n, children, dark }: { n?: string; children: React.ReactNode; dark?: boolean }) {
   return (
-    <p className={`flex items-center gap-3 text-sm ${dark ? "text-gold-soft" : "text-gold"}`}>
+    <p className={`flex items-center gap-3 text-sm ${dark ? "text-peach" : "text-green"}`}>
       {n && <span className="num text-xs opacity-80">{n}</span>}
-      <span className={`h-px w-8 ${dark ? "bg-gold-soft/50" : "bg-gold/50"}`} />
+      <span className={`h-px w-8 ${dark ? "bg-peach/50" : "bg-orange/50"}`} />
       {children}
     </p>
   );

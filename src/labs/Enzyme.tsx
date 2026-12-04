@@ -54,23 +54,23 @@ export default function EnzymeLab({ onComplete }: LabProps) {
         <svg viewBox="0 0 520 360" className="block w-full">
           {/* water bath */}
           <rect x="120" y="180" width="180" height="150" fill={`rgba(${120 + T * 1.5},${140 - T * 0.4},${200 - T * 1.6},0.18)`} />
-          <line x1="120" y1="180" x2="300" y2="180" stroke="#F3EEE4" strokeOpacity=".3" />
+          <line x1="120" y1="180" x2="300" y2="180" stroke="#F1FBF4" strokeOpacity=".3" />
           {/* test tube */}
-          <path d="M170 80 V300 a40 30 0 0 0 80 0 V80" fill="none" stroke="#F3EEE4" strokeOpacity=".8" strokeWidth="1.5" />
+          <path d="M170 80 V300 a40 30 0 0 0 80 0 V80" fill="none" stroke="#F1FBF4" strokeOpacity=".8" strokeWidth="1.5" />
           <path d="M171 150 V300 a39 29 0 0 0 78 0 V150 Z" fill="#cfd9e6" fillOpacity=".18" />
-          {bubbles.map((b) => <circle key={b.id} cx={b.x} cy={b.y} r={b.r} fill="none" stroke="#F3EEE4" strokeOpacity=".8" />)}
+          {bubbles.map((b) => <circle key={b.id} cx={b.x} cy={b.y} r={b.r} fill="none" stroke="#F1FBF4" strokeOpacity=".8" />)}
           {/* delivery tube to gas syringe */}
-          <path d="M210 80 V50 H400 V90" fill="none" stroke="#F3EEE4" strokeOpacity=".4" strokeWidth="3" />
-          <rect x="360" y="90" width="80" height="210" fill="none" stroke="#F3EEE4" strokeOpacity=".7" />
-          <rect x="361" y="91" width="78" height={Math.min(208, vol * 13)} fill="#D9BC85" fillOpacity=".35" />
+          <path d="M210 80 V50 H400 V90" fill="none" stroke="#F1FBF4" strokeOpacity=".4" strokeWidth="3" />
+          <rect x="360" y="90" width="80" height="210" fill="none" stroke="#F1FBF4" strokeOpacity=".7" />
+          <rect x="361" y="91" width="78" height={Math.min(208, vol * 13)} fill="#FFB066" fillOpacity=".35" />
           {Array.from({ length: 9 }).map((_, i) => (
             <g key={i}>
-              <line x1="440" y1={91 + i * 26} x2="448" y2={91 + i * 26} stroke="#F3EEE4" strokeOpacity=".5" />
-              <text x="452" y={94 + i * 26} fontSize="9" fill="#F3EEE4" fillOpacity=".5">{i * 2}</text>
+              <line x1="440" y1={91 + i * 26} x2="448" y2={91 + i * 26} stroke="#F1FBF4" strokeOpacity=".5" />
+              <text x="452" y={94 + i * 26} fontSize="9" fill="#F1FBF4" fillOpacity=".5">{i * 2}</text>
             </g>
           ))}
-          <text x="400" y="320" fontSize="10" fill="#F3EEE4" fillOpacity=".5" textAnchor="middle">O₂ mL</text>
-          <text x="210" y="350" fontSize="10" fill="#F3EEE4" fillOpacity=".5" textAnchor="middle">catalase + H₂O₂</text>
+          <text x="400" y="320" fontSize="10" fill="#F1FBF4" fillOpacity=".5" textAnchor="middle">O₂ mL</text>
+          <text x="210" y="350" fontSize="10" fill="#F1FBF4" fillOpacity=".5" textAnchor="middle">catalase + H₂O₂</text>
         </svg>
         <div className="grid grid-cols-3 gap-4 px-5 pb-5">
           <Readout label="time" value={elapsed.toFixed(0)} unit="s / 60" />

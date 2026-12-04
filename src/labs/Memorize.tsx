@@ -65,10 +65,10 @@ export default function MemorizeLab({ onComplete }: LabProps) {
 
   return (
     <div className="grid gap-6 lg:grid-cols-[1.6fr_1fr]">
-      <div className="bg-night p-8 text-mist grid-night md:p-12">
+      <div className="bg-forest p-8 text-snow grid-forest md:p-12">
         <div className="flex flex-wrap gap-2">
           {stageName.map((n, k) => (
-            <span key={n} className={`border px-3 py-1 text-xs ${k === level ? "border-gold-soft text-gold-soft" : k < level ? "border-white/20 text-mist/60" : "border-white/10 text-mist/30"}`}>
+            <span key={n} className={`border px-3 py-1 text-xs ${k === level ? "border-peach text-peach" : k < level ? "border-white/20 text-snow/60" : "border-white/10 text-snow/30"}`}>
               <span className="num">{k + 1}</span> · {n}
             </span>
           ))}
@@ -82,9 +82,9 @@ export default function MemorizeLab({ onComplete }: LabProps) {
                 return (
                   <span key={x.key} className="inline-block px-1">
                     {isHidden ? (
-                      <span className={`inline-block min-w-[3.5rem] border-b-2 text-transparent ${isActive ? "border-gold-soft" : "border-white/25"}`}>{x.w}</span>
+                      <span className={`inline-block min-w-[3.5rem] border-b-2 text-transparent ${isActive ? "border-peach" : "border-white/25"}`}>{x.w}</span>
                     ) : (
-                      <span className={hidden(x) ? "text-gold-soft" : ""}>{x.w}</span>
+                      <span className={hidden(x) ? "text-peach" : ""}>{x.w}</span>
                     )}
                   </span>
                 );
@@ -92,7 +92,7 @@ export default function MemorizeLab({ onComplete }: LabProps) {
             </p>
           ))}
         </div>
-        <p className="mt-8 text-center text-xs text-mist/40">{title}</p>
+        <p className="mt-8 text-center text-xs text-snow/40">{title}</p>
       </div>
 
       <div className="space-y-5">
@@ -126,7 +126,7 @@ export default function MemorizeLab({ onComplete }: LabProps) {
           )}
         </div>
         <div className="border border-line bg-white p-6">
-          <p className="text-sm text-gold">{t("لماذا ينجح", "Why it works")}</p>
+          <p className="text-sm text-green">{t("لماذا ينجح", "Why it works")}</p>
           <p className="mt-3 text-sm leading-7 text-slate">{t("الاسترجاع المتدرج من الذاكرة أقوى من إعادة القراءة. يصلح للشعر والنصوص والتعريفات والمفردات وكل ما يُحفظ.", "Gradual retrieval beats re-reading. It works for poetry, texts, definitions, vocabulary — anything that must be memorised.")}</p>
         </div>
       </div>

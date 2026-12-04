@@ -42,28 +42,28 @@ export default function TitrationLab({ onComplete }: LabProps) {
       <Panel>
         <svg viewBox="0 0 520 400" className="block w-full">
           {/* stand */}
-          <rect x="120" y="20" width="6" height="360" fill="#F3EEE4" fillOpacity=".25" />
-          <rect x="60" y="374" width="200" height="8" fill="#F3EEE4" fillOpacity=".25" />
-          <line x1="126" y1="120" x2="200" y2="120" stroke="#F3EEE4" strokeOpacity=".3" strokeWidth="4" />
+          <rect x="120" y="20" width="6" height="360" fill="#F1FBF4" fillOpacity=".25" />
+          <rect x="60" y="374" width="200" height="8" fill="#F1FBF4" fillOpacity=".25" />
+          <line x1="126" y1="120" x2="200" y2="120" stroke="#F1FBF4" strokeOpacity=".3" strokeWidth="4" />
           {/* burette */}
-          <rect x="192" y="20" width="16" height="200" fill="none" stroke="#F3EEE4" strokeOpacity=".7" />
+          <rect x="192" y="20" width="16" height="200" fill="none" stroke="#F1FBF4" strokeOpacity=".7" />
           <rect x="193" y={21 + 198 * (1 - level)} width="14" height={198 * level} fill="#9fb4d1" fillOpacity=".5" />
           {Array.from({ length: 11 }).map((_, i) => (
             <g key={i}>
-              <line x1="208" y1={21 + i * 19.8} x2="214" y2={21 + i * 19.8} stroke="#F3EEE4" strokeOpacity=".5" />
-              <text x="218" y={25 + i * 19.8} fontSize="8" fill="#F3EEE4" fillOpacity=".5" className="num">{i * 5}</text>
+              <line x1="208" y1={21 + i * 19.8} x2="214" y2={21 + i * 19.8} stroke="#F1FBF4" strokeOpacity=".5" />
+              <text x="218" y={25 + i * 19.8} fontSize="8" fill="#F1FBF4" fillOpacity=".5" className="num">{i * 5}</text>
             </g>
           ))}
-          <path d="M196 220 L204 220 L201 240 L199 240 Z" fill="#F3EEE4" fillOpacity=".6" />
-          <rect x="188" y="226" width="24" height="5" fill="#B08D57" />
+          <path d="M196 220 L204 220 L201 240 L199 240 Z" fill="#F1FBF4" fillOpacity=".6" />
+          <rect x="188" y="226" width="24" height="5" fill="#FF8A1F" />
           {/* flask */}
-          <path d="M184 270 L184 300 L146 368 L254 368 L216 300 L216 270 Z" fill="none" stroke="#F3EEE4" strokeOpacity=".8" strokeWidth="1.5" />
+          <path d="M184 270 L184 300 L146 368 L254 368 L216 300 L216 270 Z" fill="none" stroke="#F1FBF4" strokeOpacity=".8" strokeWidth="1.5" />
           <path d="M164 336 L236 336 L254 368 L146 368 Z" fill={liquid} />
           {/* pH meter */}
-          <rect x="330" y="80" width="150" height="110" rx="4" fill="#0C121C" stroke="#F3EEE4" strokeOpacity=".3" />
-          <text x="345" y="104" fontSize="10" fill="#F3EEE4" fillOpacity=".5" letterSpacing="2">PH METER</text>
-          <text x="465" y="160" fontSize="40" fill="#D9BC85" textAnchor="end" className="num">{ph.toFixed(2)}</text>
-          <path d="M405 190 C 405 250, 240 250, 228 330" fill="none" stroke="#F3EEE4" strokeOpacity=".3" />
+          <rect x="330" y="80" width="150" height="110" rx="4" fill="#0A5530" stroke="#F1FBF4" strokeOpacity=".3" />
+          <text x="345" y="104" fontSize="10" fill="#F1FBF4" fillOpacity=".5" letterSpacing="2">PH METER</text>
+          <text x="465" y="160" fontSize="40" fill="#FFB066" textAnchor="end" className="num">{ph.toFixed(2)}</text>
+          <path d="M405 190 C 405 250, 240 250, 228 330" fill="none" stroke="#F1FBF4" strokeOpacity=".3" />
         </svg>
         <div className="grid grid-cols-3 gap-4 px-5 pb-5">
           <Readout label="NaOH added" value={Vb.toFixed(2)} unit="mL" />
@@ -87,15 +87,15 @@ export default function TitrationLab({ onComplete }: LabProps) {
             {t("أعد ملء السحاحة", "Refill burette")}
           </button>
           <svg viewBox="0 0 300 180" className="w-full" direction="ltr">
-            <line x1="30" y1="160" x2="290" y2="160" stroke="#121C2B" strokeOpacity=".4" />
-            <line x1="30" y1="10" x2="30" y2="160" stroke="#121C2B" strokeOpacity=".4" />
+            <line x1="30" y1="160" x2="290" y2="160" stroke="#10291C" strokeOpacity=".4" />
+            <line x1="30" y1="10" x2="30" y2="160" stroke="#10291C" strokeOpacity=".4" />
             {[0, 7, 14].map((p) => (
-              <text key={p} x="24" y={163 - (p / 14) * 150} fontSize="9" textAnchor="end" fill="#5B6575">{p}</text>
+              <text key={p} x="24" y={163 - (p / 14) * 150} fontSize="9" textAnchor="end" fill="#4A6657">{p}</text>
             ))}
-            <line x1="30" x2="290" y1={160 - (7 / 14) * 150} y2={160 - (7 / 14) * 150} stroke="#B08D57" strokeOpacity=".3" strokeDasharray="3 4" />
-            <polyline fill="none" stroke="#121C2B" strokeWidth="1.5"
+            <line x1="30" x2="290" y1={160 - (7 / 14) * 150} y2={160 - (7 / 14) * 150} stroke="#FF8A1F" strokeOpacity=".3" strokeDasharray="3 4" />
+            <polyline fill="none" stroke="#10291C" strokeWidth="1.5"
               points={[...curve].sort((a, b) => a.v - b.v).map((c) => `${30 + (c.v / 50) * 260},${160 - (c.ph / 14) * 150}`).join(" ")} />
-            <text x="290" y="175" fontSize="9" textAnchor="end" fill="#5B6575">V NaOH (mL)</text>
+            <text x="290" y="175" fontSize="9" textAnchor="end" fill="#4A6657">V NaOH (mL)</text>
           </svg>
         </div>
         <Challenge

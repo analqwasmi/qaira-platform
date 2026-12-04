@@ -61,7 +61,7 @@ export default function AddUsers({ schoolId, classes }: { schoolId: string; clas
         <div className="border-t border-line p-5">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <p className="text-sm">{state.message}</p>
-            {state.creds.some((c) => !c.error) && <button onClick={download} className="btn btn-gold !py-2 text-sm">{t("تنزيل بيانات الدخول (CSV)", "Download credentials (CSV)")}</button>}
+            {state.creds.some((c) => !c.error) && <button onClick={download} className="btn btn-orange !py-2 text-sm">{t("تنزيل بيانات الدخول (CSV)", "Download credentials (CSV)")}</button>}
           </div>
           {state.creds.length > 0 && (
             <>

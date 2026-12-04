@@ -34,13 +34,13 @@ export default async function ClassesPage() {
               <section key={c.id} className="border border-line bg-white">
                 <header className="flex flex-wrap items-center justify-between gap-3 border-b border-line px-5 py-4">
                   <div><span className="text-lg">{c.name}</span> <span className="text-xs text-slate">· {t("الصف", "Grade")} {c.grade} · {inClass.length} {t("عضو", "members")}</span></div>
-                  <Link href={`/portal/class/${c.id}`} className="text-sm underline decoration-gold underline-offset-4">{t("النتائج", "Results")}</Link>
+                  <Link href={`/portal/class/${c.id}`} className="text-sm underline decoration-orange underline-offset-4">{t("النتائج", "Results")}</Link>
                 </header>
                 <div className="flex flex-wrap gap-2 p-5">
                   {inClass.map((p) => (
                     <form key={p!.id} action={removeMember} className="flex items-center gap-2 border border-line px-3 py-1.5 text-sm">
                       <input type="hidden" name="class_id" value={c.id} /><input type="hidden" name="profile_id" value={p!.id} />
-                      <span>{p!.full_name}</span>{p!.role === "teacher" && <span className="text-xs text-gold">{t("معلم", "Teacher")}</span>}
+                      <span>{p!.full_name}</span>{p!.role === "teacher" && <span className="text-xs text-green">{t("معلم", "Teacher")}</span>}
                       <button className="text-slate hover:text-bad" aria-label={t("إزالة", "Remove")}>×</button>
                     </form>
                   ))}
