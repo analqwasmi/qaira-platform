@@ -7,6 +7,7 @@
  * Every sentence an activity says is in the lesson JSON (s.msgs); a.has(k) hides what the lesson does not use. */
 import { useState, type ReactNode } from "react";
 import type { SApi } from "./SocialLabs";
+import { Planet, Starfield, Sun, useClock } from "./space";
 
 const Btn = ({ on, onClick, children }: { on?: boolean; onClick: () => void; children: ReactNode }) => (
   <button type="button" onClick={onClick}
@@ -17,36 +18,54 @@ const Tx = ({ x, y, s = 18, c = "#1f2937", w = 700, children }: { x: number; y: 
 );
 
 /* ------------------------------------------------------------------ solar: the solar system */
-/* id: [orbit radius, size, colour, name] */
-const PLANETS: Record<string, [number, number, string, string]> = {
-  mercury: [70, 6, "#a8a29e", "عطارد"], venus: [95, 9, "#e9c46a", "الزهرة"], earth: [122, 10, "#2a7fd4", "الأرض"], mars: [148, 8, "#d9480f", "المرّيخ"],
-  jupiter: [185, 20, "#d4a373", "المشتري"], saturn: [228, 16, "#e9d8a6", "زحل"], uranus: [262, 12, "#7dd3fc", "أورانوس"], neptune: [292, 11, "#3b5bdb", "نبتون"],
+/* id: [orbit radius, size, name]; the planets really go round (inner ones faster), lit from the side that faces the Sun */
+const PLANETS: Record<string, [number, number, string]> = {
+  mercury: [66, 5, "عطارد"], venus: [96, 8, "الزهرة"], earth: [128, 8.5, "الأرض"], mars: [160, 6.5, "المرّيخ"],
+  jupiter: [208, 20, "المشتري"], saturn: [258, 15, "زحل"], uranus: [306, 11, "أورانوس"], neptune: [350, 10.5, "نبتون"],
 };
+const ORD = "١٢٣٤٥٦٧٨";
 function SolarLab(a: SApi) {
   const [on, setOn] = useState<string | null>(null);
+  const [run, setRun] = useState(true);
+  const t = useClock(run);
   const pick = (k: string) => { if (!a.has(k)) return; setOn(k); a.mark(k); a.say(k); };
   const keys = ["sun", ...Object.keys(PLANETS)].filter((k) => a.has(k));
-  const cx = 36, cy = 210;
+  const cx = 380, cy = 222, TILT = 0.36;
+  const pos = Object.entries(PLANETS).map(([k, [R, s, n]], i) => {
+    const ang = 0.6 + i * 2.1 + t * 0.9 * Math.pow(66 / R, 1.5);
+    const x = cx + R * Math.cos(ang), y = cy + R * TILT * Math.sin(ang), d = Math.hypot(cx - x, cy - y) || 1;
+    return { k, R, s, n, i, x, y, lx: (cx - x) / d, ly: (cy - y) / d };
+  });
+  const back = pos.filter((p) => p.y < cy), front = pos.filter((p) => p.y >= cy);
+  const P = (p: (typeof pos)[number]) => { const hot = on === p.k, done = a.done.has(p.k); return (
+    <g key={p.k} onClick={() => pick(p.k)} style={{ cursor: "pointer" }}>
+      <circle cx={p.x} cy={p.y} r={p.s + 14} fill="transparent" />
+      {hot && <circle cx={p.x} cy={p.y} r={p.s + 8 + Math.sin(t * 4) * 1.5} fill="none" stroke="#fde047" strokeWidth="2.5" opacity=".9" />}
+      <Planet kind={p.k} x={p.x} y={p.y} r={p.s} lx={p.lx} ly={p.ly} t={t} id={`sl${p.k}`} />
+      <Tx x={p.x} y={p.y + p.s + (p.k === "saturn" ? 16 : 12)} s={12} c={done || hot ? "#fde68a" : "#94a3b8"} w={hot ? 800 : 600}>{p.n}</Tx>
+    </g>); };
+  const sel = on && on !== "sun" ? pos.find((p) => p.k === on) : null;
   return (<>
-    <svg viewBox="0 0 640 420" className="w-full select-none rounded-2xl" style={{ background: "#0b1026" }}>
-      {Array.from({ length: 40 }, (_, i) => <circle key={i} cx={(i * 97) % 640} cy={(i * 53) % 420} r={i % 3 ? 1 : 1.6} fill="#fff" opacity=".6" />)}
-      {Object.entries(PLANETS).map(([k, [r]]) => <ellipse key={`o${k}`} cx={cx} cy={cy} rx={r * 2} ry={r * 0.62} fill="none" stroke="#475569" strokeDasharray="4 5" />)}
-      <g onClick={() => pick("sun")} style={{ cursor: "pointer" }}>
-        <circle cx={cx} cy={cy} r={on === "sun" ? 66 : 60} fill="#fbbf24" /><circle cx={cx} cy={cy} r="44" fill="#fde047" />
-        <Tx x={cx + 30} y={cy + 82} s={15} c="#fde68a">الشمس</Tx></g>
-      {Object.entries(PLANETS).map(([k, [r, s, c, t]], i) => { const x = cx + r * 2 * Math.cos(-0.12 + i * 0.03), y = cy + (i % 2 ? 1 : -1) * r * 0.62 * 0.55; const hot = on === k; return (
-        <g key={k} onClick={() => pick(k)} style={{ cursor: "pointer" }}>
-          <circle cx={x} cy={y} r={s + 12} fill="transparent" />
-          {hot && <circle cx={x} cy={y} r={s + 7} fill="none" stroke="#fde047" strokeWidth="3" />}
-          {k === "saturn" && <ellipse cx={x} cy={y} rx={s * 1.9} ry={s * 0.5} fill="none" stroke="#f5e6b8" strokeWidth="3" />}
-          <circle cx={x} cy={y} r={s} fill={c} />
-          {k === "earth" && <circle cx={x + 15} cy={y - 10} r="3" fill="#e5e7eb" />}
-          <Tx x={x} y={y + (i % 2 ? s + 18 : -s - 16)} s={13} c={a.done.has(k) ? "#fde68a" : "#cbd5e1"}>{t}</Tx>
-        </g>); })}
-      {on && on !== "sun" && <Tx x={460} y={30} s={16} c="#fde68a">{`ترتيبُ ${PLANETS[on][3]} من الشمس: ${"١٢٣٤٥٦٧٨"[Object.keys(PLANETS).indexOf(on)]}`}</Tx>}
-    </svg>
+    <div className="relative">
+      <svg viewBox="0 0 760 440" className="w-full select-none rounded-2xl">
+        <Starfield w={760} h={440} id="sls" t={t} n={140} />
+        {pos.map((p) => <ellipse key={`o${p.k}`} cx={cx} cy={cy} rx={p.R} ry={p.R * TILT} fill="none" stroke={on === p.k ? "#fde68a" : "#7c8db5"} strokeOpacity={on === p.k ? 0.7 : 0.28} strokeWidth={on === p.k ? 1.6 : 1} />)}
+        {back.map(P)}
+        <g onClick={() => pick("sun")} style={{ cursor: "pointer" }}><Sun x={cx} y={cy} r={on === "sun" ? 28 : 24} t={t} id="sls" />
+          <Tx x={cx} y={cy - 40} s={13} c="#fde68a">الشمس</Tx></g>
+        {front.map(P)}
+        {sel && <g pointerEvents="none">
+          <rect x="16" y="14" width="232" height="120" rx="18" fill="#0b1226" fillOpacity=".82" stroke="#fde68a" strokeOpacity=".5" />
+          <Planet kind={sel.k} x={78} y={74} r={sel.k === "saturn" ? 26 : 40} lx={-0.8} ly={-0.3} t={t} id="slbig" />
+          <Tx x={186} y={56} s={22} c="#fff" w={800}>{sel.n}</Tx>
+          <Tx x={186} y={92} s={13} c="#fde68a">{`ترتيبُه من الشمس: ${ORD[sel.i]}`}</Tx>
+        </g>}
+      </svg>
+      <button type="button" onClick={() => setRun((r) => !r)} className="absolute bottom-3 left-3 rounded-full bg-white/90 px-4 py-1.5 text-sm font-bold text-ink shadow">
+        {run ? "⏸ إيقاف الحركة" : "▶ تشغيل الحركة"}</button>
+    </div>
     <div className="mt-4 flex flex-wrap justify-center gap-2">
-      {keys.map((k) => <Btn key={k} on={on === k} onClick={() => pick(k)}>{a.done.has(k) ? "✓ " : ""}{k === "sun" ? "☀️ الشمس" : PLANETS[k][3]}</Btn>)}
+      {keys.map((k) => <Btn key={k} on={on === k} onClick={() => pick(k)}>{a.done.has(k) ? "✓ " : ""}{k === "sun" ? "☀️ الشمس" : PLANETS[k][2]}</Btn>)}
     </div>
   </>);
 }
@@ -58,23 +77,32 @@ const ZONES: Record<string, { t: string; c: string; e: string }> = {
 };
 function ZonesLab(a: SApi) {
   const [on, setOn] = useState<string | null>(null);
+  const t = useClock(true);
   const pick = (k: string) => { if (!a.has(k)) return; setOn(k); a.mark(k); a.say(k); };
-  const cx = 360, cy = 215, R = 170;
+  const cx = 400, cy = 215, R = 170;
   const band = (y1: number, y2: number) => { const h = (y: number) => Math.sqrt(Math.max(0, R * R - (y - cy) * (y - cy)));
     return `M${cx - h(y1)} ${y1} L${cx + h(y1)} ${y1} A${R} ${R} 0 0 1 ${cx + h(y2)} ${y2} L${cx - h(y2)} ${y2} A${R} ${R} 0 0 1 ${cx - h(y1)} ${y1}Z`; };
   const bands: [string, number, number][] = [["cold", cy - R, cy - 120], ["temperate", cy - 120, cy - 45], ["hot", cy - 45, cy + 45], ["temperate", cy + 45, cy + 120], ["cold", cy + 120, cy + R]];
-  const op = (k: string) => (on === k ? 1 : on ? 0.45 : 0.85);
+  const op = (k: string) => (on === k ? 0.55 : on ? 0.08 : 0.28);
+  /* the rays: straight down on the equator (strong, close together), slanting and spread out towards the poles */
+  const rays = [-150, -110, -75, -40, 0, 40, 75, 110, 150];
   return (<>
-    <svg viewBox="0 0 640 430" className="w-full select-none rounded-2xl" style={{ background: "#0f172a" }}>
-      <circle cx="70" cy={cy} r="54" fill="#fbbf24" /><Tx x={70} y={cy + 76} s={14} c="#fde68a">الشمس</Tx>
-      {[-60, 0, 60].map((d) => <line key={d} x1="128" y1={cy + d * 0.9} x2={cx - R + 10} y2={cy + d * 1.4} stroke="#fde047" strokeWidth={d ? 3 : 6} opacity=".8" />)}
-      <circle cx={cx} cy={cy} r={R + 2} fill="#1e3a8a" />
-      {bands.map(([k, y1, y2], i) => <path key={i} d={band(y1, y2)} fill={ZONES[k].c} opacity={op(k)} onClick={() => pick(k)} style={{ cursor: "pointer" }} />)}
+    <svg viewBox="0 0 640 430" className="w-full select-none rounded-2xl">
+      <Starfield w={640} h={430} id="zns" t={t} n={90} />
+      <Sun x={-30} y={cy} r={95} t={t} id="zns" />
+      <defs><linearGradient id="zray" gradientUnits="userSpaceOnUse" x1="70" y1="0" x2="240" y2="0"><stop offset="0" stopColor="#fff3b0" stopOpacity=".9" /><stop offset="1" stopColor="#ffd54a" stopOpacity=".55" /></linearGradient></defs>
+      {rays.map((d) => { const y = cy + d, hx = cx - Math.sqrt(Math.max(0, R * R - d * d)); return (
+        <line key={d} x1="70" y1={y} x2={hx} y2={y} stroke="url(#zray)" strokeWidth={Math.abs(d) < 50 ? 4 : 2.5} strokeDasharray="14 10" strokeDashoffset={-t * 40} opacity={1 - Math.abs(d) / 260} />); })}
+      <Planet kind="earth" x={cx} y={cy} r={R} lx={-1} ly={0} t={t * 3} id="znsE" />
+      {bands.map(([k, y1, y2], i) => <path key={i} d={band(y1, y2)} fill={ZONES[k].c} opacity={op(k)} onClick={() => pick(k)} style={{ cursor: "pointer", transition: "opacity .3s" }} />)}
+      {bands.slice(1).map(([, y], i) => <path key={`l${i}`} d={`M${cx - Math.sqrt(R * R - (y - cy) ** 2)} ${y} L${cx + Math.sqrt(R * R - (y - cy) ** 2)} ${y}`} stroke="#fff" strokeOpacity=".55" strokeWidth="1" strokeDasharray="3 4" pointerEvents="none" />)}
       {a.has("equator") && <g onClick={() => pick("equator")} style={{ cursor: "pointer" }}>
         <line x1={cx - R} y1={cy} x2={cx + R} y2={cy} stroke="transparent" strokeWidth="18" />
-        <line x1={cx - R} y1={cy} x2={cx + R} y2={cy} stroke="#dc2626" strokeWidth={on === "equator" ? 5 : 3} strokeDasharray="10 6" /></g>}
-      {bands.map(([k, y1, y2], i) => <Tx key={`t${i}`} x={cx} y={(y1 + y2) / 2 + (k === "hot" ? 22 : 0)} s={14} c="#0f172a" w={800}>{ZONES[k].t}</Tx>)}
-      {on && <g pointerEvents="none"><rect x="20" y="18" width="250" height="44" rx="22" fill={ZONES[on].c} /><Tx x={145} y={40} s={17} c="#0f172a" w={800}>{`${ZONES[on].e} ${ZONES[on].t}`}</Tx></g>}
+        <line x1={cx - R} y1={cy} x2={cx + R} y2={cy} stroke="#ef4444" strokeWidth={on === "equator" ? 5 : 3} strokeDasharray="10 6" /></g>}
+      {bands.map(([k, y1, y2], i) => { const y = (y1 + y2) / 2 + (k === "hot" ? 22 : 0); return (
+        <g key={`t${i}`} pointerEvents="none"><rect x={cx - 62} y={y - 12} width="124" height="24" rx="12" fill="#0b1226" fillOpacity={on === k ? 0.85 : 0.55} />
+          <Tx x={cx} y={y} s={13} c={on === k ? "#fde68a" : "#fff"} w={800}>{ZONES[k].t}</Tx></g>); })}
+      {on && <g pointerEvents="none"><rect x="400" y="14" width="226" height="44" rx="22" fill="#0b1226" fillOpacity=".85" stroke={ZONES[on].c} strokeWidth="2" /><Tx x={513} y={36} s={16} c="#fff" w={800}>{`${ZONES[on].e} ${ZONES[on].t}`}</Tx></g>}
     </svg>
     <div className="mt-4 flex flex-wrap justify-center gap-2">
       {Object.keys(ZONES).filter((k) => a.has(k)).map((k) => <Btn key={k} on={on === k} onClick={() => pick(k)}>{a.done.has(k) ? "✓ " : ""}{ZONES[k].e} {ZONES[k].t}</Btn>)}
