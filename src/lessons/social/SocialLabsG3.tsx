@@ -6,6 +6,7 @@
  *   rose8      the eight directions: put each picture in its direction around the compass rose
  *   mapkit     a map of Jordan: find its five parts (title, direction arrow, key, scale, frame)
  *   sites      a map of Jordan: tap each antiquity to learn where it is
+ *   place      (English) a living room: read each sentence and put the thing in front of / behind / next to the sofa, or between the bookcases
  * Every sentence an activity says is in the lesson JSON (s.msgs). */
 import { useState, type ReactNode } from "react";
 import { chime } from "../speak";
@@ -263,7 +264,45 @@ function SitesLab(a: SApi) {
   </>);
 }
 
+/* ------------------------------------------------------------------ place (English): prepositions of place in a living room */
+const SPOT: Record<string, [number, number]> = { behind: [320, 118], front: [320, 292], next: [160, 220], between: [530, 205] };
+function PlaceLab(a: SApi) {
+  const bins = a.bins ?? [], items = a.items ?? [];
+  const [sel, setSel] = useState<string | null>(null), [placed, setPlaced] = useState<string[]>([]), [bad, setBad] = useState<string | null>(null);
+  const drop = (b: string) => {
+    const it = items.find((i) => i.id === sel); if (!it) return;
+    if (it.bin !== b) { chime(false); setBad(b); a.say(a.has(`no-${it.id}`) ? `no-${it.id}` : "no"); setTimeout(() => setBad(null), 600); return; }
+    chime(true); const n = [...placed, it.id]; setPlaced(n); setSel(null); a.say(a.has(it.id) ? it.id : "ok");
+    if (items.filter((i) => i.bin === b).every((i) => n.includes(i.id))) a.mark(b);
+  };
+  return (<>
+    <svg viewBox="0 0 640 340" className="w-full select-none rounded-2xl" style={{ background: "#fff4e6" }}>
+      <rect x="0" y="250" width="640" height="90" fill="#e9c9a0" />
+      <rect x="40" y="40" width="110" height="70" rx="6" fill="#bfe3ff" stroke="#8a6d3b" strokeWidth="4" /><line x1="95" y1="40" x2="95" y2="110" stroke="#8a6d3b" strokeWidth="3" />
+      {/* sofa */}
+      <rect x="220" y="150" width="200" height="60" rx="18" fill="#e76f51" stroke="#9c3d26" strokeWidth="3" />
+      <rect x="205" y="185" width="230" height="55" rx="14" fill="#f4a261" stroke="#9c3d26" strokeWidth="3" />
+      <rect x="220" y="238" width="14" height="16" fill="#6b4226" /><rect x="406" y="238" width="14" height="16" fill="#6b4226" />
+      {/* two bookcases */}
+      {[470, 590].map((x) => <g key={x}><rect x={x - 32} y="100" width="64" height="150" fill="#a0522d" stroke="#5c2e12" strokeWidth="3" />
+        {[0, 1, 2].map((i) => <line key={i} x1={x - 32} y1={140 + i * 38} x2={x + 32} y2={140 + i * 38} stroke="#5c2e12" strokeWidth="3" />)}
+        {[0, 1, 2].map((i) => <rect key={i} x={x - 24 + i * 14} y={110} width="10" height="28" fill={["#2a9d8f", "#e9c46a", "#264653"][i]} />)}</g>)}
+      {bins.map((b) => { const [x, y] = SPOT[b.id] ?? [320, 300], here = items.filter((i) => i.bin === b.id && placed.includes(i.id)); return (
+        <g key={b.id} onClick={() => drop(b.id)} style={{ cursor: sel ? "pointer" : undefined }}>
+          <circle cx={x} cy={y} r="34" fill={bad === b.id ? "#ffe5ea" : here.length ? "#ffffffcc" : "#ffffff88"} stroke={sel ? "#1d6fa5" : "#9ca3af"} strokeWidth="3" strokeDasharray="7 5" />
+          {here.map((i, n) => <E key={i.id} x={x - (here.length - 1) * 14 + n * 28} y={y} s={34}>{i.e}</E>)}
+          {!here.length && <Tx x={x} y={y} s={26} c="#9ca3af">?</Tx>}
+        </g>); })}
+    </svg>
+    <div className="mt-4 flex flex-wrap justify-center gap-2" dir="ltr">
+      {items.filter((i) => !placed.includes(i.id)).map((i) => <Btn key={i.id} on={sel === i.id} onClick={() => setSel(i.id)}><span className="text-2xl">{i.e}</span> {i.t}</Btn>)}
+    </div>
+    <p className="mt-3 text-center text-slate" dir="ltr">Read the sentence. Then tap the right place in the room.</p>
+  </>);
+}
+
 export const G3_SOCIAL: Record<string, (a: SApi) => ReactNode> = {
   shop: (a) => <ShopLab {...a} />, landforms: (a) => <LandformsLab {...a} />, eco: (a) => <EcoLab {...a} />,
   rose8: (a) => <Rose8Lab {...a} />, mapkit: (a) => <MapkitLab {...a} />, sites: (a) => <SitesLab {...a} />,
+  place: (a) => <PlaceLab {...a} />,
 };

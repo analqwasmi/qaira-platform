@@ -1,0 +1,448 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Learn words for three festivals in Jordan.",
+  "Say festival poems.",
+  "Answer questions about each festival."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! Let's celebrate three festivals in Jordan!",
+   "title": "Festivals",
+   "emoji": "🎉"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Festivals",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Festivals",
+     "say": "Let's celebrate!",
+     "emoji": "🎉",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🫒",
+       "text": "olives"
+      },
+      {
+       "emoji": "🫗",
+       "text": "oil"
+      },
+      {
+       "emoji": "🧼",
+       "text": "soap"
+      }
+     ],
+     "say": "At the National Olive Festival: olives, olive oil and olive soap."
+    },
+    {
+     "kind": "title",
+     "text": "Eid al-Fitr",
+     "say": "Look! It's a crescent moon. Eid al-Fitr begins.",
+     "emoji": "🌙",
+     "stop": {
+      "id": "g3en2-fest-v1",
+      "type": "choice",
+      "prompt": "When does Eid al-Fitr begin?",
+      "options": [
+       {
+        "emoji": "🌙",
+        "text": "with the crescent moon"
+       },
+       {
+        "emoji": "🫒",
+        "text": "with the olives"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🍽️",
+       "text": "feast"
+      },
+      {
+       "emoji": "💝",
+       "text": "charity"
+      },
+      {
+       "emoji": "🏮",
+       "text": "lantern"
+      }
+     ],
+     "say": "We have a big feast, give money to charity and decorate with lanterns."
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🧶",
+       "text": "rug"
+      },
+      {
+       "emoji": "🧺",
+       "text": "basket"
+      },
+      {
+       "emoji": "✋",
+       "text": "henna"
+      }
+     ],
+     "say": "At the Aqaba Arts Festival: rugs, baskets and henna painting.",
+     "stop": {
+      "id": "g3en2-fest-v2",
+      "type": "choice",
+      "prompt": "Where can you buy a rug?",
+      "options": [
+       {
+        "text": "Aqaba Arts Festival"
+       },
+       {
+        "text": "the bakery"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! Happy festivals!",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "olives 🫒   oil 🫗   pour   dip   taste 👅   demonstrations   bottle 🍾   soap 🧼",
+   "title": "National Olive Festival",
+   "emoji": "🫒"
+  },
+  {
+   "type": "say",
+   "text": "Come to the festival today. Listen to everything the farmers say about the olives and its oil, too, and learn how it's good for you.\nThere's olive oil to taste. Just look! And watch people use it to cook. I can also buy some olive soap for me. What a great day for the family!\nYou can use olive oil to cook meat. We start to pick the olives in September.",
+   "title": "Poem: Come to the festival",
+   "emoji": "📜"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "When do farmers pick the olives?",
+    "options": [
+     {
+      "text": "in September"
+     },
+     {
+      "text": "in June"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fest-sept"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "You can use olive oil to …",
+    "options": [
+     {
+      "text": "cook meat"
+     },
+     {
+      "text": "wash the car"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fest-cook"
+   }
+  },
+  {
+   "type": "say",
+   "text": "meat 🍖   sweets 🍬   feast 🍽️   crescent moon 🌙   Arabic coffee ☕   money 💰   charity 💝   lantern 🏮",
+   "title": "Eid al-Fitr",
+   "emoji": "🌙"
+  },
+  {
+   "type": "say",
+   "text": "Friends and family, let's all meet and have a big feast, with lots of food to eat: vegetables, rice and meat, even desserts and sweets. Oh what fun!\nLook! It's a crescent moon. Eid al-Fitr begins. We give money to charity. We decorate our homes with lanterns. We drink coffee with friends.",
+   "title": "Poem: Friends and family",
+   "emoji": "🏮"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "When does Eid al-Fitr begin?",
+    "options": [
+     {
+      "emoji": "🌙",
+      "text": "when we see the crescent moon"
+     },
+     {
+      "emoji": "☀️",
+      "text": "in the morning only"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fest-begin"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What do people decorate their homes with?",
+    "options": [
+     {
+      "emoji": "🏮",
+      "text": "lanterns"
+     },
+     {
+      "emoji": "🧺",
+      "text": "baskets"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fest-decorate"
+   }
+  },
+  {
+   "type": "say",
+   "text": "stall   bracelet 📿   necklace   rug 🧶   bowl 🥣   basket 🧺   henna painting ✋   workshop",
+   "title": "Aqaba Arts Festival",
+   "emoji": "🎨"
+  },
+  {
+   "type": "say",
+   "text": "Look at all the beautiful things! We can go to a workshop and make a bracelet. We can go to a stall and buy a basket. Look at this beautiful necklace!\nWe're buying a rug. I'm making a basket! I've got henna painting on my hand!",
+   "title": "Poem: Beautiful things",
+   "emoji": "🌊"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What has she got on her hand?",
+    "options": [
+     {
+      "emoji": "✋",
+      "text": "henna painting"
+     },
+     {
+      "emoji": "📿",
+      "text": "a bracelet"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fest-hand"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What are they buying?",
+    "options": [
+     {
+      "emoji": "🧶",
+      "text": "a rug"
+     },
+     {
+      "emoji": "🥣",
+      "text": "a bowl"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fest-buy"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Which festival?",
+   "say": "Three festivals! Put each word with its festival.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Think again. Which festival is it?",
+    "oil": "Olive oil! National Olive Festival.",
+    "soap": "Olive soap! National Olive Festival.",
+    "moon": "A crescent moon! Eid al-Fitr begins.",
+    "lantern": "We decorate our homes with lanterns for Eid.",
+    "charity": "We give money to charity at Eid.",
+    "rug": "A rug! Aqaba Arts Festival.",
+    "henna": "Henna painting! Aqaba Arts Festival.",
+    "basket": "A basket! Aqaba Arts Festival."
+   },
+   "tasks": [
+    {
+     "id": "olive",
+     "t": "National Olive Festival"
+    },
+    {
+     "id": "eid",
+     "t": "Eid al-Fitr"
+    },
+    {
+     "id": "aqaba",
+     "t": "Aqaba Arts Festival"
+    }
+   ],
+   "bins": [
+    {
+     "id": "olive",
+     "e": "🫒",
+     "t": "National Olive Festival"
+    },
+    {
+     "id": "eid",
+     "e": "🌙",
+     "t": "Eid al-Fitr"
+    },
+    {
+     "id": "aqaba",
+     "e": "🎨",
+     "t": "Aqaba Arts Festival"
+    }
+   ],
+   "items": [
+    {
+     "id": "oil",
+     "e": "🫗",
+     "t": "olive oil",
+     "bin": "olive"
+    },
+    {
+     "id": "soap",
+     "e": "🧼",
+     "t": "olive soap",
+     "bin": "olive"
+    },
+    {
+     "id": "moon",
+     "e": "🌙",
+     "t": "crescent moon",
+     "bin": "eid"
+    },
+    {
+     "id": "lantern",
+     "e": "🏮",
+     "t": "lantern",
+     "bin": "eid"
+    },
+    {
+     "id": "charity",
+     "e": "💝",
+     "t": "charity",
+     "bin": "eid"
+    },
+    {
+     "id": "rug",
+     "e": "🧶",
+     "t": "rug",
+     "bin": "aqaba"
+    },
+    {
+     "id": "henna",
+     "e": "✋",
+     "t": "henna painting",
+     "bin": "aqaba"
+    },
+    {
+     "id": "basket",
+     "e": "🧺",
+     "t": "basket",
+     "bin": "aqaba"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "say",
+   "text": "Great! Make a lantern, an olive-oil painting or a paper rug, and present it to your class.",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Festivals",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🫒 We pick the olives in …",
+     "options": [
+      {
+       "text": "September"
+      },
+      {
+       "text": "May"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fest-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "🌙 Eid al-Fitr begins with a …",
+     "options": [
+      {
+       "text": "crescent moon"
+      },
+      {
+       "text": "full moon"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fest-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "We give money to …",
+     "options": [
+      {
+       "text": "charity"
+      },
+      {
+       "text": "the bakery"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fest-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "At the Aqaba Arts Festival we can make a …",
+     "options": [
+      {
+       "text": "bracelet"
+      },
+      {
+       "text": "car"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fest-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "We decorate our homes with lanterns for Eid.",
+     "answer": true,
+     "id": "g3en2-fest-quiz-5"
+    }
+   ]
+  }
+ ]
+}

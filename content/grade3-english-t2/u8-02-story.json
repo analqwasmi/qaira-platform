@@ -1,0 +1,360 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Follow a picture story about a play at the zoo.",
+  "Answer Can …? questions about the story.",
+  "Learn to eat healthy food and respect animals."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! The Helpers Team are doing a play at the zoo. Here are your masks!",
+   "title": "Story time",
+   "emoji": "🎭"
+  },
+  {
+   "type": "anim",
+   "title": "Video: A play at the zoo",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "A play at the zoo",
+     "say": "Let's listen to the story!",
+     "emoji": "🎭",
+     "dialect": "jo"
+    },
+    {
+     "kind": "title",
+     "text": "The penguin",
+     "say": "I'm a penguin. Penguins can swim. They can't fly! They eat fish.",
+     "emoji": "🐧",
+     "stop": {
+      "id": "g3en2-an2-v1",
+      "type": "choice",
+      "prompt": "Penguins eat …",
+      "options": [
+       {
+        "emoji": "🐟",
+        "text": "fish"
+       },
+       {
+        "emoji": "🍌",
+        "text": "fruit"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "The elephant",
+     "say": "I'm an elephant. Elephants can walk and run. They can't jump. They eat grass.",
+     "emoji": "🐘"
+    },
+    {
+     "kind": "title",
+     "text": "The monkey",
+     "say": "I'm a monkey. Monkeys can climb trees. They eat fruit.",
+     "emoji": "🐒",
+     "stop": {
+      "id": "g3en2-an2-v2",
+      "type": "choice",
+      "prompt": "Can monkeys climb trees?",
+      "options": [
+       {
+        "text": "Yes, they can."
+       },
+       {
+        "text": "No, they can't."
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Tiger and crocodile",
+     "say": "Atomic is a tiger and Bo is a crocodile. They can swim. They eat meat.",
+     "emoji": "🐅"
+    },
+    {
+     "kind": "title",
+     "text": "Eat healthy food",
+     "say": "Well done! Eat healthy food and respect animals!",
+     "emoji": "🥗",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "1. Let's do a play. Here are your masks. Great!\n2. Hello, children. Let's learn about animals. Hi! I'm a penguin. Are there any fish? I'm hungry. Penguins can swim. They can't fly! They eat fish.\n3. I'm an elephant. I love eating grass. Elephants can walk and run. They can't jump. They eat grass.\n4. I'm a monkey. I'm hungry. Is there any fruit? Yes, there is. Monkeys can climb trees. They can't fly. They eat fruit.",
+   "title": "A play at the zoo (1)",
+   "emoji": "🐧"
+  },
+  {
+   "type": "say",
+   "text": "5. Look, everyone! Atomic is ready. Bo is ready, too. Good robot, Bo!\n6. Atomic is a tiger and Bo is a crocodile. Crocodiles can swim. Tigers can swim, too! They eat meat.\n7. Thanks for helping! You're welcome, Hassan. Let's have lunch at the café. Good idea! I'm hungry. I want sweets! Eat healthy foods, Tom!",
+   "title": "A play at the zoo (2)",
+   "emoji": "🐯"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Penguins eat …",
+    "options": [
+     {
+      "emoji": "🐟",
+      "text": "fish"
+     },
+     {
+      "emoji": "🌿",
+      "text": "grass"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-an2-penguin"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Can elephants jump?",
+    "options": [
+     {
+      "text": "No, they can't."
+     },
+     {
+      "text": "Yes, they can."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-an2-elephant"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Monkeys eat …",
+    "options": [
+     {
+      "emoji": "🍌",
+      "text": "fruit"
+     },
+     {
+      "emoji": "🍖",
+      "text": "meat"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-an2-monkey"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Atomic is a …",
+    "options": [
+     {
+      "emoji": "🐅",
+      "text": "tiger"
+     },
+     {
+      "emoji": "🐊",
+      "text": "crocodile"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-an2-atomic"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Can tigers and crocodiles swim?",
+    "options": [
+     {
+      "text": "Yes, they can."
+     },
+     {
+      "text": "No, they can't."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-an2-tigers"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the story in order.",
+    "items": [
+     "🎭 Here are your masks.",
+     "🐧 I'm a penguin.",
+     "🐘 I'm an elephant.",
+     "🐒 I'm a monkey.",
+     "🍽️ Let's have lunch at the café."
+    ],
+    "id": "g3en2-an2-order"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Values: Eat healthy food. Respect animals.",
+   "title": "Eat healthy food",
+   "emoji": "🥗"
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Respect animals",
+   "say": "Is it good at the zoo? Sort the cards.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Oops! Try again.",
+    "look": "Yes! Respect the animals.",
+    "learn": "Yes! Animals are interesting.",
+    "bin": "Yes! Keep the zoo clean.",
+    "feed": "No! Don't feed the animals.",
+    "bang": "No! Don't scare the animals."
+   },
+   "tasks": [
+    {
+     "id": "yes",
+     "t": "Yes"
+    },
+    {
+     "id": "no",
+     "t": "No"
+    }
+   ],
+   "bins": [
+    {
+     "id": "yes",
+     "e": "😊",
+     "t": "Yes"
+    },
+    {
+     "id": "no",
+     "e": "🙁",
+     "t": "No"
+    }
+   ],
+   "items": [
+    {
+     "id": "look",
+     "e": "👀",
+     "t": "Look at the animals quietly.",
+     "bin": "yes"
+    },
+    {
+     "id": "learn",
+     "e": "📖",
+     "t": "Learn about animals.",
+     "bin": "yes"
+    },
+    {
+     "id": "bin",
+     "e": "🗑️",
+     "t": "Put rubbish in the bin.",
+     "bin": "yes"
+    },
+    {
+     "id": "feed",
+     "e": "🍬",
+     "t": "Give sweets to the monkeys.",
+     "bin": "no"
+    },
+    {
+     "id": "bang",
+     "e": "🥁",
+     "t": "Bang on the glass.",
+     "bin": "no"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "say",
+   "text": "Great! Design an animal mask and share it with your class.",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Story",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "Can penguins fly?",
+     "options": [
+      {
+       "text": "No, they can't."
+      },
+      {
+       "text": "Yes, they can."
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-an2-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "Elephants eat …",
+     "options": [
+      {
+       "text": "grass"
+      },
+      {
+       "text": "fish"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-an2-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "Bo is a …",
+     "options": [
+      {
+       "text": "crocodile"
+      },
+      {
+       "text": "monkey"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-an2-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "Tom wants …",
+     "options": [
+      {
+       "text": "sweets"
+      },
+      {
+       "text": "grass"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-an2-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "Monkeys can climb trees.",
+     "answer": true,
+     "id": "g3en2-an2-quiz-5"
+    }
+   ]
+  }
+ ]
+}

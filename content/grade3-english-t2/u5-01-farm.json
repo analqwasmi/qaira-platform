@@ -1,0 +1,506 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Name ten farm animals.",
+  "Ask and answer: Is he/she/it flying? Yes, it is. / No, it isn't.",
+  "Use plurals: one sheep – two sheep."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! Put on your boots. We're going to the farm today!",
+   "title": "Fun on the farm",
+   "emoji": "🚜"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Fun on the farm",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Fun on the farm",
+     "say": "Let's go to the farm!",
+     "emoji": "🚜",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🐔",
+       "text": "chicken"
+      },
+      {
+       "emoji": "🐄",
+       "text": "cow"
+      },
+      {
+       "emoji": "🫏",
+       "text": "donkey"
+      },
+      {
+       "emoji": "🦆",
+       "text": "duck"
+      },
+      {
+       "emoji": "🐐",
+       "text": "goat"
+      }
+     ],
+     "say": "chicken, cow, donkey, duck, goat."
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🐴",
+       "text": "horse"
+      },
+      {
+       "emoji": "🐑",
+       "text": "sheep"
+      },
+      {
+       "emoji": "🐦",
+       "text": "bird"
+      },
+      {
+       "emoji": "🐝",
+       "text": "bee"
+      },
+      {
+       "emoji": "🦃",
+       "text": "turkey"
+      }
+     ],
+     "say": "horse, sheep, bird, bee, turkey.",
+     "stop": {
+      "id": "g3en2-fm1-v1",
+      "type": "choice",
+      "prompt": "🐑 What's this?",
+      "options": [
+       {
+        "text": "sheep"
+       },
+       {
+        "text": "goat"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Is it flying?",
+     "say": "Look at the bee. Is it jumping? No, it isn't. Is it flying? Yes, it is!",
+     "emoji": "🐝",
+     "stop": {
+      "id": "g3en2-fm1-v2",
+      "type": "choice",
+      "prompt": "🐝 Is it flying?",
+      "options": [
+       {
+        "text": "Yes, it is."
+       },
+       {
+        "text": "No, it isn't."
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Is he running?",
+     "say": "Look at the boy. Is he walking? No, he isn't. Is he running? Yes, he is!",
+     "emoji": "🏃"
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! Farm animals are fun!",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "chicken 🐔   cow 🐄   donkey 🫏   duck 🦆   goat 🐐\nhorse 🐴   sheep 🐑   bird 🐦   bee 🐝   turkey 🦃",
+   "title": "New words",
+   "emoji": "📖"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🐐 What's this?",
+    "options": [
+     {
+      "text": "goat"
+     },
+     {
+      "text": "sheep"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fm1-w-goat"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🦃 What's this?",
+    "options": [
+     {
+      "text": "turkey"
+     },
+     {
+      "text": "chicken"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fm1-w-turkey"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🫏 What's this?",
+    "options": [
+     {
+      "text": "donkey"
+     },
+     {
+      "text": "horse"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fm1-w-donkey"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🐝 What's this?",
+    "options": [
+     {
+      "text": "bee"
+     },
+     {
+      "text": "bird"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fm1-w-bee"
+   }
+  },
+  {
+   "type": "say",
+   "text": "one horse – two horses\none sheep – two sheep",
+   "title": "One and two",
+   "emoji": "🐑"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🐑🐑 two …",
+    "options": [
+     {
+      "text": "sheep"
+     },
+     {
+      "text": "sheeps"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fm1-sheep"
+   }
+  },
+  {
+   "type": "say",
+   "text": "♪ Look at the bee. Is it jumping? No, it isn't. Is it flying? Yes, it is!\nLook at the boy. Is he walking? No, he isn't. Is he running? Yes, he is! ♪",
+   "title": "Listen and chant",
+   "emoji": "🎵"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🐝 Is it flying?",
+    "options": [
+     {
+      "emoji": "✅",
+      "text": "Yes, it is."
+     },
+     {
+      "emoji": "❌",
+      "text": "No, it isn't."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fm1-bee"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🏃 Is he walking?",
+    "options": [
+     {
+      "text": "No, he isn't. He's running."
+     },
+     {
+      "text": "Yes, he is."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fm1-boy"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Is it flying?",
+   "say": "Look at each farm animal. What is it doing? Put it in the right place.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Look again. Is it flying, walking or swimming?",
+    "bee": "Is it flying? Yes, it is!",
+    "bird": "Yes, it is. The bird is flying.",
+    "cow": "Is it flying? No, it isn't. It's walking.",
+    "donkey": "The donkey is walking.",
+    "turkey": "The turkey is walking.",
+    "duck": "The duck is swimming."
+   },
+   "tasks": [
+    {
+     "id": "fly",
+     "t": "It's flying."
+    },
+    {
+     "id": "walk",
+     "t": "It's walking."
+    },
+    {
+     "id": "swim",
+     "t": "It's swimming."
+    }
+   ],
+   "bins": [
+    {
+     "id": "fly",
+     "e": "🪽",
+     "t": "It's flying."
+    },
+    {
+     "id": "walk",
+     "e": "🚶",
+     "t": "It's walking."
+    },
+    {
+     "id": "swim",
+     "e": "💧",
+     "t": "It's swimming."
+    }
+   ],
+   "items": [
+    {
+     "id": "bee",
+     "e": "🐝",
+     "t": "the bee",
+     "bin": "fly"
+    },
+    {
+     "id": "bird",
+     "e": "🐦",
+     "t": "the bird",
+     "bin": "fly"
+    },
+    {
+     "id": "cow",
+     "e": "🐄",
+     "t": "the cow",
+     "bin": "walk"
+    },
+    {
+     "id": "donkey",
+     "e": "🫏",
+     "t": "the donkey",
+     "bin": "walk"
+    },
+    {
+     "id": "turkey",
+     "e": "🦃",
+     "t": "the turkey",
+     "bin": "walk"
+    },
+    {
+     "id": "duck",
+     "e": "🦆",
+     "t": "the duck",
+     "bin": "swim"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🪁 Is she flying a kite?",
+    "options": [
+     {
+      "emoji": "✅",
+      "text": "Yes, she is."
+     },
+     {
+      "emoji": "❌",
+      "text": "No, she isn't."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fm1-kite"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🏊 Is he climbing?",
+    "options": [
+     {
+      "text": "No, he isn't. He's swimming."
+     },
+     {
+      "text": "Yes, he is."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fm1-climb"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "chicken",
+      "🐔"
+     ],
+     [
+      "goat",
+      "🐐"
+     ],
+     [
+      "cow",
+      "🐄"
+     ],
+     [
+      "duck",
+      "🦆"
+     ]
+    ],
+    "id": "g3en2-fm1-words"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make the word: horse",
+    "items": [
+     "h",
+     "o",
+     "r",
+     "s",
+     "e"
+    ],
+    "id": "g3en2-fm1-spell"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Great! Play a mime game with your friend: Is he running?",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Fun on the farm",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🐄 What's this?",
+     "options": [
+      {
+       "text": "cow"
+      },
+      {
+       "text": "goat"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fm1-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "🐝 Is it flying?",
+     "options": [
+      {
+       "text": "Yes, it is."
+      },
+      {
+       "text": "No, it isn't."
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fm1-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "🐴🐴 two …",
+     "options": [
+      {
+       "text": "horses"
+      },
+      {
+       "text": "horse"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fm1-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "🚶 Is she running?",
+     "options": [
+      {
+       "text": "No, she isn't. She's walking."
+      },
+      {
+       "text": "Yes, she is."
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fm1-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "🦃 This is a turkey.",
+     "answer": true,
+     "id": "g3en2-fm1-quiz-5"
+    }
+   ]
+  }
+ ]
+}

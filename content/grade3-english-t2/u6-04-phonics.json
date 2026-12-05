@@ -1,0 +1,406 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Read how to make a Zarb oven.",
+  "Talk about possession: Whose … is this? It's mine/his.",
+  "Hear and say cl, fl and sl."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! Families in Jordan like to cook Zarb when they go camping. Yum!",
+   "title": "Zarb",
+   "emoji": "🔥"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Zarb",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Zarb",
+     "say": "Let's cook Zarb!",
+     "emoji": "🔥",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🕳️",
+       "text": "hole"
+      },
+      {
+       "emoji": "🔥",
+       "text": "fire"
+      },
+      {
+       "emoji": "🥩",
+       "text": "grills"
+      },
+      {
+       "emoji": "🫕",
+       "text": "lid"
+      }
+     ],
+     "say": "Make a hole. Make a fire. Put the grills on the fire. Put a lid on and cook!",
+     "stop": {
+      "id": "g3en2-fr4-v1",
+      "type": "choice",
+      "prompt": "What do you make first?",
+      "options": [
+       {
+        "emoji": "🕳️",
+        "text": "a hole"
+       },
+       {
+        "emoji": "🫕",
+        "text": "a lid"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Tasty!",
+     "say": "Enjoy the food with rice and salad. Tasty!",
+     "emoji": "🍚"
+    },
+    {
+     "kind": "title",
+     "text": "Whose is this?",
+     "say": "Whose torch is this? Is it yours? Yes, it's mine.",
+     "emoji": "🔦"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🧼",
+       "text": "clean"
+      },
+      {
+       "emoji": "🚩",
+       "text": "flag"
+      },
+      {
+       "emoji": "😴",
+       "text": "sleep"
+      }
+     ],
+     "say": "cl: clean. fl: flag. sl: sleep.",
+     "stop": {
+      "id": "g3en2-fr4-v2",
+      "type": "choice",
+      "prompt": "🚩 flag starts with …",
+      "options": [
+       {
+        "text": "fl"
+       },
+       {
+        "text": "cl"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! The slug sleeps on a clean flip flop!",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "Families in Jordan often like to cook Zarb when they go camping in the desert or countryside. It's a traditional type of barbecue.\nHow do you make a Zarb oven?\n1. Make a hole and put the metal barrel in the hole.\n2. Make a fire in the barrel.\n3. Put two grills on top of the fire. Put vegetables on the top grill and meat on the bottom grill.\n4. Put a lid on the oven and cook!\n5. Then, enjoy the food with rice and salad. Tasty!",
+   "title": "Culture: Zarb",
+   "emoji": "🍖"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the steps in order.",
+    "items": [
+     "🕳️ Make a hole.",
+     "🔥 Make a fire.",
+     "🥩 Put the grills on the fire.",
+     "🫕 Put a lid on and cook!"
+    ],
+    "id": "g3en2-fr4-zarb"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "The vegetables go on the …",
+    "options": [
+     {
+      "text": "top grill"
+     },
+     {
+      "text": "bottom grill"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fr4-where"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "We enjoy Zarb with …",
+    "options": [
+     {
+      "text": "rice and salad"
+     },
+     {
+      "text": "ice cream"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fr4-eat"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Whose torch is this? Is it yours?\nNo, it isn't. It's his.\nYes, it's mine.\nYou're right. This one is fancy. Mine is plain. I'm sorry.",
+   "title": "English in action: talking about possession",
+   "emoji": "🔦"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Whose torch is this? Is it yours? ✅",
+    "options": [
+     {
+      "text": "Yes, it's mine."
+     },
+     {
+      "text": "It's his."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fr4-whose"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Is it yours? ❌ (It's Sami's.)",
+    "options": [
+     {
+      "text": "No, it isn't. It's his."
+     },
+     {
+      "text": "Yes, it's mine."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fr4-his"
+   }
+  },
+  {
+   "type": "say",
+   "text": "cl: clean, cliff\nfl: flag, flip flop\nsl: sleep, slug",
+   "title": "Phonics: cl, fl, sl",
+   "emoji": "🔤"
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: cl, fl or sl?",
+   "say": "Listen to each word. Which sound has it got? Put it with its letters.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Listen again. Which sound can you hear?",
+    "clean": "clean: cl.",
+    "cliff": "cliff: cl.",
+    "flag": "flag: fl.",
+    "flip flop": "flip flop: fl.",
+    "sleep": "sleep: sl.",
+    "slug": "slug: sl."
+   },
+   "tasks": [
+    {
+     "id": "cl",
+     "t": "cl"
+    },
+    {
+     "id": "fl",
+     "t": "fl"
+    },
+    {
+     "id": "sl",
+     "t": "sl"
+    }
+   ],
+   "bins": [
+    {
+     "id": "cl",
+     "e": "cl",
+     "t": ""
+    },
+    {
+     "id": "fl",
+     "e": "fl",
+     "t": ""
+    },
+    {
+     "id": "sl",
+     "e": "sl",
+     "t": ""
+    }
+   ],
+   "items": [
+    {
+     "id": "clean",
+     "e": "🧼",
+     "t": "clean",
+     "bin": "cl"
+    },
+    {
+     "id": "cliff",
+     "e": "🏔️",
+     "t": "cliff",
+     "bin": "cl"
+    },
+    {
+     "id": "flag",
+     "e": "🚩",
+     "t": "flag",
+     "bin": "fl"
+    },
+    {
+     "id": "flip flop",
+     "e": "🩴",
+     "t": "flip flop",
+     "bin": "fl"
+    },
+    {
+     "id": "sleep",
+     "e": "😴",
+     "t": "sleep",
+     "bin": "sl"
+    },
+    {
+     "id": "slug",
+     "e": "🐌",
+     "t": "slug",
+     "bin": "sl"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "say",
+   "text": "The slug sleeps on a clean flip flop on a cliff.",
+   "title": "Tongue twister",
+   "emoji": "😜"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete the word.",
+    "sentence": "🚩 ___ag",
+    "options": [
+     "fl",
+     "sl"
+    ],
+    "answer": 0,
+    "id": "g3en2-fr4-flag"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Project: make a recipe book of popular camping food. Sajiyeh: 1. Fry meat and onions. 2. Add peppers. 3. Chop tomatoes. Add the tomatoes. 4. Eat with yoghurt and bread.",
+   "title": "Project",
+   "emoji": "📒"
+  },
+  {
+   "type": "say",
+   "text": "Great job! Make a class recipe book and share it.",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Phonics",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🐌 slug starts with …",
+     "options": [
+      {
+       "text": "sl"
+      },
+      {
+       "text": "cl"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fr4-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "🧼 clean starts with …",
+     "options": [
+      {
+       "text": "cl"
+      },
+      {
+       "text": "fl"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fr4-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "Whose shampoo is this? It's ___.",
+     "options": [
+      {
+       "text": "mine"
+      },
+      {
+       "text": "me"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fr4-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "Zarb is a type of …",
+     "options": [
+      {
+       "text": "barbecue"
+      },
+      {
+       "text": "tent"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fr4-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "You make a fire in the barrel.",
+     "answer": true,
+     "id": "g3en2-fr4-quiz-5"
+    }
+   ]
+  }
+ ]
+}
