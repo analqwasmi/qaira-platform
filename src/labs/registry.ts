@@ -54,6 +54,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g3-arabic-t2", format: "lesson", title: { ar: "العربية لغتي · الصف الثالث · الفصل الثاني", en: "Grade 3 Arabic · Term 2" }, subject: { ar: "لغة عربية", en: "Arabic" },
+    grades: { ar: "الصف الثالث", en: "Grade 3" }, minutes: 480,
+    summary: { ar: "الفصل الثاني من «العربية لغتي» للصف الثالث بالترتيب: كنز الأمانة، وأحرس بلدي، وقصص عالميّة، وأزرع أرضي، وطرائف ونوادر. لكلّ وحدة استماع وتحدّث، وقصّة قراءة بطلاقة وفهم مع نشيدها وقصّة إضافيّة من كتاب التمارين، وكتابة وإملاء وخطّ نسخ وأشكال كتابيّة (بطاقات التهنئة والوصف والشكر والدعوة والرسالة)، وأبني لغتي، مع أنشطة تصنيف تفاعليّة: علامات الترقيم، والهمزات الثلاث، والألف الفارقة، وحروف العطف، والنفي والنهي، وكلّ درس بفيديو من QAIRA.", en: "Term 2 of the Jordanian Grade 3 Arabic book, in order: the treasure of honesty, guarding my country, world stories, I plant my land, and funny tales. Each unit has listening, speaking, a reading story with its song plus an extra story from the exercise book, writing, dictation, naskh handwriting and written forms (greeting, description, thank-you and invitation cards and a letter), and grammar patterns, with interactive sorting activities and a QAIRA-made video per lesson (Arabic only)." },
+    objectives: [{ ar: "يميّز همزات الوصل والقطع والمدّ والألف الفارقة", en: "Hamza types and the separating alif" }, { ar: "يستعمل حروف العطف وأساليب النفي والنهي والنداء والتمنّي", en: "Conjunctions, negation, prohibition, vocative and wishing" }, { ar: "يكتب البطاقات والرسالة مكتملة العناصر", en: "Write cards and a letter with all their parts" }],
+    sample: true,
+  },
+  {
     slug: "g2-arabic-t2", format: "lesson", title: { ar: "العربية لغتي · الصف الثاني · الفصل الثاني", en: "Grade 2 Arabic · Term 2" }, subject: { ar: "لغة عربية", en: "Arabic" },
     grades: { ar: "الصف الثاني", en: "Grade 2" }, minutes: 450,
     summary: { ar: "الفصل الثاني من «العربية لغتي» للصف الثاني بالترتيب: مدن بلدي، وبرنامجي المفضّل، ومن القصص العالميّة، والرياضة حياة، والصدق ينجي. لكلّ وحدة استماع وتحدّث، وقصّة قراءة بطلاقة وفهم مع نشيدها، وكتابة وإملاء وخطّ نسخ، وأبني لغتي، مع أنشطة تفاعليّة: خريطة الأردنّ، وتصنيف همزتي الوصل والقطع والتنوين وعلامات الترقيم، وكلّ درس بفيديو من QAIRA.", en: "Term 2 of the Jordanian Grade 2 Arabic book, in order: my country's cities, my favourite programme, world stories, sport is life and honesty saves. Each unit has listening, speaking, a reading story with its song, writing, dictation and naskh handwriting, and grammar patterns, with interactive activities (a Jordan map, sorting hamza types, tanween and punctuation) and a QAIRA-made video per lesson (Arabic only)." },
