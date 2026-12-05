@@ -153,4 +153,8 @@
 .kv-w-glow { animation: kv-w-glow 3s ease-in-out infinite; }
 @keyframes kv-w-bubble { 0% { transform: translateY(0); opacity: 0; } 20% { opacity: 1; } 100% { transform: translateY(-34px); opacity: 0; } }
 .kv-w-bubble { animation: kv-w-bubble 2.1s ease-in infinite; }
+@keyframes kv-w-flow { to { stroke-dashoffset: -28; } }
+.kv-w-flow { animation: kv-w-flow 1.2s linear infinite; }
+@keyframes kv-w-ripple { from { r: 4; opacity: .9; } to { r: 16; opacity: 0; } }
+.kv-w-ripple { animation: kv-w-ripple 2.1s ease-out infinite; }
 @media (prefers-reduced-motion: reduce) { [class*="kv-w-"] { animation: none !important; } }

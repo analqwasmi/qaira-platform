@@ -8,6 +8,7 @@
 import { useState, type ReactNode } from "react";
 import type { SApi } from "./SocialLabs";
 import { Planet, Starfield, Sun, useClock } from "./space";
+import { Relief, smoothPath } from "./mapfx";
 
 const Btn = ({ on, onClick, children }: { on?: boolean; onClick: () => void; children: ReactNode }) => (
   <button type="button" onClick={onClick}
@@ -118,25 +119,13 @@ const JO: [number, number][] = [[35.57, 32.64], [35.8, 32.72], [36.1, 32.52], [3
 const KEY_N: Record<string, [string, string]> = { brown: ["#8a5527", "المرتفعاتُ الجبليّة"], yellow: ["#e3bb6a", "الهضاب"], green: ["#6aad50", "السهول"], blue: ["#4a9fd6", "المسطّحاتُ المائيّة"] };
 const KEY_P: Record<string, [string, string]> = { border: ["#7c2d12", "الحدودُ السياسيّة"], capital: ["#e11d48", "العاصمة"], city: ["#1f2937", "مدنٌ رئيسة"], water: ["#38bdf8", "مسطّحاتٌ مائيّة"] };
 const CITIES: [number, number, string][] = [[35.85, 32.55, "إربد"], [36.09, 32.07, "الزرقاء"], [35.7, 31.18, "الكرك"], [35.6, 30.84, "الطفيلة"], [35.73, 30.19, "معان"], [35.0, 29.53, "العقبة"]];
-/* shared relief look: a hillshade made from noise lit from the north-west, multiplied over the colours */
-export function Relief({ id, scale = 5, freq = 0.03 }: { id: string; scale?: number; freq?: number }) {
-  return (<filter id={id} x="0" y="0" width="100%" height="100%">
-    <feTurbulence type="fractalNoise" baseFrequency={freq} numOctaves="5" seed="7" result="n" />
-    <feDiffuseLighting in="n" surfaceScale={scale} lightingColor="#fff" result="l"><feDistantLight azimuth="315" elevation="42" /></feDiffuseLighting>
-    <feComposite in="l" in2="SourceGraphic" operator="in" result="lc" />
-    <feBlend in="SourceGraphic" in2="lc" mode="multiply" />
-  </filter>);
-}
 const MOUNT: [number, number][] = [[35.62, 32.62], [35.8, 32.7], [35.95, 32.4], [36.0, 31.5], [35.85, 30.6], [35.6, 29.8], [35.1, 29.45], [35.03, 29.62], [35.36, 30.5], [35.47, 31.1], [35.6, 31.75], [35.62, 32.35]];
 const VALLEY: [number, number][] = [[35.57, 32.64], [35.62, 32.62], [35.62, 32.35], [35.6, 31.75], [35.47, 31.1], [35.36, 30.5], [35.03, 29.62], [35.0, 29.6], [35.33, 30.5], [35.42, 31.1], [35.55, 31.75], [35.55, 32.4]];
 const PLAIN: [number, number][] = [[35.62, 32.62], [35.8, 32.72], [36.1, 32.52], [36.48, 32.38], [36.4, 32.22], [36.05, 32.28], [35.86, 32.38], [35.7, 32.45]];
 const DEAD: [number, number][] = [[35.5, 31.78], [35.58, 31.75], [35.6, 31.5], [35.55, 31.2], [35.48, 31.05], [35.4, 31.2], [35.42, 31.5], [35.46, 31.7]];
 const MED: [number, number][] = [[32.9, 33.6], [35.1, 33.6], [34.95, 32.8], [34.7, 32.1], [34.4, 31.5], [34.2, 31.3], [33.6, 31.1], [32.9, 31.1]];
 const AQABA: [number, number][] = [[34.96, 29.36], [35.0, 29.55], [34.9, 29.5], [34.7, 29.0], [34.6, 28.6], [34.9, 28.6], [35.05, 29.0]];
-const smooth = (a: [number, number][]) => { const q = a.map(([lo, la]) => JP(lo, la)); let d = `M${q[0][0]} ${q[0][1]}`;
-  for (let i = 0; i < q.length; i++) { const p0 = q[(i - 1 + q.length) % q.length], p1 = q[i], p2 = q[(i + 1) % q.length], p3 = q[(i + 2) % q.length];
-    d += ` C${p1[0] + (p2[0] - p0[0]) / 14} ${p1[1] + (p2[1] - p0[1]) / 14} ${p2[0] - (p3[0] - p1[0]) / 14} ${p2[1] - (p3[1] - p1[1]) / 14} ${p2[0]} ${p2[1]}`; }
-  return d + "Z"; };
+const smooth = (a: [number, number][]) => smoothPath(a.map(([lo, la]) => JP(lo, la)));
 function MaptypeLab(a: SApi) {
   const [mode, setMode] = useState<"nat" | "pol">(a.has("brown") ? "nat" : "pol"), [on, setOn] = useState<string | null>(null);
   const t = useClock(true);

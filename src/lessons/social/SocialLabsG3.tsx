@@ -11,6 +11,8 @@
 import { useState, type ReactNode } from "react";
 import { chime } from "../speak";
 import type { SApi } from "./SocialLabs";
+import { Relief } from "./mapfx";
+import "../kids-video.css";
 
 const Btn = ({ on, off, onClick, children }: { on?: boolean; off?: boolean; onClick: () => void; children: ReactNode }) => (
   <button type="button" onClick={onClick} disabled={off}
@@ -85,28 +87,56 @@ function LandformsLab(a: SApi) {
   const keys = Object.keys(FORMS).filter((k) => a.has(k));
   const [on, setOn] = useState<string | null>(null);
   const pick = (k: string) => { if (!a.has(k)) return; setOn(k); a.mark(k); a.say(k); };
-  const g = (k: string) => ({ onClick: () => pick(k), style: { cursor: "pointer", opacity: on === null || on === k ? 1 : 0.35, transition: "opacity .3s" } });
+  const g = (k: string) => ({ onClick: () => pick(k), style: { cursor: "pointer", opacity: on === null || on === k ? 1 : 0.45, transition: "opacity .3s" },
+    filter: on === k ? "url(#lfhi)" : undefined });
   return (<>
-    <svg viewBox="0 0 640 340" className="w-full select-none rounded-2xl" style={{ background: "#cfe8ff" }}>
-      <E x={590} y={40} s={40}>☀️</E>
+    <svg viewBox="0 0 640 340" className="w-full select-none rounded-2xl">
+      <defs>
+        <linearGradient id="lfsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#5ea9e6" /><stop offset=".7" stopColor="#bfe0f5" /><stop offset="1" stopColor="#f3ead2" /></linearGradient>
+        <linearGradient id="lfocean" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#1f6fb0" /><stop offset="1" stopColor="#0b3a6b" /></linearGradient>
+        <linearGradient id="lfsea" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#3fa0dc" /><stop offset="1" stopColor="#1f6fb0" /></linearGradient>
+        <linearGradient id="lfgrass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#8cc36a" /><stop offset="1" stopColor="#5c9a45" /></linearGradient>
+        <linearGradient id="lfsand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#f2d59a" /><stop offset="1" stopColor="#d9ae66" /></linearGradient>
+        <linearGradient id="lfrock" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#a79f94" /><stop offset="1" stopColor="#7d756b" /></linearGradient>
+        <linearGradient id="lfplat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#c8743a" /><stop offset="1" stopColor="#8f4a1f" /></linearGradient>
+        <linearGradient id="lfriver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#8fd3ff" /><stop offset="1" stopColor="#3b9be0" /></linearGradient>
+        <Relief id="lfrel" scale={4} freq={0.04} /><Relief id="lfrel2" scale={2} freq={0.06} />
+        <filter id="lfhi"><feDropShadow dx="0" dy="0" stdDeviation="5" floodColor="#fff7c2" floodOpacity="1" /></filter>
+      </defs>
+      <rect width="640" height="340" fill="url(#lfsky)" />
+      <circle cx="590" cy="44" r="36" fill="#fff3b0" opacity=".35" /><circle cx="590" cy="44" r="18" fill="#ffe27a" />
+      {[0, 1].map((i) => <g key={i} className="kv-cloud" style={{ animationDuration: `${60 + i * 30}s`, animationDelay: `${-i * 25}s` }}>
+        <g transform={`translate(0 ${30 + i * 26}) scale(${1 - i * 0.3})`} fill="#fff" opacity=".9"><ellipse cx="40" cy="12" rx="34" ry="11" /><ellipse cx="62" cy="4" rx="22" ry="13" /><ellipse cx="84" cy="12" rx="22" ry="9" /></g></g>)}
+      {/* far hills */}
+      <path d="M140 205 Q260 150 380 190 T640 180 L640 210 L140 210Z" fill="#9bbfa0" opacity=".6" />
       {/* ground */}
-      <path d="M150 200 L640 200 L640 340 L230 340 Z" fill="#a3d977" />
-      <g {...g("ocean")}><path d="M0 170 L170 190 L230 340 L0 340 Z" fill="#1d4ed8" />
-        {[0, 1, 2].map((i) => <path key={i} d={`M${20 + i * 50} ${250 + i * 25} q12 -7 24 0`} fill="none" stroke="#93c5fd" strokeWidth="3" />)}</g>
-      <g {...g("sea")}><path d="M170 190 Q230 230 250 280 Q260 320 300 340 L230 340 Z" fill="#3b82f6" /></g>
-      <g {...g("mountain")}><path d="M150 205 L215 60 L280 205 Z" fill="#8d8a85" /><path d="M200 94 L215 60 L230 94 Z" fill="#fff" />
-        <path d="M240 205 L285 100 L330 205 Z" fill="#a8a29e" /></g>
-      <g {...g("valley")}><path d="M300 205 L320 245 L345 245 L365 205 Z" fill="#4d7c0f" /></g>
-      <path d="M340 205 L380 120 L400 205 Z" fill="#a8a29e" />
-      <g {...g("plateau")}><path d="M395 205 L415 125 L505 125 L525 205 Z" fill="#b45309" /><rect x="415" y="122" width="90" height="6" fill="#d97706" /></g>
-      <g {...g("plain")}><rect x="330" y="250" width="160" height="50" rx="10" fill="#65a30d" />
-        {[0, 1, 2, 3, 4].map((i) => <E key={i} x={350 + i * 30} y={275} s={18}>🌾</E>)}</g>
-      <g {...g("desert")}><path d="M520 205 L640 205 L640 340 L500 340 Z" fill="#f4d58d" />
-        <path d="M520 290 q30 -25 60 0 q30 -25 60 0" fill="none" stroke="#d4a64a" strokeWidth="4" /><E x={585} y={250} s={30}>🐪</E></g>
-      <g {...g("river")}><path d="M300 215 C290 250 270 280 255 300" fill="none" stroke="#38bdf8" strokeWidth="10" strokeLinecap="round" /></g>
-      <g {...g("spring")}><circle cx="300" cy="215" r="12" fill="#7dd3fc" stroke="#0284c7" strokeWidth="3" /><E x={300} y={196} s={18}>💧</E></g>
-      <g {...g("lake")}><ellipse cx="430" cy="318" rx="55" ry="16" fill="#60a5fa" stroke="#1d4ed8" strokeWidth="2" /></g>
-      {on && <g pointerEvents="none"><rect x="20" y="16" width="150" height="40" rx="20" fill="#fff" stroke="#1f2937" strokeWidth="2" /><Tx x={95} y={36} s={20}>{FORMS[on]}</Tx></g>}
+      <g filter="url(#lfrel2)"><path d="M150 200 L640 200 L640 340 L230 340 Z" fill="url(#lfgrass)" /></g>
+      <g {...g("ocean")}><path d="M0 170 L170 190 L230 340 L0 340 Z" fill="url(#lfocean)" />
+        {[0, 1, 2, 3].map((i) => <path key={i} className="kv-w-wave" style={{ animationDuration: `${6 + i}s` }} d={`M${-20} ${205 + i * 30} ${"q12 -6 24 0 ".repeat(9)}`} fill="none" stroke="#8cc8f0" strokeOpacity=".6" strokeWidth="2" />)}
+        <g transform="translate(0 62) scale(.42 1)"><g className="kv-w-boat" style={{ animationDuration: "40s" }}><g transform="scale(1.9 .8)"><path d="M0 0 L30 0 L25 8 L5 8Z" fill="#6b4226" /><path d="M14 0 L14 -26 L28 -3Z" fill="#fff" /></g></g></g></g>
+      <g {...g("sea")}><path d="M170 190 Q230 230 250 280 Q260 320 300 340 L230 340 Z" fill="url(#lfsea)" />
+        <path d="M178 200 Q228 236 246 280" fill="none" stroke="#fff" strokeOpacity=".5" strokeWidth="2" strokeDasharray="6 8" /></g>
+      <g {...g("mountain")} >
+        <g filter="url(#lfrel)"><path d="M150 205 L215 60 L280 205 Z" fill="url(#lfrock)" /><path d="M240 205 L285 100 L330 205 Z" fill="url(#lfrock)" /></g>
+        <path d="M215 60 L280 205 L230 205 Z" fill="#000" opacity=".18" /><path d="M285 100 L330 205 L295 205 Z" fill="#000" opacity=".18" />
+        <path d="M200 94 L215 60 L230 94 L222 88 L214 98 L207 89 Z" fill="#fff" /><path d="M276 120 L285 100 L294 120 L286 115 Z" fill="#fff" opacity=".9" /></g>
+      <g {...g("valley")}><path d="M300 205 L320 245 L345 245 L365 205 Z" fill="#3f6e1c" /><path d="M300 205 L320 245 L326 245 L310 205Z" fill="#000" opacity=".2" /></g>
+      <g filter="url(#lfrel)"><path d="M340 205 L380 120 L400 205 Z" fill="url(#lfrock)" /></g><path d="M380 120 L400 205 L386 205Z" fill="#000" opacity=".18" />
+      <g {...g("plateau")}><g filter="url(#lfrel)"><path d="M395 205 L415 125 L505 125 L525 205 Z" fill="url(#lfplat)" /></g>
+        <path d="M415 125 L505 125 L500 133 L420 133Z" fill="#e0a25c" /><path d="M505 125 L525 205 L512 205 L498 133Z" fill="#000" opacity=".2" />
+        {[150, 170, 188].map((y) => <path key={y} d={`M${410 + (205 - y) * 0.05} ${y} h${100}`} stroke="#6e3412" strokeOpacity=".35" />)}</g>
+      <g {...g("plain")}><rect x="330" y="250" width="160" height="50" rx="10" fill="#7fae3c" />
+        {Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${336 + i * 18} 296 q4 -22 8 -36`} stroke="#d9b44a" strokeWidth="3" fill="none" className="kv-w-sway" />)}
+        {Array.from({ length: 9 }, (_, i) => <ellipse key={`h${i}`} cx={344 + i * 18} cy="262" rx="3" ry="7" fill="#e8c55a" className="kv-w-sway" />)}</g>
+      <g {...g("desert")}><path d="M520 205 L640 205 L640 340 L500 340 Z" fill="url(#lfsand)" />
+        <path d="M505 300 q35 -30 70 0 q30 -26 65 -4" fill="#e7bd77" /><path d="M520 250 q30 -18 60 0 q30 -18 60 0" fill="none" stroke="#c99a52" strokeWidth="2" />
+        <g transform="translate(560 248) scale(.75)" fill="#5a3a20"><path d="M0 0 q6 -12 14 -10 q4 -10 12 -2 q8 -4 10 4 l6 -6 q4 2 2 6 l-6 6 l0 14 l-3 0 l-1 -12 l-14 0 l-1 12 l-3 0 l0 -12 l-8 0 l-1 12 l-3 0z" /></g></g>
+      <g {...g("river")}><path d="M300 215 C290 250 270 280 255 300" fill="none" stroke="url(#lfriver)" strokeWidth="10" strokeLinecap="round" />
+        <path d="M300 215 C290 250 270 280 255 300" fill="none" stroke="#fff" strokeOpacity=".6" strokeWidth="2" strokeDasharray="5 9" className="kv-w-flow" /></g>
+      <g {...g("spring")}><circle cx="300" cy="215" r="12" fill="#9fdcff" stroke="#2f86c6" strokeWidth="2" />
+        {[0, 1, 2].map((i) => <circle key={i} cx="300" cy="215" r="5" fill="none" stroke="#fff" strokeWidth="1.5" className="kv-w-ripple" style={{ animationDelay: `${i * 0.7}s` }} />)}</g>
+      <g {...g("lake")}><ellipse cx="430" cy="318" rx="55" ry="16" fill="url(#lfsea)" stroke="#d9c99a" strokeWidth="3" /><ellipse cx="418" cy="314" rx="22" ry="4" fill="#fff" opacity=".35" /></g>
+      {on && <g pointerEvents="none"><rect x="20" y="16" width="150" height="40" rx="20" fill="#fffaf0" fillOpacity=".95" stroke="#1f2937" strokeWidth="2" /><Tx x={95} y={36} s={20}>{FORMS[on]}</Tx></g>}
     </svg>
     <div className="mt-4 flex flex-wrap justify-center gap-2">
       {keys.map((k) => <Btn key={k} on={on === k} onClick={() => pick(k)}>{a.done.has(k) ? "✓ " : ""}{FORMS[k]}</Btn>)}
