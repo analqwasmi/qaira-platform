@@ -1,9 +1,10 @@
 "use client";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Step } from "./schema";
-import { Backdrop, Confetti, Mascot, PALS, RoundBtn, palVars, sfx } from "./AnimVideo";
+import { Confetti, Mascot, PALS, RoundBtn, palVars, sfx } from "./AnimVideo";
 import { Hl } from "./Hl";
 import "./kids-video.css";
+import { World, isWorld, pickWorld, textSeed } from "./worlds";
 
 type Song = Extract<Step, { type: "song" }>;
 const L = (lang: "ar" | "en", ar: string, en: string) => (lang === "ar" ? ar : en);
@@ -83,6 +84,9 @@ export default function SongStep({ s, lang, onNext }: { s: Song; lang: "ar" | "e
   const lit = Math.floor(frac * ws.length + 0.25);
   const chorus = !!line?.chorus;
   const block = s.lines.slice(0, k + 1).filter((l, i, a) => l.chorus && !a[i - 1]?.chorus).length; // chorus count so far
+  const wtext = useMemo(() => `${s.title} ${s.lines.map((l) => l.t).join(" ")}`, [s]);
+  const world = useMemo(() => (isWorld(s.world) ? s.world : pickWorld(wtext, s.lines.length)), [s, wtext]);
+  const wv = useMemo(() => textSeed(wtext), [wtext]);
   const p = PALS[(chorus ? 3 + block : k < 0 ? 0 : 1 + Math.floor(k / 4)) % PALS.length];
 
   // clock
@@ -133,7 +137,7 @@ export default function SongStep({ s, lang, onNext }: { s: Song; lang: "ar" | "e
       <h3 className="display mb-4 text-center text-3xl">🎵 {s.title}</h3>
       <div className="kv relative aspect-video overflow-clip rounded-[28px] shadow-[0_10px_0_rgba(0,0,0,.08),0_20px_40px_rgba(30,60,120,.18)] ring-[6px] ring-white"
         dir="rtl" style={{ containerType: "size", ...palVars(p) }}>
-        <Backdrop p={p} seed={(k + 1) % PALS.length} />
+        <World name={world} shot={k + 1} v={wv} />
 
         {state !== "idle" && notes.map((n, i) => (
           <span key={i} className="kv-note absolute bottom-[8cqh] font-bold" aria-hidden

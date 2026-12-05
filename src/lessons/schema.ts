@@ -141,7 +141,7 @@ export type MathKind = "digit" | "count" | "frame" | "line" | "eq" | "cmp" | "bl
 export type Step =
   | { type: "say"; title?: string; text: string; say?: string; audio?: string; image?: string; emoji?: string; art?: string } // art = name of a QAIRA illustration (src/lessons/art)
   | { type: "video"; src: string; poster?: string; caption?: string; stops: { at: number; q: Question }[] }
-  | { type: "anim"; title?: string; scenes: Scene[] }
+  | { type: "anim"; title?: string; scenes: Scene[]; world?: string }
   | { type: "question"; q: Question }
   | { type: "quiz"; title?: string; questions: Question[]; pass?: number }
   /** A sung song shown as an animated lyric video (lesson opener / unit review). Without `audio` it plays an
@@ -155,7 +155,7 @@ export type Step =
       mode?: string; bins?: { id: string; t: string; e: string }[]; items?: { id: string; t: string; e: string; bin: string }[];
       /* show each spoken result line under the activity too (Grade 2 readers) */
       caption?: boolean }
-  | { type: "song"; title: string; kind: "lesson" | "unit"; lines: { t: string; chorus?: boolean }[]; bpm: number; audio?: string; times?: number[] };
+  | { type: "song"; title: string; world?: string; kind: "lesson" | "unit"; lines: { t: string; chorus?: boolean }[]; bpm: number; audio?: string; times?: number[] };
 
 export type Lesson = { v: 1; lang: "ar" | "en"; objectives?: string[]; steps: Step[] };
 

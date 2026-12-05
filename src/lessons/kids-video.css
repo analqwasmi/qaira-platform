@@ -116,3 +116,41 @@
 .kv-note { animation: kv-note 5s ease-out infinite; }
 @keyframes kv-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @keyframes kv-fill { from { height: 0; } }
+
+/* ---------- scene worlds (worlds.tsx) ---------- */
+.kv-scrim { background: radial-gradient(ellipse 62% 58% at 50% 46%, rgba(255,255,255,.38), rgba(255,255,255,0) 72%); }
+.kv-w-cam { transition: transform 1.2s ease; animation: kv-w-pan 30s ease-in-out infinite alternate; }
+@keyframes kv-w-pan { from { translate: -6px 0; } to { translate: 6px 0; } }
+@keyframes kv-w-wave { from { transform: translateX(0); } to { transform: translateX(-40px); } }
+.kv-w-wave { animation: kv-w-wave linear infinite; }
+@keyframes kv-w-boat { 0% { transform: translate(-40px, 150px) rotate(-2deg); } 50% { transform: translate(200px, 148px) rotate(2deg); } 100% { transform: translate(460px, 150px) rotate(-2deg); } }
+.kv-w-boat { animation: kv-w-boat 60s linear infinite; }
+@keyframes kv-w-birds { from { transform: translate(-60px, 0); } to { transform: translate(460px, -20px); } }
+.kv-w-birds { animation: kv-w-birds 28s linear infinite; }
+@keyframes kv-w-flap { 0%,100% { transform: scaleY(1); } 50% { transform: scaleY(.4); } }
+.kv-w-flap { transform-box: fill-box; transform-origin: center; animation: kv-w-flap .6s ease-in-out infinite; }
+@keyframes kv-w-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+.kv-w-float { animation: kv-w-float 8s ease-in-out infinite; }
+@keyframes kv-w-orbit { to { transform: rotate(360deg); } }
+.kv-w-orbit { animation: kv-w-orbit 26s linear infinite; }
+@keyframes kv-w-comet { 0% { transform: translate(-40px, 20px); opacity: 0; } 5% { opacity: 1; } 25% { transform: translate(260px, 110px); opacity: 0; } 100% { transform: translate(260px, 110px); opacity: 0; } }
+.kv-w-comet { animation: kv-w-comet 9s ease-in infinite; }
+@keyframes kv-w-walk { from { transform: translateX(-80px); } to { transform: translateX(480px); } }
+.kv-w-walk { animation: kv-w-walk 70s linear infinite; }
+@keyframes kv-w-shimmer { 0%,100% { opacity: .05; } 50% { opacity: .2; } }
+.kv-w-shimmer { animation: kv-w-shimmer 4s ease-in-out infinite; }
+@keyframes kv-w-beam { 0%,100% { opacity: .5; } 50% { opacity: 1; } }
+.kv-w-beam { animation: kv-w-beam 7s ease-in-out infinite; }
+@keyframes kv-w-car { from { transform: translateX(-60px); } to { transform: translateX(480px); } }
+@keyframes kv-w-car2 { from { transform: translateX(480px); } to { transform: translateX(-80px); } }
+.kv-w-car { animation: kv-w-car 11s linear infinite; }
+.kv-w-car2 { animation: kv-w-car2 15s linear infinite; animation-delay: -6s; }
+@keyframes kv-w-sway { 0%,100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+.kv-w-sway { transform-box: fill-box; transform-origin: bottom center; animation: kv-w-sway 5s ease-in-out infinite; }
+@keyframes kv-w-snow { from { transform: translate(0, 0); } to { transform: translate(-30px, 240px); } }
+.kv-w-snow { animation: kv-w-snow linear infinite; }
+@keyframes kv-w-glow { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+.kv-w-glow { animation: kv-w-glow 3s ease-in-out infinite; }
+@keyframes kv-w-bubble { 0% { transform: translateY(0); opacity: 0; } 20% { opacity: 1; } 100% { transform: translateY(-34px); opacity: 0; } }
+.kv-w-bubble { animation: kv-w-bubble 2.1s ease-in infinite; }
+@media (prefers-reduced-motion: reduce) { [class*="kv-w-"] { animation: none !important; } }

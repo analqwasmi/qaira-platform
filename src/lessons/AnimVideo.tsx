@@ -4,6 +4,7 @@
  * Look: rotating kid palettes, drifting clouds and sparkles, a talking mascot (قيرا), playful transitions, confetti. */
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import type { Question, Scene, Step } from "./schema";
+import { World, isWorld, pickWorld, textSeed } from "./worlds";
 import QuestionView from "./Question";
 import { stopSpeaking } from "./speak";
 import { Art } from "./art";
@@ -293,6 +294,9 @@ export default function AnimStep({ s, lang, onNext, record, start, unlocked }: {
 
   const sc = scenes[k];
   const p = PALS[k % PALS.length];
+  const wtext = useMemo(() => `${s.title ?? ""} ${scenes.map((x) => x.say ?? "").join(" ")}`, [s]); // eslint-disable-line react-hooks/exhaustive-deps
+  const world = useMemo(() => (isWorld(s.world) ? s.world : pickWorld(wtext, scenes.length)), [s, scenes, wtext]);
+  const wv = useMemo(() => textSeed(wtext), [wtext]);
   const go = (n: number) => { if (n <= furthest) { setK(n); setRun((r) => r + 1); setState("play"); } };
   const cheer = state === "end" || (state === "play" && (k === 0 || (!!sc.emoji && PRAISE.includes(sc.emoji))));
   const showMascot = state !== "stop" && !(state === "play" && sc.art);
@@ -302,10 +306,10 @@ export default function AnimStep({ s, lang, onNext, record, start, unlocked }: {
       {s.title && <h3 className="display mb-4 text-center text-3xl">{s.title}</h3>}
       <div className="kv relative aspect-video overflow-clip rounded-[28px] shadow-[0_10px_0_rgba(0,0,0,.08),0_20px_40px_rgba(30,60,120,.18)] ring-[6px] ring-white"
         dir={lang === "en" ? "ltr" : "rtl"} style={{ containerType: "size", ...palVars(p) }}>
-        <Backdrop p={state === "idle" ? PALS[0] : p} seed={state === "idle" ? 0 : k % PALS.length} />
+        <World name={world} shot={state === "idle" ? 0 : k} v={wv} />
         {state !== "idle" && (
           <div key={`${k}-${run}`} className={`absolute inset-0 ${sc.art ? "" : "pb-[13cqh]"} kv-in-${k % 3}`}>
-            {!sc.art && <Backdrop p={p} seed={k % PALS.length} />}
+            {!sc.art && <><World name={world} shot={k} v={wv} />{world !== "space" && world !== "night" && <div className="kv-scrim pointer-events-none absolute inset-0" />}</>}
             <div className="relative h-full"><Shot s={sc} p={p} i={k} /></div>
           </div>
         )}
