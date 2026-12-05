@@ -68,6 +68,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g2-science-t2", format: "lesson", title: { ar: "العلوم · الصف الثاني · الفصل الثاني", en: "Grade 2 Science · Term 2" }, subject: { ar: "علوم", en: "Science" },
+    grades: { ar: "الصف الثاني", en: "Grade 2" }, minutes: 230,
+    summary: { ar: "كتاب العلوم للصف الثاني، الفصل الثاني، بالترتيب: جسم الإنسان وصحّته، والصوت والضوء، والمادّة. في كلّ درس مختبر افتراضيّ: قلب ينبض ورئتان تتنفّسان، وأكواب الماء اليوميّة، وطبل يعلو صوته ويخفت، ومسطرة تهتزّ بنغمة حادّة وغليظة، ومصباح يمرّ ضوؤه عبر موادّ مختلفة، وميزان ذو كفّتين، وملاعق تسخن، وماء يتجمّد ويتبخّر، وكلّ درس بفيديو من QAIRA.", en: "The Jordanian Grade 2 science book, term 2, in order: the human body and health, sound and light, and matter. Every lesson has a virtual lab: a beating heart and breathing lungs, daily water cups, a drum played soft and loud, a ruler twanged high and low, a flashlight shone through different materials, a two-pan balance, spoons that heat up, and water that freezes and evaporates, with a QAIRA-made video per lesson (Arabic only)." },
+    objectives: [{ ar: "يسمّي أعضاء الجسم ووظائفها ويتّبع عادات صحّيّة", en: "Body organs, their jobs and healthy habits" }, { ar: "يصف خصائص الصوت ومصادر الضوء", en: "Properties of sound and sources of light" }, { ar: "يصف خصائص المادّة وحالاتها وتحوّلاتها", en: "Properties, states and changes of matter" }],
+    sample: true,
+  },
+  {
     slug: "g2-islamic-t2", format: "lesson", title: { ar: "التربية الإسلاميّة · الصف الثاني · الفصل الثاني", en: "Grade 2 Islamic Studies · Term 2" }, subject: { ar: "تربية إسلامية", en: "Islamic studies" },
     grades: { ar: "الصف الثاني", en: "Grade 2" }, minutes: 270,
     summary: { ar: "كتاب التربية الإسلاميّة للصف الثاني، الفصل الثاني، بالترتيب: القادر، وسور النصر وقريش والمسد والماعون مع قارئ المصحف (أستمع، أردّد، أحفظ) وتسميع بالميكروفون، والصلوات الخمس وركعاتها، ومهنة النبيّ ﷺ قبل البعثة، وأحاديث حسن الجوار وإتقان العمل، وحسن الخلق والصداقة واحترام المعلّم. في كلّ درس فيديو من QAIRA وأنشطة تصنيف للمواقف والسلوكيّات.", en: "The Jordanian Grade 2 Islamic studies book, term 2, in order: Allah the Able, the surahs An-Nasr, Quraysh, Al-Masad and Al-Ma'un on a Quran reader (listen, repeat, memorise) with a microphone recitation check, the five prayers and their rak'ahs, the Prophet's work before prophethood, hadiths on neighbours and doing work well, good manners, friendship and respecting the teacher, with a QAIRA-made video and sorting activities per lesson (Arabic only)." },

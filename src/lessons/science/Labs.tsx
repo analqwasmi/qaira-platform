@@ -3,36 +3,13 @@
  * Each lab has a few tasks (chips at the bottom); «التالي» unlocks when they are all done.
  * Every sentence a lab says comes from the lesson JSON (s.msgs), so it has a recording like any other line. */
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import { type Api, L, useLoop, Btn, Stage, E } from "./kit";
+import { G2_LABS } from "./LabsG2";
 import type { Step } from "../schema";
 import { speak, stopSpeaking, chime } from "../speak";
 import { SOCIAL_LABS } from "../social/SocialLabs";
 
 export type LabStep = Extract<Step, { type: "lab" }>;
-type Api = { say: (k: string) => void; mark: (k: string) => void; done: Set<string> };
-const L = (lang: "ar" | "en", ar: string, en: string) => (lang === "ar" ? ar : en);
-
-/** requestAnimationFrame loop while `on`; calls f(dt seconds, elapsed seconds). */
-function useLoop(on: boolean, f: (dt: number, t: number) => void) {
-  const fr = useRef(f); fr.current = f;
-  useEffect(() => {
-    if (!on) return;
-    let id = 0, last = performance.now(); const t0 = last;
-    const tick = (now: number) => { fr.current(Math.min(0.05, (now - last) / 1000), (now - t0) / 1000); last = now; id = requestAnimationFrame(tick); };
-    id = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(id);
-  }, [on]);
-}
-
-const Btn = ({ on, onClick, children, disabled }: { on?: boolean; onClick: () => void; children: ReactNode; disabled?: boolean }) => (
-  <button type="button" disabled={disabled} onClick={onClick}
-    className={`rounded-2xl border-2 px-4 py-2.5 text-lg transition disabled:opacity-40 ${on ? "border-ink bg-ink text-white" : "border-line bg-white hover:border-ink"}`}>{children}</button>
-);
-const Stage = ({ children, h = 320 }: { children: ReactNode; h?: number }) => (
-  <svg viewBox={`0 0 600 ${h}`} className="w-full select-none rounded-2xl" style={{ background: "#eef7ff" }}>{children}</svg>
-);
-const E = ({ x, y, s = 40, children, onClick, style }: { x: number; y: number; s?: number; children: string; onClick?: () => void; style?: React.CSSProperties }) => (
-  <text x={x} y={y} fontSize={s} textAnchor="middle" dominantBaseline="central" onClick={onClick} style={{ cursor: onClick ? "pointer" : undefined, ...style }}>{children}</text>
-);
 
 /* ------------------------------------------------------------------ 1. how things move */
 const PATHS: Record<string, (t: number) => [number, number]> = {
@@ -310,15 +287,15 @@ function StateLab({ say, mark }: Api) {
 const LABS: Record<string, (a: Api) => ReactNode> = {
   motion: (a) => <MotionLab {...a} />, force: (a) => <ForceLab {...a} />, magnet: (a) => <MagnetLab {...a} />, sky: (a) => <SkyLab {...a} />,
   seasons: (a) => <SeasonLab {...a} />, dune: (a) => <DuneLab {...a} />, tap: (a) => <TapLab {...a} />, material: (a) => <MaterialLab {...a} />,
-  states: (a) => <StateLab {...a} />,
+  states: (a) => <StateLab {...a} />, ...G2_LABS,
 };
 
 /** The lab step: intro line, the lab, the task chips, and «التالي» once every task is done. */
 export function LabStepView({ s, lang, onNext }: { s: LabStep; lang: "ar" | "en"; onNext: () => void }) {
-  const [done, setDone] = useState<Set<string>>(new Set());
+  const [done, setDone] = useState<Set<string>>(new Set()), [line, setLine] = useState("");
   useEffect(() => { speak(s.say, lang, s.audio); return () => stopSpeaking(); }, [s]); // eslint-disable-line react-hooks/exhaustive-deps
   const api: Api = {
-    say: (k) => s.msgs[k] && speak(s.msgs[k], lang, s.msgsAudio?.[k]),
+    say: (k) => { if (!s.msgs[k]) return; setLine(s.msgs[k]); speak(s.msgs[k], lang, s.msgsAudio?.[k]); },
     mark: (k) => setDone((d) => (d.has(k) ? d : new Set(d).add(k))),
     done,
   };
@@ -329,6 +306,8 @@ export function LabStepView({ s, lang, onNext }: { s: LabStep; lang: "ar" | "en"
       <h3 className="display mt-3 text-center text-3xl">{s.title}</h3>
       <p className="mx-auto mt-2 max-w-2xl text-center text-lg leading-relaxed">{s.say}</p>
       <div className="mt-5">{SOCIAL_LABS[s.kind] ? SOCIAL_LABS[s.kind]({ ...api, mode: s.mode, bins: s.bins, items: s.items, has: (k) => k in s.msgs, lang }) : LABS[s.kind]?.(api)}</div>
+      {/* Grade 2 children read: the lab's spoken line is also shown. */}
+      {line && s.kind in G2_LABS && <p className="mx-auto mt-4 max-w-2xl rounded-2xl bg-[#fff7e0] px-4 py-3 text-center text-lg leading-relaxed">{line}</p>}
       <div className="mt-5 flex flex-wrap justify-center gap-2">
         {s.tasks.map((t) => <span key={t.id} className={`rounded-full border px-3 py-1 text-sm ${done.has(t.id) ? "border-ok bg-ok/10 font-bold" : "border-line text-slate"}`}>{done.has(t.id) ? "✅" : "⬜"} {t.t}</span>)}
       </div>
