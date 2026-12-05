@@ -82,6 +82,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g3-science-t2", format: "lesson", title: { ar: "العلوم · الصف الثالث · الفصل الثاني", en: "Grade 3 Science · Term 2" }, subject: { ar: "علوم", en: "Science" },
+    grades: { ar: "الصف الثالث", en: "Grade 3" }, minutes: 235,
+    summary: { ar: "كتاب العلوم للصف الثالث، الفصل الثاني، بالترتيب: المادّة، والأرض ومكوّناتها، وسلامة الإنسان وصحّته، مع مراجعة كلّ وحدة وإثرائها. مختبرات افتراضيّة: جُسيمات المادّة في حالاتها الثلاث، وميزان ذو كفّتين بالعيارات، وفصل المخاليط بالمغناطيس والغربال والترشيح، وأشكال اليابسة والماء، وتكوّن الأحفورة، والحواسّ التي تنبّه إلى الخطر، والشارع الآمن. وفي كلّ درس فيديو من QAIRA.", en: "The Jordanian Grade 3 science book, term 2, in order: matter, the Earth and its parts, and human safety and health, with each unit's review and enrichment. Virtual labs: particles in the three states, a two-pan balance with gram masses, separating mixtures by magnet, sieve and filter, landforms and water, how a fossil forms, the senses that warn of danger, and a safe street, with a QAIRA-made video per lesson (Arabic only)." },
+    objectives: [{ ar: "يقارن حالات المادّة ويقيس الكتلة ويفصل المخاليط", en: "Compare states of matter, measure mass, separate mixtures" }, { ar: "يميّز أشكال اليابسة والماء ويصف تكوّن الأحافير", en: "Landforms, water bodies and how fossils form" }, { ar: "يحدّد مصادر الخطر ويتّبع السلوكات السليمة", en: "Hazard sources and safe behaviour" }],
+    sample: true,
+  },
+  {
     slug: "g2-math-t2", format: "lesson", title: { ar: "الرياضيات · الصف الثاني · الفصل الثاني", en: "Grade 2 Maths · Term 2" }, subject: { ar: "رياضيات", en: "Maths" },
     grades: { ar: "الصف الثاني", en: "Grade 2" }, minutes: 900,
     summary: { ar: "كتاب الرياضيات للصف الثاني، الفصل الثاني، بالترتيب: الضرب، والقسمة، والكسور والأشكال الهندسيّة، والزمن والنقود، والقياس. في كلّ درس فيديو من QAIRA بوقفات وأسئلة، وأدوات تفاعليّة: شبكات يلوّنها الطفل، وتوزيع الأشياء على الأطباق، وتحدّي السرعة في جداول الضرب والقسمة، وساعة تُضبط لأقرب 5 دقائق، والدنانير الأردنيّة الورقيّة والمعدنيّة، ومسطرة بالسنتيمتر، مع تمارين الكتاب واختبار كلّ وحدة.", en: "The Jordanian Grade 2 maths book, term 2, in order: multiplication, division, fractions and shapes, time and money, and measurement. Every lesson has a QAIRA-made video with stop questions and interactive tools: arrays to shade, sharing onto plates, a times-table speed drill, a clock set to 5 minutes, Jordanian notes and coins, and a centimetre ruler, plus workbook practice and a test per unit (Arabic only)." },

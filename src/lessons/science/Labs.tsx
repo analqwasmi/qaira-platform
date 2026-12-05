@@ -5,6 +5,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { type Api, L, useLoop, Btn, Stage, E } from "./kit";
 import { G2_LABS } from "./LabsG2";
+import { G3_LABS } from "./LabsG3";
 import type { Step } from "../schema";
 import { speak, stopSpeaking, chime } from "../speak";
 import { SOCIAL_LABS } from "../social/SocialLabs";
@@ -287,7 +288,7 @@ function StateLab({ say, mark }: Api) {
 const LABS: Record<string, (a: Api) => ReactNode> = {
   motion: (a) => <MotionLab {...a} />, force: (a) => <ForceLab {...a} />, magnet: (a) => <MagnetLab {...a} />, sky: (a) => <SkyLab {...a} />,
   seasons: (a) => <SeasonLab {...a} />, dune: (a) => <DuneLab {...a} />, tap: (a) => <TapLab {...a} />, material: (a) => <MaterialLab {...a} />,
-  states: (a) => <StateLab {...a} />, ...G2_LABS,
+  states: (a) => <StateLab {...a} />, ...G2_LABS, ...G3_LABS,
 };
 
 /** The lab step: intro line, the lab, the task chips, and «التالي» once every task is done. */
@@ -307,7 +308,7 @@ export function LabStepView({ s, lang, onNext }: { s: LabStep; lang: "ar" | "en"
       <p className="mx-auto mt-2 max-w-2xl text-center text-lg leading-relaxed">{s.say}</p>
       <div className="mt-5">{SOCIAL_LABS[s.kind] ? SOCIAL_LABS[s.kind]({ ...api, mode: s.mode, bins: s.bins, items: s.items, has: (k) => k in s.msgs, lang }) : LABS[s.kind]?.(api)}</div>
       {/* Grade 2 children read: the lab's spoken line is also shown (G2 science labs, or any step with caption). */}
-      {line && (s.kind in G2_LABS || s.caption) && <p className="mx-auto mt-4 max-w-2xl rounded-2xl bg-[#fff7e0] px-4 py-3 text-center text-lg leading-relaxed">{line}</p>}
+      {line && (s.kind in G2_LABS || s.kind in G3_LABS || s.caption) && <p className="mx-auto mt-4 max-w-2xl rounded-2xl bg-[#fff7e0] px-4 py-3 text-center text-lg leading-relaxed">{line}</p>}
       <div className="mt-5 flex flex-wrap justify-center gap-2">
         {s.tasks.map((t) => <span key={t.id} className={`rounded-full border px-3 py-1 text-sm ${done.has(t.id) ? "border-ok bg-ok/10 font-bold" : "border-line text-slate"}`}>{done.has(t.id) ? "✅" : "⬜"} {t.t}</span>)}
       </div>
