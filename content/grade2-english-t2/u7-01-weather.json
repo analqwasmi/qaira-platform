@@ -1,0 +1,405 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Name nine weather words.",
+  "Ask and answer: What's the weather like? It's …",
+  "Say what the weather isn't: It isn't …"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! Look at the sky! What's the weather like today?",
+   "title": "It's windy!",
+   "emoji": "🌬️"
+  },
+  {
+   "type": "anim",
+   "title": "Video: What's the weather like?",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "It's windy!",
+     "say": "Let's look at the weather!",
+     "emoji": "🌬️",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "☀️",
+       "text": "sunny"
+      },
+      {
+       "emoji": "☁️",
+       "text": "cloudy"
+      },
+      {
+       "emoji": "🌧️",
+       "text": "rainy"
+      },
+      {
+       "emoji": "🌬️",
+       "text": "windy"
+      },
+      {
+       "emoji": "🌫️",
+       "text": "foggy"
+      }
+     ],
+     "say": "sunny, cloudy, rainy, windy, foggy."
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "⛈️",
+       "text": "stormy"
+      },
+      {
+       "emoji": "❄️",
+       "text": "snowy"
+      },
+      {
+       "emoji": "🥵",
+       "text": "hot"
+      },
+      {
+       "emoji": "🥶",
+       "text": "cold"
+      }
+     ],
+     "say": "stormy, snowy, hot, cold.",
+     "stop": {
+      "id": "g2en2-wx1-v1",
+      "type": "choice",
+      "prompt": "🌧️ It's …",
+      "options": [
+       {
+        "text": "rainy"
+       },
+       {
+        "text": "windy"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "What's the weather like?",
+     "say": "What's the weather like? It's cloudy.",
+     "emoji": "❓",
+     "stop": {
+      "id": "g2en2-wx1-v2",
+      "type": "choice",
+      "prompt": "What's the weather like?",
+      "options": [
+       {
+        "text": "It's cloudy."
+       },
+       {
+        "text": "I'm six."
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "It isn't rainy",
+     "say": "It's hot and it's sunny. It isn't windy or cloudy.",
+     "emoji": "☀️"
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! What's the weather like today?",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "sunny ☀️   cloudy ☁️   rainy 🌧️   windy 🌬️   foggy 🌫️\nstormy ⛈️   snowy ❄️   hot 🥵   cold 🥶",
+   "title": "New words",
+   "emoji": "📖"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🌬️ What's the weather like? It's …",
+    "options": [
+     {
+      "text": "windy"
+     },
+     {
+      "text": "sunny"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-wx1-windy"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🌫️ What's the weather like? It's …",
+    "options": [
+     {
+      "text": "foggy"
+     },
+     {
+      "text": "snowy"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-wx1-foggy"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "⛈️ What's the weather like? It's …",
+    "options": [
+     {
+      "text": "stormy"
+     },
+     {
+      "text": "cloudy"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-wx1-stormy"
+   }
+  },
+  {
+   "type": "say",
+   "text": "What's the weather like? It's cloudy.\n♪ What's the weather like today? What's the weather like?\nIt's hot and it's sunny. It isn't windy or cloudy. ♪",
+   "title": "What's the weather like?",
+   "emoji": "🎵"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "☀️ It ___ rainy. It's sunny.",
+    "options": [
+     {
+      "text": "isn't"
+     },
+     {
+      "text": "is"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-wx1-isnt"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Hot or cold?",
+   "say": "Is this weather hot or cold? Sort the cards.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Oops! Try again.",
+    "sunny": "It's sunny and hot.",
+    "hot": "It's hot today.",
+    "snowy": "It's snowy and cold.",
+    "stormy": "It's stormy and cold.",
+    "cold": "It's cold today."
+   },
+   "tasks": [
+    {
+     "id": "hot",
+     "t": "hot"
+    },
+    {
+     "id": "cold",
+     "t": "cold"
+    }
+   ],
+   "bins": [
+    {
+     "id": "hot",
+     "e": "🥵",
+     "t": "hot"
+    },
+    {
+     "id": "cold",
+     "e": "🥶",
+     "t": "cold"
+    }
+   ],
+   "items": [
+    {
+     "id": "sunny",
+     "e": "☀️",
+     "t": "sunny",
+     "bin": "hot"
+    },
+    {
+     "id": "hot",
+     "e": "🌡️",
+     "t": "hot",
+     "bin": "hot"
+    },
+    {
+     "id": "snowy",
+     "e": "❄️",
+     "t": "snowy",
+     "bin": "cold"
+    },
+    {
+     "id": "stormy",
+     "e": "⛈️",
+     "t": "stormy",
+     "bin": "cold"
+    },
+    {
+     "id": "cold",
+     "e": "🥶",
+     "t": "cold",
+     "bin": "cold"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "rainy",
+      "🌧️"
+     ],
+     [
+      "cloudy",
+      "☁️"
+     ],
+     [
+      "snowy",
+      "❄️"
+     ],
+     [
+      "sunny",
+      "☀️"
+     ]
+    ],
+    "id": "g2en2-wx1-words"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make the word: windy",
+    "items": [
+     "w",
+     "i",
+     "n",
+     "d",
+     "y"
+    ],
+    "id": "g2en2-wx1-spell"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete.",
+    "sentence": "What's the weather ___? It's windy.",
+    "options": [
+     "like",
+     "got"
+    ],
+    "answer": 0,
+    "id": "g2en2-wx1-fill"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Great! Look outside and say: It's …",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: It's windy!",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🌧️ It's …",
+     "options": [
+      {
+       "text": "rainy"
+      },
+      {
+       "text": "sunny"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-wx1-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "What's the weather ___?",
+     "options": [
+      {
+       "text": "like"
+      },
+      {
+       "text": "are"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-wx1-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "❄️ It's …",
+     "options": [
+      {
+       "text": "snowy"
+      },
+      {
+       "text": "hot"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-wx1-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "🌫️ It's …",
+     "options": [
+      {
+       "text": "foggy"
+      },
+      {
+       "text": "stormy"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-wx1-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "☀️ It's cloudy.",
+     "answer": false,
+     "id": "g2en2-wx1-quiz-5"
+    }
+   ]
+  }
+ ]
+}

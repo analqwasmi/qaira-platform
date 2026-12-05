@@ -1,0 +1,306 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Follow a picture story about the weather.",
+  "Order the weather in the story.",
+  "Be prepared: wear the right clothes for the weather."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! The Helpers Team are at the beach. Oh! The weather is wild!",
+   "title": "Story time",
+   "emoji": "🏖️"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Wild weather",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Wild weather",
+     "say": "Let's listen to the story!",
+     "emoji": "🏖️",
+     "dialect": "jo"
+    },
+    {
+     "kind": "title",
+     "text": "Brr!",
+     "say": "What's the weather like, Tom? It's cold. I'm wearing shorts!",
+     "emoji": "🥶"
+    },
+    {
+     "kind": "title",
+     "text": "It's foggy",
+     "say": "Is it rainy? No, it isn't rainy. It's foggy.",
+     "emoji": "🌫️",
+     "stop": {
+      "id": "g2en2-wx2-v1",
+      "type": "choice",
+      "prompt": "Is it rainy?",
+      "options": [
+       {
+        "text": "No, it's foggy."
+       },
+       {
+        "text": "Yes, it is."
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Hot and sunny",
+     "say": "It's hot and sunny now. Put on your hat, Sami.",
+     "emoji": "☀️"
+    },
+    {
+     "kind": "title",
+     "text": "It's windy!",
+     "say": "Oh, no! It's windy. Where's Atomic? Atomic is in the sandcastle!",
+     "emoji": "🌬️",
+     "stop": {
+      "id": "g2en2-wx2-v2",
+      "type": "choice",
+      "prompt": "Where's Atomic?",
+      "options": [
+       {
+        "text": "in the sandcastle"
+       },
+       {
+        "text": "on the bus"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Be prepared",
+     "say": "Well done! Be prepared!",
+     "emoji": "🎒",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "1. What's the weather like, Tom? It's cold. Brr! I'm wearing shorts!\n2. Is it rainy? No, it isn't rainy. It's foggy. What?! Shorts!\n3. Hey! Let's make a sandcastle! Good idea! Here you are, Tom. Put this on.\n4. Later… It's hot and sunny now. Put on your hat, Sami. OK!\n5. Later… Oh, no! It's windy. Bo, stop! Uh-oh! Where's Atomic?",
+   "title": "Wild weather (1)",
+   "emoji": "🌫️"
+  },
+  {
+   "type": "say",
+   "text": "6. Hey, look! Atomic is in the sandcastle! Good job, Bo!\n7. Well done, Bo! Oh, no! Let's help. Hurry up! Run!\n8. The weather is wild today! Yes! Cold, foggy, sunny and windy! Milk and biscuits for you. Yum! Wild weather is good!",
+   "title": "Wild weather (2)",
+   "emoji": "🏰"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Tom is wearing …",
+    "options": [
+     {
+      "emoji": "🩳",
+      "text": "shorts"
+     },
+     {
+      "emoji": "🧥",
+      "text": "a coat"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-wx2-shorts"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Is it rainy?",
+    "options": [
+     {
+      "text": "No, it isn't rainy. It's foggy."
+     },
+     {
+      "text": "Yes, it is."
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-wx2-foggy"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Where's Atomic?",
+    "options": [
+     {
+      "text": "in the sandcastle"
+     },
+     {
+      "text": "in the sea"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-wx2-atomic"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the weather in story order.",
+    "items": [
+     "🥶 It's cold.",
+     "🌫️ It's foggy.",
+     "☀️ It's hot and sunny.",
+     "🌬️ It's windy."
+    ],
+    "id": "g2en2-wx2-order"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Values: Be prepared. Look at the weather and wear the right clothes.",
+   "title": "Be prepared",
+   "emoji": "🎒"
+  },
+  {
+   "type": "lab",
+   "kind": "build",
+   "title": "My activity: Dress for the weather",
+   "say": "It's cold and windy! Dress the doll. Then try clothes for a hot, sunny day.",
+   "msgs": {
+    "t-shirt": "I'm wearing a T-shirt. It's hot!",
+    "shorts": "I'm wearing shorts. It's sunny!",
+    "skirt": "I'm wearing a skirt.",
+    "shoes": "I'm wearing shoes on my feet.",
+    "jumper": "I'm wearing a jumper. It's cold!",
+    "trousers": "I'm wearing trousers.",
+    "coat": "I'm wearing a coat. It's snowy!",
+    "boots": "I'm wearing boots. It's rainy!",
+    "hat": "I'm wearing a hat. It's sunny!"
+   },
+   "tasks": [
+    {
+     "id": "t-shirt",
+     "t": "t-shirt"
+    },
+    {
+     "id": "shorts",
+     "t": "shorts"
+    },
+    {
+     "id": "skirt",
+     "t": "skirt"
+    },
+    {
+     "id": "shoes",
+     "t": "shoes"
+    },
+    {
+     "id": "jumper",
+     "t": "jumper"
+    },
+    {
+     "id": "trousers",
+     "t": "trousers"
+    },
+    {
+     "id": "coat",
+     "t": "coat"
+    },
+    {
+     "id": "boots",
+     "t": "boots"
+    },
+    {
+     "id": "hat",
+     "t": "hat"
+    }
+   ],
+   "mode": "dress",
+   "caption": true
+  },
+  {
+   "type": "say",
+   "text": "Great! Draw a sandcastle for Atomic and share it!",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Story",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "It's foggy. Tom is wearing …",
+     "options": [
+      {
+       "text": "shorts"
+      },
+      {
+       "text": "boots"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-wx2-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "Atomic is in the …",
+     "options": [
+      {
+       "text": "sandcastle"
+      },
+      {
+       "text": "car"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-wx2-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "Be ___.",
+     "options": [
+      {
+       "text": "prepared"
+      },
+      {
+       "text": "late"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-wx2-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "☀️ Put on your …",
+     "options": [
+      {
+       "text": "hat"
+      },
+      {
+       "text": "boots"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-wx2-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "The weather is wild in the story.",
+     "answer": true,
+     "id": "g2en2-wx2-quiz-5"
+    }
+   ]
+  }
+ ]
+}

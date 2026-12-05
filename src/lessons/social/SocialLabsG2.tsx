@@ -4,6 +4,7 @@
  *   bank      a piggy bank: each day's pocket money is spent or saved until the ball can be bought
  *   saver     a house wasting water and electricity: find each waste and stop it
  *   world     a world map: tap the continents and the oceans, and find Jordan
+ *   rooms     (English) a house with closed doors: open each room to find who is there and what they are doing
  * Every sentence an activity says is in the lesson JSON (s.msgs). */
 import { useState, type ReactNode } from "react";
 import { chime } from "../speak";
@@ -167,6 +168,30 @@ function WorldLab(a: SApi) {
   </>);
 }
 
+/* ------------------------------------------------------------------ rooms (English: Where's mum? She's in the kitchen.) */
+const ROOM_BG: Record<string, string> = { kitchen: "#ffe8cc", bedroom: "#e7dcff", bathroom: "#d7f3ff", "living room": "#ffe3ea", garden: "#d9f7d0", garage: "#e5e7eb", hall: "#fff3c4", balcony: "#d0f0ec" };
+function RoomsLab(a: SApi) {
+  const rooms = a.items ?? [];
+  const [open, setOpen] = useState<Set<string>>(new Set()), [on, setOn] = useState<string | null>(null);
+  const tap = (id: string) => { chime(true); setOpen(new Set(open).add(id)); setOn(id); a.say(id); a.mark(id); };
+  const cols = 3, w = 600 / cols, rows = Math.ceil(rooms.length / cols), h = 120;
+  return (<>
+    <svg viewBox={`0 0 640 ${70 + rows * h}`} className="w-full select-none rounded-2xl" style={{ background: "#bde0fe" }}>
+      <polygon points={`20,70 320,8 620,70`} fill="#e76f51" stroke="#9c3d26" strokeWidth="4" />
+      {rooms.map((r, i) => { const x = 20 + (i % cols) * w, y = 70 + Math.floor(i / cols) * h, o = open.has(r.id); return (
+        <g key={r.id} onClick={() => tap(r.id)} style={{ cursor: "pointer" }}>
+          <rect x={x} y={y} width={w} height={h} fill={ROOM_BG[r.t] ?? "#fff7e8"} stroke="#8a6d3b" strokeWidth="4" />
+          <Tx x={x + w / 2} y={y + 18} s={16} c="#4b3a1a">{r.t}</Tx>
+          {o ? <E x={x + w / 2} y={y + 72} s={50}>{r.e}</E>
+            : <g><rect x={x + w / 2 - 28} y={y + 36} width="56" height="80" rx="6" fill="#a0522d" stroke="#5c2e12" strokeWidth="3" /><circle cx={x + w / 2 + 16} cy={y + 78} r="5" fill="#ffd166" /></g>}
+          {on === r.id && <rect x={x + 3} y={y + 3} width={w - 6} height={h - 6} fill="none" stroke="#ffd166" strokeWidth="6" />}
+        </g>); })}
+    </svg>
+    <p className="mt-3 text-center text-slate" dir="ltr">Tap a door. Who&apos;s in the room?</p>
+  </>);
+}
+
 export const G2_SOCIAL: Record<string, (a: SApi) => ReactNode> = {
   timeline: (a) => <TimelineLab {...a} />, bank: (a) => <BankLab {...a} />, saver: (a) => <SaverLab {...a} />, world: (a) => <WorldLab {...a} />,
+  rooms: (a) => <RoomsLab {...a} />,
 };

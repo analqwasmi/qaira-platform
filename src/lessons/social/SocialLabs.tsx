@@ -251,13 +251,19 @@ const CLOTH: Record<string, ReactNode> = {
   skirt: <path key="s" d="M258 255 L342 255 L372 310 L228 310 Z" fill="#f15bb5" stroke="#9d174d" strokeWidth="3" />,
   jeans: <path key="n" d="M256 255 L344 255 L340 345 L308 345 L300 285 L292 345 L260 345 Z" fill="#3a86ff" stroke="#1e3a8a" strokeWidth="3" />,
   socks: <g key="o" fill="#fff" stroke="#9ca3af" strokeWidth="3"><rect x="262" y="335" width="26" height="22" rx="6" /><rect x="312" y="335" width="26" height="22" rx="6" /></g>,
+  /* Grade 2 (unit «It's windy!») */
+  trousers: <path key="tr" d="M256 255 L344 255 L342 340 L310 340 L300 280 L290 340 L258 340 Z" fill="#6b7280" stroke="#374151" strokeWidth="3" />,
+  shorts: <path key="sh" d="M256 255 L344 255 L346 300 L306 300 L300 278 L294 300 L254 300 Z" fill="#2a9d8f" stroke="#155e56" strokeWidth="3" />,
+  coat: <g key="c"><path d="M250 146 L298 146 L298 300 L246 300 L250 200 L228 258 L204 250 Z M302 146 L350 146 L396 250 L372 258 L350 200 L354 300 L302 300 Z" fill="#e9c46a" stroke="#8a6d1d" strokeWidth="3" /><circle cx="300" cy="190" r="5" fill="#8a6d1d" /><circle cx="300" cy="230" r="5" fill="#8a6d1d" /></g>,
+  shoes: <g key="sz" fill="#264653" stroke="#0b1d24" strokeWidth="3"><path d="M256 340 L290 340 L292 360 L244 360 Z" /><path d="M310 340 L344 340 L356 360 L308 360 Z" /></g>,
+  hat: <path key="h" d="M250 70 Q300 20 350 70 L372 78 L228 78 Z" fill="#e63946" stroke="#7f1d1d" strokeWidth="3" />,
   boots: <g key="b" fill="#8a5a2b" stroke="#4a2c10" strokeWidth="3"><path d="M258 330 L290 330 L292 362 L246 362 L246 350 L258 348 Z" /><path d="M310 330 L342 330 L354 348 L354 362 L308 362 Z" /></g>,
 };
-const CLOTH_ORDER = ["socks", "boots", "jeans", "skirt", "t-shirt", "jumper", "dress", "jacket"];
+const CLOTH_ORDER = ["socks", "shoes", "boots", "jeans", "trousers", "shorts", "skirt", "t-shirt", "jumper", "dress", "jacket", "coat", "hat"];
 function BuildLab(a: SApi) {
   const dress = a.mode === "dress";
   const [on, setOn] = useState<Set<string>>(new Set()), [last, setLast] = useState<string | null>(null);
-  const keys = dress ? CLOTH_ORDER : BODY_ORDER;
+  const keys = (dress ? CLOTH_ORDER : BODY_ORDER).filter((k) => a.has(k));
   const tap = (k: string) => { setOn((o) => { const n = new Set(o); if (dress && n.has(k)) n.delete(k); else n.add(k); return n; }); setLast(k); a.say(k); a.mark(k); };
   return (<>
     <svg viewBox="0 0 600 380" className="w-full select-none rounded-2xl" style={{ background: dress ? "#fff4e6" : "#eef7ff" }}>

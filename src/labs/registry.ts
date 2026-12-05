@@ -68,6 +68,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g2-english-t2", format: "lesson", title: { ar: "اللغة الإنجليزيّة · الصف الثاني · الفصل الثاني", en: "Grade 2 English · Term 2" }, subject: { ar: "لغة إنجليزية", en: "English" },
+    grades: { ar: "الصف الثاني", en: "Grade 2" }, minutes: 320,
+    summary: { ar: "كتاب Team Together للصف الثاني، الفصل الثاني، بالترتيب: الحيوانات، والطعام، والطقس والملابس، والبيت، ونادي التعلّم والمناسبات. لكلّ وحدة درس كلمات، وقصّة بقيمتها، ودرس قواعد، ودرس أصوات مع فقرة عن الأردنّ، وفيها أنشطة تفاعليّة: فرز الكلمات حسب الصوت، وتلبيس الدمية حسب الطقس، والبحث عن أفراد العائلة في غرف البيت، مع تمارين كتاب الأنشطة.", en: "The Team Together Grade 2 book, term 2, in order: animals, food, weather and clothes, home, and the learning club and festivals. Each unit has a words lesson, a story with its value, a grammar lesson and a phonics lesson with a Jordan culture page, plus activities: sorting words by sound, dressing for the weather and finding family members in the rooms of a house, with activity-book practice." },
+    objectives: [{ ar: "يسمّي الحيوانات والطعام والطقس والملابس وغرف البيت", en: "Animals, food, weather, clothes and rooms" }, { ar: "يستعمل It's got / Do you like / I'm wearing / Where's", en: "It's got, Do you like, I'm wearing, Where's" }, { ar: "يميّز الأصوات ai, ea, ir, or, oo", en: "Sounds ai, ea, ir, or, oo" }],
+    sample: true,
+  },
+  {
     slug: "g2-social-t2", format: "lesson", title: { ar: "الدراسات الاجتماعيّة · الصف الثاني · الفصل الثاني", en: "Grade 2 Social Studies · Term 2" }, subject: { ar: "دراسات اجتماعية", en: "Social studies" },
     grades: { ar: "الصف الثاني", en: "Grade 2" }, minutes: 290,
     summary: { ar: "كتاب الدراسات الاجتماعيّة للصف الثاني، الفصل الثاني، بالترتيب: رحلة عبر الزمن، وحاجاتي ورغباتي، وأنا والعالم. في كلّ درس نشاط تفاعليّ: خطوط زمنيّة يرتّب فيها الطفل مصادر الضوء ووسائل النقل والمساكن والكتابة، وحصّالة يدّخر فيها ثمن الكرة بالدينار، وبيت يوقف فيه هدر الماء والكهرباء، وسلال التدوير، وخريطة العالم بقارّاتها ومحيطاتها، وخريطة الأردنّ بأشكال سطحه، وكلّ درس بفيديو من QAIRA.", en: "The Jordanian Grade 2 social studies book, term 2, in order: a journey through time, needs and wants, and me and the world. Every lesson has an interactive activity: time lines for light, transport, homes and writing, a piggy bank that saves dinars for a ball, a house whose water and power waste the child stops, recycling bins, a world map of continents and oceans, and a map of Jordan's landforms, with a QAIRA-made video per lesson (Arabic only)." },

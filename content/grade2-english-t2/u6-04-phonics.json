@@ -1,0 +1,396 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Read and say the sound ea.",
+  "Learn about bread from Jordan: manakish, shrak and taboon.",
+  "Make a favourite meal poster."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! Let's listen to the sound ea. Then let's learn about bread!",
+   "title": "Phonics and culture",
+   "emoji": "🔤"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Phonics and bread",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "ea",
+     "say": "Let's listen to ea!",
+     "emoji": "🔤",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🐤",
+       "text": "beak"
+      },
+      {
+       "emoji": "🫛",
+       "text": "peas"
+      },
+      {
+       "emoji": "🙂",
+       "text": "head"
+      },
+      {
+       "emoji": "🪶",
+       "text": "feather"
+      }
+     ],
+     "say": "ea: beak, peas, head, feather.",
+     "stop": {
+      "id": "g2en2-fd4-v1",
+      "type": "choice",
+      "prompt": "🫛 peas has got …",
+      "options": [
+       {
+        "text": "ea"
+       },
+       {
+        "text": "ai"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Manakish",
+     "say": "This bread is from Jordan. It's called manakish. I like it with za'atar and olive oil.",
+     "emoji": "🫓"
+    },
+    {
+     "kind": "title",
+     "text": "Shrak",
+     "say": "This bread is called shrak. People eat it with mansaf.",
+     "emoji": "🍲",
+     "stop": {
+      "id": "g2en2-fd4-v2",
+      "type": "choice",
+      "prompt": "Shrak is eaten with …",
+      "options": [
+       {
+        "text": "mansaf"
+       },
+       {
+        "text": "milk"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Taboon",
+     "say": "Taboon bread is popular. It is often eaten with hummus.",
+     "emoji": "🥙"
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! Which bread do you like?",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "ea: beak, peas, head, feather\nA beak, feathers and a big red head. This parrot likes peas and it likes bread.",
+   "title": "Phonics",
+   "emoji": "🔤"
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Find ea",
+   "say": "Listen to each word. Which sound has it got? Put it with its letters.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Listen again. Which sound can you hear?",
+    "peas": "peas: ea.",
+    "beak": "beak: ea.",
+    "head": "head: ea.",
+    "feather": "feather: ea.",
+    "bread": "bread: ea.",
+    "meat": "meat: ea.",
+    "fish": "fish: –.",
+    "milk": "milk: –."
+   },
+   "tasks": [
+    {
+     "id": "ea",
+     "t": "ea"
+    },
+    {
+     "id": "other",
+     "t": "–"
+    }
+   ],
+   "bins": [
+    {
+     "id": "ea",
+     "e": "ea",
+     "t": ""
+    },
+    {
+     "id": "other",
+     "e": "–",
+     "t": ""
+    }
+   ],
+   "items": [
+    {
+     "id": "peas",
+     "e": "🫛",
+     "t": "peas",
+     "bin": "ea"
+    },
+    {
+     "id": "beak",
+     "e": "🐤",
+     "t": "beak",
+     "bin": "ea"
+    },
+    {
+     "id": "head",
+     "e": "🙂",
+     "t": "head",
+     "bin": "ea"
+    },
+    {
+     "id": "feather",
+     "e": "🪶",
+     "t": "feather",
+     "bin": "ea"
+    },
+    {
+     "id": "bread",
+     "e": "🍞",
+     "t": "bread",
+     "bin": "ea"
+    },
+    {
+     "id": "meat",
+     "e": "🥩",
+     "t": "meat",
+     "bin": "ea"
+    },
+    {
+     "id": "fish",
+     "e": "🐟",
+     "t": "fish",
+     "bin": "other"
+    },
+    {
+     "id": "milk",
+     "e": "🥛",
+     "t": "milk",
+     "bin": "other"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Are the sounds the same? peas – beak",
+    "options": [
+     {
+      "emoji": "✅",
+      "text": "Yes"
+     },
+     {
+      "emoji": "❌",
+      "text": "No"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-fd4-same"
+   }
+  },
+  {
+   "type": "say",
+   "text": "People like bread in lots of different countries.\nThis bread is from Jordan. It's called manakish. I like it with za'atar and olive oil.\nThis bread is called shrak. It's from Jordan. People eat it with mansaf.\nTaboon bread is popular. It is often eaten with hummus.",
+   "title": "Bread",
+   "emoji": "🫓"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "I like manakish with …",
+    "options": [
+     {
+      "text": "za'atar and olive oil"
+     },
+     {
+      "text": "milk"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-fd4-manakish"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "People eat shrak bread with …",
+    "options": [
+     {
+      "text": "mansaf"
+     },
+     {
+      "text": "cake"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-fd4-shrak"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "We often eat taboon with …",
+    "options": [
+     {
+      "text": "hummus"
+     },
+     {
+      "text": "rice"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-fd4-taboon"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Read and match.",
+    "pairs": [
+     [
+      "manakish",
+      "🫓 with za'atar"
+     ],
+     [
+      "shrak",
+      "🍲 with mansaf"
+     ],
+     [
+      "taboon",
+      "🥙 with hummus"
+     ]
+    ],
+    "id": "g2en2-fd4-match"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Project: Make a favourite meal poster.\n1. Draw a picture of your favourite meal. 2. Write: This is my favourite meal. I like bread with … and …\n3. Show it to the class. 4. Put your drawings onto a poster.",
+   "title": "Project",
+   "emoji": "🎨"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make the word: bread",
+    "items": [
+     "b",
+     "r",
+     "e",
+     "a",
+     "d"
+    ],
+    "id": "g2en2-fd4-spell"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Fantastic! What's your favourite meal?",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Phonics",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🫛 peas has got …",
+     "options": [
+      {
+       "text": "ea"
+      },
+      {
+       "text": "ai"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-fd4-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "Manakish is from …",
+     "options": [
+      {
+       "text": "Jordan"
+      },
+      {
+       "text": "the sea"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-fd4-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "🙂 head has got …",
+     "options": [
+      {
+       "text": "ea"
+      },
+      {
+       "text": "ll"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-fd4-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "We eat mansaf with ___ bread.",
+     "options": [
+      {
+       "text": "shrak"
+      },
+      {
+       "text": "taboon"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-fd4-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "🪶 feather has got ea.",
+     "answer": true,
+     "id": "g2en2-fd4-quiz-5"
+    }
+   ]
+  }
+ ]
+}

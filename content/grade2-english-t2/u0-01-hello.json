@@ -1,0 +1,462 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Name toys and classroom objects.",
+  "Say where things are: in, on, under.",
+  "Name family members and share toys politely."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! Welcome back to English! Let's play with Our Team's toys.",
+   "title": "Hello!",
+   "emoji": "👋"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Hello!",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Hello!",
+     "say": "Hello! Let's play.",
+     "emoji": "👋",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🪁",
+       "text": "kite"
+      },
+      {
+       "emoji": "🧸",
+       "text": "teddy"
+      },
+      {
+       "emoji": "🦖",
+       "text": "dinosaur"
+      }
+     ],
+     "say": "Toys: kite, teddy, dinosaur."
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "📦",
+       "text": "in"
+      },
+      {
+       "emoji": "🔝",
+       "text": "on"
+      },
+      {
+       "emoji": "⬇️",
+       "text": "under"
+      }
+     ],
+     "say": "Where's the doll? It's in the box. It's on the shelf. It's under the kite.",
+     "stop": {
+      "id": "g2en2-hello-v1",
+      "type": "choice",
+      "prompt": "Where's the doll? It's ___ the box.",
+      "options": [
+       {
+        "emoji": "📦",
+        "text": "in"
+       },
+       {
+        "emoji": "⬇️",
+        "text": "under"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "👦",
+       "text": "brother"
+      },
+      {
+       "emoji": "👧",
+       "text": "sister"
+      },
+      {
+       "emoji": "👴",
+       "text": "grandad"
+      }
+     ],
+     "say": "Family: brother, sister, grandad."
+    },
+    {
+     "kind": "title",
+     "text": "Let's share",
+     "say": "Can I play with it, please? Yes, of course!",
+     "emoji": "🤝",
+     "stop": {
+      "id": "g2en2-hello-v2",
+      "type": "choice",
+      "prompt": "Can I play with it?",
+      "options": [
+       {
+        "text": "Yes, of course."
+       },
+       {
+        "text": "It's blue."
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! Be tidy!",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "1. Where's my doll? It's got red hair. Red hair! It's under the kite.\n2. Oh! It's a teddy. It's got blue eyes. Two blue eyes! It's on the shelf.\n3. It's got black arms. Two black arms! Oh! It's a dinosaur!\n4. It's Bo! It's in the box! And my doll!",
+   "title": "Where's my doll?",
+   "emoji": "🪆"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Where's the doll?",
+    "options": [
+     {
+      "text": "It's under the kite."
+     },
+     {
+      "text": "It's on the shelf."
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-hello-kite"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧸 The teddy has got …",
+    "options": [
+     {
+      "text": "blue eyes"
+     },
+     {
+      "text": "red hair"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-hello-teddy"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Toys: kite, plane, yoyo, building set, action figure, teddy, doll, dinosaur.\nClassroom objects: pencil, pencil case, scissors, eraser, pen, ruler, pencil sharpener.",
+   "title": "Toys and classroom objects",
+   "emoji": "🎒"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🪁 What's this?",
+    "options": [
+     {
+      "text": "kite"
+     },
+     {
+      "text": "yoyo"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-hello-kite2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "✂️ What's this?",
+    "options": [
+     {
+      "text": "scissors"
+     },
+     {
+      "text": "ruler"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-hello-scissors"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "✏️ What's this?",
+    "options": [
+     {
+      "text": "pencil"
+     },
+     {
+      "text": "pen"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-hello-sharpener"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: In, on or under?",
+   "say": "Where is it? Read and put each card in the right place.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Read again: in, on or under?",
+    "ruler": "The ruler is in the pencil case.",
+    "pen": "The pen is on the desk.",
+    "scissors": "The scissors are under the chair.",
+    "teddy": "The teddy is on the shelf.",
+    "bo": "Bo is in the box.",
+    "doll": "The doll is under the kite."
+   },
+   "tasks": [
+    {
+     "id": "in",
+     "t": "in"
+    },
+    {
+     "id": "on",
+     "t": "on"
+    },
+    {
+     "id": "under",
+     "t": "under"
+    }
+   ],
+   "bins": [
+    {
+     "id": "in",
+     "e": "📦",
+     "t": "in"
+    },
+    {
+     "id": "on",
+     "e": "🔝",
+     "t": "on"
+    },
+    {
+     "id": "under",
+     "e": "⬇️",
+     "t": "under"
+    }
+   ],
+   "items": [
+    {
+     "id": "ruler",
+     "e": "📏",
+     "t": "The ruler is in the pencil case.",
+     "bin": "in"
+    },
+    {
+     "id": "pen",
+     "e": "🖊️",
+     "t": "The pen is on the desk.",
+     "bin": "on"
+    },
+    {
+     "id": "scissors",
+     "e": "✂️",
+     "t": "The scissors are under the chair.",
+     "bin": "under"
+    },
+    {
+     "id": "teddy",
+     "e": "🧸",
+     "t": "The teddy is on the shelf.",
+     "bin": "on"
+    },
+    {
+     "id": "bo",
+     "e": "🤖",
+     "t": "Bo is in the box.",
+     "bin": "in"
+    },
+    {
+     "id": "doll",
+     "e": "🪆",
+     "t": "The doll is under the kite.",
+     "bin": "under"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "say",
+   "text": "Family: brother, aunt, cousin, sister, grandad, uncle.\nMy name is Huda. I've got brown hair.\nWho's this? It's my uncle. He's got blue eyes.",
+   "title": "Body parts and family",
+   "emoji": "👨‍👩‍👧"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "👨 Who's this? It's my …",
+    "options": [
+     {
+      "text": "uncle"
+     },
+     {
+      "text": "aunt"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-hello-uncle"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "👩 ___ got green eyes.",
+    "options": [
+     {
+      "text": "She's"
+     },
+     {
+      "text": "He's"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-hello-she"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Excuse me. What's this? Is this your kite?\nYes, it is. It's my new kite.\nCan I play with it, please?\nYes, of course. Let's play together.\nThank you!",
+   "title": "English in action: sharing your toys",
+   "emoji": "🤝"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Can I play with it, please?",
+    "options": [
+     {
+      "text": "Yes, of course. Let's play together."
+     },
+     {
+      "text": "It's under the chair."
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-hello-share"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete.",
+    "sentence": "Where's the ruler? It's ___ the shelf.",
+    "options": [
+     "on",
+     "got"
+    ],
+    "answer": 0,
+    "id": "g2en2-hello-where"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Great job! Remember: be tidy! Put your toys in the box.",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Welcome",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🪁 What's this?",
+     "options": [
+      {
+       "text": "kite"
+      },
+      {
+       "text": "plane"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-hello-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "Where's the pen? It's ___ the desk.",
+     "options": [
+      {
+       "text": "on"
+      },
+      {
+       "text": "in"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-hello-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "👵 She's my …",
+     "options": [
+      {
+       "text": "granny"
+      },
+      {
+       "text": "uncle"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-hello-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "Can I play with it, please?",
+     "options": [
+      {
+       "text": "Yes, of course."
+      },
+      {
+       "text": "It's red."
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-hello-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "Scissors are a toy.",
+     "answer": false,
+     "id": "g2en2-hello-quiz-5"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,447 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Name ten food items.",
+  "Say what you like and don't like.",
+  "Use plurals: tomatoes, potatoes."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! Welcome to the market! Yum, look at all the food!",
+   "title": "Do you like peas?",
+   "emoji": "🥕"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Do you like peas?",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Do you like peas?",
+     "say": "Let's go to the market!",
+     "emoji": "🥕",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🍎",
+       "text": "apple"
+      },
+      {
+       "emoji": "🍊",
+       "text": "orange"
+      },
+      {
+       "emoji": "🍌",
+       "text": "banana"
+      },
+      {
+       "emoji": "🍅",
+       "text": "tomato"
+      },
+      {
+       "emoji": "🥕",
+       "text": "carrot"
+      }
+     ],
+     "say": "apple, orange, banana, tomato, carrot."
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🥔",
+       "text": "potato"
+      },
+      {
+       "emoji": "🫘",
+       "text": "bean"
+      },
+      {
+       "emoji": "🫛",
+       "text": "pea"
+      },
+      {
+       "emoji": "🍚",
+       "text": "rice"
+      },
+      {
+       "emoji": "🍝",
+       "text": "pasta"
+      }
+     ],
+     "say": "potato, bean, pea, rice, pasta.",
+     "stop": {
+      "id": "g2en2-fd1-v1",
+      "type": "choice",
+      "prompt": "🍌 What's this?",
+      "options": [
+       {
+        "text": "banana"
+       },
+       {
+        "text": "orange"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "I like …",
+     "say": "I like apples. I don't like pasta.",
+     "emoji": "😋",
+     "stop": {
+      "id": "g2en2-fd1-v2",
+      "type": "choice",
+      "prompt": "I don't like pasta. 🍝 …",
+      "options": [
+       {
+        "text": "😖"
+       },
+       {
+        "text": "😋"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Two tomatoes",
+     "say": "One tomato, two tomatoes. One potato, two potatoes.",
+     "emoji": "🍅"
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! Eat healthy food!",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "apple 🍎   orange 🍊   banana 🍌   tomato 🍅   carrot 🥕\npotato 🥔   bean 🫘   pea 🫛   rice 🍚   pasta 🍝",
+   "title": "New words",
+   "emoji": "📖"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🥕 What's this?",
+    "options": [
+     {
+      "text": "carrot"
+     },
+     {
+      "text": "potato"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-fd1-carrot"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🫛 What's this?",
+    "options": [
+     {
+      "text": "pea"
+     },
+     {
+      "text": "bean"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-fd1-pea"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🍚 What's this?",
+    "options": [
+     {
+      "text": "rice"
+     },
+     {
+      "text": "pasta"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-fd1-rice"
+   }
+  },
+  {
+   "type": "say",
+   "text": "one tomato – two tomatoes\none potato – two potatoes\nI like apples. I don't like pasta.",
+   "title": "I like … / I don't like …",
+   "emoji": "😋"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🍅🍅 two …",
+    "options": [
+     {
+      "text": "tomatoes"
+     },
+     {
+      "text": "tomatos"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-fd1-tomatoes"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🍝😖 I ___ pasta.",
+    "options": [
+     {
+      "text": "don't like"
+     },
+     {
+      "text": "like"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-fd1-dont"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Fruit or vegetables?",
+   "say": "Is it a fruit or a vegetable? Sort the food. Then say: I like …",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Oops! Try again.",
+    "apple": "Apples are fruit. I like apples.",
+    "orange": "Oranges are fruit.",
+    "banana": "Bananas are fruit.",
+    "carrot": "Carrots are vegetables.",
+    "potato": "Potatoes are vegetables.",
+    "pea": "Peas are vegetables.",
+    "rice": "I like rice.",
+    "pasta": "I like pasta."
+   },
+   "tasks": [
+    {
+     "id": "fruit",
+     "t": "fruit"
+    },
+    {
+     "id": "veg",
+     "t": "vegetables"
+    },
+    {
+     "id": "other",
+     "t": "rice and pasta"
+    }
+   ],
+   "bins": [
+    {
+     "id": "fruit",
+     "e": "🍎",
+     "t": "fruit"
+    },
+    {
+     "id": "veg",
+     "e": "🥕",
+     "t": "vegetables"
+    },
+    {
+     "id": "other",
+     "e": "🍚",
+     "t": "rice and pasta"
+    }
+   ],
+   "items": [
+    {
+     "id": "apple",
+     "e": "🍎",
+     "t": "apples",
+     "bin": "fruit"
+    },
+    {
+     "id": "orange",
+     "e": "🍊",
+     "t": "oranges",
+     "bin": "fruit"
+    },
+    {
+     "id": "banana",
+     "e": "🍌",
+     "t": "bananas",
+     "bin": "fruit"
+    },
+    {
+     "id": "carrot",
+     "e": "🥕",
+     "t": "carrots",
+     "bin": "veg"
+    },
+    {
+     "id": "potato",
+     "e": "🥔",
+     "t": "potatoes",
+     "bin": "veg"
+    },
+    {
+     "id": "pea",
+     "e": "🫛",
+     "t": "peas",
+     "bin": "veg"
+    },
+    {
+     "id": "rice",
+     "e": "🍚",
+     "t": "rice",
+     "bin": "other"
+    },
+    {
+     "id": "pasta",
+     "e": "🍝",
+     "t": "pasta",
+     "bin": "other"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "say",
+   "text": "♪ I like apples and I like oranges. I like bananas, too.\nI like beans, but I don't like carrots. I don't like carrots. Do you? ♪",
+   "title": "Listen and chant",
+   "emoji": "🎵"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "banana",
+      "🍌"
+     ],
+     [
+      "potato",
+      "🥔"
+     ],
+     [
+      "orange",
+      "🍊"
+     ],
+     [
+      "bean",
+      "🫘"
+     ]
+    ],
+    "id": "g2en2-fd1-words"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete.",
+    "sentence": "I like tomatoes and I like peas. I like potatoes, ___.",
+    "options": [
+     "too",
+     "two"
+    ],
+    "answer": 0,
+    "id": "g2en2-fd1-fill"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Great! Tell your friend: I like … I don't like …",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Do you like peas?",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🍊 What's this?",
+     "options": [
+      {
+       "text": "orange"
+      },
+      {
+       "text": "apple"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-fd1-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "🥔🥔 two …",
+     "options": [
+      {
+       "text": "potatoes"
+      },
+      {
+       "text": "potatos"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-fd1-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "🍝 I ___ pasta. 😋",
+     "options": [
+      {
+       "text": "like"
+      },
+      {
+       "text": "don't like"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-fd1-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "🫛 What are these?",
+     "options": [
+      {
+       "text": "peas"
+      },
+      {
+       "text": "beans"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-fd1-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "🍌 A banana is a vegetable.",
+     "answer": false,
+     "id": "g2en2-fd1-quiz-5"
+    }
+   ]
+  }
+ ]
+}

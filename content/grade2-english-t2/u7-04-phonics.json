@@ -1,0 +1,376 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Read and say the sounds ir and or.",
+  "Talk about Eid al-Fitr.",
+  "Make a festival guide."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! Let's listen to ir and or. Then let's celebrate Eid!",
+   "title": "Phonics and culture",
+   "emoji": "🔤"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Phonics and Eid al-Fitr",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "ir and or",
+     "say": "Let's listen!",
+     "emoji": "🔤",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🐦",
+       "text": "bird"
+      },
+      {
+       "emoji": "👔",
+       "text": "shirt"
+      }
+     ],
+     "say": "ir: bird, shirt.",
+     "stop": {
+      "id": "g2en2-wx4-v1",
+      "type": "choice",
+      "prompt": "🐦 bird has got …",
+      "options": [
+       {
+        "text": "ir"
+       },
+       {
+        "text": "or"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🍴",
+       "text": "fork"
+      },
+      {
+       "emoji": "🩳",
+       "text": "shorts"
+      }
+     ],
+     "say": "or: fork, shorts."
+    },
+    {
+     "kind": "title",
+     "text": "Eid al-Fitr",
+     "say": "Eid Mubarak! The date changes each year because of the moon.",
+     "emoji": "🌙"
+    },
+    {
+     "kind": "title",
+     "text": "Presents and mamoul",
+     "say": "We see Granny and Grandad, we go to the mosque, and we get presents and new clothes.",
+     "emoji": "🎁",
+     "stop": {
+      "id": "g2en2-wx4-v2",
+      "type": "choice",
+      "prompt": "At Eid we get …",
+      "options": [
+       {
+        "text": "presents"
+       },
+       {
+        "text": "homework"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Eid Mubarak!",
+     "say": "Well done! Eid Mubarak!",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "ir: bird, shirt\nor: fork, shorts\nA bird with a fork, and a boy wearing a shirt and shorts.",
+   "title": "Phonics",
+   "emoji": "🔤"
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: ir or or?",
+   "say": "Listen to each word. Which sound has it got? Put it with its letters.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Listen again. Which sound can you hear?",
+    "bird": "bird: ir.",
+    "shirt": "shirt: ir.",
+    "girl": "girl: ir.",
+    "skirt": "skirt: ir.",
+    "fork": "fork: or.",
+    "shorts": "shorts: or.",
+    "corn": "corn: or.",
+    "horse": "horse: or."
+   },
+   "tasks": [
+    {
+     "id": "ir",
+     "t": "ir"
+    },
+    {
+     "id": "or",
+     "t": "or"
+    }
+   ],
+   "bins": [
+    {
+     "id": "ir",
+     "e": "ir",
+     "t": ""
+    },
+    {
+     "id": "or",
+     "e": "or",
+     "t": ""
+    }
+   ],
+   "items": [
+    {
+     "id": "bird",
+     "e": "🐦",
+     "t": "bird",
+     "bin": "ir"
+    },
+    {
+     "id": "shirt",
+     "e": "👔",
+     "t": "shirt",
+     "bin": "ir"
+    },
+    {
+     "id": "girl",
+     "e": "👧",
+     "t": "girl",
+     "bin": "ir"
+    },
+    {
+     "id": "skirt",
+     "e": "👗",
+     "t": "skirt",
+     "bin": "ir"
+    },
+    {
+     "id": "fork",
+     "e": "🍴",
+     "t": "fork",
+     "bin": "or"
+    },
+    {
+     "id": "shorts",
+     "e": "🩳",
+     "t": "shorts",
+     "bin": "or"
+    },
+    {
+     "id": "corn",
+     "e": "🌽",
+     "t": "corn",
+     "bin": "or"
+    },
+    {
+     "id": "horse",
+     "e": "🐴",
+     "t": "horse",
+     "bin": "or"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "t__ch",
+    "options": [
+     {
+      "text": "or"
+     },
+     {
+      "text": "ir"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-wx4-torch"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "g__l",
+    "options": [
+     {
+      "text": "ir"
+     },
+     {
+      "text": "or"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-wx4-girl"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Eid Mubarak! My name is Saleem. My favourite festival is Eid al-Fitr. We celebrate in the spring, summer, autumn or winter. The date changes each year because of the moon.\nAt the start of the festival we have a small breakfast. We see Granny and Grandad and we have a meal together. I like biscuits (mamoul).\nWe go to the mosque. We get presents and we get new clothes from the market (souq). The festival lasts for three days. It's fun!",
+   "title": "Eid al-Fitr",
+   "emoji": "🌙"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Why does the date of Eid change each year?",
+    "options": [
+     {
+      "text": "because of the moon"
+     },
+     {
+      "text": "because of the rain"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-wx4-date"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "The festival lasts for …",
+    "options": [
+     {
+      "text": "three days"
+     },
+     {
+      "text": "one day"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-wx4-days"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Saleem likes …",
+    "options": [
+     {
+      "emoji": "🍪",
+      "text": "biscuits (mamoul)"
+     },
+     {
+      "emoji": "🍕",
+      "text": "pizza"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-wx4-mamoul"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Project: Make a festival guide.\n1. Choose a festival. 2. Find photos or draw pictures. 3. Write: This is … festival. It's … It's in winter/summer.\n4. Show your festival to the class. 5. Make a class festival guide.",
+   "title": "Project",
+   "emoji": "🎨"
+  },
+  {
+   "type": "say",
+   "text": "Eid Mubarak! Well done!",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Phonics",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🐦 bird has got …",
+     "options": [
+      {
+       "text": "ir"
+      },
+      {
+       "text": "or"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-wx4-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "🍴 fork has got …",
+     "options": [
+      {
+       "text": "or"
+      },
+      {
+       "text": "ir"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-wx4-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "At Eid we get new …",
+     "options": [
+      {
+       "text": "clothes"
+      },
+      {
+       "text": "teeth"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-wx4-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "Eid al-Fitr lasts for …",
+     "options": [
+      {
+       "text": "three days"
+      },
+      {
+       "text": "ten days"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en2-wx4-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "🩳 shorts has got or.",
+     "answer": true,
+     "id": "g2en2-wx4-quiz-5"
+    }
+   ]
+  }
+ ]
+}
