@@ -1,0 +1,494 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Use can / can't to talk about abilities.",
+  "Use adverbs of manner: quickly, slowly, loudly, quietly, carefully, easily, well, badly.",
+  "Sing a song about doing things differently."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! What can you do? What can't you do? Let's find out!",
+   "title": "I can!",
+   "emoji": "💪"
+  },
+  {
+   "type": "anim",
+   "title": "Video: I can sew well",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "I can!",
+     "say": "What can you do? Let's find out!",
+     "emoji": "💪",
+     "dialect": "jo"
+    },
+    {
+     "kind": "title",
+     "text": "can / can't",
+     "say": "I can go sailing. I can't play board games. Can you sew? Yes, I can. No, I can't.",
+     "emoji": "⛵",
+     "stop": {
+      "id": "g4en2-hb3-v1",
+      "type": "choice",
+      "prompt": "Can you sew? ✅",
+      "options": [
+       {
+        "text": "Yes, I can."
+       },
+       {
+        "text": "No, I can't."
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "⚡",
+       "text": "quickly"
+      },
+      {
+       "emoji": "🐢",
+       "text": "slowly"
+      },
+      {
+       "emoji": "📢",
+       "text": "loudly"
+      },
+      {
+       "emoji": "🤫",
+       "text": "quietly"
+      }
+     ],
+     "say": "quickly, slowly, loudly, quietly."
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🧐",
+       "text": "carefully"
+      },
+      {
+       "emoji": "😊",
+       "text": "easily"
+      },
+      {
+       "emoji": "👍",
+       "text": "well"
+      },
+      {
+       "emoji": "👎",
+       "text": "badly"
+      }
+     ],
+     "say": "carefully, easily, well, badly.",
+     "stop": {
+      "id": "g4en2-hb3-v2",
+      "type": "choice",
+      "prompt": "good → ?",
+      "options": [
+       {
+        "text": "well"
+       },
+       {
+        "text": "goodly"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Muna",
+     "say": "Muna can paint well. She can knit easily. She can skip very quickly.",
+     "emoji": "🎨"
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! We all do things differently!",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "I can go sailing. I can't play board games.\nCan you sew? Yes, I can. / No, I can't.",
+   "title": "Grammar: can / can't",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Can Hamed climb well?",
+    "options": [
+     {
+      "emoji": "✅",
+      "text": "Yes, he can."
+     },
+     {
+      "emoji": "❌",
+      "text": "No, he can't."
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-hb3-hamed"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🐦 Can birds fly?",
+    "options": [
+     {
+      "text": "Yes, they can."
+     },
+     {
+      "text": "No, they can't."
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-hb3-birds"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Habib can play chess. Can Habib play chess?",
+    "options": [
+     {
+      "text": "Yes, he can."
+     },
+     {
+      "text": "No, she can't."
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-hb3-habib"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete.",
+    "sentence": "Majeda can't sew. Can Majeda sew? No, she ___.",
+    "options": [
+     "can't",
+     "can"
+    ],
+    "answer": 0,
+    "id": "g4en2-hb3-cant"
+   }
+  },
+  {
+   "type": "say",
+   "text": "well 👍   badly 👎   loudly 📢   quietly 🤫\nquickly ⚡   slowly 🐢   carefully 🧐   easily 😊\neasy → easily   quick → quickly   good → well",
+   "title": "Adverbs of manner",
+   "emoji": "📖"
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: How do they do it?",
+   "say": "How does each animal or thing move or sound? Put each card in the right place.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Think again. Quickly, slowly, loudly or quietly?",
+    "cheetah": "A cheetah runs very quickly.",
+    "rocket": "A rocket flies very quickly.",
+    "snail": "A snail moves very slowly.",
+    "turtle": "A turtle walks slowly.",
+    "lion": "A lion roars very loudly.",
+    "drum": "A drum plays loudly.",
+    "mouse": "A mouse walks very quietly.",
+    "library": "We talk quietly in the library."
+   },
+   "tasks": [
+    {
+     "id": "quickly",
+     "t": "quickly"
+    },
+    {
+     "id": "slowly",
+     "t": "slowly"
+    },
+    {
+     "id": "loudly",
+     "t": "loudly"
+    },
+    {
+     "id": "quietly",
+     "t": "quietly"
+    }
+   ],
+   "bins": [
+    {
+     "id": "quickly",
+     "e": "⚡",
+     "t": "quickly"
+    },
+    {
+     "id": "slowly",
+     "e": "🐢",
+     "t": "slowly"
+    },
+    {
+     "id": "loudly",
+     "e": "📢",
+     "t": "loudly"
+    },
+    {
+     "id": "quietly",
+     "e": "🤫",
+     "t": "quietly"
+    }
+   ],
+   "items": [
+    {
+     "id": "cheetah",
+     "e": "🐆",
+     "t": "A cheetah runs …",
+     "bin": "quickly"
+    },
+    {
+     "id": "rocket",
+     "e": "🚀",
+     "t": "A rocket flies …",
+     "bin": "quickly"
+    },
+    {
+     "id": "snail",
+     "e": "🐌",
+     "t": "A snail moves …",
+     "bin": "slowly"
+    },
+    {
+     "id": "turtle",
+     "e": "🐢",
+     "t": "A turtle walks …",
+     "bin": "slowly"
+    },
+    {
+     "id": "lion",
+     "e": "🦁",
+     "t": "A lion roars …",
+     "bin": "loudly"
+    },
+    {
+     "id": "drum",
+     "e": "🥁",
+     "t": "A drum plays …",
+     "bin": "loudly"
+    },
+    {
+     "id": "mouse",
+     "e": "🐭",
+     "t": "A mouse walks …",
+     "bin": "quietly"
+    },
+    {
+     "id": "library",
+     "e": "📚",
+     "t": "We talk in the library …",
+     "bin": "quietly"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "say",
+   "text": "♪ Muna can paint well. She can knit easily. She can play chess carefully. She can skip very quickly.\nQuickly, slowly, loudly, quietly, easily, carefully: we all do things differently!\nI can't paint well, and I can't knit easily. But I can write very well. I can draw very carefully. ♪",
+   "title": "Listen and sing",
+   "emoji": "🎵"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Muna can paint …",
+    "options": [
+     {
+      "text": "well"
+     },
+     {
+      "text": "badly"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-hb3-muna"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "good → ?",
+    "options": [
+     {
+      "text": "well"
+     },
+     {
+      "text": "goodly"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-hb3-good"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "easy → ?",
+    "options": [
+     {
+      "text": "easily"
+     },
+     {
+      "text": "easyly"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-hb3-easy"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the opposites.",
+    "pairs": [
+     [
+      "quickly",
+      "slowly"
+     ],
+     [
+      "loudly",
+      "quietly"
+     ],
+     [
+      "well",
+      "badly"
+     ]
+    ],
+    "id": "g4en2-hb3-pairs"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete.",
+    "sentence": "I can write very ___.",
+    "options": [
+     "well",
+     "good"
+    ],
+    "answer": 0,
+    "id": "g4en2-hb3-write"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What can you do well?",
+    "options": [
+     {
+      "text": "I can play board games very well."
+     },
+     {
+      "text": "Yes, it is."
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-hb3-you"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Super! Play a guessing game: Is it a boy or a girl? Can he skip?",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: I can sew well",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "Can you knit? ❌",
+     "options": [
+      {
+       "text": "No, I can't."
+      },
+      {
+       "text": "Yes, I can."
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-hb3-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "🐢 A turtle walks …",
+     "options": [
+      {
+       "text": "slowly"
+      },
+      {
+       "text": "quickly"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-hb3-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "quick → ?",
+     "options": [
+      {
+       "text": "quickly"
+      },
+      {
+       "text": "quickily"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-hb3-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "She can sing very ___.",
+     "options": [
+      {
+       "text": "loudly"
+      },
+      {
+       "text": "loud"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-hb3-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "good → well",
+     "answer": true,
+     "id": "g4en2-hb3-quiz-5"
+    }
+   ]
+  }
+ ]
+}

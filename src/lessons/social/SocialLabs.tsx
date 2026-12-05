@@ -11,6 +11,7 @@ import { chime } from "../speak";
 import { G2_SOCIAL } from "./SocialLabsG2";
 import { G3_SOCIAL } from "./SocialLabsG3";
 import { G4_SOCIAL } from "./SocialLabsG4";
+import { G4_ENGLISH } from "./EnglishLabsG4";
 
 export type SApi = {
   say: (k: string) => void; mark: (k: string) => void; done: Set<string>;
@@ -298,5 +299,5 @@ function BuildLab(a: SApi) {
 export const SOCIAL_LABS: Record<string, (a: SApi) => ReactNode> = {
   sort: (a) => <Sorter a={a} />, day: (a) => <Sorter a={a} top={(last) => <DayScene last={last} />} />,
   compass: (a) => <CompassLab {...a} />, build: (a) => <BuildLab {...a} />, jordan: (a) => <JordanLab {...a} />, weather: (a) => <WeatherLab {...a} />,
-  ...G2_SOCIAL, ...G3_SOCIAL, ...G4_SOCIAL,
+  ...G2_SOCIAL, ...G3_SOCIAL, ...G4_SOCIAL, ...G4_ENGLISH,
 };

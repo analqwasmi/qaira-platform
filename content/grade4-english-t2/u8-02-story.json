@@ -1,0 +1,376 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Follow a picture story about a wedding long ago.",
+  "Answer questions with the past simple.",
+  "Learn to listen to older people."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! The Discovery Team are visiting Granny and Grandad. Let's listen to the story!",
+   "title": "Story time",
+   "emoji": "💍"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Granny's wedding ring",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Granny's wedding ring",
+     "say": "Let's listen to the story!",
+     "emoji": "💍",
+     "dialect": "jo"
+    },
+    {
+     "kind": "title",
+     "text": "A wedding",
+     "say": "Granny and Grandad got married in Aqaba on the 31st of July.",
+     "emoji": "💒",
+     "stop": {
+      "id": "g4en2-cb2-v1",
+      "type": "choice",
+      "prompt": "Where did they get married?",
+      "options": [
+       {
+        "text": "in Aqaba"
+       },
+       {
+        "text": "in Petra"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "The dress",
+     "say": "I wore this dress at our wedding! Grandad gave me a beautiful gold ring.",
+     "emoji": "👗"
+    },
+    {
+     "kind": "title",
+     "text": "Lost!",
+     "say": "In Petra we lost the jewellery box. We didn't see the ring again.",
+     "emoji": "📦",
+     "stop": {
+      "id": "g4en2-cb2-v2",
+      "type": "choice",
+      "prompt": "They lost the jewellery box in …",
+      "options": [
+       {
+        "text": "Petra"
+       },
+       {
+        "text": "Amman"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Found!",
+     "say": "What's that noise? That's my jewellery box! After all those years!",
+     "emoji": "🔎"
+    },
+    {
+     "kind": "title",
+     "text": "Listen to older people",
+     "say": "Well done, Discovery Team! Listen to older people!",
+     "emoji": "👵",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "1. Look, there's a wedding! Where did you get married? We didn't get married here. We got married in Aqaba on the 31st of July.\n2. Bo, what are you doing? I'm finding metal things with my metal detector! That's great, but can you find things quietly? Were there funfairs when you were small, Granny? Yes, there were! I love funfairs!\n3. At Granny and Grandad's house … Granny, have you still got your wedding dress? Yes, I have! Do you want to come and see it?\n4. Wow! What a beautiful dress! I wore this dress at our wedding! Your grandad gave me a beautiful gold wedding ring. We ate delicious food. The next day we went to Petra for two weeks.",
+   "title": "Granny's wedding ring (1)",
+   "emoji": "👰"
+  },
+  {
+   "type": "say",
+   "text": "5. But in Petra we lost the jewellery box with your wedding ring in it. We didn't see the ring again.\n6. What was your ring like? Did it have a lot of jewels? No, it didn't. There wasn't anything on it at all … What's that noise?\n7. Oh, no! What's this? That's my jewellery box! Wow! After all those years! Well done, Discovery Team!",
+   "title": "Granny's wedding ring (2)",
+   "emoji": "💍"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Where did Granny and Grandad get married?",
+    "options": [
+     {
+      "text": "in Aqaba"
+     },
+     {
+      "text": "in Amman"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-cb2-where"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "When did they get married?",
+    "options": [
+     {
+      "text": "on the 31st of July"
+     },
+     {
+      "text": "on the 1st of May"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-cb2-when"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What is Bo looking for?",
+    "options": [
+     {
+      "text": "metal things"
+     },
+     {
+      "text": "clay things"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-cb2-bo"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Grandad gave Granny a gold wedding …",
+    "options": [
+     {
+      "emoji": "💍",
+      "text": "ring"
+     },
+     {
+      "emoji": "📿",
+      "text": "necklace"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-cb2-gave"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Where did they lose the jewellery box?",
+    "options": [
+     {
+      "text": "in Petra"
+     },
+     {
+      "text": "in Aqaba"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-cb2-lost"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Did the ring have a lot of jewels?",
+    "options": [
+     {
+      "text": "No, it didn't."
+     },
+     {
+      "text": "Yes, it did."
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-cb2-jewels"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the story in order.",
+    "items": [
+     "💒 The children see a wedding in the park.",
+     "👗 Granny takes out her wedding dress.",
+     "💍 Grandad tells them about the lost ring.",
+     "📦 They find the jewellery box."
+    ],
+    "id": "g4en2-cb2-order"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Values: Listen to older people.",
+   "title": "Listen to older people",
+   "emoji": "👵"
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Listen to older people",
+   "say": "How do you listen to older people? Sort the cards.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Oops! Try again.",
+    "ask": "Yes! Ask questions and listen.",
+    "look": "Yes! Look and listen.",
+    "thank": "Yes! Say thank you.",
+    "phone": "No! Put your phone down and listen.",
+    "stop": "No! Be kind and listen to older people."
+   },
+   "tasks": [
+    {
+     "id": "yes",
+     "t": "Good listening"
+    },
+    {
+     "id": "no",
+     "t": "Not good listening"
+    }
+   ],
+   "bins": [
+    {
+     "id": "yes",
+     "e": "👂",
+     "t": "Good listening"
+    },
+    {
+     "id": "no",
+     "e": "🙉",
+     "t": "Not good listening"
+    }
+   ],
+   "items": [
+    {
+     "id": "ask",
+     "e": "❓",
+     "t": "Granny, what was your wedding like?",
+     "bin": "yes"
+    },
+    {
+     "id": "look",
+     "e": "👀",
+     "t": "Look at Grandad when he talks.",
+     "bin": "yes"
+    },
+    {
+     "id": "thank",
+     "e": "🙏",
+     "t": "Thank you for the story, Granny!",
+     "bin": "yes"
+    },
+    {
+     "id": "phone",
+     "e": "📱",
+     "t": "Play on your phone when Granny talks.",
+     "bin": "no"
+    },
+    {
+     "id": "stop",
+     "e": "🗣️",
+     "t": "Stop talking, Grandad! I'm busy.",
+     "bin": "no"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "say",
+   "text": "In pairs or small groups, design your own ring. Then have a class vote: the most beautiful, the most original, the funniest design.",
+   "title": "Viewing and presenting",
+   "emoji": "💍"
+  },
+  {
+   "type": "say",
+   "text": "Great! Act out the story with your friends. Who's Granny?",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Story",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "Granny wore this … at her wedding.",
+     "options": [
+      {
+       "text": "dress"
+      },
+      {
+       "text": "helmet"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-cb2-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "The next day they went to …",
+     "options": [
+      {
+       "text": "Petra"
+      },
+      {
+       "text": "Rome"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-cb2-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "Bo's got a metal …",
+     "options": [
+      {
+       "text": "detector"
+      },
+      {
+       "text": "jug"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-cb2-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "They find the ring in the …",
+     "options": [
+      {
+       "text": "jewellery box"
+      },
+      {
+       "text": "bag"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-cb2-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "We listen to older people.",
+     "answer": true,
+     "id": "g4en2-cb2-quiz-5"
+    }
+   ]
+  }
+ ]
+}

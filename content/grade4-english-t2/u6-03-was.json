@@ -1,0 +1,452 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Use was / were to talk about the past.",
+  "Use there was / there were and Was there …? Yes, there was.",
+  "Describe places with adjectives: ancient, modern, busy, quiet …"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! Where were you yesterday? Let's talk about the past!",
+   "title": "Was and were",
+   "emoji": "🕰️"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Where were you yesterday?",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Was and were",
+     "say": "Where were you yesterday? Let's talk about the past!",
+     "emoji": "🕰️",
+     "dialect": "jo"
+    },
+    {
+     "kind": "title",
+     "text": "I was …",
+     "say": "I was at the zoo. They were at the market yesterday.",
+     "emoji": "🦁"
+    },
+    {
+     "kind": "title",
+     "text": "Were you …?",
+     "say": "Were you at the museum last night? Yes, I was. No, I wasn't.",
+     "emoji": "❓",
+     "stop": {
+      "id": "g4en2-tw3-v1",
+      "type": "choice",
+      "prompt": "Were you at the museum? ❌",
+      "options": [
+       {
+        "text": "No, I wasn't."
+       },
+       {
+        "text": "No, I weren't."
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "📢",
+       "text": "noisy"
+      },
+      {
+       "emoji": "🤫",
+       "text": "quiet"
+      },
+      {
+       "emoji": "💰",
+       "text": "cheap"
+      },
+      {
+       "emoji": "💎",
+       "text": "expensive"
+      }
+     ],
+     "say": "noisy, quiet, cheap, expensive."
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🏛️",
+       "text": "ancient"
+      },
+      {
+       "emoji": "🏙️",
+       "text": "modern"
+      },
+      {
+       "emoji": "🚦",
+       "text": "busy"
+      },
+      {
+       "emoji": "🦺",
+       "text": "safe"
+      }
+     ],
+     "say": "ancient, modern, busy, safe.",
+     "stop": {
+      "id": "g4en2-tw3-v2",
+      "type": "choice",
+      "prompt": "ancient ↔ ?",
+      "options": [
+       {
+        "text": "modern"
+       },
+       {
+        "text": "busy"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! Many years ago, there was …",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "I was at the zoo. She was at the zoo a week ago. They were at the market yesterday.\nWere you at the museum last night? Yes, I was. / No, I wasn't.\nWhere were you yesterday morning? I was at the shopping centre.",
+   "title": "Grammar: was / were",
+   "emoji": "📖"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Were you at the museum last night? ❌",
+    "options": [
+     {
+      "text": "No, I wasn't."
+     },
+     {
+      "text": "No, I weren't."
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-tw3-you"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "They ___ at the market yesterday.",
+    "options": [
+     {
+      "text": "were"
+     },
+     {
+      "text": "was"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-tw3-they"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "She ___ at the zoo a week ago.",
+    "options": [
+     {
+      "text": "was"
+     },
+     {
+      "text": "were"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-tw3-she"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Where were you last Saturday?",
+    "options": [
+     {
+      "text": "I was at the shopping centre."
+     },
+     {
+      "text": "I am a shopping centre."
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-tw3-where"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete.",
+    "sentence": "Laith ___ at the museum last night. He was at home.",
+    "options": [
+     "wasn't",
+     "weren't"
+    ],
+    "answer": 0,
+    "id": "g4en2-tw3-laith"
+   }
+  },
+  {
+   "type": "say",
+   "text": "noisy 📢   quiet 🤫   busy 🚦   safe 🦺\ncheap 💰   expensive 💎   ancient 🏛️   modern 🏙️",
+   "title": "New words",
+   "emoji": "📖"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the opposites.",
+    "pairs": [
+     [
+      "noisy",
+      "quiet"
+     ],
+     [
+      "cheap",
+      "expensive"
+     ],
+     [
+      "ancient",
+      "modern"
+     ]
+    ],
+    "id": "g4en2-tw3-opp"
+   }
+  },
+  {
+   "type": "say",
+   "text": "♪ Many years ago, when I was very small, this town was very quiet and safe. It isn't the same now at all!\nThere were a lot of small, cheap shops. There weren't a lot of noisy roads. There weren't any expensive hotels. It was very different, you know!\nNow there's a modern shopping centre. There are busy roads and car parks. But there is one place that's still the same: our ancient square and park! ♪",
+   "title": "Listen and sing: Many years ago",
+   "emoji": "🎵"
+  },
+  {
+   "type": "say",
+   "text": "There was an expensive shop. There weren't a lot of noisy roads.\nWas there a restaurant? Yes, there was. / No, there wasn't.\nWere there any cars? No, there weren't.",
+   "title": "Grammar: there was / there were",
+   "emoji": "📖"
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Our town, then and now",
+   "say": "150 years ago or now? Put each card in the right place.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Think again. Was it there 150 years ago?",
+    "river": "There was a river next to the square 150 years ago.",
+    "camels": "There were camels around the city.",
+    "shops": "There were a lot of small, cheap shops.",
+    "mall": "Now there's a modern shopping centre.",
+    "cars": "Now there are busy roads and car parks.",
+    "hotel": "Now the tallest hotel has got 50 floors!"
+   },
+   "tasks": [
+    {
+     "id": "then",
+     "t": "150 years ago"
+    },
+    {
+     "id": "now",
+     "t": "Now"
+    }
+   ],
+   "bins": [
+    {
+     "id": "then",
+     "e": "🕰️",
+     "t": "150 years ago"
+    },
+    {
+     "id": "now",
+     "e": "🏙️",
+     "t": "Now"
+    }
+   ],
+   "items": [
+    {
+     "id": "river",
+     "e": "🌊",
+     "t": "There was a river next to the square.",
+     "bin": "then"
+    },
+    {
+     "id": "camels",
+     "e": "🐪",
+     "t": "There were camels in the desert.",
+     "bin": "then"
+    },
+    {
+     "id": "shops",
+     "e": "🏪",
+     "t": "There were small, cheap shops.",
+     "bin": "then"
+    },
+    {
+     "id": "mall",
+     "e": "🛍️",
+     "t": "There's a modern shopping centre.",
+     "bin": "now"
+    },
+    {
+     "id": "cars",
+     "e": "🚗",
+     "t": "There are busy roads and car parks.",
+     "bin": "now"
+    },
+    {
+     "id": "hotel",
+     "e": "🏨",
+     "t": "There's a hotel with 50 floors.",
+     "bin": "now"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "200 years ago … Were there any cars?",
+    "options": [
+     {
+      "text": "No, there weren't."
+     },
+     {
+      "text": "Yes, there was."
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-tw3-cars"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "There ___ a busy market.",
+    "options": [
+     {
+      "text": "was"
+     },
+     {
+      "text": "were"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-tw3-there-was"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "There ___ a lot of small, cheap shops.",
+    "options": [
+     {
+      "text": "were"
+     },
+     {
+      "text": "was"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-tw3-there-were"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Super! Tell your friend about your town 200 years ago. I think there was …",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Where were you yesterday?",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "Where ___ you yesterday?",
+     "options": [
+      {
+       "text": "were"
+      },
+      {
+       "text": "was"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-tw3-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "I ___ at the zoo.",
+     "options": [
+      {
+       "text": "was"
+      },
+      {
+       "text": "were"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-tw3-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "💎 This hotel isn't cheap. It's …",
+     "options": [
+      {
+       "text": "expensive"
+      },
+      {
+       "text": "quiet"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-tw3-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "Was there a restaurant? ✅",
+     "options": [
+      {
+       "text": "Yes, there was."
+      },
+      {
+       "text": "Yes, there were."
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-tw3-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "ancient ↔ modern",
+     "answer": true,
+     "id": "g4en2-tw3-quiz-5"
+    }
+   ]
+  }
+ ]
+}
