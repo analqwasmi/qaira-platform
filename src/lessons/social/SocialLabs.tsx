@@ -8,6 +8,7 @@
  * Every sentence an activity says is in the lesson JSON (s.msgs), so it is recorded like any other line. */
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { chime } from "../speak";
+import { Relief, Shadow } from "./mapfx";
 import { G2_SOCIAL } from "./SocialLabsG2";
 import { G3_SOCIAL } from "./SocialLabsG3";
 import { G4_SOCIAL } from "./SocialLabsG4";
@@ -179,8 +180,14 @@ function JordanLab(a: SApi) {
   const land = a.mode === "land" || a.mode === "land2" || a.mode === "land3", cities = a.mode === "cities", [cx, cy] = cities ? P(38.1, 31.6) : P(36.6, 31.2);
   const MARK = cities ? CITY : a.mode === "land3" ? LAND3 : a.mode === "land2" ? LAND2 : land ? LAND : null;
   return (<>
-    <svg viewBox="0 0 640 500" className="w-full select-none rounded-2xl" style={{ background: "#eef7ff" }}>
-      <polygon points={JOPTS} fill="#f6e7c1" stroke="#8a6d3b" strokeWidth="4" strokeLinejoin="round" />
+    <svg viewBox="0 0 640 500" className="w-full select-none rounded-2xl">
+      <defs>
+        <linearGradient id="g1jo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#c99a55" /><stop offset=".35" stopColor="#e9cd92" /><stop offset="1" stopColor="#f3e2b6" /></linearGradient>
+        <Relief id="g1jrel" scale={3} freq={0.035} /><Relief id="g1jbg" scale={1.5} freq={0.025} /><Shadow id="g1jsh" o={0.3} d={4} />
+      </defs>
+      <rect width="640" height="500" fill="#efe7d4" /><rect width="640" height="500" fill="#e4d6b4" opacity=".5" filter="url(#g1jbg)" />
+      <g filter="url(#g1jsh)"><polygon points={JOPTS} fill="url(#g1jo)" filter="url(#g1jrel)" strokeLinejoin="round" /></g>
+      <polygon points={JOPTS} fill="none" stroke="#7a5a2e" strokeWidth="3" strokeDasharray="12 5" strokeLinejoin="round" />
       <Tx x={cx} y={cy} s={30} c="#8a6d3b" w={800}>الْأُرْدُنُّ</Tx>
       {!cities && (() => { const [x, y] = P(35.93, 31.95); return <g><circle cx={x} cy={y} r="7" fill="#ef476f" /><Tx x={x + 34} y={y} s={16}>عَمَّانُ</Tx></g>; })()}
       {!MARK && Object.entries(NB).map(([k, [lo, la, t]]) => { const [x, y] = P(lo, la); return (

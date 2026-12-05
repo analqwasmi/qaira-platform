@@ -11,7 +11,7 @@
 import { useState, type ReactNode } from "react";
 import { chime } from "../speak";
 import type { SApi } from "./SocialLabs";
-import { Relief } from "./mapfx";
+import { Relief, Shadow } from "./mapfx";
 import "../kids-video.css";
 
 const Btn = ({ on, off, onClick, children }: { on?: boolean; off?: boolean; onClick: () => void; children: ReactNode }) => (
@@ -241,7 +241,10 @@ function MapkitLab(a: SApi) {
       <rect x="30" y="64" width="580" height="376" fill="#eef7ff" />
       <g {...hit("title")}><rect x="150" y="22" width="340" height="38" rx="10" fill={on === "title" ? "#fff3c4" : "#fff"} {...hl("title")} />
         <Tx x={320} y={41} s={20} w={800}>خريطةُ المملكةِ الأردنيّةِ الهاشميّة</Tx></g>
-      <polygon points={JOPTS} fill="#f6e7c1" stroke="#7c2d12" strokeWidth="3" strokeDasharray="10 4" strokeLinejoin="round" />
+<defs><linearGradient id="g3jo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#c99a55" /><stop offset=".35" stopColor="#e9cd92" /><stop offset="1" stopColor="#f3e2b6" /></linearGradient>
+        <Relief id="g3jrel" scale={3} freq={0.035} /><Shadow id="g3jsh" o={0.3} d={4} /></defs>
+      <g filter="url(#g3jsh)"><polygon points={JOPTS} fill="url(#g3jo)" filter="url(#g3jrel)" /></g>
+      <polygon points={JOPTS} fill="none" stroke="#7c2d12" strokeWidth="3" strokeDasharray="10 4" strokeLinejoin="round" />
       {CAPS.map(([lo, la], i) => { const [x, y] = P(lo, la); return <rect key={i} x={x - 4} y={y - 4} width="8" height="8" fill="#e63946" />; })}
       <g {...hit("arrow")} transform="translate(560 120)"><circle r="42" fill={on === "arrow" ? "#fff3c4" : "#fff"} {...hl("arrow")} />
         <polygon points="0,-34 8,0 0,6 -8,0" fill="#e63946" /><polygon points="0,34 8,0 0,-6 -8,0" fill="#1f2937" />
@@ -277,8 +280,11 @@ function SitesLab(a: SApi) {
   const go = (k: string) => { setOn(k); a.say(k); a.mark(k); };
   const [ax, ay] = P(35.93, 31.95);
   return (<>
-    <svg viewBox="0 0 640 470" className="w-full select-none rounded-2xl" style={{ background: "#eef7ff" }}>
-      <polygon points={JOPTS} fill="#f6e7c1" stroke="#8a6d3b" strokeWidth="4" strokeLinejoin="round" />
+    <svg viewBox="0 0 640 470" className="w-full select-none rounded-2xl" style={{ background: "#efe7d4" }}>
+      <defs><linearGradient id="g3jo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#c99a55" /><stop offset=".35" stopColor="#e9cd92" /><stop offset="1" stopColor="#f3e2b6" /></linearGradient>
+        <Relief id="g3jrel" scale={3} freq={0.035} /><Shadow id="g3jsh" o={0.3} d={4} /></defs>
+      <g filter="url(#g3jsh)"><polygon points={JOPTS} fill="url(#g3jo)" filter="url(#g3jrel)" /></g>
+      <polygon points={JOPTS} fill="none" stroke="#7a5a2e" strokeWidth="3" strokeLinejoin="round" />
       <circle cx={ax} cy={ay} r="5" fill="#ef476f" />
       {keys.map((k) => { const [plo, pla, lo, la, e, t] = SITES[k], [x, y] = P(lo, la), [px, py] = P(plo, pla); return (
         <g key={k} onClick={() => go(k)} style={{ cursor: "pointer" }}>

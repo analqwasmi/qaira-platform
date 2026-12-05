@@ -9,6 +9,8 @@
 import { useState, type ReactNode } from "react";
 import { chime } from "../speak";
 import type { SApi } from "./SocialLabs";
+import { Relief, Shadow } from "./mapfx";
+import "../kids-video.css";
 
 const Btn = ({ on, off, onClick, children }: { on?: boolean; off?: boolean; onClick: () => void; children: ReactNode }) => (
   <button type="button" onClick={onClick} disabled={off}
@@ -147,18 +149,30 @@ function WorldLab(a: SApi) {
   const go = (k: string) => { if (!a.has(k)) return; setOn(k); a.say(k); a.mark(k); };
   const [jx, jy] = WP(36, 31);
   return (<>
-    <svg viewBox="0 0 640 330" className="w-full select-none rounded-2xl" style={{ background: "#5fa8d3" }}>
-      {Object.entries(SEAS).map(([k, s]) => { const [x, y] = WP(...s.at); return (
-        <g key={k} onClick={() => go(k)} style={{ cursor: a.has(k) ? "pointer" : undefined }}>
-          <circle cx={x} cy={y} r="22" fill={on === k ? "#ffffff55" : "transparent"} />
-          <E x={x} y={y} s={22}>{a.done.has(k) || on === k ? "🌊" : a.has(k) ? "❔" : ""}</E>
+    <svg viewBox="0 0 640 330" className="w-full select-none rounded-2xl">
+      <defs>
+        <radialGradient id="wdocean" cx=".5" cy=".45" r=".75"><stop offset="0" stopColor="#3d8fc9" /><stop offset="1" stopColor="#14466f" /></radialGradient>
+        <Relief id="wdrel" scale={1.2} freq={0.03} /><Shadow id="wdsh" o={0.35} d={2.5} />
+      </defs>
+      <rect width="640" height="330" fill="url(#wdocean)" />
+      {[-60, -30, 0, 30, 60].map((la) => { const y = WP(0, la)[1]; return <line key={la} x1="0" x2="640" y1={y} y2={y} stroke="#cfe8f7" strokeOpacity={la ? 0.15 : 0.35} strokeDasharray={la ? "2 5" : "6 4"} />; })}
+      {[-150, -120, -90, -60, -30, 0, 30, 60, 90, 120, 150].map((lo) => { const x = WP(lo, 0)[0]; return <line key={lo} y1="0" y2="330" x1={x} x2={x} stroke="#cfe8f7" strokeOpacity=".12" strokeDasharray="2 5" />; })}
+      {Object.values(LANDS).flatMap((l, j) => l.pts.map((p, i) => <polygon key={`s${j}-${i}`} points={poly(p)} fill="none" stroke="#8fd0f2" strokeOpacity=".35" strokeWidth="7" strokeLinejoin="round" />))}
+      {Object.entries(SEAS).map(([k, s]) => { const [x, y] = WP(...s.at); const has = a.has(k), done = a.done.has(k) || on === k; return (
+        <g key={k} onClick={() => go(k)} style={{ cursor: has ? "pointer" : undefined }}>
+          {has && !done && <circle cx={x} cy={y} r="8" fill="none" stroke="#fff" strokeWidth="2" className="kv-w-ripple" />}
+          {has && <circle cx={x} cy={y} r={on === k ? 14 : 9} fill={done ? "#ffffff" : "#ffffff55"} stroke="#fff" strokeWidth="2" />}
+          {has && done && <path d={`M${x - 6} ${y} q3 -3 6 0 t6 0`} fill="none" stroke="#1f6fb0" strokeWidth="2" />}
+          <circle cx={x} cy={y} r="22" fill="transparent" />
         </g>); })}
       {Object.entries(LANDS).map(([k, l]) => (
-        <g key={k} onClick={() => go(k)} style={{ cursor: a.has(k) ? "pointer" : undefined }}>
-          {l.pts.map((p, i) => <polygon key={i} points={poly(p)} fill={a.done.has(k) || on === k || !a.has(k) ? l.c : "#e9e3d3"} stroke={on === k ? "#1f2937" : "#ffffffaa"} strokeWidth={on === k ? 3 : 1.5} strokeLinejoin="round" />)}
+        <g key={k} onClick={() => go(k)} style={{ cursor: a.has(k) ? "pointer" : undefined }} filter="url(#wdsh)">
+          <g filter="url(#wdrel)">{l.pts.map((p, i) => <polygon key={i} points={poly(p)} fill={a.done.has(k) || on === k || !a.has(k) ? l.c : "#e2d8c0"} strokeLinejoin="round" />)}</g>
+          {l.pts.map((p, i) => <polygon key={`o${i}`} points={poly(p)} fill="none" stroke={on === k ? "#fff" : "#00000033"} strokeWidth={on === k ? 3 : 1} strokeLinejoin="round" />)}
         </g>))}
       {a.has("jordan") && <g onClick={() => go("jordan")} style={{ cursor: "pointer" }}>
-        <circle cx={jx} cy={jy} r="16" fill={on === "jordan" ? "#ffd166" : "#fff"} stroke="#ce1126" strokeWidth="3" /><E x={jx} y={jy - 2} s={16}>📍</E>
+        {on === "jordan" && <circle cx={jx} cy={jy} r="10" fill="none" stroke="#ce1126" strokeWidth="2" className="kv-w-ripple" />}
+        <g transform={`translate(${jx} ${jy})`}><path d="M0 0 C-3 -6 -9 -9 -9 -15 a9 9 0 1 1 18 0 C9 -9 3 -6 0 0Z" fill="#ce1126" stroke="#fff" strokeWidth="2" /><circle cx="0" cy="-15" r="3.5" fill="#fff" /></g>
       </g>}
       {on && (() => { const s = on === "jordan" ? { t: "وطني الأردنّ في قارّة آسيا", at: [36, 31] as [number, number] } : LANDS[on] ?? SEAS[on]; const [x, y] = WP(...s.at); const w = s.t.length * 9 + 30;
         const cx = Math.min(Math.max(x, w / 2 + 6), 634 - w / 2), cy = on === "jordan" ? y - 36 : y;
