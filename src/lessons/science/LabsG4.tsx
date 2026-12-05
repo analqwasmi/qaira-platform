@@ -4,6 +4,8 @@
  * Every line they say comes from the lesson JSON (msgs) and is shown as a caption, like the Grade 2 and 3 labs. */
 import { useEffect, useState, type ReactNode } from "react";
 import { type Api, useLoop, Btn, Stage, E } from "./kit";
+import { Globe, isDay } from "../globe";
+import { Starfield, Sun, useClock } from "../social/space";
 
 /* ------------------------------------------------------------------ rays: light travels in straight lines */
 function RaysLab({ say, mark }: Api) {
@@ -122,31 +124,33 @@ function ShadowLab({ say, mark }: Api) {
 
 /* ------------------------------------------------------------------ spin: the Earth turns on its axis */
 function SpinLab({ say, mark, done }: Api) {
-  const [a, setA] = useState(0), [run, setRun] = useState(false), [hours, setHours] = useState(0);
+  const [a, setA] = useState(0), [run, setRun] = useState(false), [hours, setHours] = useState(0), [turn, setTurn] = useState<number | null>(null);
+  const t = useClock(true);
   useLoop(run, (dt) => {
-    setA((x) => Math.min(360, x + dt * 60));
-    setHours((h) => Math.min(24, h + (dt * 60) / 15));
+    setA((x) => Math.min(360, x + dt * 40));
+    setHours((h) => Math.min(24, h + (dt * 40) / 15));
   });
+  useLoop(turn !== null, (dt) => setA((x) => { const n = x + dt * 60; if (turn !== null && n >= turn) { setTurn(null); return turn % 360; } return n; }));
   useEffect(() => { if (run && a >= 360) { setRun(false); setA(0); mark("full"); say("full"); } }, [run, a, mark, say]);
-  const r = 90, cx = 360, cy = 150, rad = (a * Math.PI) / 180, jx = cx - r * Math.cos(rad), jy = cy - r * 0.35 * Math.sin(rad);
-  const facing = Math.cos(rad) > 0; // marker on the left half = facing the Sun
-  const check = () => { mark(facing ? "day" : "night"); say(facing ? "day" : "night"); };
+  /* the Sun is to the left; the face we look at is 50° east of the noon line, so most of the disc is lit and a crescent is in night */
+  const centerLon = 36 + 30 - a, sun: [number, number] = [centerLon - 50, 0];
+  const jo: [number, number] = [36, 31], day = isDay(jo, sun);
+  const check = () => { mark(day ? "day" : "night"); say(day ? "day" : "night"); };
+  const cx = 380, cy = 160, r = 120;
   return (<>
-    <Stage h={300}>
-      <rect x="0" y="0" width="600" height="300" fill="#0f172a" />
-      <circle cx="40" cy="150" r="70" fill="#facc15" /><text x="40" y="250" fill="#fde68a" fontSize="16" textAnchor="middle">الشمس</text>
-      <circle cx={cx} cy={cy} r={r} fill="#2563eb" />
-      <path d={`M${cx} ${cy - r} A${r} ${r} 0 0 0 ${cx} ${cy + r} Z`} fill="#60a5fa" />
-      <path d={`M${cx} ${cy - r} A${r} ${r} 0 0 1 ${cx} ${cy + r} Z`} fill="#0b1a3a" opacity=".75" />
-      <line x1={cx + 18} y1={cy - r - 26} x2={cx - 18} y2={cy + r + 26} stroke="#f87171" strokeWidth="3" strokeDasharray="8 6" />
-      <circle cx={jx} cy={jy} r="10" fill="#f97316" stroke="#fff" strokeWidth="3" />
-      <text x={jx} y={jy - 18} fill="#fff" fontSize="14" textAnchor="middle">بلدي</text>
-      <text x={cx - 60} y="275" fill="#bfdbfe" fontSize="15" textAnchor="middle">نهار</text><text x={cx + 60} y="275" fill="#94a3b8" fontSize="15" textAnchor="middle">ليل</text>
-      <text x="540" y="40" fill="#fff" fontSize="18" textAnchor="middle">⏱️ {Math.round(hours)} ساعة</text>
-      {done.has("full") && <text x="540" y="70" fill="#86efac" fontSize="15" textAnchor="middle">دورةٌ كاملة = ٢٤ ساعة</text>}
+    <Stage h={320}>
+      <Starfield w={600} h={320} id="spn" t={t} n={110} />
+      <Sun x={-40} y={160} r={120} t={t} id="spn" />
+      {[-90, -45, 0, 45, 90].map((d) => <line key={d} x1="85" y1={160 + d} x2={cx - Math.sqrt(Math.max(0, r * r - d * d)) - 4} y2={160 + d} stroke="#ffe08a" strokeOpacity={0.35 - Math.abs(d) / 400} strokeWidth="2" strokeDasharray="12 10" strokeDashoffset={-t * 30} />)}
+      <line x1={cx + Math.sin(23.4 * Math.PI / 180) * (r + 30)} y1={cy - Math.cos(23.4 * Math.PI / 180) * (r + 30)} x2={cx - Math.sin(23.4 * Math.PI / 180) * (r + 30)} y2={cy + Math.cos(23.4 * Math.PI / 180) * (r + 30)} stroke="#f87171" strokeWidth="2.5" strokeDasharray="8 6" opacity=".9" />
+      <Globe cx={cx} cy={cy} r={r} center={[centerLon, 20]} sun={sun} id="spnG" tilt={23.4} marks={[{ lon: 36, lat: 31, label: "بلدي" }]} />
+      <text x={cx - 90} y="306" fill="#fde68a" fontSize="15" textAnchor="middle">☀️ نهار</text><text x={cx + 110} y="306" fill="#94a3b8" fontSize="15" textAnchor="middle">🌙 ليل</text>
+      <g transform="translate(540 36)"><rect x="-52" y="-18" width="104" height="36" rx="18" fill="#0b1226" fillOpacity=".8" stroke="#fde68a" strokeOpacity=".4" />
+        <text x="0" y="1" fill="#fff" fontSize="17" fontWeight="700" textAnchor="middle" dominantBaseline="central">⏱️ {Math.round(hours)} ساعة</text></g>
+      {done.has("full") && <text x="540" y="76" fill="#86efac" fontSize="15" textAnchor="middle">دورةٌ كاملة = ٢٤ ساعة</text>}
     </Stage>
     <div className="mt-4 flex flex-wrap justify-center gap-2">
-      <Btn onClick={() => { setA((x) => (x + 45) % 360); }}>🔄 أديرُ الأرضَ قليلاً</Btn>
+      <Btn onClick={() => { if (!run && turn === null) setTurn(a + 45); }}>🔄 أديرُ الأرضَ قليلاً</Btn>
       <Btn on={run} onClick={() => { setA(0); setHours(0); setRun(true); }}>▶️ دورةٌ كاملة</Btn>
       <Btn onClick={check}>❓ ليلٌ أم نهارٌ في بلدي؟</Btn>
     </div>
@@ -157,19 +161,23 @@ function SpinLab({ say, mark, done }: Api) {
 const POS = [{ k: "spring", x: 300, y: 50, t: "ربيع" }, { k: "summer", x: 90, y: 150, t: "صيف" }, { k: "autumn", x: 300, y: 250, t: "خريف" }, { k: "winter", x: 510, y: 150, t: "شتاء" }] as const;
 function OrbitLab({ say, mark, done }: Api) {
   const [p, setP] = useState<(typeof POS)[number] | null>(null);
+  const t = useClock(true);
   const pick = (x: (typeof POS)[number]) => { setP(x); mark(x.k); say(x.k); };
   return (<>
     <Stage h={300}>
-      <rect x="0" y="0" width="600" height="300" fill="#0f172a" />
-      <ellipse cx="300" cy="150" rx="210" ry="100" fill="none" stroke="#64748b" strokeWidth="2" strokeDasharray="6 6" />
-      <circle cx="300" cy="150" r="36" fill="#facc15" />
-      {POS.map((x) => { const on = p?.k === x.k; return (<g key={x.k} onClick={() => pick(x)} style={{ cursor: "pointer" }}>
-        <circle cx={x.x} cy={x.y} r={on ? 26 : 22} fill="#2563eb" stroke={on ? "#fde047" : "#93c5fd"} strokeWidth="3" />
-        <line x1={x.x + 9} y1={x.y - 34} x2={x.x - 9} y2={x.y + 34} stroke="#f87171" strokeWidth="3" />
-        <text x={x.x} y={x.y - 40} fill="#cbd5e1" fontSize="12" textAnchor="middle">ش</text>
-        {done.has(x.k) && <text x={x.x} y={x.y + 52} fill="#fde68a" fontSize="15" textAnchor="middle">{x.t}</text>}
+      <Starfield w={600} h={300} id="orb" t={t} n={100} />
+      <ellipse cx="300" cy="150" rx="210" ry="100" fill="none" stroke="#9fb3d9" strokeOpacity=".35" strokeWidth="1.5" />
+      <ellipse cx="300" cy="150" rx="210" ry="100" fill="none" stroke="#fde68a" strokeOpacity=".6" strokeWidth="2" strokeDasharray="4 16" strokeDashoffset={-t * 20} />
+      <Sun x={300} y={150} r={34} t={t} id="orb" />
+      {POS.map((x) => { const on = p?.k === x.k, dx = 300 - x.x, dy = 150 - x.y, d = Math.hypot(dx, dy) || 1, ux = dx / d, uy = dy / d, rr = on ? 30 : 25;
+        const cen: [number, number] = [20 + t * 30, 15]; return (<g key={x.k} onClick={() => pick(x)} style={{ cursor: "pointer" }}>
+        {on && <circle cx={x.x} cy={x.y} r={rr + 8} fill="none" stroke="#fde047" strokeWidth="2.5" opacity={0.6 + 0.4 * Math.sin(t * 4)} />}
+        <line x1={x.x + Math.sin(0.41) * (rr + 14)} y1={x.y - Math.cos(0.41) * (rr + 14)} x2={x.x - Math.sin(0.41) * (rr + 14)} y2={x.y + Math.cos(0.41) * (rr + 14)} stroke="#f87171" strokeWidth="2" />
+        <Globe cx={x.x} cy={x.y} r={rr} center={cen} sun={[cen[0] + 88 * ux, cen[1] - 88 * uy]} id={`orb${x.k}`} tilt={23.4} highlight={[]} />
+        <text x={x.x + Math.sin(0.41) * (rr + 22)} y={x.y - Math.cos(0.41) * (rr + 22)} fill="#cbd5e1" fontSize="12" textAnchor="middle">ش</text>
+        {done.has(x.k) && <text x={x.x} y={x.y + rr + 24} fill="#fde68a" fontSize="15" fontWeight="700" textAnchor="middle">{x.t}</text>}
       </g>); })}
-      <text x="300" y="295" fill="#94a3b8" fontSize="13" textAnchor="middle">ألمسُ الأرضَ في كلِّ موقعٍ لأعرفَ الفصلَ في نصفِ الكرةِ الشماليّ</text>
+      <text x="300" y="293" fill="#94a3b8" fontSize="13" textAnchor="middle">ألمسُ الأرضَ في كلِّ موقعٍ لأعرفَ الفصلَ في نصفِ الكرةِ الشماليّ</text>
     </Stage>
     <div className="mt-4 flex flex-wrap justify-center gap-2">{POS.map((x, i) => <Btn key={x.k} on={p?.k === x.k} onClick={() => pick(x)}>🌍 الموقع {"١٢٣٤"[i]}{done.has(x.k) ? ` · ${x.t}` : ""}</Btn>)}</div>
   </>);
