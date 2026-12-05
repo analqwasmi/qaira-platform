@@ -1,5 +1,7 @@
 """Regenerates src/lessons/samples/g1ss-t2.ts (the preview page's lesson list) and unit SQL bundles from manifest.json."""
 import json, os
+import subprocess, sys
+subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "audio_attach.py")], check=True)  # keep recorded narration after a rebuild
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../.."))
 D = os.path.join(ROOT, "content/grade1-social-t2/")
 m = json.load(open(D + "manifest.json"))

@@ -22,4 +22,4 @@ A.EXTRA_INTRO = [
     ("• الكلمات الإنجليزيّة في بطاقات المفاهيم (Time, Weather…) تنقرأ بنطق إنجليزيّ واضح.", False),
     ("", False),
 ]
-A.main()
+if __name__ == "__main__": A.main()
