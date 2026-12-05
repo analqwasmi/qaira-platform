@@ -87,6 +87,10 @@ export function ClockSetQ({ q, lang, done, onRight, onWrong }: P<"clockset">) {
           {q.m % 30 ? <>
             <button type="button" className={btn} onClick={() => setM((m + 55) % 60)}>◀ {L(lang, "5 دقائق", "5 min")}</button>
             <button type="button" className={btn} onClick={() => setM((m + 5) % 60)}>{L(lang, "5 دقائق", "5 min")} ▶</button>
+            {q.m % 5 ? <>
+              <button type="button" className={btn} onClick={() => setM((m + 59) % 60)}>◀ {L(lang, "دقيقة", "1 min")}</button>
+              <button type="button" className={btn} onClick={() => setM((m + 1) % 60)}>{L(lang, "دقيقة", "1 min")} ▶</button>
+            </> : null}
           </> : <button type="button" className={btn} onClick={() => setM(m === 0 ? 30 : 0)}>{L(lang, m === 0 ? "نصف ساعة" : "ساعة كاملة", m === 0 ? "half past" : "o’clock")}</button>}
         </div>
         <CHECK onClick={() => (ok ? onRight() : onWrong())}>{L(lang, "انتهيت", "Done")}</CHECK>

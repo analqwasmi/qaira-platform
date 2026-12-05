@@ -22,6 +22,7 @@ export function SpeakButton({ text, lang, audio, className = "" }: { text?: stri
   );
 }
 
+const FIXED = new Set([">", "<", "=", "أكيد", "ممكن", "مستحيل", "أنا", "زميلي", "تعادل", "لا أحد (متساويان)"]);
 function shuffle<T>(a: T[], seed: string) {
   let h = 0; for (const c of seed) h = (h * 31 + c.charCodeAt(0)) | 0;
   const r = () => ((h = (h * 1103515245 + 12345) | 0) >>> 0) / 4294967296;
@@ -77,7 +78,12 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
       : q.type === "count" ? q.options.map((n) => ({ text: lang === "ar" && !q.latin ? n.toLocaleString("ar-EG") : String(n) }))
       : q.type === "fill" ? q.options.map((text, k) => ({ text, audio: q.optionsAudio?.[k] }))
       : [{ text: L(lang, "صح ✓", "True ✓") }, { text: L(lang, "خطأ ✗", "False ✗") }];
-    const answer = q.type === "choice" || q.type === "fill" ? q.answer : q.type === "count" ? q.options.indexOf(q.n) : q.answer ? 0 : 1;
+    const answer0 = q.type === "choice" || q.type === "fill" ? q.answer : q.type === "count" ? q.options.indexOf(q.n) : q.answer ? 0 : 1;
+    // Content lists the right option first: mix choice / fill options (seeded by the question id, so the order is stable),
+    // except a fixed sequence such as > < = or certain / possible / impossible.
+    const mixed = (q.type === "choice" || q.type === "fill") && !opts.some((o) => FIXED.has((o.text ?? "").trim()));
+    const perm = mixed ? shuffle(opts.map((_, i) => i), q.id) : opts.map((_, i) => i);
+    const shown = perm.map((i) => opts[i]), answer = perm.indexOf(answer0);
     body = (
       <>
         {q.type === "count" && (
@@ -93,7 +99,7 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
           </p>
         )}
         <div className={`mt-6 grid gap-3 ${opts.length === 2 ? "grid-cols-2" : opts.length === 3 ? "grid-cols-3" : "grid-cols-2 md:grid-cols-4"}`}>
-          {opts.map((c, i) => (
+          {shown.map((c, i) => (
             <ChoiceTile key={i} c={c} lang={lang}
               state={(solved || reveal) && i === answer ? "ok" : bad === i ? "bad" : solved ? "dim" : "idle"}
               onClick={() => (solved ? null : i === answer ? right() : wrong(i))} />
@@ -119,7 +125,7 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
         <SpeakButton text={q.say ?? q.prompt} lang={lang} audio={q.audio} />
         <h3 className="pt-2 text-2xl leading-snug md:text-3xl">{q.prompt}</h3>
       </div>
-      {(q.image || (q.emoji && !["count", "tapcount", "number", "tenframe", "compare", "position", "share", "array", "drill"].includes(q.type))) && (
+      {(q.image || (q.emoji && !["count", "tapcount", "number", "tenframe", "compare", "position", "share", "array", "drill", "colmul", "longdiv", "cells", "fracline", "barset", "vennsort", "bagfill"].includes(q.type))) && (
         <div className="mt-5 flex justify-center">{q.image ? <img src={q.image} alt="" className="max-h-56 rounded-2xl object-contain" /> : <span className={[...(q.emoji ?? "")].length > 6 ? "max-w-xl text-center text-4xl leading-snug tracking-widest" : "text-7xl"}>{q.emoji}</span>}</div>
       )}
       {q.model !== undefined && q.type !== "blocks" && <div className="mt-5"><Blocks tens={Math.floor(q.model / 10)} ones={q.model % 10} /></div>}

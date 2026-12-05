@@ -68,6 +68,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g3-math-t2", format: "lesson", title: { ar: "الرياضيات · الصف الثالث · الفصل الثاني", en: "Grade 3 Maths · Term 2" }, subject: { ar: "رياضيات", en: "Maths" },
+    grades: { ar: "الصف الثالث", en: "Grade 3" }, minutes: 1100,
+    summary: { ar: "كتاب الرياضيات للصف الثالث، الفصل الثاني، بالترتيب: الضرب والقسمة على عدد من منزلة واحدة، والكسور، والزمن، والهندسة والقياس، والإحصاء والاحتمالات. في كلّ درس فيديو من QAIRA بوقفات وأسئلة، وأدوات تفاعليّة: الضرب العموديّ بالحمل، والقسمة الطويلة بالباقي، وشبكة يبني عليها الطفل أشكالاً بمساحة ومحيط محدّدين، والكسور على خطّ الأعداد، وتمثيل البيانات بالأعمدة، وأشكال فنّ والتقويم، مع تمارين الكتاب واختبار كلّ وحدة.", en: "The Jordanian Grade 3 maths book, term 2, in order: multiplying and dividing by one digit, fractions, time, geometry and measurement, and data and chance. Every lesson has a QAIRA-made video with stop questions and interactive tools: column multiplication with carrying, long division with remainders, a grid for building shapes of a given area and perimeter, fractions on a number line, bar graphs to draw, Venn diagrams and calendars, plus workbook practice and a test per unit (Arabic only)." },
+    objectives: [{ ar: "يضرب ويقسم على عدد من منزلة واحدة مع الباقي", en: "Multiply and divide by one digit, with remainders" }, { ar: "يمثّل الكسور ويقارنها ويرتّبها", en: "Represent, compare and order fractions" }, { ar: "يقيس الزمن والطول والكتلة والسعة والمحيط والمساحة", en: "Time, length, mass, capacity, perimeter and area" }, { ar: "يمثّل البيانات ويفسّرها", en: "Represent and read data" }],
+    sample: true,
+  },
+  {
     slug: "g2-math-t2", format: "lesson", title: { ar: "الرياضيات · الصف الثاني · الفصل الثاني", en: "Grade 2 Maths · Term 2" }, subject: { ar: "رياضيات", en: "Maths" },
     grades: { ar: "الصف الثاني", en: "Grade 2" }, minutes: 900,
     summary: { ar: "كتاب الرياضيات للصف الثاني، الفصل الثاني، بالترتيب: الضرب، والقسمة، والكسور والأشكال الهندسيّة، والزمن والنقود، والقياس. في كلّ درس فيديو من QAIRA بوقفات وأسئلة، وأدوات تفاعليّة: شبكات يلوّنها الطفل، وتوزيع الأشياء على الأطباق، وتحدّي السرعة في جداول الضرب والقسمة، وساعة تُضبط لأقرب 5 دقائق، والدنانير الأردنيّة الورقيّة والمعدنيّة، ومسطرة بالسنتيمتر، مع تمارين الكتاب واختبار كلّ وحدة.", en: "The Jordanian Grade 2 maths book, term 2, in order: multiplication, division, fractions and shapes, time and money, and measurement. Every lesson has a QAIRA-made video with stop questions and interactive tools: arrays to shade, sharing onto plates, a times-table speed drill, a clock set to 5 minutes, Jordanian notes and coins, and a centimetre ruler, plus workbook practice and a test per unit (Arabic only)." },

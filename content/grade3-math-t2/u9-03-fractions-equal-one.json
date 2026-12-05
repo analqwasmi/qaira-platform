@@ -1,0 +1,667 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يتعرّف الكسور المساوية للواحد"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "مرحبا! شو بيصير لما نلوّن كل الأجزاء؟ بيصير الكسر = واحد كامل! يلّا نكتشف.",
+   "title": "الْكُسورُ الْمُساوِيَةُ لِلْواحِدِ",
+   "emoji": "🌹",
+   "dialect": "jo"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: الكسور المساوية للواحد",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "الورودُ الحمراء",
+     "say": "ما الكسرُ الذي يمثّلُ عددَ الورودِ الحمراءِ من مجموعةِ الورودِ المجاورة؟ كلُّها حمراء!",
+     "emoji": "🌹",
+     "dialect": "jo"
+    },
+    {
+     "kind": "frac",
+     "frac": {
+      "shape": "rect",
+      "parts": 4,
+      "shaded": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     "say": "عندما يتساوى البسطُ والمقام، فإنّ الكسرَ يدلُّ على الكلّ، ويساوي واحداً. أربعةُ أرباعٍ تساوي واحداً.",
+     "dur": 4.5,
+     "text": "4/4 = 1",
+     "stop": {
+      "id": "g3ma2-equal-one-v1",
+      "type": "choice",
+      "prompt": "6/6 = ؟",
+      "options": [
+       {
+        "text": "1"
+       },
+       {
+        "text": "6"
+       },
+       {
+        "text": "0"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "shapes",
+     "row": [
+      {
+       "e": "🌹",
+       "size": "m"
+      },
+      {
+       "e": "🌹",
+       "size": "m"
+      },
+      {
+       "e": "🌹",
+       "size": "m"
+      },
+      {
+       "e": "🌹",
+       "size": "m"
+      },
+      {
+       "e": "🌹",
+       "size": "m"
+      }
+     ],
+     "say": "والورود: خمسُ ورداتٍ حمراءُ من خمس، فالكسرُ خمسةُ أخماس، ويساوي واحداً.",
+     "dur": 4.0,
+     "text": "5/5 = 1"
+    },
+    {
+     "kind": "title",
+     "text": "أحسنت!",
+     "say": "برافو! إذا البسط = المقام، الكسر = 1.",
+     "emoji": "🌟",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "ما الكسرُ الذي يمثّلُ عددَ الورودِ الحمراءِ من مجموعةِ الورودِ المجاورة؟",
+   "title": "أَسْتَكْشِفُ",
+   "emoji": "🌹"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "الورودُ الحمراء:",
+    "options": [
+     {
+      "text": "5/5"
+     },
+     {
+      "text": "1/5"
+     },
+     {
+      "text": "0/5"
+     }
+    ],
+    "answer": 0,
+    "row": [
+     {
+      "e": "🌹",
+      "size": "m"
+     },
+     {
+      "e": "🌹",
+      "size": "m"
+     },
+     {
+      "e": "🌹",
+      "size": "m"
+     },
+     {
+      "e": "🌹",
+      "size": "m"
+     },
+     {
+      "e": "🌹",
+      "size": "m"
+     }
+    ],
+    "id": "g3ma2-equal-one-explore-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "عندما يتساوى البسطُ والمقام، فإنّ الكسرَ يدلُّ على الكلّ ويساوي واحداً.\n4/4 = 1",
+   "title": "أَتَعَلَّمُ",
+   "emoji": "✏️",
+   "say": "عندما يتساوى البسطُ والمقام، فإنّ الكسرَ يدلُّ على الكلّ ويساوي واحداً. أربعةُ أرباعٍ تساوي واحداً."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 1,
+    "expr": "4/4 = ?",
+    "frac": {
+     "shape": "rect",
+     "parts": 4,
+     "shaded": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "id": "g3ma2-equal-one-learn-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "متى يساوي الكسرُ واحداً؟",
+   "title": "أَتَحَدَّثُ",
+   "emoji": "🗣️"
+  },
+  {
+   "type": "say",
+   "text": "أكتبُ الكسرَ الذي يمثّلُ عددَ الأجزاءِ الملوّنة.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "الكسر:",
+    "options": [
+     {
+      "text": "5/5 = 1"
+     },
+     {
+      "text": "1/5"
+     },
+     {
+      "text": "5/1"
+     }
+    ],
+    "answer": 0,
+    "frac": {
+     "shape": "rect",
+     "parts": 5,
+     "shaded": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "id": "g3ma2-equal-one-check-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "الكسر:",
+    "options": [
+     {
+      "text": "6/6 = 1"
+     },
+     {
+      "text": "1/6"
+     },
+     {
+      "text": "6/1"
+     }
+    ],
+    "answer": 0,
+    "frac": {
+     "shape": "rect",
+     "parts": 6,
+     "shaded": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "id": "g3ma2-equal-one-check-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "الكسر:",
+    "options": [
+     {
+      "text": "7/7 = 1"
+     },
+     {
+      "text": "6/7"
+     },
+     {
+      "text": "1/7"
+     }
+    ],
+    "answer": 0,
+    "row": [
+     {
+      "e": "🟪",
+      "size": "m"
+     },
+     {
+      "e": "🟪",
+      "size": "m"
+     },
+     {
+      "e": "🟪",
+      "size": "m"
+     },
+     {
+      "e": "🟪",
+      "size": "m"
+     },
+     {
+      "e": "🟪",
+      "size": "m"
+     },
+     {
+      "e": "🟪",
+      "size": "m"
+     },
+     {
+      "e": "🟪",
+      "size": "m"
+     }
+    ],
+    "id": "g3ma2-equal-one-check-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "الكسر:",
+    "options": [
+     {
+      "text": "6/6 = 1"
+     },
+     {
+      "text": "5/6"
+     },
+     {
+      "text": "1/6"
+     }
+    ],
+    "answer": 0,
+    "row": [
+     {
+      "e": "⭐",
+      "size": "m"
+     },
+     {
+      "e": "⭐",
+      "size": "m"
+     },
+     {
+      "e": "⭐",
+      "size": "m"
+     },
+     {
+      "e": "⭐",
+      "size": "m"
+     },
+     {
+      "e": "⭐",
+      "size": "m"
+     },
+     {
+      "e": "⭐",
+      "size": "m"
+     }
+    ],
+    "id": "g3ma2-equal-one-check-4"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أكتشفُ الخطأ: يقولُ ليث: إنّ عددَ الأجزاءِ الملوّنةِ في المثلّثِ يمثّلُ 3/3. المثلّثُ مقسومٌ إلى 4 أجزاء، لُوِّنَ منها 3. هل ما يقولُه ليث صحيح؟",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🔺"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "هل ما يقولُه ليث صحيح؟",
+    "options": [
+     {
+      "text": "لا، الكسرُ 3/4"
+     },
+     {
+      "text": "نعم"
+     }
+    ],
+    "answer": 0,
+    "explain": "المقامُ عددُ الأجزاءِ كلِّها: 4.",
+    "id": "g3ma2-equal-one-problem-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أكتبُ الكسرَ الذي يمثّلُ الجزءَ المظلّل:",
+    "options": [
+     {
+      "text": "7/7 = 1"
+     },
+     {
+      "text": "1/7"
+     },
+     {
+      "text": "6/7"
+     }
+    ],
+    "answer": 0,
+    "frac": {
+     "shape": "circle",
+     "parts": 7,
+     "shaded": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "id": "g3ma2-equal-one-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أكتبُ الكسرَ الذي يمثّلُ الجزءَ المظلّل:",
+    "options": [
+     {
+      "text": "8/8 = 1"
+     },
+     {
+      "text": "1/8"
+     },
+     {
+      "text": "7/8"
+     }
+    ],
+    "answer": 0,
+    "frac": {
+     "shape": "rect",
+     "parts": 8,
+     "shaded": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    "id": "g3ma2-equal-one-ex-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أكتبُ الكسرَ الذي يمثّلُ الجزءَ المظلّل:",
+    "options": [
+     {
+      "text": "6/6 = 1"
+     },
+     {
+      "text": "1/6"
+     },
+     {
+      "text": "5/6"
+     }
+    ],
+    "answer": 0,
+    "frac": {
+     "shape": "rect",
+     "parts": 6,
+     "shaded": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "id": "g3ma2-equal-one-ex-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أكتبُ الكسرَ الذي يمثّلُ الجزءَ المظلّل:",
+    "options": [
+     {
+      "text": "3/3 = 1"
+     },
+     {
+      "text": "1/3"
+     },
+     {
+      "text": "2/3"
+     }
+    ],
+    "answer": 0,
+    "frac": {
+     "shape": "circle",
+     "parts": 3,
+     "shaded": [
+      0,
+      1,
+      2
+     ]
+    },
+    "id": "g3ma2-equal-one-ex-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أكتبُ الكسرَ الذي يمثّلُ الجزءَ المظلّل:",
+    "options": [
+     {
+      "text": "4/4 = 1"
+     },
+     {
+      "text": "1/4"
+     },
+     {
+      "text": "3/4"
+     }
+    ],
+    "answer": 0,
+    "frac": {
+     "shape": "square",
+     "parts": 4,
+     "shaded": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "id": "g3ma2-equal-one-ex-5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أكتبُ الكسرَ الذي يمثّلُ الجزءَ المظلّل:",
+    "options": [
+     {
+      "text": "9/9 = 1"
+     },
+     {
+      "text": "1/9"
+     },
+     {
+      "text": "8/9"
+     }
+    ],
+    "answer": 0,
+    "frac": {
+     "shape": "rect",
+     "parts": 9,
+     "shaded": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    "id": "g3ma2-equal-one-ex-6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "shade",
+    "prompt": "ألوّنُ الشكلَ لأمثّلَ 3/3",
+    "shape": "rect",
+    "parts": 3,
+    "need": 3,
+    "id": "g3ma2-equal-one-ex-7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "shade",
+    "prompt": "ألوّنُ الشكلَ لأمثّلَ 6/6",
+    "shape": "circle",
+    "parts": 6,
+    "need": 6,
+    "id": "g3ma2-equal-one-ex-8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "tapcount",
+    "prompt": "ألوّنُ 7/7 من الصيصان",
+    "emoji": "🐥",
+    "n": 7,
+    "total": 7,
+    "say": "ألوّنُ سبعةَ أسباعِ الصيصان.",
+    "id": "g3ma2-equal-one-ex-9"
+   }
+  },
+  {
+   "type": "say",
+   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
+   "title": "جاهز للاختبار؟",
+   "emoji": "📝",
+   "dialect": "jo"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار الكسور المساوية للواحد",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 1,
+     "expr": "8/8 = ?",
+     "id": "g3ma2-equal-one-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "أيُّ كسرٍ يساوي واحداً؟",
+     "options": [
+      {
+       "text": "3/3"
+      },
+      {
+       "text": "1/3"
+      },
+      {
+       "text": "3/1"
+      }
+     ],
+     "answer": 0,
+     "id": "g3ma2-equal-one-quiz-2"
+    },
+    {
+     "type": "shade",
+     "prompt": "ألوّنُ 4/4",
+     "shape": "square",
+     "parts": 4,
+     "need": 4,
+     "id": "g3ma2-equal-one-quiz-3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "10/10 = 1",
+     "answer": true,
+     "id": "g3ma2-equal-one-quiz-4"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "أضعُ أمامَ طفلي 4 أزرارٍ سوداءِ اللون، وأطلبُ إليه كتابةَ الكسرِ الذي يمثّلُ عددَ الأزرارِ السوداء.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: أضعُ أمامَ طفلي 4 أزرارٍ سوداءِ اللون، وأطلبُ إليه كتابةَ الكسرِ الذي يمثّلُ عددَ الأزرارِ السوداء."
+  },
+  {
+   "type": "say",
+   "text": "برافو! الكل = واحد صحيح.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo"
+  }
+ ]
+}

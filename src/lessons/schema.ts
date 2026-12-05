@@ -15,6 +15,10 @@ type QBase = { id: string; prompt: string; say?: string; audio?: string; image?:
   /* grade 2 maths pictures (src/lessons/math/MathG2.tsx) */
   arr?: { r: number; c: number; e?: string; R?: number; C?: number }; /* r rows of c pictures, or an R × C grid with r × c shaded */
   ruler?: { e: string; cm: number; max?: number };   /* an object lying on a centimetre ruler */
+  /* grade 3 maths pictures (src/lessons/math/MathG3.tsx) */
+  vmul?: { a: number; b: number; show?: boolean };   /* a × b written in columns (show = with the product and carries) */
+  ldiv?: { a: number; b: number; show?: boolean };   /* b)a long division (show = with the quotient and the working) */
+  grid?: G3Grid; bars?: G3Bars; venn?: G3Venn; fline?: G3FLine; cal?: G3Cal; tbl?: G3Tbl; bag?: G3Bag;
   quran?: boolean;                                   /* Islamic: options / sentence / order items are Quran text (Amiri Quran) */ };
 /** Something to sort: an emoji or a drawn shape, with a colour and a size (s/m/l). */
 export type Item = { e?: string; shape?: "circle" | "square" | "triangle" | "rect" | "star" | "hexagon" | "cube" | "cuboid" | "sphere" | "cylinder" | "cone" | "pyramid" | "pentagon"; color?: string; size?: "s" | "m" | "l" };
@@ -24,6 +28,19 @@ export type Frac = { shape: "circle" | "rect" | "square"; parts: number; shaded:
 export type Measure = { kind: "len" | "mass" | "cap"; items: { e: string; v: number; t?: string }[]; unit?: string };
 /** Data handling: a titled table of rows (picture, label, count). With sym it is drawn as a pictograph (one sym per unit). */
 export type DataChart = { title: string; sym?: string; rows: { e: string; t: string; n: number }[]; key?: string };
+/** Grade 3: a square grid with cells (index r*C+c) shaded and outlined. */
+export type G3Grid = { R: number; C: number; cells: number[]; color?: string };
+/** Grade 3: a bar graph (vertical, or horiz), one bar per row, the axis in steps. */
+export type G3Bars = { title?: string; rows: { e?: string; t: string; n: number }[]; step?: number; max?: number; horiz?: boolean };
+/** Grade 3: a Venn diagram: left only, both, right only, and outside. */
+export type G3Bag = { items: string[]; pick?: string }; // a bag of coloured pieces (emoji); pick = the piece the question is about
+export type G3Venn = { title?: string; a: string; b: string; left: string[]; both: string[]; right: string[]; out?: string[] };
+/** Grade 3: a number line from 0 to w (default 1), each whole cut into d parts; mark = ticks with a dot; labels = every tick named. */
+export type G3FLine = { d: number; w?: number; mark?: number[]; labels?: boolean };
+/** Grade 3: a month calendar; start = weekday of day 1 (0 = Sunday); mark = circled days. */
+export type G3Cal = { title: string; days: number; start: number; mark?: number[] };
+/** Grade 3: a table (two-way tables, tallies, timetables). The first cell of each row is its heading. */
+export type G3Tbl = { title?: string; head: string[]; rows: string[][] };
 export type Question =
   | (QBase & { type: "choice"; options: Choice[]; answer: number })
   | (QBase & { type: "truefalse"; answer: boolean })
@@ -51,6 +68,13 @@ export type Question =
   | (QBase & { type: "array"; r: number; c: number; R?: number; C?: number; any?: boolean }) // tap a grid cell to shade r rows of c (any: c rows of r too)
   | (QBase & { type: "share"; total: number; k: number; e: string; size?: number }) // deal `total` pictures equally into k plates (size: make groups of `size` instead)
   | (QBase & { type: "drill"; facts: [number, "×" | "÷" | "+" | "-", number][] }) // fluency drill on a keypad with a streak
+  | (QBase & { type: "colmul"; a: number; b: number })                          // type the product of a × b in columns, ones first
+  | (QBase & { type: "longdiv"; a: number; b: number; rem?: boolean })          // b)a: type the quotient (and the remainder)
+  | (QBase & { type: "cells"; R: number; C: number; area?: number; perim?: number; rect?: boolean }) // tap squares: a shape with this area / perimeter
+  | (QBase & { type: "fracline"; d: number; k: number; w?: number; labels?: boolean }) // tap k/d on a 0–w number line
+  | (QBase & { type: "vennsort"; a: string; b: string; items: { t: string; r: 0 | 1 | 2 | 3 }[] }) // put each item in its place: 0 = a only, 1 = both, 2 = b only, 3 = outside
+  | (QBase & { type: "bagfill"; n: number; palette: string[]; pick: string; rule: "certain" | "possible" | "impossible" }) // fill the bag with n pieces so picking `pick` is certain / possible / impossible
+  | (QBase & { type: "barset"; title?: string; rows: { e?: string; t: string; n: number }[]; step?: number; max?: number; horiz?: boolean }) // draw the bars
   /* ---- Islamic education (src/lessons/quran) ---- */
   | (QBase & { type: "recite"; ayahs: { s: number; a: number; text: string }[]; hidden?: boolean }); // recite into the microphone; words light up as heard                 // tap coins into the purse to pay exactly `target` piastres
 
@@ -83,9 +107,13 @@ export type Scene = {
   arr?: { r: number; c: number; e?: string; R?: number; C?: number }; // arr: rows pop in one by one
   share?: { total: number; k: number; e: string }; // share: pictures dealt into plates one round at a time
   ruler?: { e: string; cm: number; max?: number }; // ruler: the object grows along the ruler
+  vmul?: { a: number; b: number };        // vmul: the product digits and carries appear from the ones
+  ldiv?: { a: number; b: number };        // ldiv: the working of b)a line by line, then the quotient
+  grid?: G3Grid; bars?: G3Bars; venn?: G3Venn; fline?: G3FLine; cal?: G3Cal; tbl?: G3Tbl; bag?: G3Bag; // grid, bars, venn, fline, cal, tbl, bag
 };
 export type MathKind = "digit" | "count" | "frame" | "line" | "eq" | "cmp" | "blocks" | "pos" | "chart" | "train" | "pict" | "sort"
-  | "col" | "clock" | "frac" | "coins" | "measure" | "shapes" | "arr" | "share" | "ruler";
+  | "col" | "clock" | "frac" | "coins" | "measure" | "shapes" | "arr" | "share" | "ruler"
+  | "vmul" | "ldiv" | "grid" | "bars" | "venn" | "fline" | "cal" | "tbl" | "bag";
 
 export type Step =
   | { type: "say"; title?: string; text: string; say?: string; audio?: string; image?: string; emoji?: string; art?: string } // art = name of a QAIRA illustration (src/lessons/art)

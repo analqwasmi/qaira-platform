@@ -8,6 +8,7 @@ import type { Pal } from "../AnimVideo";
 import { PosScene, CubeTrain, Chart, ItemView } from "./MathQ";
 import { ColSum, Clock, FracShape, Coins, MeasureView } from "./MathT2";
 import { ArrayView, ShareView, RulerView } from "./MathG2";
+import { VMulView, LongDivView, GridView, BarsView, VennView, FLineView, CalView, TblView, BagView } from "./MathG3";
 
 const tileShadow = "inset 0 -1.2cqh 0 rgba(0,0,0,.16), 0 1cqh 0 rgba(0,0,0,.12)";
 const d = (s: number): CSSProperties => ({ animationDelay: `${s}s` });
@@ -303,6 +304,24 @@ export default function MathShot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
           {s.text && <Say p={p} delay={2}>{s.text}</Say>}
         </div>
       ) : null;
+    case "vmul": case "ldiv": case "grid": case "bars": case "venn": case "fline": case "cal": case "tbl": case "bag": {
+      const pic = s.kind === "vmul" && s.vmul ? <VMulView a={s.vmul.a} b={s.vmul.b} big delay={0.8} />
+        : s.kind === "ldiv" && s.ldiv ? <LongDivView a={s.ldiv.a} b={s.ldiv.b} big delay={0.8} />
+        : s.kind === "grid" && s.grid ? <GridView g={s.grid} big delay={0.6} />
+        : s.kind === "bars" && s.bars ? <BarsView g={s.bars} big delay={0.6} />
+        : s.kind === "venn" && s.venn ? <VennView v={s.venn} big delay={0.8} />
+        : s.kind === "fline" && s.fline ? <FLineView f={s.fline} big delay={0.5} />
+        : s.kind === "cal" && s.cal ? <CalView c={s.cal} big delay={0.5} />
+        : s.kind === "tbl" && s.tbl ? <TblView t={s.tbl} big delay={0.5} />
+        : s.kind === "bag" && s.bag ? <BagView b={s.bag} big delay={0.5} /> : null;
+      const late = s.kind === "vmul" ? 2 + String((s.vmul?.a ?? 0) * (s.vmul?.b ?? 0)).length * 1.4 : s.kind === "ldiv" ? 4 + String(s.ldiv?.a ?? 0).length * 2.2 : 2.6;
+      return pic ? (
+        <div className={`flex h-full items-center justify-center gap-[4cqh] pl-[22cqh] pr-[3cqh] ${s.kind === "vmul" || s.kind === "ldiv" ? "flex-row" : "flex-col"}`}>
+          <div className="kv-pop">{pic}</div>
+          {s.text && <Say p={p} delay={late}>{s.text}</Say>}
+        </div>
+      ) : null;
+    }
     default: return null;
   }
 }

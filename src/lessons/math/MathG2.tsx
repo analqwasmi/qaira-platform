@@ -7,6 +7,7 @@ import { useState, type ReactNode } from "react";
 import type { Question } from "../schema";
 import { speak } from "../speak";
 import { numWord } from "./MathQ";
+import { G3Extras, g3Body } from "./MathG3";
 
 type Q<T extends Question["type"]> = Extract<Question, { type: T }>;
 type P<T extends Question["type"]> = { q: Q<T>; lang: "ar" | "en"; done: boolean; onRight: () => void; onWrong: () => void };
@@ -201,6 +202,7 @@ export function G2Extras({ q }: { q: Question }) {
   return <>
     {q.arr && <div className="mt-5"><ArrayView a={q.arr} /></div>}
     {q.ruler && <div className="mt-5 overflow-x-auto"><RulerView {...q.ruler} /></div>}
+    <G3Extras q={q} />
   </>;
 }
 export function g2Body(q: Question, lang: "ar" | "en", done: boolean, onRight: () => void, onWrong: () => void): ReactNode | null {
@@ -209,6 +211,6 @@ export function g2Body(q: Question, lang: "ar" | "en", done: boolean, onRight: (
     case "array": return <ArrayQ q={q} {...p} />;
     case "share": return <ShareQ q={q} {...p} />;
     case "drill": return <DrillQ q={q} {...p} />;
-    default: return null;
+    default: return g3Body(q, lang, done, onRight, onWrong);
   }
 }

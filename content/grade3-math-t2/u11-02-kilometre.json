@@ -1,0 +1,480 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يتعرّف وحدة الكيلومتر ويحوّل منها إلى المتر"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلين! هل بنقدر نقيس المسافة بين عمّان وإربد بالمتر؟ صعبة كتير! في وحدة أكبر: الكيلومتر!",
+   "title": "الْكيلومِتْرُ",
+   "emoji": "🛣️",
+   "dialect": "jo"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: الكيلومتر",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "من عمّان إلى إربد",
+     "say": "هل يمكنُ قياسُ المسافةِ بينَ عمّان وإربد باستعمالِ المتر؟",
+     "emoji": "🛣️",
+     "dialect": "jo"
+    },
+    {
+     "kind": "title",
+     "text": "الكيلومتر",
+     "say": "الكيلومترُ من وحداتِ قياسِ المسافاتِ الكبيرة، مثلِ المسافةِ بينَ المدن، ويُرمزُ إليه بالرمز كيه إم. الكيلومترُ الواحدُ يساوي ألفَ متر.",
+     "emoji": "📏"
+    },
+    {
+     "kind": "title",
+     "text": "2 km = 2000 m",
+     "say": "كم متراً في كيلومترين؟ ألف زائد ألف يساوي ألفي متر.",
+     "stop": {
+      "id": "g3ma2-km-v1",
+      "type": "choice",
+      "prompt": "وحدةٌ مناسبةٌ لقياسِ المسافةِ بينَ مدينتين:",
+      "options": [
+       {
+        "text": "km"
+       },
+       {
+        "text": "cm"
+       },
+       {
+        "text": "m"
+       }
+      ],
+      "answer": 0
+     },
+     "emoji": "➕"
+    },
+    {
+     "kind": "title",
+     "text": "أحسنت!",
+     "say": "برافو! الكيلومتر = 1000 متر.",
+     "emoji": "🌟",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "هل يمكنُ قياسُ المسافةِ بينَ عمّان وإربد باستعمالِ المتر؟",
+   "title": "أَسْتَكْشِفُ",
+   "emoji": "🛣️"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ وحدةٍ أنسب؟",
+    "options": [
+     {
+      "text": "الكيلومتر"
+     },
+     {
+      "text": "السنتيمتر"
+     },
+     {
+      "text": "المتر"
+     }
+    ],
+    "answer": 0,
+    "id": "g3ma2-km-explore-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "الكيلومترُ (kilometer) من وحداتِ قياسِ المسافاتِ الكبيرة، مثلِ المسافةِ بينَ المدن، ويُستعملُ الرمز km للدلالةِ عليه.\n1 km = 1000 m\n2 km = 1000 m + 1000 m = 2000 m",
+   "title": "أَتَعَلَّمُ",
+   "emoji": "✏️",
+   "say": "الكيلومترُ من وحداتِ قياسِ المسافاتِ الكبيرة، مثلِ المسافةِ بينَ المدن. الكيلومترُ الواحدُ يساوي ألفَ متر، والكيلومتران يساويان ألفي متر."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 1000,
+    "expr": "1 km = ? m",
+    "id": "g3ma2-km-learn-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 2000,
+    "expr": "2 km = ? m",
+    "id": "g3ma2-km-learn-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "كم متراً في 4 كيلومترات؟",
+   "title": "أَتَحَدَّثُ",
+   "emoji": "🗣️",
+   "say": "كم متراً في أربعةِ كيلومترات؟"
+  },
+  {
+   "type": "say",
+   "text": "أكتبُ العددَ المفقود، وأقارن.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 5000,
+    "expr": "5 km = ? m",
+    "id": "g3ma2-km-check-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 8000,
+    "expr": "8 km = ? m",
+    "id": "g3ma2-km-check-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 6000,
+    "expr": "6 km = ? m",
+    "id": "g3ma2-km-check-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 9000,
+    "expr": "9 km = ? m",
+    "id": "g3ma2-km-check-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "7 km ○ 7500 m",
+    "options": [
+     {
+      "text": ">"
+     },
+     {
+      "text": "<"
+     },
+     {
+      "text": "="
+     }
+    ],
+    "answer": 1,
+    "id": "g3ma2-km-check-c1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "6 km ○ 600 m",
+    "options": [
+     {
+      "text": ">"
+     },
+     {
+      "text": "<"
+     },
+     {
+      "text": "="
+     }
+    ],
+    "answer": 0,
+    "id": "g3ma2-km-check-c2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "3 km ○ 3000 m",
+    "options": [
+     {
+      "text": ">"
+     },
+     {
+      "text": "<"
+     },
+     {
+      "text": "="
+     }
+    ],
+    "answer": 2,
+    "id": "g3ma2-km-check-c3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "4100 m ○ 4 km",
+    "options": [
+     {
+      "text": ">"
+     },
+     {
+      "text": "<"
+     },
+     {
+      "text": "="
+     }
+    ],
+    "answer": 0,
+    "id": "g3ma2-km-check-c4"
+   }
+  },
+  {
+   "type": "say",
+   "text": "تحدٍّ: أكملُ القياساتِ المفقودةَ بحيثُ يكونُ مجموعُ المسافاتِ في كلِّ ثلاثِ دوائرَ على مستقيمٍ واحدٍ يساوي 2 km: 1600 m + ? + 1300 m… ومثلاً: 1250 m + 500 m + ? = 2000 m",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "⭕"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 250,
+    "expr": "1250 m + 500 m + ? m = 2 km",
+    "id": "g3ma2-km-problem-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 100,
+    "expr": "1600 m + ? m + 300 m = 2 km",
+    "id": "g3ma2-km-problem-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "المسافةُ بينَ دولتين:",
+    "options": [
+     {
+      "text": "km"
+     },
+     {
+      "text": "m"
+     },
+     {
+      "text": "cm"
+     }
+    ],
+    "answer": 0,
+    "id": "g3ma2-km-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ارتفاعُ الباب:",
+    "options": [
+     {
+      "text": "m"
+     },
+     {
+      "text": "km"
+     },
+     {
+      "text": "cm"
+     }
+    ],
+    "answer": 0,
+    "id": "g3ma2-km-ex-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "طولُ الحذاء:",
+    "options": [
+     {
+      "text": "cm"
+     },
+     {
+      "text": "m"
+     },
+     {
+      "text": "km"
+     }
+    ],
+    "answer": 0,
+    "id": "g3ma2-km-ex-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "المسافةُ التي تقطعُها الطائرة:",
+    "options": [
+     {
+      "text": "km"
+     },
+     {
+      "text": "m"
+     },
+     {
+      "text": "cm"
+     }
+    ],
+    "answer": 0,
+    "id": "g3ma2-km-ex-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم متراً في 7 كيلومترات؟ …",
+    "answer": 7000,
+    "id": "g3ma2-km-ex-5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "أرتّبُ الأطوالَ تصاعديّاً",
+    "items": [
+     "5 cm",
+     "25 cm",
+     "12 m",
+     "41 m",
+     "3 km",
+     "10 km"
+    ],
+    "id": "g3ma2-km-ex-6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "قطعتْ سيّارةُ حازم 2 km. كم متراً قطعتْ؟ …",
+    "answer": 2000,
+    "id": "g3ma2-km-ex-7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "وقطعتْ سيّارةُ إياد 4 km. كم متراً قطعتْ؟ …",
+    "answer": 4000,
+    "id": "g3ma2-km-ex-8"
+   }
+  },
+  {
+   "type": "say",
+   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
+   "title": "جاهز للاختبار؟",
+   "emoji": "📝",
+   "dialect": "jo"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار الكيلومتر",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 3000,
+     "expr": "3 km = ? m",
+     "id": "g3ma2-km-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "5 km ○ 4999 m",
+     "options": [
+      {
+       "text": ">"
+      },
+      {
+       "text": "<"
+      },
+      {
+       "text": "="
+      }
+     ],
+     "answer": 0,
+     "id": "g3ma2-km-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "المسافةُ بينَ عمّان والعقبة تُقاسُ بـ…",
+     "options": [
+      {
+       "text": "km"
+      },
+      {
+       "text": "cm"
+      }
+     ],
+     "answer": 0,
+     "id": "g3ma2-km-quiz-3"
+    },
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 10000,
+     "expr": "10 km = ? m",
+     "id": "g3ma2-km-quiz-4"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "أذكرُ لطفلي مسافاتٍ بوحدةِ الكيلومتر (مثل المسافة بين البيت والسوق، أو بين البيت والمدرسة)، وأطلبُ إليه تحويلَها إلى المتر.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: أذكرُ لطفلي مسافاتٍ بوحدةِ الكيلومتر (مثل المسافة بين البيت والسوق، أو بين البيت والمدرسة)، وأطلبُ إليه تحويلَها إلى المتر."
+  },
+  {
+   "type": "say",
+   "text": "برافو! صرت تقيس المسافات الطويلة.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo"
+  }
+ ]
+}
