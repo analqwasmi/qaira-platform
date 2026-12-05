@@ -15,13 +15,14 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../.."))
 D = os.path.join(ROOT, "content/grade1-math-t1/")
 PUB = os.path.join(ROOT, "public/lessons/1-math/g1t1/")
 URL = "/lessons/1-math/g1t1/"
+PREFIX = "m"   # term 2 sets "n"
 
 def import_folders(folders):
     os.makedirs(PUB, exist_ok=True); n = 0
     for fo in folders:
         for dp, _, fs in os.walk(fo):
             for f in fs:
-                if not re.fullmatch(r"m\d{4}\.mp3", f.lower()): continue
+                if not re.fullmatch(PREFIX + r"\d{4}\.mp3", f.lower()): continue
                 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(dp, f), "-ac", "1", "-ar", "24000", "-b:a", "40k", PUB + f.lower()], check=True)
                 n += 1
     return n
