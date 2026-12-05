@@ -41,9 +41,15 @@ export function Sun({ x, y, r, t = 0, id }: { x: number; y: number; r: number; t
       <radialGradient id={`${id}-core`} cx=".42" cy=".4" r=".65"><stop offset="0" stopColor="#fffbe6" /><stop offset=".35" stopColor="#ffe27a" /><stop offset=".75" stopColor="#ffa41b" /><stop offset="1" stopColor="#e8590c" /></radialGradient>
       <radialGradient id={`${id}-glow`}><stop offset=".45" stopColor="#ffb02e" stopOpacity=".55" /><stop offset=".7" stopColor="#ff7a00" stopOpacity=".18" /><stop offset="1" stopColor="#ff7a00" stopOpacity="0" /></radialGradient>
       <filter id={`${id}-blur`}><feGaussianBlur stdDeviation={r * 0.04} /></filter>
+      <filter id={`${id}-gran`} x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency={Math.min(0.9, 6 / r)} numOctaves="3" seed="3" />
+        <feColorMatrix values="0 0 0 0 1  0 0 0 0 0.45  0 0 0 0 0.05  0 0 0 -1.6 1.1" /></filter>
+      <radialGradient id={`${id}-limb`}><stop offset=".55" stopColor="#ff8c00" stopOpacity="0" /><stop offset=".92" stopColor="#d9480f" stopOpacity=".45" /><stop offset="1" stopColor="#9c2a00" stopOpacity=".7" /></radialGradient>
+      <clipPath id={`${id}-clip`}><circle cx={x} cy={y} r={r} /></clipPath>
     </defs>
     <circle cx={x} cy={y} r={r * 2.1 * pulse} fill={`url(#${id}-glow)`} />
     <circle cx={x} cy={y} r={r} fill={`url(#${id}-core)`} />
+    {r > 40 && <g clipPath={`url(#${id}-clip)`}><rect x={x - r} y={y - r} width={r * 2} height={r * 2} filter={`url(#${id}-gran)`} opacity=".55" transform={`rotate(${t * 2} ${x} ${y})`} /></g>}
+    <circle cx={x} cy={y} r={r} fill={`url(#${id}-limb)`} />
     {Array.from({ length: 14 }, (_, i) => { const a = i * 0.9 + t * 0.15, d = r * (0.25 + (i % 5) * 0.13);
       return <circle key={i} cx={x + Math.cos(a) * d} cy={y + Math.sin(a) * d} r={r * (0.06 + (i % 3) * 0.03)} fill="#fff3c4" opacity=".35" filter={`url(#${id}-blur)`} />; })}
   </g>);

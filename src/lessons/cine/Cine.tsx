@@ -28,8 +28,9 @@ export function CineShot({ c, dur }: { c: Cine; dur: number }) {
   const vb = `${x - w / 2} ${y - h / 2} ${w} ${h}`;
   /* parallax: the far layer sees a wider, slower-moving view */
   const W = set.size[0], H = set.size[1];
-  const fw = Math.min(W, w * 1.6 + W * 0.25), fx = W / 2 + (x - W / 2) * 0.25, fy = H / 2 + (y - H / 2) * 0.25;
-  const fvb = `${fx - fw / 2} ${fy - (fw * 9) / 32} ${fw} ${(fw * 9) / 16}`;
+  const fw = Math.min(W, (H * 16) / 9, w * 1.6 + W * 0.25), fh = (fw * 9) / 16;
+  const fx = Math.min(W - fw / 2, Math.max(fw / 2, W / 2 + (x - W / 2) * 0.25)), fy = Math.min(H - fh / 2, Math.max(fh / 2, H / 2 + (y - H / 2) * 0.25));
+  const fvb = `${fx - fw / 2} ${fy - fh / 2} ${fw} ${fh}`;
   const ship = c.ship ? along(c.ship, u) : null;
   const prev = c.ship ? along(c.ship, Math.max(0, u - 0.02)) : null;
   const k = w / 1100; // keeps labels the same size on screen whatever the zoom
