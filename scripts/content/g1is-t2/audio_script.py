@@ -44,4 +44,5 @@ def quran_sheet(wb, table):
     table(ws, [("اسم الملف", 14), ("السورة", 12), ("الآية", 8), ("نصّ الآية (الرسم العثماني)", 60), ("ملاحظة", 30), ("أوّل درس تظهر فيه", 30)], rows)
     print(len(rows), "Quran recitation files")
 A.EXTRA_SHEETS = [quran_sheet]
-A.main()
+if __name__ == "__main__":
+    A.main()

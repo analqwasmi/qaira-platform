@@ -21,4 +21,5 @@ A.EXTRA_INTRO = [
     ("• أسماء الأقطاب N و S تنقرأ «إن» و«إس».", False),
     ("", False),
 ]
-A.main()
+if __name__ == "__main__":
+    A.main()
