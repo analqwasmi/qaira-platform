@@ -9,6 +9,7 @@ import QuestionView from "./Question";
 import { stopSpeaking } from "./speak";
 import { Art } from "./art";
 import { CineShot } from "./cine/Cine";
+import { Kid, camera, cut, poseFor } from "./film";
 import { Hl } from "./Hl";
 import MathShot from "./math/MathShot";
 import "./kids-video.css";
@@ -199,7 +200,7 @@ function Shot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
   );
   if (s.kind === "word") return (
     <div className="flex h-full flex-col items-center justify-center gap-[3cqh]">
-      {s.emoji && <div className="kv-bob"><Sticker e={s.emoji} ring={p.tiles[i % 4]} size={36} className="kv-pop" /></div>}
+      {s.emoji && <div className="kv-float"><span className="kv-pop block leading-none" style={{ fontSize: "30cqh", filter: "drop-shadow(0 2.4cqh 1.6cqh rgba(0,0,0,.28))" }}>{s.emoji}</span></div>}
       <span className="kv-rise kv-txt text-[15cqh] leading-tight" style={{ animationDelay: ".5s" }}><Hl text={s.text ?? ""} hl={s.hl} outlined /></span>
     </div>
   );
@@ -234,9 +235,13 @@ function Shot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
   );
   const praise = i > 0 && s.emoji && PRAISE.includes(s.emoji);
   return (
-    <div className="flex h-full flex-col items-center justify-center gap-[3cqh] px-6 text-center">
-      {s.emoji && <div className="kv-bob"><Sticker e={s.emoji} ring={p.tiles[i % 4]} size={i === 0 ? 34 : 32} className={`kv-pop ${praise ? "kv-wiggle" : ""}`} /></div>}
-      {s.text && <span className="kv-rise kv-txt text-[13cqh] leading-tight" style={{ animationDelay: ".4s" }}><Hl text={s.text} hl={s.hl ?? ""} outlined /></span>}
+    <div className="flex h-full flex-col items-center justify-center gap-[2.5cqh] px-[24cqh] text-center">
+      {s.emoji && <div className="kv-float relative">
+        <span className="kv-pop block leading-none" style={{ fontSize: i === 0 ? "30cqh" : "34cqh", filter: "drop-shadow(0 2.4cqh 1.6cqh rgba(0,0,0,.28))" }}>{s.emoji}</span>
+      </div>}
+      {s.text && (i === 0
+        ? <span className="kv-rise kv-txt text-[10cqh] leading-tight" style={{ animationDelay: ".5s" }}><Hl text={s.text} hl={s.hl ?? ""} outlined /></span>
+        : <span className="kv-rise kv-font rounded-full bg-black/45 px-[3cqh] py-[0.6cqh] text-[6cqh] font-bold leading-tight text-white backdrop-blur-sm" style={{ animationDelay: ".6s" }}><Hl text={s.text} hl={s.hl ?? ""} /></span>)}
       {(i === 0 || praise) && <Confetti n={praise ? 40 : 26} delay={0.3} />}
     </div>
   );
@@ -306,7 +311,6 @@ export default function AnimStep({ s, lang, onNext, record, start, unlocked }: {
   const go = (n: number) => { if (n <= furthest) { setK(n); setRun((r) => r + 1); setState("play"); } };
   const cheer = state === "end" || (state === "play" && (k === 0 || (!!sc.emoji && PRAISE.includes(sc.emoji))));
   const full = !!sc.art || sc.kind === "cine";
-  const showMascot = state !== "stop" && !(state === "play" && full);
 
   return (
     <div className="mx-auto max-w-4xl">
@@ -314,16 +318,21 @@ export default function AnimStep({ s, lang, onNext, record, start, unlocked }: {
       <div className="kv relative aspect-video overflow-clip rounded-[28px] shadow-[0_10px_0_rgba(0,0,0,.08),0_20px_40px_rgba(30,60,120,.18)] ring-[6px] ring-white"
         dir={lang === "en" ? "ltr" : "rtl"} style={{ containerType: "size", ...palVars(p) }}>
         <World name={world} shot={state === "idle" ? 0 : k} v={wv} />
-        {state !== "idle" && (
-          <div key={`${k}-${run}`} className={`absolute inset-0 ${full ? "" : "pb-[13cqh]"} kv-in-${k % 3}`}>
-            {!full && <><World name={world} shot={k} v={wv} />{world !== "space" && world !== "night" && <div className="kv-scrim pointer-events-none absolute inset-0" />}</>}
-            <div className="relative h-full"><Shot s={sc} p={p} i={k} /></div>
+        {state !== "idle" && (full ? (
+          <div key={`${k}-${run}`} className={`absolute inset-0 ${cut(k)}`}><div className="relative h-full"><Shot s={sc} p={p} i={k} /></div></div>
+        ) : (
+          <div key={`${k}-${run}`} className={`absolute inset-0 overflow-clip ${cut(k)}`}>
+            <div className="kv-cam absolute inset-0" style={camera(sc, k, minTime(sc), MATH_KINDS.has(sc.kind))}>
+              <World name={world} shot={k} v={wv} />
+              {world !== "space" && world !== "night" && <div className="kv-scrim pointer-events-none absolute inset-0" />}
+              <Kid pose={poseFor(sc, k, cheer)} className="absolute bottom-[12cqh] left-[9cqh] z-[3] h-[42cqh] w-[21cqh]" />
+              <Mascot talking={talking && state === "play"} cheer={cheer} className="absolute bottom-[12cqh] right-[9cqh] z-[3] h-[25cqh] w-[23cqh]" />
+              <div className="relative z-[4] h-full pb-[13cqh]"><Shot s={sc} p={p} i={k} /></div>
+            </div>
+            <div className="kv-film-vig pointer-events-none absolute inset-0 z-[5]" />
           </div>
-        )}
-        {showMascot && state !== "idle" && (
-          <Mascot talking={talking && state === "play"} cheer={cheer} className="absolute bottom-[11cqh] left-[2.5cqh] z-[5] h-[28cqh] w-[26cqh]" />
-        )}
-        {cc && (state === "play" || state === "pause") && sc.say && <Caption key={`cc-${k}-${run}`} text={sc.say} at={wordAt} p={p} film={full} />}
+        ))}
+        {cc && (state === "play" || state === "pause") && sc.say && <Caption key={`cc-${k}-${run}`} text={sc.say} at={wordAt} p={p} film />}
 
         {state === "idle" && (
           <button type="button" onClick={() => setState("play")} className="absolute inset-0 flex flex-col items-center justify-center gap-[3cqh]">

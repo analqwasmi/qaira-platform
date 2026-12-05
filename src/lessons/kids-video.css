@@ -158,3 +158,39 @@
 @keyframes kv-w-ripple { from { r: 4; opacity: .9; } to { r: 16; opacity: 0; } }
 .kv-w-ripple { animation: kv-w-ripple 2.1s ease-out infinite; }
 @media (prefers-reduced-motion: reduce) { [class*="kv-w-"] { animation: none !important; } }
+
+/* --- film language (src/lessons/film.tsx): the camera, the cuts and the child actor */
+@keyframes kv-cam { from { transform: translate(var(--x0), var(--y0)) scale(var(--s0)) rotate(var(--r0)); } to { transform: translate(var(--x1), var(--y1)) scale(var(--s1)) rotate(var(--r1)); } }
+.kv-cam { animation: kv-cam var(--cam, 6s) cubic-bezier(.45,.05,.35,1) both; will-change: transform; }
+@keyframes kv-whip { from { transform: translateX(45%); filter: blur(14px); opacity: .3; } 60% { filter: blur(3px); } to { transform: none; filter: none; opacity: 1; } }
+@keyframes kv-through { from { transform: scale(1.6); filter: blur(10px); opacity: 0; } to { transform: none; filter: none; opacity: 1; } }
+@keyframes kv-dissolve { from { opacity: 0; filter: brightness(1.6); } to { opacity: 1; filter: none; } }
+.kv-cut-0 { animation: kv-whip .55s cubic-bezier(.3,.7,.2,1) both; }
+.kv-cut-1 { animation: kv-through .6s cubic-bezier(.3,.8,.3,1) both; }
+.kv-cut-2 { animation: kv-dissolve .7s ease-out both; }
+.kv-cut-3 { animation: kv-iris .7s cubic-bezier(.5,0,.2,1) both; }
+.kv-film-vig { background: radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(0,0,0,.28) 100%); }
+@keyframes kv-walkin { from { translate: -60cqh 0; } to { translate: 0 0; } }
+.kv-k-walkin { animation: kv-walkin 1.6s cubic-bezier(.3,.6,.4,1) both; }
+@keyframes kv-leg { 0%,100% { transform: rotate(16deg); } 50% { transform: rotate(-16deg); } }
+.kv-k-walkin .kv-k-legA { animation: kv-leg .4s ease-in-out 4; }
+.kv-k-walkin .kv-k-legB { animation: kv-leg .4s ease-in-out 4 reverse; }
+@keyframes kv-swing { 0%,100% { transform: rotate(-14deg); } 50% { transform: rotate(14deg); } }
+.kv-k-walkin .kv-k-swing, .kv-k-walkin .kv-k-armL { animation: kv-swing .4s ease-in-out 4; }
+@keyframes kv-breathe { 0%,100% { scale: 1 1; } 50% { scale: 1 1.015; } }
+.kv-k-breathe { animation: kv-breathe 3s ease-in-out infinite; transform-origin: bottom center; }
+@keyframes kv-point { 0% { transform: rotate(0); } 25%,100% { transform: rotate(-115deg); } }
+.kv-k-point { animation: kv-point 1.4s cubic-bezier(.3,.7,.3,1) .5s both; }
+@keyframes kv-wave { 0% { transform: rotate(0); } 20% { transform: rotate(-150deg); } 35%,65% { transform: rotate(-130deg); } 50%,80% { transform: rotate(-165deg); } 100% { transform: rotate(-150deg); } }
+.kv-k-wave { animation: kv-wave 2.2s ease-in-out .3s both; }
+@keyframes kv-up { 0%,100% { transform: rotate(-160deg); } 50% { transform: rotate(-175deg); } }
+.kv-k-up, .kv-hop .kv-k-armL { animation: kv-up .55s ease-in-out infinite; }
+.kv-hop .kv-k-armL { animation-name: kv-upl; }
+@keyframes kv-upl { 0%,100% { transform: rotate(160deg); } 50% { transform: rotate(175deg); } }
+@keyframes kv-chin { 0% { transform: rotate(0); } 30%,100% { transform: rotate(-150deg) translate(-4px, 4px); } }
+.kv-k-chin { animation: kv-chin 1.2s ease-out .4s both; }
+@keyframes kv-tilt { 0%,100% { transform: rotate(0); } 40%,70% { transform: rotate(-7deg); } }
+.kv-k-tilt { animation: kv-tilt 3.5s ease-in-out .5s infinite; }
+@keyframes kv-float { 0%,100% { translate: 0 0; rotate: -2deg; } 50% { translate: 0 -2.5cqh; rotate: 2deg; } }
+.kv-float { animation: kv-float 4s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .kv-cam, .kv-k-walkin, .kv-cut-0, .kv-cut-1 { animation-duration: .01s !important; } }
