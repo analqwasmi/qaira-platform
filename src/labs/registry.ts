@@ -68,6 +68,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g2-social-t2", format: "lesson", title: { ar: "الدراسات الاجتماعيّة · الصف الثاني · الفصل الثاني", en: "Grade 2 Social Studies · Term 2" }, subject: { ar: "دراسات اجتماعية", en: "Social studies" },
+    grades: { ar: "الصف الثاني", en: "Grade 2" }, minutes: 290,
+    summary: { ar: "كتاب الدراسات الاجتماعيّة للصف الثاني، الفصل الثاني، بالترتيب: رحلة عبر الزمن، وحاجاتي ورغباتي، وأنا والعالم. في كلّ درس نشاط تفاعليّ: خطوط زمنيّة يرتّب فيها الطفل مصادر الضوء ووسائل النقل والمساكن والكتابة، وحصّالة يدّخر فيها ثمن الكرة بالدينار، وبيت يوقف فيه هدر الماء والكهرباء، وسلال التدوير، وخريطة العالم بقارّاتها ومحيطاتها، وخريطة الأردنّ بأشكال سطحه، وكلّ درس بفيديو من QAIRA.", en: "The Jordanian Grade 2 social studies book, term 2, in order: a journey through time, needs and wants, and me and the world. Every lesson has an interactive activity: time lines for light, transport, homes and writing, a piggy bank that saves dinars for a ball, a house whose water and power waste the child stops, recycling bins, a world map of continents and oceans, and a map of Jordan's landforms, with a QAIRA-made video per lesson (Arabic only)." },
+    objectives: [{ ar: "يرتّب تطوّر حياة الإنسان عبر الزمن", en: "Order how life changed over time" }, { ar: "يدّخر ويرشّد الاستهلاك ويعيد التدوير", en: "Save, consume wisely and recycle" }, { ar: "يقرأ خريطة العالم وخريطة الأردنّ", en: "Read a world map and a map of Jordan" }],
+    sample: true,
+  },
+  {
     slug: "g2-science-t2", format: "lesson", title: { ar: "العلوم · الصف الثاني · الفصل الثاني", en: "Grade 2 Science · Term 2" }, subject: { ar: "علوم", en: "Science" },
     grades: { ar: "الصف الثاني", en: "Grade 2" }, minutes: 230,
     summary: { ar: "كتاب العلوم للصف الثاني، الفصل الثاني، بالترتيب: جسم الإنسان وصحّته، والصوت والضوء، والمادّة. في كلّ درس مختبر افتراضيّ: قلب ينبض ورئتان تتنفّسان، وأكواب الماء اليوميّة، وطبل يعلو صوته ويخفت، ومسطرة تهتزّ بنغمة حادّة وغليظة، ومصباح يمرّ ضوؤه عبر موادّ مختلفة، وميزان ذو كفّتين، وملاعق تسخن، وماء يتجمّد ويتبخّر، وكلّ درس بفيديو من QAIRA.", en: "The Jordanian Grade 2 science book, term 2, in order: the human body and health, sound and light, and matter. Every lesson has a virtual lab: a beating heart and breathing lungs, daily water cups, a drum played soft and loud, a ruler twanged high and low, a flashlight shone through different materials, a two-pan balance, spoons that heat up, and water that freezes and evaporates, with a QAIRA-made video per lesson (Arabic only)." },

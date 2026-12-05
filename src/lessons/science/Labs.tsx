@@ -306,8 +306,8 @@ export function LabStepView({ s, lang, onNext }: { s: LabStep; lang: "ar" | "en"
       <h3 className="display mt-3 text-center text-3xl">{s.title}</h3>
       <p className="mx-auto mt-2 max-w-2xl text-center text-lg leading-relaxed">{s.say}</p>
       <div className="mt-5">{SOCIAL_LABS[s.kind] ? SOCIAL_LABS[s.kind]({ ...api, mode: s.mode, bins: s.bins, items: s.items, has: (k) => k in s.msgs, lang }) : LABS[s.kind]?.(api)}</div>
-      {/* Grade 2 children read: the lab's spoken line is also shown. */}
-      {line && s.kind in G2_LABS && <p className="mx-auto mt-4 max-w-2xl rounded-2xl bg-[#fff7e0] px-4 py-3 text-center text-lg leading-relaxed">{line}</p>}
+      {/* Grade 2 children read: the lab's spoken line is also shown (G2 science labs, or any step with caption). */}
+      {line && (s.kind in G2_LABS || s.caption) && <p className="mx-auto mt-4 max-w-2xl rounded-2xl bg-[#fff7e0] px-4 py-3 text-center text-lg leading-relaxed">{line}</p>}
       <div className="mt-5 flex flex-wrap justify-center gap-2">
         {s.tasks.map((t) => <span key={t.id} className={`rounded-full border px-3 py-1 text-sm ${done.has(t.id) ? "border-ok bg-ok/10 font-bold" : "border-line text-slate"}`}>{done.has(t.id) ? "✅" : "⬜"} {t.t}</span>)}
       </div>

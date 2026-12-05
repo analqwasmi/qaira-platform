@@ -8,6 +8,7 @@
  * Every sentence an activity says is in the lesson JSON (s.msgs), so it is recorded like any other line. */
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { chime } from "../speak";
+import { G2_SOCIAL } from "./SocialLabsG2";
 
 export type SApi = {
   say: (k: string) => void; mark: (k: string) => void; done: Set<string>;
@@ -143,6 +144,13 @@ const NB: Record<string, [number, number, string, string]> = {
   south: [37.4, 29.45, "السُّعُودِيَّةُ", "⬇️ جَنُوب"], west: [34.93, 31.3, "فِلَسْطِينُ", "⬅️ غَرْب"],
 };
 /* each landform: its real place on the map, where its marker sits (off the narrow north-west, with a leader line), emoji, name */
+/* Grade 2: the landforms of Jordan named in the book (lesson «أشكال سطح الأرض») */
+const LAND2: Record<string, [number, number, number, number, string, string]> = {
+  mountain: [35.75, 32.33, 34.95, 32.6, "⛰️", "جِبَالُ عَجْلُونَ"], plain: [35.95, 32.5, 36.55, 33.15, "🌾", "سُهُولُ إِرْبِدَ"],
+  deadsea: [35.5, 31.5, 34.95, 31.75, "🧂", "الْبَحْرُ الْمَيِّتُ"], falls: [35.6, 31.6, 34.95, 31.05, "♨️", "حَمَّامَاتُ مَاعِينَ"],
+  plateau: [37.5, 31.8, 38.35, 32.55, "🏜️", "هَضْبَةُ الْبَادِيَةِ"], oasis: [36.82, 31.88, 37.35, 31.1, "🌴", "وَاحَةُ الْأَزْرَقِ"],
+  valley: [35.42, 29.6, 36.35, 29.45, "🪨", "وَادِي رَمٍّ"], gulf: [34.98, 29.45, 34.95, 30.2, "🌊", "خَلِيجُ الْعَقَبَةِ"],
+};
 const LAND: Record<string, [number, number, number, number, string, string]> = {
   mountain: [35.75, 32.33, 34.95, 32.3, "⛰️", "جِبَالُ عَجْلُونَ"], plain: [35.95, 32.5, 36.9, 32.95, "🌾", "سُهُولُ إِرْبِدَ"],
   river: [35.75, 32.7, 35.15, 33.2, "🏞️", "نَهْرُ الْيَرْمُوكِ"], valley: [35.42, 29.6, 36.35, 29.45, "🏜️", "وَادِي رَمٍّ"],
@@ -158,8 +166,8 @@ const CITY: Record<string, [number, number, number, number, string, string]> = {
 function JordanLab(a: SApi) {
   const [on, setOn] = useState<string | null>(null);
   const go = (k: string) => { setOn(k); a.say(k); a.mark(k); };
-  const land = a.mode === "land", cities = a.mode === "cities", [cx, cy] = cities ? P(38.1, 31.6) : P(36.6, 31.2);
-  const MARK = cities ? CITY : land ? LAND : null;
+  const land = a.mode === "land" || a.mode === "land2", cities = a.mode === "cities", [cx, cy] = cities ? P(38.1, 31.6) : P(36.6, 31.2);
+  const MARK = cities ? CITY : a.mode === "land2" ? LAND2 : land ? LAND : null;
   return (<>
     <svg viewBox="0 0 640 500" className="w-full select-none rounded-2xl" style={{ background: "#eef7ff" }}>
       <polygon points={JOPTS} fill="#f6e7c1" stroke="#8a6d3b" strokeWidth="4" strokeLinejoin="round" />
@@ -275,4 +283,5 @@ function BuildLab(a: SApi) {
 export const SOCIAL_LABS: Record<string, (a: SApi) => ReactNode> = {
   sort: (a) => <Sorter a={a} />, day: (a) => <Sorter a={a} top={(last) => <DayScene last={last} />} />,
   compass: (a) => <CompassLab {...a} />, build: (a) => <BuildLab {...a} />, jordan: (a) => <JordanLab {...a} />, weather: (a) => <WeatherLab {...a} />,
+  ...G2_SOCIAL,
 };
