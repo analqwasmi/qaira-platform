@@ -82,6 +82,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g3-social-t2", format: "lesson", title: { ar: "الدراسات الاجتماعيّة · الصف الثالث · الفصل الثاني", en: "Grade 3 Social Studies · Term 2" }, subject: { ar: "دراسات اجتماعية", en: "Social studies" },
+    grades: { ar: "الصف الثالث", en: "Grade 3" }, minutes: 180,
+    summary: { ar: "كتاب الدراسات الاجتماعيّة للصف الثالث، الفصل الثاني، بالترتيب: حياتنا بين الماضي والحاضر، والمعالم الطبيعيّة لسطح الأرض، ووطني الأردنّ. أنشطة تفاعليّة: خطّ زمن التجارة ورحلة الحليب والقمح، وسوق المستهلك الذكيّ بعشرة دنانير وحصّالة، ومستكشف سطح الأرض، وحارس البيئة، والجهات الثمانية، وعناصر خريطة الأردنّ، وخرائط معالم الأردنّ الطبيعيّة وآثاره. وفي كلّ درس فيديو من QAIRA.", en: "The Jordanian Grade 3 social studies book, term 2, in order: our life between past and present, the natural features of the Earth's surface, and my homeland Jordan. Activities: timelines of trade, milk and bread, a smart-shopper market with ten dinars and a piggy bank, a landforms explorer, an environment guard, the eight directions, the parts of a map of Jordan, and maps of Jordan's natural landmarks and antiquities, with a QAIRA-made video per lesson (Arabic only)." },
+    objectives: [{ ar: "يميّز مظاهر التطوّر ومراحل التجارة والإنتاج ويستهلك بذكاء", en: "Progress, trade, production and smart consumption" }, { ar: "يتعرّف معالم سطح الأرض ومعالم الأردنّ ويحافظ على البيئة", en: "Landforms, Jordan's landmarks and caring for the environment" }, { ar: "يقرأ الخريطة بعناصرها وجهاتها ويتعرّف آثار وطنه", en: "Read a map, the eight directions and Jordan's antiquities" }],
+    sample: true,
+  },
+  {
     slug: "g3-science-t2", format: "lesson", title: { ar: "العلوم · الصف الثالث · الفصل الثاني", en: "Grade 3 Science · Term 2" }, subject: { ar: "علوم", en: "Science" },
     grades: { ar: "الصف الثالث", en: "Grade 3" }, minutes: 235,
     summary: { ar: "كتاب العلوم للصف الثالث، الفصل الثاني، بالترتيب: المادّة، والأرض ومكوّناتها، وسلامة الإنسان وصحّته، مع مراجعة كلّ وحدة وإثرائها. مختبرات افتراضيّة: جُسيمات المادّة في حالاتها الثلاث، وميزان ذو كفّتين بالعيارات، وفصل المخاليط بالمغناطيس والغربال والترشيح، وأشكال اليابسة والماء، وتكوّن الأحفورة، والحواسّ التي تنبّه إلى الخطر، والشارع الآمن. وفي كلّ درس فيديو من QAIRA.", en: "The Jordanian Grade 3 science book, term 2, in order: matter, the Earth and its parts, and human safety and health, with each unit's review and enrichment. Virtual labs: particles in the three states, a two-pan balance with gram masses, separating mixtures by magnet, sieve and filter, landforms and water, how a fossil forms, the senses that warn of danger, and a safe street, with a QAIRA-made video per lesson (Arabic only)." },
