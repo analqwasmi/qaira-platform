@@ -1,0 +1,42 @@
+/* Fractions written the way the book prints them: "3/8" becomes a stacked fraction and "2 1/4" a mixed number.
+ * MathText leaves any text without a fraction untouched; a run of maths around a fraction ("2/7 + 1/7 = ?")
+ * is kept left to right inside Arabic text, as in the book. */
+import { Fragment, type ReactNode } from "react";
+
+export function FracNum({ n, d, w, className }: { n: number | string; d: number | string; w?: number | string; className?: string }) {
+  return (
+    <span className={`num inline-flex items-center gap-[.15em] align-middle ${className ?? ""}`} dir="ltr">
+      {w !== undefined && w !== "" && <span>{w}</span>}
+      <span className="inline-flex flex-col items-center leading-[1.05]" style={{ fontSize: ".78em" }}>
+        <span className="px-[.1em]">{n}</span>
+        <span className="block h-[max(2px,.07em)] w-full rounded bg-current" />
+        <span className="px-[.1em]">{d}</span>
+      </span>
+    </span>
+  );
+}
+
+export const HAS_FRAC = /\d\/\d/;
+const HAS_OP = /[\da-zA-Z)²]\s*[○<>=+\-−×÷≈→]\s*[\d?a-zA-Z(]/;
+const V = "\\b(?:[a-zA-Z]|km|dm|cm|mm|kg|ton|mL|min|JD)\\b²?", RUN = new RegExp(`((?:[0-9(]|${V})(?:[0-9 .,/+\\-−×÷=<>≈○→?…()]|${V})*(?:[0-9?…)]|${V})|[0-9])`, "g");
+const TOK = /(\d+ )?(\d+)\/(\d+)/g;
+
+function mathRun(run: string): ReactNode[] {
+  const out: ReactNode[] = []; let last = 0, k = 0;
+  for (const m of run.matchAll(TOK)) {
+    if (m.index! > last) out.push(run.slice(last, m.index));
+    out.push(<FracNum key={k++} w={m[1]?.trim()} n={m[2]} d={m[3]} />);
+    last = m.index! + m[0].length;
+  }
+  if (last < run.length) out.push(run.slice(last));
+  return out;
+}
+
+/** Text with every fraction stacked. */
+export function MathText({ text }: { text: string }) {
+  if (!HAS_FRAC.test(text) && !HAS_OP.test(text)) return <>{text}</>;
+  const parts = text.split(RUN);
+  return <>{parts.map((p, i) => (i % 2 && (p.includes("/") || HAS_OP.test(p))
+    ? <span key={i} dir="ltr" className="num inline-flex flex-wrap items-center gap-x-[.25em]" style={{ unicodeBidi: "isolate" }}>{mathRun(p).map((x, j) => <Fragment key={j}>{x}</Fragment>)}</span>
+    : <Fragment key={i}>{p}</Fragment>))}</>;
+}

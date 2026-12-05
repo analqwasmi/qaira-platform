@@ -9,6 +9,8 @@ import { PosScene, CubeTrain, Chart, ItemView } from "./MathQ";
 import { ColSum, Clock, FracShape, Coins, MeasureView } from "./MathT2";
 import { ArrayView, ShareView, RulerView } from "./MathG2";
 import { VMulView, LongDivView, GridView, BarsView, VennView, FLineView, CalView, TblView, BagView } from "./MathG3";
+import { FBarsView, DecGridView, DotsView, SpinView, ConvView, SeqView, IOView } from "./MathG4";
+import { MathText } from "./Frac";
 
 const tileShadow = "inset 0 -1.2cqh 0 rgba(0,0,0,.16), 0 1cqh 0 rgba(0,0,0,.12)";
 const d = (s: number): CSSProperties => ({ animationDelay: `${s}s` });
@@ -39,8 +41,8 @@ function Digit({ text, p, i, size = 40 }: { text: string; p: Pal; i: number; siz
 
 /** Big for pure maths; a pill for text with Arabic words (Big is LTR and huge). */
 const Say = ({ children, p, delay = 0 }: { children: string; p: Pal; delay?: number }) => /[\u0600-\u06ff]/.test(children)
-  ? <span className="kv-pop kv-font rounded-[3cqh] px-[4cqh] text-[7cqh] font-extrabold text-white" dir="rtl" style={{ background: p.hi, boxShadow: tileShadow, ...d(delay) }}>{children}</span>
-  : <Big p={p} delay={delay}>{children}</Big>;
+  ? <span className="kv-pop kv-font rounded-[3cqh] px-[4cqh] text-[7cqh] font-extrabold text-white" dir="rtl" style={{ background: p.hi, boxShadow: tileShadow, ...d(delay) }}><MathText text={children} /></span>
+  : <Big p={p} delay={delay}><MathText text={children} /></Big>;
 const Big = ({ children, p, delay = 0, color }: { children: React.ReactNode; p: Pal; delay?: number; color?: string }) => (
   <span className="kv-pop num rounded-[3cqh] bg-white px-[3cqh] text-[14cqh] font-extrabold leading-tight" dir="ltr"
     style={{ color: color ?? p.ink, boxShadow: `0 0 0 .9cqh ${p.tiles[1]}, 0 1.6cqh 0 .9cqh rgba(0,0,0,.12)`, ...d(delay) }}>{children}</span>
@@ -61,7 +63,7 @@ export default function MathShot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
     case "count": return (
       <div className="flex h-full flex-col items-center justify-center gap-[3cqh]">
         <Pops n={n} emoji={e} p={p} size={n > 10 ? 9 : 12} />
-        <Big p={p} delay={0.4 + n * 0.55 + 0.3} color={p.hi}>{s.text ?? n}</Big>
+        <Big p={p} delay={0.4 + n * 0.55 + 0.3} color={p.hi}>{s.text !== undefined ? <MathText text={s.text} /> : n}</Big>
       </div>
     );
     case "frame": {
@@ -82,7 +84,7 @@ export default function MathShot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
               </div>
             ))}
           </div>
-          {s.text !== "" && <Big p={p} delay={0.6 + n * 0.4}>{s.text ?? n}</Big>}
+          {s.text !== "" && <Big p={p} delay={0.6 + n * 0.4}>{s.text !== undefined ? <MathText text={s.text} /> : n}</Big>}
         </div>
       );
     }
@@ -111,7 +113,7 @@ export default function MathShot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
               );
             })}
           </div>
-          {s.text && <div className="mt-[3cqh] flex justify-center"><Big p={p} delay={1.2 + arcs.length * 0.9}>{s.text}</Big></div>}
+          {s.text && <div className="mt-[3cqh] flex justify-center"><Big p={p} delay={1.2 + arcs.length * 0.9}><MathText text={s.text} /></Big></div>}
         </div>
       );
     }
@@ -185,14 +187,14 @@ export default function MathShot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
         <div className="kv-pop rounded-[4cqh] bg-white/85 px-[4cqh]" style={{ boxShadow: `0 0 0 .8cqh ${p.tiles[2]}` }}>
           <PosScene scene={s.prop ?? "table"} emoji={e} where={s.where ?? "above"} className="h-[50cqh] w-auto" />
         </div>
-        {s.text && <span className="kv-pop kv-font rounded-[3cqh] px-[4cqh] text-[9cqh] font-extrabold text-white" style={{ background: p.hi, boxShadow: tileShadow, ...d(0.8) }}>{s.text}</span>}
+        {s.text && <span className="kv-pop kv-font rounded-[3cqh] px-[4cqh] text-[9cqh] font-extrabold text-white" style={{ background: p.hi, boxShadow: tileShadow, ...d(0.8) }}><MathText text={s.text} /></span>}
       </div>
     );
     case "train":
       return (
         <div className="flex h-full flex-col items-center justify-center gap-[5cqh] pl-[22cqh] pr-[4cqh]">
           <CubeTrain a={s.a ?? 0} b={s.b ?? 0} ten={s.ten} u={(s.a ?? 0) + (s.b ?? 0) > 14 ? "7cqh" : "9cqh"} step={0.25} />
-          {s.text && <Big p={p} delay={0.8 + ((s.a ?? 0) + (s.b ?? 0)) * 0.25}>{s.text}</Big>}
+          {s.text && <Big p={p} delay={0.8 + ((s.a ?? 0) + (s.b ?? 0)) * 0.25}><MathText text={s.text} /></Big>}
         </div>
       );
     case "pict":
@@ -214,7 +216,7 @@ export default function MathShot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
               </div>
             ))}
           </div>
-          {s.text && <Big p={p} delay={2.5 + so.answer.length * 0.6}>{s.text}</Big>}
+          {s.text && <Big p={p} delay={2.5 + so.answer.length * 0.6}><MathText text={s.text} /></Big>}
         </div>
       );
     }
@@ -233,7 +235,7 @@ export default function MathShot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
               );
             })}
           </div>
-          {s.text && <Big p={p} delay={0.8 + path.length}>{s.text}</Big>}
+          {s.text && <Big p={p} delay={0.8 + path.length}><MathText text={s.text} /></Big>}
         </div>
       );
     }
@@ -241,21 +243,21 @@ export default function MathShot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
       return (
         <div className="flex h-full items-center justify-center gap-[5cqh] pl-[22cqh] pr-[3cqh]">
           <div className="kv-pop"><ColSum a={s.a ?? 0} b={s.b ?? 0} op={s.op ?? "+"} big /></div>
-          {s.text && <Big p={p} delay={5.6}>{s.text}</Big>}
+          {s.text && <Big p={p} delay={5.6}><MathText text={s.text} /></Big>}
         </div>
       );
     case "clock":
       return s.clock ? (
         <div className="flex h-full items-center justify-center gap-[5cqh] pl-[22cqh] pr-[3cqh]">
           <div className="kv-pop"><Clock h={s.clock.h} m={s.clock.m} digital={s.clock.digital} size={320} animate={0.9} /></div>
-          {s.text && <span className="kv-pop kv-font rounded-[3cqh] px-[4cqh] text-[8cqh] font-extrabold text-white" style={{ background: p.hi, boxShadow: tileShadow, ...d(3.2) }}>{s.text}</span>}
+          {s.text && <span className="kv-pop kv-font rounded-[3cqh] px-[4cqh] text-[8cqh] font-extrabold text-white" style={{ background: p.hi, boxShadow: tileShadow, ...d(3.2) }}><MathText text={s.text} /></span>}
         </div>
       ) : null;
     case "frac":
       return s.frac ? (
         <div className="flex h-full items-center justify-center gap-[5cqh] pl-[22cqh] pr-[3cqh]">
           <div className="kv-pop"><FracShape f={s.frac} size={300} delay={1} /></div>
-          {s.text && <Big p={p} delay={1.6 + s.frac.shaded.length * 0.4}>{s.text}</Big>}
+          {s.text && <Big p={p} delay={1.6 + s.frac.shaded.length * 0.4}><MathText text={s.text} /></Big>}
         </div>
       ) : null;
     case "coins":
@@ -269,7 +271,7 @@ export default function MathShot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
       return s.measure ? (
         <div className="flex h-full flex-col items-center justify-center gap-[4cqh] pl-[22cqh] pr-[3cqh]">
           <MeasureView ms={s.measure} big delay={0.6} />
-          {s.text && <span className="kv-pop kv-font rounded-[3cqh] px-[4cqh] text-[7cqh] font-extrabold text-white" style={{ background: p.hi, boxShadow: tileShadow, ...d(2.8) }}>{s.text}</span>}
+          {s.text && <span className="kv-pop kv-font rounded-[3cqh] px-[4cqh] text-[7cqh] font-extrabold text-white" style={{ background: p.hi, boxShadow: tileShadow, ...d(2.8) }}><MathText text={s.text} /></span>}
         </div>
       ) : null;
     case "shapes":
@@ -280,7 +282,7 @@ export default function MathShot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
               <div key={k} className="kv-pop grid place-items-center rounded-[3cqh] bg-white/75 p-[2cqh]" style={{ ...d(0.4 + k * 0.35), ...(it.e === "❓" ? { outline: ".7cqh dashed #ffd23f" } : {}) }}><ItemView it={it} scale={1.9} /></div>
             ))}
           </div>
-          {s.text && <span className="kv-pop kv-font rounded-[3cqh] px-[4cqh] text-[7.5cqh] font-extrabold text-white" style={{ background: p.hi, boxShadow: tileShadow, ...d(0.8 + (s.row?.length ?? 0) * 0.35) }}>{s.text}</span>}
+          {s.text && <span className="kv-pop kv-font rounded-[3cqh] px-[4cqh] text-[7.5cqh] font-extrabold text-white" style={{ background: p.hi, boxShadow: tileShadow, ...d(0.8 + (s.row?.length ?? 0) * 0.35) }}><MathText text={s.text} /></span>}
         </div>
       );
     case "arr":
@@ -304,6 +306,22 @@ export default function MathShot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
           {s.text && <Say p={p} delay={2}>{s.text}</Say>}
         </div>
       ) : null;
+    case "fbars": case "dgrid": case "dots": case "spin": case "conv": case "seq": case "io": {
+      const pic = s.kind === "fbars" && s.fbars ? <FBarsView f={s.fbars} big delay={0.6} />
+        : s.kind === "dgrid" && s.dgrid ? <DecGridView n={s.dgrid.n} of={s.dgrid.of} big delay={0.6} />
+        : s.kind === "dots" && s.dots ? <DotsView g={s.dots} big delay={0.6} />
+        : s.kind === "spin" && s.spin ? <SpinView s={s.spin} big delay={0.4} />
+        : s.kind === "conv" && s.conv ? <ConvView c={s.conv} big delay={0.5} />
+        : s.kind === "seq" && s.seq ? <SeqView s={s.seq} big delay={0.5} />
+        : s.kind === "io" && s.io ? <IOView io={s.io} big delay={0.5} /> : null;
+      const late = s.kind === "dgrid" ? 1.6 + Math.min(s.dgrid?.n ?? 0, 100) * 0.03 : s.kind === "seq" ? 1 + (s.seq?.seq.length ?? 0) * 0.7 : s.kind === "io" ? 1.4 + (s.io?.rows.length ?? 0) * 0.8 : 2.4;
+      return pic ? (
+        <div className={`flex h-full items-center justify-center gap-[4cqh] pl-[22cqh] pr-[3cqh] ${s.kind === "spin" ? "flex-row" : "flex-col"}`}>
+          <div className="kv-pop">{pic}</div>
+          {s.text && <Say p={p} delay={late}>{s.text}</Say>}
+        </div>
+      ) : null;
+    }
     case "vmul": case "ldiv": case "grid": case "bars": case "venn": case "fline": case "cal": case "tbl": case "bag": {
       const pic = s.kind === "vmul" && s.vmul ? <VMulView a={s.vmul.a} b={s.vmul.b} big delay={0.8} />
         : s.kind === "ldiv" && s.ldiv ? <LongDivView a={s.ldiv.a} b={s.ldiv.b} big delay={0.8} />

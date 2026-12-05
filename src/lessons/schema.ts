@@ -19,6 +19,8 @@ type QBase = { id: string; prompt: string; say?: string; audio?: string; image?:
   vmul?: { a: number; b: number; show?: boolean };   /* a × b written in columns (show = with the product and carries) */
   ldiv?: { a: number; b: number; show?: boolean };   /* b)a long division (show = with the quotient and the working) */
   grid?: G3Grid; bars?: G3Bars; venn?: G3Venn; fline?: G3FLine; cal?: G3Cal; tbl?: G3Tbl; bag?: G3Bag;
+  /* grade 4 maths pictures (src/lessons/math/MathG4.tsx) */
+  fbars?: G4FBars; dgrid?: { n: number; of: 10 | 100 }; dots?: G4Dots; spin?: G4Spin; conv?: G4Conv; seq?: G4Seq; io?: G4IO;
   quran?: boolean;                                   /* Islamic: options / sentence / order items are Quran text (Amiri Quran) */ };
 /** Something to sort: an emoji or a drawn shape, with a colour and a size (s/m/l). */
 export type Item = { e?: string; shape?: "circle" | "square" | "triangle" | "rect" | "star" | "hexagon" | "cube" | "cuboid" | "sphere" | "cylinder" | "cone" | "pyramid" | "pentagon"; color?: string; size?: "s" | "m" | "l" };
@@ -36,7 +38,19 @@ export type G3Bars = { title?: string; rows: { e?: string; t: string; n: number 
 export type G3Bag = { items: string[]; pick?: string }; // a bag of coloured pieces (emoji); pick = the piece the question is about
 export type G3Venn = { title?: string; a: string; b: string; left: string[]; both: string[]; right: string[]; out?: string[] };
 /** Grade 3: a number line from 0 to w (default 1), each whole cut into d parts; mark = ticks with a dot; labels = every tick named. */
-export type G3FLine = { d: number; w?: number; mark?: number[]; labels?: boolean };
+export type G3FLine = { d: number; w?: number; mark?: number[]; labels?: boolean; dec?: boolean };
+/** Grade 4: wholes cut into d parts (strips, or pies), k shaded, the last x of them crossed out (taken away); t = a label beside it; side = in a row. */
+export type G4FBars = { rows: { d: number; k: number; x?: number; c?: string; t?: string }[]; pie?: boolean; side?: boolean; label?: boolean };
+/** Grade 4: a dot plot, n[i] dots over xs[i]. */
+export type G4Dots = { title?: string; xs: string[]; n: number[]; label?: string; max?: number; color?: string };
+/** Grade 4: a spinner of coloured sectors (c) with labels (t); at = sector the arrow points to. */
+export type G4Spin = { parts: { c: string; t?: string }[]; at?: number };
+/** Grade 4: units from big to small with the factor between each pair; from / to are highlighted. */
+export type G4Conv = { units: string[]; f: number[]; from?: number; to?: number };
+/** Grade 4: a number pattern with its rule on the hops; hide = terms shown as boxes. */
+export type G4Seq = { seq: number[]; rule?: string; hide?: number[]; show?: boolean; more?: boolean };
+/** Grade 4: the input / output machine with its rule and table. */
+export type G4IO = { rule: string; head: [string, string]; rows: [number, number][]; hide?: number[] };
 /** Grade 3: a month calendar; start = weekday of day 1 (0 = Sunday); mark = circled days. */
 export type G3Cal = { title: string; days: number; start: number; mark?: number[] };
 /** Grade 3: a table (two-way tables, tallies, timetables). The first cell of each row is its heading. */
@@ -71,9 +85,16 @@ export type Question =
   | (QBase & { type: "colmul"; a: number; b: number })                          // type the product of a × b in columns, ones first
   | (QBase & { type: "longdiv"; a: number; b: number; rem?: boolean })          // b)a: type the quotient (and the remainder)
   | (QBase & { type: "cells"; R: number; C: number; area?: number; perim?: number; rect?: boolean }) // tap squares: a shape with this area / perimeter
-  | (QBase & { type: "fracline"; d: number; k: number; w?: number; labels?: boolean }) // tap k/d on a 0–w number line
+  | (QBase & { type: "fracline"; d: number; k: number; w?: number; labels?: boolean; dec?: boolean }) // tap k/d on a 0–w number line
   | (QBase & { type: "vennsort"; a: string; b: string; items: { t: string; r: 0 | 1 | 2 | 3 }[] }) // put each item in its place: 0 = a only, 1 = both, 2 = b only, 3 = outside
   | (QBase & { type: "bagfill"; n: number; palette: string[]; pick: string; rule: "certain" | "possible" | "impossible" }) // fill the bag with n pieces so picking `pick` is certain / possible / impossible
+  | (QBase & { type: "fshade"; d: number; k: number; wholes?: number; pie?: boolean }) // tap parts to colour k of them (over `wholes` wholes)
+  | (QBase & { type: "fracin"; n: number; d: number; w?: number; expr?: string; simplest?: boolean; exact?: boolean; improper?: boolean }) // type a fraction (w: a mixed number); any equal value unless simplest / exact
+  | (QBase & { type: "dshade"; n: number; of: 10 | 100 })                        // shade n tenths / hundredths of the grid
+  | (QBase & { type: "decin"; answer: string; expr?: string })                   // type a decimal ("?" in expr is the box)
+  | (QBase & { type: "dotset"; title?: string; xs: string[]; n: number[]; label?: string }) // stack the dots of a dot plot
+  | (QBase & { type: "seqfill"; seq: number[]; hide: number[]; rule?: string; more?: boolean }) // type the missing terms of a pattern
+  | (QBase & { type: "iotable"; rule: string; head: [string, string]; rows: [number, number][]; hide: number[] }) // complete the outputs of the machine
   | (QBase & { type: "barset"; title?: string; rows: { e?: string; t: string; n: number }[]; step?: number; max?: number; horiz?: boolean }) // draw the bars
   /* ---- Islamic education (src/lessons/quran) ---- */
   | (QBase & { type: "recite"; ayahs: { s: number; a: number; text: string }[]; hidden?: boolean }); // recite into the microphone; words light up as heard                 // tap coins into the purse to pay exactly `target` piastres
@@ -110,10 +131,12 @@ export type Scene = {
   vmul?: { a: number; b: number };        // vmul: the product digits and carries appear from the ones
   ldiv?: { a: number; b: number };        // ldiv: the working of b)a line by line, then the quotient
   grid?: G3Grid; bars?: G3Bars; venn?: G3Venn; fline?: G3FLine; cal?: G3Cal; tbl?: G3Tbl; bag?: G3Bag; // grid, bars, venn, fline, cal, tbl, bag
+  fbars?: G4FBars; dgrid?: { n: number; of: 10 | 100 }; dots?: G4Dots; spin?: G4Spin; conv?: G4Conv; seq?: G4Seq; io?: G4IO; // grade 4 shots of the same names
 };
 export type MathKind = "digit" | "count" | "frame" | "line" | "eq" | "cmp" | "blocks" | "pos" | "chart" | "train" | "pict" | "sort"
   | "col" | "clock" | "frac" | "coins" | "measure" | "shapes" | "arr" | "share" | "ruler"
-  | "vmul" | "ldiv" | "grid" | "bars" | "venn" | "fline" | "cal" | "tbl" | "bag";
+  | "vmul" | "ldiv" | "grid" | "bars" | "venn" | "fline" | "cal" | "tbl" | "bag"
+  | "fbars" | "dgrid" | "dots" | "spin" | "conv" | "seq" | "io";
 
 export type Step =
   | { type: "say"; title?: string; text: string; say?: string; audio?: string; image?: string; emoji?: string; art?: string } // art = name of a QAIRA illustration (src/lessons/art)

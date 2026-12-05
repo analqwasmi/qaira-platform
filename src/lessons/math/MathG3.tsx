@@ -8,6 +8,7 @@ import { useState, type ReactNode } from "react";
 import type { Question, G3Bars, G3Grid, G3Venn, G3FLine, G3Cal, G3Tbl, G3Bag } from "../schema";
 import { speak } from "../speak";
 import { numWord } from "./MathQ";
+import { G4Extras, g4Body } from "./MathG4";
 
 type Q<T extends Question["type"]> = Extract<Question, { type: T }>;
 type P<T extends Question["type"]> = { q: Q<T>; lang: "ar" | "en"; done: boolean; onRight: () => void; onWrong: () => void };
@@ -202,13 +203,13 @@ export function CellsQ({ q, lang, done, onRight, onWrong }: P<"cells">) {
 export function FLineView({ f, big, delay, onTap, picked, mark }: { f: G3FLine; big?: boolean; delay?: number; onTap?: (k: number) => void; picked?: number | null; mark?: number[] }) {
   const w = f.w ?? 1, N = f.d * w, marks = mark ?? f.mark ?? [];
   const width = big ? "120cqh" : "min(36rem, 86vw)", fs = big ? "4.6cqh" : "1rem";
-  const frac = (k: number) => k % f.d === 0 ? <span className="num font-bold" style={{ fontSize: `calc(${fs} * 1.25)` }}>{k / f.d}</span>
+  const frac = (k: number) => f.dec ? <span className="num font-bold" style={{ fontSize: fs }}>{String(+(k / f.d).toFixed(2))}</span> : k % f.d === 0 ? <span className="num font-bold" style={{ fontSize: `calc(${fs} * 1.25)` }}>{k / f.d}</span>
     : <span className="num inline-flex flex-col items-center font-bold leading-none" style={{ fontSize: fs }}><span>{k}</span><span className="my-[1px] h-[2px] w-[1.3em] bg-current" /><span>{f.d}</span></span>;
   return (
     <div className="mx-auto pb-[3.4em] pt-[2.6em]" dir="ltr" style={{ width, fontSize: fs }}>
       <div className="relative h-[3px] rounded bg-ink" style={delay !== undefined ? { animation: `kv-grow 1s ease ${delay}s both`, transformOrigin: "left" } : undefined}>
         {[...Array(N + 1)].map((_, k) => {
-          const x = `${(k / N) * 100}%`, m = marks.includes(k), pk = picked === k, lab = f.labels || k % f.d === 0 || m;
+          const x = `${(k / N) * 100}%`, m = marks.includes(k), pk = picked === k, lab = m || (!(f.dec && (marks.includes(k - 1) || marks.includes(k + 1))) && ((f.labels && (!f.dec || f.d <= 10 || k % (f.d / 10) === 0)) || k % f.d === 0));
           const T = onTap ? "button" : "span";
           return (
             <T key={k} {...(onTap ? { type: "button" as const, onClick: () => onTap(k), "aria-label": `${k}/${f.d}` } : {})} className="absolute top-1/2 flex -translate-x-1/2 -translate-y-1/2 flex-col items-center" style={{ left: x, ...(delay !== undefined ? { animation: `kv-pop .4s ease ${delay + 0.8 + k * 0.12}s both` } : {}) }}>
@@ -225,7 +226,7 @@ export function FLineView({ f, big, delay, onTap, picked, mark }: { f: G3FLine; 
 }
 export function FracLineQ({ q, done, onRight, onWrong }: P<"fracline">) {
   const [bad, setBad] = useState<number | null>(null);
-  return <FLineView f={{ d: q.d, w: q.w, labels: q.labels }} mark={done ? [q.k] : []} picked={bad}
+  return <FLineView f={{ d: q.d, w: q.w, labels: q.labels, dec: q.dec }} mark={done ? [q.k] : []} picked={bad}
     onTap={done ? undefined : (k) => { if (k === q.k) onRight(); else { setBad(k); onWrong(); setTimeout(() => setBad(null), 700); } }} />;
 }
 
@@ -428,6 +429,7 @@ export function G3Extras({ q }: { q: Question }) {
     {q.cal && <div className="mt-5"><CalView c={q.cal} /></div>}
     {q.tbl && <div className="mt-5"><TblView t={q.tbl} /></div>}
     {q.bag && <div className="mt-5"><BagView b={q.bag} /></div>}
+    <G4Extras q={q} />
   </>;
 }
 export function g3Body(q: Question, lang: "ar" | "en", done: boolean, onRight: () => void, onWrong: () => void): ReactNode | null {
@@ -440,6 +442,6 @@ export function g3Body(q: Question, lang: "ar" | "en", done: boolean, onRight: (
     case "barset": return <BarSetQ q={q} {...p} />;
     case "vennsort": return <VennSortQ q={q} {...p} />;
     case "bagfill": return <BagFillQ q={q} {...p} />;
-    default: return null;
+    default: return g4Body(q, lang, done, onRight, onWrong);
   }
 }

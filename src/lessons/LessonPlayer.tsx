@@ -1,6 +1,7 @@
 "use client";
 /* eslint-disable @next/next/no-img-element */
 import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { MathText } from "./math/Frac";
 import type { Lesson, Question, Step } from "./schema";
 import { allQuestions, reviewable } from "./schema";
 import QuestionView, { SpeakButton } from "./Question";
@@ -175,7 +176,7 @@ function SayStep({ s, lang, onNext }: { s: Extract<Step, { type: "say" }>; lang:
         <SpeakButton text={s.say ?? s.text} lang={lang} audio={s.audio} />
         <p className={isWordCard(s.text) ? "kv-font pt-1 text-5xl font-bold leading-[1.6] md:text-6xl" : "pt-1 text-2xl leading-[1.9] md:text-[1.7rem]"} style={{ "--kv-hi": "#ff3d8b" } as CSSProperties}>
           {/* short word cards (أردّد، المقاطع) color the lesson's letter; sentences stay plain */}
-          {isWordCard(s.text) ? <Hl text={s.text} /> : s.text}
+          {isWordCard(s.text) ? <Hl text={s.text} /> : <MathText text={s.text} />}
         </p>
       </div>
       <div className="mt-10 text-center"><button type="button" onClick={onNext} className="btn btn-ink !px-10 !py-3.5 text-lg">{L(lang, "التالي", "Next")}</button></div>

@@ -5,6 +5,7 @@ import type { Question, Choice } from "./schema";
 import { speak, chime, feedback } from "./speak";
 import { mathBody, Blocks, CubeTrain, Chart } from "./math/MathQ";
 import { T2Extras } from "./math/MathT2";
+import { MathText } from "./math/Frac";
 import { ReciteQ, QFONT } from "./quran/Quran";
 
 type Props = { q: Question; lang: "ar" | "en"; onDone: (firstTry: boolean) => void; autoSpeak?: boolean };
@@ -51,7 +52,7 @@ function ChoiceTile({ c, state, lang, onClick }: { c: Choice; state: "idle" | "o
         className={`flex min-h-[88px] w-full flex-col items-center justify-center gap-2 rounded-2xl border-2 p-4 text-2xl transition ${tone}`}>
         {c.image && <img src={c.image} alt={c.text ?? ""} className="h-24 w-24 object-contain" />}
         {c.emoji && <span className="text-5xl leading-none">{c.emoji}</span>}
-        {c.text && <span className="leading-snug">{c.text}</span>}
+        {c.text && <span className="leading-snug"><MathText text={c.text} /></span>}
       </button>
       {(c.audio || (c.text && /\p{L}/u.test(c.text))) && <Ear text={c.text} audio={c.audio} lang={lang} className="absolute end-2 top-2" />}
     </div>
@@ -123,9 +124,9 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
     <div className="mx-auto max-w-3xl" dir={lang === "ar" ? "rtl" : "ltr"} lang={lang}>
       <div className="flex items-start gap-4">
         <SpeakButton text={q.say ?? q.prompt} lang={lang} audio={q.audio} />
-        <h3 className="pt-2 text-2xl leading-snug md:text-3xl">{q.prompt}</h3>
+        <h3 className="pt-2 text-2xl leading-snug md:text-3xl"><MathText text={q.prompt} /></h3>
       </div>
-      {(q.image || (q.emoji && !["count", "tapcount", "number", "tenframe", "compare", "position", "share", "array", "drill", "colmul", "longdiv", "cells", "fracline", "barset", "vennsort", "bagfill"].includes(q.type))) && (
+      {(q.image || (q.emoji && !["count", "tapcount", "number", "tenframe", "compare", "position", "share", "array", "drill", "colmul", "longdiv", "cells", "fracline", "barset", "vennsort", "bagfill", "fshade", "fracin", "dshade", "decin", "dotset", "seqfill", "iotable"].includes(q.type))) && (
         <div className="mt-5 flex justify-center">{q.image ? <img src={q.image} alt="" className="max-h-56 rounded-2xl object-contain" /> : <span className={[...(q.emoji ?? "")].length > 6 ? "max-w-xl text-center text-4xl leading-snug tracking-widest" : "text-7xl"}>{q.emoji}</span>}</div>
       )}
       {q.model !== undefined && q.type !== "blocks" && <div className="mt-5"><Blocks tens={Math.floor(q.model / 10)} ones={q.model % 10} /></div>}
@@ -154,13 +155,13 @@ function OrderQ({ items, audio, lang, seed, done, onRight, onWrong }: { items: s
   return (
     <div>
       <div className="flex min-h-[72px] flex-wrap gap-2 rounded-2xl border-2 border-dashed border-line p-3">
-        {shown.map((i, k) => <span key={k} className="rounded-xl bg-ink px-4 py-3 text-xl text-paper">{items[i]}</span>)}
+        {shown.map((i, k) => <span key={k} className="rounded-xl bg-ink px-4 py-3 text-xl text-paper"><MathText text={items[i]} /></span>)}
       </div>
       <div className="mt-4 flex flex-wrap gap-2">
         {pool.map(({ x, i }) => (
           <span key={i} className="inline-flex items-center gap-1">
             <button type="button" disabled={done || picked.includes(i)} onClick={() => setPicked((p) => [...p, i])}
-              className="rounded-xl border-2 border-line bg-white px-4 py-3 text-xl transition hover:border-ink disabled:opacity-30">{x}</button>
+              className="rounded-xl border-2 border-line bg-white px-4 py-3 text-xl transition hover:border-ink disabled:opacity-30"><MathText text={x} /></button>
             {audio?.[i] && <Ear text={x} audio={audio[i]} lang={lang} />}
           </span>
         ))}
@@ -185,14 +186,14 @@ function MatchQ({ pairs, audio, lang, seed, done, onRight, onWrong }: { pairs: [
       <div className="space-y-3">{pairs.map((p, i) => (
         <div key={i} className="relative">
           <button type="button" disabled={isOk(i)} onClick={() => setSel(i)}
-            className={`w-full rounded-xl border-2 px-4 py-4 text-xl ${isOk(i) ? "border-ok bg-ok/10" : sel === i ? "border-ink bg-ivory" : "border-line bg-white"}`}>{p[0]}</button>
+            className={`w-full rounded-xl border-2 px-4 py-4 text-xl ${isOk(i) ? "border-ok bg-ok/10" : sel === i ? "border-ink bg-ivory" : "border-line bg-white"}`}><MathText text={p[0]} /></button>
           {audio?.[i]?.[0] && <Ear text={p[0]} audio={audio[i][0] ?? undefined} lang={lang} className="absolute end-2 top-1/2 -translate-y-1/2" />}
         </div>
       ))}</div>
       <div className="space-y-3">{right.map(({ t, i }) => (
         <div key={i} className="relative">
           <button type="button" disabled={isOk(i)} onClick={() => pick(i)}
-            className={`w-full rounded-xl border-2 px-4 py-4 text-xl ${isOk(i) ? "border-ok bg-ok/10" : "border-line bg-white hover:border-ink"}`}>{t}</button>
+            className={`w-full rounded-xl border-2 px-4 py-4 text-xl ${isOk(i) ? "border-ok bg-ok/10" : "border-line bg-white hover:border-ink"}`}><MathText text={t} /></button>
           {audio?.[i]?.[1] && <Ear text={t} audio={audio[i][1] ?? undefined} lang={lang} className="absolute end-2 top-1/2 -translate-y-1/2" />}
         </div>
       ))}</div>
