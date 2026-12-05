@@ -3,7 +3,11 @@
  * Each lab has a few tasks (chips at the bottom); «التالي» unlocks when they are all done.
  * Every sentence a lab says comes from the lesson JSON (s.msgs), so it has a recording like any other line. */
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { type Api, L, useLoop, Btn, Stage, E } from "./kit";
+import { type Api, L, useLoop, Btn, Stage } from "./kit";
+import { LabRoom, Tree, Football, Ball, Plate } from "./props";
+import { Outdoor, Child, Car, BarMagnet, Stone, Basin, Glass, Sheep, Bird } from "./props2";
+import { Starfield, Sun } from "../social/space";
+import { Globe } from "../globe";
 import { G2_LABS } from "./LabsG2";
 import { G3_LABS } from "./LabsG3";
 import { G4_LABS } from "./LabsG4";
@@ -26,15 +30,24 @@ function MotionLab({ say, mark }: Api) {
   const go = (p: string) => { tr.current = 0; setPath(p); setT(0); };
   const trail = path ? Array.from({ length: 81 }, (_, i) => PATHS[path](i / 80)).map(([x, y]) => `${x},${y}`).join(" ") : "";
   const [x, y] = path ? PATHS[path](t) : [60, 170];
+  const sw = path === "swing" ? 0.9 * Math.sin(2 * Math.PI * 2 * t) : 0;
   return (<>
     <Stage>
-      <rect x="0" y="290" width="600" height="30" fill="#bfe3a5" />
-      {path === "swing" && <line x1="300" y1="40" x2={x} y2={y} stroke="#8a6d3b" strokeWidth="4" />}
-      {path && <polyline points={trail} fill="none" stroke="#ff9f1c" strokeWidth="4" strokeDasharray="10 8" opacity=".7" />}
-      <E x={x} y={y} s={path === "swing" ? 46 : 50}>{path === "swing" ? "🧒" : path === "circle" || path === "line" ? "🚗" : "⚽"}</E>
+      <Outdoor horizon={250} id="mot" />
+      <Tree x={540} y={262} s={0.8} />
+      {path && path !== "swing" && <polyline points={trail} fill="none" stroke="#ff9f1c" strokeWidth="4" strokeDasharray="10 8" opacity=".75" />}
+      {path === "swing" && <g>
+        <path d="M200 300 L230 30 M400 300 L370 30" stroke="#6b4223" strokeWidth="10" strokeLinecap="round" /><rect x="220" y="24" width="160" height="12" rx="6" fill="#7a4f26" />
+        <g transform={`rotate(${(-sw * 180) / Math.PI} 300 36)`}>
+          <line x1="285" y1="36" x2="285" y2="230" stroke="#4b3a2a" strokeWidth="3" /><line x1="315" y1="36" x2="315" y2="230" stroke="#4b3a2a" strokeWidth="3" />
+          <rect x="276" y="228" width="48" height="8" rx="3" fill="#a8743f" />
+          <Child x={300} y={262} s={0.62} shirt="#e0634a" mood="happy" /></g></g>}
+      {(!path || path === "line") && <Car x={x} y={y + 20} c="#3b6fd1" roll={x} id="mtc" />}
+      {path === "circle" && <Ball x={x} y={y} r={22} c="#e23d3d" id="mtb" />}
+      {path === "zigzag" && <Football x={x} y={y} r={24} rot={t * 900} />}
     </Stage>
     <div className="mt-4 flex flex-wrap justify-center gap-2">
-      {([["line", "➡️ خطّ مستقيم"], ["zigzag", "〰️ متعرّج"], ["circle", "🔄 دائريّ"], ["swing", "↔️ إلى الأمام والخلف"]] as const).map(([k, t]) =>
+      {([["line", "خطّ مستقيم"], ["zigzag", "متعرّج"], ["circle", "دائريّ"], ["swing", "إلى الأمام والخلف"]] as const).map(([k, t]) =>
         <Btn key={k} on={path === k} onClick={() => go(k)}>{t}</Btn>)}
     </div>
   </>);
@@ -44,7 +57,7 @@ function MotionLab({ say, mark }: Api) {
 function ForceLab({ say, mark }: Api) {
   const [x, setXs] = useState(120), xr = useRef(120), v = useRef(0), [moving, setMoving] = useState(false), act = useRef("");
   const setX = (n: number) => { xr.current = n; setXs(n); };
-  const [hand, setHand] = useState<{ x: number; e: string } | null>(null);
+  const [hand, setHand] = useState<{ x: number; k: "push" | "pull" | "stop" } | null>(null);
   useLoop(moving, (dt) => {
     let n = xr.current + v.current * dt;
     v.current -= Math.sign(v.current) * 120 * dt;
@@ -52,35 +65,31 @@ function ForceLab({ say, mark }: Api) {
     setX(n);
     if (Math.abs(v.current) < 6) { v.current = 0; setMoving(false); if (act.current) { mark(act.current); say(act.current); act.current = ""; } }
   });
-  const push = (k: "soft" | "hard") => { setX(120); v.current = k === "soft" ? 170 : 400; act.current = k; setHand({ x: 70, e: "🫸" }); setMoving(true); setTimeout(() => setHand(null), 500); };
-  const pull = () => { setX(440); v.current = -260; act.current = "pull"; setHand({ x: 60, e: "🤏" }); setMoving(true); setTimeout(() => setHand(null), 1200); };
-  const stop = () => { if (!moving) return; v.current = 0; setMoving(false); setHand({ x: x + 55, e: "✋" }); setTimeout(() => setHand(null), 700); mark("stop"); say("stop"); act.current = ""; };
+  const push = (k: "soft" | "hard") => { setX(120); v.current = k === "soft" ? 170 : 400; act.current = k; setHand({ x: 70, k: "push" }); setMoving(true); setTimeout(() => setHand(null), 500); };
+  const pull = () => { setX(440); v.current = -260; act.current = "pull"; setHand({ x: 60, k: "pull" }); setMoving(true); setTimeout(() => setHand(null), 1200); };
+  const stop = () => { if (!moving) return; v.current = 0; setMoving(false); setHand({ x: x + 70, k: "stop" }); setTimeout(() => setHand(null), 700); mark("stop"); say("stop"); act.current = ""; };
+  const arrow = (x1: number, x2: number, c: string) => <g stroke={c} strokeWidth="7" strokeLinecap="round"><line x1={x1} y1="150" x2={x2} y2="150" /><path d={`M${x2} 150 l${x2 > x1 ? -14 : 14} -10 M${x2} 150 l${x2 > x1 ? -14 : 14} 10`} /></g>;
   return (<>
     <Stage>
-      <rect x="0" y="230" width="600" height="90" fill="#e7c9a0" />
-      {[1, 2, 3, 4, 5].map((i) => <line key={i} x1={i * 100} y1="230" x2={i * 100} y2="248" stroke="#b48a5a" strokeWidth="3" />)}
-      {act.current === "pull" && moving && <line x1="60" y1="205" x2={x - 30} y2="205" stroke="#555" strokeWidth="3" />}
-      <g transform={`translate(${x} 200) scale(-1 1)`}><E x={0} y={0} s={70}>🚗</E></g>
-      {hand && <E x={hand.x} y={200} s={52}>{hand.e}</E>}
+      <LabRoom bench={240} id="frc" />
+      {[1, 2, 3, 4, 5].map((i) => <line key={i} x1={i * 100} y1="240" x2={i * 100} y2="254" stroke="#5a3616" strokeWidth="2" />)}
+      {act.current === "pull" && moving && <line x1="60" y1="222" x2={x - 60} y2="222" stroke="#444" strokeWidth="3" />}
+      <Car x={x} y={240} s={0.9} c="#e0634a" roll={x} id="frcar" />
+      {hand?.k === "push" && arrow(30, 110, "#16a34a")}
+      {hand?.k === "pull" && arrow(150, 40, "#2563eb")}
+      {hand?.k === "stop" && arrow(hand.x + 60, hand.x - 10, "#dc2626")}
+      {hand && <Plate x={300} y={40}>{hand.k === "push" ? "دفع" : hand.k === "pull" ? "سحب" : "إيقاف"}</Plate>}
     </Stage>
     <div className="mt-4 flex flex-wrap justify-center gap-2">
-      <Btn onClick={() => push("soft")} disabled={moving}>🫸 دفعة خفيفة</Btn>
-      <Btn onClick={() => push("hard")} disabled={moving}>💪 دفعة قويّة</Btn>
-      <Btn onClick={pull} disabled={moving}>🧵 أسحبُ بالخيط</Btn>
-      <Btn onClick={stop} disabled={!moving}>✋ أوقفُها</Btn>
+      <Btn onClick={() => push("soft")} disabled={moving}>دفعة خفيفة</Btn>
+      <Btn onClick={() => push("hard")} disabled={moving}>دفعة قويّة</Btn>
+      <Btn onClick={pull} disabled={moving}>أسحبُ بالخيط</Btn>
+      <Btn onClick={stop} disabled={!moving}>أوقفُها</Btn>
     </div>
   </>);
 }
 
 /* ------------------------------------------------------------------ 3. magnets */
-const Bar = ({ x, y, flip, onClick }: { x: number; y: number; flip: boolean; onClick?: () => void }) => {
-  const [a, b] = flip ? ["S", "N"] : ["N", "S"], col = (p: string) => (p === "N" ? "#e63946" : "#2b6cb0");
-  return (<g onClick={onClick} style={{ cursor: onClick ? "pointer" : undefined }}>
-    <rect x={x} y={y} width="80" height="56" fill={col(a)} rx="6" /><rect x={x + 80} y={y} width="80" height="56" fill={col(b)} rx="6" />
-    <text x={x + 40} y={y + 30} fill="#fff" fontSize="26" fontWeight="700" textAnchor="middle" dominantBaseline="central">{a}</text>
-    <text x={x + 120} y={y + 30} fill="#fff" fontSize="26" fontWeight="700" textAnchor="middle" dominantBaseline="central">{b}</text>
-  </g>);
-};
 function MagnetLab({ say, mark }: Api) {
   const [fl, setFl] = useState(false), [fr, setFr] = useState(false), [gap, setGap] = useState(120), [run, setRun] = useState<"in" | "out" | null>(null);
   // facing poles: right end of the left magnet, left end of the right magnet
@@ -96,13 +105,14 @@ function MagnetLab({ say, mark }: Api) {
   const lx = 300 - gap / 2 - 160, rx = 300 + gap / 2;
   return (<>
     <Stage h={260}>
-      <Bar x={lx} y={100} flip={fl} onClick={() => { reset(); setFl(!fl); }} />
-      <Bar x={rx} y={100} flip={fr} onClick={() => { reset(); setFr(!fr); }} />
-      {gap === 0 && <E x={300} y={70} s={34}>✨</E>}
-      <text x="300" y="215" textAnchor="middle" fontSize="18" fill="#555">ألمسُ المغناطيسَ لأقلبَه</text>
+      <LabRoom h={260} bench={170} id="mgr" />
+      <BarMagnet x={lx} y={110} flip={fl} onClick={() => { reset(); setFl(!fl); }} />
+      <BarMagnet x={rx} y={110} flip={fr} onClick={() => { reset(); setFr(!fr); }} />
+      {gap < 60 && [0, 1, 2].map((i) => <path key={i} d={`M${300 - 30 - i * 10} ${120 - i * 10} q${30 + i * 10} ${-20 - i * 8} ${60 + i * 20} 0`} fill="none" stroke="#f2c230" strokeWidth="2" opacity={0.8 - i * 0.2} />)}
+      <text x="300" y="225" textAnchor="middle" fontSize="18" fill="#fff" fontWeight="700">ألمسُ المغناطيسَ لأقلبَه</text>
     </Stage>
     <div className="mt-4 flex flex-wrap justify-center gap-2">
-      <Btn onClick={near} disabled={!!run}>🧲 أُقرّبُ المغناطيسين</Btn>
+      <Btn onClick={near} disabled={!!run}>أُقرّبُ المغناطيسين</Btn>
       <Btn onClick={reset}>↩️ من جديد</Btn>
     </div>
   </>);
@@ -115,19 +125,18 @@ function SkyLab({ say, mark, done }: Api) {
   const ex = 330 + 190 * Math.cos(a), ey = 170 + 95 * Math.sin(a), mx = ex + 58 * Math.cos(a * 5), my = ey + 40 * Math.sin(a * 5);
   const tap = (k: string) => { mark(k); say(k); };
   return (<>
-    <svg viewBox="0 0 600 340" className="w-full select-none rounded-2xl" style={{ background: "#0b1030" }}>
-      {Array.from({ length: 40 }, (_, i) => <circle key={i} cx={(i * 97) % 600} cy={(i * 53) % 340} r={i % 3 ? 1 : 1.8} fill="#fff" opacity=".7" />)}
-      <ellipse cx="330" cy="170" rx="190" ry="95" fill="none" stroke="#fff" strokeOpacity=".15" strokeDasharray="4 6" />
-      <g onClick={() => tap("sun")} style={{ cursor: "pointer" }}>
-        <circle cx="330" cy="170" r="62" fill="#ffb703" /><circle cx="330" cy="170" r="74" fill="#ffb703" opacity=".25" />
-        {done.has("sun") && <text x="330" y="170" textAnchor="middle" dominantBaseline="central" fontSize="22" fontWeight="700">الشّمس</text>}
-      </g>
-      <g onClick={() => tap("earth")} style={{ cursor: "pointer" }}>
-        <circle cx={ex} cy={ey} r="22" fill="#3a86ff" /><path d={`M${ex - 12} ${ey - 6} q8 -10 16 0 q-4 10 -16 0z`} fill="#38b000" />
-        {done.has("earth") && <text x={ex} y={ey + 38} textAnchor="middle" fill="#fff" fontSize="18">الأرض</text>}
-      </g>
+    <svg viewBox="0 0 600 340" className="w-full select-none rounded-2xl" style={{ background: "#050816" }}>
+      <rect width="600" height="340" fill="#050816" /><Starfield w={600} h={340} id="skst" t={a * 3} />
+      <ellipse cx="330" cy="170" rx="190" ry="95" fill="none" stroke="#fff" strokeOpacity=".18" strokeDasharray="4 6" />
+      {ey < 170 && <g onClick={() => tap("earth")} style={{ cursor: "pointer" }}><Globe cx={ex} cy={ey} r={20} center={[30 + a * 300, 10]} sun={[30 + a * 300 + 90, 0]} id="skg1" highlight={[]} /></g>}
+      <g onClick={() => tap("sun")} style={{ cursor: "pointer" }}><Sun x={330} y={170} r={58} t={a * 3} id="sksun" />
+        {done.has("sun") && <text x="330" y="170" textAnchor="middle" dominantBaseline="central" fontSize="22" fontWeight="700" fill="#5a2a00">الشّمس</text>}</g>
+      {ey >= 170 && <g onClick={() => tap("earth")} style={{ cursor: "pointer" }}><Globe cx={ex} cy={ey} r={22} center={[30 + a * 300, 10]} sun={[30 + a * 300 + 90, 0]} id="skg2" highlight={[]} /></g>}
+      {done.has("earth") && <text x={ex} y={ey + 40} textAnchor="middle" fill="#fff" fontSize="18">الأرض</text>}
       <g onClick={() => tap("moon")} style={{ cursor: "pointer" }}>
-        <circle cx={mx} cy={my} r="10" fill="#d9d9d9" />
+        <defs><radialGradient id="skmoon" cx=".35" cy=".35" r=".8"><stop offset="0" stopColor="#f4f4f4" /><stop offset=".7" stopColor="#a9a9a9" /><stop offset="1" stopColor="#4a4a4a" /></radialGradient></defs>
+        <circle cx={mx} cy={my} r="10" fill="url(#skmoon)" /><circle cx={mx - 3} cy={my + 2} r="2" fill="#8a8a8a" /><circle cx={mx + 3} cy={my - 3} r="1.4" fill="#8a8a8a" />
+        <circle cx={mx} cy={my} r="16" fill="transparent" />
         {done.has("moon") && <text x={mx} y={my - 20} textAnchor="middle" fill="#fff" fontSize="16">القمر</text>}
       </g>
     </svg>
@@ -137,33 +146,43 @@ function SkyLab({ say, mark, done }: Api) {
 
 /* ------------------------------------------------------------------ 5. the four seasons */
 const SEASON = {
-  winter: { sky: "#cfd8e3", ground: "#f4f7fb", leaves: null, sun: 22, fall: "❄️", animal: "🐻💤", wear: "🧥🧣", hours: 0.35 },
-  spring: { sky: "#bde0fe", ground: "#9be27a", leaves: "#56c271", sun: 30, fall: null, animal: "🐑🐑", wear: "👕👖", hours: 0.6, flowers: "🌸" },
-  summer: { sky: "#7cc6fe", ground: "#d7e36b", leaves: "#2d9a4b", sun: 40, fall: null, animal: "🐿️", wear: "👕🧢", hours: 0.85, flowers: "🍑" },
-  autumn: { sky: "#f6d8a8", ground: "#d9a066", leaves: "#e8871e", sun: 28, fall: "🍂", animal: "🐦🐦🐦", wear: "🧥👖", hours: 0.5 },
+  winter: { sky: ["#9fb3c8", "#e3e9ef"], ground: ["#f4f7fb", "#cfd9e3"], leaves: null, sun: 0.35, shirt: "#c0392b", coat: true, hours: 0.35 },
+  spring: { sky: ["#6fb8ef", "#dff0fb"], ground: ["#a6dd7f", "#5f9e45"], leaves: "#5cbf62", sun: 0.6, shirt: "#5fb3e8", coat: false, hours: 0.6 },
+  summer: { sky: ["#3f9ee8", "#cfe9fa"], ground: ["#d9d46b", "#a8a13c"], leaves: "#2d8a46", sun: 1, shirt: "#ffb347", coat: false, hours: 0.85 },
+  autumn: { sky: ["#e9b57a", "#fbe6c8"], ground: ["#d9a066", "#a8703c"], leaves: "#e0822a", sun: 0.55, shirt: "#8a5a2b", coat: true, hours: 0.5 },
 } as const;
 function SeasonLab({ say, mark }: Api) {
   const [k, setK] = useState<keyof typeof SEASON>("spring"), [t, setT] = useState(0);
   useLoop(true, (dt) => setT((x) => x + dt));
   const s = SEASON[k];
   const pick = (n: keyof typeof SEASON) => { setK(n); mark(n); say(n); };
+  const crown = [[200, 95], [150, 112], [255, 115], [172, 78], [230, 80], [200, 130], [130, 140], [270, 142]];
   return (<>
-    <svg viewBox="0 0 600 330" className="w-full select-none rounded-2xl" style={{ background: s.sky, transition: "background .6s" }}>
-      <circle cx="520" cy="60" r={s.sun} fill="#ffd166" />
-      <rect x="0" y="250" width="600" height="80" fill={s.ground} />
-      <rect x="185" y="150" width="30" height="110" fill="#7a4e2d" />
-      <path d="M200 160 L150 110 M200 170 L255 115 M200 150 L200 95" stroke="#7a4e2d" strokeWidth="9" strokeLinecap="round" />
-      {s.leaves && [[200, 95], [150, 110], [255, 115], [175, 80], [228, 80], [200, 130]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r="38" fill={s.leaves!} opacity=".95" />)}
-      {k === "winter" && <path d="M150 104 h20 M190 90 h22 M245 110 h20" stroke="#fff" strokeWidth="8" strokeLinecap="round" />}
-      {"flowers" in s && [[170, 90], [230, 100], [200, 125], [250, 80]].map(([x, y], i) => <E key={i} x={x} y={y} s={24}>{s.flowers}</E>)}
-      {s.fall && Array.from({ length: 14 }, (_, i) => <E key={i} x={(i * 47 + 20) % 600} y={((t * 60 + i * 37) % 260)} s={20}>{s.fall!}</E>)}
-      <E x={420} y={k === "autumn" ? 110 + 10 * Math.sin(t * 3) : 230} s={44}>{s.animal}</E>
-      <E x={330} y={225} s={40}>{s.wear}</E>
-      <text x="110" y="300" fontSize="16" fill="#333">ساعات النّهار</text>
-      <rect x="120" y="288" width="200" height="16" rx="8" fill="#fff" opacity=".7" /><rect x="120" y="288" width={200 * s.hours} height="16" rx="8" fill="#ff9f1c" />
-    </svg>
+    <Stage h={330}>
+      <Outdoor h={330} horizon={250} id={`ss${k}`} sky={[s.sky[0], s.sky[1]]} ground={[s.ground[0], s.ground[1]]} hills={k === "winter" ? "#dfe6ee" : "#8fb59a"} />
+      <Sun x={520} y={60 - s.sun * 10} r={18 + s.sun * 14} t={t} id="sssun" />
+      {k === "winter" && <g fill="#fff" opacity=".9"><ellipse cx="460" cy="70" rx="70" ry="22" /><ellipse cx="500" cy="58" rx="40" ry="20" /></g>}
+      <path d="M190 262 q4 -60 -2 -112 h24 q-6 52 -2 112z" fill="#6b4223" />
+      <path d="M200 170 L150 120 M202 178 L258 122 M200 150 L200 92 M201 160 L132 146 M203 166 L270 150" stroke="#6b4223" strokeWidth="8" strokeLinecap="round" />
+      {s.leaves && crown.map(([x, y], i) => <circle key={i} cx={x} cy={y} r={k === "autumn" ? 28 : 36} fill={s.leaves!} opacity={k === "autumn" ? 0.85 : 0.95} />)}
+      {s.leaves && crown.map(([x, y], i) => <circle key={`h${i}`} cx={x - 8} cy={y - 10} r="14" fill="#fff" opacity=".12" />)}
+      {k === "winter" && <path d="M150 116 h18 M190 90 h22 M245 116 h22 M126 142 h14 M262 146 h16" stroke="#fff" strokeWidth="7" strokeLinecap="round" />}
+      {k === "spring" && crown.map(([x, y], i) => <g key={`f${i}`}>{[0, 72, 144, 216, 288].map((r) => <ellipse key={r} cx={x + 8} cy={y - 6} rx="4" ry="7" fill="#ffc0d6" transform={`rotate(${r} ${x + 8} ${y + 1})`} />)}<circle cx={x + 8} cy={y + 1} r="3" fill="#f2c230" /></g>)}
+      {k === "summer" && crown.slice(0, 6).map(([x, y], i) => <circle key={`p${i}`} cx={x + 10} cy={y + 8} r="7" fill="#f28c3a" stroke="#b5521a" />)}
+      {k === "winter" && Array.from({ length: 40 }, (_, i) => <circle key={i} cx={(i * 47 + 20 + 10 * Math.sin(t + i)) % 600} cy={(t * 40 + i * 37) % 330} r={1.5 + (i % 3)} fill="#fff" />)}
+      {k === "winter" && Array.from({ length: 14 }, (_, i) => <line key={`r${i}`} x1={(i * 53) % 600} y1={(t * 200 + i * 47) % 330} x2={(i * 53) % 600 - 4} y2={(t * 200 + i * 47) % 330 + 12} stroke="#e6eef6" strokeWidth="1.5" />)}
+      {k === "autumn" && Array.from({ length: 14 }, (_, i) => { const lx = (i * 41 + 120 + 20 * Math.sin(t * 1.5 + i)) % 600, ly = (t * 50 + i * 37) % 260; return <ellipse key={i} cx={lx} cy={ly} rx="6" ry="3.5" fill={i % 2 ? "#e0822a" : "#c4521e"} transform={`rotate(${t * 120 + i * 40} ${lx} ${ly})`} />; })}
+      {k === "autumn" && [0, 1, 2, 3, 4].map((i) => <Bird key={i} x={((t * 40 + i * 30) % 700) - 50 + (i % 2) * 20} y={70 + i * 12} s={1} t={t + i} />)}
+      {k === "spring" && <><Sheep x={420} y={262} s={1.1} /><Sheep x={470} y={270} s={0.6} /></>}
+      {k === "summer" && Array.from({ length: 6 }, (_, i) => <path key={i} d={`M${330 + i * 40} 250 q6 -8 0 -16 q-6 -8 0 -16`} stroke="#fff" strokeOpacity=".35" strokeWidth="2" fill="none" transform={`translate(0 ${-((t * 20 + i * 8) % 30)})`} />)}
+      <Child x={340} y={268} s={0.8} shirt={s.shirt} mood={k === "summer" ? "hot" : "happy"} />
+      {s.coat && <path d="M322 186 q18 -6 36 0" stroke="#f2c230" strokeWidth="6" fill="none" />}
+      {k === "summer" && <path d="M322 168 q18 -22 36 0z" fill="#e74c3c" />}
+      <text x="110" y="312" fontSize="15" fill="#1f2937" fontWeight="700">ساعات النّهار</text>
+      <rect x="120" y="302" width="200" height="14" rx="7" fill="#fff" opacity=".8" /><rect x="120" y="302" width={200 * s.hours} height="14" rx="7" fill="#ff9f1c" />
+    </Stage>
     <div className="mt-4 flex flex-wrap justify-center gap-2">
-      {([["winter", "❄️ الشّتاء"], ["spring", "🌸 الرّبيع"], ["summer", "☀️ الصّيف"], ["autumn", "🍂 الخريف"]] as const).map(([n, t]) =>
+      {([["winter", "الشّتاء"], ["spring", "الرّبيع"], ["summer", "الصّيف"], ["autumn", "الخريف"]] as const).map(([n, t]) =>
         <Btn key={n} on={k === n} onClick={() => pick(n)}>{t}</Btn>)}
     </div>
   </>);
@@ -181,16 +200,17 @@ function DuneLab({ say, mark }: Api) {
   const h = [0, 18, 42, 75][n] + (blow ? Math.min(1, t / 2.2) * ([18, 24, 33][n] ?? 0) : 0);
   return (<>
     <Stage>
-      <rect x="0" y="0" width="600" height="320" fill="#ffe8b6" />
-      <rect x="0" y="250" width="600" height="70" fill="#e9b872" />
-      <path d={`M300 251 Q ${360 + h} ${250 - h * 1.4} ${430 + h * 1.6} 251 Z`} fill="#d9a35a" />
-      <ellipse cx="300" cy="238" rx="28" ry="20" fill="#7d6b5d" />
-      {blow && Array.from({ length: 26 }, (_, i) => { const p = (t * 1.3 + i / 26) % 1; return <circle key={i} cx={20 + p * 300} cy={150 + ((i * 29) % 90) + p * 40} r="3" fill="#c98b3c" />; })}
-      {blow && <E x={60} y={120} s={50}>🌬️</E>}
+      <Outdoor horizon={250} id="dun" sky={["#7fbde8", "#fbe8c4"]} ground={["#f0c98a", "#c99550"]} hills="#e9c38a" />
+      <defs><linearGradient id="dnsand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#f7d79c" /><stop offset=".6" stopColor="#e0ad62" /><stop offset="1" stopColor="#b9853f" /></linearGradient></defs>
+      <path d={`M300 252 Q ${360 + h} ${250 - h * 1.4} ${430 + h * 1.6} 252 Z`} fill="url(#dnsand)" />
+      <path d={`M${330 + h * 0.6} ${250 - h * 0.6} q20 -6 40 0`} stroke="#fff" strokeOpacity=".35" fill="none" />
+      <Stone x={300} y={256} s={1.1} id="dnst" />
+      {blow && Array.from({ length: 6 }, (_, i) => <path key={`w${i}`} d={`M${((t * 260 + i * 70) % 420) - 80} ${120 + i * 22} q30 -10 60 0 q20 6 40 -4`} fill="none" stroke="#fff" strokeOpacity=".7" strokeWidth="3" strokeLinecap="round" />)}
+      {blow && Array.from({ length: 26 }, (_, i) => { const p = (t * 1.3 + i / 26) % 1; return <circle key={i} cx={20 + p * 300} cy={170 + ((i * 29) % 60) + p * 40} r="2.5" fill="#b9853f" />; })}
     </Stage>
     <div className="mt-4 flex justify-center gap-2">
-      <Btn onClick={() => { tr.current = 0; setT(0); setBlow(true); }} disabled={blow || n >= 3}>🌬️ تهبُّ الرّياح ({n}/3)</Btn>
-      <Btn onClick={() => { setN(0); setBlow(false); }}>↩️ من جديد</Btn>
+      <Btn onClick={() => { tr.current = 0; setT(0); setBlow(true); }} disabled={blow || n >= 3}>تهبُّ الرّياح ({n}/3)</Btn>
+      <Btn onClick={() => { setN(0); setBlow(false); }}>من جديد</Btn>
     </div>
   </>);
 }
@@ -207,19 +227,20 @@ function TapLab({ say, mark }: Api) {
   const litres = Math.max(0, mode === "open" ? t * 2 : Math.min(t, 1.2) * 0.42);
   return (<>
     <Stage>
-      <rect x="140" y="200" width="200" height="40" rx="20" fill="#e5e7eb" /><rect x="225" y="70" width="18" height="70" fill="#9ca3af" /><rect x="225" y="70" width="70" height="16" fill="#9ca3af" />
-      {flowing && <rect x="230" y="140" width="8" height="70" fill="#4cc9f0" opacity=".8" />}
-      {mode === "cup" && <E x={234} y={185} s={40}>🥛</E>}
-      <E x={170} y={140} s={60}>{mode ? "🪥" : "🧒"}</E>
-      <text x="420" y="60" fontSize="18" fill="#333" textAnchor="middle">الماء المستعمَل</text>
-      <rect x="395" y="75" width="50" height="200" rx="8" fill="#fff" stroke="#9ca3af" />
-      <rect x="395" y={275 - Math.min(200, litres * 15)} width="50" height={Math.min(200, litres * 15)} rx="8" fill="#4cc9f0" />
-      <text x="420" y="300" fontSize="20" fontWeight="700" textAnchor="middle">{litres.toFixed(1)} لتر</text>
-      {Object.entries(res).map(([k, v], i) => <text key={k} x="510" y={120 + i * 40} fontSize="17" textAnchor="middle">{k === "open" ? "🚿" : "🥛"} {v} لتر</text>)}
+      <defs><pattern id="tptile" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#e9f1f6" /><path d="M0 0 H40 M0 0 V40" stroke="#c9d6df" /></pattern></defs>
+      <rect width="600" height="320" fill="url(#tptile)" /><rect y="250" width="600" height="70" fill="#cfd8df" />
+      <rect x="150" y="40" width="160" height="100" rx="8" fill="#dfeef7" stroke="#9fb3c0" strokeWidth="4" /><path d="M170 60 l40 60 M200 56 l30 44" stroke="#fff" strokeWidth="4" opacity=".7" />
+      <Basin x={230} y={190} flow={flowing ? 1 : 0} t={t} />
+      {mode === "cup" && <Glass x={263} y={250} w={36} h={50} id="tpcup"><rect x="240" y={250 - Math.min(1, t / 1.2) * 38} width="50" height="50" fill="#7fd0f5" opacity=".7" /></Glass>}
+      <Child x={90} y={300} s={1} shirt="#4fa3e0" arm={mode ? 40 : 0}>{mode && <g><rect x="26" y="-74" width="4" height="30" fill="#2f86c6" /><rect x="24" y="-80" width="8" height="8" fill="#fff" stroke="#ccc" /></g>}</Child>
+      <text x="460" y="50" fontSize="18" fill="#333" textAnchor="middle" fontWeight="700">الماء المستعمَل</text>
+      <Glass x={460} y={275} w={70} h={205} id="tpmeter"><rect x="420" y={275 - Math.min(200, litres * 15)} width="80" height={Math.min(200, litres * 15)} fill="#4cc9f0" opacity=".7" /></Glass>
+      <text x="460" y="302" fontSize="20" fontWeight="700" textAnchor="middle">{litres.toFixed(1)} لتر</text>
+      {Object.entries(res).map(([k, v], i) => <text key={k} x="555" y={120 + i * 40} fontSize="15" fontWeight="700" textAnchor="middle">{k === "open" ? "الصنبور" : "الكوب"}: {v} لتر</text>)}
     </Stage>
     <div className="mt-4 flex flex-wrap justify-center gap-2">
-      <Btn on={mode === "open"} onClick={() => { tr.current = 0; setT(0); setMode("open"); }} disabled={mode !== null && t < 6}>🚿 أترك الصّنبورَ مفتوحاً</Btn>
-      <Btn on={mode === "cup"} onClick={() => { tr.current = 0; setT(0); setMode("cup"); }} disabled={mode !== null && t < 6}>🥛 أستخدمُ الكوب</Btn>
+      <Btn on={mode === "open"} onClick={() => { tr.current = 0; setT(0); setMode("open"); }} disabled={mode !== null && t < 6}>أترك الصّنبورَ مفتوحاً</Btn>
+      <Btn on={mode === "cup"} onClick={() => { tr.current = 0; setT(0); setMode("cup"); }} disabled={mode !== null && t < 6}>أستخدمُ الكوب</Btn>
     </div>
   </>);
 }
@@ -230,22 +251,33 @@ const MATS = [
   { k: "umbrella", e: "☂️", t: "مِظلّة", absorb: false, iron: false }, { k: "glass", e: "🫙", t: "زجاج", absorb: false, iron: false },
   { k: "nail", e: "🔩", t: "مسمار حديد", absorb: false, iron: true }, { k: "wood", e: "🪵", t: "خشب", absorb: false, iron: false },
 ];
+/** Small drawn pictures of the materials (no emoji). */
+function MatIcon({ k, wet }: { k: string; wet: boolean }) {
+  const drop = wet && <path d="M18 -34 q6 10 0 14 q-6 -4 0 -14z" fill="#4cc9f0" />;
+  if (k === "sponge") return <g><rect x="-30" y="-16" width="60" height="34" rx="6" fill="#f6d34a" /><rect x="-30" y="-24" width="60" height="10" rx="4" fill="#3fa55b" />
+    {[[-18, 0], [-4, 8], [10, -2], [20, 10], [-22, 12]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r="3" fill="#d9a92a" />)}{wet && <rect x="-30" y="-16" width="60" height="34" rx="6" fill="#4cc9f0" opacity=".35" />}{drop}</g>;
+  if (k === "towel") return <g><ellipse cx="0" cy="0" rx="22" ry="28" fill="#fbfbf8" stroke="#d9d6cc" /><ellipse cx="0" cy="0" rx="7" ry="9" fill="#d9d6cc" /><path d="M20 -10 h14 v34 h-14" fill="#fbfbf8" stroke="#d9d6cc" />{wet && <ellipse cx="6" cy="6" rx="16" ry="12" fill="#4cc9f0" opacity=".35" />}{drop}</g>;
+  if (k === "umbrella") return <g><path d="M-32 0 q32 -46 64 0 q-8 -6 -16 0 q-8 -6 -16 0 q-8 -6 -16 0 q-8 -6 -16 0z" fill="#e23d3d" /><path d="M0 -2 v30 q0 6 -6 6" stroke="#333" strokeWidth="3" fill="none" />{wet && [-20, 0, 20].map((x) => <circle key={x} cx={x} cy="-24" r="3" fill="#4cc9f0" />)}</g>;
+  if (k === "glass") return <g><path d="M-18 -28 h36 l-4 56 h-28z" fill="#e8f5fc" fillOpacity=".6" stroke="#8fb3c7" strokeWidth="3" /><rect x="-12" y="-22" width="4" height="36" rx="2" fill="#fff" />{wet && <circle cx="4" cy="-32" r="3" fill="#4cc9f0" />}</g>;
+  if (k === "nail") return <g transform="rotate(-30)"><rect x="-4" y="-26" width="8" height="48" fill="#8a929c" /><rect x="-12" y="-30" width="24" height="6" rx="2" fill="#6b7480" /><path d="M-4 22 l4 10 l4 -10z" fill="#8a929c" /><rect x="-3" y="-24" width="2" height="44" fill="#fff" opacity=".5" /></g>;
+  return <g><rect x="-30" y="-14" width="60" height="28" rx="3" fill="#b37a3e" /><ellipse cx="30" cy="0" rx="5" ry="14" fill="#e0b27a" /><path d="M-26 -6 q20 6 40 0 M-26 6 q20 -6 44 2" stroke="#7a4d20" strokeOpacity=".5" fill="none" />{wet && <circle cx="0" cy="-20" r="3" fill="#4cc9f0" />}</g>;
+}
 function MaterialLab({ say, mark }: Api) {
   const [tool, setTool] = useState<"water" | "magnet">("water"), [seen, setSeen] = useState<Record<string, string>>({});
   const test = (m: (typeof MATS)[number]) => {
     const r = tool === "water" ? (m.absorb ? "absorb" : "proof") : (m.iron ? "attract" : "no");
     setSeen((s) => ({ ...s, [`${tool}-${m.k}`]: r })); mark(r); say(r);
   };
-  const tag = { absorb: "💧 يمتصّ الماء", proof: "☔ مقاوِم للماء", attract: "🧲 يُجذَب", no: "✖️ لا يُجذَب" } as Record<string, string>;
+  const tag = { absorb: "يمتصّ الماء", proof: "مقاوِم للماء", attract: "يُجذَب", no: "لا يُجذَب" } as Record<string, string>;
   return (<>
     <div className="flex justify-center gap-2">
-      <Btn on={tool === "water"} onClick={() => setTool("water")}>💧 أسكبُ الماء</Btn>
-      <Btn on={tool === "magnet"} onClick={() => setTool("magnet")}>🧲 أقرّبُ المغناطيس</Btn>
+      <Btn on={tool === "water"} onClick={() => setTool("water")}>أسكبُ الماء</Btn>
+      <Btn on={tool === "magnet"} onClick={() => setTool("magnet")}>أقرّبُ المغناطيس</Btn>
     </div>
     <div className="mt-4 grid grid-cols-3 gap-3 md:grid-cols-6">
       {MATS.map((m) => { const r = seen[`${tool}-${m.k}`]; return (
         <button key={m.k} type="button" onClick={() => test(m)} className={`rounded-2xl border-2 p-3 text-center transition ${r ? "border-ok bg-ok/10" : "border-line bg-white hover:border-ink"}`}>
-          <div className="text-5xl">{m.e}</div><div className="mt-1">{m.t}</div>
+          <svg viewBox="-40 -40 80 80" className="mx-auto h-16 w-16"><MatIcon k={m.k} wet={r === "absorb" || r === "proof"} /></svg><div className="mt-1">{m.t}</div>
           <div className="mt-1 min-h-[1.5em] text-sm font-bold">{r ? tag[r] : ""}</div>
         </button>); })}
     </div>
@@ -264,9 +296,9 @@ function StateLab({ say, mark }: Api) {
   const put = (c: string) => { setFill((f) => ({ ...f, [c]: sub })); mark(sub); say(sub); };
   return (<>
     <div className="flex flex-wrap justify-center gap-2">
-      <Btn on={sub === "solid"} onClick={() => setSub("solid")}>🧊 مكعّب (صلب)</Btn>
-      <Btn on={sub === "liquid"} onClick={() => setSub("liquid")}>🧃 عصير (سائل)</Btn>
-      <Btn on={sub === "gas"} onClick={() => setSub("gas")}>🎈 هواء (غاز)</Btn>
+      <Btn on={sub === "solid"} onClick={() => setSub("solid")}>مكعّب (صلب)</Btn>
+      <Btn on={sub === "liquid"} onClick={() => setSub("liquid")}>عصير (سائل)</Btn>
+      <Btn on={sub === "gas"} onClick={() => setSub("gas")}>هواء (غاز)</Btn>
     </div>
     <div className="mt-4 grid grid-cols-3 gap-3">
       {(Object.keys(CONT) as (keyof typeof CONT)[]).map((c) => { const C = CONT[c], [x, y, w, h] = C.box, f = fill[c]; return (
@@ -277,8 +309,10 @@ function StateLab({ say, mark }: Api) {
               {f === "liquid" && <rect x="0" y={y + h * 0.35} width="240" height="260" fill="#ff9f1c" opacity=".85" />}
               {f === "gas" && Array.from({ length: 30 }, (_, i) => <circle key={i} cx={x + ((i * 37 + t * 40 * ((i % 3) + 1)) % w)} cy={y + ((i * 53 + t * 30 * ((i % 2) + 1)) % h)} r="5" fill="#90caf9" />)}
             </g>
-            {f === "solid" && <rect x={x + w / 2 - 35} y={240 - 70} width="70" height="70" rx="6" fill="#4cc9f0" stroke="#1d6fa5" strokeWidth="3" />}
-            <path d={C.d} fill="none" stroke="#374151" strokeWidth="6" strokeLinejoin="round" />
+            {f === "solid" && <g><rect x={x + w / 2 - 35} y={240 - 70} width="70" height="70" rx="6" fill="#bfe6fb" stroke="#6fb6dd" strokeWidth="3" /><path d={`M${x + w / 2 - 24} 184 h30`} stroke="#fff" strokeWidth="5" strokeLinecap="round" /></g>}
+            <path d={C.d + " Z"} fill="#dff1fb" opacity=".25" />
+            <path d={C.d} fill="none" stroke="#8fb3c7" strokeWidth="6" strokeLinejoin="round" />
+            <path d={C.d} fill="none" stroke="#fff" strokeOpacity=".6" strokeWidth="2" strokeLinejoin="round" />
           </svg>
         </button>); })}
     </div>
