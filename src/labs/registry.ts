@@ -68,6 +68,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g2-islamic-t2", format: "lesson", title: { ar: "التربية الإسلاميّة · الصف الثاني · الفصل الثاني", en: "Grade 2 Islamic Studies · Term 2" }, subject: { ar: "تربية إسلامية", en: "Islamic studies" },
+    grades: { ar: "الصف الثاني", en: "Grade 2" }, minutes: 270,
+    summary: { ar: "كتاب التربية الإسلاميّة للصف الثاني، الفصل الثاني، بالترتيب: القادر، وسور النصر وقريش والمسد والماعون مع قارئ المصحف (أستمع، أردّد، أحفظ) وتسميع بالميكروفون، والصلوات الخمس وركعاتها، ومهنة النبيّ ﷺ قبل البعثة، وأحاديث حسن الجوار وإتقان العمل، وحسن الخلق والصداقة واحترام المعلّم. في كلّ درس فيديو من QAIRA وأنشطة تصنيف للمواقف والسلوكيّات.", en: "The Jordanian Grade 2 Islamic studies book, term 2, in order: Allah the Able, the surahs An-Nasr, Quraysh, Al-Masad and Al-Ma'un on a Quran reader (listen, repeat, memorise) with a microphone recitation check, the five prayers and their rak'ahs, the Prophet's work before prophethood, hadiths on neighbours and doing work well, good manners, friendship and respecting the teacher, with a QAIRA-made video and sorting activities per lesson (Arabic only)." },
+    objectives: [{ ar: "يتلو السور المقرّرة ويحفظها غيباً", en: "Recite and memorise the set surahs" }, { ar: "يحدّد أوقات الصلوات الخمس وعدد ركعاتها", en: "Prayer times and rak'ahs" }, { ar: "يحفظ الأحاديث ويتمثّل حسن الخلق", en: "Memorise the hadiths and live good manners" }],
+    sample: true,
+  },
+  {
     slug: "g1-social-t2", format: "lesson", title: { ar: "الدراسات الاجتماعيّة · الصف الأول · الفصل الثاني", en: "Grade 1 Social Studies · Term 2" }, subject: { ar: "دراسات اجتماعية", en: "Social studies" },
     grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 240,
     summary: { ar: "كتاب الدراسات الاجتماعيّة للصف الأول، الفصل الثاني، بالترتيب: لنعمل معاً، وموقعي ومكاني، وكوكبنا الجميل. في كلّ درس نشاط تفاعليّ: يرتّب الطفل يومه فتتحرّك الشمس والساعة، ويضع الأشياء في الجهات الأربع، ويستكشف خريطة الأردنّ وحدوده وجباله وسهوله ووديانه، ويشغّل محطّة طقس، ويصنّف السلوكيّات ووسائل النقل والسلع والخدمات، وكلّ درس بفيديو من QAIRA.", en: "The Jordanian Grade 1 social studies book, term 2, in order: working together, my place, and our beautiful planet. Every lesson has an interactive activity: sort your day under a moving sun and clock, place things in the four directions, explore a map of Jordan with its neighbours and landforms, run a weather station, and sort behaviours, transport, goods and services, with a QAIRA-made video per lesson (Arabic only)." },
