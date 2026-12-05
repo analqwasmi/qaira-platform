@@ -192,6 +192,9 @@ export const Clip = ({ x, y, rot = 0 }: { x: number; y: number; rot?: number }) 
     <path d="M-14 4 v-8 a6 6 0 0 1 12 0 v12 a4 4 0 0 1 -8 0 v-10 M-2 -4 v10 a6 6 0 0 0 12 0 v-12 a4 4 0 0 0 -8 0" stroke="#5f6874" strokeWidth="3" />
     <path d="M-14 4 v-8 a6 6 0 0 1 12 0 v12 a4 4 0 0 1 -8 0 v-10 M-2 -4 v10 a6 6 0 0 0 12 0 v-12 a4 4 0 0 0 -8 0" stroke="#e5e9ee" strokeWidth="1.2" /></g>);
 /** Small caption plate drawn inside a lab. */
-export const Plate = ({ x, y, children, c = "#0b1226" }: { x: number; y: number; children: ReactNode; c?: string }) => (
-  <g><rect x={x - 90} y={y - 15} width="180" height="30" rx="15" fill={c} fillOpacity=".78" />
+export const Plate = ({ x, y, children, c = "#0b1226" }: { x: number; y: number; children: ReactNode; c?: string }) => {
+  const w = typeof children === "string" ? Math.max(180, children.length * 8.6 + 36) : 180;
+  return (
+  <g><rect x={x - w / 2} y={y - 15} width={w} height="30" rx="15" fill={c} fillOpacity=".78" />
     <text x={x} y={y + 1} fill="#fff" fontSize="15" fontWeight="700" textAnchor="middle" dominantBaseline="central">{children}</text></g>);
+};
