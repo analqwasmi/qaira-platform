@@ -1,0 +1,309 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Follow a short illustrated story.",
+  "Name frog, lizard, snake, spider.",
+  "Ask and answer: What are these? They're …",
+  "Value: look after animals."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! May and her friends are at the zoo with the zookeeper. Let's listen!",
+   "title": "Story time",
+   "emoji": "🦎"
+  },
+  {
+   "type": "anim",
+   "title": "Video: At the zoo story",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "At the zoo",
+     "say": "May and Tom are at the zoo!",
+     "emoji": "🦎",
+     "dialect": "jo"
+    },
+    {
+     "kind": "title",
+     "text": "A snake",
+     "say": "Look! A long green snake!",
+     "emoji": "🐍"
+    },
+    {
+     "kind": "title",
+     "text": "They're lizards",
+     "say": "What are these? They're lizards!",
+     "emoji": "🦎",
+     "stop": {
+      "id": "g1en2-an2-v1",
+      "type": "choice",
+      "prompt": "🦎🦎 What are these?",
+      "options": [
+       {
+        "text": "They're lizards."
+       },
+       {
+        "text": "They're snakes."
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🐸",
+       "text": "frog"
+      },
+      {
+       "emoji": "🦎",
+       "text": "lizard"
+      },
+      {
+       "emoji": "🐍",
+       "text": "snake"
+      },
+      {
+       "emoji": "🕷️",
+       "text": "spider"
+      }
+     ],
+     "say": "Frog, lizard, snake, spider.",
+     "stop": {
+      "id": "g1en2-an2-v2",
+      "type": "choice",
+      "prompt": "🕷️ What's this?",
+      "options": [
+       {
+        "text": "spider"
+       },
+       {
+        "text": "frog"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Look after animals",
+     "say": "We look after animals.",
+     "emoji": "💚"
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! Let's sing.",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "1. May and Tom are at the zoo. The zookeeper has got a red bucket.\n2. Look! A snake! It's long and green.\n3. What are these? They're lizards!\n4. The zookeeper gives the frogs fresh water.\n5. What are these? They're spiders! We look after animals.",
+   "title": "At the zoo",
+   "emoji": "🐍"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What has the zookeeper got?",
+    "options": [
+     {
+      "emoji": "🪣",
+      "text": "a red bucket"
+     },
+     {
+      "emoji": "🎒",
+      "text": "a bag"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-an2-bucket"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🦎🦎 What are these?",
+    "options": [
+     {
+      "text": "They're lizards."
+     },
+     {
+      "text": "They're frogs."
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-an2-these"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Values: Look after animals! Give them food and water, and be kind.",
+   "title": "Look after animals",
+   "emoji": "💚"
+  },
+  {
+   "type": "say",
+   "text": "frog 🐸   lizard 🦎   snake 🐍   spider 🕷️\nWhat are these? They're frogs.",
+   "title": "New words",
+   "emoji": "📖"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🐸 What's this?",
+    "options": [
+     {
+      "text": "frog"
+     },
+     {
+      "text": "lizard"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-an2-frog"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🐍 What's this?",
+    "options": [
+     {
+      "text": "snake"
+     },
+     {
+      "text": "spider"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-an2-snake"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🕷️ What's this?",
+    "options": [
+     {
+      "text": "spider"
+     },
+     {
+      "text": "frog"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-an2-spider"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🐸🐸 ___ are these?",
+    "options": [
+     {
+      "text": "What"
+     },
+     {
+      "text": "Where"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-an2-q"
+   }
+  },
+  {
+   "type": "say",
+   "text": "♪ What are these? What are these? They're spiders, spiders, one, two, three! ♪",
+   "title": "Listen and sing",
+   "emoji": "🎵"
+  },
+  {
+   "type": "say",
+   "text": "Great! Be kind to animals!",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: Story",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🐸 What's this?",
+     "options": [
+      {
+       "text": "frog"
+      },
+      {
+       "text": "snake"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-an2-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "🕷️🕷️ What are these?",
+     "options": [
+      {
+       "text": "They're spiders."
+      },
+      {
+       "text": "They're lizards."
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-an2-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "🐍 What's this?",
+     "options": [
+      {
+       "text": "snake"
+      },
+      {
+       "text": "lizard"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-an2-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "Look after …",
+     "options": [
+      {
+       "text": "animals"
+      },
+      {
+       "text": "jackets"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-an2-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "🦎 This is a lizard.",
+     "answer": true,
+     "id": "g1en2-an2-quiz-5"
+    }
+   ]
+  }
+ ]
+}

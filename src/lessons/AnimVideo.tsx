@@ -204,7 +204,7 @@ function Shot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
     const parts = s.parts ?? [], n = parts.length, joinAt = n * 0.7 + 0.4, revealAt = joinAt + 1.1;
     return (
       <div className="relative flex h-full flex-col items-center justify-center">
-        <div className="kv-fadeout" style={{ animationDelay: `${revealAt}s` }}><div className="kv-snap flex" dir="rtl" style={{ gap: "4cqh", animationDelay: `${joinAt}s` }}>
+        <div className="kv-fadeout" style={{ animationDelay: `${revealAt}s` }}><div className="kv-snap flex" style={{ gap: "4cqh", animationDelay: `${joinAt}s` }}>
           {parts.map((x, j) => (
             <span key={j} className={`${j % 2 ? "kv-fly-l" : "kv-fly-r"} kv-font rounded-[3cqh] px-[3cqh] text-[16cqh] font-extrabold leading-snug text-white`}
               style={{ background: p.tiles[j % 4], boxShadow: "inset 0 -1.4cqh 0 rgba(0,0,0,.16), 0 1.2cqh 0 rgba(0,0,0,.12)", animationDelay: `${j * 0.7}s` }}>{x}</span>
@@ -219,7 +219,7 @@ function Shot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
     );
   }
   if (s.kind === "row") return (
-    <div className="flex h-full flex-wrap items-center justify-center gap-[3.5cqh] px-[4cqh]" dir="rtl">
+    <div className="flex h-full flex-wrap items-center justify-center gap-[3.5cqh] px-[4cqh]">
       {(s.items ?? []).map((it, j) => (
         <div key={j} className="kv-pop flex min-w-[19%] flex-col items-center rounded-[5cqh] bg-white px-[3.5cqh] py-[2.5cqh]"
           style={{ rotate: `${(j % 2 ? 1 : -1) * (2 + (j % 3))}deg`, boxShadow: `0 0 0 1cqh ${p.tiles[j % 4]}, 0 2cqh 0 1cqh rgba(0,0,0,.12)`, animationDelay: `${0.3 + j * 0.7}s` }}>
@@ -301,7 +301,7 @@ export default function AnimStep({ s, lang, onNext, record, start, unlocked }: {
     <div className="mx-auto max-w-4xl">
       {s.title && <h3 className="display mb-4 text-center text-3xl">{s.title}</h3>}
       <div className="kv relative aspect-video overflow-clip rounded-[28px] shadow-[0_10px_0_rgba(0,0,0,.08),0_20px_40px_rgba(30,60,120,.18)] ring-[6px] ring-white"
-        dir="rtl" style={{ containerType: "size", ...palVars(p) }}>
+        dir={lang === "en" ? "ltr" : "rtl"} style={{ containerType: "size", ...palVars(p) }}>
         <Backdrop p={state === "idle" ? PALS[0] : p} seed={state === "idle" ? 0 : k % PALS.length} />
         {state !== "idle" && (
           <div key={`${k}-${run}`} className={`absolute inset-0 ${sc.art ? "" : "pb-[13cqh]"} kv-in-${k % 3}`}>

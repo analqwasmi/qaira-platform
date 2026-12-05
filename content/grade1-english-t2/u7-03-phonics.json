@@ -1,0 +1,487 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Hear the sounds z, k, q, x, v, y in simple words.",
+  "Match the letters to their sounds.",
+  "Trace and write z, k, q, x, v, y."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! Let's listen to sounds: z, k, q, x, v, y!",
+   "title": "Phonics",
+   "emoji": "🔤"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Zz Kk Qq Xx Vv Yy",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Phonics",
+     "say": "Let's listen to sounds!",
+     "emoji": "🔤",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🦓",
+       "text": "zebra"
+      },
+      {
+       "emoji": "🤴",
+       "text": "king"
+      },
+      {
+       "emoji": "👸",
+       "text": "queen"
+      }
+     ],
+     "say": "z, z, zebra. k, k, king. q, q, queen.",
+     "stop": {
+      "id": "g1en2-ph7-v1",
+      "type": "choice",
+      "prompt": "👸 queen starts with …",
+      "options": [
+       {
+        "text": "q"
+       },
+       {
+        "text": "z"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "📦",
+       "text": "box"
+      },
+      {
+       "emoji": "🦊",
+       "text": "fox"
+      },
+      {
+       "emoji": "6️⃣",
+       "text": "six"
+      }
+     ],
+     "say": "Box, fox, six. They end with x!"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🚐",
+       "text": "van"
+      },
+      {
+       "emoji": "🧑‍⚕️",
+       "text": "vet"
+      },
+      {
+       "emoji": "🎻",
+       "text": "violin"
+      }
+     ],
+     "say": "v, v, van. v, v, vet. v, v, violin."
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "💛",
+       "text": "yellow"
+      },
+      {
+       "emoji": "🥛",
+       "text": "yoghurt"
+      },
+      {
+       "emoji": "🪀",
+       "text": "yoyo"
+      }
+     ],
+     "say": "y, y, yellow. y, y, yoghurt. y, y, yoyo.",
+     "stop": {
+      "id": "g1en2-ph7-v2",
+      "type": "choice",
+      "prompt": "🪀 yoyo starts with …",
+      "options": [
+       {
+        "text": "y"
+       },
+       {
+        "text": "v"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! Let's sort the sounds.",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "Zz: zebra, zero, zoo\nKk: king, kite, kitten\nQq: queen, question, quiet",
+   "title": "Zz  Kk  Qq",
+   "emoji": "🔤"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🦓 zebra starts with …",
+    "options": [
+     {
+      "text": "z"
+     },
+     {
+      "text": "k"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-ph7-z"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "👸 queen starts with …",
+    "options": [
+     {
+      "text": "q"
+     },
+     {
+      "text": "k"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-ph7-q"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: z, k or q?",
+   "say": "Listen to the first sound. Put each word with its letter.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Listen to the first sound again!",
+    "zebra": "Zebra starts with z.",
+    "zero": "Zero starts with z.",
+    "zoo": "Zoo starts with z.",
+    "king": "King starts with k.",
+    "kite": "Kite starts with k.",
+    "kitten": "Kitten starts with k.",
+    "queen": "Queen starts with q.",
+    "question": "Question starts with q.",
+    "quiet": "Quiet starts with q."
+   },
+   "tasks": [
+    {
+     "id": "z",
+     "t": "Zz"
+    },
+    {
+     "id": "k",
+     "t": "Kk"
+    },
+    {
+     "id": "q",
+     "t": "Qq"
+    }
+   ],
+   "bins": [
+    {
+     "id": "z",
+     "e": "Zz",
+     "t": ""
+    },
+    {
+     "id": "k",
+     "e": "Kk",
+     "t": ""
+    },
+    {
+     "id": "q",
+     "e": "Qq",
+     "t": ""
+    }
+   ],
+   "items": [
+    {
+     "id": "zebra",
+     "e": "🦓",
+     "t": "zebra",
+     "bin": "z"
+    },
+    {
+     "id": "zero",
+     "e": "0️⃣",
+     "t": "zero",
+     "bin": "z"
+    },
+    {
+     "id": "zoo",
+     "e": "🏞️",
+     "t": "zoo",
+     "bin": "z"
+    },
+    {
+     "id": "king",
+     "e": "🤴",
+     "t": "king",
+     "bin": "k"
+    },
+    {
+     "id": "kite",
+     "e": "🪁",
+     "t": "kite",
+     "bin": "k"
+    },
+    {
+     "id": "kitten",
+     "e": "🐱",
+     "t": "kitten",
+     "bin": "k"
+    },
+    {
+     "id": "queen",
+     "e": "👸",
+     "t": "queen",
+     "bin": "q"
+    },
+    {
+     "id": "question",
+     "e": "❓",
+     "t": "question",
+     "bin": "q"
+    },
+    {
+     "id": "quiet",
+     "e": "🤫",
+     "t": "quiet",
+     "bin": "q"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "Xx: box, fox, six (at the end!)\nVv: van, vet, violin\nYy: yellow, yoghurt, yoyo",
+   "title": "Xx  Vv  Yy",
+   "emoji": "🔤"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🦊 fox ends with …",
+    "options": [
+     {
+      "text": "x"
+     },
+     {
+      "text": "v"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-ph7-x"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🎻 violin starts with …",
+    "options": [
+     {
+      "text": "v"
+     },
+     {
+      "text": "y"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-ph7-v"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: v or y?",
+   "say": "Listen to the first sound. Put each word with its letter.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Listen to the first sound again!",
+    "van": "Van starts with v.",
+    "vet": "Vet starts with v.",
+    "violin": "Violin starts with v.",
+    "yellow": "Yellow starts with y.",
+    "yoghurt": "Yoghurt starts with y.",
+    "yoyo": "Yoyo starts with y."
+   },
+   "tasks": [
+    {
+     "id": "v",
+     "t": "Vv"
+    },
+    {
+     "id": "y",
+     "t": "Yy"
+    }
+   ],
+   "bins": [
+    {
+     "id": "v",
+     "e": "Vv",
+     "t": ""
+    },
+    {
+     "id": "y",
+     "e": "Yy",
+     "t": ""
+    }
+   ],
+   "items": [
+    {
+     "id": "van",
+     "e": "🚐",
+     "t": "van",
+     "bin": "v"
+    },
+    {
+     "id": "vet",
+     "e": "🧑‍⚕️",
+     "t": "vet",
+     "bin": "v"
+    },
+    {
+     "id": "violin",
+     "e": "🎻",
+     "t": "violin",
+     "bin": "v"
+    },
+    {
+     "id": "yellow",
+     "e": "💛",
+     "t": "yellow",
+     "bin": "y"
+    },
+    {
+     "id": "yoghurt",
+     "e": "🥛",
+     "t": "yoghurt",
+     "bin": "y"
+    },
+    {
+     "id": "yoyo",
+     "e": "🪀",
+     "t": "yoyo",
+     "bin": "y"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make the word: box",
+    "items": [
+     "b",
+     "o",
+     "x"
+    ],
+    "id": "g1en2-ph7-spell"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Super! You know z, k, q, x, v and y!",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: Phonics",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🪁 kite starts with …",
+     "options": [
+      {
+       "text": "k"
+      },
+      {
+       "text": "q"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-ph7-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "0️⃣ zero starts with …",
+     "options": [
+      {
+       "text": "z"
+      },
+      {
+       "text": "y"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-ph7-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "🚐 van starts with …",
+     "options": [
+      {
+       "text": "v"
+      },
+      {
+       "text": "y"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-ph7-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "💛 yellow starts with …",
+     "options": [
+      {
+       "text": "y"
+      },
+      {
+       "text": "v"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-ph7-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "6️⃣ six ends with x.",
+     "answer": true,
+     "id": "g1en2-ph7-quiz-5"
+    }
+   ]
+  }
+ ]
+}

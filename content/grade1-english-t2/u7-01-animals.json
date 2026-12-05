@@ -1,0 +1,310 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Name animals: giraffe, zebra, tiger, monkey.",
+  "Say They're …"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! Let's go to the zoo and see the animals!",
+   "title": "They're tigers!",
+   "emoji": "🐅"
+  },
+  {
+   "type": "anim",
+   "title": "Video: At the zoo",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "At the zoo",
+     "say": "Let's see the animals!",
+     "emoji": "🐅",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🦒",
+       "text": "giraffe"
+      },
+      {
+       "emoji": "🦓",
+       "text": "zebra"
+      },
+      {
+       "emoji": "🐅",
+       "text": "tiger"
+      },
+      {
+       "emoji": "🐒",
+       "text": "monkey"
+      }
+     ],
+     "say": "Giraffe, zebra, tiger, monkey.",
+     "stop": {
+      "id": "g1en2-an1-v1",
+      "type": "choice",
+      "prompt": "🐒 What's this?",
+      "options": [
+       {
+        "text": "monkey"
+       },
+       {
+        "text": "zebra"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "They're tigers!",
+     "say": "Look! They're tigers!",
+     "emoji": "🐅"
+    },
+    {
+     "kind": "title",
+     "text": "They're zebras!",
+     "say": "Look! They're zebras!",
+     "emoji": "🦓",
+     "stop": {
+      "id": "g1en2-an1-v2",
+      "type": "choice",
+      "prompt": "🦓🦓 They're …",
+      "options": [
+       {
+        "text": "zebras"
+       },
+       {
+        "text": "tigers"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done!",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "giraffe 🦒   zebra 🦓   tiger 🐅   monkey 🐒",
+   "title": "New words",
+   "emoji": "📖"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🦒 What's this?",
+    "options": [
+     {
+      "text": "giraffe"
+     },
+     {
+      "text": "zebra"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-an1-giraffe"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🐅 What's this?",
+    "options": [
+     {
+      "text": "tiger"
+     },
+     {
+      "text": "monkey"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-an1-tiger"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🐒 What's this?",
+    "options": [
+     {
+      "text": "monkey"
+     },
+     {
+      "text": "giraffe"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-an1-monkey"
+   }
+  },
+  {
+   "type": "say",
+   "text": "🐅🐅 They're tigers!\n🦓🦓 They're zebras!",
+   "title": "They're …",
+   "emoji": "👀"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🦒🦒 They're …",
+    "options": [
+     {
+      "text": "giraffes"
+     },
+     {
+      "text": "monkeys"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-an1-they"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🐒🐒 They're …",
+    "options": [
+     {
+      "text": "monkeys"
+     },
+     {
+      "text": "tigers"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-an1-they2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "giraffe",
+      "🦒"
+     ],
+     [
+      "zebra",
+      "🦓"
+     ],
+     [
+      "tiger",
+      "🐅"
+     ],
+     [
+      "monkey",
+      "🐒"
+     ]
+    ],
+    "id": "g1en2-an1-words"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete.",
+    "sentence": "🦓🦓 They're ___.",
+    "options": [
+     "zebras",
+     "tigers"
+    ],
+    "answer": 0,
+    "id": "g1en2-an1-fill"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Great! Can you roar like a tiger?",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: Animals",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🦒 What's this?",
+     "options": [
+      {
+       "text": "giraffe"
+      },
+      {
+       "text": "zebra"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-an1-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "🐅🐅 They're …",
+     "options": [
+      {
+       "text": "tigers"
+      },
+      {
+       "text": "monkeys"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-an1-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "🐒 What's this?",
+     "options": [
+      {
+       "text": "monkey"
+      },
+      {
+       "text": "tiger"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-an1-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "🦓 What's this?",
+     "options": [
+      {
+       "text": "zebra"
+      },
+      {
+       "text": "giraffe"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-an1-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "🦒🦒 They're zebras.",
+     "answer": false,
+     "id": "g1en2-an1-quiz-5"
+    }
+   ]
+  }
+ ]
+}

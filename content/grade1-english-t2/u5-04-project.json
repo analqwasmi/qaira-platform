@@ -1,0 +1,344 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Make and describe a funny friend.",
+  "Review all body words.",
+  "Use He's got … / He hasn't got …"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! Let's make a funny friend!",
+   "title": "Project",
+   "emoji": "🎨"
+  },
+  {
+   "type": "anim",
+   "title": "Video: My body review",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "A funny friend",
+     "say": "Let's make a funny friend!",
+     "emoji": "🎨",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🙂",
+       "text": "head"
+      },
+      {
+       "emoji": "🧍",
+       "text": "body"
+      },
+      {
+       "emoji": "💪",
+       "text": "arms"
+      },
+      {
+       "emoji": "🦵",
+       "text": "legs"
+      }
+     ],
+     "say": "Head, body, arms, legs.",
+     "stop": {
+      "id": "g1en2-proj5-v1",
+      "type": "choice",
+      "prompt": "🧍 What's this?",
+      "options": [
+       {
+        "text": "body"
+       },
+       {
+        "text": "head"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "😀",
+       "text": "face"
+      },
+      {
+       "emoji": "💇",
+       "text": "hair"
+      },
+      {
+       "emoji": "🙌",
+       "text": "hands"
+      },
+      {
+       "emoji": "🦶",
+       "text": "feet"
+      }
+     ],
+     "say": "Face, hair, hands, feet.",
+     "stop": {
+      "id": "g1en2-proj5-v2",
+      "type": "choice",
+      "prompt": "🦶 What are these?",
+      "options": [
+       {
+        "text": "feet"
+       },
+       {
+        "text": "hands"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "He's got …",
+     "say": "He's got purple hair and big blue feet!",
+     "emoji": "🤪"
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! Let's make him.",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "lab",
+   "kind": "build",
+   "title": "My activity: A funny friend",
+   "say": "Let's make a funny friend! Tap each body part.",
+   "msgs": {
+    "head": "He's got a big head!",
+    "hair": "He's got purple hair!",
+    "face": "He's got a happy face!",
+    "body": "He's got an orange body.",
+    "arms": "He's got two green arms.",
+    "hands": "He's got two yellow hands.",
+    "legs": "He's got two red legs.",
+    "feet": "He's got two big blue feet!"
+   },
+   "tasks": [
+    {
+     "id": "head",
+     "t": "head"
+    },
+    {
+     "id": "hair",
+     "t": "hair"
+    },
+    {
+     "id": "face",
+     "t": "face"
+    },
+    {
+     "id": "body",
+     "t": "body"
+    },
+    {
+     "id": "arms",
+     "t": "arms"
+    },
+    {
+     "id": "hands",
+     "t": "hands"
+    },
+    {
+     "id": "legs",
+     "t": "legs"
+    },
+    {
+     "id": "feet",
+     "t": "feet"
+    }
+   ],
+   "mode": "body"
+  },
+  {
+   "type": "say",
+   "text": "He's got a big head. He's got purple hair. He's got two green arms. He's got two big blue feet!",
+   "title": "My funny friend",
+   "emoji": "🤪"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🤪 My funny friend has got … hair.",
+    "options": [
+     {
+      "text": "purple"
+     },
+     {
+      "text": "green"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-proj5-hair"
+   }
+  },
+  {
+   "type": "say",
+   "text": "arms, body, face, feet, hair, hands, head, legs",
+   "title": "Picture dictionary",
+   "emoji": "📒"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "arms",
+      "💪"
+     ],
+     [
+      "feet",
+      "🦶"
+     ],
+     [
+      "head",
+      "🙂"
+     ],
+     [
+      "hands",
+      "🙌"
+     ]
+    ],
+    "id": "g1en2-proj5-pd"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧍 What's this?",
+    "options": [
+     {
+      "text": "body"
+     },
+     {
+      "text": "legs"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-proj5-body"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "👧 She ___ got a hat. 🚫🎩",
+    "options": [
+     {
+      "text": "hasn't"
+     },
+     {
+      "text": "has"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-proj5-got"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make the word: hand",
+    "items": [
+     "h",
+     "a",
+     "n",
+     "d"
+    ],
+    "id": "g1en2-proj5-spell"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Show your funny friend to your family!",
+   "title": "Well done!",
+   "emoji": "🏆"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: Project",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "💪 What are these?",
+     "options": [
+      {
+       "text": "arms"
+      },
+      {
+       "text": "hands"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-proj5-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "He's ___ two legs.",
+     "options": [
+      {
+       "text": "got"
+      },
+      {
+       "text": "hasn't"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-proj5-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "😀 What's this?",
+     "options": [
+      {
+       "text": "face"
+      },
+      {
+       "text": "hair"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-proj5-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "🦵 What are these?",
+     "options": [
+      {
+       "text": "legs"
+      },
+      {
+       "text": "feet"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-proj5-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "🦶 These are hands.",
+     "answer": false,
+     "id": "g1en2-proj5-quiz-5"
+    }
+   ]
+  }
+ ]
+}

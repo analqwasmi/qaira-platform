@@ -1,0 +1,327 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Dress a paper doll and talk about it.",
+  "Review all clothes words.",
+  "Use I'm wearing …"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! Let's dress a paper doll!",
+   "title": "Project",
+   "emoji": "🎨"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Clothes review",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Paper dolls",
+     "say": "Let's dress a paper doll!",
+     "emoji": "🎨",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🎀",
+       "text": "skirt"
+      },
+      {
+       "emoji": "🧶",
+       "text": "jumper"
+      },
+      {
+       "emoji": "👕",
+       "text": "T-shirt"
+      },
+      {
+       "emoji": "🧥",
+       "text": "jacket"
+      }
+     ],
+     "say": "Skirt, jumper, T-shirt, jacket.",
+     "stop": {
+      "id": "g1en2-proj6-v1",
+      "type": "choice",
+      "prompt": "🧶 What's this?",
+      "options": [
+       {
+        "text": "jumper"
+       },
+       {
+        "text": "jacket"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🥾",
+       "text": "boots"
+      },
+      {
+       "emoji": "👗",
+       "text": "dress"
+      },
+      {
+       "emoji": "👖",
+       "text": "jeans"
+      },
+      {
+       "emoji": "🧦",
+       "text": "socks"
+      }
+     ],
+     "say": "Boots, dress, jeans, socks.",
+     "stop": {
+      "id": "g1en2-proj6-v2",
+      "type": "choice",
+      "prompt": "👖 What are these?",
+      "options": [
+       {
+        "text": "jeans"
+       },
+       {
+        "text": "socks"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "I'm wearing …",
+     "say": "I'm wearing a blue jacket and brown boots.",
+     "emoji": "🪆"
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! Let's dress the doll.",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "lab",
+   "kind": "build",
+   "title": "My activity: A paper doll",
+   "say": "Let's dress the paper doll! Tap the clothes.",
+   "msgs": {
+    "t-shirt": "I'm wearing an orange T-shirt.",
+    "jumper": "I'm wearing a green jumper.",
+    "jacket": "I'm wearing a blue jacket.",
+    "dress": "I'm wearing a purple dress.",
+    "skirt": "I'm wearing a pink skirt.",
+    "jeans": "I'm wearing blue jeans.",
+    "socks": "I'm wearing white socks.",
+    "boots": "I'm wearing brown boots."
+   },
+   "tasks": [
+    {
+     "id": "t-shirt",
+     "t": "t-shirt"
+    },
+    {
+     "id": "jumper",
+     "t": "jumper"
+    },
+    {
+     "id": "jacket",
+     "t": "jacket"
+    },
+    {
+     "id": "dress",
+     "t": "dress"
+    },
+    {
+     "id": "skirt",
+     "t": "skirt"
+    },
+    {
+     "id": "jeans",
+     "t": "jeans"
+    },
+    {
+     "id": "socks",
+     "t": "socks"
+    },
+    {
+     "id": "boots",
+     "t": "boots"
+    }
+   ],
+   "mode": "dress"
+  },
+  {
+   "type": "say",
+   "text": "I'm wearing a blue jacket, blue jeans and brown boots.",
+   "title": "My paper doll",
+   "emoji": "🪆"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧥 I'm wearing a blue …",
+    "options": [
+     {
+      "text": "jacket"
+     },
+     {
+      "text": "dress"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-proj6-wear"
+   }
+  },
+  {
+   "type": "say",
+   "text": "boots, dress, jacket, jeans, jumper, skirt, socks, T-shirt",
+   "title": "Picture dictionary",
+   "emoji": "📒"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "boots",
+      "🥾"
+     ],
+     [
+      "jumper",
+      "🧶"
+     ],
+     [
+      "dress",
+      "👗"
+     ],
+     [
+      "socks",
+      "🧦"
+     ]
+    ],
+    "id": "g1en2-proj6-pd"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "👖 What's this?",
+    "options": [
+     {
+      "text": "jeans"
+     },
+     {
+      "text": "skirt"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-proj6-jeans"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make the word: sock",
+    "items": [
+     "s",
+     "o",
+     "c",
+     "k"
+    ],
+    "id": "g1en2-proj6-spell"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Show your paper doll to your family! Say: I'm wearing …",
+   "title": "Well done!",
+   "emoji": "🏆"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: Project",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "👗 What's this?",
+     "options": [
+      {
+       "text": "dress"
+      },
+      {
+       "text": "skirt"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-proj6-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "I'm ___ a jumper.",
+     "options": [
+      {
+       "text": "wearing"
+      },
+      {
+       "text": "fine"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-proj6-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "🥾 What are these?",
+     "options": [
+      {
+       "text": "boots"
+      },
+      {
+       "text": "jeans"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-proj6-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "Where's my jacket?",
+     "options": [
+      {
+       "text": "It's on the chair."
+      },
+      {
+       "text": "I'm fine."
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-proj6-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "👕 This is a T-shirt.",
+     "answer": true,
+     "id": "g1en2-proj6-quiz-5"
+    }
+   ]
+  }
+ ]
+}

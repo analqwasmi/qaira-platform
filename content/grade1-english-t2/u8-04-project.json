@@ -1,0 +1,383 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Make a food plate and talk about it.",
+  "Review all food words.",
+  "Use I like … / I don't like …"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! Let's make a food plate!",
+   "title": "Project",
+   "emoji": "🍽️"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Food review",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "A food plate",
+     "say": "Let's make a food plate!",
+     "emoji": "🍽️",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🥤",
+       "text": "lemonade"
+      },
+      {
+       "emoji": "🍋",
+       "text": "lemons"
+      },
+      {
+       "emoji": "🍎",
+       "text": "apples"
+      },
+      {
+       "emoji": "🍰",
+       "text": "cakes"
+      }
+     ],
+     "say": "Lemonade, lemons, apples, cakes.",
+     "stop": {
+      "id": "g1en2-proj8-v1",
+      "type": "choice",
+      "prompt": "🍰 What are these?",
+      "options": [
+       {
+        "text": "cakes"
+       },
+       {
+        "text": "lemons"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🥕",
+       "text": "carrots"
+      },
+      {
+       "emoji": "🍇",
+       "text": "grapes"
+      },
+      {
+       "emoji": "🧃",
+       "text": "juice"
+      },
+      {
+       "emoji": "🍬",
+       "text": "sweets"
+      }
+     ],
+     "say": "Carrots, grapes, juice, sweets.",
+     "stop": {
+      "id": "g1en2-proj8-v2",
+      "type": "choice",
+      "prompt": "🍇 What are these?",
+      "options": [
+       {
+        "text": "grapes"
+       },
+       {
+        "text": "carrots"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "I like …",
+     "say": "I like grapes. I don't like sweets.",
+     "emoji": "😋"
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! Let's make the plate.",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: A food plate",
+   "say": "Let's make a food plate! Sort the food.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Oops! Try again.",
+    "apples": "I like apples!",
+    "grapes": "I like grapes!",
+    "lemons": "Lemons are fruit.",
+    "carrots": "Carrots are good for you!",
+    "juice": "I like juice!",
+    "lemonade": "I like lemonade!",
+    "cakes": "I like cakes!",
+    "sweets": "Sweets are sweet. Not too many!"
+   },
+   "tasks": [
+    {
+     "id": "fruit",
+     "t": "Fruit"
+    },
+    {
+     "id": "veg",
+     "t": "Vegetables"
+    },
+    {
+     "id": "drinks",
+     "t": "Drinks"
+    },
+    {
+     "id": "sweet",
+     "t": "Sweet food"
+    }
+   ],
+   "bins": [
+    {
+     "id": "fruit",
+     "e": "🍎",
+     "t": "Fruit"
+    },
+    {
+     "id": "veg",
+     "e": "🥕",
+     "t": "Vegetables"
+    },
+    {
+     "id": "drinks",
+     "e": "🥤",
+     "t": "Drinks"
+    },
+    {
+     "id": "sweet",
+     "e": "🍰",
+     "t": "Sweet food"
+    }
+   ],
+   "items": [
+    {
+     "id": "apples",
+     "e": "🍎",
+     "t": "apples",
+     "bin": "fruit"
+    },
+    {
+     "id": "grapes",
+     "e": "🍇",
+     "t": "grapes",
+     "bin": "fruit"
+    },
+    {
+     "id": "lemons",
+     "e": "🍋",
+     "t": "lemons",
+     "bin": "fruit"
+    },
+    {
+     "id": "carrots",
+     "e": "🥕",
+     "t": "carrots",
+     "bin": "veg"
+    },
+    {
+     "id": "juice",
+     "e": "🧃",
+     "t": "juice",
+     "bin": "drinks"
+    },
+    {
+     "id": "lemonade",
+     "e": "🥤",
+     "t": "lemonade",
+     "bin": "drinks"
+    },
+    {
+     "id": "cakes",
+     "e": "🍰",
+     "t": "cakes",
+     "bin": "sweet"
+    },
+    {
+     "id": "sweets",
+     "e": "🍬",
+     "t": "sweets",
+     "bin": "sweet"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "I like apples and grapes. I like juice. I don't like sweets.",
+   "title": "My food plate",
+   "emoji": "🍽️"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🥕 Carrots are …",
+    "options": [
+     {
+      "text": "vegetables"
+     },
+     {
+      "text": "drinks"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-proj8-plate"
+   }
+  },
+  {
+   "type": "say",
+   "text": "apples, cakes, carrots, grapes, juice, lemonade, lemons, sweets",
+   "title": "Picture dictionary",
+   "emoji": "📒"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "apples",
+      "🍎"
+     ],
+     [
+      "carrots",
+      "🥕"
+     ],
+     [
+      "juice",
+      "🧃"
+     ],
+     [
+      "sweets",
+      "🍬"
+     ]
+    ],
+    "id": "g1en2-proj8-pd"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🍇 What's this?",
+    "options": [
+     {
+      "text": "grapes"
+     },
+     {
+      "text": "lemons"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-proj8-grapes"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make the word: jug",
+    "items": [
+     "j",
+     "u",
+     "g"
+    ],
+    "id": "g1en2-proj8-spell"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Make a food plate with your family and say: I like … I don't like …",
+   "title": "Well done!",
+   "emoji": "🏆"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: Project",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🍋 What are these?",
+     "options": [
+      {
+       "text": "lemons"
+      },
+      {
+       "text": "grapes"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-proj8-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "I like ___. 🍎",
+     "options": [
+      {
+       "text": "apples"
+      },
+      {
+       "text": "socks"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-proj8-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "🧃 is a …",
+     "options": [
+      {
+       "text": "drink"
+      },
+      {
+       "text": "fruit"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-proj8-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "Thank you is …",
+     "options": [
+      {
+       "text": "polite"
+      },
+      {
+       "text": "not polite"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-proj8-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "🥕 Carrots are drinks.",
+     "answer": false,
+     "id": "g1en2-proj8-quiz-5"
+    }
+   ]
+  }
+ ]
+}

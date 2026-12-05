@@ -89,7 +89,7 @@ export type Step =
   /** A surah shown in Uthmani script: listen ayah by ayah, repeat after each ayah, or memorise with hidden words. */
   | { type: "quran"; title?: string; surah: number; name: string; ref?: string; ayahs: { s: number; a: number; text: string; audio?: string }[]; mode?: "listen" | "repeat" | "memorize"; bismillah?: boolean }
   /** Science: a virtual lab the child does on screen (src/lessons/science/Labs.tsx). msgs = every line the lab says, by key. */
-  | { type: "lab"; kind: "motion" | "force" | "magnet" | "sky" | "seasons" | "dune" | "tap" | "material" | "states" | "day" | "compass" | "jordan" | "weather" | "sort"; title: string; say: string; audio?: string; msgs: Record<string, string>; msgsAudio?: Record<string, string>; tasks: { id: string; t: string }[];
+  | { type: "lab"; kind: "motion" | "force" | "magnet" | "sky" | "seasons" | "dune" | "tap" | "material" | "states" | "day" | "compass" | "jordan" | "weather" | "sort" | "build"; title: string; say: string; audio?: string; msgs: Record<string, string>; msgsAudio?: Record<string, string>; tasks: { id: string; t: string }[];
       /* social-studies activities: map mode, and the bins/cards of a sorting activity */
       mode?: string; bins?: { id: string; t: string; e: string }[]; items?: { id: string; t: string; e: string; bin: string }[] }
   | { type: "song"; title: string; kind: "lesson" | "unit"; lines: { t: string; chorus?: boolean }[]; bpm: number; audio?: string; times?: number[] };

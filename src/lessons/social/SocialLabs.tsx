@@ -12,7 +12,7 @@ import { chime } from "../speak";
 export type SApi = {
   say: (k: string) => void; mark: (k: string) => void; done: Set<string>;
   mode?: string; bins?: { id: string; t: string; e: string }[]; items?: { id: string; t: string; e: string; bin: string }[];
-  has: (k: string) => boolean;
+  has: (k: string) => boolean; lang?: "ar" | "en";
 };
 
 function useLoop(on: boolean, f: (t: number) => void) {
@@ -58,7 +58,7 @@ function Sorter({ a, top }: { a: SApi; top?: (last: string | null) => ReactNode 
           className={`rounded-2xl border-2 px-3 py-2 text-lg transition ${sel === i.id ? "-translate-y-1 border-ink bg-[#fff7e0] shadow-lg" : "border-line bg-white hover:border-ink"}`}>
           <span className="text-2xl">{i.e}</span> {i.t}
         </button>))}
-      {!left.length && <p className="self-center text-lg font-bold text-ok">✅ أحسنت! صنّفتَ كلَّ البطاقات.</p>}
+      {!left.length && <p className="self-center text-lg font-bold text-ok">{a.lang === "en" ? "✅ Well done! All the cards are sorted." : "✅ أحسنت! صنّفتَ كلَّ البطاقات."}</p>}
     </div>
     <div className="mt-4 grid gap-3" style={{ gridTemplateColumns: `repeat(${Math.min(bins.length, 3)}, minmax(0,1fr))` }}>
       {bins.map((b) => (
@@ -70,7 +70,7 @@ function Sorter({ a, top }: { a: SApi; top?: (last: string | null) => ReactNode 
           </div>
         </button>))}
     </div>
-    <p className="mt-3 text-center text-slate">ألمسُ البطاقةَ، ثمّ ألمسُ المكانَ المناسبَ لها.</p>
+    <p className="mt-3 text-center text-slate">{a.lang === "en" ? "Tap a card, then tap where it goes." : "ألمسُ البطاقةَ، ثمّ ألمسُ المكانَ المناسبَ لها."}</p>
   </>);
 }
 
@@ -214,7 +214,56 @@ function WeatherLab(a: SApi) {
   </>);
 }
 
+/* ------------------------------------------------------------------ build (English): a funny friend (mode "body") or a paper doll (mode "dress") */
+const BODY: Record<string, ReactNode> = {
+  body: <rect key="body" x="250" y="150" width="100" height="120" rx="40" fill="#ff9f1c" stroke="#7a4a00" strokeWidth="4" />,
+  head: <circle key="head" cx="300" cy="100" r="55" fill="#8ecae6" stroke="#1d6fa5" strokeWidth="4" />,
+  hair: <path key="hair" d="M250 80 L262 35 L278 70 L292 25 L305 68 L322 28 L333 70 L350 40 L352 85 Z" fill="#9b5de5" stroke="#5a189a" strokeWidth="3" />,
+  face: <g key="face"><circle cx="280" cy="95" r="9" fill="#fff" stroke="#111" strokeWidth="2" /><circle cx="320" cy="95" r="9" fill="#fff" stroke="#111" strokeWidth="2" /><circle cx="282" cy="97" r="4" /><circle cx="318" cy="97" r="4" /><path d="M278 122 Q300 140 322 122" fill="none" stroke="#111" strokeWidth="4" strokeLinecap="round" /></g>,
+  arms: <g key="arms" stroke="#06d6a0" strokeWidth="14" strokeLinecap="round"><line x1="255" y1="175" x2="185" y2="225" /><line x1="345" y1="175" x2="415" y2="225" /></g>,
+  hands: <g key="hands" fill="#ffd166" stroke="#b08900" strokeWidth="3"><circle cx="178" cy="232" r="17" /><circle cx="422" cy="232" r="17" /></g>,
+  legs: <g key="legs" stroke="#ef476f" strokeWidth="16" strokeLinecap="round"><line x1="278" y1="265" x2="262" y2="335" /><line x1="322" y1="265" x2="338" y2="335" /></g>,
+  feet: <g key="feet" fill="#118ab2" stroke="#073b4c" strokeWidth="3"><ellipse cx="248" cy="345" rx="30" ry="14" /><ellipse cx="352" cy="345" rx="30" ry="14" /></g>,
+};
+const BODY_ORDER = ["legs", "feet", "arms", "hands", "body", "head", "hair", "face"];
+const CLOTH: Record<string, ReactNode> = {
+  "t-shirt": <path key="t" d="M255 150 L345 150 L375 185 L352 198 L345 190 L345 255 L255 255 L255 190 L248 198 L225 185 Z" fill="#ff9f1c" stroke="#7a4a00" strokeWidth="3" />,
+  jumper: <path key="j" d="M255 150 L345 150 L388 240 L366 248 L345 200 L345 262 L255 262 L255 200 L234 248 L212 240 Z" fill="#06d6a0" stroke="#05775a" strokeWidth="3" />,
+  jacket: <g key="k"><path d="M252 148 L298 148 L298 268 L252 268 L252 200 L230 252 L206 244 Z M302 148 L348 148 L394 244 L370 252 L348 200 L348 268 L302 268 Z" fill="#1d6fa5" stroke="#0b3c5d" strokeWidth="3" /></g>,
+  dress: <path key="d" d="M262 150 L338 150 L350 200 L385 320 L215 320 L250 200 Z" fill="#9b5de5" stroke="#5a189a" strokeWidth="3" />,
+  skirt: <path key="s" d="M258 255 L342 255 L372 310 L228 310 Z" fill="#f15bb5" stroke="#9d174d" strokeWidth="3" />,
+  jeans: <path key="n" d="M256 255 L344 255 L340 345 L308 345 L300 285 L292 345 L260 345 Z" fill="#3a86ff" stroke="#1e3a8a" strokeWidth="3" />,
+  socks: <g key="o" fill="#fff" stroke="#9ca3af" strokeWidth="3"><rect x="262" y="335" width="26" height="22" rx="6" /><rect x="312" y="335" width="26" height="22" rx="6" /></g>,
+  boots: <g key="b" fill="#8a5a2b" stroke="#4a2c10" strokeWidth="3"><path d="M258 330 L290 330 L292 362 L246 362 L246 350 L258 348 Z" /><path d="M310 330 L342 330 L354 348 L354 362 L308 362 Z" /></g>,
+};
+const CLOTH_ORDER = ["socks", "boots", "jeans", "skirt", "t-shirt", "jumper", "dress", "jacket"];
+function BuildLab(a: SApi) {
+  const dress = a.mode === "dress";
+  const [on, setOn] = useState<Set<string>>(new Set()), [last, setLast] = useState<string | null>(null);
+  const keys = dress ? CLOTH_ORDER : BODY_ORDER;
+  const tap = (k: string) => { setOn((o) => { const n = new Set(o); if (dress && n.has(k)) n.delete(k); else n.add(k); return n; }); setLast(k); a.say(k); a.mark(k); };
+  return (<>
+    <svg viewBox="0 0 600 380" className="w-full select-none rounded-2xl" style={{ background: dress ? "#fff4e6" : "#eef7ff" }}>
+      {dress ? (<g>
+        <circle cx="300" cy="100" r="48" fill="#f2c8a0" stroke="#8a5a2b" strokeWidth="3" />
+        <path d="M252 95 Q256 40 300 42 Q344 40 348 95 Q330 70 300 72 Q270 70 252 95 Z" fill="#4a2c10" />
+        <circle cx="284" cy="100" r="5" /><circle cx="316" cy="100" r="5" /><path d="M285 120 Q300 132 315 120" fill="none" stroke="#111" strokeWidth="3" strokeLinecap="round" />
+        <rect x="262" y="150" width="76" height="110" rx="20" fill="#f2c8a0" opacity=".55" />
+        <line x1="280" y1="260" x2="276" y2="345" stroke="#f2c8a0" strokeWidth="18" strokeLinecap="round" /><line x1="320" y1="260" x2="324" y2="345" stroke="#f2c8a0" strokeWidth="18" strokeLinecap="round" />
+        {CLOTH_ORDER.filter((k) => on.has(k)).map((k) => CLOTH[k])}
+      </g>) : (<g>
+        <g opacity=".18" fill="none" stroke="#1f2937" strokeWidth="3" strokeDasharray="8 6"><circle cx="300" cy="100" r="55" /><rect x="250" y="150" width="100" height="120" rx="40" /></g>
+        {BODY_ORDER.filter((k) => on.has(k)).map((k) => BODY[k])}
+      </g>)}
+      {last && <Tx x={dress ? 110 : 490} y={50} s={30} c="#c2185b" w={800}>{last}</Tx>}
+    </svg>
+    <div className="mt-4 flex flex-wrap justify-center gap-2" dir="ltr">
+      {keys.map((k) => <Btn key={k} on={on.has(k)} onClick={() => tap(k)}>{a.done.has(k) ? "✓ " : ""}{k}</Btn>)}
+    </div>
+  </>);
+}
+
 export const SOCIAL_LABS: Record<string, (a: SApi) => ReactNode> = {
   sort: (a) => <Sorter a={a} />, day: (a) => <Sorter a={a} top={(last) => <DayScene last={last} />} />,
-  compass: (a) => <CompassLab {...a} />, jordan: (a) => <JordanLab {...a} />, weather: (a) => <WeatherLab {...a} />,
+  compass: (a) => <CompassLab {...a} />, build: (a) => <BuildLab {...a} />, jordan: (a) => <JordanLab {...a} />, weather: (a) => <WeatherLab {...a} />,
 };

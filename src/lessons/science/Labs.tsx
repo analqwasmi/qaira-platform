@@ -324,17 +324,17 @@ export function LabStepView({ s, lang, onNext }: { s: LabStep; lang: "ar" | "en"
   };
   const all = s.tasks.every((t) => done.has(t.id));
   return (
-    <div className="mx-auto max-w-3xl rounded-3xl border-4 border-[#bde0fe] bg-white p-5 md:p-8" dir="rtl">
+    <div className="mx-auto max-w-3xl rounded-3xl border-4 border-[#bde0fe] bg-white p-5 md:p-8" dir={lang === "en" ? "ltr" : "rtl"}>
       <div className="flex items-center justify-center gap-2"><span className="rounded-full bg-[#e0f2ff] px-4 py-1 text-sm font-bold text-[#1d6fa5]">{SOCIAL_LABS[s.kind] ? `🧭 ${L(lang, "نشاطي", "My activity")}` : `🔬 ${L(lang, "مختبري", "My lab")}`}</span></div>
       <h3 className="display mt-3 text-center text-3xl">{s.title}</h3>
       <p className="mx-auto mt-2 max-w-2xl text-center text-lg leading-relaxed">{s.say}</p>
-      <div className="mt-5">{SOCIAL_LABS[s.kind] ? SOCIAL_LABS[s.kind]({ ...api, mode: s.mode, bins: s.bins, items: s.items, has: (k) => k in s.msgs }) : LABS[s.kind]?.(api)}</div>
+      <div className="mt-5">{SOCIAL_LABS[s.kind] ? SOCIAL_LABS[s.kind]({ ...api, mode: s.mode, bins: s.bins, items: s.items, has: (k) => k in s.msgs, lang }) : LABS[s.kind]?.(api)}</div>
       <div className="mt-5 flex flex-wrap justify-center gap-2">
         {s.tasks.map((t) => <span key={t.id} className={`rounded-full border px-3 py-1 text-sm ${done.has(t.id) ? "border-ok bg-ok/10 font-bold" : "border-line text-slate"}`}>{done.has(t.id) ? "✅" : "⬜"} {t.t}</span>)}
       </div>
       <div className="mt-6 text-center">
         <button type="button" onClick={() => { stopSpeaking(); onNext(); }} disabled={!all} className="btn btn-ink !px-10 !py-3.5 text-lg disabled:opacity-40">
-          {all ? L(lang, "التالي", "Next") : L(lang, "أكمِلِ التّجربة أوّلاً", "Finish the experiment")}
+          {all ? L(lang, "التالي", "Next") : SOCIAL_LABS[s.kind] ? L(lang, "أكمِلِ النّشاط أوّلاً", "Finish the activity first") : L(lang, "أكمِلِ التّجربة أوّلاً", "Finish the experiment")}
         </button>
       </div>
     </div>
