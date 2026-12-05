@@ -7,6 +7,7 @@ import type { Scene } from "../schema";
 import type { Pal } from "../AnimVideo";
 import { PosScene, CubeTrain, Chart, ItemView } from "./MathQ";
 import { ColSum, Clock, FracShape, Coins, MeasureView } from "./MathT2";
+import { ArrayView, ShareView, RulerView } from "./MathG2";
 
 const tileShadow = "inset 0 -1.2cqh 0 rgba(0,0,0,.16), 0 1cqh 0 rgba(0,0,0,.12)";
 const d = (s: number): CSSProperties => ({ animationDelay: `${s}s` });
@@ -35,6 +36,10 @@ function Digit({ text, p, i, size = 40 }: { text: string; p: Pal; i: number; siz
   );
 }
 
+/** Big for pure maths; a pill for text with Arabic words (Big is LTR and huge). */
+const Say = ({ children, p, delay = 0 }: { children: string; p: Pal; delay?: number }) => /[\u0600-\u06ff]/.test(children)
+  ? <span className="kv-pop kv-font rounded-[3cqh] px-[4cqh] text-[7cqh] font-extrabold text-white" dir="rtl" style={{ background: p.hi, boxShadow: tileShadow, ...d(delay) }}>{children}</span>
+  : <Big p={p} delay={delay}>{children}</Big>;
 const Big = ({ children, p, delay = 0, color }: { children: React.ReactNode; p: Pal; delay?: number; color?: string }) => (
   <span className="kv-pop num rounded-[3cqh] bg-white px-[3cqh] text-[14cqh] font-extrabold leading-tight" dir="ltr"
     style={{ color: color ?? p.ink, boxShadow: `0 0 0 .9cqh ${p.tiles[1]}, 0 1.6cqh 0 .9cqh rgba(0,0,0,.12)`, ...d(delay) }}>{children}</span>
@@ -255,8 +260,8 @@ export default function MathShot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
     case "coins":
       return s.coins ? (
         <div className="flex h-full flex-col items-center justify-center gap-[4cqh] pl-[22cqh] pr-[3cqh]">
-          <Coins coins={s.coins} size={150} delay={0.5} />
-          {s.text && <Big p={p} delay={0.8 + s.coins.length * 0.5}>{s.text}</Big>}
+          <Coins coins={s.coins} size={s.coins.some((v) => v >= 100) ? 80 : 150} delay={0.5} />
+          {s.text && <Say p={p} delay={0.8 + s.coins.length * 0.5}>{s.text}</Say>}
         </div>
       ) : null;
     case "measure":
@@ -277,6 +282,27 @@ export default function MathShot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
           {s.text && <span className="kv-pop kv-font rounded-[3cqh] px-[4cqh] text-[7.5cqh] font-extrabold text-white" style={{ background: p.hi, boxShadow: tileShadow, ...d(0.8 + (s.row?.length ?? 0) * 0.35) }}>{s.text}</span>}
         </div>
       );
+    case "arr":
+      return s.arr ? (
+        <div className="flex h-full flex-col items-center justify-center gap-[4cqh] pl-[22cqh] pr-[3cqh]">
+          <ArrayView a={s.arr} big delay={0.5} />
+          {s.text && <Say p={p} delay={0.8 + (s.arr.R ? s.arr.r * s.arr.c * 0.1 : s.arr.r * 0.6)}>{s.text}</Say>}
+        </div>
+      ) : null;
+    case "share":
+      return s.share ? (
+        <div className="flex h-full flex-col items-center justify-center gap-[4cqh] pl-[22cqh] pr-[3cqh]">
+          <ShareView {...s.share} big delay={0.5} />
+          {s.text && <Say p={p} delay={0.8 + s.share.total * 0.3}>{s.text}</Say>}
+        </div>
+      ) : null;
+    case "ruler":
+      return s.ruler ? (
+        <div className="flex h-full flex-col items-center justify-center gap-[4cqh] pl-[22cqh] pr-[3cqh]">
+          <RulerView {...s.ruler} big delay={0.6} />
+          {s.text && <Say p={p} delay={2}>{s.text}</Say>}
+        </div>
+      ) : null;
     default: return null;
   }
 }

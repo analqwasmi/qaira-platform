@@ -7,6 +7,7 @@ import { useEffect, useState, type ReactNode } from "react";
 import type { Question, Frac, Measure, Item } from "../schema";
 import { speak } from "../speak";
 import { ItemView, numWord } from "./MathQ";
+import { G2Extras, g2Body } from "./MathG2";
 
 type Q<T extends Question["type"]> = Extract<Question, { type: T }>;
 type P<T extends Question["type"]> = { q: Q<T>; lang: "ar" | "en"; done: boolean; onRight: () => void; onWrong: () => void };
@@ -78,12 +79,15 @@ export function ClockSetQ({ q, lang, done, onRight, onWrong }: P<"clockset">) {
   const ok = (h % 12) === (q.h % 12) && m === q.m;
   return (
     <div className="flex flex-col items-center gap-4">
-      <Clock h={done ? q.h : h} m={done ? q.m : m} glow={done} />
+      <Clock h={done ? q.h : h} m={done ? q.m : m} glow={done} digital={done && q.m % 30 !== 0} />
       {!done && <>
         <div className="flex flex-wrap justify-center gap-2" dir="rtl">
           <button type="button" className={btn} onClick={() => setH(h === 1 ? 12 : h - 1)}>◀ {L(lang, "ساعة", "hour")}</button>
           <button type="button" className={btn} onClick={() => setH(h === 12 ? 1 : h + 1)}>{L(lang, "ساعة", "hour")} ▶</button>
-          <button type="button" className={btn} onClick={() => setM(m === 0 ? 30 : 0)}>{L(lang, m === 0 ? "نصف ساعة" : "ساعة كاملة", m === 0 ? "half past" : "o’clock")}</button>
+          {q.m % 30 ? <>
+            <button type="button" className={btn} onClick={() => setM((m + 55) % 60)}>◀ {L(lang, "5 دقائق", "5 min")}</button>
+            <button type="button" className={btn} onClick={() => setM((m + 5) % 60)}>{L(lang, "5 دقائق", "5 min")} ▶</button>
+          </> : <button type="button" className={btn} onClick={() => setM(m === 0 ? 30 : 0)}>{L(lang, m === 0 ? "نصف ساعة" : "ساعة كاملة", m === 0 ? "half past" : "o’clock")}</button>}
         </div>
         <CHECK onClick={() => (ok ? onRight() : onWrong())}>{L(lang, "انتهيت", "Done")}</CHECK>
       </>}
@@ -144,6 +148,7 @@ const hept = (r: number) => [...Array(7)].map((_, k) => { const a = (k * 2 * Mat
  *  round silver with the lattice design and a milled edge; ¼ dinar seven-sided silver with a floral ring; ½ dinar
  *  seven-sided bimetallic, a gold ring round a silver centre. Sizes follow the real diameters (22, 26, 28, 26.5, 29 mm). */
 export function Coin({ v, size = 64 }: { v: number; size?: number }) {
+  if (v >= 100) return <Note jd={v / 100} size={size} />;
   const z = size * ({ 1: 0.78, 5: 0.9, 10: 0.97, 25: 0.92, 50: 1 } as Record<number, number>)[v];
   const C = ({ 1: ["#9c4f1d", "#d9864a"], 5: ["#7d8a96", "#d7dee5"], 10: ["#7d8a96", "#dfe5ea"], 25: ["#7d8a96", "#d3d9de"], 50: ["#b8860b", "#f2c94c"] } as Record<number, string[]>)[v];
   const hep = v >= 25, milled = v === 5 || v === 10;
@@ -161,7 +166,23 @@ export function Coin({ v, size = 64 }: { v: number; size?: number }) {
     </svg>
   );
 }
-export const coinName = (v: number) => ({ 1: "قرش", 5: "خمسة قروش", 10: "عشرة قروش", 25: "ربع دينار", 50: "نصف دينار" } as Record<number, string>)[v];
+export const coinName = (v: number) => ({ 1: "قرش", 5: "خمسة قروش", 10: "عشرة قروش", 25: "ربع دينار", 50: "نصف دينار",
+  100: "دينار واحد", 500: "خمسة دنانير", 1000: "عشرة دنانير", 2000: "عشرون ديناراً", 5000: "خمسون ديناراً" } as Record<number, string>)[v];
+/** Jordanian paper money (values in piastres ≥ 100 = JD v/100): 1, 5, 10, 20, 50 dinars, each in its own colour. */
+const NOTE: Record<number, [string, string]> = { 1: ["#3f7d3a", "#cfe8c4"], 5: ["#b23a48", "#f6d3d6"], 10: ["#2f5fb3", "#cfdcf6"], 20: ["#167a78", "#c6ecea"], 50: ["#7a4b26", "#ecd9c4"] };
+export function Note({ jd, size = 64 }: { jd: number; size?: number }) {
+  const [dark, light] = NOTE[jd] ?? NOTE[1], w = size * 1.7, h = size * 0.86;
+  return (
+    <svg viewBox="0 0 170 86" width={w} height={h} style={{ filter: "drop-shadow(0 3px 0 rgba(0,0,0,.18))" }} role="img" aria-label={coinName(jd * 100)}>
+      <rect x="1" y="1" width="168" height="84" rx="7" fill={light} stroke={dark} strokeWidth="2" />
+      <rect x="7" y="7" width="156" height="72" rx="4" fill="none" stroke={dark} strokeOpacity=".45" strokeWidth="1.5" strokeDasharray="3 2" />
+      <circle cx="132" cy="43" r="24" fill={dark} fillOpacity=".18" /><circle cx="132" cy="43" r="15" fill="none" stroke={dark} strokeOpacity=".5" strokeWidth="2" />
+      <text x="18" y="30" fontSize="18" fontWeight="900" fill={dark} fontFamily="Rubik, sans-serif">{jd}</text>
+      <text x="66" y="56" textAnchor="middle" fontSize="38" fontWeight="900" fill={dark} fontFamily="Rubik, sans-serif">{jd}</text>
+      <text x="66" y="76" textAnchor="middle" fontSize="13" fontWeight="800" fill={dark}>{jd === 1 || jd > 10 ? "دينار" : "دنانير"}</text>
+    </svg>
+  );
+}
 export function Coins({ coins, size = 64, delay }: { coins: number[]; size?: number; delay?: number }) {
   return (
     <div className="flex flex-wrap items-center justify-center gap-2" dir="ltr">
@@ -178,7 +199,7 @@ export function CoinsQ({ q, lang, done, onRight, onWrong }: P<"coins">) {
       <div className={`flex min-h-28 w-full max-w-md flex-wrap items-center justify-center gap-2 rounded-[2rem] border-4 border-dashed p-3 ${done ? "border-ok bg-ok/5" : "border-[#d4a017] bg-[#fff8e1]"}`} dir="ltr">
         <span className="text-4xl">👛</span>
         {show.map((k) => <button key={k} type="button" disabled={done} onClick={() => setPick(pick.filter((x) => x !== k))}><Coin v={q.avail[k]} size={80} /></button>)}
-        {done && <span className="num text-3xl font-bold text-ok">= {q.target}</span>}
+        {done && <span className="num text-3xl font-bold text-ok">= {q.target >= 100 && q.target % 100 === 0 ? `${q.target / 100} ${L(lang, q.target / 100 > 2 && q.target / 100 < 11 ? "دنانير" : "دينار", "JD")}` : q.target}</span>}
       </div>
       {!done && <>
         <div className="flex flex-wrap justify-center gap-2" dir="ltr">
@@ -281,6 +302,7 @@ export function T2Extras({ q }: { q: Question }) {
     {q.coins && <div className="mt-5"><Coins coins={q.coins} size={92} /></div>}
     {q.measure && <div className="mt-5"><MeasureView ms={q.measure} /></div>}
     {q.row && <div className="mt-5"><ItemRow items={q.row} /></div>}
+    <G2Extras q={q} />
   </>;
 }
 
@@ -290,7 +312,7 @@ export function t2Body(q: Question, lang: "ar" | "en", done: boolean, onRight: (
     case "clockset": return <ClockSetQ q={q} {...p} />;
     case "shade": return <ShadeQ q={q} {...p} />;
     case "coins": return <CoinsQ q={q} {...p} />;
-    default: return null;
+    default: return g2Body(q, lang, done, onRight, onWrong);
   }
 }
 export { numWord };

@@ -405,6 +405,7 @@ export function ItemView({ it, scale = 1 }: { it: Item; scale?: number }) {
       case "rect": return <rect x="2" y="28" width="96" height="44" rx="4" />;
       case "star": return <polygon points="50,4 61,37 96,37 68,58 78,92 50,71 22,92 32,58 4,37 39,37" />;
       case "hexagon": return <polygon points="27,6 73,6 96,50 73,94 27,94 4,50" />;
+      case "pentagon": return <polygon points="50,4 96,38 78,94 22,94 4,38" />;
       default: return <rect x="6" y="6" width="88" height="88" rx="6" />;
     }
   })();

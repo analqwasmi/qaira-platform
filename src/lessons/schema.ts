@@ -12,9 +12,12 @@ type QBase = { id: string; prompt: string; say?: string; audio?: string; image?:
   coins?: number[];                                  /* Jordanian coins in piastres: 1, 5, 10, 25, 50 */
   measure?: Measure;                                 /* lengths, a balance, or containers */
   row?: Item[];                                      /* a row of pictures / shapes, e.g. a pattern with a ❓ */
+  /* grade 2 maths pictures (src/lessons/math/MathG2.tsx) */
+  arr?: { r: number; c: number; e?: string; R?: number; C?: number }; /* r rows of c pictures, or an R × C grid with r × c shaded */
+  ruler?: { e: string; cm: number; max?: number };   /* an object lying on a centimetre ruler */
   quran?: boolean;                                   /* Islamic: options / sentence / order items are Quran text (Amiri Quran) */ };
 /** Something to sort: an emoji or a drawn shape, with a colour and a size (s/m/l). */
-export type Item = { e?: string; shape?: "circle" | "square" | "triangle" | "rect" | "star" | "hexagon" | "cube" | "cuboid" | "sphere" | "cylinder" | "cone" | "pyramid"; color?: string; size?: "s" | "m" | "l" };
+export type Item = { e?: string; shape?: "circle" | "square" | "triangle" | "rect" | "star" | "hexagon" | "cube" | "cuboid" | "sphere" | "cylinder" | "cone" | "pyramid" | "pentagon"; color?: string; size?: "s" | "m" | "l" };
 /** A shape cut into `parts` (equal unless `unequal`), with the parts in `shaded` coloured. */
 export type Frac = { shape: "circle" | "rect" | "square"; parts: number; shaded: number[]; unequal?: boolean; color?: string };
 /** len: bars (and `unit` pictures under them); mass: a balance (items[1], or v units on the right pan); cap: containers filled to v. */
@@ -42,9 +45,12 @@ export type Question =
   | (QBase & { type: "classify"; items: Item[]; sample?: Item; answer: number[] })   // tap every item that matches the sample / rule
   | (QBase & { type: "pictograph"; title: string; sym: string; rows: { e: string; t: string; n: number }[]; max?: number }) // tap cells to draw each row's count
   | (QBase & { type: "hundred"; answer: number; mark?: number[]; hide?: number[] }) // 0-99 chart: tap the answer (mark = cells shown coloured, hide = cells left blank)
-  | (QBase & { type: "clockset"; h: number; m: number })                         // move the clock hands to h:m (m = 0 or 30)
+  | (QBase & { type: "clockset"; h: number; m: number })                         // move the clock hands to h:m (m not 0/30 adds ±5 minute buttons)
   | (QBase & { type: "shade"; shape: "circle" | "rect" | "square"; parts: number; need: number }) // tap parts to colour exactly `need` of them
   | (QBase & { type: "coins"; target: number; avail: number[] })                  // tap coins into the purse to pay exactly `target` piastres
+  | (QBase & { type: "array"; r: number; c: number; R?: number; C?: number; any?: boolean }) // tap a grid cell to shade r rows of c (any: c rows of r too)
+  | (QBase & { type: "share"; total: number; k: number; e: string; size?: number }) // deal `total` pictures equally into k plates (size: make groups of `size` instead)
+  | (QBase & { type: "drill"; facts: [number, "×" | "÷" | "+" | "-", number][] }) // fluency drill on a keypad with a streak
   /* ---- Islamic education (src/lessons/quran) ---- */
   | (QBase & { type: "recite"; ayahs: { s: number; a: number; text: string }[]; hidden?: boolean }); // recite into the microphone; words light up as heard                 // tap coins into the purse to pay exactly `target` piastres
 
@@ -74,9 +80,12 @@ export type Scene = {
   coins?: number[];                       // coins: coins pop in one by one (text = the total)
   measure?: Measure;                      // measure: bars grow / the balance tips / containers fill
   row?: Item[];                           // shapes: a row of shapes or solids pops in (patterns)
+  arr?: { r: number; c: number; e?: string; R?: number; C?: number }; // arr: rows pop in one by one
+  share?: { total: number; k: number; e: string }; // share: pictures dealt into plates one round at a time
+  ruler?: { e: string; cm: number; max?: number }; // ruler: the object grows along the ruler
 };
 export type MathKind = "digit" | "count" | "frame" | "line" | "eq" | "cmp" | "blocks" | "pos" | "chart" | "train" | "pict" | "sort"
-  | "col" | "clock" | "frac" | "coins" | "measure" | "shapes";
+  | "col" | "clock" | "frac" | "coins" | "measure" | "shapes" | "arr" | "share" | "ruler";
 
 export type Step =
   | { type: "say"; title?: string; text: string; say?: string; audio?: string; image?: string; emoji?: string; art?: string } // art = name of a QAIRA illustration (src/lessons/art)

@@ -119,7 +119,7 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
         <SpeakButton text={q.say ?? q.prompt} lang={lang} audio={q.audio} />
         <h3 className="pt-2 text-2xl leading-snug md:text-3xl">{q.prompt}</h3>
       </div>
-      {(q.image || (q.emoji && !["count", "tapcount", "number", "tenframe", "compare", "position"].includes(q.type))) && (
+      {(q.image || (q.emoji && !["count", "tapcount", "number", "tenframe", "compare", "position", "share", "array", "drill"].includes(q.type))) && (
         <div className="mt-5 flex justify-center">{q.image ? <img src={q.image} alt="" className="max-h-56 rounded-2xl object-contain" /> : <span className={[...(q.emoji ?? "")].length > 6 ? "max-w-xl text-center text-4xl leading-snug tracking-widest" : "text-7xl"}>{q.emoji}</span>}</div>
       )}
       {q.model !== undefined && q.type !== "blocks" && <div className="mt-5"><Blocks tens={Math.floor(q.model / 10)} ones={q.model % 10} /></div>}
