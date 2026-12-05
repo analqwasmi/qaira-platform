@@ -11,6 +11,7 @@ import audio_script as A
 A.D = os.path.abspath(os.path.join(HERE, "../../../content/grade2-science-t2")) + "/"
 A.OUT = "/mnt/project-files/content/grade2-science-t2/audio/"
 os.makedirs(A.OUT, exist_ok=True)
+A.AGE = "٧"
 A.PREFIX, A.FNAME, A.SHARED = "t", "سكربت-تسجيل-العلوم-الصف-الثاني-الفصل-الثاني.xlsx", False
 A.lesson_kind = lambda title: "lesson"
 A.TITLE = "سكربت تسجيل الصوت — العلوم، الصفّ الثاني، الفصل الثاني (١٠ دروس)"

@@ -75,6 +75,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g3-islamic-t2", format: "lesson", title: { ar: "التربية الإسلاميّة · الصف الثالث · الفصل الثاني", en: "Grade 3 Islamic Studies · Term 2" }, subject: { ar: "تربية إسلامية", en: "Islamic studies" },
+    grades: { ar: "الصف الثالث", en: "Grade 3" }, minutes: 300,
+    summary: { ar: "كتاب التربية الإسلاميّة للصف الثالث، الفصل الثاني، بالترتيب: العليم، وسورتا الأعلى والشمس مع قارئ المصحف (أستمع، أردّد، أحفظ) وتسميع بالميكروفون، وأحاديث الإرشاد إلى الخير وفضل الابتسامة، ومبطلات الوضوء والسنن الرواتب، والسابقون إلى الإسلام وحمزة بن عبد المطّلب رضي الله عنه، وبرّ الوالدين والأسرة. في كلّ درس فيديو من QAIRA وأنشطة تصنيف للمواقف والسلوكيّات.", en: "The Jordanian Grade 3 Islamic studies book, term 2, in order: Allah the All-Knowing, the surahs Al-A'la and Ash-Shams on a Quran reader (listen, repeat, memorise) with a microphone recitation check, hadiths on guiding to good and the virtue of smiling, what breaks wudu and the regular sunnah prayers, the first Muslims and Hamza ibn Abd al-Muttalib, and honouring parents and family, with a QAIRA-made video and sorting activities per lesson (Arabic only)." },
+    objectives: [{ ar: "يتلو سورتي الأعلى والشمس ويحفظهما غيباً", en: "Recite and memorise Al-A'la and Ash-Shams" }, { ar: "يعرف مبطلات الوضوء والسنن الرواتب", en: "What breaks wudu and the sunnah prayers" }, { ar: "يحفظ الأحاديث ويقتدي بالصحابة ويبرّ والديه", en: "Memorise the hadiths, follow the companions, honour parents" }],
+    sample: true,
+  },
+  {
     slug: "g2-math-t2", format: "lesson", title: { ar: "الرياضيات · الصف الثاني · الفصل الثاني", en: "Grade 2 Maths · Term 2" }, subject: { ar: "رياضيات", en: "Maths" },
     grades: { ar: "الصف الثاني", en: "Grade 2" }, minutes: 900,
     summary: { ar: "كتاب الرياضيات للصف الثاني، الفصل الثاني، بالترتيب: الضرب، والقسمة، والكسور والأشكال الهندسيّة، والزمن والنقود، والقياس. في كلّ درس فيديو من QAIRA بوقفات وأسئلة، وأدوات تفاعليّة: شبكات يلوّنها الطفل، وتوزيع الأشياء على الأطباق، وتحدّي السرعة في جداول الضرب والقسمة، وساعة تُضبط لأقرب 5 دقائق، والدنانير الأردنيّة الورقيّة والمعدنيّة، ومسطرة بالسنتيمتر، مع تمارين الكتاب واختبار كلّ وحدة.", en: "The Jordanian Grade 2 maths book, term 2, in order: multiplication, division, fractions and shapes, time and money, and measurement. Every lesson has a QAIRA-made video with stop questions and interactive tools: arrays to shade, sharing onto plates, a times-table speed drill, a clock set to 5 minutes, Jordanian notes and coins, and a centimetre ruler, plus workbook practice and a test per unit (Arabic only)." },

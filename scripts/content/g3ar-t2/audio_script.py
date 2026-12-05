@@ -13,6 +13,7 @@ import audio_script as A
 A.D = os.path.abspath(os.path.join(HERE, "../../../content/grade3-arabic-t2")) + "/"
 A.OUT = "/mnt/project-files/content/grade3-arabic-t2/audio/"
 os.makedirs(A.OUT, exist_ok=True)
+A.AGE = "٨"
 A.PREFIX, A.FNAME, A.SHARED = "c", "سكربت-تسجيل-العربي-الصف-الثالث-الفصل-الثاني.xlsx", False
 t1_kind = A.lesson_kind
 A.lesson_kind = lambda title: "story" if title.startswith("أقرأ") else t1_kind(title)
