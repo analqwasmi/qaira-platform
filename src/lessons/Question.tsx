@@ -15,7 +15,7 @@ const L = (lang: "ar" | "en", ar: string, en: string) => (lang === "ar" ? ar : e
 export function SpeakButton({ text, lang, audio, className = "" }: { text?: string; lang: "ar" | "en"; audio?: string; className?: string }) {
   return (
     <button type="button" onClick={() => speak(text, lang, audio)} aria-label={L(lang, "استمع", "Listen")}
-      className={`grid h-12 w-12 shrink-0 place-items-center rounded-full bg-gold/15 text-ink transition hover:bg-gold/30 ${className}`}>
+      className={`grid h-12 w-12 shrink-0 place-items-center rounded-full bg-orange/15 text-ink transition hover:bg-orange/30 ${className}`}>
       <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
         <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor" /><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" />
       </svg>
@@ -38,7 +38,7 @@ function Ear({ text, audio, lang, className = "" }: { text?: string; audio?: str
   if (off || (!text && !audio)) return null;
   return (
     <button type="button" aria-label={L(lang, "استمع", "Listen")} onClick={(e) => { e.stopPropagation(); speak(text, lang, audio); }}
-      className={`grid h-8 w-8 place-items-center rounded-full bg-gold/15 text-ink transition hover:bg-gold/35 ${className}`}>
+      className={`grid h-8 w-8 place-items-center rounded-full bg-orange/15 text-ink transition hover:bg-orange/35 ${className}`}>
       <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" /><path d="M15.5 9a4 4 0 0 1 0 6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
     </button>
   );
@@ -135,7 +135,7 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
       <T2Extras q={q} />
       <div className={q.quran ? "mt-6 text-[1.35em]" : "mt-6"} style={q.quran ? QFONT : undefined}><NoEar.Provider value={!!q.quran}>{body}</NoEar.Provider></div>
       {(solved || reveal) && (
-        <div className={`mt-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl p-5 ${solved ? "bg-ok/10" : "bg-gold/10"}`}>
+        <div className={`mt-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl p-5 ${solved ? "bg-ok/10" : "bg-orange/10"}`}>
           <p className="text-lg">{solved ? L(lang, "أحسنت! 🌟", "Well done! 🌟") : L(lang, "هذه هي الإجابة الصحيحة. لنتابع.", "Here’s the right answer. Let’s keep going.")}{q.explain && <span className="mt-1 block text-base text-slate">{q.explain}</span>}</p>
           <button type="button" onClick={() => onDone(solved && tries === 0)} className="btn btn-ink !px-8 !py-3 text-lg">{L(lang, "التالي", "Next")}</button>
         </div>
@@ -186,7 +186,7 @@ function MatchQ({ pairs, audio, lang, seed, done, onRight, onWrong }: { pairs: [
       <div className="space-y-3">{pairs.map((p, i) => (
         <div key={i} className="relative">
           <button type="button" disabled={isOk(i)} onClick={() => setSel(i)}
-            className={`w-full rounded-xl border-2 px-4 py-4 text-xl ${isOk(i) ? "border-ok bg-ok/10" : sel === i ? "border-ink bg-ivory" : "border-line bg-white"}`}><MathText text={p[0]} /></button>
+            className={`w-full rounded-xl border-2 px-4 py-4 text-xl ${isOk(i) ? "border-ok bg-ok/10" : sel === i ? "border-ink bg-mint" : "border-line bg-white"}`}><MathText text={p[0]} /></button>
           {audio?.[i]?.[0] && <Ear text={p[0]} audio={audio[i][0] ?? undefined} lang={lang} className="absolute end-2 top-1/2 -translate-y-1/2" />}
         </div>
       ))}</div>
@@ -209,12 +209,12 @@ function TraceQ({ letter, lang, onRight, onWrong }: { letter: string; lang: "ar"
   // A whole word (3+ base letters, harakat not counted) gets a wide board and a smaller glyph so it fits.
   const base = letter.replace(/[\u064B-\u0652\u0670\u0640]/g, "").length, word = base >= 3;
   const W = word ? 600 : 360, H = word ? 300 : 360, BRUSH = word ? 22 : 26;
-  const font = `${word ? 150 : letter.length > 1 ? 190 : 300}px ${lang === "ar" ? '"IBM Plex Sans Arabic"' : '"IBM Plex Sans"'}, sans-serif`;
+  const font = `${word ? 150 : letter.length > 1 ? 190 : 300}px "Rubik", sans-serif`;
 
   const guide = () => {
     const c = ref.current!, g = c.getContext("2d")!;
     g.clearRect(0, 0, W, H);
-    g.fillStyle = "#EDE7DA"; g.textAlign = "center"; g.textBaseline = "middle"; g.font = font; g.fillText(letter, W / 2, H / 2 + 10);
+    g.fillStyle = "#E7F7EE"; g.textAlign = "center"; g.textBaseline = "middle"; g.font = font; g.fillText(letter, W / 2, H / 2 + 10);
   };
   useEffect(() => { document.fonts?.ready.then(guide); guide(); }, [letter]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -222,7 +222,7 @@ function TraceQ({ letter, lang, onRight, onWrong }: { letter: string; lang: "ar"
   const down = (e: React.PointerEvent) => { drawing.current = true; ref.current!.setPointerCapture(e.pointerId); const g = ref.current!.getContext("2d")!; const [x, y] = pos(e); g.beginPath(); g.moveTo(x, y); };
   const move = (e: React.PointerEvent) => {
     if (!drawing.current) return; const g = ref.current!.getContext("2d")!; const [x, y] = pos(e);
-    g.strokeStyle = "rgba(176,141,87,.85)"; g.lineWidth = BRUSH; g.lineCap = "round"; g.lineJoin = "round"; g.lineTo(x, y); g.stroke();
+    g.strokeStyle = "rgba(255,138,31,.85)"; g.lineWidth = BRUSH; g.lineCap = "round"; g.lineJoin = "round"; g.lineTo(x, y); g.stroke();
   };
   const check = () => {
     const m = document.createElement("canvas"); m.width = W; m.height = H; const mg = m.getContext("2d")!;
@@ -231,7 +231,7 @@ function TraceQ({ letter, lang, onRight, onWrong }: { letter: string; lang: "ar"
     let inGlyph = 0, covered = 0, stray = 0, strokes = 0;
     for (let i = 3; i < mask.length; i += 16) {
       const glyph = mask[i] > 128;
-      const painted = ink[i - 1] < 120 && ink[i - 3] > 120 && ink[i] > 150; // gold stroke pixels
+      const painted = ink[i - 1] < 120 && ink[i - 3] > 120 && ink[i] > 150; // orange stroke pixels
       if (glyph) { inGlyph++; if (painted) covered++; } else if (painted) stray++;
       if (painted) strokes++;
     }

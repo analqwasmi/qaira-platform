@@ -1,48 +1,93 @@
-type Props = { className?: string; gold?: string; title?: string };
+"use client";
+import { useEffect, useState } from "react";
+import { LOGO } from "./logo-data";
 
-/** QAIRA monogram: ring (Q) + inner Λ (A) whose right leg exits as the Q tail, gold drop as crossbar. */
-export function Monogram({ className, gold = "#B08D57", title = "QAIRA" }: Props) {
-  const id = "qm-clip";
+type Tone = "light" | "dark" | "mono";
+
+const C = { leaf: "#18A957", forest: "#0B5E35", sprout: "#5CCB8A", pale: "#B8EBCB", sun: "#FF8A1F" };
+const palette = (tone: Tone) =>
+  tone === "light" ? { ring: C.leaf, big: C.forest, small: C.sprout, sun: C.sun, ink: C.forest, dot: C.leaf }
+  : tone === "dark" ? { ring: "#FFFFFF", big: C.sprout, small: C.pale, sun: C.sun, ink: "#FFFFFF", dot: C.sprout }
+  : { ring: "currentColor", big: "currentColor", small: "currentColor", sun: "currentColor", ink: "currentColor", dot: "currentColor" };
+
+function MarkShapes({ tone }: { tone: Tone }) {
+  const p = palette(tone);
+  return (
+    <>
+      <circle cx="51.5" cy="58" r="27" fill="none" stroke={p.ring} strokeWidth="17" />
+      <rect x="70.5" y="36" width="17" height="76" rx="8.5" fill={p.ring} />
+      <path d="M79 40C78.5 26 87.5 14 105.5 10C107.5 26 97.5 38 79 40Z" fill={p.big} />
+      <path d="M79 40C75.5 30 65.5 24 53.5 25C55.5 36 65.5 42 79 40Z" fill={p.small} />
+      <circle cx="23.5" cy="20" r="9" fill={p.sun} />
+    </>
+  );
+}
+
+/** QAIRA "Sprout" mark. It is also the q of the logo: a round q whose stem grows two leaves, with an orange sun. */
+export function Monogram({ className, tone = "light", title = "QAIRA" }: { className?: string; tone?: Tone; title?: string }) {
   return (
     <svg viewBox="0 0 120 120" className={className} role="img" aria-label={title}>
-      <clipPath id={id}>
-        <circle cx="60" cy="60" r="46.3" />
-        <polygon points="60,68 130,68 130,130 78,130" />
-      </clipPath>
-      <circle cx="60" cy="60" r="44" fill="none" stroke="currentColor" strokeWidth="4.6" />
-      <g clipPath={`url(#${id})`} stroke="currentColor" strokeWidth="4.6" fill="none">
-        <line x1="60" y1="8" x2="21.24" y2="99.13" />
-        <line x1="60" y1="8" x2="104.49" y2="111.41" />
-      </g>
-      <circle cx="60" cy="66" r="5.2" fill={gold} />
+      <MarkShapes tone={tone} />
     </svg>
   );
 }
 
-/** Hairline geometric wordmark. */
-export function Wordmark({ className }: { className?: string }) {
+/**
+ * Full logo: the mark plays the q, followed by "aira".
+ * `open` controls whether the letters are out; when it changes they pop out of (or fold back into) the mark.
+ */
+export function Logo({ className, tone = "light", open = true, style }: { className?: string; tone?: Tone; open?: boolean; style?: React.CSSProperties }) {
+  const p = palette(tone);
+  const n = LOGO.letters.length;
   return (
-    <svg viewBox="-6 -8 532 122" className={className} role="img" aria-label="QAIRA">
-      <g fill="none" stroke="currentColor" strokeWidth="7.2">
-        <circle cx="50" cy="50" r="50" />
-        <line x1="66.93" y1="71.67" x2="87.56" y2="98.07" />
-        <clipPath id="qw-clip"><rect x="-10" y="-3.6" width="538" height="107.2" /></clipPath>
-        <g clipPath="url(#qw-clip)">
-          <polyline points="138,110 184,-6 230,110" strokeLinejoin="miter" />
-          <line x1="272" y1="-3.6" x2="272" y2="103.6" />
-          <path d="M318,105.6 V0 H354 A26,26 0 0 1 354,52 H318 M348,52 L394,110" strokeLinejoin="miter" />
-          <polyline points="428,110 474,-6 520,110" strokeLinejoin="miter" />
+    <svg viewBox={LOGO.viewBox} className={className} style={style} role="img" aria-label="QAIRA">
+      {LOGO.letters.map((l, i) => (
+        <g
+          key={i}
+          className="logo-letter"
+          style={{
+            transform: open ? "none" : `translateX(${LOGO.icon.qx - l.cx}px) scale(.15)`,
+            opacity: open ? 1 : 0,
+            transitionDelay: `${(open ? i : n - 1 - i) * 70}ms`,
+          }}
+        >
+          <path d={l.d} fill={p.ink} />
+          {l.dot && <circle cx={l.dot.cx} cy={l.dot.cy} r={l.dot.r} fill={p.dot} />}
         </g>
+      ))}
+      <g className={open ? "logo-mark logo-mark-pop" : "logo-mark logo-mark-pop-2"}>
+        <g transform={`translate(${LOGO.icon.tx} ${LOGO.icon.ty}) scale(${LOGO.icon.s})`}><MarkShapes tone={tone} /></g>
       </g>
     </svg>
   );
 }
 
-export function Lockup({ className, gold }: { className?: string; gold?: string }) {
+const [, , VBW, VBH] = LOGO.viewBox.split(" ").map(Number);
+// Right edge of the mark (leaf tip) in logo units, plus a little air.
+const MARK_W = 107.5 * LOGO.icon.s + LOGO.icon.tx + 12;
+
+/**
+ * Logo that starts as the mark alone, lets the letters pop out, and folds them back in while the page is scrolled.
+ * The box shrinks to the mark when folded, so in Arabic (RTL) the q slides into the corner instead of floating.
+ */
+export function AnimatedLogo({ height = 40, tone = "light", foldOnScroll = false }: { height?: number; tone?: Tone; foldOnScroll?: boolean }) {
+  const [open, setOpen] = useState(false);
+  useEffect(() => {
+    const id = window.setTimeout(() => setOpen(window.scrollY < 120 || !foldOnScroll), 350);
+    if (!foldOnScroll) return () => window.clearTimeout(id);
+    const onScroll = () => setOpen(window.scrollY < 120);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => { window.clearTimeout(id); window.removeEventListener("scroll", onScroll); };
+  }, [foldOnScroll]);
+  const full = (height * VBW) / VBH;
   return (
-    <span className={`inline-flex items-center gap-3 ${className ?? ""}`} dir="ltr">
-      <Monogram className="h-8 w-8" gold={gold} />
-      <Wordmark className="h-[15px] w-auto" />
+    <span className="logo-box relative inline-block shrink-0 overflow-hidden" dir="ltr" style={{ height, width: open ? full : (height * MARK_W) / VBH }}>
+      <Logo className="absolute left-0 top-0" tone={tone} open={open} style={{ height, width: full }} />
     </span>
   );
+}
+
+/** Kept for existing call sites: the full logo, static. */
+export function Lockup({ className, tone = "light" }: { className?: string; tone?: Tone }) {
+  return <Logo className={`h-9 w-auto ${className ?? ""}`} tone={tone} />;
 }

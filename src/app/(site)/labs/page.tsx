@@ -30,11 +30,11 @@ export default async function LibraryPage() {
               <h2 className="display text-3xl md:text-4xl">{FORMAT[f][locale]}</h2>
               <p className="text-sm text-slate">{t(...note[f])}</p>
             </div>
-            <div className="grid gap-px bg-line md:grid-cols-2 lg:grid-cols-3">
+            <div className="grid gap-4 cards md:grid-cols-2 lg:grid-cols-3">
               {items.map((l) => (
                 <article key={l.slug} className="group flex flex-col bg-paper p-8 transition hover:bg-white">
                   <div className="flex items-center justify-between text-xs">
-                    <span className="text-gold">{l.subject[locale]}</span>
+                    <span className="text-green">{l.subject[locale]}</span>
                     <span className="num text-slate">{l.minutes} min</span>
                   </div>
                   <h3 className="display mt-8 text-3xl">{l.title[locale]}</h3>
@@ -42,7 +42,7 @@ export default async function LibraryPage() {
                   <p className="mt-6 text-xs text-slate">{l.grades[locale]}</p>
                   <div className="mt-6 border-t border-line pt-5">
                     {l.sample ? (
-                      <Link href={`/labs/${l.slug}`} className="inline-flex items-center gap-2 text-sm underline decoration-gold underline-offset-8">{t("جرّبها", "Try it")} <Arrow /></Link>
+                      <Link href={`/labs/${l.slug}`} className="inline-flex items-center gap-2 text-sm underline decoration-orange underline-offset-8">{t("جرّبها", "Try it")} <Arrow /></Link>
                     ) : (
                       <span className="text-sm text-slate">{t("متاح للمدارس المشتركة", "Available to subscribed schools")}</span>
                     )}

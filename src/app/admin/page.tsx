@@ -51,7 +51,7 @@ export default async function AdminHome() {
               </tr></thead>
               <tbody>
                 {(schools ?? []).map((s) => (
-                  <tr key={s.id} className="border-b border-line/60 last:border-0 hover:bg-ivory">
+                  <tr key={s.id} className="border-b border-line/60 last:border-0 hover:bg-mint">
                     <td className="px-5 py-3"><Link href={`/admin/schools/${s.id}`} className="hover:underline">{s.name}</Link><div className="text-xs text-slate">{s.city}</div></td>
                     <td className="px-3 py-3"><span className={s.status === "active" ? "text-ok" : "text-bad"}>{STATUS[s.status]}</span></td>
                     <td className="num px-3 py-3">{n(s.id, "student")} / {s.seats}</td>
