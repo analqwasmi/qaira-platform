@@ -219,27 +219,81 @@ const WX: Record<string, { bg: string; temp: number; kid: string; b: string }> =
   clear: { bg: "#9fd8ff", temp: 0.6, kid: "👕", b: "🌤️ صافٍ" }, rainy: { bg: "#8a9bb0", temp: 0.35, kid: "☂️🥾", b: "🌧️ ماطر" },
   cloudy: { bg: "#b8c4d0", temp: 0.45, kid: "🧥", b: "☁️ غائم" },
 };
+/* a drawn child dressed for the weather */
+function Kid({ w, t }: { w: string | null; t: number }) {
+  const coat = w === "cold" || w === "cloudy", shorts = w === "hot" || w === "clear";
+  const shirt = w === "hot" ? "#ffb347" : w === "clear" ? "#4fa3e0" : "#4fa3e0", coatC = w === "cold" ? "#c0392b" : "#5d6d7e";
+  const sway = w === "rainy" ? Math.sin(t * 3) * 2 : 0;
+  return (<g transform="translate(300 170)">
+    <ellipse cx="0" cy="102" rx="34" ry="6" fill="#000" opacity=".15" />
+    {/* legs */}
+    {shorts ? <><rect x="-14" y="62" width="11" height="34" rx="5" fill="#f1c7a3" /><rect x="3" y="62" width="11" height="34" rx="5" fill="#f1c7a3" /><path d="M-17 50 h34 v20 h-15 l-2 -6 l-2 6 h-15z" fill="#2f4f7f" /></>
+      : <><rect x="-15" y="52" width="13" height="46" rx="5" fill="#2f4f7f" /><rect x="2" y="52" width="13" height="46" rx="5" fill="#2f4f7f" /></>}
+    {w === "rainy" || w === "cold" ? <><rect x="-18" y="86" width="16" height="14" rx="4" fill={w === "rainy" ? "#f2c230" : "#5a3a20"} /><rect x="2" y="86" width="16" height="14" rx="4" fill={w === "rainy" ? "#f2c230" : "#5a3a20"} /></>
+      : <><ellipse cx="-9" cy="98" rx="10" ry="5" fill="#fff" stroke="#999" /><ellipse cx="9" cy="98" rx="10" ry="5" fill="#fff" stroke="#999" /></>}
+    {/* body */}
+    <path d="M-20 10 q20 -8 40 0 l4 46 h-48z" fill={coat ? coatC : w === "rainy" ? "#f2c230" : shirt} />
+    {coat && <path d="M0 6 v50" stroke="#00000033" strokeWidth="2" />}
+    {coat && [18, 30, 42].map((y) => <circle key={y} cx="4" cy={y} r="1.8" fill="#222" />)}
+    {/* arms */}
+    <rect x="-30" y="12" width="11" height={coat || w === "rainy" ? 40 : 26} rx="5" fill={coat ? coatC : w === "rainy" ? "#f2c230" : shirt} transform="rotate(10 -24 12)" />
+    {!(coat || w === "rainy") && <rect x="-28" y="36" width="9" height="14" rx="4" fill="#f1c7a3" transform="rotate(10 -24 12)" />}
+    <rect x="19" y="12" width="11" height={coat || w === "rainy" ? 40 : 26} rx="5" fill={coat ? coatC : w === "rainy" ? "#f2c230" : shirt} transform={`rotate(${w === "rainy" ? -150 : -10} 24 12)`} />
+    {!(coat || w === "rainy") && <rect x="20" y="36" width="9" height="14" rx="4" fill="#f1c7a3" transform="rotate(-10 24 12)" />}
+    {/* head */}
+    <rect x="-5" y="-2" width="10" height="10" fill="#e8b48f" />
+    <circle cx="0" cy="-20" r="20" fill="#f1c7a3" /><path d="M-20 -22 q4 -22 22 -20 q18 0 18 18 q-8 -10 -20 -10 q-12 0 -20 12z" fill="#3b2a1a" />
+    <circle cx="-7" cy="-18" r="2.4" fill="#222" /><circle cx="7" cy="-18" r="2.4" fill="#222" /><path d={w === "rainy" || w === "cold" ? "M-6 -8 q6 -3 12 0" : "M-7 -9 q7 6 14 0"} fill="none" stroke="#a0522d" strokeWidth="2" strokeLinecap="round" />
+    <circle cx="-12" cy="-12" r="3.5" fill="#f08080" opacity=".45" /><circle cx="12" cy="-12" r="3.5" fill="#f08080" opacity=".45" />
+    {w === "hot" && <><path d="M-22 -28 q22 -18 44 0 z" fill="#e74c3c" /><path d="M14 -30 l18 4 l-2 4 l-18 -2z" fill="#c0392b" />
+      <circle cx="17" cy="-36" r="2.5" fill="#7fd3ff" className="kv-w-drip" /></>}
+    {w === "cold" && <><path d="M-20 -26 q20 -26 40 0 z" fill="#2e86c1" /><circle cx="0" cy="-46" r="5" fill="#fff" /><path d="M-16 0 q16 8 32 0 l0 8 q-16 8 -32 0z" fill="#f4d03f" /><rect x="8" y="4" width="8" height="22" rx="3" fill="#f4d03f" /></>}
+    {w === "rainy" && <g transform={`rotate(${sway} 30 -40)`}><path d="M30 -10 V-46" stroke="#444" strokeWidth="2.5" /><path d="M-6 -46 q36 -40 72 0 q-6 -5 -12 0 q-6 -5 -12 0 q-6 -5 -12 0 q-6 -5 -12 0 q-6 -5 -12 0 q-6 -5 -12 0z" fill="#e74c3c" /><path d="M30 -84 v-6" stroke="#444" strokeWidth="2" /></g>}
+  </g>);
+}
+const Cloud = ({ x, y, s = 1, c = "#fff", d = "#c9d3de" }: { x: number; y: number; s?: number; c?: string; d?: string }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <ellipse cx="0" cy="14" rx="62" ry="18" fill={d} /><circle cx="-30" cy="0" r="24" fill={c} /><circle cx="6" cy="-12" r="32" fill={c} /><circle cx="40" cy="2" r="22" fill={c} />
+    <ellipse cx="4" cy="16" rx="58" ry="12" fill={d} opacity=".7" />
+  </g>);
 function WeatherLab(a: SApi) {
   const [w, setW] = useState<string | null>(null), [t, setT] = useState(0);
-  useLoop(w === "rainy" || w === "cold", setT);
+  useLoop(true, setT);
   const k = WX[w ?? "clear"];
   const go = (x: string) => { setW(x); a.say(x); a.mark(x); };
-  const drops = Array.from({ length: 26 }, (_, i) => [(i * 83) % 520 + 20, ((i * 47) % 240 + t * (w === "cold" ? 45 : 260)) % 240 + 10]);
+  const sky = { hot: ["#ffb35c", "#ffe3a8"], cold: ["#9fb3c8", "#e7eef5"], clear: ["#4fa8e8", "#c9e8fa"], rainy: ["#5d6d7e", "#a9b6c3"], cloudy: ["#8fa0b2", "#d5dde5"] }[w ?? "clear"]!;
+  const drops = Array.from({ length: 60 }, (_, i) => [(i * 97.3) % 620 - 10, ((i * 53.7) % 300 + t * (w === "cold" ? 30 : 380)) % 300]);
   return (<>
-    <svg viewBox="0 0 600 320" className="w-full select-none rounded-2xl transition-colors duration-700" style={{ background: w ? k.bg : "#eef7ff" }}>
-      {(w === "hot" || w === "clear") && <E x={120} y={80} s={w === "hot" ? 110 : 80}>☀️</E>}
-      {w === "cloudy" && <><E x={150} y={70} s={90}>☁️</E><E x={330} y={60} s={110}>☁️</E><E x={250} y={120} s={80}>☁️</E></>}
-      {w === "clear" && <E x={360} y={70} s={40}>🕊️</E>}
-      {w === "rainy" && <><E x={180} y={55} s={100}>🌧️</E><E x={380} y={50} s={100}>☁️</E>
-        {drops.map(([x, y], i) => <line key={i} x1={x} y1={y} x2={x - 4} y2={y + 14} stroke="#1d6fa5" strokeWidth="3" strokeLinecap="round" />)}</>}
-      {w === "cold" && <><E x={240} y={60} s={90}>☁️</E>{drops.map(([x, y], i) => <E key={i} x={x} y={y} s={16}>❄️</E>)}</>}
-      <rect x="0" y="270" width="600" height="50" fill={w === "cold" ? "#ffffff" : "#9bd47a"} />
-      <E x={300} y={225} s={80}>🧒</E>
-      {w && <E x={300} y={300} s={28}>{k.kid}</E>}
+    <svg viewBox="0 0 600 320" className="w-full select-none rounded-2xl">
+      <defs><linearGradient id="wxsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={sky[0]} style={{ transition: "stop-color .8s" }} /><stop offset="1" stopColor={sky[1]} style={{ transition: "stop-color .8s" }} /></linearGradient>
+        <radialGradient id="wxsun"><stop offset="0" stopColor="#fffbe0" /><stop offset=".4" stopColor="#ffd54a" /><stop offset="1" stopColor="#ffb300" stopOpacity="0" /></radialGradient></defs>
+      <rect width="600" height="320" fill="url(#wxsky)" />
+      {(w === "hot" || w === "clear" || !w) && <g>
+        <circle cx="110" cy="80" r={w === "hot" ? 110 : 70} fill="url(#wxsun)" opacity=".8" />
+        <g transform={`rotate(${t * 8} 110 80)`}>{Array.from({ length: 12 }, (_, i) => <path key={i} d="M110 80 L104 10 L116 10Z" fill="#fff3b0" opacity=".35" transform={`rotate(${i * 30} 110 80)`} />)}</g>
+        <circle cx="110" cy="80" r={w === "hot" ? 40 : 30} fill="#ffd54a" /><circle cx="100" cy="70" r={w === "hot" ? 18 : 12} fill="#fff7c9" opacity=".7" /></g>}
+      {(w === "clear" || !w) && <><g transform={`translate(${(t * 12) % 700 - 100} 0)`}><Cloud x={300} y={60} s={0.8} /></g>
+        <g transform={`translate(${(t * 20) % 700 - 300} 0)`} fill="none" stroke="#2b3440" strokeWidth="1.6">{[0, 14, 26].map((x, i) => <path key={i} d={`M${400 + x} ${90 + (i % 2) * 6} q4 ${-4 + Math.sin(t * 8 + i) * 2} 8 0 q4 ${-4 + Math.sin(t * 8 + i) * 2} 8 0`} />)}</g></>}
+      {w === "cloudy" && <>{[[130, 70, 1.1], [330, 55, 1.4], [480, 95, 0.9], [240, 120, 0.9]].map(([x, y, s], i) => <g key={i} transform={`translate(${Math.sin(t * 0.3 + i) * 14} 0)`}><Cloud x={x} y={y} s={s} c="#eef2f6" d="#aab6c3" /></g>)}</>}
+      {w === "rainy" && <>{[[120, 50, 1.3], [320, 40, 1.6], [500, 60, 1.2]].map(([x, y, s], i) => <Cloud key={i} x={x} y={y} s={s} c="#8a97a5" d="#5f6b78" />)}
+        {drops.map(([x, y], i) => <line key={i} x1={x} y1={y} x2={x - 5} y2={y + 16} stroke="#d6e6f5" strokeOpacity=".8" strokeWidth="2" strokeLinecap="round" />)}
+        {(t * 0.4) % 1 < 0.04 && <rect width="600" height="320" fill="#fff" opacity=".35" />}</>}
+      {w === "cold" && <><Cloud x={150} y={50} s={1.3} c="#f4f7fa" d="#c4d0dc" /><Cloud x={420} y={60} s={1.2} c="#f4f7fa" d="#c4d0dc" />
+        {drops.map(([x, y], i) => <circle key={i} cx={x + Math.sin(t * 2 + i) * 6} cy={y} r={1.5 + (i % 3)} fill="#fff" />)}</>}
+      {/* hills, trees and ground */}
+      <path d="M0 250 Q120 205 260 240 T600 225 L600 320 L0 320Z" fill={w === "cold" ? "#e9f0f6" : w === "hot" ? "#c9b45a" : "#7fb85a"} style={{ transition: "fill .8s" }} />
+      {[60, 520].map((x, i) => <g key={x} transform={`translate(${x} 250) rotate(${w === "rainy" ? Math.sin(t * 3 + i) * 4 : 0})`}>
+        <rect x="-4" y="-10" width="8" height="40" fill="#6b4a2e" />
+        <circle cx="0" cy="-26" r="28" fill={w === "cold" ? "#dfe8ee" : w === "hot" ? "#8a9a3a" : "#3f8a3a"} style={{ transition: "fill .8s" }} /><circle cx="-10" cy="-34" r="12" fill="#fff" opacity={w === "cold" ? 0.9 : 0.12} /></g>)}
+      <rect y="280" width="600" height="40" fill={w === "cold" ? "#ffffff" : w === "hot" ? "#d9c27a" : "#9bd47a"} style={{ transition: "fill .8s" }} />
+      {w === "rainy" && [120, 230, 420].map((x) => <ellipse key={x} cx={x} cy="300" rx={26 + Math.sin(t * 4 + x) * 2} ry="5" fill="#9fb6cc" opacity=".8" />)}
+      {w === "hot" && <rect y="200" width="600" height="80" fill="#fff" opacity={0.05 + 0.05 * Math.sin(t * 6)} />}
+      <Kid w={w} t={t} />
       <g transform="translate(540 40)">
-        <rect x="-14" y="0" width="28" height="200" rx="14" fill="#fff" stroke="#374151" strokeWidth="3" />
-        <rect x="-7" y={200 - 190 * (w ? k.temp : 0.5)} width="14" height={190 * (w ? k.temp : 0.5)} rx="7" fill="#ef476f" style={{ transition: "all .7s" }} />
-        <circle cx="0" cy="215" r="20" fill="#ef476f" stroke="#374151" strokeWidth="3" />
+        <rect x="-14" y="0" width="28" height="200" rx="14" fill="#ffffffdd" stroke="#374151" strokeWidth="3" />
+        {[0, 1, 2, 3, 4].map((i) => <line key={i} x1="4" x2="12" y1={20 + i * 40} y2={20 + i * 40} stroke="#374151" strokeWidth="1.5" />)}
+        <rect x="-7" y={200 - 190 * (w ? k.temp : 0.5)} width="14" height={190 * (w ? k.temp : 0.5)} rx="7" fill="#e63946" style={{ transition: "all .7s" }} />
+        <circle cx="0" cy="215" r="20" fill="#e63946" stroke="#374151" strokeWidth="3" /><circle cx="-6" cy="209" r="5" fill="#fff" opacity=".4" />
       </g>
     </svg>
     <div className="mt-4 flex flex-wrap justify-center gap-2">
