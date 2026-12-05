@@ -148,34 +148,43 @@ const LAND: Record<string, [number, number, number, number, string, string]> = {
   river: [35.75, 32.7, 35.15, 33.2, "🏞️", "نَهْرُ الْيَرْمُوكِ"], valley: [35.42, 29.6, 36.35, 29.45, "🏜️", "وَادِي رَمٍّ"],
   sea: [34.98, 29.45, 34.95, 30.05, "🌊", "خَلِيجُ الْعَقَبَةِ"],
 };
+/* the twelve governorate centres: real place, marker place (leader line), emoji, name */
+const CITY: Record<string, [number, number, number, number, string, string]> = {
+  irbid: [35.85, 32.55, 35.6, 33.28, "🌾", "إِرْبِدُ"], jerash: [35.9, 32.28, 36.45, 33.05, "🏛️", "جَرَشُ"], mafraq: [36.21, 32.34, 37.1, 32.75, "🐪", "الْمَفْرَقُ"],
+  ajloun: [35.75, 32.33, 34.98, 32.98, "🏰", "عَجْلُونُ"], salt: [35.73, 32.04, 34.98, 32.28, "🏘️", "السَّلْطُ"], zarqa: [36.09, 32.07, 37.15, 32.05, "🏭", "الزَّرْقَاءُ"],
+  amman: [35.93, 31.95, 36.75, 31.55, "🏙️", "عَمَّانُ"], madaba: [35.79, 31.72, 34.98, 31.58, "🧩", "مَادَبَا"], karak: [35.7, 31.18, 34.98, 30.88, "🏯", "الْكَرَكُ"],
+  tafila: [35.6, 30.84, 36.35, 30.9, "⛰️", "الطَّفِيلَةُ"], maan: [35.73, 30.19, 36.45, 30.2, "🪨", "مَعَانُ"], aqaba: [35.0, 29.53, 35.95, 29.62, "🌊", "الْعَقَبَةُ"],
+};
 function JordanLab(a: SApi) {
   const [on, setOn] = useState<string | null>(null);
   const go = (k: string) => { setOn(k); a.say(k); a.mark(k); };
-  const [cx, cy] = P(36.6, 31.2), land = a.mode === "land";
+  const land = a.mode === "land", cities = a.mode === "cities", [cx, cy] = cities ? P(38.1, 31.6) : P(36.6, 31.2);
+  const MARK = cities ? CITY : land ? LAND : null;
   return (<>
     <svg viewBox="0 0 640 500" className="w-full select-none rounded-2xl" style={{ background: "#eef7ff" }}>
       <polygon points={JOPTS} fill="#f6e7c1" stroke="#8a6d3b" strokeWidth="4" strokeLinejoin="round" />
       <Tx x={cx} y={cy} s={30} c="#8a6d3b" w={800}>الْأُرْدُنُّ</Tx>
-      {(() => { const [x, y] = P(35.93, 31.95); return <g><circle cx={x} cy={y} r="7" fill="#ef476f" /><Tx x={x + 34} y={y} s={16}>عَمَّانُ</Tx></g>; })()}
-      {!land && Object.entries(NB).map(([k, [lo, la, t]]) => { const [x, y] = P(lo, la); return (
+      {!cities && (() => { const [x, y] = P(35.93, 31.95); return <g><circle cx={x} cy={y} r="7" fill="#ef476f" /><Tx x={x + 34} y={y} s={16}>عَمَّانُ</Tx></g>; })()}
+      {!MARK && Object.entries(NB).map(([k, [lo, la, t]]) => { const [x, y] = P(lo, la); return (
         <g key={k}>
           {on === k && <line x1={cx} y1={cy} x2={x} y2={y} stroke="#ef476f" strokeWidth="4" strokeDasharray="8 6" />}
           <rect x={x - 58} y={y - 20} width="116" height="40" rx="20" fill={on === k ? "#ef476f" : a.done.has(k) ? "#e6f8ec" : "#fff"} stroke="#9ca3af" strokeWidth="2" />
           <Tx x={x} y={y} s={18} c={on === k ? "#fff" : "#1f2937"}>{a.done.has(k) || on === k ? t : "؟"}</Tx>
         </g>); })}
-      {!land && <Rose x={570} y={430} r={45} />}
-      {land && Object.entries(LAND).map(([k, [plo, pla, lo, la, e, t]]) => { const [x, y] = P(lo, la), [px, py] = P(plo, pla); return (
+      {!MARK && <Rose x={570} y={430} r={45} />}
+      {MARK && Object.entries(MARK).map(([k, [plo, pla, lo, la, e, t]]) => { const [x, y] = P(lo, la), [px, py] = P(plo, pla); return (
         <g key={k} onClick={() => go(k)} style={{ cursor: "pointer" }}>
           <line x1={px} y1={py} x2={x} y2={y} stroke="#1d6fa5" strokeWidth="2" strokeDasharray="4 4" /><circle cx={px} cy={py} r="5" fill="#1d6fa5" />
           <circle cx={x} cy={y} r="24" fill={on === k ? "#ffd166" : a.done.has(k) ? "#e6f8ec" : "#fff"} stroke="#1d6fa5" strokeWidth="3" />
           <E x={x} y={y} s={26}>{e}</E>
-          {on === k && <g><rect x={x + 26} y={y - 16} width="150" height="32" rx="16" fill="#fff" stroke="#1d6fa5" /><Tx x={x + 101} y={y} s={16}>{t}</Tx></g>}
+          {cities ? <Tx x={x} y={y + 36} s={15} c={on === k ? "#c2185b" : "#1f2937"} w={on === k ? 800 : 600}>{t}</Tx>
+            : on === k && <g><rect x={x + 26} y={y - 16} width="150" height="32" rx="16" fill="#fff" stroke="#1d6fa5" /><Tx x={x + 101} y={y} s={16}>{t}</Tx></g>}
         </g>); })}
     </svg>
-    {!land && <div className="mt-4 flex flex-wrap justify-center gap-2">
+    {!MARK && <div className="mt-4 flex flex-wrap justify-center gap-2">
       {Object.entries(NB).map(([k, v]) => <Btn key={k} on={on === k} onClick={() => go(k)}>{v[3]}</Btn>)}
     </div>}
-    <p className="mt-3 text-center text-slate">{land ? "ألمسُ كلَّ علامةٍ على الخريطة لأتعرّفَ إلى شكلِ سطحِ الأرضِ فيها." : "ألمسُ كلَّ جهة لأعرفَ الدولةَ التي تحدُّ الأردنَّ منها."}</p>
+    <p className="mt-3 text-center text-slate">{cities ? "ألمسُ كلَّ مدينةٍ على الخريطة لأتعرّفَ إليها." : land ? "ألمسُ كلَّ علامةٍ على الخريطة لأتعرّفَ إلى شكلِ سطحِ الأرضِ فيها." : "ألمسُ كلَّ جهة لأعرفَ الدولةَ التي تحدُّ الأردنَّ منها."}</p>
   </>);
 }
 
