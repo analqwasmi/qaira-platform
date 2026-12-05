@@ -5,6 +5,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import type { Step } from "../schema";
 import { speak, stopSpeaking, chime } from "../speak";
+import { SOCIAL_LABS } from "../social/SocialLabs";
 
 export type LabStep = Extract<Step, { type: "lab" }>;
 type Api = { say: (k: string) => void; mark: (k: string) => void; done: Set<string> };
@@ -324,10 +325,10 @@ export function LabStepView({ s, lang, onNext }: { s: LabStep; lang: "ar" | "en"
   const all = s.tasks.every((t) => done.has(t.id));
   return (
     <div className="mx-auto max-w-3xl rounded-3xl border-4 border-[#bde0fe] bg-white p-5 md:p-8" dir="rtl">
-      <div className="flex items-center justify-center gap-2"><span className="rounded-full bg-[#e0f2ff] px-4 py-1 text-sm font-bold text-[#1d6fa5]">🔬 {L(lang, "مختبري", "My lab")}</span></div>
+      <div className="flex items-center justify-center gap-2"><span className="rounded-full bg-[#e0f2ff] px-4 py-1 text-sm font-bold text-[#1d6fa5]">{SOCIAL_LABS[s.kind] ? `🧭 ${L(lang, "نشاطي", "My activity")}` : `🔬 ${L(lang, "مختبري", "My lab")}`}</span></div>
       <h3 className="display mt-3 text-center text-3xl">{s.title}</h3>
       <p className="mx-auto mt-2 max-w-2xl text-center text-lg leading-relaxed">{s.say}</p>
-      <div className="mt-5">{LABS[s.kind]?.(api)}</div>
+      <div className="mt-5">{SOCIAL_LABS[s.kind] ? SOCIAL_LABS[s.kind]({ ...api, mode: s.mode, bins: s.bins, items: s.items, has: (k) => k in s.msgs }) : LABS[s.kind]?.(api)}</div>
       <div className="mt-5 flex flex-wrap justify-center gap-2">
         {s.tasks.map((t) => <span key={t.id} className={`rounded-full border px-3 py-1 text-sm ${done.has(t.id) ? "border-ok bg-ok/10 font-bold" : "border-line text-slate"}`}>{done.has(t.id) ? "✅" : "⬜"} {t.t}</span>)}
       </div>

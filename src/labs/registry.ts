@@ -47,6 +47,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g1-social-t2", format: "lesson", title: { ar: "الدراسات الاجتماعيّة · الصف الأول · الفصل الثاني", en: "Grade 1 Social Studies · Term 2" }, subject: { ar: "دراسات اجتماعية", en: "Social studies" },
+    grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 240,
+    summary: { ar: "كتاب الدراسات الاجتماعيّة للصف الأول، الفصل الثاني، بالترتيب: لنعمل معاً، وموقعي ومكاني، وكوكبنا الجميل. في كلّ درس نشاط تفاعليّ: يرتّب الطفل يومه فتتحرّك الشمس والساعة، ويضع الأشياء في الجهات الأربع، ويستكشف خريطة الأردنّ وحدوده وجباله وسهوله ووديانه، ويشغّل محطّة طقس، ويصنّف السلوكيّات ووسائل النقل والسلع والخدمات، وكلّ درس بفيديو من QAIRA.", en: "The Jordanian Grade 1 social studies book, term 2, in order: working together, my place, and our beautiful planet. Every lesson has an interactive activity: sort your day under a moving sun and clock, place things in the four directions, explore a map of Jordan with its neighbours and landforms, run a weather station, and sort behaviours, transport, goods and services, with a QAIRA-made video per lesson (Arabic only)." },
+    objectives: [{ ar: "يحدّد الجهات الأربع وحدود الأردنّ", en: "The four directions and Jordan's neighbours" }, { ar: "يتعرّف أشكال سطح الأرض في الأردنّ", en: "Landforms of Jordan" }, { ar: "يصف حالات الطقس ويحافظ على البيئة", en: "Weather and caring for the environment" }],
+    sample: true,
+  },
+  {
     slug: "g1-science-t2", format: "lesson", title: { ar: "العلوم · الصف الأول · الفصل الثاني", en: "Grade 1 Science · Term 2" }, subject: { ar: "علوم", en: "Science" },
     grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 240,
     summary: { ar: "كتاب العلوم للصف الأول، الفصل الثاني، بالترتيب: الحركة والقوّة، وعلوم الأرض والفضاء، والمادّة في عالمنا. في كلّ درس مختبر افتراضيّ يجرّب فيه الطفل بنفسه: يدفع السيّارة ويسحبها، ويقرّب المغناطيسين، ويقلّب الفصول على شجرة، ويصنع كثباناً رمليّة، ويختبر الموادّ بالماء والمغناطيس، ويضع الصلب والسائل والغاز في أوعية مختلفة، وكلّ درس بفيديو من QAIRA.", en: "The Jordanian Grade 1 science book, term 2, in order: motion and forces, Earth and space, and materials. Every lesson has a virtual lab the child runs: push, pull and stop a car, bring magnets together, flip a tree through the seasons, blow sand into dunes, test materials with water and a magnet, and pour solids, liquids and gases into different containers, with a QAIRA-made video per lesson (Arabic only)." },

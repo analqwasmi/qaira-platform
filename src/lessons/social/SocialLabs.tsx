@@ -1,0 +1,220 @@
+"use client";
+/* Social-studies activities, shown through the same "lab" lesson step as the science labs (Labs.tsx):
+ *   day      sort my day into morning / afternoon / evening, under a sky and clock that follow along
+ *   compass  put the sun, the tree, the star and the fish in the four main directions
+ *   jordan   a map of Jordan: its neighbours in each direction (mode "dirs") or its landforms (mode "land")
+ *   weather  a weather station: pick the weather and watch the sky, the thermometer and the clothes change
+ *   sort     a generic sorting activity whose bins and cards come from the lesson JSON
+ * Every sentence an activity says is in the lesson JSON (s.msgs), so it is recorded like any other line. */
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import { chime } from "../speak";
+
+export type SApi = {
+  say: (k: string) => void; mark: (k: string) => void; done: Set<string>;
+  mode?: string; bins?: { id: string; t: string; e: string }[]; items?: { id: string; t: string; e: string; bin: string }[];
+  has: (k: string) => boolean;
+};
+
+function useLoop(on: boolean, f: (t: number) => void) {
+  const fr = useRef(f); fr.current = f;
+  useEffect(() => {
+    if (!on) return;
+    let id = 0; const t0 = performance.now();
+    const tick = (now: number) => { fr.current((now - t0) / 1000); id = requestAnimationFrame(tick); };
+    id = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(id);
+  }, [on]);
+}
+const Btn = ({ on, onClick, children }: { on?: boolean; onClick: () => void; children: ReactNode }) => (
+  <button type="button" onClick={onClick}
+    className={`rounded-2xl border-2 px-4 py-2.5 text-lg transition ${on ? "border-ink bg-ink text-white" : "border-line bg-white hover:border-ink"}`}>{children}</button>
+);
+const E = ({ x, y, s = 40, children, onClick }: { x: number; y: number; s?: number; children: string; onClick?: () => void }) => (
+  <text x={x} y={y} fontSize={s} textAnchor="middle" dominantBaseline="central" onClick={onClick} style={{ cursor: onClick ? "pointer" : undefined }}>{children}</text>
+);
+const Tx = ({ x, y, s = 20, c = "#1f2937", w = 700, children }: { x: number; y: number; s?: number; c?: string; w?: number; children: string }) => (
+  <text x={x} y={y} fontSize={s} fill={c} fontWeight={w} textAnchor="middle" dominantBaseline="central" style={{ fontFamily: "inherit" }}>{children}</text>
+);
+
+/* ------------------------------------------------------------------ sort (generic) */
+function Sorter({ a, top }: { a: SApi; top?: (last: string | null) => ReactNode }) {
+  const bins = a.bins ?? [], items = a.items ?? [];
+  const [placed, setPlaced] = useState<Set<string>>(new Set()), [sel, setSel] = useState<string | null>(null);
+  const [last, setLast] = useState<string | null>(null), [bad, setBad] = useState<string | null>(null);
+  const drop = (bin: string) => {
+    const it = items.find((i) => i.id === sel); if (!it) return;
+    if (it.bin !== bin) { chime(false); setBad(bin); a.say(a.has(`no-${it.id}`) ? `no-${it.id}` : "no"); setTimeout(() => setBad(null), 600); return; }
+    chime(true);
+    const n = new Set(placed).add(it.id); setPlaced(n); setSel(null); setLast(bin);
+    a.say(a.has(it.id) ? it.id : "ok");
+    if (items.filter((i) => i.bin === bin).every((i) => n.has(i.id))) a.mark(bin);
+  };
+  const left = items.filter((i) => !placed.has(i.id));
+  return (<>
+    {top?.(last)}
+    <div className="mt-3 flex min-h-[64px] flex-wrap justify-center gap-2">
+      {left.map((i) => (
+        <button key={i.id} type="button" onClick={() => setSel(i.id)}
+          className={`rounded-2xl border-2 px-3 py-2 text-lg transition ${sel === i.id ? "-translate-y-1 border-ink bg-[#fff7e0] shadow-lg" : "border-line bg-white hover:border-ink"}`}>
+          <span className="text-2xl">{i.e}</span> {i.t}
+        </button>))}
+      {!left.length && <p className="self-center text-lg font-bold text-ok">✅ أحسنت! صنّفتَ كلَّ البطاقات.</p>}
+    </div>
+    <div className="mt-4 grid gap-3" style={{ gridTemplateColumns: `repeat(${Math.min(bins.length, 3)}, minmax(0,1fr))` }}>
+      {bins.map((b) => (
+        <button key={b.id} type="button" onClick={() => drop(b.id)} disabled={!sel}
+          className={`min-h-[130px] rounded-3xl border-4 border-dashed p-3 text-center transition ${bad === b.id ? "animate-pulse border-[#ef476f] bg-[#ffe5ea]" : a.done.has(b.id) ? "border-ok bg-ok/10" : sel ? "border-[#1d6fa5] bg-[#eef7ff]" : "border-line bg-white"}`}>
+          <div className="text-3xl">{b.e}</div><div className="text-lg font-bold">{b.t}</div>
+          <div className="mt-2 flex flex-wrap justify-center gap-1">
+            {items.filter((i) => i.bin === b.id && placed.has(i.id)).map((i) => <span key={i.id} className="rounded-full bg-white px-2 py-0.5 text-sm shadow">{i.e} {i.t}</span>)}
+          </div>
+        </button>))}
+    </div>
+    <p className="mt-3 text-center text-slate">ألمسُ البطاقةَ، ثمّ ألمسُ المكانَ المناسبَ لها.</p>
+  </>);
+}
+
+/* ------------------------------------------------------------------ day */
+const SKY: Record<string, { bg: string; x: number; y: number; e: string; h: number; m: string }> = {
+  morning: { bg: "#bfe6ff", x: 110, y: 120, e: "🌅", h: 7, m: "الصَّبَاحُ" },
+  afternoon: { bg: "#8fd3ff", x: 300, y: 55, e: "☀️", h: 2, m: "بَعْدَ الظُّهْرِ" },
+  evening: { bg: "#23305e", x: 480, y: 70, e: "🌙", h: 8, m: "الْمَسَاءُ" },
+};
+function DayScene({ last }: { last: string | null }) {
+  const k = SKY[last ?? "morning"], a = (k.h % 12) * 30 * Math.PI / 180;
+  return (
+    <svg viewBox="0 0 600 200" className="w-full select-none rounded-2xl transition-colors duration-700" style={{ background: k.bg }}>
+      {last === "evening" && [[60, 40], [200, 30], [380, 50], [540, 30], [250, 90]].map(([x, y], i) => <E key={i} x={x} y={y} s={16}>⭐</E>)}
+      <E x={k.x} y={k.y} s={56}>{k.e}</E>
+      <rect x="0" y="170" width="600" height="30" fill="#9bd47a" />
+      <E x={200} y={150} s={44}>🏠</E><E x={420} y={150} s={44}>🏫</E>
+      <g transform="translate(540 135)">
+        <circle r="30" fill="#fff" stroke="#374151" strokeWidth="4" />
+        {Array.from({ length: 12 }, (_, i) => <circle key={i} cx={24 * Math.sin(i * Math.PI / 6)} cy={-24 * Math.cos(i * Math.PI / 6)} r="2" fill="#374151" />)}
+        <line x1="0" y1="0" x2={15 * Math.sin(a)} y2={-15 * Math.cos(a)} stroke="#ef476f" strokeWidth="5" strokeLinecap="round" />
+        <line x1="0" y1="0" x2="0" y2="-22" stroke="#1f2937" strokeWidth="3" strokeLinecap="round" />
+      </g>
+      <Tx x={300} y={185} s={18} c={last === "evening" ? "#fff" : "#1f2937"}>{k.m}</Tx>
+    </svg>);
+}
+
+/* ------------------------------------------------------------------ compass */
+const SLOT: Record<string, [number, number, string]> = { north: [300, 85, "الشَّمَالُ"], south: [300, 335, "الْجَنُوبُ"], east: [500, 210, "الشَّرْقُ"], west: [100, 210, "الْغَرْبُ"] };
+const THINGS = [["sun", "☀️", "east", "الشَّمْسُ"], ["tree", "🌳", "west", "الشَّجَرَةُ"], ["star", "⭐", "north", "النَّجْمَةُ"], ["fish", "🐟", "south", "السَّمَكَةُ"]] as const;
+function Rose({ x, y, r }: { x: number; y: number; r: number }) {
+  const p = (a: number, d: number) => `${x + d * Math.sin(a)},${y - d * Math.cos(a)}`;
+  return (<g>{[0, 1, 2, 3].map((i) => { const a = i * Math.PI / 2; return (<g key={i}>
+    <polygon points={`${p(a, r)} ${p(a + 0.35, r * 0.25)} ${x},${y}`} fill="#1f2937" />
+    <polygon points={`${p(a, r)} ${p(a - 0.35, r * 0.25)} ${x},${y}`} fill="#6b7280" /></g>); })}
+    {[0, 1, 2, 3].map((i) => { const a = Math.PI / 4 + i * Math.PI / 2; return <polygon key={i} points={`${p(a, r * 0.55)} ${p(a + 0.4, r * 0.18)} ${x},${y} ${p(a - 0.4, r * 0.18)}`} fill="#9ca3af" />; })}
+    <circle cx={x} cy={y} r={r * 0.08} fill="#fff" stroke="#1f2937" strokeWidth="2" /></g>);
+}
+function CompassLab(a: SApi) {
+  const [sel, setSel] = useState<string | null>(null), [put, setPut] = useState<Record<string, string>>({}), [bad, setBad] = useState<string | null>(null);
+  const drop = (dir: string) => {
+    const th = THINGS.find((t) => t[0] === sel); if (!th) return;
+    if (th[2] !== dir) { chime(false); setBad(dir); a.say("no"); setTimeout(() => setBad(null), 600); return; }
+    chime(true); setPut((p) => ({ ...p, [dir]: th[1] })); setSel(null); a.say(th[0]); a.mark(th[0]);
+  };
+  return (<>
+    <svg viewBox="0 0 600 420" className="w-full select-none rounded-2xl" style={{ background: "#f3fbe9" }}>
+      <Rose x={300} y={210} r={80} />
+      {Object.entries(SLOT).map(([k, [x, y, t]]) => (
+        <g key={k} onClick={() => drop(k)} style={{ cursor: sel ? "pointer" : undefined }}>
+          <rect x={x - 62} y={y - 36} width="124" height="72" rx="18" fill={bad === k ? "#ffe5ea" : put[k] ? "#e6f8ec" : "#fff"} stroke={sel && !put[k] ? "#1d6fa5" : "#9ad1d4"} strokeWidth="4" strokeDasharray={put[k] ? undefined : "8 6"} />
+          {put[k] ? <E x={x} y={y - 4} s={40}>{put[k]}</E> : null}
+          <Tx x={x} y={y + (k === "north" ? -52 : 52)} s={20} c="#c2185b">{t}</Tx>
+        </g>))}
+    </svg>
+    <div className="mt-4 flex flex-wrap justify-center gap-2">
+      {THINGS.filter((t) => !a.done.has(t[0])).map(([k, e, , t]) => <Btn key={k} on={sel === k} onClick={() => setSel(k)}><span className="text-2xl">{e}</span> {t}</Btn>)}
+    </div>
+    <p className="mt-3 text-center text-slate">أختارُ الصورة، ثمّ ألمسُ الجهةَ المناسبةَ لها.</p>
+  </>);
+}
+
+/* ------------------------------------------------------------------ jordan */
+const P = (lon: number, lat: number) => [60 + (lon - 34.8) * 105, 30 + (33.45 - lat) * 105] as const;
+const JO: [number, number][] = [[35.57, 32.64], [35.8, 32.72], [36.1, 32.52], [36.48, 32.38], [36.84, 32.31], [38.79, 33.37], [39.29, 32.24], [37.0, 31.5],
+  [38.0, 30.5], [37.67, 30.34], [37.5, 29.97], [36.75, 29.87], [36.5, 29.5], [36.07, 29.19], [34.96, 29.36], [35.0, 29.6], [35.33, 30.5], [35.42, 31.1], [35.55, 31.75], [35.55, 32.4]];
+const JOPTS = JO.map(([lo, la]) => P(lo, la).join(",")).join(" ");
+const NB: Record<string, [number, number, string, string]> = {
+  north: [36.6, 33.2, "سُورِيَا", "⬆️ شَمَال"], east: [39.5, 32.55, "الْعِرَاقُ", "➡️ شَرْق"],
+  south: [37.4, 29.45, "السُّعُودِيَّةُ", "⬇️ جَنُوب"], west: [34.93, 31.3, "فِلَسْطِينُ", "⬅️ غَرْب"],
+};
+/* each landform: its real place on the map, where its marker sits (off the narrow north-west, with a leader line), emoji, name */
+const LAND: Record<string, [number, number, number, number, string, string]> = {
+  mountain: [35.75, 32.33, 34.95, 32.3, "⛰️", "جِبَالُ عَجْلُونَ"], plain: [35.95, 32.5, 36.9, 32.95, "🌾", "سُهُولُ إِرْبِدَ"],
+  river: [35.75, 32.7, 35.15, 33.2, "🏞️", "نَهْرُ الْيَرْمُوكِ"], valley: [35.42, 29.6, 36.35, 29.45, "🏜️", "وَادِي رَمٍّ"],
+  sea: [34.98, 29.45, 34.95, 30.05, "🌊", "خَلِيجُ الْعَقَبَةِ"],
+};
+function JordanLab(a: SApi) {
+  const [on, setOn] = useState<string | null>(null);
+  const go = (k: string) => { setOn(k); a.say(k); a.mark(k); };
+  const [cx, cy] = P(36.6, 31.2), land = a.mode === "land";
+  return (<>
+    <svg viewBox="0 0 640 500" className="w-full select-none rounded-2xl" style={{ background: "#eef7ff" }}>
+      <polygon points={JOPTS} fill="#f6e7c1" stroke="#8a6d3b" strokeWidth="4" strokeLinejoin="round" />
+      <Tx x={cx} y={cy} s={30} c="#8a6d3b" w={800}>الْأُرْدُنُّ</Tx>
+      {(() => { const [x, y] = P(35.93, 31.95); return <g><circle cx={x} cy={y} r="7" fill="#ef476f" /><Tx x={x + 34} y={y} s={16}>عَمَّانُ</Tx></g>; })()}
+      {!land && Object.entries(NB).map(([k, [lo, la, t]]) => { const [x, y] = P(lo, la); return (
+        <g key={k}>
+          {on === k && <line x1={cx} y1={cy} x2={x} y2={y} stroke="#ef476f" strokeWidth="4" strokeDasharray="8 6" />}
+          <rect x={x - 58} y={y - 20} width="116" height="40" rx="20" fill={on === k ? "#ef476f" : a.done.has(k) ? "#e6f8ec" : "#fff"} stroke="#9ca3af" strokeWidth="2" />
+          <Tx x={x} y={y} s={18} c={on === k ? "#fff" : "#1f2937"}>{a.done.has(k) || on === k ? t : "؟"}</Tx>
+        </g>); })}
+      {!land && <Rose x={570} y={430} r={45} />}
+      {land && Object.entries(LAND).map(([k, [plo, pla, lo, la, e, t]]) => { const [x, y] = P(lo, la), [px, py] = P(plo, pla); return (
+        <g key={k} onClick={() => go(k)} style={{ cursor: "pointer" }}>
+          <line x1={px} y1={py} x2={x} y2={y} stroke="#1d6fa5" strokeWidth="2" strokeDasharray="4 4" /><circle cx={px} cy={py} r="5" fill="#1d6fa5" />
+          <circle cx={x} cy={y} r="24" fill={on === k ? "#ffd166" : a.done.has(k) ? "#e6f8ec" : "#fff"} stroke="#1d6fa5" strokeWidth="3" />
+          <E x={x} y={y} s={26}>{e}</E>
+          {on === k && <g><rect x={x + 26} y={y - 16} width="150" height="32" rx="16" fill="#fff" stroke="#1d6fa5" /><Tx x={x + 101} y={y} s={16}>{t}</Tx></g>}
+        </g>); })}
+    </svg>
+    {!land && <div className="mt-4 flex flex-wrap justify-center gap-2">
+      {Object.entries(NB).map(([k, v]) => <Btn key={k} on={on === k} onClick={() => go(k)}>{v[3]}</Btn>)}
+    </div>}
+    <p className="mt-3 text-center text-slate">{land ? "ألمسُ كلَّ علامةٍ على الخريطة لأتعرّفَ إلى شكلِ سطحِ الأرضِ فيها." : "ألمسُ كلَّ جهة لأعرفَ الدولةَ التي تحدُّ الأردنَّ منها."}</p>
+  </>);
+}
+
+/* ------------------------------------------------------------------ weather */
+const WX: Record<string, { bg: string; temp: number; kid: string; b: string }> = {
+  hot: { bg: "#ffd59e", temp: 0.92, kid: "🧢🩳", b: "☀️ حارّ" }, cold: { bg: "#dbe9f6", temp: 0.1, kid: "🧥🧣", b: "❄️ بارد" },
+  clear: { bg: "#9fd8ff", temp: 0.6, kid: "👕", b: "🌤️ صافٍ" }, rainy: { bg: "#8a9bb0", temp: 0.35, kid: "☂️🥾", b: "🌧️ ماطر" },
+  cloudy: { bg: "#b8c4d0", temp: 0.45, kid: "🧥", b: "☁️ غائم" },
+};
+function WeatherLab(a: SApi) {
+  const [w, setW] = useState<string | null>(null), [t, setT] = useState(0);
+  useLoop(w === "rainy" || w === "cold", setT);
+  const k = WX[w ?? "clear"];
+  const go = (x: string) => { setW(x); a.say(x); a.mark(x); };
+  const drops = Array.from({ length: 26 }, (_, i) => [(i * 83) % 520 + 20, ((i * 47) % 240 + t * (w === "cold" ? 45 : 260)) % 240 + 10]);
+  return (<>
+    <svg viewBox="0 0 600 320" className="w-full select-none rounded-2xl transition-colors duration-700" style={{ background: w ? k.bg : "#eef7ff" }}>
+      {(w === "hot" || w === "clear") && <E x={120} y={80} s={w === "hot" ? 110 : 80}>☀️</E>}
+      {w === "cloudy" && <><E x={150} y={70} s={90}>☁️</E><E x={330} y={60} s={110}>☁️</E><E x={250} y={120} s={80}>☁️</E></>}
+      {w === "clear" && <E x={360} y={70} s={40}>🕊️</E>}
+      {w === "rainy" && <><E x={180} y={55} s={100}>🌧️</E><E x={380} y={50} s={100}>☁️</E>
+        {drops.map(([x, y], i) => <line key={i} x1={x} y1={y} x2={x - 4} y2={y + 14} stroke="#1d6fa5" strokeWidth="3" strokeLinecap="round" />)}</>}
+      {w === "cold" && <><E x={240} y={60} s={90}>☁️</E>{drops.map(([x, y], i) => <E key={i} x={x} y={y} s={16}>❄️</E>)}</>}
+      <rect x="0" y="270" width="600" height="50" fill={w === "cold" ? "#ffffff" : "#9bd47a"} />
+      <E x={300} y={225} s={80}>🧒</E>
+      {w && <E x={300} y={300} s={28}>{k.kid}</E>}
+      <g transform="translate(540 40)">
+        <rect x="-14" y="0" width="28" height="200" rx="14" fill="#fff" stroke="#374151" strokeWidth="3" />
+        <rect x="-7" y={200 - 190 * (w ? k.temp : 0.5)} width="14" height={190 * (w ? k.temp : 0.5)} rx="7" fill="#ef476f" style={{ transition: "all .7s" }} />
+        <circle cx="0" cy="215" r="20" fill="#ef476f" stroke="#374151" strokeWidth="3" />
+      </g>
+    </svg>
+    <div className="mt-4 flex flex-wrap justify-center gap-2">
+      {Object.entries(WX).map(([x, v]) => <Btn key={x} on={w === x} onClick={() => go(x)}>{v.b}</Btn>)}
+    </div>
+  </>);
+}
+
+export const SOCIAL_LABS: Record<string, (a: SApi) => ReactNode> = {
+  sort: (a) => <Sorter a={a} />, day: (a) => <Sorter a={a} top={(last) => <DayScene last={last} />} />,
+  compass: (a) => <CompassLab {...a} />, jordan: (a) => <JordanLab {...a} />, weather: (a) => <WeatherLab {...a} />,
+};
