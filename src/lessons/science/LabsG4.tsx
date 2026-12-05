@@ -3,12 +3,15 @@
  * day and night, the seasons, forces and friction, energy changes, a simple circuit, conductors and insulators.
  * Every line they say comes from the lesson JSON (msgs) and is shown as a caption, like the Grade 2 and 3 labs. */
 import { useEffect, useState, type ReactNode } from "react";
-import { type Api, useLoop, Btn, Stage, E } from "./kit";
+import { type Api, useLoop, Btn, Stage } from "./kit";
 import { Globe, isDay } from "../globe";
+import { Ball, Balloon, Battery, Beam, Box, Bulb, Candle, Clip, Floor, Football, LabRoom, Magnet, Plate, Sheet, Switch, Teddy, Torch, Tree, Wire } from "./props";
 import { Starfield, Sun, useClock } from "../social/space";
+import { Relief } from "../social/mapfx";
 
 /* ------------------------------------------------------------------ rays: light travels in straight lines */
 function RaysLab({ say, mark }: Api) {
+  const t = useClock(true);
   const [shift, setShift] = useState(false), [block, setBlock] = useState(false), [on, setOn] = useState(false);
   const cards = [170, 250, 330, 410];
   const stopAt = !on ? null : block ? 290 : shift ? 250 : 520;
@@ -18,17 +21,16 @@ function RaysLab({ say, mark }: Api) {
   };
   return (<>
     <Stage h={280}>
-      <rect x="0" y="220" width="600" height="60" fill="#d6b48a" />
-      <E x={60} y={170} s={56}>🕯️</E>
-      {stopAt !== null && <><line x1="74" y1="150" x2={stopAt} y2="150" stroke="#facc15" strokeWidth="10" opacity=".75" />
-        <line x1="74" y1="150" x2={stopAt} y2="150" stroke="#fde047" strokeWidth="3" /></>}
-      {cards.map((x, i) => { const dy = shift && i === 1 ? 46 : 0; return (<g key={x}>
-        <rect x={x - 6} y={92 + dy} width="12" height={128 - dy} fill="#c08a4a" stroke="#7c4a12" strokeWidth="2" />
-        <circle cx={x} cy={150 + dy} r="6" fill="#1f2937" /></g>); })}
-      {block && <rect x="284" y="96" width="12" height="124" fill="#94a3b8" stroke="#334155" strokeWidth="2" />}
-      <rect x="520" y="70" width="16" height="150" fill="#f8fafc" stroke="#334155" strokeWidth="3" />
-      {stopAt === 520 && <circle cx="522" cy="150" r="16" fill="#fde047" opacity=".9" />}
-      <text x="528" y="58" fontSize="15" textAnchor="middle">الحاجز</text>
+      <LabRoom h={280} bench={222} id="ry" tone="dark" />
+      <Candle x={60} y={222} t={t} s={1.05} />
+      {stopAt !== null && <><Beam x1={68} y1={150} x2={stopAt} yTop={146} yBot={154} id="ryb" spread={2} o={0.95} />
+        <line x1="68" y1="150" x2={stopAt} y2="150" stroke="#fff6c2" strokeWidth="2" opacity=".9" /></>}
+      {cards.map((x, i) => { const dy = shift && i === 1 ? 46 : 0; return <g key={x} transform={`translate(0 ${dy})`} style={{ transition: "transform .5s" }}>
+        <Sheet x={x} y={222 - dy} h={130} kind="card" holeY={150} /></g>; })}
+      {block && <Sheet x={290} y={222} h={128} kind="metal" w={10} />}
+      <Sheet x={528} y={222} h={160} kind="screen" w={16} />
+      {stopAt === 520 && <><circle cx="524" cy="150" r="22" fill="#fff3b0" opacity=".35" /><circle cx="524" cy="150" r="9" fill="#fff6c2" /></>}
+      <text x="528" y="50" fontSize="15" textAnchor="middle" fill="#e5e7eb">الحاجز</text>
     </Stage>
     <div className="mt-4 flex flex-wrap justify-center gap-2">
       <Btn on={on && !shift && !block} onClick={() => go(false, false)}>📏 الثقوبُ على استقامةٍ واحدة</Btn>
@@ -42,25 +44,35 @@ function RaysLab({ say, mark }: Api) {
 const SURF = [{ k: "mirror", t: "🪞 مرآة", smooth: true }, { k: "calm", t: "🏞️ ماءٌ ساكن", smooth: true },
   { k: "wall", t: "🧱 جدار", smooth: false }, { k: "wavy", t: "🌊 ماءٌ متحرّك", smooth: false }] as const;
 function ReflectLab({ say, mark }: Api) {
+  const t = useClock(true);
   const [s, setS] = useState<(typeof SURF)[number] | null>(null);
   const pick = (x: (typeof SURF)[number]) => { setS(x); say(x.k); mark(x.smooth ? "smooth" : "rough"); };
   const xs = [190, 260, 330], out = s ? (s.smooth ? [45, 45, 45] : [20, 70, 40]) : [];
   return (<>
     <Stage h={300}>
+      <LabRoom h={300} bench={236} id="rf" tone="dark" />
+      <defs>
+        <linearGradient id="rfmir" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#8fa3b5" /><stop offset=".3" stopColor="#f4f8fb" /><stop offset=".55" stopColor="#a9bccb" /><stop offset=".8" stopColor="#eef4f8" /><stop offset="1" stopColor="#8fa3b5" /></linearGradient>
+        <linearGradient id="rfwater" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#5fb6e8" /><stop offset="1" stopColor="#1f5f99" /></linearGradient>
+        <pattern id="rfbrick" width="40" height="16" patternUnits="userSpaceOnUse"><rect width="40" height="16" fill="#a7552c" /><path d="M0 8 h40 M20 0 v8 M0 8 v8 M40 8 v8" stroke="#e2c6a6" strokeWidth="2" /></pattern>
+        <filter id="rfglow"><feGaussianBlur stdDeviation="2.5" /></filter>
+      </defs>
+      <Torch x={86} y={66} dir={1} s={0.8} />
       {xs.map((x, i) => <g key={x}>
-        <line x1={x - 140} y1="80" x2={x} y2="220" stroke="#ef4444" strokeWidth="3" markerEnd="" />
-        <polygon points={`${x - 8},${212} ${x},${220} ${x - 12},${222}`} fill="#ef4444" />
+        <line x1={x - 140} y1="80" x2={x} y2="220" stroke="#ff5a4e" strokeWidth="7" opacity=".35" filter="url(#rfglow)" />
+        <line x1={x - 140} y1="80" x2={x} y2="220" stroke="#ff8a7a" strokeWidth="2.5" strokeDasharray="10 6" strokeDashoffset={-t * 40} />
         {s && (() => { const a = (out[i] * Math.PI) / 180, l = 170, ex = x + l * Math.cos(a), ey = 220 - l * Math.sin(a);
-          return <line x1={x} y1="220" x2={ex} y2={ey} stroke="#2563eb" strokeWidth="3" />; })()}
+          return <><line x1={x} y1="220" x2={ex} y2={ey} stroke="#5ab0ff" strokeWidth="7" opacity=".35" filter="url(#rfglow)" />
+            <line x1={x} y1="220" x2={ex} y2={ey} stroke="#9fd0ff" strokeWidth="2.5" strokeDasharray="10 6" strokeDashoffset={-t * 40} /></>; })()}
       </g>)}
-      {!s && <rect x="120" y="220" width="320" height="12" fill="#cbd5e1" />}
-      {s?.k === "mirror" && <rect x="120" y="220" width="320" height="12" fill="#bae6fd" stroke="#0369a1" strokeWidth="2" />}
-      {s?.k === "calm" && <rect x="120" y="220" width="320" height="16" fill="#38bdf8" />}
-      {s?.k === "wall" && <path d="M120 220 l20 -8 l20 10 l20 -9 l20 8 l20 -10 l20 9 l20 -7 l20 10 l20 -9 l20 8 l20 -10 l20 9 l20 -8 l20 10 l20 -9 l0 20 l-320 0z" fill="#b45309" />}
-      {s?.k === "wavy" && <path d="M120 222 q20 -14 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 l0 20 l-320 0z" fill="#0ea5e9" />}
-      <text x="70" y="70" fontSize="15" fill="#ef4444">أشعّةٌ ساقطة</text>
-      {s && <text x="480" y="70" fontSize="15" fill="#2563eb" textAnchor="middle">أشعّةٌ منعكسة</text>}
-      {s && <text x="300" y="270" fontSize="18" fontWeight="700" textAnchor="middle">{s.smooth ? "انعكاسٌ منتظم" : "انعكاسٌ غيرُ منتظم"}</text>}
+      {!s && <rect x="120" y="220" width="320" height="16" rx="2" fill="#6b7280" />}
+      {s?.k === "mirror" && <><rect x="120" y="220" width="320" height="10" fill="url(#rfmir)" /><rect x="120" y="230" width="320" height="6" fill="#4b5563" /></>}
+      {s?.k === "calm" && <><rect x="120" y="220" width="320" height="16" fill="url(#rfwater)" /><line x1="130" y1="222" x2="430" y2="222" stroke="#e0f4ff" strokeWidth="1.5" /></>}
+      {s?.k === "wall" && <path d="M120 220 l20 -8 l20 10 l20 -9 l20 8 l20 -10 l20 9 l20 -7 l20 10 l20 -9 l20 8 l20 -10 l20 9 l20 -8 l20 10 l20 -9 l0 20 l-320 0z" fill="url(#rfbrick)" stroke="#6e3418" />}
+      {s?.k === "wavy" && <path d={`M120 ${222 + Math.sin(t * 3) * 2} ${Array.from({ length: 8 }, (_, k) => `q20 ${-14 + Math.sin(t * 3 + k) * 4} 40 0`).join(" ")} l0 20 l-320 0z`} fill="url(#rfwater)" />}
+      <text x="150" y="40" fontSize="15" fill="#ff8a7a" textAnchor="middle">أشعّةٌ ساقطة</text>
+      {s && <text x="480" y="40" fontSize="15" fill="#9fd0ff" textAnchor="middle">أشعّةٌ منعكسة</text>}
+      {s && <Plate x={300} y={268}>{s.smooth ? "انعكاسٌ منتظم" : "انعكاسٌ غيرُ منتظم"}</Plate>}
     </Stage>
     <div className="mt-4 flex flex-wrap justify-center gap-2">{SURF.map((x) => <Btn key={x.k} on={s?.k === x.k} onClick={() => pick(x)}>{x.t}</Btn>)}</div>
   </>);
@@ -73,13 +85,15 @@ function SeeThruLab({ say, mark }: Api) {
   const pick = (x: (typeof MATS)[number]) => { setM(x); mark(x.k); say(x.k); };
   return (<>
     <Stage h={260}>
-      <E x={60} y={130} s={52}>🔦</E>
-      <polygon points="86,120 300,70 300,190 86,140" fill="#fde047" opacity=".6" />
-      {m && m.pass > 0 && <polygon points="312,70 530,40 530,220 312,190" fill="#fde047" opacity={0.6 * m.pass} />}
-      {m && m.pass === 0 && <polygon points="312,70 530,40 530,220 312,190" fill="#1f2937" opacity=".25" />}
-      <rect x="300" y="60" width="12" height="140" fill={m?.k === "glass" ? "#bae6fd" : m?.k === "paper" ? "#fef3c7" : m?.k === "wood" ? "#a16207" : "#e2e8f0"} stroke="#334155" strokeWidth="2" opacity={m?.k === "glass" ? 0.7 : 1} />
-      <rect x="530" y="30" width="14" height="200" fill="#f8fafc" stroke="#334155" strokeWidth="3" />
-      {m && <text x="420" y="248" fontSize="18" fontWeight="700" textAnchor="middle">{m.pass === 1 ? "مادّةٌ شفّافة" : m.pass > 0 ? "مادّةٌ شبهُ شفّافة" : "مادّةٌ معتمة"}</text>}
+      <LabRoom h={260} bench={214} id="st" tone="dark" />
+      <Torch x={70} y={130} dir={1} />
+      <Beam x1={78} y1={130} x2={300} yTop={70} yBot={190} id="stb1" />
+      {m && m.pass > 0 && <Beam x1={306} y1={130} x2={530} yTop={48} yBot={212} id="stb2" o={0.7 * m.pass} spread={m.pass < 1 ? 10 : 4} />}
+      <Sheet x={306} y={214} h={160} kind={m?.k === "glass" ? "glass" : m?.k === "paper" ? "paper" : m?.k === "wood" ? "wood" : "metal"} w={12} />
+      <Sheet x={538} y={214} h={190} kind="screen" w={14} />
+      {m && m.pass > 0 && <ellipse cx="531" cy="130" rx="6" ry={70} fill="#fff6c2" opacity={0.85 * m.pass} />}
+      {m && m.pass === 0 && <ellipse cx="531" cy="130" rx="6" ry="70" fill="#000" opacity=".35" />}
+      {m && <Plate x={420} y={240}>{m.pass === 1 ? "مادّةٌ شفّافة" : m.pass > 0 ? "مادّةٌ شبهُ شفّافة" : "مادّةٌ معتمة"}</Plate>}
     </Stage>
     <div className="mt-4 flex flex-wrap justify-center gap-2">{MATS.map((x) => <Btn key={x.k} on={m?.k === x.k} onClick={() => pick(x)}>{x.t}</Btn>)}</div>
   </>);
@@ -88,28 +102,33 @@ function SeeThruLab({ say, mark }: Api) {
 /* ------------------------------------------------------------------ shadow: the Sun's place and the torch's distance */
 const SUNS = { morning: { x: 70, y: 200 }, noon: { x: 300, y: 40 }, evening: { x: 530, y: 200 } } as const;
 function ShadowLab({ say, mark }: Api) {
+  const t = useClock(true);
   const [mode, setMode] = useState<"sun" | "torch">("sun"), [sun, setSun] = useState<keyof typeof SUNS | null>(null), [d, setD] = useState<"near" | "far" | null>(null);
   const tree = { x: 300, y: 240 };
-  let shadow: ReactNode = null;
-  if (mode === "sun" && sun) {
-    const w = sun === "morning" ? 200 : sun === "noon" ? 0 : -200;
-    shadow = <ellipse cx={tree.x + w / 2} cy={tree.y + 4} rx={Math.abs(w) / 2 + 14} ry="9" fill="#1f2937" opacity=".45" />;
-  }
   const size = d === "near" ? 150 : d === "far" ? 80 : 0;
   return (<>
     <Stage h={300}>
       {mode === "sun" ? <>
-        <rect x="0" y="240" width="600" height="60" fill="#86efac" />
-        {sun && <E x={SUNS[sun].x} y={SUNS[sun].y} s={48}>☀️</E>}
-        {shadow}
-        <E x={tree.x} y={tree.y - 40} s={84}>🌳</E>
-        <text x="40" y="285" fontSize="15">الشرق</text><text x="560" y="285" fontSize="15" textAnchor="end">الغرب</text>
+        <defs><linearGradient id="shsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={sun === "noon" ? "#4fa8e8" : sun ? "#f59e5b" : "#7fb9e6"} /><stop offset="1" stopColor={sun === "noon" ? "#cfe9fa" : sun ? "#fde2b8" : "#dbeefa"} /></linearGradient>
+          <linearGradient id="shgr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#8cc36a" /><stop offset="1" stopColor="#4f8a3a" /></linearGradient>
+          <filter id="shbl"><feGaussianBlur stdDeviation="3" /></filter></defs>
+        <rect width="600" height="300" fill="url(#shsky)" style={{ transition: "fill .6s" }} />
+        <path d="M0 240 Q150 214 300 232 T600 226 L600 240Z" fill="#9cc79a" opacity=".6" />
+        <rect x="0" y="240" width="600" height="60" fill="url(#shgr)" />
+        {sun && <Sun x={SUNS[sun].x} y={SUNS[sun].y} r={26} t={t} id="shsun" />}
+        {sun && (() => { const w = sun === "morning" ? 210 : sun === "noon" ? 0 : -210;
+          return <path d={`M${tree.x - 10} ${tree.y + 2} L${tree.x + w - 30 * Math.sign(w || 1)} ${tree.y + 6} Q${tree.x + w} ${tree.y + 14} ${tree.x + w - 26 * Math.sign(w || 1)} ${tree.y + 16} L${tree.x + 10} ${tree.y + 10}Z`} fill="#0b2a12" opacity={w ? 0.45 : 0} filter="url(#shbl)" />; })()}
+        {sun === "noon" && <ellipse cx={tree.x} cy={tree.y + 6} rx="34" ry="8" fill="#0b2a12" opacity=".5" filter="url(#shbl)" />}
+        <Tree x={tree.x} y={tree.y + 6} s={1} />
+        <text x="40" y="285" fontSize="15" fill="#fff" fontWeight="700">الشرق</text><text x="560" y="285" fontSize="15" textAnchor="end" fill="#fff" fontWeight="700">الغرب</text>
       </> : <>
-        <rect x="0" y="230" width="600" height="70" fill="#d6b48a" />
-        <rect x="500" y="40" width="14" height="190" fill="#f8fafc" stroke="#334155" strokeWidth="3" />
-        {d && <rect x="496" y={140 - size / 2} width="8" height={size} rx="3" fill="#1f2937" opacity=".55" />}
-        {d && <E x={d === "near" ? 250 : 80} y={150} s={48}>🔦</E>}
-        <E x={380} y={175} s={64}>🧸</E>
+        <LabRoom h={300} bench={232} id="shr" tone="dark" />
+        <Sheet x={508} y={232} h={200} kind="screen" w={14} />
+        {d && <Beam x1={d === "near" ? 262 : 92} y1={150} x2={502} yTop={40} yBot={226} id="shbm" o={0.5} spread={8} />}
+        <defs><filter id="shsil"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .6 0" /><feGaussianBlur stdDeviation={d === "far" ? 1 : 2} /></filter></defs>
+        {d && <g filter="url(#shsil)" transform={`translate(503 ${150 + size * 0.5}) scale(${0.3 * size / 100} ${size / 100})`}><Teddy x={0} y={0} /></g>}
+        {d && <Torch x={d === "near" ? 250 : 80} y={150} dir={1} />}
+        <Teddy x={380} y={232} s={0.95} />
       </>}
     </Stage>
     <div className="mt-4 flex flex-wrap justify-center gap-2">
@@ -193,36 +212,39 @@ function ForcesLab({ say, mark }: Api) {
   const ease = 1 - (1 - t) * (1 - t);
   return (<>
     <Stage h={300}>
+      <LabRoom h={300} bench={262} id="fo" />
+      <defs><pattern id="foice" width="60" height="14" patternUnits="userSpaceOnUse"><rect width="60" height="14" fill="#d8eefa" /><path d="M5 4 l20 2 M35 9 l18 -2" stroke="#fff" strokeWidth="2" /></pattern>
+        <pattern id="focarpet" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#8a4b2a" /><circle cx="2" cy="2" r="1.4" fill="#6e3518" /><circle cx="6" cy="6" r="1.4" fill="#a35d36" /></pattern></defs>
       {m === "friction" && <>
-        <rect x="40" y="110" width="520" height="14" fill="#bae6fd" /><text x="300" y="145" fontSize="14" textAnchor="middle">سطحٌ أملس</text>
-        <path d="M40 250 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l0 14 l-520 0z" fill="#a16207" />
-        <text x="300" y="285" fontSize="14" textAnchor="middle">سطحٌ خشن</text>
-        <rect x={60 + 400 * ease} y="66" width="50" height="44" fill="#d6a15a" stroke="#7c4a12" strokeWidth="2" />
-        <rect x={60 + 140 * ease} y="200" width="50" height="44" fill="#d6a15a" stroke="#7c4a12" strokeWidth="2" />
-        {t > 0.3 && <><line x1={90 + 140 * ease} y1="236" x2={50 + 140 * ease} y2="236" stroke="#0d9488" strokeWidth="4" /><text x={40 + 140 * ease} y="196" fontSize="13" fill="#0d9488">قوّةُ احتكاك</text></>}
+        <rect x="40" y="110" width="520" height="14" rx="3" fill="url(#foice)" stroke="#9cc7e0" /><text x="300" y="142" fontSize="14" textAnchor="middle" fill="#334155">سطحٌ أملس (جليد)</text>
+        <rect x="40" y="244" width="520" height="16" rx="3" fill="url(#focarpet)" /><text x="300" y="285" fontSize="14" textAnchor="middle" fill="#fff">سطحٌ خشن (سجّاد)</text>
+        <Box x={60 + 400 * ease} y={66} />
+        <Box x={60 + 140 * ease} y={200} />
+        {t > 0.3 && <><line x1={90 + 140 * ease} y1="236" x2={44 + 140 * ease} y2="236" stroke="#0d9488" strokeWidth="5" strokeLinecap="round" /><polygon points={`${38 + 140 * ease},236 ${48 + 140 * ease},230 ${48 + 140 * ease},242`} fill="#0d9488" />
+          <text x={70 + 140 * ease} y="190" fontSize="13" fill="#0d9488" fontWeight="700" textAnchor="middle">قوّةُ احتكاك</text></>}
       </>}
       {m === "gravity" && <>
-        <rect x="0" y="260" width="600" height="40" fill="#86efac" />
-        <E x={300} y={40} s={44}>✋</E>
-        <E x={300} y={80 + 160 * t * t} s={40}>⚽</E>
-        <line x1="360" y1="90" x2="360" y2="200" stroke="#dc2626" strokeWidth="4" /><polygon points="352,200 368,200 360,214" fill="#dc2626" />
-        <text x="420" y="160" fontSize="14" fill="#dc2626" textAnchor="middle">الجاذبيّةُ الأرضيّة</text>
+        <rect x="292" y="20" width="16" height="40" rx="4" fill="#4b5563" /><rect x="260" y="14" width="80" height="10" rx="4" fill="#6b7280" />
+        <path d={`M286 58 l${t > 0.05 ? -8 : 0} 18 M314 58 l${t > 0.05 ? 8 : 0} 18`} stroke="#9aa3ad" strokeWidth="5" strokeLinecap="round" />
+        <Floor x={300} y={262} rx={20 + 20 * t * t} o={0.15 + 0.2 * t * t} />
+        <Football x={300} y={94 + 146 * t * t} r={22} rot={t * 240} />
+        <line x1="360" y1="100" x2="360" y2="200" stroke="#dc2626" strokeWidth="4" /><polygon points="352,200 368,200 360,214" fill="#dc2626" />
+        <text x="430" y="160" fontSize="14" fill="#dc2626" fontWeight="700" textAnchor="middle">الجاذبيّةُ الأرضيّة</text>
       </>}
       {m === "magnet" && <>
-        <rect x="0" y="200" width="600" height="20" fill="#e2e8f0" />
-        <rect x="430" y="150" width="60" height="40" fill="#dc2626" /><rect x="490" y="150" width="60" height="40" fill="#2563eb" />
-        <text x="460" y="176" fill="#fff" fontSize="18" textAnchor="middle">N</text><text x="520" y="176" fill="#fff" fontSize="18" textAnchor="middle">S</text>
-        <E x={120 + 290 * ease} y={180} s={34}>📎</E>
-        <text x="270" y="120" fontSize="14" textAnchor="middle">تجذبُ دونَ أن تلامسَ!</text>
+        <Magnet x={500} y={222} s={1} />
+        <Clip x={120 + 300 * ease} y={238} rot={ease * 20} />
+        {[0, 1, 2].map((i) => <path key={i} d={`M456 ${222 - 22 + i * 22} q-40 ${-8 + i * 8} -80 0`} fill="none" stroke="#94a3b8" strokeDasharray="3 5" opacity=".7" />)}
+        <text x="270" y="140" fontSize="14" textAnchor="middle" fill="#334155" fontWeight="700">تجذبُ دونَ أن تلامسَ!</text>
       </>}
       {m === "electric" && <>
-        <line x1="200" y1="10" x2="400" y2="10" stroke="#334155" strokeWidth="4" />
+        <rect x="200" y="6" width="200" height="8" rx="4" fill="#6b7280" />
         {[-1, 1].map((d) => { const a = d * 0.35 * ease, x = 300 + d * 30 + Math.sin(a) * 170, y = 10 + Math.cos(a) * 170;
-          return <g key={d}><line x1={300 + d * 30} y1="10" x2={x} y2={y} stroke="#64748b" strokeWidth="2" /><circle cx={x} cy={y + 30} r="32" fill="#ef4444" />
-            <text x={x} y={y + 36} fill="#fff" fontSize="16" textAnchor="middle">− −</text></g>; })}
-        <text x="300" y="285" fontSize="14" textAnchor="middle">تنافرٌ بسببِ الشحناتِ المتشابهة</text>
+          return <g key={d}><line x1={300 + d * 30} y1="12" x2={x} y2={y} stroke="#64748b" strokeWidth="1.5" /><Balloon x={x} y={y + 32} id={`fob${d}`} />
+            <text x={x} y={y + 36} fill="#fff" fontSize="16" fontWeight="800" textAnchor="middle">− −</text></g>; })}
+        <text x="300" y="290" fontSize="14" textAnchor="middle" fill="#fff" fontWeight="700">تنافرٌ بسببِ الشحناتِ المتشابهة</text>
       </>}
-      {!m && <text x="300" y="150" fontSize="18" textAnchor="middle">اخترْ تجربةً من الأسفل 👇</text>}
+      {!m && <Plate x={300} y={150}>اخترْ تجربةً من الأسفل</Plate>}
     </Stage>
     <div className="mt-4 flex flex-wrap justify-center gap-2">{FORCES.map((x) => <Btn key={x.k} on={m === x.k} onClick={() => go(x.k)}>{x.t}</Btn>)}</div>
   </>);
@@ -237,17 +259,22 @@ function EnergyLab({ say, mark, done }: Api) {
   const y = top + (ground - top) * t * t, pe = 1 - t * t, scale = (ground - top) / (ground - 40);
   return (<>
     <Stage h={300}>
-      <rect x="180" y="250" width="240" height="40" fill="#a3a3a3" rx="6" /><text x="300" y="282" fontSize="13" textAnchor="middle">طين</text>
-      {dents.includes("low") && <ellipse cx="260" cy="252" rx="16" ry="5" fill="#525252" />}
-      {dents.includes("high") && <ellipse cx="340" cy="254" rx="24" ry="9" fill="#404040" />}
-      <line x1="150" y1="40" x2="150" y2="250" stroke="#64748b" strokeWidth="2" />
-      <text x="140" y="44" fontSize="12" textAnchor="end">عالٍ</text><text x="140" y="154" fontSize="12" textAnchor="end">منخفض</text>
-      <circle cx={h === "high" ? 340 : 260} cy={y} r="14" fill="#475569" stroke="#0f172a" strokeWidth="2" />
-      <g><text x="500" y="40" fontSize="13" textAnchor="middle">طاقةُ الوضع</text><rect x="470" y="50" width="60" height="100" fill="#e2e8f0" />
-        <rect x="470" y={150 - 100 * pe * scale} width="60" height={100 * pe * scale} fill="#8b5cf6" /></g>
-      <g><text x="500" y="180" fontSize="13" textAnchor="middle">الطاقةُ الحركيّة</text><rect x="470" y="190" width="60" height="100" fill="#e2e8f0" />
-        <rect x="470" y={290 - 100 * (1 - pe) * scale} width="60" height={100 * (1 - pe) * scale} fill="#f97316" /></g>
-      {done.has("low") && done.has("high") && <text x="300" y="20" fontSize="14" textAnchor="middle" fill="#7c3aed">كلّما زادَ الارتفاعُ زادتْ طاقةُ الوضع، فغاصتِ الكرةُ أكثر</text>}
+      <LabRoom h={300} bench={262} id="en" />
+      <defs><linearGradient id="enclay" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#b9a58f" /><stop offset="1" stopColor="#7d6a55" /></linearGradient></defs>
+      <rect x="176" y="246" width="248" height="22" rx="6" fill="#5b4a3a" /><rect x="180" y="248" width="240" height="16" rx="5" fill="url(#enclay)" />
+      <text x="300" y="285" fontSize="13" textAnchor="middle" fill="#fff" fontWeight="700">طين</text>
+      {dents.includes("low") && <ellipse cx="260" cy="252" rx="16" ry="5" fill="#4a3b2c" />}
+      {dents.includes("high") && <ellipse cx="340" cy="254" rx="24" ry="9" fill="#3a2d20" />}
+      <rect x="146" y="30" width="8" height="232" rx="3" fill="#9aa3ad" />
+      {[40, 150].map((yy) => <g key={yy}><rect x="146" y={yy - 2} width="40" height="4" fill="#6b7280" /></g>)}
+      <text x="196" y="44" fontSize="13" textAnchor="start" fill="#334155" fontWeight="700">عالٍ</text><text x="196" y="154" fontSize="13" textAnchor="start" fill="#334155" fontWeight="700">منخفض</text>
+      <Floor x={h === "high" ? 340 : 260} y={250} rx={8 + 10 * t * t} o={0.1 + 0.25 * t * t} />
+      <Ball x={h === "high" ? 340 : 260} y={y} r={14} c="#6b7280" id="enball" />
+      <g><text x="500" y="40" fontSize="13" textAnchor="middle" fill="#334155" fontWeight="700">طاقةُ الوضع</text><rect x="470" y="50" width="60" height="100" rx="6" fill="#e2e8f0" stroke="#94a3b8" />
+        <rect x="470" y={150 - 100 * pe * scale} width="60" height={100 * pe * scale} rx="6" fill="#8b5cf6" /></g>
+      <g><text x="500" y="180" fontSize="13" textAnchor="middle" fill="#334155" fontWeight="700">الطاقةُ الحركيّة</text><rect x="470" y="190" width="60" height="70" rx="6" fill="#e2e8f0" stroke="#94a3b8" />
+        <rect x="470" y={260 - 70 * (1 - pe) * scale} width="60" height={70 * (1 - pe) * scale} rx="6" fill="#f97316" /></g>
+      {done.has("low") && done.has("high") && <text x="300" y="20" fontSize="14" textAnchor="middle" fill="#7c3aed" fontWeight="700">كلّما زادَ الارتفاعُ زادتْ طاقةُ الوضع، فغاصتِ الكرةُ أكثر</text>}
     </Stage>
     <div className="mt-4 flex flex-wrap justify-center gap-2">
       <Btn on={h === "low"} onClick={() => { setH("low"); setT(0); setRun(false); }}>⬇️ ارتفاعٌ منخفض</Btn>
@@ -265,21 +292,18 @@ function CircuitLab({ say, mark }: Api) {
     if (k) { mark("cut"); say("cut"); } else if (c) { mark("on"); say("on"); } else { mark("off"); say("off"); } };
   return (<>
     <Stage h={300}>
-      {lit && <circle cx="300" cy="70" r="60" fill="#fde047" opacity=".45" />}
-      <path d="M150 220 L150 70 L270 70" fill="none" stroke="#dc2626" strokeWidth="6" />
-      <path d="M330 70 L450 70 L450 220" fill="none" stroke="#dc2626" strokeWidth="6" />
-      {cut ? <><path d="M450 220 L360 220" stroke="#2563eb" strokeWidth="6" /><path d="M330 220 L320 220" stroke="#2563eb" strokeWidth="6" /><text x="340" y="250" fontSize="22" textAnchor="middle">✂️</text></>
-        : <path d="M450 220 L320 220" stroke="#2563eb" strokeWidth="6" />}
-      <path d="M280 220 L150 220" stroke="#2563eb" strokeWidth="6" />
-      <g transform="translate(280 200)"><rect width="40" height="40" fill="#78716c" rx="4" />
-        <line x1="4" y1="20" x2={closed ? 36 : 30} y2={closed ? 20 : 2} stroke="#e5e7eb" strokeWidth="5" /></g>
-      <text x="300" y="275" fontSize="14" textAnchor="middle">المفتاحُ الكهربائيّ: {closed ? "مغلق" : "مفتوح"}</text>
-      <circle cx="300" cy="62" r="26" fill={lit ? "#facc15" : "#e5e7eb"} stroke="#334155" strokeWidth="3" />
-      <rect x="288" y="86" width="24" height="16" fill="#94a3b8" />
-      <g transform="translate(110 120)"><rect width="80" height="44" fill="#f97316" rx="6" /><rect x="80" y="12" width="8" height="20" fill="#78716c" />
-        <text x="20" y="28" fill="#fff" fontSize="18">−</text><text x="56" y="28" fill="#fff" fontSize="18">+</text></g>
-      <text x="150" y="190" fontSize="13" textAnchor="middle">بطّاريّة</text><text x="300" y="20" fontSize="13" textAnchor="middle">مصباح</text>
-      {lit && [0, 0.33, 0.66].map((o) => <circle key={o} r="5" fill="#fbbf24"><animateMotion dur="2s" begin={`${o * 2}s`} repeatCount="indefinite" path="M190 142 L150 142 L150 70 L450 70 L450 220 L150 220 L150 160" /></circle>)}
+      <LabRoom h={300} bench={250} id="ci" tone={lit ? "lab" : "dark"} />
+      <Wire d="M150 196 L150 110 Q150 96 164 96 L282 96" />
+      <Wire d="M318 96 L436 96 Q450 96 450 110 L450 216 Q450 230 436 230 L338 230" c="#2563eb" />
+      {cut ? <><Wire d="M436 230 L380 230" c="#2563eb" /><Wire d="M352 230 L338 230" c="#2563eb" /><circle cx="380" cy="230" r="3" fill="#c87533" /><circle cx="352" cy="230" r="3" fill="#c87533" /></>
+        : <Wire d="M436 230 L338 230" c="#2563eb" />}
+      <Wire d="M262 230 L164 230 Q150 230 150 216 L150 214" />
+      <Switch x={300} y={230} closed={closed} />
+            <g transform="rotate(-90 150 205)"><Battery x={150} y={205} w={70} /></g>
+      <Bulb x={300} y={70} on={lit} s={1} />
+      <text x="300" y="282" fontSize="14" textAnchor="middle" fill={lit ? "#334155" : "#e5e7eb"} fontWeight="700">المفتاحُ الكهربائيّ: {closed ? "مغلق" : "مفتوح"}</text>
+      <text x="96" y="208" fontSize="13" textAnchor="middle" fill={lit ? "#334155" : "#e5e7eb"}>بطّاريّة</text>
+      {lit && [0, 0.33, 0.66].map((o) => <circle key={o} r="4" fill="#ffe27a"><animateMotion dur="2.4s" begin={`${o * 2.4}s`} repeatCount="indefinite" path="M150 170 L150 96 L450 96 L450 230 L150 230 L150 240" /></circle>)}
     </Stage>
     <div className="mt-4 flex flex-wrap justify-center gap-2">
       <Btn on={closed && !cut} onClick={() => act(true, false)}>🔘 أُغلقُ المفتاح</Btn>
@@ -298,15 +322,19 @@ function ConductLab({ say, mark, done }: Api) {
   const lit = !!r?.ok;
   return (<>
     <Stage h={300}>
-      {lit && <circle cx="300" cy="62" r="58" fill="#fde047" opacity=".45" />}
-      <path d="M200 160 L150 160 L150 70 L270 70 M330 70 L450 70 L450 220 L360 220 M240 220 L150 220 L150 180" fill="none" stroke="#dc2626" strokeWidth="6" />
-      <circle cx="300" cy="62" r="26" fill={lit ? "#facc15" : "#e5e7eb"} stroke="#334155" strokeWidth="3" /><rect x="288" y="86" width="24" height="16" fill="#94a3b8" />
-      <g transform="translate(110 150)"><rect width="80" height="40" fill="#f97316" rx="6" /><text x="40" y="26" fill="#fff" fontSize="14" textAnchor="middle">بطّاريّة</text></g>
-      <circle cx="240" cy="220" r="7" fill="#111827" /><circle cx="360" cy="220" r="7" fill="#111827" />
-      {r ? <rect x="236" y="212" width="128" height="16" rx="5" fill={r.c} stroke="#334155" strokeWidth="2" /> : <text x="300" y="250" fontSize="14" textAnchor="middle">ضعْ مادّةً في الفجوة 👇</text>}
-      {r && <text x="300" y="262" fontSize="18" fontWeight="700" textAnchor="middle" fill={r.ok ? "#15803d" : "#b91c1c"}>{r.ok ? "مادّةٌ موصلة" : "مادّةٌ عازلة"}</text>}
-      <g transform="translate(470 40)"><text x="50" y="0" fontSize="13" textAnchor="middle">جدولُ ملاحظاتي</text>
-        {ROD.filter((x) => done.has(x.k)).map((x, i) => <text key={x.k} x="50" y={24 + i * 22} fontSize="13" textAnchor="middle">{x.t.split(" ")[1]}: {x.ok ? "💡 يضيء" : "⚫ لا يضيء"}</text>)}</g>
+      <LabRoom h={300} bench={250} id="co" tone={lit ? "lab" : "dark"} />
+      <Wire d="M150 186 L150 100 Q150 90 164 90 L282 90" /><Wire d="M318 90 L436 90 Q450 90 450 104 L450 216 Q450 230 436 230 L362 230" c="#2563eb" />
+      <Wire d="M238 230 L164 230 Q150 230 150 216 L150 214" />
+      <g transform="rotate(-90 150 200)"><Battery x={150} y={200} w={64} /></g>
+      <Bulb x={300} y={64} on={lit} />
+      <g><rect x="230" y="222" width="12" height="16" rx="3" fill="#2b2f36" /><rect x="358" y="222" width="12" height="16" rx="3" fill="#2b2f36" /></g>
+      {r ? <g><rect x="236" y="221" width="128" height="18" rx="6" fill={r.c} stroke="#1f2937" strokeOpacity=".5" />
+        <rect x="240" y="223" width="120" height="5" rx="2.5" fill="#fff" opacity={r.k === "glass" ? 0.7 : 0.35} /></g>
+        : <text x="300" y="214" fontSize="14" textAnchor="middle" fill="#e5e7eb">ضعْ مادّةً في الفجوة 👇</text>}
+      {r && <Plate x={300} y={274} c={r.ok ? "#14532d" : "#7f1d1d"}>{r.ok ? "مادّةٌ موصلة" : "مادّةٌ عازلة"}</Plate>}
+      <g transform="translate(470 30)"><rect x="-10" y="-14" width="124" height={30 + ROD.filter((x) => done.has(x.k)).length * 22} rx="8" fill="#fffdf6" stroke="#d6c7a1" />
+        <text x="52" y="2" fontSize="13" textAnchor="middle" fontWeight="700">جدولُ ملاحظاتي</text>
+        {ROD.filter((x) => done.has(x.k)).map((x, i) => <text key={x.k} x="52" y={26 + i * 22} fontSize="13" textAnchor="middle">{x.t.split(" ")[1]}: {x.ok ? "💡 يضيء" : "⚫ لا يضيء"}</text>)}</g>
     </Stage>
     <div className="mt-4 flex flex-wrap justify-center gap-2">{ROD.map((x) => <Btn key={x.k} on={r?.k === x.k} onClick={() => pick(x)}>{x.t}</Btn>)}</div>
   </>);
@@ -315,21 +343,39 @@ function ConductLab({ say, mark, done }: Api) {
 /* ------------------------------------------------------------------ watercycle: evaporation, condensation, precipitation, collection */
 const WC = [{ k: "evap", t: "☀️ التبخّر" }, { k: "cond", t: "☁️ التكاثف" }, { k: "rain", t: "🌧️ الهطل" }, { k: "flow", t: "🏞️ الجريان والتسرّب" }] as const;
 function WaterCycleLab({ say, mark, done }: Api) {
+  const tt = useClock(true);
   const [s, setS] = useState<string | null>(null);
   const go = (k: string) => { setS(k); mark(k); say(k); };
   return (<>
     <Stage h={300}>
-      <rect x="0" y="0" width="600" height="300" fill="#e0f2fe" />
-      <circle cx="540" cy="50" r="34" fill="#facc15" />
-      <path d="M0 230 L120 110 L200 180 L260 140 L340 230 Z" fill="#a8a29e" /><path d="M120 110 L100 130 L140 130 Z" fill="#fff" />
-      <rect x="320" y="230" width="280" height="70" fill="#0284c7" /><rect x="0" y="230" width="320" height="70" fill="#a16207" />
-      {(s === "evap" || done.has("evap")) && [400, 450, 500].map((x) => <path key={x} d={`M${x} 225 q8 -15 0 -30 t0 -30 t0 -30`} fill="none" stroke="#7dd3fc" strokeWidth="3" strokeDasharray="5 5" opacity={s === "evap" ? 1 : 0.4} />)}
-      {(s === "cond" || s === "rain" || done.has("cond")) && <g opacity={s === "cond" || s === "rain" ? 1 : 0.5}>
-        <ellipse cx="250" cy="60" rx="70" ry="28" fill={s === "rain" ? "#64748b" : "#f8fafc"} /><ellipse cx="300" cy="50" rx="55" ry="28" fill={s === "rain" ? "#64748b" : "#f8fafc"} /></g>}
-      {s === "rain" && [220, 250, 280, 310].map((x, i) => <line key={x} x1={x} y1={90 + (i % 2) * 15} x2={x - 6} y2={110 + (i % 2) * 15} stroke="#2563eb" strokeWidth="3" />)}
-      {s === "flow" && <><path d="M140 150 q40 40 80 50 t110 40" fill="none" stroke="#0ea5e9" strokeWidth="6" />
-        <path d="M200 245 l20 30 l40 10" fill="none" stroke="#38bdf8" strokeWidth="4" strokeDasharray="6 5" /><text x="200" y="295" fontSize="12" fill="#fff">مياهٌ جوفيّة</text></>}
-      {s && <text x="300" y="25" fontSize="18" fontWeight="700" textAnchor="middle">{WC.find((x) => x.k === s)!.t}</text>}
+      <defs>
+        <linearGradient id="wcsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={s === "rain" ? "#7d8da0" : "#5ea9e6"} /><stop offset="1" stopColor={s === "rain" ? "#c3ccd6" : "#d8eefa"} /></linearGradient>
+        <linearGradient id="wcsea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#3a9ad9" /><stop offset="1" stopColor="#0f4c81" /></linearGradient>
+        <linearGradient id="wcsoil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#7a5230" /><stop offset="1" stopColor="#4a2f18" /></linearGradient>
+        <linearGradient id="wcmt" x1="0" x2="1"><stop offset="0" stopColor="#9a9187" /><stop offset="1" stopColor="#6b635b" /></linearGradient>
+        <Relief id="wcrel" scale={3} freq={0.05} />
+      </defs>
+      <rect width="600" height="300" fill="url(#wcsky)" />
+      <Sun x={540} y={50} r={26} t={tt} id="wcsun" />
+      <g filter="url(#wcrel)"><path d="M0 230 L120 110 L200 180 L260 140 L340 230 Z" fill="url(#wcmt)" /></g>
+      <path d="M120 110 L104 128 L116 126 L126 134 L140 126Z" fill="#fff" /><path d="M120 110 L200 180 L180 200 L140 150Z" fill="#000" opacity=".15" />
+      <path d="M0 230 Q160 214 330 230 L330 300 L0 300Z" fill="#6aa84f" />
+      <rect x="0" y="236" width="330" height="64" fill="url(#wcsoil)" /><rect x="0" y="232" width="330" height="8" fill="#5c9a45" />
+      {Array.from({ length: 22 }, (_, i) => <circle key={i} cx={(i * 47) % 320 + 6} cy={250 + (i * 13) % 44} r={1.5 + (i % 3)} fill="#3a2410" opacity=".5" />)}
+      <rect x="0" y="282" width="330" height="18" fill="#3b82c4" opacity={s === "flow" ? 0.75 : 0.35} />
+      <rect x="320" y="230" width="280" height="70" fill="url(#wcsea)" />
+      {[0, 1, 2].map((i) => <path key={i} d={`M${320 - ((tt * 20 + i * 30) % 40)} ${240 + i * 18} ${"q10 -4 20 0 ".repeat(15)}`} fill="none" stroke="#bfe8ff" strokeOpacity=".5" strokeWidth="1.5" />)}
+      {(s === "evap" || done.has("evap")) && [400, 450, 500, 550].map((x, i) => [0, 1, 2].map((k) => { const p = ((tt * 0.35 + k / 3 + i * 0.13) % 1); return (
+        <path key={`${x}${k}`} d={`M${x + Math.sin(p * 8) * 4} ${226 - p * 150} q5 -8 0 -16`} fill="none" stroke="#e6f6ff" strokeWidth="3" strokeLinecap="round" opacity={(s === "evap" ? 0.9 : 0.3) * (1 - p)} />); }))}
+      {(s === "cond" || s === "rain" || done.has("cond")) && <g opacity={s === "cond" || s === "rain" ? 1 : 0.5} transform={`translate(${Math.sin(tt * 0.4) * 6} 0)`}>
+        {[[230, 66, 46], [270, 50, 40], [310, 64, 42], [250, 80, 50], [292, 82, 46]].map(([cx, cy, r], i) => <circle key={i} cx={cx} cy={cy} r={r * (s === "cond" ? Math.min(1, 0.6 + tt * 0.1) : 1)} fill={s === "rain" ? "#7b8898" : "#f6f9fc"} />)}
+        <ellipse cx="270" cy="98" rx="80" ry="14" fill={s === "rain" ? "#5d6a79" : "#d5dee8"} /></g>}
+      {s === "rain" && Array.from({ length: 30 }, (_, i) => { const x = 200 + (i * 37) % 150, y = 100 + ((tt * 220 + i * 53) % 130); return <line key={i} x1={x} y1={y} x2={x - 3} y2={y + 12} stroke="#dbeafe" strokeWidth="2" strokeLinecap="round" />; })}
+      {s === "flow" && <><path d="M140 150 q40 40 80 50 t110 40" fill="none" stroke="#3b9be0" strokeWidth="7" strokeLinecap="round" />
+        <path d="M140 150 q40 40 80 50 t110 40" fill="none" stroke="#e0f4ff" strokeWidth="2" strokeDasharray="6 10" strokeDashoffset={-tt * 40} />
+        {[0, 1, 2, 3].map((i) => { const p = (tt * 0.4 + i / 4) % 1; return <circle key={i} cx={200 + i * 18} cy={240 + p * 42} r="3" fill="#7cc4ff" opacity={1 - p} />; })}
+        <text x="160" y="295" fontSize="12" fill="#fff" fontWeight="700">مياهٌ جوفيّة</text></>}
+      {s && <Plate x={300} y={22}>{WC.find((x) => x.k === s)!.t}</Plate>}
     </Stage>
     <div className="mt-4 flex flex-wrap justify-center gap-2">{WC.map((x) => <Btn key={x.k} on={s === x.k} onClick={() => go(x.k)}>{x.t}</Btn>)}</div>
   </>);
