@@ -25,6 +25,15 @@ lib2.CONTENT = CONTENT
 lib2.sql = sql
 finish = lib2.finish
 C = L("x").C
+def CINE(say, dur, cam, ship=None, tags=(), jo=False, set="solar"):
+    """A filmed shot (src/lessons/cine): the camera glides through cam keyframes [x, y, width] on a drawn set,
+    the spaceship follows ship [x, y, scale], and each tag (at 0..1, x, y, text[, "down"]) pops in as it is named."""
+    c = {"set": set, "cam": cam}
+    if ship: c["ship"] = ship
+    if tags: c["tags"] = [dict(at=g[0], x=g[1], y=g[2], t=g[3], **({"to": g[4]} if len(g) > 4 else {})) for g in tags]
+    d = dict(kind="cine", say=say, dur=dur, cine=c)
+    if jo: d["dialect"] = "jo"
+    return d
 def TF(p, a): return dict(type="truefalse", prompt=p, answer=a)
 
 def sort(title, say, bins, items, ok="أحسنت! مكانُها صحيح.", no="فكّرْ مرّةً أخرى، وجرّبْ مكاناً آخر.", kind="sort"):

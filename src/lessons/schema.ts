@@ -101,7 +101,8 @@ export type Question =
 
 /** One shot of a code-made animated video ("anim" step). The narration (say/audio) drives the timing. */
 export type Scene = {
-  kind: "title" | "letter" | "word" | "build" | "row" | MathKind;
+  kind: "title" | "letter" | "word" | "build" | "row" | "cine" | MathKind;
+  cine?: import("./cine/Cine").Cine;      // cine: a filmed shot on a drawn set (camera moves, actors, labels)
   say?: string; audio?: string; dialect?: "jo"; dur?: number; // dur = minimum seconds on screen
   text?: string; emoji?: string;          // title, word, build (the joined word)
   art?: string;                           // title: a full-stage QAIRA illustration instead of the emoji

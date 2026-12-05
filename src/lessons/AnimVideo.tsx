@@ -8,6 +8,7 @@ import { World, isWorld, pickWorld, textSeed } from "./worlds";
 import QuestionView from "./Question";
 import { stopSpeaking } from "./speak";
 import { Art } from "./art";
+import { CineShot } from "./cine/Cine";
 import { Hl } from "./Hl";
 import MathShot from "./math/MathShot";
 import "./kids-video.css";
@@ -168,6 +169,7 @@ export const Sticker = ({ e, ring, size, className = "", style }: { e: string; r
 );
 
 function Shot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
+  if (s.kind === "cine" && s.cine) return <CineShot c={s.cine} dur={minTime(s)} />;
   if (MATH_KINDS.has(s.kind)) return <MathShot s={s} p={p} i={i} />;
   if (s.art) return (
     <div className="absolute inset-0 overflow-clip">
@@ -241,8 +243,12 @@ function Shot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
 }
 
 /** Caption pill: the spoken word lights up as it is said. */
-function Caption({ text, at, p }: { text: string; at: number; p: Pal }) {
+function Caption({ text, at, p, film }: { text: string; at: number; p: Pal; film?: boolean }) {
   const w = words(text);
+  if (film) return (
+    <p className="kv-font absolute inset-x-[4cqh] bottom-[3cqh] z-10 mx-auto w-fit max-w-[86%] rounded-[1.5cqh] bg-black/55 px-[2.5cqh] py-[0.8cqh] text-center text-[4.2cqh] font-semibold leading-relaxed text-white/95 backdrop-blur-sm">
+      {w.map((x, j) => <span key={j} style={{ color: j === at ? "#ffd54a" : undefined }}>{x}{j < w.length - 1 ? " " : ""}</span>)}
+    </p>);
   return (
     <p className="kv-rise kv-font absolute inset-x-[4cqh] bottom-[3cqh] z-10 mx-auto w-fit max-w-[88%] rounded-[4cqh] bg-white/95 px-[3.5cqh] py-[1.2cqh] text-center text-[4.8cqh] font-semibold leading-relaxed"
       style={{ color: p.ink, boxShadow: `0 0 0 .6cqh ${p.tiles[2]}, 0 1cqh 0 .6cqh rgba(0,0,0,.12)` }}>
@@ -299,7 +305,8 @@ export default function AnimStep({ s, lang, onNext, record, start, unlocked }: {
   const wv = useMemo(() => textSeed(wtext), [wtext]);
   const go = (n: number) => { if (n <= furthest) { setK(n); setRun((r) => r + 1); setState("play"); } };
   const cheer = state === "end" || (state === "play" && (k === 0 || (!!sc.emoji && PRAISE.includes(sc.emoji))));
-  const showMascot = state !== "stop" && !(state === "play" && sc.art);
+  const full = !!sc.art || sc.kind === "cine";
+  const showMascot = state !== "stop" && !(state === "play" && full);
 
   return (
     <div className="mx-auto max-w-4xl">
@@ -308,15 +315,15 @@ export default function AnimStep({ s, lang, onNext, record, start, unlocked }: {
         dir={lang === "en" ? "ltr" : "rtl"} style={{ containerType: "size", ...palVars(p) }}>
         <World name={world} shot={state === "idle" ? 0 : k} v={wv} />
         {state !== "idle" && (
-          <div key={`${k}-${run}`} className={`absolute inset-0 ${sc.art ? "" : "pb-[13cqh]"} kv-in-${k % 3}`}>
-            {!sc.art && <><World name={world} shot={k} v={wv} />{world !== "space" && world !== "night" && <div className="kv-scrim pointer-events-none absolute inset-0" />}</>}
+          <div key={`${k}-${run}`} className={`absolute inset-0 ${full ? "" : "pb-[13cqh]"} kv-in-${k % 3}`}>
+            {!full && <><World name={world} shot={k} v={wv} />{world !== "space" && world !== "night" && <div className="kv-scrim pointer-events-none absolute inset-0" />}</>}
             <div className="relative h-full"><Shot s={sc} p={p} i={k} /></div>
           </div>
         )}
         {showMascot && state !== "idle" && (
           <Mascot talking={talking && state === "play"} cheer={cheer} className="absolute bottom-[11cqh] left-[2.5cqh] z-[5] h-[28cqh] w-[26cqh]" />
         )}
-        {cc && (state === "play" || state === "pause") && sc.say && <Caption key={`cc-${k}-${run}`} text={sc.say} at={wordAt} p={p} />}
+        {cc && (state === "play" || state === "pause") && sc.say && <Caption key={`cc-${k}-${run}`} text={sc.say} at={wordAt} p={p} film={full} />}
 
         {state === "idle" && (
           <button type="button" onClick={() => setState("play")} className="absolute inset-0 flex flex-col items-center justify-center gap-[3cqh]">
