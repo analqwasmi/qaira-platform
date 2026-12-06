@@ -58,7 +58,7 @@ export default function LessonMap({ title, hello, lang, parts, done, next, unloc
           {hello && (
             <div className="mt-3 flex max-w-2xl items-start gap-3">
               <SpeakButton text={hello.say ?? hello.text} lang={lang} audio={hello.audio} />
-              <p className="pt-1 text-lg leading-8 text-slate">{hello.text}</p>
+              <p dir="auto" className="pt-1 text-lg leading-8 text-slate">{hello.text}</p>
             </div>
           )}
         </div>

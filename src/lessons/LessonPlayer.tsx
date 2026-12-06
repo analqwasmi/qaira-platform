@@ -183,7 +183,7 @@ function SayStep({ s, lang, onNext }: { s: Extract<Step, { type: "say" }>; lang:
       {s.title && <h3 className="display mt-6 text-center text-4xl">{s.title}</h3>}
       <div className="mt-6 flex items-start justify-center gap-4">
         <SpeakButton text={s.say ?? s.text} lang={lang} audio={s.audio} />
-        <p className={isWordCard(s.text) ? "kv-font pt-1 text-5xl font-bold leading-[1.6] md:text-6xl" : "pt-1 text-2xl leading-[1.9] md:text-[1.7rem]"} style={{ "--kv-hi": "#ff3d8b" } as CSSProperties}>
+        <p dir="auto" className={isWordCard(s.text) ? "kv-font pt-1 text-5xl font-bold leading-[1.6] md:text-6xl" : "pt-1 text-2xl leading-[1.9] md:text-[1.7rem]"} style={{ "--kv-hi": "#ff3d8b" } as CSSProperties}>
           {/* short word cards (أردّد، المقاطع) color the lesson's letter; sentences stay plain */}
           {isWordCard(s.text) ? <Hl text={s.text} /> : <MathText text={s.text} />}
         </p>

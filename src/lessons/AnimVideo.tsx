@@ -6,7 +6,7 @@ import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNod
 import type { Question, Scene, Step } from "./schema";
 import { World, isWorld, pickWorld, textSeed } from "./worlds";
 import QuestionView from "./Question";
-import { stopSpeaking } from "./speak";
+import { stopSpeaking, talk } from "./speak";
 import { Art } from "./art";
 import { CineShot } from "./cine/Cine";
 import { Kid, camera, cut, poseFor } from "./film";
@@ -72,15 +72,8 @@ function narrate(s: Scene, lang: "ar" | "en", onEnd: () => void, onWord: (i: num
     return () => { done = true; clearTimeout(safety); a.pause(); };
   }
   if (!s.say || typeof window === "undefined" || !window.speechSynthesis) { end(); return () => clearTimeout(safety); }
-  window.speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(s.say);
-  u.lang = lang === "ar" ? "ar-SA" : "en-US"; u.rate = 0.88;
-  const v = window.speechSynthesis.getVoices().find((x) => x.lang.toLowerCase().startsWith(lang));
-  if (v) u.voice = v;
-  u.onboundary = (e) => { if (e.name === "word" || e.name === undefined) onWord(words(s.say!.slice(0, e.charIndex)).length); };
-  u.onend = end; u.onerror = end;
-  window.speechSynthesis.speak(u);
-  return () => { done = true; clearTimeout(safety); window.speechSynthesis.cancel(); };
+  const stop = talk(s.say, lang, { onEnd: end, onWord: (c) => onWord(words(s.say!.slice(0, c)).length) });
+  return () => { done = true; clearTimeout(safety); stop(); };
 }
 
 /* ---------- pieces ---------- */
@@ -253,11 +246,11 @@ function Shot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
 function Caption({ text, at, p, film }: { text: string; at: number; p: Pal; film?: boolean }) {
   const w = words(text);
   if (film) return (
-    <p className="kv-font absolute inset-x-[4cqh] bottom-[3cqh] z-10 mx-auto w-fit max-w-[86%] rounded-[1.5cqh] bg-black/55 px-[2.5cqh] py-[0.8cqh] text-center text-[4.2cqh] font-semibold leading-relaxed text-white/95 backdrop-blur-sm">
+    <p dir="auto" className="kv-font absolute inset-x-[4cqh] bottom-[3cqh] z-10 mx-auto w-fit max-w-[86%] rounded-[1.5cqh] bg-black/55 px-[2.5cqh] py-[0.8cqh] text-center text-[4.2cqh] font-semibold leading-relaxed text-white/95 backdrop-blur-sm">
       {w.map((x, j) => <span key={j} style={{ color: j === at ? "#ffd54a" : undefined }}>{x}{j < w.length - 1 ? " " : ""}</span>)}
     </p>);
   return (
-    <p className="kv-rise kv-font absolute inset-x-[4cqh] bottom-[3cqh] z-10 mx-auto w-fit max-w-[88%] rounded-[4cqh] bg-white/95 px-[3.5cqh] py-[1.2cqh] text-center text-[4.8cqh] font-semibold leading-relaxed"
+    <p dir="auto" className="kv-rise kv-font absolute inset-x-[4cqh] bottom-[3cqh] z-10 mx-auto w-fit max-w-[88%] rounded-[4cqh] bg-white/95 px-[3.5cqh] py-[1.2cqh] text-center text-[4.8cqh] font-semibold leading-relaxed"
       style={{ color: p.ink, boxShadow: `0 0 0 .6cqh ${p.tiles[2]}, 0 1cqh 0 .6cqh rgba(0,0,0,.12)` }}>
       {w.map((x, j) => <span key={j} className={`kv-word ${j === at ? "kv-word-on" : ""}`}>{x}{j < w.length - 1 ? " " : ""}</span>)}
     </p>

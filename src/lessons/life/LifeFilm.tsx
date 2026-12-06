@@ -7,7 +7,7 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import type { Question } from "../schema";
 import QuestionView from "../Question";
-import { stopSpeaking } from "../speak";
+import { stopSpeaking, talk } from "../speak";
 import { useClock } from "../social/space";
 import { Person, NAMES, HEIGHT, type Pose, type Who } from "./People";
 import { FLOOR, Odometer, SetDefs, SetView, type SetName } from "./sets";
@@ -43,14 +43,8 @@ function voice(s: LifeShot, lang: "ar" | "en", onEnd: () => void): () => void {
     return () => { done = true; clearTimeout(safety); a.pause(); };
   }
   if (typeof window === "undefined" || !window.speechSynthesis) { end(); return () => clearTimeout(safety); }
-  window.speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(s.say);
-  u.lang = lang === "en" ? "en-US" : "ar-SA"; u.rate = 0.92; u.pitch = s.who ? PITCH[s.who] : 1;
-  const v = window.speechSynthesis.getVoices().find((x) => x.lang.toLowerCase().startsWith(lang));
-  if (v) u.voice = v;
-  u.onend = end; u.onerror = end;
-  window.speechSynthesis.speak(u);
-  return () => { done = true; clearTimeout(safety); window.speechSynthesis.cancel(); };
+  const stop = talk(s.say, lang, { rate: 0.92, pitch: s.who ? PITCH[s.who] : 1, onEnd: end });
+  return () => { done = true; clearTimeout(safety); stop(); };
 }
 
 /** camera for a shot: [scale, x of the frame centre on the set, y] at the start and end */
@@ -149,8 +143,8 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep;
         <div className="pointer-events-none absolute inset-0 z-[4]" style={{ background: "radial-gradient(ellipse at center, transparent 58%, rgba(0,0,0,.38))" }} />
         {(state === "play" || state === "pause") && (
           <div key={`cc-${k}-${run}`} className="lf-sub pointer-events-none absolute inset-x-0 bottom-[9cqh] z-[6] flex justify-center px-[4cqh]">
-            <p className="max-w-[88%] rounded-[1.6cqh] bg-black/70 px-[2.4cqh] py-[1.2cqh] text-center text-[4.1cqh] font-bold leading-snug text-white">
-              {sc.who && <span className="me-[1.2cqh] rounded-full px-[1.4cqh] py-[0.2cqh] text-[3.2cqh] font-extrabold text-black" style={{ background: WHO_COLOR[sc.who] }}>{s.lang === "en" ? EN_NAMES[sc.who] : NAMES[sc.who]}</span>}
+            <p dir={/[\u0600-\u06FF]/.test(sc.say) ? "rtl" : "ltr"} className="max-w-[88%] rounded-[1.6cqh] bg-black/70 px-[2.4cqh] py-[1.2cqh] text-center text-[4.1cqh] font-bold leading-snug text-white">
+              {sc.who && <span className="me-[1.2cqh] rounded-full px-[1.4cqh] py-[0.2cqh] text-[3.2cqh] font-extrabold text-black" style={{ background: WHO_COLOR[sc.who] }}>{/[\u0600-\u06FF]/.test(sc.say) ? NAMES[sc.who] : EN_NAMES[sc.who]}</span>}
               {sc.say}
             </p>
           </div>

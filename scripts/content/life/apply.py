@@ -12,9 +12,7 @@ for rel, film in FILMS.items():
     steps = [s for s in lesson["steps"] if s["type"] != "life"]
     at = next((i + 1 for i, s in enumerate(steps) if s["type"] in ("anim", "video")), 1)
     film = fix(copy.deepcopy(film))
-    film["lang"] = lesson.get("lang", "ar")
-    if film["lang"] == "en":
-        for sh in film["shots"]: sh.pop("dialect", None)
+    film["lang"] = "ar"   # films talk Jordanian Arabic; in English lessons the English words inside are read in English
     # recorded lines: /lessons/life/<id>.mp3 is used only once the file exists (otherwise the device voice reads it)
     base = "lf-" + rel.split("/")[0].replace("grade", "g") + "-" + rel.split("/")[-1][:-5]
     for n, sh in enumerate(film["shots"], 1):
