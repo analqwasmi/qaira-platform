@@ -131,6 +131,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g3-islamic-t1", format: "lesson", title: { ar: "التربية الإسلامية · الصف الثالث · الفصل الأول", en: "Grade 3 Islamic Education · Term 1" }, subject: { ar: "تربية إسلامية", en: "Islamic Education" },
+    grades: { ar: "الصف الثالث", en: "Grade 3" }, minutes: 260,
+    summary: { ar: "كتاب التربية الإسلاميّة للصف الثالث، الفصل الأول، بالترتيب: نور الإيمان، وعلم وعمل، ورسالة الإسلام، ومكارم الأخلاق. يحفظ الطفل سورتي العلق والقدر مع القارئ ويسمّعهما بصوته، ويصلّي ركعة كاملة بتحريك المصلّي بإصبعه، ويزيل الأذى عن الشارع بيده، ويسعى بين الصفا والمروة سبعة أشواط حتّى يخرج ماء زمزم، وكلّ درس بفيديو من QAIRA.", en: "The Jordanian Grade 3 Islamic education book, term 1: the beginning of revelation, Surat al-Alaq and al-Qadr with recitation and memorisation, learning the Quran, the actions of prayer, two hadiths, the call to Islam, the messengers, manners of speech and the story of Hajar. Hands-on: pray one rak'a by moving the worshipper, clear harm from the road, and walk between as-Safa and al-Marwa to Zamzam, with a QAIRA-made video per lesson (Arabic only)." },
+    objectives: [{ ar: "يتلو سورتي العلق والقدر ويحفظهما", en: "Recite and memorise al-Alaq and al-Qadr" }, { ar: "يؤدّي أعمال الصلاة بالترتيب", en: "Perform the actions of prayer in order" }, { ar: "يحفظ حديثي حبّ الخير وإماطة الأذى ويلتزم آداب الحديث", en: "Two hadiths and manners of speech" }],
+    sample: true,
+  },
+  {
     slug: "g3-islamic-t2", format: "lesson", title: { ar: "التربية الإسلاميّة · الصف الثالث · الفصل الثاني", en: "Grade 3 Islamic Studies · Term 2" }, subject: { ar: "تربية إسلامية", en: "Islamic studies" },
     grades: { ar: "الصف الثالث", en: "Grade 3" }, minutes: 300,
     summary: { ar: "كتاب التربية الإسلاميّة للصف الثالث، الفصل الثاني، بالترتيب: العليم، وسورتا الأعلى والشمس مع قارئ المصحف (أستمع، أردّد، أحفظ) وتسميع بالميكروفون، وأحاديث الإرشاد إلى الخير وفضل الابتسامة، ومبطلات الوضوء والسنن الرواتب، والسابقون إلى الإسلام وحمزة بن عبد المطّلب رضي الله عنه، وبرّ الوالدين والأسرة. في كلّ درس فيديو من QAIRA وأنشطة تصنيف للمواقف والسلوكيّات.", en: "The Jordanian Grade 3 Islamic studies book, term 2, in order: Allah the All-Knowing, the surahs Al-A'la and Ash-Shams on a Quran reader (listen, repeat, memorise) with a microphone recitation check, hadiths on guiding to good and the virtue of smiling, what breaks wudu and the regular sunnah prayers, the first Muslims and Hamza ibn Abd al-Muttalib, and honouring parents and family, with a QAIRA-made video and sorting activities per lesson (Arabic only)." },
