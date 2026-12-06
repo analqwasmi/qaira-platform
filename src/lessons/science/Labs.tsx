@@ -108,19 +108,24 @@ function MagnetLab({ say, mark }: Api) {
     gr.current = n; setGap(n);
     if (n === target) { const k = run === "in" ? "attract" : "repel"; setRun(null); mark(k); say(k); chime(true); }
   });
-  const near = () => { if (run) return; gr.current = 120; setGap(120); setRun(same ? "out" : "in"); };
+  /* by hand: the child slides the right magnet toward the left one; close enough, they snap together or jump apart */
+  const drag = useSvgDrag((dx) => {
+    if (run) return;
+    const n = Math.max(0, Math.min(300, gr.current + dx * 2)); gr.current = n; setGap(n);
+    if (n < 70) setRun(same ? "out" : "in");
+  });
   const reset = () => { setRun(null); gr.current = 120; setGap(120); };
   const lx = 300 - gap / 2 - 160, rx = 300 + gap / 2;
   return (<>
     <Stage h={260}>
       <LabRoom h={260} bench={170} id="mgr" />
       <BarMagnet x={lx} y={110} flip={fl} onClick={() => { reset(); setFl(!fl); }} />
-      <BarMagnet x={rx} y={110} flip={fr} onClick={() => { reset(); setFr(!fr); }} />
+      <g {...drag}><rect x={rx - 10} y={70} width={180} height={90} fill="transparent" /><BarMagnet x={rx} y={110} flip={fr} onClick={() => { reset(); setFr(!fr); }} /></g>
       {gap < 60 && [0, 1, 2].map((i) => <path key={i} d={`M${300 - 30 - i * 10} ${120 - i * 10} q${30 + i * 10} ${-20 - i * 8} ${60 + i * 20} 0`} fill="none" stroke="#f2c230" strokeWidth="2" opacity={0.8 - i * 0.2} />)}
-      <text x="300" y="225" textAnchor="middle" fontSize="18" fill="#fff" fontWeight="700">ألمسُ المغناطيسَ لأقلبَه</text>
+      <text x="300" y="215" textAnchor="middle" fontSize="17" fill="#fff" fontWeight="700">👆 اسحبِ المغناطيسَ الأيمنَ نحوَ الأيسر</text>
+      <text x="300" y="240" textAnchor="middle" fontSize="15" fill="#fff" opacity=".85">والمسْ أيَّ مغناطيسٍ لتقلبَه</text>
     </Stage>
     <div className="mt-4 flex flex-wrap justify-center gap-2">
-      <Btn onClick={near} disabled={!!run}>أُقرّبُ المغناطيسين</Btn>
       <Btn onClick={reset}>↩️ من جديد</Btn>
     </div>
   </>);
