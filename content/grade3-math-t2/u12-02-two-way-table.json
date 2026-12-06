@@ -105,6 +105,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "جدول الصفّ",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "جدول: ولد/بنت، وبحبّ رياضة/رسم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u12-02-two-way-table-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "أنا ولد بحبّ الرياضة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📊",
+      "t": "جدول ذو اتّجاهين"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u12-02-two-way-table-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وأنا بنت بحبّ الرسم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u12-02-two-way-table-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ليان وين بتنحطّ؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أينَ تُوضعُ ليان؟",
+      "options": [
+       {
+        "text": "بنت، رسم"
+       },
+       {
+        "text": "ولد، رياضة"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-matht2-u12-02-two-way-table-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u12-02-two-way-table-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "جدول مرتّب!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u12-02-two-way-table-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "في أيٍّ من خاناتِ الجدولِ ذي الاتجاهين أضعُ المربّعَ الأصفر 🟨؟",
    "title": "أَسْتَكْشِفُ",

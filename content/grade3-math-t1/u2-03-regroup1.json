@@ -79,6 +79,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "إنتاج المزرعة",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "المزرعة أنتجت 657 كيلو بندورة، و285 خيار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-math-t1-u2-03-regroup1-01"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "7+5=12، بنحمل 1!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍅",
+      "t": "657 + 285 = 942"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-math-t1-u2-03-regroup1-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "المجموع 942 كيلو!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-math-t1-u2-03-regroup1-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "657 + 285 = ؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "657 + 285",
+      "options": [
+       {
+        "text": "942"
+       },
+       {
+        "text": "832"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-matht1-u2-03-regroup1-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g3-math-t1-u2-03-regroup1-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "موسم خير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g3-math-t1-u2-03-regroup1-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "إذا كان إنتاجُ مزرعةِ خالدٍ 657 صندوقاً من البرتقالِ في العامِ الأوّل، و 534 صندوقاً في العامِ الثاني، فما مجموعُ إنتاجِ المزرعةِ في العامين معاً؟",
    "title": "أَسْتَكْشِفُ",

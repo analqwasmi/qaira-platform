@@ -80,6 +80,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "عدّاد الخطوات",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "كل يوم بمشي 1000 خطوة زيادة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-math-t1-u1-06-skip-01"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "1000، 2000، 3000، 4000!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👟",
+      "t": "نعدّ بالألوف"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-math-t1-u1-06-skip-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "وبعد يوم: 5000!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-math-t1-u1-06-skip-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "شو بعد 4000؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "3000، 4000، ...",
+      "options": [
+       {
+        "text": "5000"
+       },
+       {
+        "text": "4100"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-matht1-u1-06-skip-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g3-math-t1-u1-06-skip-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "رياضة وحساب!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g3-math-t1-u1-06-skip-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "قفزَ كنغرٌ مسافةَ 4000 m وتوقّف، ثمّ بدأ بالقفزِ مسافةَ 10 m كلَّ مرّة. كم يصبحُ مجموعُ المسافاتِ التي يقطعُها بعد 6 قفزات؟",
    "title": "أَسْتَكْشِفُ",

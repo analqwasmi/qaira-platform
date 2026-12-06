@@ -68,6 +68,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "أسعار القطط",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "أسعار الألعاب: 4800، 4080، 4880 قرش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-math-t1-u1-04-order-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "الأصغر 4080، بعدين 4800، بعدين 4880!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧸",
+      "t": "تصاعدي"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-math-t1-u1-04-order-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "رتّبناهم تصاعدي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-math-t1-u1-04-order-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "شو أكبر سعر؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أكبرُ عدد",
+      "options": [
+       {
+        "text": "4880"
+       },
+       {
+        "text": "4800"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-matht1-u1-04-order-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g3-math-t1-u1-04-order-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "اخترنا الأرخص!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g3-math-t1-u1-04-order-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "يبيّنُ الجدولُ كتلَ ثلاثةِ أنواعٍ من القطط: الشيرازيّ 4800 g، والسياميّ 5400 g، والبلديّ 4500 g. أيُّ القططِ هو الأثقل؟",
    "title": "أَسْتَكْشِفُ",
