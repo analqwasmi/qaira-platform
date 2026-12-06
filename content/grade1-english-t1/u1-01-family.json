@@ -1,0 +1,367 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Introduce yourself: My name's … I'm …",
+  "Ask: What's your name? How old are you?",
+  "Name girl, boy, cat, friend."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! What's your name? Let's meet Our Team and their friends!",
+   "title": "Family and friends",
+   "emoji": "👨‍👩‍👧‍👦"
+  },
+  {
+   "type": "anim",
+   "title": "Video: What's your name?",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Hello!",
+     "say": "Hello! What's your name?",
+     "emoji": "👋",
+     "dialect": "jo"
+    },
+    {
+     "kind": "title",
+     "text": "Malek",
+     "say": "Hi! My name's Malek. I'm six.",
+     "emoji": "👦",
+     "stop": {
+      "id": "g1en1-fam1-v1",
+      "type": "choice",
+      "prompt": "How old is Malek?",
+      "options": [
+       {
+        "text": "six"
+       },
+       {
+        "text": "five"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Hala",
+     "say": "Hello! My name's Hala. I'm five.",
+     "emoji": "👧"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "👧",
+       "text": "girl"
+      },
+      {
+       "emoji": "👦",
+       "text": "boy"
+      },
+      {
+       "emoji": "🐱",
+       "text": "cat"
+      },
+      {
+       "emoji": "🤝",
+       "text": "friend"
+      }
+     ],
+     "say": "Girl, boy, cat, friend.",
+     "stop": {
+      "id": "g1en1-fam1-v2",
+      "type": "choice",
+      "prompt": "🤝 is …",
+      "options": [
+       {
+        "text": "friend"
+       },
+       {
+        "text": "cat"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Friends",
+     "say": "Bill and Ann are my friends.",
+     "emoji": "🤝"
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! What's your name?",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "girl 👧   boy 👦   cat 🐱   friend 🤝",
+   "title": "New words",
+   "emoji": "📖"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "👧 Who's this?",
+    "options": [
+     {
+      "text": "girl"
+     },
+     {
+      "text": "boy"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-fam1-girl"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "👦 Who's this?",
+    "options": [
+     {
+      "text": "boy"
+     },
+     {
+      "text": "girl"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-fam1-boy"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🐱 What's this?",
+    "options": [
+     {
+      "text": "cat"
+     },
+     {
+      "text": "friend"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-fam1-cat"
+   }
+  },
+  {
+   "type": "say",
+   "text": "What's your name? — My name's Malek.\nHow old are you? — I'm six.",
+   "title": "My name's … I'm …",
+   "emoji": "🗣️"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What's your name?",
+    "options": [
+     {
+      "text": "My name's Hala."
+     },
+     {
+      "text": "I'm six."
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-fam1-name"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "How old are you?",
+    "options": [
+     {
+      "text": "I'm six."
+     },
+     {
+      "text": "My name's Bill."
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-fam1-old"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Boy or girl?",
+   "say": "Is it a boy or a girl? Sort the family.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Look again!",
+    "malek": "Malek is a boy.",
+    "hala": "Hala is a girl.",
+    "bill": "Bill is a boy.",
+    "ann": "Ann is a girl.",
+    "brother": "My brother is a boy.",
+    "sister": "My sister is a girl."
+   },
+   "tasks": [
+    {
+     "id": "boy",
+     "t": "boy"
+    },
+    {
+     "id": "girl",
+     "t": "girl"
+    }
+   ],
+   "bins": [
+    {
+     "id": "boy",
+     "e": "👦",
+     "t": "boy"
+    },
+    {
+     "id": "girl",
+     "e": "👧",
+     "t": "girl"
+    }
+   ],
+   "items": [
+    {
+     "id": "malek",
+     "e": "👦",
+     "t": "Malek",
+     "bin": "boy"
+    },
+    {
+     "id": "hala",
+     "e": "👧",
+     "t": "Hala",
+     "bin": "girl"
+    },
+    {
+     "id": "bill",
+     "e": "👦🏼",
+     "t": "Bill",
+     "bin": "boy"
+    },
+    {
+     "id": "ann",
+     "e": "👧🏼",
+     "t": "Ann",
+     "bin": "girl"
+    },
+    {
+     "id": "brother",
+     "e": "🧒🏻",
+     "t": "brother",
+     "bin": "boy"
+    },
+    {
+     "id": "sister",
+     "e": "👧🏽",
+     "t": "sister",
+     "bin": "girl"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete.",
+    "sentence": "My ___ Ann.",
+    "options": [
+     "name's",
+     "old"
+    ],
+    "answer": 0,
+    "id": "g1en1-fam1-fill"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Great! Now ask your friend: What's your name? How old are you?",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: Family and friends",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "👧 Who's this?",
+     "options": [
+      {
+       "text": "a girl"
+      },
+      {
+       "text": "a boy"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-fam1-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "My ___ Malek.",
+     "options": [
+      {
+       "text": "name's"
+      },
+      {
+       "text": "six"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-fam1-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "How old are you?",
+     "options": [
+      {
+       "text": "I'm six."
+      },
+      {
+       "text": "I'm Hala."
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-fam1-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "🐱 What's this?",
+     "options": [
+      {
+       "text": "a cat"
+      },
+      {
+       "text": "a friend"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-fam1-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "👦 This is a girl.",
+     "answer": false,
+     "id": "g1en1-fam1-quiz-5"
+    }
+   ]
+  }
+ ]
+}

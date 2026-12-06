@@ -1,0 +1,351 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Make finger puppets and present the family.",
+  "Review all family words.",
+  "Say: This is my …"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! Let's make finger puppets of a family!",
+   "title": "Project",
+   "emoji": "🧤"
+  },
+  {
+   "type": "anim",
+   "title": "Video: My family puppets",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Finger puppets",
+     "say": "Let's make finger puppets!",
+     "emoji": "🧤",
+     "dialect": "jo"
+    },
+    {
+     "kind": "title",
+     "text": "This is my mum.",
+     "say": "This is my mum. This is my dad.",
+     "emoji": "👩",
+     "stop": {
+      "id": "g1en1-proj1-v1",
+      "type": "choice",
+      "prompt": "👨 is …",
+      "options": [
+       {
+        "text": "dad"
+       },
+       {
+        "text": "mum"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "👦",
+       "text": "boy"
+      },
+      {
+       "emoji": "👧",
+       "text": "girl"
+      },
+      {
+       "emoji": "🤝",
+       "text": "friend"
+      },
+      {
+       "emoji": "🐱",
+       "text": "cat"
+      }
+     ],
+     "say": "Boy, girl, friend, cat.",
+     "stop": {
+      "id": "g1en1-proj1-v2",
+      "type": "choice",
+      "prompt": "🐱 is a …",
+      "options": [
+       {
+        "text": "cat"
+       },
+       {
+        "text": "friend"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "👩",
+       "text": "mum"
+      },
+      {
+       "emoji": "👨",
+       "text": "dad"
+      },
+      {
+       "emoji": "👦",
+       "text": "brother"
+      },
+      {
+       "emoji": "👧",
+       "text": "sister"
+      }
+     ],
+     "say": "Mum, dad, brother, sister."
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! Show your puppets.",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "Make a puppet: mum, dad, brother, sister. Show your puppets and say: This is my mum. This is my dad.",
+   "title": "Finger puppets",
+   "emoji": "🧤"
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Family and pets",
+   "say": "Is it family or a pet? Sort the pictures.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Look again!",
+    "mum": "This is my mum.",
+    "dad": "This is my dad.",
+    "sis": "This is my sister.",
+    "bro": "This is my brother.",
+    "cat": "This is my cat.",
+    "fish": "This is my fish."
+   },
+   "tasks": [
+    {
+     "id": "family",
+     "t": "family"
+    },
+    {
+     "id": "pet",
+     "t": "pet"
+    }
+   ],
+   "bins": [
+    {
+     "id": "family",
+     "e": "👨‍👩‍👧‍👦",
+     "t": "family"
+    },
+    {
+     "id": "pet",
+     "e": "🐾",
+     "t": "pet"
+    }
+   ],
+   "items": [
+    {
+     "id": "mum",
+     "e": "👩",
+     "t": "mum",
+     "bin": "family"
+    },
+    {
+     "id": "dad",
+     "e": "👨",
+     "t": "dad",
+     "bin": "family"
+    },
+    {
+     "id": "sis",
+     "e": "👧",
+     "t": "sister",
+     "bin": "family"
+    },
+    {
+     "id": "bro",
+     "e": "👦",
+     "t": "brother",
+     "bin": "family"
+    },
+    {
+     "id": "cat",
+     "e": "🐱",
+     "t": "cat",
+     "bin": "pet"
+    },
+    {
+     "id": "fish",
+     "e": "🐟",
+     "t": "fish",
+     "bin": "pet"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "👨 Who's this?",
+    "options": [
+     {
+      "text": "This is my dad."
+     },
+     {
+      "text": "This is my cat."
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-proj1-who"
+   }
+  },
+  {
+   "type": "say",
+   "text": "boy, brother, cat, dad, friend, girl, mum, sister",
+   "title": "Picture dictionary",
+   "emoji": "📒"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "boy",
+      "👦"
+     ],
+     [
+      "girl",
+      "👧"
+     ],
+     [
+      "cat",
+      "🐱"
+     ],
+     [
+      "friend",
+      "🤝"
+     ]
+    ],
+    "id": "g1en1-proj1-pd"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🤝 What's this?",
+    "options": [
+     {
+      "text": "friend"
+     },
+     {
+      "text": "brother"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-proj1-friend"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make the word: cat",
+    "items": [
+     "c",
+     "a",
+     "t"
+    ],
+    "id": "g1en1-proj1-spell"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Show your finger puppets to your family!",
+   "title": "Well done!",
+   "emoji": "🏆"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: Project",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🐱 is a …",
+     "options": [
+      {
+       "text": "pet"
+      },
+      {
+       "text": "brother"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-proj1-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "👩 Who's this?",
+     "options": [
+      {
+       "text": "This is my mum."
+      },
+      {
+       "text": "This is my dad."
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-proj1-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "👧 is a …",
+     "options": [
+      {
+       "text": "girl"
+      },
+      {
+       "text": "boy"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-proj1-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "🤝 is my …",
+     "options": [
+      {
+       "text": "friend"
+      },
+      {
+       "text": "cat"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-proj1-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "A cat is a pet.",
+     "answer": true,
+     "id": "g1en1-proj1-quiz-5"
+    }
+   ]
+  }
+ ]
+}

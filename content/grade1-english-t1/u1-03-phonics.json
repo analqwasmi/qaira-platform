@@ -1,0 +1,457 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Hear the first sound of words with s, d, c, a.",
+  "Match the letters to their sounds.",
+  "Trace s, d, c, a."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! Let's listen to sounds: s, d, c, a!",
+   "title": "Phonics",
+   "emoji": "🔤"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Ss Dd Cc Aa",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Phonics",
+     "say": "Let's listen to sounds!",
+     "emoji": "🔤",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "☀️",
+       "text": "sun"
+      },
+      {
+       "emoji": "6️⃣",
+       "text": "six"
+      },
+      {
+       "emoji": "🎤",
+       "text": "sing"
+      }
+     ],
+     "say": "s, s, sun. s, s, six. s, s, sing.",
+     "stop": {
+      "id": "g1en1-ph1-v1",
+      "type": "choice",
+      "prompt": "☀️ sun starts with …",
+      "options": [
+       {
+        "text": "s"
+       },
+       {
+        "text": "d"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "👨",
+       "text": "dad"
+      },
+      {
+       "emoji": "🪆",
+       "text": "doll"
+      },
+      {
+       "emoji": "🦆",
+       "text": "duck"
+      }
+     ],
+     "say": "d, d, dad. d, d, doll. d, d, duck."
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🐱",
+       "text": "cat"
+      },
+      {
+       "emoji": "🧢",
+       "text": "cap"
+      },
+      {
+       "emoji": "☕",
+       "text": "cup"
+      }
+     ],
+     "say": "c, c, cat. c, c, cap. c, c, cup."
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🍎",
+       "text": "apple"
+      },
+      {
+       "emoji": "🐜",
+       "text": "ant"
+      },
+      {
+       "emoji": "➡️",
+       "text": "arrow"
+      }
+     ],
+     "say": "a, a, apple. a, a, ant. a, a, arrow.",
+     "stop": {
+      "id": "g1en1-ph1-v2",
+      "type": "choice",
+      "prompt": "🍎 apple starts with …",
+      "options": [
+       {
+        "text": "a"
+       },
+       {
+        "text": "c"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! Let's sort the sounds.",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "Ss: sing, sister, six, sun\nDd: dad, dig, doll, duck",
+   "title": "Ss  Dd",
+   "emoji": "🔤"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "☀️ sun starts with …",
+    "options": [
+     {
+      "text": "s"
+     },
+     {
+      "text": "d"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-ph1-s"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🦆 duck starts with …",
+    "options": [
+     {
+      "text": "d"
+     },
+     {
+      "text": "s"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-ph1-d"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: s or d?",
+   "say": "Listen to the first sound. Put each word with its letter.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Listen to the first sound again!",
+    "sun": "Sun starts with s.",
+    "six": "Six starts with s.",
+    "sing": "Sing starts with s.",
+    "dad": "Dad starts with d.",
+    "doll": "Doll starts with d.",
+    "duck": "Duck starts with d."
+   },
+   "tasks": [
+    {
+     "id": "s",
+     "t": "Ss"
+    },
+    {
+     "id": "d",
+     "t": "Dd"
+    }
+   ],
+   "bins": [
+    {
+     "id": "s",
+     "e": "Ss",
+     "t": ""
+    },
+    {
+     "id": "d",
+     "e": "Dd",
+     "t": ""
+    }
+   ],
+   "items": [
+    {
+     "id": "sun",
+     "e": "☀️",
+     "t": "sun",
+     "bin": "s"
+    },
+    {
+     "id": "six",
+     "e": "6️⃣",
+     "t": "six",
+     "bin": "s"
+    },
+    {
+     "id": "sing",
+     "e": "🎤",
+     "t": "sing",
+     "bin": "s"
+    },
+    {
+     "id": "dad",
+     "e": "👨",
+     "t": "dad",
+     "bin": "d"
+    },
+    {
+     "id": "doll",
+     "e": "🪆",
+     "t": "doll",
+     "bin": "d"
+    },
+    {
+     "id": "duck",
+     "e": "🦆",
+     "t": "duck",
+     "bin": "d"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "Cc: cap, cat, cup, cut\nAa: Ann, ant, apple, arrow",
+   "title": "Cc  Aa",
+   "emoji": "🔤"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🐱 cat starts with …",
+    "options": [
+     {
+      "text": "c"
+     },
+     {
+      "text": "a"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-ph1-c"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🍎 apple starts with …",
+    "options": [
+     {
+      "text": "a"
+     },
+     {
+      "text": "c"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-ph1-a"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: c or a?",
+   "say": "Listen to the first sound. Put each word with its letter.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Listen to the first sound again!",
+    "cap": "Cap starts with c.",
+    "cat": "Cat starts with c.",
+    "cup": "Cup starts with c.",
+    "ant": "Ant starts with a.",
+    "apple": "Apple starts with a.",
+    "arrow": "Arrow starts with a."
+   },
+   "tasks": [
+    {
+     "id": "c",
+     "t": "Cc"
+    },
+    {
+     "id": "a",
+     "t": "Aa"
+    }
+   ],
+   "bins": [
+    {
+     "id": "c",
+     "e": "Cc",
+     "t": ""
+    },
+    {
+     "id": "a",
+     "e": "Aa",
+     "t": ""
+    }
+   ],
+   "items": [
+    {
+     "id": "cap",
+     "e": "🧢",
+     "t": "cap",
+     "bin": "c"
+    },
+    {
+     "id": "cat",
+     "e": "🐱",
+     "t": "cat",
+     "bin": "c"
+    },
+    {
+     "id": "cup",
+     "e": "☕",
+     "t": "cup",
+     "bin": "c"
+    },
+    {
+     "id": "ant",
+     "e": "🐜",
+     "t": "ant",
+     "bin": "a"
+    },
+    {
+     "id": "apple",
+     "e": "🍎",
+     "t": "apple",
+     "bin": "a"
+    },
+    {
+     "id": "arrow",
+     "e": "➡️",
+     "t": "arrow",
+     "bin": "a"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make the word: sun",
+    "items": [
+     "s",
+     "u",
+     "n"
+    ],
+    "id": "g1en1-ph1-spell"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Super! You know s, d, c and a!",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: Phonics",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "6️⃣ six starts with …",
+     "options": [
+      {
+       "text": "s"
+      },
+      {
+       "text": "d"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-ph1-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "👨 dad starts with …",
+     "options": [
+      {
+       "text": "d"
+      },
+      {
+       "text": "c"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-ph1-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "🧢 cap starts with …",
+     "options": [
+      {
+       "text": "c"
+      },
+      {
+       "text": "a"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-ph1-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "🐜 ant starts with …",
+     "options": [
+      {
+       "text": "a"
+      },
+      {
+       "text": "s"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-ph1-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "🦆 duck starts with s.",
+     "answer": false,
+     "id": "g1en1-ph1-quiz-5"
+    }
+   ]
+  }
+ ]
+}

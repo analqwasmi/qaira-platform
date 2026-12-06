@@ -1,0 +1,315 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Blend sounds to read CVC words with e, a, i.",
+  "Order letters to write CVC words."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! Let's put sounds together to read words!",
+   "title": "Phonics",
+   "emoji": "🔤"
+  },
+  {
+   "type": "anim",
+   "title": "Video: e-a-i words",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Phonics",
+     "say": "Let's put sounds together!",
+     "emoji": "🔤",
+     "dialect": "jo"
+    },
+    {
+     "kind": "build",
+     "parts": [
+      "c",
+      "a",
+      "t"
+     ],
+     "text": "cat",
+     "emoji": "🐱",
+     "say": "c, a, t. Cat!",
+     "dur": 4.5
+    },
+    {
+     "kind": "build",
+     "parts": [
+      "r",
+      "e",
+      "d"
+     ],
+     "text": "red",
+     "emoji": "🔴",
+     "say": "r, e, d. Red!",
+     "dur": 4.5,
+     "stop": {
+      "id": "g1en1-ph4-v1",
+      "type": "choice",
+      "prompt": "r, e, d is …",
+      "options": [
+       {
+        "text": "red"
+       },
+       {
+        "text": "bed"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "build",
+     "parts": [
+      "s",
+      "i",
+      "t"
+     ],
+     "text": "sit",
+     "emoji": "🪑",
+     "say": "s, i, t. Sit!",
+     "dur": 4.5
+    },
+    {
+     "kind": "build",
+     "parts": [
+      "m",
+      "a",
+      "p"
+     ],
+     "text": "map",
+     "emoji": "🗺️",
+     "say": "m, a, p. Map!",
+     "dur": 4.5,
+     "stop": {
+      "id": "g1en1-ph4-v2",
+      "type": "choice",
+      "prompt": "m, a, p is …",
+      "options": [
+       {
+        "text": "map"
+       },
+       {
+        "text": "mat"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! Now you make words.",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "r-e-d → red 🔴\nc-a-t → cat 🐱\nm-a-t → mat 🟫\ns-i-t → sit 🪑\nw-e-b → web 🕸️\nb-e-d → bed 🛏️",
+   "title": "Sound and say",
+   "emoji": "🔤"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "🐱 Make the word: cat",
+    "items": [
+     "c",
+     "a",
+     "t"
+    ],
+    "id": "g1en1-ph4-cat"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "🕸️ Make the word: web",
+    "items": [
+     "w",
+     "e",
+     "b"
+    ],
+    "id": "g1en1-ph4-web"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "🪑 Make the word: sit",
+    "items": [
+     "s",
+     "i",
+     "t"
+    ],
+    "id": "g1en1-ph4-sit"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Read: b-e-d",
+    "options": [
+     {
+      "emoji": "🛏️",
+      "text": "bed"
+     },
+     {
+      "emoji": "🐱",
+      "text": "cat"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-ph4-read"
+   }
+  },
+  {
+   "type": "say",
+   "text": "s-a-d → sad 😢\nc-a-p → cap 🧢\nm-a-p → map 🗺️\nt-a-p → tap 🚰\nb-a-t → bat 🦇\nw-e-t → wet 💦",
+   "title": "Listen, order and write",
+   "emoji": "🔤"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "🗺️ Make the word: map",
+    "items": [
+     "m",
+     "a",
+     "p"
+    ],
+    "id": "g1en1-ph4-map"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "😢 Make the word: sad",
+    "items": [
+     "s",
+     "a",
+     "d"
+    ],
+    "id": "g1en1-ph4-sad"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "💦 Make the word: wet",
+    "items": [
+     "w",
+     "e",
+     "t"
+    ],
+    "id": "g1en1-ph4-wet"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Read: c-a-p",
+    "options": [
+     {
+      "emoji": "🧢",
+      "text": "cap"
+     },
+     {
+      "emoji": "🗺️",
+      "text": "map"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-ph4-read2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Super! You can read words!",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: Phonics",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "r-e-d is …",
+     "options": [
+      {
+       "text": "red"
+      },
+      {
+       "text": "bed"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-ph4-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "🦇 is …",
+     "options": [
+      {
+       "text": "bat"
+      },
+      {
+       "text": "tap"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-ph4-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "🕸️ is …",
+     "options": [
+      {
+       "text": "web"
+      },
+      {
+       "text": "wet"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-ph4-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "🗺️ is …",
+     "options": [
+      {
+       "text": "map"
+      },
+      {
+       "text": "mat"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-ph4-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "s-i-t is sit.",
+     "answer": true,
+     "id": "g1en1-ph4-quiz-5"
+    }
+   ]
+  }
+ ]
+}

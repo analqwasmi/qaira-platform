@@ -47,6 +47,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g1-english-t1", format: "lesson", title: { ar: "اللغة الإنجليزيّة · الصف الأول · الفصل الأول", en: "Grade 1 English · Semester 1" }, subject: { ar: "لغة إنجليزية", en: "English" },
+    grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 300,
+    summary: { ar: "كتاب Team Together للصف الأول، الفصل الأول، بالترتيب: الترحيب والألوان والأعداد، والعائلة والأصدقاء، وحقيبتي المدرسيّة، وصفّنا، ولعبتي المفضّلة، ونادي التعلّم. أنشطة باليد: يحزم الطفل حقيبته المدرسيّة ويترك الألعاب في البيت، ويلمس أشياء صفّ حقيقيّ ويرتّبه كما تطلب المعلّمة (على الكرسيّ، على الطاولة، على الأرض)، ويلوّن ألعابه باللون الذي يسمعه، وكلّ درس بقصّة وأغنية وفيديو من QAIRA.", en: "Team Together Grade 1, semester 1, in order: welcome, colours and numbers, family and friends, my school bag, our classroom, my favourite toy and the Learning Club. Hands-on activities: pack the school bag and leave the toys at home, touch a real classroom and tidy it as the teacher says (on the chair, on the desk, on the floor), paint the toys the colour you hear, with a story, a song and a QAIRA-made video." },
+    objectives: [{ ar: "يسمّي أفراد العائلة وأدوات المدرسة وأشياء الصفّ والألعاب", en: "Family, school things, classroom and toy words" }, { ar: "يستعمل My name's / I've got / It's a / on / What colour is it?", en: "My name's, I've got, It's a, on, What colour is it?" }, { ar: "يميّز الأصوات ويقرأ كلمات CVC", en: "Initial sounds and CVC words" }],
+    sample: true,
+  },
+  {
     slug: "g1-english-t2", format: "lesson", title: { ar: "اللغة الإنجليزيّة · الصف الأول · الفصل الثاني", en: "Grade 1 English · Semester 2" }, subject: { ar: "لغة إنجليزية", en: "English" },
     grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 300,
     summary: { ar: "كتاب Team Together للصف الأول، الفصل الثاني، بالترتيب: جسمي، والملابس، والحيوانات، والطعام، ونادي التعلّم. لكلّ وحدة درس كلمات وقواعد، وقصّة بقيمتها وأغنيتها، ودرس أصوات يصنّف فيه الطفل الكلمات حسب صوتها الأوّل، ومشروع تفاعليّ: يبني صديقاً مضحكاً جزءاً جزءاً، ويُلبس دمية ورقيّة، ويصنّف الحيوانات والطعام وإشارات المرور، وكلّ درس بفيديو من QAIRA.", en: "Team Together Grade 1, semester 2, in order: my body, clothes, animals, food and the Learning Club. Each unit has words and grammar, a story with its value and song, phonics where the child sorts words by their first sound, and an interactive project: build a funny friend part by part, dress a paper doll, sort animals, food and road signs, with a QAIRA-made video per lesson." },

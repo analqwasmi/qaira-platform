@@ -1,0 +1,302 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Name classroom objects: bag, eraser, pen, ruler.",
+  "Say what you've got: I've got …"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! What's in your school bag? Let's see!",
+   "title": "My school bag",
+   "emoji": "🎒"
+  },
+  {
+   "type": "anim",
+   "title": "Video: My school bag",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "My school bag",
+     "say": "What's in my school bag?",
+     "emoji": "🎒",
+     "dialect": "jo"
+    },
+    {
+     "kind": "word",
+     "emoji": "🖊️",
+     "text": "pen",
+     "say": "I've got a pen.",
+     "stop": {
+      "id": "g1en1-bag1-v1",
+      "type": "choice",
+      "prompt": "🖊️ What's this?",
+      "options": [
+       {
+        "text": "pen"
+       },
+       {
+        "text": "ruler"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "word",
+     "emoji": "📏",
+     "text": "ruler",
+     "say": "I've got a ruler."
+    },
+    {
+     "kind": "word",
+     "emoji": "🧽",
+     "text": "eraser",
+     "say": "I've got an eraser.",
+     "stop": {
+      "id": "g1en1-bag1-v2",
+      "type": "choice",
+      "prompt": "🧽 What's this?",
+      "options": [
+       {
+        "text": "eraser"
+       },
+       {
+        "text": "bag"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Ready!",
+     "say": "My school bag is ready for school!",
+     "emoji": "🎒"
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! Let's pack the bag.",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "pen 🖊️   eraser 🧽   ruler 📏   bag 🎒",
+   "title": "New words",
+   "emoji": "📖"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🖊️ What's this?",
+    "options": [
+     {
+      "text": "pen"
+     },
+     {
+      "text": "ruler"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-bag1-pen"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "📏 What's this?",
+    "options": [
+     {
+      "text": "ruler"
+     },
+     {
+      "text": "bag"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-bag1-ruler"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🎒 What's this?",
+    "options": [
+     {
+      "text": "bag"
+     },
+     {
+      "text": "pen"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-bag1-bag"
+   }
+  },
+  {
+   "type": "say",
+   "text": "I've got a pen.\nI've got a ruler.\nI've got an eraser.",
+   "title": "I've got …",
+   "emoji": "🎒"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🖊️ I've got a …",
+    "options": [
+     {
+      "text": "pen"
+     },
+     {
+      "text": "bag"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-bag1-got"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "bag",
+   "title": "My activity: Pack my bag",
+   "say": "Let's pack the school bag! Put the school things in the bag. Toys stay at home!",
+   "msgs": {
+    "pen": "I've got a pen.",
+    "pencil": "I've got a pencil.",
+    "ruler": "I've got a ruler.",
+    "eraser": "I've got an eraser.",
+    "no-ball": "A ball is a toy. It isn't for school!",
+    "no-teddy": "A teddy is a toy. It isn't for school!"
+   },
+   "tasks": [
+    {
+     "id": "pen",
+     "t": "pen"
+    },
+    {
+     "id": "pencil",
+     "t": "pencil"
+    },
+    {
+     "id": "ruler",
+     "t": "ruler"
+    },
+    {
+     "id": "eraser",
+     "t": "eraser"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete.",
+    "sentence": "I've got a ___. 📏",
+    "options": [
+     "ruler",
+     "pen"
+    ],
+    "answer": 0,
+    "id": "g1en1-bag1-fill"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make the word: pen",
+    "items": [
+     "p",
+     "e",
+     "n"
+    ],
+    "id": "g1en1-bag1-spell"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Great! Tell your friend: I've got a pen!",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: My school bag",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🖊️ What's this?",
+     "options": [
+      {
+       "text": "pen"
+      },
+      {
+       "text": "eraser"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-bag1-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "I've ___ a ruler.",
+     "options": [
+      {
+       "text": "got"
+      },
+      {
+       "text": "name"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-bag1-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "🎒 What's this?",
+     "options": [
+      {
+       "text": "bag"
+      },
+      {
+       "text": "ruler"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-bag1-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "A ball is …",
+     "options": [
+      {
+       "text": "a toy"
+      },
+      {
+       "text": "for school"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-bag1-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "📏 This is a ruler.",
+     "answer": true,
+     "id": "g1en1-bag1-quiz-5"
+    }
+   ]
+  }
+ ]
+}
