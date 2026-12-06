@@ -127,6 +127,153 @@
    ]
   },
   {
+   "type": "life",
+   "title": "لافتة الدكّانة",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "شوفوا اللافتة على الدكّانة! مين بيقرأ؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u2-10-review-01"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "مكتوب: دكّان. فيها دال ونون.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏪",
+      "t": "دُكّان",
+      "look": "sign"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u2-10-review-02"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "وعلى الباب: رز وسمن. فيهم راء وسين ونون!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🍚",
+        "t": "رز"
+       },
+       {
+        "e": "🧈",
+        "t": "سمن"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "في كلمةِ «سمن» حرفُ:",
+      "options": [
+       {
+        "text": "السين"
+       },
+       {
+        "text": "الدال"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u2-10-review-1"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u2-10-review-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "صرتوا تقرأوا اللافتات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u2-10-review-04"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "question",
    "q": {
     "type": "choice",

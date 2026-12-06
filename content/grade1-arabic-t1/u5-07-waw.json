@@ -173,6 +173,180 @@
    ]
   },
   {
+   "type": "life",
+   "title": "صيد الواو",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "يلّا نلعب لعبة صيد الحروف! مين بيلاقي حرف الواو حوالينا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u5-07-waw-01"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "لقيته! بكلمة وردة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌹",
+      "t": "وردة"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u5-07-waw-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "وأنا لقيته بكلمة ورق، وبكلمة أسد وحيد كمان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🍃",
+        "t": "ورق"
+       },
+       {
+        "e": "🦁",
+        "t": "أسد وحيد"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u5-07-waw-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "شاطرين! أي كلمة فيها حرف الواو؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ كلمةٍ فيها حرفُ الواو؟",
+      "options": [
+       {
+        "text": "وردة"
+       },
+       {
+        "text": "شمس"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u5-07-waw-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u5-07-waw-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "الواو ما بتتّصل باللي بعدها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u5-07-waw-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "تعرّفنا الواوَ حرفَ مدّ. واليوم نتعرّفُ الواوَ الذي يقبلُ الحركاتِ والسكون:  وَ  وُ  وِ  وْ  — له شكلٌ واحد ولا يتّصلُ بما بعده.",
    "title": "لَهُ شَكْلٌ وَاحِدٌ",

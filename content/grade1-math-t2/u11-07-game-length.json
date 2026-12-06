@@ -43,6 +43,144 @@
    ]
   },
   {
+   "type": "life",
+   "title": "لعبة القياس",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "اختار دائرة، ودوّر على الإشي اللي فيها وقيسه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-07-game-length-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "الدائرة فيها ممحاة. طولها مكعّبين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧽",
+      "t": "2 🧊"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-07-game-length-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "والمسطرة طولها عشر مكعّبات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📏",
+      "t": "10 🧊"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "الأطول:",
+      "options": [
+       {
+        "text": "المسطرة"
+       },
+       {
+        "text": "الممحاة"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-matht2-u11-07-game-length-1"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-07-game-length-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو، لوّنوا الدائرة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-07-game-length-04"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "question",
    "q": {
     "type": "number",

@@ -76,6 +76,188 @@
    ]
   },
   {
+   "type": "life",
+   "title": "دكّان الألعاب",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "اللعبة بخمسة وتمانين قرش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u10-07-use-coins-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "بدفع خمسين، وعشرين، وعشرة، وخمسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🪙",
+        "t": "50"
+       },
+       {
+        "e": "🪙",
+        "t": "20"
+       },
+       {
+        "e": "🪙",
+        "t": "10"
+       },
+       {
+        "e": "🪙",
+        "t": "5"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u10-07-use-coins-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "خمسين وعشرين سبعين، وعشرة تمانين، وخمسة خمسة وتمانين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧸",
+      "t": "85 قرشاً"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u10-07-use-coins-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "بالزبط!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "50 + 20 + 10 + 5 = ؟ قرشاً",
+      "options": [
+       {
+        "text": "85"
+       },
+       {
+        "text": "75"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-matht2-u10-07-use-coins-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u10-07-use-coins-04"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "شكراً عمّو!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u10-07-use-coins-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "ما القطعُ النقديّةُ اللازمةُ لشراءِ اللعبةِ التي ثمنُها 85 قرشاً؟",
    "title": "أَسْتَكْشِفُ",

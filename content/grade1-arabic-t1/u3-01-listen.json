@@ -112,6 +112,172 @@
    ]
   },
   {
+   "type": "life",
+   "title": "نظافة الحارة",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "يوم الجمعة الجيران بنظّفوا الحارة. يلّا نساعد!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-01-listen-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "أنا بلمّ الأوراق عن الرصيف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧹",
+      "t": "ننظّفُ الشارع"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-01-listen-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "وأنا بحطّ القناني بحاوية التدوير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "♻️",
+      "t": "حاوية"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-01-listen-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "الحارة النظيفة بتفرّح الكل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أين نضعُ القمامة؟",
+      "options": [
+       {
+        "text": "في الحاوية"
+       },
+       {
+        "text": "على الرصيف"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u3-01-listen-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-01-listen-04"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "صارت الحارة بتلمع!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-01-listen-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "لمّا نسمع، بنقعد بهدوء وما بنقاطع اللي بحكي.",
    "title": "آدَابُ الِاسْتِمَاعِ",

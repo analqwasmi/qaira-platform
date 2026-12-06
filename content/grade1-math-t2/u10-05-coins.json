@@ -95,6 +95,205 @@
    ]
   },
   {
+   "type": "life",
+   "title": "مصروف المدرسة",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "هاد مصروفكم: قروش أردنيّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u10-05-coins-01"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "القرش نحاسي وصغير، والعشرة قروش أكبر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🪙",
+        "t": "قرش"
+       },
+       {
+        "e": "🪙",
+        "t": "10 قروش"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u10-05-coins-02"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "القلم بعشرة قروش، باخد القطعة اللي عليها عشرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✏️",
+      "t": "10 قروش"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u10-05-coins-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "شاطر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "قلمٌ ثمنُه 10 قروش. أيُّ قطعةٍ أدفع؟",
+      "options": [
+       {
+        "text": "10 قروش"
+       },
+       {
+        "text": "قرش"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-matht2-u10-05-coins-1"
+     },
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u10-05-coins-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "وفّروا شوي بالحصّالة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u10-05-coins-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "أيُّ القطعتين النقديّتين أختارُ لأشتريَ قلمَ الرصاصِ الذي ثمنُه 10 قروش؟",
    "title": "أَسْتَكْشِفُ",

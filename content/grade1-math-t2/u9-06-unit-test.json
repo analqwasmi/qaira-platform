@@ -64,6 +64,164 @@
    ]
   },
   {
+   "type": "life",
+   "title": "مراجعة بالمطبخ",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "قسمت الكيكة لأربع قطع متطابقة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u9-06-unit-test-01"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "كل قطعة ربع، وقطعتين نص الكيكة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎂",
+      "t": "¼ ، ½"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u9-06-unit-test-02"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "والخبزة قسمناها لجزأين: نص ونص.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🫓",
+      "t": "½"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "الربعُ جزءٌ واحدٌ من:",
+      "options": [
+       {
+        "text": "جزأين"
+       },
+       {
+        "text": "أربعةِ أجزاء"
+       }
+      ],
+      "answer": 1,
+      "id": "life-g1-matht2-u9-06-unit-test-1"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u9-06-unit-test-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "جاهزين للامتحان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u9-06-unit-test-04"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "question",
    "q": {
     "type": "truefalse",

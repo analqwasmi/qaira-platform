@@ -65,6 +65,172 @@
    ]
   },
   {
+   "type": "life",
+   "title": "صناديق البرتقال",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "عندي تلات صناديق برتقال، بكل صندوق عشرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u6-01-add-tens-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "يعني تلاتين! وجبت أربع صناديق كمان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📦",
+      "t": "30 + 40"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u6-01-add-tens-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "تلات عشرات وأربع عشرات سبع عشرات: سبعين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍊",
+      "t": "30 + 40 = 70"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u6-01-add-tens-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "جمع العشرات متل جمع الآحاد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "20 + 50 = ؟",
+      "options": [
+       {
+        "text": "70"
+       },
+       {
+        "text": "25"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-matht2-u6-01-add-tens-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u6-01-add-tens-04"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "سبعين برتقالة للعصير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u6-01-add-tens-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "إذا كانَ عددُ طلبةِ الصفِّ الأوّلِ في إحدى المدارسِ 20 طالباً، وعددُ طلبةِ الصفِّ الثاني 30 طالباً، فكم طالباً في الصفّين معاً؟",
    "title": "أَسْتَكْشِفُ",
