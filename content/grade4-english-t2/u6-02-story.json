@@ -100,6 +100,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "فيضان بالساحة",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "Oh no! The square is flooded!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-english-t2-u6-02-story-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "Be careful! The water is deep!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌊",
+      "t": "flood"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-english-t2-u6-02-story-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "Let's go home safely.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g4-english-t2-u6-02-story-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "شو يعني flood؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What is a flood?",
+      "options": [
+       {
+        "text": "فيضان"
+       },
+       {
+        "text": "ثلج"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-englisht2-u6-02-story-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g4-english-t2-u6-02-story-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "وصلنا بأمان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g4-english-t2-u6-02-story-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "1. Hey, Millie, let's do some work on our Social Studies project! It's about our town 150 years ago. I was at the library yesterday. I've got these books and these old maps.\n2. That's interesting! The train station and square were here 150 years ago, but the zoo and the shopping centre weren't. They're modern.\n3. Hey! Look at this map! 150 years ago, there was a river next to the square! There were a lot of rivers in our town 150 years ago! Where are they now? They're underground now, under the roads.\n4. On the news: '… there's a deep flood in the square, next to the restaurant. We don't know why …' Maybe the river is the problem. We must tell someone! Come on!",
    "title": "The flood in the square (1)",
