@@ -2,6 +2,7 @@
 /* Science virtual labs: a lesson step ("lab") where the child does the experiment on screen.
  * Each lab has a few tasks (chips at the bottom); «التالي» unlocks when they are all done.
  * Every sentence a lab says comes from the lesson JSON (s.msgs), so it has a recording like any other line. */
+import { Viewer, useSvgDrag } from "../Viewer";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { type Api, L, useLoop, Btn, Stage } from "./kit";
 import { LabRoom, Tree, Football, Ball, Plate } from "./props";
@@ -65,27 +66,34 @@ function ForceLab({ say, mark }: Api) {
     setX(n);
     if (Math.abs(v.current) < 6) { v.current = 0; setMoving(false); if (act.current) { mark(act.current); say(act.current); act.current = ""; } }
   });
-  const push = (k: "soft" | "hard") => { setX(120); v.current = k === "soft" ? 170 : 400; act.current = k; setHand({ x: 70, k: "push" }); setMoving(true); setTimeout(() => setHand(null), 500); };
-  const pull = () => { setX(440); v.current = -260; act.current = "pull"; setHand({ x: 60, k: "pull" }); setMoving(true); setTimeout(() => setHand(null), 1200); };
   const stop = () => { if (!moving) return; v.current = 0; setMoving(false); setHand({ x: x + 70, k: "stop" }); setTimeout(() => setHand(null), 700); mark("stop"); say("stop"); act.current = ""; };
+  /* the child moves the car by hand: the speed of the flick when the finger lifts sets the push or the pull */
+  const fl = useRef({ vx: 0, t: 0, d: 0 });
+  const grab = useSvgDrag((dx) => {
+    if (moving) return;
+    const now = performance.now(), dt = Math.max(8, now - fl.current.t) / 1000;
+    fl.current = { vx: 0.6 * fl.current.vx + 0.4 * (dx / dt), t: now, d: fl.current.d + dx };
+    setX(Math.max(70, Math.min(540, xr.current + dx)));
+  }, () => {
+    const { vx, d } = fl.current; fl.current = { vx: 0, t: 0, d: 0 };
+    if (moving || Math.abs(d) < 8) return;
+    if (vx > 0) { const hard = vx > 650; v.current = hard ? 400 : 170; act.current = hard ? "hard" : "soft"; setHand({ x: 70, k: "push" }); setTimeout(() => setHand(null), 500); }
+    else { v.current = -Math.min(320, Math.max(160, -vx * 0.5)); act.current = "pull"; setHand({ x: 60, k: "pull" }); setTimeout(() => setHand(null), 900); }
+    setMoving(true);
+  });
   const arrow = (x1: number, x2: number, c: string) => <g stroke={c} strokeWidth="7" strokeLinecap="round"><line x1={x1} y1="150" x2={x2} y2="150" /><path d={`M${x2} 150 l${x2 > x1 ? -14 : 14} -10 M${x2} 150 l${x2 > x1 ? -14 : 14} 10`} /></g>;
   return (<>
     <Stage>
       <LabRoom bench={240} id="frc" />
       {[1, 2, 3, 4, 5].map((i) => <line key={i} x1={i * 100} y1="240" x2={i * 100} y2="254" stroke="#5a3616" strokeWidth="2" />)}
       {act.current === "pull" && moving && <line x1="60" y1="222" x2={x - 60} y2="222" stroke="#444" strokeWidth="3" />}
-      <Car x={x} y={240} s={0.9} c="#e0634a" roll={x} id="frcar" />
+      <g {...grab} onClick={() => { if (moving) stop(); }}><rect x={x - 80} y={170} width={160} height={80} fill="transparent" /><Car x={x} y={240} s={0.9} c="#e0634a" roll={x} id="frcar" /></g>
       {hand?.k === "push" && arrow(30, 110, "#16a34a")}
       {hand?.k === "pull" && arrow(150, 40, "#2563eb")}
       {hand?.k === "stop" && arrow(hand.x + 60, hand.x - 10, "#dc2626")}
       {hand && <Plate x={300} y={40}>{hand.k === "push" ? "دفع" : hand.k === "pull" ? "سحب" : "إيقاف"}</Plate>}
     </Stage>
-    <div className="mt-4 flex flex-wrap justify-center gap-2">
-      <Btn onClick={() => push("soft")} disabled={moving}>دفعة خفيفة</Btn>
-      <Btn onClick={() => push("hard")} disabled={moving}>دفعة قويّة</Btn>
-      <Btn onClick={pull} disabled={moving}>أسحبُ بالخيط</Btn>
-      <Btn onClick={stop} disabled={!moving}>أوقفُها</Btn>
-    </div>
+    <p className="mt-3 text-center text-base text-slate">👆 ادفعِ السيّارةَ بإصبعك إلى الأمام (خفيفاً أو بقوّة)، أو اسحبها إلى الخلف، والمسها وهي تتحرّك لتوقفها.</p>
   </>);
 }
 
@@ -341,7 +349,7 @@ export function LabStepView({ s, lang, onNext }: { s: LabStep; lang: "ar" | "en"
       <div className="flex items-center justify-center gap-2"><span className="rounded-full bg-[#e0f2ff] px-4 py-1 text-sm font-bold text-[#1d6fa5]">{SOCIAL_LABS[s.kind] ? `🧭 ${L(lang, "نشاطي", "My activity")}` : `🔬 ${L(lang, "مختبري", "My lab")}`}</span></div>
       <h3 className="display mt-3 text-center text-3xl">{s.title}</h3>
       <p className="mx-auto mt-2 max-w-2xl text-center text-lg leading-relaxed">{s.say}</p>
-      <div className="mt-5">{SOCIAL_LABS[s.kind] ? SOCIAL_LABS[s.kind]({ ...api, mode: s.mode, bins: s.bins, items: s.items, has: (k) => k in s.msgs, lang }) : LABS[s.kind]?.(api)}</div>
+      <div className="mt-5"><Viewer label={L(lang, "ملء الشاشة", "Full screen")}>{SOCIAL_LABS[s.kind] ? SOCIAL_LABS[s.kind]({ ...api, mode: s.mode, bins: s.bins, items: s.items, has: (k) => k in s.msgs, lang }) : LABS[s.kind]?.(api)}</Viewer></div>
       {/* Grade 2 children read: the lab's spoken line is also shown (G2 science labs, or any step with caption). */}
       {line && (s.kind in G2_LABS || s.kind in G3_LABS || s.kind in G4_LABS || s.caption) && <p className="mx-auto mt-4 max-w-2xl rounded-2xl bg-[#fff7e0] px-4 py-3 text-center text-lg leading-relaxed">{line}</p>}
       <div className="mt-5 flex flex-wrap justify-center gap-2">

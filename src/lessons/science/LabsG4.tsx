@@ -2,6 +2,7 @@
 /* Grade 4 science virtual labs (term 2): light in straight lines, reflection, see-through materials, shadows,
  * day and night, the seasons, forces and friction, energy changes, a simple circuit, conductors and insulators.
  * Every line they say comes from the lesson JSON (msgs) and is shown as a caption, like the Grade 2 and 3 labs. */
+import { useSvgDrag } from "../Viewer";
 import { useEffect, useState, type ReactNode } from "react";
 import { type Api, useLoop, Btn, Stage } from "./kit";
 import { Globe, isDay } from "../globe";
@@ -143,33 +144,36 @@ function ShadowLab({ say, mark }: Api) {
 
 /* ------------------------------------------------------------------ spin: the Earth turns on its axis */
 function SpinLab({ say, mark, done }: Api) {
-  const [a, setA] = useState(0), [run, setRun] = useState(false), [hours, setHours] = useState(0), [turn, setTurn] = useState<number | null>(null);
+  const [a, setA] = useState(0), [run, setRun] = useState(false), [hours, setHours] = useState(0);
   const t = useClock(true);
   useLoop(run, (dt) => {
     setA((x) => Math.min(360, x + dt * 40));
     setHours((h) => Math.min(24, h + (dt * 40) / 15));
   });
-  useLoop(turn !== null, (dt) => setA((x) => { const n = x + dt * 60; if (turn !== null && n >= turn) { setTurn(null); return turn % 360; } return n; }));
   useEffect(() => { if (run && a >= 360) { setRun(false); setA(0); mark("full"); say("full"); } }, [run, a, mark, say]);
   /* the Sun is to the left; the face we look at is 50° east of the noon line, so most of the disc is lit and a crescent is in night */
   const centerLon = 36 + 30 - a, sun: [number, number] = [centerLon - 50, 0];
   const jo: [number, number] = [36, 31], day = isDay(jo, sun);
   const check = () => { mark(day ? "day" : "night"); say(day ? "day" : "night"); };
   const cx = 380, cy = 160, r = 120;
+  /* the child turns the Earth by hand: a drag to the right turns it eastward (as it really turns) */
+  const [turned, setTurned] = useState(false);
+  const spin = useSvgDrag((dx) => { if (run) return; setTurned(true); setA((x) => ((x + dx * 0.6) % 360 + 360) % 360); });
   return (<>
     <Stage h={320}>
       <Starfield w={600} h={320} id="spn" t={t} n={110} />
       <Sun x={-40} y={160} r={120} t={t} id="spn" />
       {[-90, -45, 0, 45, 90].map((d) => <line key={d} x1="85" y1={160 + d} x2={cx - Math.sqrt(Math.max(0, r * r - d * d)) - 4} y2={160 + d} stroke="#ffe08a" strokeOpacity={0.35 - Math.abs(d) / 400} strokeWidth="2" strokeDasharray="12 10" strokeDashoffset={-t * 30} />)}
       <line x1={cx + Math.sin(23.4 * Math.PI / 180) * (r + 30)} y1={cy - Math.cos(23.4 * Math.PI / 180) * (r + 30)} x2={cx - Math.sin(23.4 * Math.PI / 180) * (r + 30)} y2={cy + Math.cos(23.4 * Math.PI / 180) * (r + 30)} stroke="#f87171" strokeWidth="2.5" strokeDasharray="8 6" opacity=".9" />
-      <Globe cx={cx} cy={cy} r={r} center={[centerLon, 20]} sun={sun} id="spnG" tilt={23.4} marks={[{ lon: 36, lat: 31, label: "بلدي" }]} />
+      <g {...spin}><circle cx={cx} cy={cy} r={r + 6} fill="transparent" />
+        <Globe cx={cx} cy={cy} r={r} center={[centerLon, 20]} sun={sun} id="spnG" tilt={23.4} marks={[{ lon: 36, lat: 31, label: "بلدي" }]} /></g>
+      {!turned && <text x={cx} y={22} fill="#e2e8f0" fontSize="15" textAnchor="middle">👆 اسحبِ الأرضَ بإصبعك لتدور</text>}
       <text x={cx - 90} y="306" fill="#fde68a" fontSize="15" textAnchor="middle">☀️ نهار</text><text x={cx + 110} y="306" fill="#94a3b8" fontSize="15" textAnchor="middle">🌙 ليل</text>
       <g transform="translate(540 36)"><rect x="-52" y="-18" width="104" height="36" rx="18" fill="#0b1226" fillOpacity=".8" stroke="#fde68a" strokeOpacity=".4" />
         <text x="0" y="1" fill="#fff" fontSize="17" fontWeight="700" textAnchor="middle" dominantBaseline="central">⏱️ {Math.round(hours)} ساعة</text></g>
       {done.has("full") && <text x="540" y="76" fill="#86efac" fontSize="15" textAnchor="middle">دورةٌ كاملة = ٢٤ ساعة</text>}
     </Stage>
     <div className="mt-4 flex flex-wrap justify-center gap-2">
-      <Btn onClick={() => { if (!run && turn === null) setTurn(a + 45); }}>🔄 أديرُ الأرضَ قليلاً</Btn>
       <Btn on={run} onClick={() => { setA(0); setHours(0); setRun(true); }}>▶️ دورةٌ كاملة</Btn>
       <Btn onClick={check}>❓ ليلٌ أم نهارٌ في بلدي؟</Btn>
     </div>
