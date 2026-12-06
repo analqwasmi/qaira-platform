@@ -201,6 +201,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g1-islamic-t1", format: "lesson", title: { ar: "التربية الإسلاميّة · الصف الأول · الفصل الأول", en: "Grade 1 Islamic Studies · Term 1" }, subject: { ar: "تربية إسلامية", en: "Islamic studies" },
+    grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 270,
+    summary: { ar: "كتاب التربية الإسلاميّة للصف الأول، الفصل الأول، بالترتيب: اسم الله الخالق، والشّهادتان، وبسم الله أبدأ، والقرآن الكريم وآداب تلاوته، وسورتا الفاتحة والعصر مع قارئ المصحف (أستمع، أردّد، أحفظ) وتسميع بالميكروفون، وولادة النبيّ ﷺ ونسبه، وحديثا آداب الطعام والاستئذان، ونظافتي، وكلّ درس بفيديو ونشاط تصنيف من QAIRA.", en: "The Jordanian Grade 1 Islamic studies book, term 1, in order: God the Creator, the two testimonies, starting with Bismillah, the Quran and the manners of reciting it, Surat al-Fatiha and al-Asr on a Quran reader (listen, repeat, memorise) with a microphone recitation check, the Prophet's birth and lineage, hadiths on table manners and asking permission, and cleanliness, with a QAIRA-made video and a sorting activity per lesson (Arabic only)." },
+    objectives: [{ ar: "يتلو سورتي الفاتحة والعصر ويحفظهما غيباً", en: "Recite and memorise al-Fatiha and al-Asr" }, { ar: "ينطق الشّهادتين ويقول «بسم الله» عند كلّ عمل", en: "The two testimonies and saying Bismillah" }, { ar: "يلتزم بآداب الطعام والاستئذان والنظافة", en: "Table manners, asking permission, cleanliness" }],
+    sample: true,
+  },
+  {
     slug: "g1-islamic-t2", format: "lesson", title: { ar: "التربية الإسلاميّة · الصف الأول · الفصل الثاني", en: "Grade 1 Islamic Studies · Term 2" }, subject: { ar: "تربية إسلامية", en: "Islamic studies" },
     grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 260,
     summary: { ar: "كتاب التربية الإسلاميّة للصف الأول، الفصل الثاني، بالترتيب: سور الإخلاص والفلق والكوثر والناس مع قارئ المصحف (أستمع، أردّد، أحفظ) وتسميع بالميكروفون تضيء فيه الكلمات، وأركان الإسلام، والسيرة، والحديث الشريف، والأخلاق، وكلّ درس بفيديو من QAIRA.", en: "The Jordanian Grade 1 Islamic studies book, term 2, in order: four surahs on a Quran reader (listen, repeat, memorise) with a microphone recitation check that lights up each word, the pillars of Islam, the Prophet's life, a hadith and manners, with a QAIRA-made video per lesson (Arabic only)." },
