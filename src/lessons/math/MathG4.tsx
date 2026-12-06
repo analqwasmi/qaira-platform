@@ -9,6 +9,7 @@ import type { Question, G4FBars, G4Dots, G4Spin, G4Conv, G4Seq, G4IO } from "../
 import { speak } from "../speak";
 import { numWord } from "./MathQ";
 import { FracNum, MathText } from "./Frac";
+import { G2T1Extras, g2t1Body } from "./MathG2T1";
 
 type Q<T extends Question["type"]> = Extract<Question, { type: T }>;
 type P<T extends Question["type"]> = { q: Q<T>; lang: "ar" | "en"; done: boolean; onRight: () => void; onWrong: () => void };
@@ -402,6 +403,7 @@ export function G4Extras({ q }: { q: Question }) {
     {q.conv && <div className="mt-5"><ConvView c={q.conv} /></div>}
     {q.seq && q.type !== "seqfill" && <div className="mt-5"><SeqView s={q.seq} /></div>}
     {q.io && <div className="mt-5"><IOView io={q.io} /></div>}
+    <G2T1Extras q={q} />
   </>;
 }
 export function g4Body(q: Question, lang: "ar" | "en", done: boolean, onRight: () => void, onWrong: () => void): ReactNode | null {
@@ -414,6 +416,6 @@ export function g4Body(q: Question, lang: "ar" | "en", done: boolean, onRight: (
     case "dotset": return <DotSetQ q={q} {...p} />;
     case "seqfill": return <SeqFillQ q={q} {...p} />;
     case "iotable": return <IOTableQ q={q} {...p} />;
-    default: return null;
+    default: return g2t1Body(q, lang, done, onRight, onWrong);
   }
 }

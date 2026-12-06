@@ -11,6 +11,7 @@ import { ArrayView, ShareView, RulerView } from "./MathG2";
 import { VMulView, LongDivView, GridView, BarsView, VennView, FLineView, CalView, TblView, BagView } from "./MathG3";
 import { FBarsView, DecGridView, DotsView, SpinView, ConvView, SeqView, IOView } from "./MathG4";
 import { MathText } from "./Frac";
+import { PVView, Col3View, RoundView, TallyView, PLineView } from "./MathG2T1";
 
 const tileShadow = "inset 0 -1.2cqh 0 rgba(0,0,0,.16), 0 1cqh 0 rgba(0,0,0,.12)";
 const d = (s: number): CSSProperties => ({ animationDelay: `${s}s` });
@@ -306,6 +307,20 @@ export default function MathShot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
           {s.text && <Say p={p} delay={2}>{s.text}</Say>}
         </div>
       ) : null;
+    case "pv": case "col3": case "round": case "tally": case "pl": {
+      const pic = s.kind === "pv" && s.pv !== undefined ? <PVView n={s.pv} big delay={0.6} />
+        : s.kind === "col3" && s.col3 ? <Col3View {...s.col3} big delay={0.8} />
+        : s.kind === "round" && s.round ? <RoundView n={s.round.n} to={s.round.to} big delay={0.6} />
+        : s.kind === "tally" && s.tally ? <TallyView t={s.tally} big delay={0.6} />
+        : s.kind === "pl" && s.pl ? <PLineView {...s.pl} big delay={1.2} /> : null;
+      const late = s.kind === "col3" ? 7.5 : s.kind === "round" ? 3.4 : s.kind === "pv" ? 1.5 + ((s.pv ?? 0) % 10 + Math.floor((s.pv ?? 0) / 10) % 10 + Math.floor((s.pv ?? 0) / 100)) * 0.25 : 1 + (s.tally?.rows.reduce((a, r) => a + r.n, 0) ?? 0) * 0.25;
+      return pic ? (
+        <div className="flex h-full flex-col items-center justify-center gap-[4cqh] pl-[22cqh] pr-[3cqh]">
+          <div className="kv-pop">{pic}</div>
+          {s.text && <Say p={p} delay={late}>{s.text}</Say>}
+        </div>
+      ) : null;
+    }
     case "fbars": case "dgrid": case "dots": case "spin": case "conv": case "seq": case "io": {
       const pic = s.kind === "fbars" && s.fbars ? <FBarsView f={s.fbars} big delay={0.6} />
         : s.kind === "dgrid" && s.dgrid ? <DecGridView n={s.dgrid.n} of={s.dgrid.of} big delay={0.6} />

@@ -21,6 +21,11 @@ type QBase = { id: string; prompt: string; say?: string; audio?: string; image?:
   grid?: G3Grid; bars?: G3Bars; venn?: G3Venn; fline?: G3FLine; cal?: G3Cal; tbl?: G3Tbl; bag?: G3Bag;
   /* grade 4 maths pictures (src/lessons/math/MathG4.tsx) */
   fbars?: G4FBars; dgrid?: { n: number; of: 10 | 100 }; dots?: G4Dots; spin?: G4Spin; conv?: G4Conv; seq?: G4Seq; io?: G4IO;
+  /* grade 2 term 1 maths pictures (src/lessons/math/MathG2T1.tsx) */
+  pv?: number; pvHide?: boolean;                     /* n as base-ten blocks (pvHide = without the place-value chart) */
+  col3?: { a: number; b: number; op: "+" | "-" };    /* a ± b in a hundreds / tens / ones table, answer hidden */
+  tally?: G2Tally;                                   /* a tally table */
+  pl?: G2PLine;                                      /* a number line in tens / hundreds with a flag at `at` */
   quran?: boolean;                                   /* Islamic: options / sentence / order items are Quran text (Amiri Quran) */ };
 /** Something to sort: an emoji or a drawn shape, with a colour and a size (s/m/l). */
 export type Item = { e?: string; shape?: "circle" | "square" | "triangle" | "rect" | "star" | "hexagon" | "cube" | "cuboid" | "sphere" | "cylinder" | "cone" | "pyramid" | "pentagon"; color?: string; size?: "s" | "m" | "l" };
@@ -94,6 +99,11 @@ export type Question =
   | (QBase & { type: "decin"; answer: string; expr?: string })                   // type a decimal ("?" in expr is the box)
   | (QBase & { type: "dotset"; title?: string; xs: string[]; n: number[]; label?: string }) // stack the dots of a dot plot
   | (QBase & { type: "seqfill"; seq: number[]; hide: number[]; rule?: string; more?: boolean }) // type the missing terms of a pattern
+  | (QBase & { type: "pvmat"; target: number })                                  // drag hundreds flats, tens rods and ones cubes onto the mat
+  | (QBase & { type: "colcalc"; a: number; b: number; op: "+" | "-" })           // three-digit column working: carry / regroup by tapping, type each digit
+  | (QBase & { type: "round"; n: number; to: 10 | 100 })                         // roll the ball down the hill to the nearer ten / hundred
+  | (QBase & { type: "pline"; min: number; max: number; step: number; minor?: number; answer: number; tol?: number }) // drag the flag to the number
+  | (QBase & { type: "tally"; rows: { e: string; t: string; n: number }[] })     // count the pictures and draw each row's tally marks
   | (QBase & { type: "iotable"; rule: string; head: [string, string]; rows: [number, number][]; hide: number[] }) // complete the outputs of the machine
   | (QBase & { type: "barset"; title?: string; rows: { e?: string; t: string; n: number }[]; step?: number; max?: number; horiz?: boolean }) // draw the bars
   /* ---- Islamic education (src/lessons/quran) ---- */
@@ -133,11 +143,15 @@ export type Scene = {
   ldiv?: { a: number; b: number };        // ldiv: the working of b)a line by line, then the quotient
   grid?: G3Grid; bars?: G3Bars; venn?: G3Venn; fline?: G3FLine; cal?: G3Cal; tbl?: G3Tbl; bag?: G3Bag; // grid, bars, venn, fline, cal, tbl, bag
   fbars?: G4FBars; dgrid?: { n: number; of: 10 | 100 }; dots?: G4Dots; spin?: G4Spin; conv?: G4Conv; seq?: G4Seq; io?: G4IO; // grade 4 shots of the same names
+  pv?: number; col3?: { a: number; b: number; op: "+" | "-" }; round?: { n: number; to: 10 | 100 }; tally?: G2Tally; pl?: G2PLine; // grade 2 term 1: blocks, column working, rounding hill, tally
 };
 export type MathKind = "digit" | "count" | "frame" | "line" | "eq" | "cmp" | "blocks" | "pos" | "chart" | "train" | "pict" | "sort"
   | "col" | "clock" | "frac" | "coins" | "measure" | "shapes" | "arr" | "share" | "ruler"
   | "vmul" | "ldiv" | "grid" | "bars" | "venn" | "fline" | "cal" | "tbl" | "bag"
-  | "fbars" | "dgrid" | "dots" | "spin" | "conv" | "seq" | "io";
+  | "fbars" | "dgrid" | "dots" | "spin" | "conv" | "seq" | "io" | "pv" | "col3" | "round" | "tally" | "pl";
+export type G2PLine = { min: number; max: number; step: number; minor?: number; at?: number };
+/** A tally table: rows of things and how many (marks drawn in fives). */
+export type G2Tally = { title?: string; head?: [string, string, string]; rows: { e: string; t: string; n: number }[]; hideCounts?: boolean };
 
 export type Step =
   | { type: "say"; title?: string; text: string; say?: string; audio?: string; image?: string; emoji?: string; art?: string } // art = name of a QAIRA illustration (src/lessons/art)

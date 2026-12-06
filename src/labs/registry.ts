@@ -152,6 +152,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g2-math-t1", format: "lesson", title: { ar: "الرياضيات · الصف الثاني · الفصل الأول", en: "Grade 2 Maths · Term 1" }, subject: { ar: "رياضيات", en: "Maths" },
+    grades: { ar: "الصف الثاني", en: "Grade 2" }, minutes: 800,
+    summary: { ar: "كتاب الرياضيات للصف الثاني، الفصل الأول، بالترتيب: الأعداد ضمن ثلاث منازل، ومقارنة الأعداد وترتيبها وتقريبها، والجمع، والطرح، ومعالجة البيانات. أدوات باليد: يسحب الطفل قطع المئات والعشرات والآحاد إلى لوحة المنازل ليكوّن العدد، ويجمع ويطرح عموديّاً فيحمل ويعيد التجميع بلمسة، ويدحرج كرة التقريب على التلّة إلى أقرب عشرة أو مئة، ويسحب العلم على خطّ الأعداد، ويرسم إشارات العدّ في جدول البيانات، وكلّ درس بفيديو من QAIRA.", en: "The Grade 2 maths book, term 1, in order: three-digit numbers, comparing, ordering and rounding, addition, subtraction and data. Hands-on tools: drag hundreds, tens and ones blocks onto a place-value mat, add and subtract in columns carrying and regrouping with a tap, roll the rounding ball down the hill, drag a flag along the number line, and draw tally marks, with a QAIRA-made video per lesson (Arabic only)." },
+    objectives: [{ ar: "يقرأ الأعداد ضمن 999 ويكتبها ويمثّلها ويقارنها ويرتّبها ويقرّبها", en: "Read, write, model, compare, order and round numbers to 999" }, { ar: "يجمع ويطرح أعداداً من ثلاث منازل مع إعادة التجميع ويقدّر الناتج", en: "Add and subtract three-digit numbers with regrouping, and estimate" }, { ar: "يجمع البيانات وينظّمها ويمثّلها بالصور وجداول الإشارات", en: "Collect, organise and show data in pictographs and tally tables" }],
+    sample: true,
+  },
+  {
     slug: "g2-math-t2", format: "lesson", title: { ar: "الرياضيات · الصف الثاني · الفصل الثاني", en: "Grade 2 Maths · Term 2" }, subject: { ar: "رياضيات", en: "Maths" },
     grades: { ar: "الصف الثاني", en: "Grade 2" }, minutes: 900,
     summary: { ar: "كتاب الرياضيات للصف الثاني، الفصل الثاني، بالترتيب: الضرب، والقسمة، والكسور والأشكال الهندسيّة، والزمن والنقود، والقياس. في كلّ درس فيديو من QAIRA بوقفات وأسئلة، وأدوات تفاعليّة: شبكات يلوّنها الطفل، وتوزيع الأشياء على الأطباق، وتحدّي السرعة في جداول الضرب والقسمة، وساعة تُضبط لأقرب 5 دقائق، والدنانير الأردنيّة الورقيّة والمعدنيّة، ومسطرة بالسنتيمتر، مع تمارين الكتاب واختبار كلّ وحدة.", en: "The Jordanian Grade 2 maths book, term 2, in order: multiplication, division, fractions and shapes, time and money, and measurement. Every lesson has a QAIRA-made video with stop questions and interactive tools: arrays to shade, sharing onto plates, a times-table speed drill, a clock set to 5 minutes, Jordanian notes and coins, and a centimetre ruler, plus workbook practice and a test per unit (Arabic only)." },

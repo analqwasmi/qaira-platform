@@ -15,7 +15,7 @@ import { Hl } from "./Hl";
 import MathShot from "./math/MathShot";
 import "./kids-video.css";
 
-const MATH_KINDS = new Set(["digit", "count", "frame", "line", "eq", "cmp", "blocks", "pos", "chart", "train", "pict", "sort", "col", "clock", "frac", "coins", "measure", "shapes", "arr", "share", "ruler", "vmul", "ldiv", "grid", "bars", "venn", "fline", "cal", "tbl", "bag"]);
+const MATH_KINDS = new Set(["digit", "count", "frame", "line", "eq", "cmp", "blocks", "pos", "chart", "train", "pict", "sort", "col", "clock", "frac", "coins", "measure", "shapes", "arr", "share", "ruler", "vmul", "ldiv", "grid", "bars", "venn", "fline", "cal", "tbl", "bag", "fbars", "dgrid", "dots", "spin", "conv", "seq", "io", "pv", "col3", "round", "tally", "pl"]);
 
 const L = (lang: "ar" | "en", ar: string, en: string) => (lang === "ar" ? ar : en);
 const words = (t?: string) => (t ?? "").split(/\s+/).filter(Boolean);

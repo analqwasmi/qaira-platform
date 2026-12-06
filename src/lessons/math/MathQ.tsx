@@ -12,7 +12,9 @@ type P<T extends Question["type"]> = { q: Q<T>; lang: "ar" | "en"; done: boolean
 const L = (lang: "ar" | "en", ar: string, en: string) => (lang === "ar" ? ar : en);
 const AR_NUM = ["صفر", "واحد", "اثنان", "ثلاثة", "أربعة", "خمسة", "ستة", "سبعة", "ثمانية", "تسعة", "عشرة", "أحد عشر", "اثنا عشر", "ثلاثة عشر", "أربعة عشر", "خمسة عشر", "ستة عشر", "سبعة عشر", "ثمانية عشر", "تسعة عشر", "عشرون"];
 const TENS = ["", "عشرة", "عشرون", "ثلاثون", "أربعون", "خمسون", "ستون", "سبعون", "ثمانون", "تسعون"];
-export const numWord = (n: number) => AR_NUM[n] ?? (n < 100 ? (n % 10 ? `${AR_NUM[n % 10]} و${TENS[Math.floor(n / 10)]}` : TENS[n / 10]) : String(n));
+const HUNDS = ["", "مئة", "مئتان", "ثلاثمئة", "أربعمئة", "خمسمئة", "ستّمئة", "سبعمئة", "ثمانمئة", "تسعمئة"];
+export const numWord = (n: number): string => AR_NUM[n] ?? (n < 100 ? (n % 10 ? `${AR_NUM[n % 10]} و${TENS[Math.floor(n / 10)]}` : TENS[n / 10])
+  : n < 1000 ? HUNDS[Math.floor(n / 100)] + (n % 100 ? ` و${numWord(n % 100)}` : "") : String(n));
 const say = (n: number, lang: "ar" | "en") => speak(lang === "ar" ? numWord(n) : String(n), lang);
 
 const CHECK = ({ onClick, children, disabled }: { onClick: () => void; children: ReactNode; disabled?: boolean }) => (
