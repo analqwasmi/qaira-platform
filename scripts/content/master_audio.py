@@ -79,9 +79,9 @@ def table(ws, cols, data, widths, fill=None):
         if fill:
             f = fill(i)
             if f:
-                for c in ws[ws.max_row]: c.fill = f
+                for j in range(1, len(cols) + 1): ws.cell(i + 2, j).fill = f
     for i, w in enumerate(widths, 1): ws.column_dimensions[get_column_letter(i)].width = w
-    for row in ws.iter_rows(min_row=2):
+    for row in ws.iter_rows(min_row=2, max_col=len(cols)):
         for c in row: c.alignment = WR; c.border = thin
     ws.freeze_panes = "A2"; ws.auto_filter.ref = ws.dimensions; RTL(ws)
 
@@ -94,7 +94,7 @@ lines = [
     ("", None),
     (f"المجموع الآن: {total:,} تسجيلاً   ·   مسجّل وجاهز: {rec:,}   ·   باقي: {total - rec:,}", "b"),
     (f"• بالفصحى {fus:,}، باللهجة الأردنيّة {jo:,}، بالإنجليزيّة {en:,}. وفوقهم {len(quran)} تلاوة قرآن و{len(songs)} أغنية و{len(praise)} عبارة مديح عامّة.", None),
-    ("• الفصل الأوّل: حالياً جاهز فيه العربي والرياضيات للصف الأوّل. باقي مواد الفصل الأوّل (١–٤) بنضيف تسجيلاتها لنفس الملف أوّل بأوّل وهي تنبني، بأرقام ملفّات جديدة ما بتتعارض مع الموجود.", None),
+    ("• الملف فيه كل المواد للصفوف ١–٤ بالفصلين الأوّل والثاني. أرقام ملفّات الفصل الأوّل بتبدأ ببادئة المادّة والصف (مثل ar4- أو ma3-) فما بتتعارض مع الفصل الثاني.", None),
     ("• اللون الأخضر = مسجّل وموجود على المنصّة. البرتقالي = لسّا مطلوب.", None),
     ("", None),
     ("طريقة التسجيل", "b"),
