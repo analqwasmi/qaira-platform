@@ -1,4 +1,5 @@
 "use client";
+import { createPortal } from "react-dom";
 /* Social-studies activities, shown through the same "lab" lesson step as the science labs (Labs.tsx):
  *   day      sort my day into morning / afternoon / evening, under a sky and clock that follow along
  *   compass  put the sun, the tree, the star and the fish in the four main directions
@@ -46,8 +47,19 @@ function Sorter({ a, top }: { a: SApi; top?: (last: string | null) => ReactNode 
   const bins = a.bins ?? [], items = a.items ?? [];
   const [placed, setPlaced] = useState<Set<string>>(new Set()), [sel, setSel] = useState<string | null>(null);
   const [last, setLast] = useState<string | null>(null), [bad, setBad] = useState<string | null>(null);
-  const drop = (bin: string) => {
-    const it = items.find((i) => i.id === sel); if (!it) return;
+  /* cards are dragged by hand onto a box (a tap on a card and then on a box works too) */
+  const [ghost, setGhost] = useState<{ id: string; x: number; y: number } | null>(null), [over, setOver] = useState<string | null>(null);
+  const binAt = (x: number, y: number) => (document.elementFromPoint(x, y)?.closest("[data-bin]") as HTMLElement | null)?.dataset.bin ?? null;
+  const grab = (id: string) => (e: React.PointerEvent) => {
+    if (e.button > 0) return;
+    setSel(id); const x0 = e.clientX, y0 = e.clientY; let moved = false;
+    const mv = (ev: PointerEvent) => { if (!moved && Math.hypot(ev.clientX - x0, ev.clientY - y0) < 8) return; moved = true; ev.preventDefault(); setGhost({ id, x: ev.clientX, y: ev.clientY }); setOver(binAt(ev.clientX, ev.clientY)); };
+    const up = (ev: PointerEvent) => { window.removeEventListener("pointermove", mv); window.removeEventListener("pointerup", up); setGhost(null); setOver(null);
+      if (moved) { const b = binAt(ev.clientX, ev.clientY); if (b) drop(b, id); } };
+    window.addEventListener("pointermove", mv, { passive: false }); window.addEventListener("pointerup", up);
+  };
+  const drop = (bin: string, id = sel) => {
+    const it = items.find((i) => i.id === id); if (!it) return;
     if (it.bin !== bin) { chime(false); setBad(bin); a.say(a.has(`no-${it.id}`) ? `no-${it.id}` : "no"); setTimeout(() => setBad(null), 600); return; }
     chime(true);
     const n = new Set(placed).add(it.id); setPlaced(n); setSel(null); setLast(bin);
@@ -59,23 +71,24 @@ function Sorter({ a, top }: { a: SApi; top?: (last: string | null) => ReactNode 
     {top?.(last)}
     <div className="mt-3 flex min-h-[64px] flex-wrap justify-center gap-2">
       {left.map((i) => (
-        <button key={i.id} type="button" onClick={() => setSel(i.id)}
-          className={`rounded-2xl border-2 px-3 py-2 text-lg transition ${sel === i.id ? "-translate-y-1 border-ink bg-[#fff7e0] shadow-lg" : "border-line bg-white hover:border-ink"}`}>
+        <button key={i.id} type="button" onClick={() => setSel(i.id)} onPointerDown={grab(i.id)} style={{ touchAction: "none", opacity: ghost?.id === i.id ? 0.35 : 1 }}
+          className={`cursor-grab rounded-2xl border-2 px-3 py-2 text-lg transition ${sel === i.id ? "-translate-y-1 border-ink bg-[#fff7e0] shadow-lg" : "border-line bg-white hover:border-ink"}`}>
           <span className="text-2xl">{i.e}</span> {i.t}
         </button>))}
       {!left.length && <p className="self-center text-lg font-bold text-ok">{a.lang === "en" ? "✅ Well done! All the cards are sorted." : "✅ أحسنت! صنّفتَ كلَّ البطاقات."}</p>}
     </div>
     <div className="mt-4 grid gap-3" style={{ gridTemplateColumns: `repeat(${Math.min(bins.length, 3)}, minmax(0,1fr))` }}>
       {bins.map((b) => (
-        <button key={b.id} type="button" onClick={() => drop(b.id)} disabled={!sel}
-          className={`min-h-[130px] rounded-3xl border-4 border-dashed p-3 text-center transition ${bad === b.id ? "animate-pulse border-[#ef476f] bg-[#ffe5ea]" : a.done.has(b.id) ? "border-ok bg-ok/10" : sel ? "border-[#1d6fa5] bg-[#eef7ff]" : "border-line bg-white"}`}>
+        <button key={b.id} type="button" data-bin={b.id} onClick={() => drop(b.id)} disabled={!sel && !ghost}
+          className={`min-h-[130px] rounded-3xl border-4 border-dashed p-3 text-center transition ${bad === b.id ? "animate-pulse border-[#ef476f] bg-[#ffe5ea]" : over === b.id ? "scale-[1.03] border-[#1d6fa5] bg-[#dbeeff]" : a.done.has(b.id) ? "border-ok bg-ok/10" : sel ? "border-[#1d6fa5] bg-[#eef7ff]" : "border-line bg-white"}`}>
           <div className="text-3xl">{b.e}</div><div className="text-lg font-bold">{b.t}</div>
           <div className="mt-2 flex flex-wrap justify-center gap-1">
             {items.filter((i) => i.bin === b.id && placed.has(i.id)).map((i) => <span key={i.id} className="rounded-full bg-white px-2 py-0.5 text-sm shadow">{i.e} {i.t}</span>)}
           </div>
         </button>))}
     </div>
-    <p className="mt-3 text-center text-slate">{a.lang === "en" ? "Tap a card, then tap where it goes." : "ألمسُ البطاقةَ، ثمّ ألمسُ المكانَ المناسبَ لها."}</p>
+    <p className="mt-3 text-center text-slate">{a.lang === "en" ? "Drag each card to where it goes." : "👆 اسحبْ كلَّ بطاقةٍ بإصبعك إلى مكانِها المناسب."}</p>
+    {ghost && (() => { const i = items.find((x) => x.id === ghost.id); return i ? createPortal(<div className="pointer-events-none fixed z-[90] -translate-x-1/2 -translate-y-1/2 rotate-3 rounded-2xl border-2 border-ink bg-[#fff7e0] px-3 py-2 text-lg shadow-2xl" style={{ left: ghost.x, top: ghost.y }}><span className="text-2xl">{i.e}</span> {i.t}</div>, document.body) : null; })()}
   </>);
 }
 

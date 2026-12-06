@@ -76,7 +76,7 @@ export function Viewer({ children, label = "تكبير الشاشة" }: { childr
         <div ref={box} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} onPointerLeave={up}
           onDoubleClick={(e) => { if (v.s > 1) { e.preventDefault(); setV(ONE); } }}
           className="relative overflow-hidden rounded-2xl" style={{ touchAction: full || v.s > 1 ? "none" : "pan-y" }}>
-          <div style={{ transform: `translate(${v.x}px, ${v.y}px) scale(${v.s})`, transformOrigin: "0 0", transition: start.current ? "none" : "transform .12s ease-out" }}>
+          <div style={{ transform: v.s > 1 ? `translate(${v.x}px, ${v.y}px) scale(${v.s})` : "none", transformOrigin: "0 0", transition: start.current ? "none" : "transform .12s ease-out" }}>
             {children}
           </div>
         </div>
