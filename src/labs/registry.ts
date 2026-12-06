@@ -152,6 +152,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g3-science-t1", format: "lesson", title: { ar: "العلوم · الصف الثالث · الفصل الأول", en: "Grade 3 Science · Term 1" }, subject: { ar: "علوم", en: "Science" },
+    grades: { ar: "الصف الثالث", en: "Grade 3" }, minutes: 220,
+    summary: { ar: "كتاب العلوم للصف الثالث، الفصل الأول، بالترتيب: الكائنات الحيّة (دورات الحياة، والسلوك، والأنظمة البيئيّة)، والمادّة (حالاتها والكتلة والمخاليط)، والقوى والآلات البسيطة. ثمانية مختبرات باليد: يرتّب الطفل دورة حياة الدجاجة على عجلة، ويرسم أسهم الشبكة الغذائيّة بإصبعه، ويسكب الماء ويضغط البالون، ويزن بالميزان ذي الكفّتين، ويهزّ الغربال ويجذب المسامير بالمغناطيس، ويعلّق الأجسام في الميزان النابضيّ، ويحرّك نقطة ارتكاز السيسو، ويرفع العلم بالبكرة، وكلّ درس بفيديو من QAIRA.", en: "The Grade 3 science book, term 1, in order: living things (life cycles, behaviour, ecosystems), matter (states, mass and mixtures), and forces and simple machines. Eight hands-on labs: build a hen's life cycle, draw a food web by finger, pour water and squeeze a balloon, weigh on a two-pan balance, sieve and use a magnet, hang things on a spring scale, move a seesaw's pivot and raise a flag with a pulley, plus a QAIRA-made video per lesson (Arabic only)." },
+    objectives: [{ ar: "يرتّب مراحل دورات الحياة ويميّز السلوك الفطريّ والمتعلَّم", en: "Order life cycles; innate vs learned behaviour" }, { ar: "يصف حالات المادّة ويقيس الكتلة ويفصل المخاليط", en: "States of matter, mass and separating mixtures" }, { ar: "يفسّر الجاذبيّة والوزن ويستخدم الآلات البسيطة", en: "Gravity, weight and simple machines" }],
+    sample: true,
+  },
+  {
     slug: "g3-science-t2", format: "lesson", title: { ar: "العلوم · الصف الثالث · الفصل الثاني", en: "Grade 3 Science · Term 2" }, subject: { ar: "علوم", en: "Science" },
     grades: { ar: "الصف الثالث", en: "Grade 3" }, minutes: 235,
     summary: { ar: "كتاب العلوم للصف الثالث، الفصل الثاني، بالترتيب: المادّة، والأرض ومكوّناتها، وسلامة الإنسان وصحّته، مع مراجعة كلّ وحدة وإثرائها. مختبرات افتراضيّة: جُسيمات المادّة في حالاتها الثلاث، وميزان ذو كفّتين بالعيارات، وفصل المخاليط بالمغناطيس والغربال والترشيح، وأشكال اليابسة والماء، وتكوّن الأحفورة، والحواسّ التي تنبّه إلى الخطر، والشارع الآمن. وفي كلّ درس فيديو من QAIRA.", en: "The Jordanian Grade 3 science book, term 2, in order: matter, the Earth and its parts, and human safety and health, with each unit's review and enrichment. Virtual labs: particles in the three states, a two-pan balance with gram masses, separating mixtures by magnet, sieve and filter, landforms and water, how a fossil forms, the senses that warn of danger, and a safe street, with a QAIRA-made video per lesson (Arabic only)." },
