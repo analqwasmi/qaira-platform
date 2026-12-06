@@ -214,7 +214,7 @@ export function ColCalcQ({ q, lang, done, onRight, onWrong }: P<"colcalc">) {
 }
 
 /* ------------------------------------------------------------------ rounding hill */
-export function RoundView({ n, to, big, delay, ball }: { n: number; to: 10 | 100 | 1000; big?: boolean; delay?: number; ball?: number }) {
+export function RoundView({ n, to, big, delay, ball }: { n: number; to: 10 | 100 | 1000 | 10000; big?: boolean; delay?: number; ball?: number }) {
   const lo = Math.floor(n / to) * to, hi = lo + to, step = to / 10;
   const X = (v: number) => 30 + ((v - lo) / to) * 340, Y = (v: number) => 150 - Math.sin(((v - lo) / to) * Math.PI) * 90;
   const end = n - lo >= to / 2 ? hi : lo, bx = ball ?? n;

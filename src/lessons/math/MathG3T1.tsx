@@ -11,6 +11,7 @@ import { speak } from "../speak";
 import { numWord } from "./MathQ";
 import { useSvgDrags } from "../Viewer";
 import { Flat, Rod, Cube, SHINE } from "./MathG2T1";
+import { G4T1Extras, g4t1Body } from "./MathG4T1";
 
 type Q<T extends Question["type"]> = Extract<Question, { type: T }>;
 type P<T extends Question["type"]> = { q: Q<T>; lang: "ar" | "en"; done: boolean; onRight: () => void; onWrong: () => void };
@@ -134,7 +135,8 @@ function working(a: number, b: number, op: "+" | "-", w: number) {
   for (let i = w - 1; i > 0; i--) if (top[i] < B[i]) { let j = i - 1; while (top[j] === 0 && j > 0) j--; for (let m = j; m < i; m++) { top[m] -= 1; changed[m] = true; top[m + 1] += 10; changed[m + 1] = true; } }
   return { top, carry: Array(w).fill(0), changed };
 }
-const heads = (w: number) => PLACES.slice(4 - w);
+const PLACES6 = [["مئات الألوف", "100 000s", "#8e44ad", "#f4ecf7"], ["عشرات الألوف", "10 000s", "#16a085", "#e8f6f3"], ...PLACES] as const;
+const heads = (w: number) => PLACES6.slice(6 - w);
 export function Col4View({ a, b, op, big, delay, show = true }: { a: number; b: number; op: "+" | "-"; big?: boolean; delay?: number; show?: boolean }) {
   const r = op === "+" ? a + b : a - b, w = width(a, b, r), Wk = working(a, b, op, w);
   const cell = big ? "h-[11cqh] w-[11cqh] text-[8cqh]" : "h-11 w-11 text-3xl", small = big ? "h-[5.5cqh] text-[4cqh]" : "h-6 text-sm";
@@ -297,6 +299,7 @@ export function G3T1Extras({ q }: { q: Question }) {
   return <>
     {q.geo && <div className="mt-5 flex justify-center"><GeoView k={q.geo} /></div>}
     {q.ang !== undefined && <div className="mt-5 flex justify-center"><AngleView deg={q.ang} /></div>}
+    <G4T1Extras q={q} />
   </>;
 }
 export function g3t1Body(q: Question, lang: "ar" | "en", done: boolean, onRight: () => void, onWrong: () => void): ReactNode | null {
@@ -304,7 +307,7 @@ export function g3t1Body(q: Question, lang: "ar" | "en", done: boolean, onRight:
   switch (q.type) {
     case "angle": return <AngleQ q={q} {...p} />;
     case "geopick": return <GeoPickQ q={q} {...p} />;
-    default: return null;
+    default: return g4t1Body(q, lang, done, onRight, onWrong);
   }
 }
 export const big4 = (a: number, b: number, op: "+" | "-") => Math.max(a, b, op === "+" ? a + b : a - b) >= 1000;

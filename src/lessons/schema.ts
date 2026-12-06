@@ -27,7 +27,7 @@ type QBase = { id: string; prompt: string; say?: string; audio?: string; image?:
   tally?: G2Tally;                                   /* a tally table */
   pl?: G2PLine;                                      /* a number line in tens / hundreds with a flag at `at` */
   /* grade 3 term 1 maths pictures (src/lessons/math/MathG3T1.tsx) */
-  geo?: GeoKey; ang?: number;                        /* a geometry figure (point, ray, parallel lines…) / an angle of `ang` degrees */
+  geo?: GeoKey; ang?: number; prot?: number;        /* prot: an angle of `prot` degrees on a protractor;  a geometry figure (point, ray, parallel lines…) / an angle of `ang` degrees */
   quran?: boolean;                                   /* Islamic: options / sentence / order items are Quran text (Amiri Quran) */ };
 /** Something to sort: an emoji or a drawn shape, with a colour and a size (s/m/l). */
 export type Item = { e?: string; shape?: "circle" | "square" | "triangle" | "rect" | "star" | "hexagon" | "cube" | "cuboid" | "sphere" | "cylinder" | "cone" | "pyramid" | "pentagon"; color?: string; size?: "s" | "m" | "l" };
@@ -103,10 +103,13 @@ export type Question =
   | (QBase & { type: "seqfill"; seq: number[]; hide: number[]; rule?: string; more?: boolean }) // type the missing terms of a pattern
   | (QBase & { type: "pvmat"; target: number })                                  // drag hundreds flats, tens rods and ones cubes onto the mat
   | (QBase & { type: "colcalc"; a: number; b: number; op: "+" | "-" })           // three-digit column working: carry / regroup by tapping, type each digit
-  | (QBase & { type: "round"; n: number; to: 10 | 100 | 1000 })                         // roll the ball down the hill to the nearer ten / hundred
+  | (QBase & { type: "round"; n: number; to: 10 | 100 | 1000 | 10000 })                         // roll the ball down the hill to the nearer ten / hundred
   | (QBase & { type: "pline"; min: number; max: number; step: number; minor?: number; answer: number; tol?: number }) // drag the flag to the number
   | (QBase & { type: "angle"; want: "right" | "acute" | "obtuse" })             // turn the arm of the angle by hand to make this kind of angle
   | (QBase & { type: "geopick"; opts: GeoKey[]; answer: number })              // tap the figure that matches
+  | (QBase & { type: "pv6"; n: number })                                         // carry digit tiles into a six-column place-value chart
+  | (QBase & { type: "protractor"; deg: number })                                // turn the arm on a protractor to make an angle of deg°
+  | (QBase & { type: "mirror"; w: number; h: number; axis: "v" | "h"; cells: [number, number][] }) // tap squares to reflect the shape
   | (QBase & { type: "tally"; rows: { e: string; t: string; n: number }[] })     // count the pictures and draw each row's tally marks
   | (QBase & { type: "iotable"; rule: string; head: [string, string]; rows: [number, number][]; hide: number[] }) // complete the outputs of the machine
   | (QBase & { type: "barset"; title?: string; rows: { e?: string; t: string; n: number }[]; step?: number; max?: number; horiz?: boolean }) // draw the bars
@@ -147,7 +150,7 @@ export type Scene = {
   ldiv?: { a: number; b: number };        // ldiv: the working of b)a line by line, then the quotient
   grid?: G3Grid; bars?: G3Bars; venn?: G3Venn; fline?: G3FLine; cal?: G3Cal; tbl?: G3Tbl; bag?: G3Bag; // grid, bars, venn, fline, cal, tbl, bag
   fbars?: G4FBars; dgrid?: { n: number; of: 10 | 100 }; dots?: G4Dots; spin?: G4Spin; conv?: G4Conv; seq?: G4Seq; io?: G4IO; // grade 4 shots of the same names
-  pv?: number; col3?: { a: number; b: number; op: "+" | "-" }; round?: { n: number; to: 10 | 100 | 1000 }; tally?: G2Tally; pl?: G2PLine; geo?: GeoKey; ang?: number; // grade 2 term 1 (and grade 3 geo / ang): blocks, column working, rounding hill, tally
+  pv?: number; col3?: { a: number; b: number; op: "+" | "-" }; round?: { n: number; to: 10 | 100 | 1000 | 10000 }; tally?: G2Tally; pl?: G2PLine; geo?: GeoKey; ang?: number; // grade 2 term 1 (and grade 3 geo / ang): blocks, column working, rounding hill, tally
 };
 export type MathKind = "digit" | "count" | "frame" | "line" | "eq" | "cmp" | "blocks" | "pos" | "chart" | "train" | "pict" | "sort"
   | "col" | "clock" | "frac" | "coins" | "measure" | "shapes" | "arr" | "share" | "ruler"
