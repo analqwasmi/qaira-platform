@@ -11,6 +11,7 @@ import { Art } from "./art";
 import { CineShot } from "./cine/Cine";
 import { Kid, camera, cut, poseFor } from "./film";
 import { autoCine, pickSet } from "./cine/auto";
+import { StageShot, pickStage } from "./life/Stage";
 import { Hl } from "./Hl";
 import MathShot from "./math/MathShot";
 import "./kids-video.css";
@@ -314,7 +315,10 @@ export default function AnimStep({ s, lang, onNext, record, start, unlocked }: {
   const go = (n: number) => { if (n <= furthest) { setK(n); setRun((r) => r + 1); setState("play"); } };
   const cheer = state === "end" || (state === "play" && (k === 0 || (!!sc.emoji && PRAISE.includes(sc.emoji))));
   const shot: Scene = filmed[k] ? { ...sc, kind: "cine", cine: filmed[k]! } : sc;
-  const full = !!shot.art || shot.kind === "cine";
+  /* story shots (a picture and words) are filmed in a real place with people instead of a big emoji */
+  const stage = useMemo(() => pickStage(wtext, world, wv), [wtext, world, wv]);
+  const staged = !shot.art && shot.kind !== "cine" && (sc.kind === "title" || sc.kind === "row");
+  const full = !!shot.art || shot.kind === "cine" || staged;
 
   return (
     <div className="mx-auto max-w-4xl">
@@ -323,7 +327,7 @@ export default function AnimStep({ s, lang, onNext, record, start, unlocked }: {
         dir={lang === "en" ? "ltr" : "rtl"} style={{ containerType: "size", ...palVars(p) }}>
         <World name={world} shot={state === "idle" ? 0 : k} v={wv} />
         {state !== "idle" && (full ? (
-          <div key={`${k}-${run}`} className={`absolute inset-0 ${cut(k)}`}><div className="relative h-full"><Shot s={shot} p={p} i={k} /></div></div>
+          <div key={`${k}-${run}`} className={`absolute inset-0 ${cut(k)}`}><div className="relative h-full">{staged ? <StageShot s={sc} i={k} set={stage} v={wv} talking={talking && state === "play"} dur={minTime(sc)} /> : <Shot s={shot} p={p} i={k} />}</div></div>
         ) : (
           <div key={`${k}-${run}`} className={`absolute inset-0 overflow-clip ${cut(k)}`}>
             <div className="kv-cam absolute inset-0" style={camera(sc, k, minTime(sc), MATH_KINDS.has(sc.kind))}>

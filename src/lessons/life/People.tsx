@@ -4,11 +4,11 @@
  * Everyone breathes, blinks and moves their mouth while they speak; arms take the pose of the line (point, wave,
  * think, cheer). Each person is drawn in a 100 × 200 box with the feet at the bottom centre, then placed on the set. */
 
-export type Who = "dad" | "mom" | "boy" | "girl" | "seller";
+export type Who = "dad" | "mom" | "boy" | "girl" | "seller" | "teacher";
 export type Pose = "idle" | "point" | "wave" | "think" | "cheer" | "hold";
-export const NAMES: Record<Who, string> = { dad: "أبو سامي", mom: "أم سامي", boy: "سامي", girl: "ليان", seller: "البائع" };
+export const NAMES: Record<Who, string> = { dad: "أبو سامي", mom: "أم سامي", boy: "سامي", girl: "ليان", seller: "البائع", teacher: "المعلّمة" };
 /** height on the set (set units, the sets are 1600 × 900) */
-export const HEIGHT: Record<Who, number> = { dad: 360, mom: 335, boy: 245, girl: 232, seller: 350 };
+export const HEIGHT: Record<Who, number> = { dad: 360, mom: 335, boy: 245, girl: 232, seller: 350, teacher: 338 };
 
 type Look = { adult: boolean; skin: string; skinD: string; hair: string; top: string; top2: string; legs: string; shoe: string; hijab?: string; beard?: boolean; dress?: boolean; pony?: boolean; apron?: string };
 const LOOK: Record<Who, Look> = {
@@ -16,6 +16,7 @@ const LOOK: Record<Who, Look> = {
   mom: { adult: true, skin: "#f0c4a0", skinD: "#d4a07c", hair: "#2b1d12", top: "#2f7f7a", top2: "#256864", legs: "#2f7f7a", shoe: "#3a2a24", hijab: "#7a3550", dress: true },
   boy: { adult: false, skin: "#f2c6a0", skinD: "#d9a27a", hair: "#2b1d12", top: "#2f8f6a", top2: "#24735a", legs: "#2f4a7a", shoe: "#1f2937" },
   girl: { adult: false, skin: "#f5cba8", skinD: "#dba680", hair: "#5a3420", top: "#e86a92", top2: "#c9527a", legs: "#f3e7ef", shoe: "#7a2f4f", dress: true, pony: true },
+  teacher: { adult: true, skin: "#efc29c", skinD: "#cf9b76", hair: "#2b1d12", top: "#3b5b8c", top2: "#2f4a74", legs: "#3b5b8c", shoe: "#2a211c", hijab: "#e6ddd0", dress: true },
   seller: { adult: true, skin: "#d9a57e", skinD: "#b9845e", hair: "#3a3a3a", top: "#f4f1ea", top2: "#d9d3c6", legs: "#4a4f5a", shoe: "#2a211c", beard: true, apron: "#b5532f" },
 };
 

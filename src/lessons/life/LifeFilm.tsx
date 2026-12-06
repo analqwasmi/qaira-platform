@@ -30,7 +30,7 @@ export type LifeStep = { type: "life"; title: string; shots: LifeShot[] };
 
 const words = (t: string) => t.split(/\s+/).filter(Boolean);
 const minTime = (s: LifeShot) => s.dur ?? Math.max(3.2, 1.4 + words(s.say).length * 0.48);
-const PITCH: Record<Who, number> = { dad: 0.78, seller: 0.85, mom: 1.08, boy: 1.35, girl: 1.5 };
+const PITCH: Record<Who, number> = { dad: 0.78, seller: 0.85, teacher: 1.05, mom: 1.08, boy: 1.35, girl: 1.5 };
 
 function voice(s: LifeShot, onEnd: () => void): () => void {
   let done = false;
@@ -202,7 +202,7 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep;
   );
 }
 
-const WHO_COLOR: Record<Who, string> = { dad: "#8fb8de", mom: "#f2a6c0", boy: "#7ad3a6", girl: "#ffd23f", seller: "#e9c46a" };
+const WHO_COLOR: Record<Who, string> = { teacher: "#c9b6ff", dad: "#8fb8de", mom: "#f2a6c0", boy: "#7ad3a6", girl: "#ffd23f", seller: "#e9c46a" };
 
 function Clocked({ s, talking, paused, dur }: { s: LifeShot; talking: boolean; paused: boolean; dur: number }) {
   const t = useClock(!paused);
