@@ -99,6 +99,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "لوحات وهديّة",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "اكتبوا: لوحات، شجرة، وجه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t1-u2-04-write-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "لوحات: تاء مفتوحة! بتضلّ تاء.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✍️",
+      "t": "ت · ة · ه"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t1-u2-04-write-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وشجرة: تاء مربوطة، ووجه: هاء.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t1-u2-04-write-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "لوحات آخرها شو؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "آخرُ لوحات",
+      "options": [
+       {
+        "text": "تاء مفتوحة"
+       },
+       {
+        "text": "تاء مربوطة"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-arabict1-u2-04-write-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t1-u2-04-write-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شطّار!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t1-u2-04-write-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "فِي مَدْرَسَتِنَا أُقِيمَتْ مُسَابَقَةٌ لِلْهِوَايَاتِ. شَارَكَتْ فَاطِمَةُ بِرَسْمِ لَوْحَةٍ جَمِيلَةٍ عَنِ الطَّبِيعَةِ، وَقَدَّمَتْ سَارَةُ مَجْمُوعَتَهَا الْخَاصَّةَ مِنَ الْعُمُلَاتِ الْقَدِيمَةِ، أَمَّا أَحْمَدُ فَقَدِ اسْتَعْرَضَ مَهَارَاتِهِ فِي كُرَةِ الْقَدَمِ.",
    "title": "مَعْرِضُ الْهِوَايَاتِ",

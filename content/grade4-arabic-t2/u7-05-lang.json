@@ -111,6 +111,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "اللي ساعدوني",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شكراً للطلّاب الذين ساعدوا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u7-05-lang-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "والطالبات اللواتي رتّبن الصفّ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🤝",
+      "t": "الذين · اللواتي"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u7-05-lang-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "الذي للمذكّر، والتي للمؤنّث.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u7-05-lang-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "للمذكّر المفرد؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "الاسمُ الموصولُ للمفردِ المذكّر",
+      "options": [
+       {
+        "text": "الذي"
+       },
+       {
+        "text": "التي"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-arabict2-u7-05-lang-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u7-05-lang-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صفّ متعاون!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u7-05-lang-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "الْأَسْمَاءُ الْمَوْصُولَةُ: كلماتٌ تربطُ بينَ جملتين:\nالَّذِي (للمفردِ المذكّر): غَدًا مَوْعِدُ الْمِهْرَجَانِ الَّذِي تُنَظِّمُهُ الْمَدْرَسَةُ.\nالَّتِي (للمفردةِ المؤنّثة): مَسَحَتْ سَنَاءُ دُمُوعَهَا الَّتِي سَالَتْ عَلَى وَجْنَتَيْهَا.\nاللَّذَانِ / اللَّتَانِ (للمثنّى): فَازَ الطَّالِبَانِ اللَّذَانِ كَتَبَا مَسْرَحِيَّةً. رِيمُ وَنَجْلَاءُ هُمَا اللَّتَانِ شَارَكَتَا.\nالَّذِينَ / اللَّوَاتِي (للجمع): الْأَطْفَالُ الَّذِينَ فَازُوا، الطَّالِبَاتُ اللَّوَاتِي سَيُشَارِكْنَ.",
    "title": "أُحَاكِي نَمَطًا",

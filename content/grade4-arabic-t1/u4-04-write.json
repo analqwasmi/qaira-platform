@@ -81,6 +81,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "إشارات الكتابة",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "النقطة: قف. الفاصلة: استراحة قصيرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t1-u4-04-write-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "والسؤال بعلامة استفهام!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✍️",
+      "t": ". ، ؟ !"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t1-u4-04-write-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "والتعجّب بعلامة تعجّب!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t1-u4-04-write-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شو منحطّ بآخر السؤال؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا نضعُ بعدَ السؤال؟",
+      "options": [
+       {
+        "text": "؟"
+       },
+       {
+        "text": "."
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-arabict1-u4-04-write-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t1-u4-04-write-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "كتابة مرتّبة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t1-u4-04-write-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "• الْفَاصِلَةُ (،): لِلْفَصْلِ بَيْنَ الْجُمَلِ الْمُتَرَابِطَةِ.\n• النُّقْطَتَانِ الرَّأْسِيَّتَانِ (:): بَعْدَ الْقَوْلِ، وَعِنْدَ التَّقْسِيمِ وَالتَّفْصِيلِ.\n• عَلَامَةُ الِاسْتِفْهَامِ (؟): بَعْدَ السُّؤَالِ عَنْ شَيْءٍ مَا.",
    "title": "أَتَذَكَّرُ",

@@ -117,6 +117,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "كيس القماش",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "بدّك كيس نايلون؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u10-01-listen-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "لا شكراً، معي كيس قماش!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👜",
+      "t": "كيس قماش"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u10-01-listen-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "النايلون بيضرّ البيئة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u10-01-listen-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "ليش كيس القماش أحسن؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "لماذا كيسُ القماشِ أفضل؟",
+      "options": [
+       {
+        "text": "لا يلوّثُ البيئة"
+       },
+       {
+        "text": "لأنّه أغلى"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-arabict2-u10-01-listen-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u10-01-listen-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "مستهلك واعي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u10-01-listen-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "مِنْ آدَابِ الِاسْتِمَاعِ: أُنْصِتُ إِلَى الْمُتَحَدِّثِ مِنْ غَيْرِ مُقَاطَعَتِهِ.",
    "title": "أَسْتَعِدُّ لِلِاسْتِمَاعِ",

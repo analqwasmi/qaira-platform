@@ -119,6 +119,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "الصاحب الصالح",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صاحبكم بيشجّعكم تدرسوا وتصلّوا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u6-01-listen-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "آه! أسامة دايماً بيساعدني.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🤝",
+      "t": "صديق صالح"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u6-01-listen-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "الصاحب الصالح بيدلّك عالخير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u6-01-listen-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شو صفة الصاحب الصالح؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ما صفةُ الصديقِ الصالح؟",
+      "options": [
+       {
+        "text": "يدلُّ على الخير"
+       },
+       {
+        "text": "يدلُّ على الخطأ"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-arabict2-u6-01-listen-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u6-01-listen-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "اختاروا صحابكم منيح!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u6-01-listen-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "مِنْ آدَابِ الِاسْتِمَاعِ: أُنْصِتُ إِلَى الْمُتَحَدِّثِ مِنْ غَيْرِ مُقَاطَعَتِهِ.",
    "title": "أَسْتَعِدُّ لِلِاسْتِمَاعِ",

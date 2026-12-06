@@ -119,6 +119,194 @@
    ]
   },
   {
+   "type": "life",
+   "title": "عجلة الضمائر",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "لفّينا العجلة: أنتِ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u8-05-lang-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "أنتِ تضحكين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎡",
+      "t": "أنتِ · أنتما · أنتم"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u8-05-lang-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وأنتم تضحكون!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u8-05-lang-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "أنتم ...؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أنتم (تضحك)",
+      "options": [
+       {
+        "text": "تضحكون"
+       },
+       {
+        "text": "تضحكين"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-arabict2-u8-05-lang-1"
+     },
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u8-05-lang-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "عجلة حلوة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u8-05-lang-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "نُسْنِدُ الْفِعْلَ الْمُضَارِعَ إِلَى الضَّمَائِرِ:\nأَنْتِ تَضْحَكِينَ — أَنْتُمَا تَضْحَكَانِ — أَنْتُمْ تَضْحَكُونَ\nهُمَا يَضْحَكَانِ — هُمْ يَضْحَكُونَ\nوكذلك: يَجْلِسُ ← أَنْتِ تَجْلِسِينَ، أَنْتُمَا تَجْلِسَانِ، أَنْتُمْ تَجْلِسُونَ، هُمَا يَجْلِسَانِ، هُمْ يَجْلِسُونَ.",
    "title": "أُحَاكِي نَمَطًا",

@@ -93,6 +93,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "المساعدة الصغيرة",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "الولد الصغير ساعد جارنا الكبير يرفع الكيس!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u9-02-speak-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "زي الفار اللي ساعد الأسد!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🦁",
+      "t": "الأسد والفأر"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u9-02-speak-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "الصغير ممكن يساعد الكبير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u9-02-speak-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "شو منتعلّم؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا نتعلّم؟",
+      "options": [
+       {
+        "text": "لا نستهينُ بأحد"
+       },
+       {
+        "text": "الصغيرُ لا ينفع"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-arabict2-u9-02-speak-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u9-02-speak-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "كلنا منقدر نساعد!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u9-02-speak-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "مِنْ آدَابِ التَّحَدُّثِ: أَسْتَأْذِنُ قَبْلَ التَّحَدُّثِ.",
    "title": "أَسْتَعِدُّ لِلتَّحَدُّثِ",

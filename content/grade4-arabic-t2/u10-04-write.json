@@ -95,6 +95,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "يلهو ولعبوا",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "اكتبوا: يلهو، لعبوا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u10-04-write-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "يلهو: واو أصليّة، بدون ألف!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✍️",
+      "t": "الألف الفارقة"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u10-04-write-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ولعبوا: واو جماعة، بعدها ألف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u10-04-write-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بعد واو الجماعة شو منكتب؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا نكتبُ بعدَ واوِ الجماعة؟",
+      "options": [
+       {
+        "text": "ألفاً"
+       },
+       {
+        "text": "لا شيء"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-arabict2-u10-04-write-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u10-04-write-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ممتاز!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u10-04-write-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "وَاوُ الْفِعْلِ الْأَصْلِيَّةُ: واوٌ من أصلِ الفعل، لا تلحقُ بها ألف: يَلْهُو، تَنْمُو، يَشْدُو، يَعْلُو.\nوَاوُ الْجَمَاعَةِ: واوٌ تتّصلُ بالفعل، وتُرسَمُ بعدَها ألف، تُعرَفُ بالألفِ الفارقة؛ لأنّها تميّزُ واوَ الجماعةِ من واوِ الفعلِ الأصليّة: قَطَفُوا، احْتَفَلُوا، أَسْهَمُوا.",
    "title": "الْوَاوُ الْأَصْلِيَّةُ وَوَاوُ الْجَمَاعَةِ",

@@ -87,6 +87,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "كراسي الهمزة",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "اكتبوا: شاطئ، تباطؤ، يقرأ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u9-04-write-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "شاطئ: الطاء مكسورة، فالهمزة على ياء!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✍️",
+      "t": "ئ · ؤ · أ"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u9-04-write-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وتباطؤ على واو، ويقرأ على ألف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u9-04-write-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "«يقرأ» الهمزة على شو؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "تُكتبُ همزةُ يقرأ على...",
+      "options": [
+       {
+        "text": "ألف"
+       },
+       {
+        "text": "ياء"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-arabict2-u9-04-write-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u9-04-write-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ممتاز!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u9-04-write-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "تُسَمَّى الْهَمْزَةُ فِي آخِرِ الْكَلِمَةِ: هَمْزَةً مُتَطَرِّفَةً.\nتُكتَبُ على ألف (أ) إذا كانَ الحرفُ الذي يسبقُها مفتوحاً: بَدَأَ، كَافَأَ.\nوعلى واو (ؤ) إذا كانَ الحرفُ الذي يسبقُها مضموماً: تَبَاطُؤٌ، يَجْرُؤُ.\nوعلى ياءٍ غيرِ منقوطة (ئ) إذا كانَ الحرفُ الذي يسبقُها مكسوراً: سَيِّئٌ، مُفَاجِئٌ.\nوعلى السطر (ء) إذا سبقَها حرفٌ ساكنٌ أو حرفُ مدّ: سَمَاءٌ، قِرَاءَةٌ، دِفْءٌ.",
    "title": "الْهَمْزَةُ الْمُتَطَرِّفَةُ",

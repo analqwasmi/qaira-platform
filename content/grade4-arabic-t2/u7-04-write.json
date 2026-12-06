@@ -95,6 +95,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "عن عام",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "اقرأوا: عَنْ، عامٍ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u7-04-write-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "بالاثنين بنسمع نون!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✍️",
+      "t": "نون ساكنة · تنوين"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u7-04-write-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "بس بعامٍ ما بنكتبها، تنوين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u7-04-write-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "التنوين بنكتبه نون؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "هل نكتبُ التنوينَ نوناً؟",
+      "options": [
+       {
+        "text": "لا"
+       },
+       {
+        "text": "نعم"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-arabict2-u7-04-write-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u7-04-write-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شطّار!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-arabic-t2-u7-04-write-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "النُّونُ السَّاكِنَةُ (نْ) حرفٌ أصليٌّ في الكلمة: لَنْ، عَنْ، أَنْ، اسْكُنْ.\nوالتَّنْوِينُ (ـًا ـٍ ـٌ) صوتُ نونٍ يُنطَقُ ولا يُكتَب: آسِفَةٌ، عَامٍ، رَجَاءً.\nالطريقة: أعيدُ نطقَ الكلمةِ دونَ النون؛ فإذا كانَ لها معنى، فالصوتُ تنوين، وإذا لم يكنْ لها معنى، أرسمُ نوناً في نهايتِها.",
    "title": "أَكْتُبُ إِمْلَاءً صَحِيحًا",
