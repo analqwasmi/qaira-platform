@@ -105,6 +105,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "مستشفى جديد",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "شوفوا المستشفى الجديد بمنطقتنا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-social-t2-u4-05-achieve-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "والمدارس كمان! التعليم ببلدنا مجّاني.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏥",
+      "t": "إنجازات وطني"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-social-t2-u4-05-achieve-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "وفي طرق وجسور وجامعات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g2-social-t2-u4-05-achieve-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "شو من إنجازات الأردن؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ما مِن إنجازاتِ الأردن؟",
+      "options": [
+       {
+        "text": "المدارسُ والمستشفيات"
+       },
+       {
+        "text": "لا شيء"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-socialt2-u4-05-achieve-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g2-social-t2-u4-05-achieve-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "فخورين بوطننا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g2-social-t2-u4-05-achieve-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "أتعرّفُ إلى إنجازاتِ وطني المتنوّعة.\nالتعليم: Education    الرعاية الصحّيّة: Health Care\nالبنية التحتيّة: Infrastructure    الخدمات الإلكترونيّة: Electronic Services",
    "title": "الْفِكْرَةُ الرَّئِيسَةُ",

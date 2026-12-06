@@ -87,6 +87,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "طريق المدرسة",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "يلّا عالمدرسة. شو قواعد الأمان؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-social-t1-u2-01-safety-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "بمسك إيد بابا، وبقطع عالممرّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🦺",
+      "t": "حقّي في الأمان"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-social-t1-u2-01-safety-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "وما بحكي مع غريب، وما باخد منه إشي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g2-social-t1-u2-01-safety-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "شو منعمل لو غريب عطانا إشي؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا نفعلُ إذا أعطانا غريبٌ شيئاً؟",
+      "options": [
+       {
+        "text": "نرفضُ ونخبرُ أهلَنا"
+       },
+       {
+        "text": "نأخذُه"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-socialt1-u2-01-safety-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g2-social-t1-u2-01-safety-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "وصلنا بأمان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g2-social-t1-u2-01-safety-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "للطفلِ حقوقٌ تحفظُها الأسرةُ والمجتمعُ والدولة.",
    "title": "الْفِكْرَةُ الْعَامَّةُ",

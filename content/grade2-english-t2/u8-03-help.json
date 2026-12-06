@@ -110,6 +110,194 @@
    ]
   },
   {
+   "type": "life",
+   "title": "مساعدة بالبيت",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "Let's help at home!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-english-t2-u8-03-help-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "I make the bed!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🛏️",
+      "t": "make the bed"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-english-t2-u8-03-help-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "I water the plants!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g2-english-t2-u8-03-help-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "شو يعني tidy up؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What does tidy up mean?",
+      "options": [
+       {
+        "text": "رتّب"
+       },
+       {
+        "text": "العب"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-englisht2-u8-03-help-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g2-english-t2-u8-03-help-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "شكراً يا حبايبي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g2-english-t2-u8-03-help-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "tidy up   make the bed   water the plants\nclean the floor   lay the table   wash the car",
    "title": "New words",
