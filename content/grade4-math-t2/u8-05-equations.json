@@ -86,6 +86,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "أجرة الساعة",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "باخد 3 دنانير بالساعة، وأخدت 15.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-math-t2-u8-05-equations-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "3 × س = 15، يعني س = 5 ساعات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧾",
+      "t": "3 × س = 15"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-math-t2-u8-05-equations-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "معادلة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g4-math-t2-u8-05-equations-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "2 × س = 10، س = ؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "2 × س = 10",
+      "options": [
+       {
+        "text": "5"
+       },
+       {
+        "text": "8"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-matht2-u8-05-equations-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g4-math-t2-u8-05-equations-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "حسابات صحّ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g4-math-t2-u8-05-equations-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "يعملُ فارسٌ في مطعم، ويتقاضى 3 دنانيرَ أجرةً للساعةِ الواحدة. ما عددُ الساعاتِ التي يتقاضى عليها 45 ديناراً؟",
    "title": "أَسْتَكْشِفُ",

@@ -71,6 +71,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "علبة الحلو",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "العلبة 3 دنانير و90 قرش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-math-t2-u7-05-money-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "يعني 3.90 دينار!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍬",
+      "t": "3.90 دينار"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-math-t2-u7-05-money-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "والقرش جزء من مية من الدينار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g4-math-t2-u7-05-money-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "5 دنانير و25 قرش؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "5 دنانير و25 قرشاً = ؟",
+      "options": [
+       {
+        "text": "5.25"
+       },
+       {
+        "text": "5.025"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-matht2-u7-05-money-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g4-math-t2-u7-05-money-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "تفضّلوا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g4-math-t2-u7-05-money-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "كم عملةً أختارُ من العملاتِ النقديّةِ الآتيةِ لشراءِ علبةِ الحلوى التي سعرُها JD 3.9؟ دينار، نصفُ دينار، ربعُ دينار، عشرةُ قروش، خمسةُ قروش.",
    "title": "أَسْتَكْشِفُ",
