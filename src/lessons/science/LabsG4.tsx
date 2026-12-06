@@ -101,43 +101,50 @@ function SeeThruLab({ say, mark }: Api) {
 }
 
 /* ------------------------------------------------------------------ shadow: the Sun's place and the torch's distance */
-const SUNS = { morning: { x: 70, y: 200 }, noon: { x: 300, y: 40 }, evening: { x: 530, y: 200 } } as const;
 function ShadowLab({ say, mark }: Api) {
   const t = useClock(true);
-  const [mode, setMode] = useState<"sun" | "torch">("sun"), [sun, setSun] = useState<keyof typeof SUNS | null>(null), [d, setD] = useState<"near" | "far" | null>(null);
+  /* by hand: the child drags the Sun across the sky (east to west) or slides the torch along the bench */
+  const [mode, setMode] = useState<"sun" | "torch">("sun"), [p, setP] = useState(0.12), [tx, setTx] = useState(80), [moved, setMoved] = useState(false);
   const tree = { x: 300, y: 240 };
-  const size = d === "near" ? 150 : d === "far" ? 80 : 0;
+  const sx = 70 + p * 460, sy = 205 - Math.sin(p * Math.PI) * 165;
+  const w = (0.5 - p) * 440, noon = Math.abs(w) < 30;
+  const warm = Math.min(1, Math.abs(p - 0.5) * 2.2);
+  const mix = (a: number[], b: number[]) => `rgb(${a.map((v, i) => Math.round(v + (b[i] - v) * warm)).join(",")})`;
+  const near = (tx - 70) / 200, size = 80 + near * 75;
+  const sunDrag = useSvgDrag((dx) => { setMoved(true); setP((v) => Math.min(1, Math.max(0, v + dx / 460))); }, () => {
+    const k = p < 0.3 ? "morning" : p > 0.7 ? "evening" : p > 0.4 && p < 0.6 ? "noon" : null; if (k) { mark(k); say(k); } });
+  const torchDrag = useSvgDrag((dx) => { setMoved(true); setTx((v) => Math.min(270, Math.max(70, v + dx))); }, () => {
+    const k = tx > 215 ? "near" : tx < 125 ? "far" : null; if (k) { mark(k); say(k); } });
   return (<>
     <Stage h={300}>
       {mode === "sun" ? <>
-        <defs><linearGradient id="shsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={sun === "noon" ? "#4fa8e8" : sun ? "#f59e5b" : "#7fb9e6"} /><stop offset="1" stopColor={sun === "noon" ? "#cfe9fa" : sun ? "#fde2b8" : "#dbeefa"} /></linearGradient>
+        <defs><linearGradient id="shsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={mix([79, 168, 232], [245, 158, 91])} /><stop offset="1" stopColor={mix([207, 233, 250], [253, 226, 184])} /></linearGradient>
           <linearGradient id="shgr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#8cc36a" /><stop offset="1" stopColor="#4f8a3a" /></linearGradient>
           <filter id="shbl"><feGaussianBlur stdDeviation="3" /></filter></defs>
-        <rect width="600" height="300" fill="url(#shsky)" style={{ transition: "fill .6s" }} />
+        <rect width="600" height="300" fill="url(#shsky)" />
+        <path d="M70 205 Q300 -125 530 205" fill="none" stroke="#fff" strokeOpacity=".35" strokeWidth="2" strokeDasharray="6 8" />
         <path d="M0 240 Q150 214 300 232 T600 226 L600 240Z" fill="#9cc79a" opacity=".6" />
         <rect x="0" y="240" width="600" height="60" fill="url(#shgr)" />
-        {sun && <Sun x={SUNS[sun].x} y={SUNS[sun].y} r={26} t={t} id="shsun" />}
-        {sun && (() => { const w = sun === "morning" ? 210 : sun === "noon" ? 0 : -210;
-          return <path d={`M${tree.x - 10} ${tree.y + 2} L${tree.x + w - 30 * Math.sign(w || 1)} ${tree.y + 6} Q${tree.x + w} ${tree.y + 14} ${tree.x + w - 26 * Math.sign(w || 1)} ${tree.y + 16} L${tree.x + 10} ${tree.y + 10}Z`} fill="#0b2a12" opacity={w ? 0.45 : 0} filter="url(#shbl)" />; })()}
-        {sun === "noon" && <ellipse cx={tree.x} cy={tree.y + 6} rx="34" ry="8" fill="#0b2a12" opacity=".5" filter="url(#shbl)" />}
+        {!noon && <path d={`M${tree.x - 10} ${tree.y + 2} L${tree.x + w - 30 * Math.sign(w)} ${tree.y + 6} Q${tree.x + w} ${tree.y + 14} ${tree.x + w - 26 * Math.sign(w)} ${tree.y + 16} L${tree.x + 10} ${tree.y + 10}Z`} fill="#0b2a12" opacity=".45" filter="url(#shbl)" />}
+        <ellipse cx={tree.x} cy={tree.y + 6} rx="34" ry="8" fill="#0b2a12" opacity={noon ? 0.5 : 0.2} filter="url(#shbl)" />
         <Tree x={tree.x} y={tree.y + 6} s={1} />
+        <g {...sunDrag}><circle cx={sx} cy={sy} r="46" fill="transparent" /><Sun x={sx} y={sy} r={26} t={t} id="shsun" /></g>
+        {!moved && <text x={sx + 40} y={sy - 34} fontSize="15" fill="#fff" fontWeight="700">👆 اسحبِ الشمسَ عبرَ السّماء</text>}
         <text x="40" y="285" fontSize="15" fill="#fff" fontWeight="700">الشرق</text><text x="560" y="285" fontSize="15" textAnchor="end" fill="#fff" fontWeight="700">الغرب</text>
       </> : <>
         <LabRoom h={300} bench={232} id="shr" tone="dark" />
         <Sheet x={508} y={232} h={200} kind="screen" w={14} />
-        {d && <Beam x1={d === "near" ? 262 : 92} y1={150} x2={502} yTop={40} yBot={226} id="shbm" o={0.5} spread={8} />}
-        <defs><filter id="shsil"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .6 0" /><feGaussianBlur stdDeviation={d === "far" ? 1 : 2} /></filter></defs>
-        {d && <g filter="url(#shsil)" transform={`translate(503 ${150 + size * 0.5}) scale(${0.3 * size / 100} ${size / 100})`}><Teddy x={0} y={0} /></g>}
-        {d && <Torch x={d === "near" ? 250 : 80} y={150} dir={1} />}
+        <Beam x1={tx + 12} y1={150} x2={502} yTop={40} yBot={226} id="shbm" o={0.5} spread={8} />
+        <defs><filter id="shsil"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .6 0" /><feGaussianBlur stdDeviation={1 + near} /></filter></defs>
+        <g filter="url(#shsil)" transform={`translate(503 ${150 + size * 0.5}) scale(${0.3 * size / 100} ${size / 100})`}><Teddy x={0} y={0} /></g>
+        <g {...torchDrag}><rect x={tx - 40} y={115} width={90} height={70} fill="transparent" /><Torch x={tx} y={150} dir={1} /></g>
+        {!moved && <text x={tx + 10} y={100} fontSize="15" fill="#fde68a" fontWeight="700" textAnchor="middle">👆 حرّكِ المصباحَ قريباً وبعيداً</text>}
         <Teddy x={380} y={232} s={0.95} />
       </>}
     </Stage>
     <div className="mt-4 flex flex-wrap justify-center gap-2">
-      <Btn on={mode === "sun" && sun === "morning"} onClick={() => { setMode("sun"); setSun("morning"); mark("morning"); say("morning"); }}>🌅 الصباح</Btn>
-      <Btn on={mode === "sun" && sun === "noon"} onClick={() => { setMode("sun"); setSun("noon"); mark("noon"); say("noon"); }}>☀️ الظهيرة</Btn>
-      <Btn on={mode === "sun" && sun === "evening"} onClick={() => { setMode("sun"); setSun("evening"); mark("evening"); say("evening"); }}>🌇 المساء</Btn>
-      <Btn on={mode === "torch" && d === "near"} onClick={() => { setMode("torch"); setD("near"); mark("near"); say("near"); }}>🔦 المصباحُ قريب</Btn>
-      <Btn on={mode === "torch" && d === "far"} onClick={() => { setMode("torch"); setD("far"); mark("far"); say("far"); }}>🔦 المصباحُ بعيد</Btn>
+      <Btn on={mode === "sun"} onClick={() => { setMode("sun"); setMoved(false); }}>☀️ الشمسُ والشّجرة</Btn>
+      <Btn on={mode === "torch"} onClick={() => { setMode("torch"); setMoved(false); }}>🔦 المصباحُ والدّمية</Btn>
     </div>
   </>);
 }
