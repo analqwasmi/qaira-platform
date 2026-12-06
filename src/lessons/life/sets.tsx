@@ -5,8 +5,8 @@
 import type { ReactNode } from "react";
 import { Person, type Who } from "./People";
 
-export type SetName = "street" | "road" | "dash" | "home";
-export const FLOOR: Record<SetName, number> = { street: 790, road: 700, dash: 900, home: 800 };
+export type SetName = "street" | "road" | "dash" | "home" | "class" | "park" | "shop";
+export const FLOOR: Record<SetName, number> = { street: 790, road: 700, dash: 900, home: 830, class: 830, park: 800, shop: 830 };
 
 /* ---------------------------------------------------------------- an Amman street in the morning */
 function Building({ x, w, h, tone, floors, t }: { x: number; w: number; h: number; tone: string; floors: number; t: number }) {
@@ -230,6 +230,97 @@ export function Odometer({ v, x, y, w, labels, hl }: { v: number; x: number; y: 
   );
 }
 
+const WALLS = [["#f4ead6", "#e9dcc0"], ["#e3eef6", "#cfdeea"], ["#f3e6ee", "#e6d3de"], ["#e8f1e1", "#d6e5cb"], ["#f6ecd9", "#eadbbd"]];
+
+/* ---------------------------------------------------------------- a classroom with a smart board */
+export function Classroom({ v, t }: { v: number; t: number }) {
+  const [w1, w2] = WALLS[v % WALLS.length];
+  return (
+    <g>
+      <rect width="1600" height="800" fill={w1} />
+      <rect y="520" width="1600" height="280" fill={w2} />
+      <rect y="516" width="1600" height="8" fill="#c8b48e" />
+      {/* daylight windows on the left */}
+      {[60, 300].map((x) => (
+        <g key={x} transform={`translate(${x} 150)`}>
+          <rect width="200" height="300" rx="8" fill="#9fd3f5" />
+          <path d="M0 220 Q60 170 120 200 T200 190 V300 H0z" fill="#9cc77a" />
+          <circle cx="150" cy="60" r="26" fill="#fff6d0" opacity=".9" />
+          <rect width="200" height="300" rx="8" fill="url(#lf-glass)" />
+          <rect width="200" height="300" rx="8" fill="none" stroke="#f7f3ea" strokeWidth="14" /><rect x="94" width="12" height="300" fill="#f7f3ea" />
+          <path d="M10 300 L190 300 L240 800 L-40 800z" fill="#fff" opacity=".06" />
+        </g>
+      ))}
+      {/* flag and clock */}
+      <g transform="translate(1380 120)">
+        <rect x="0" y="0" width="150" height="76" fill="#fff" stroke="#ddd" />
+        <rect x="0" y="0" width="150" height="25" fill="#111" /><rect x="0" y="25" width="150" height="26" fill="#fff" /><rect x="0" y="51" width="150" height="25" fill="#007a3d" />
+        <path d="M0 0 L75 38 L0 76z" fill="#ce1126" /><circle cx="24" cy="38" r="5" fill="#fff" />
+      </g>
+      <g transform="translate(1455 280)"><circle r="44" fill="#fff" stroke="#3a4048" strokeWidth="6" /><path d={`M0 0 L${Math.sin(t / 3) * 28} ${-Math.cos(t / 3) * 28}`} stroke="#3a4048" strokeWidth="5" strokeLinecap="round" /><path d="M0 0 L0 -20" stroke="#e8475f" strokeWidth="4" /></g>
+      {/* the smart board */}
+      <rect x="590" y="110" width="740" height="450" rx="18" fill="#2d3238" />
+      <rect x="606" y="126" width="708" height="418" rx="10" fill="#fdfcf8" />
+      <rect x="560" y="560" width="800" height="18" rx="6" fill="#b9c0c8" />
+      {/* shelf with books, plant */}
+      <g transform="translate(1390 520)"><rect width="180" height="16" fill="#8a6a48" />
+        {[0, 1, 2, 3, 4, 5].map((i) => <rect key={i} x={10 + i * 26} y={-70 + (i % 2) * 10} width="22" height={70 - (i % 2) * 10} fill={["#e76f51", "#2a9d8f", "#e9c46a", "#457b9d", "#f4a261", "#8e7dbe"][i]} />)}
+      </g>
+      <g transform="translate(540 800)"><rect x="-30" y="-60" width="60" height="60" rx="8" fill="#c07a4a" /><path d="M0 -60 q-60 -60 -20 -120 q10 60 20 120 q10 -80 50 -110 q20 60 -50 110" fill="#4f8f4a" /></g>
+      <rect y="800" width="1600" height="100" fill="#cdbfa6" />
+      {Array.from({ length: 9 }, (_, i) => <rect key={i} x={i * 200} y="800" width="2" height="100" fill="#b5a58a" />)}
+    </g>
+  );
+}
+
+/* ---------------------------------------------------------------- a park with an easel board */
+export function Park({ t }: { t: number }) {
+  return (
+    <g>
+      <rect width="1600" height="900" fill="url(#lf-morning)" />
+      <circle cx="1350" cy="140" r="70" fill="#fff5cf" />
+      <path d="M0 540 Q260 470 520 520 T1040 500 T1600 520 V800 H0z" fill="#9cc77a" />
+      {[[140, 520, 1.1], [420, 500, 0.8], [1240, 510, 1.2], [1500, 530, 0.9]].map(([x, y, s], i) => (
+        <g key={i} transform={`translate(${x} ${y}) scale(${s}) rotate(${Math.sin(t + i) * 1.5})`}>
+          <rect x="-10" y="-10" width="20" height="120" fill="#6b4a32" />
+          <circle cx="0" cy="-70" r="80" fill={i % 2 ? "#5f9a4e" : "#6aa84f"} /><circle cx="-50" cy="-30" r="50" fill="#5f9a4e" /><circle cx="50" cy="-30" r="50" fill="#74b35a" />
+        </g>
+      ))}
+      <rect y="700" width="1600" height="200" fill="#86b864" />
+      <path d="M0 790 Q800 740 1600 800 V900 H0z" fill="#d9c7a0" />
+    </g>
+  );
+}
+
+
+/* ---------------------------------------------------------------- a neighbourhood shop (دكّانة) */
+export function Shop({ t }: { t: number }) {
+  const goods = ["#e76f51", "#2a9d8f", "#e9c46a", "#457b9d", "#f4a261", "#8e7dbe", "#d62828", "#90be6d"];
+  return (
+    <g>
+      <rect width="1600" height="830" fill="#efe2c6" />
+      {[0, 1, 2].map((r) => (
+        <g key={r} transform={`translate(80 ${150 + r * 170})`}>
+          <rect width="760" height="14" y="120" fill="#8a6a48" />
+          {Array.from({ length: 14 }, (_, i) => <g key={i}><rect x={12 + i * 53} y={r === 1 ? 40 : 30} width="42" height={r === 1 ? 80 : 90} rx={r === 2 ? 20 : 4} fill={goods[(i + r * 3) % 8]} />
+            <rect x={18 + i * 53} y={r === 1 ? 60 : 55} width="30" height="22" rx="3" fill="#fff" opacity=".75" /></g>)}
+        </g>
+      ))}
+      <g transform="translate(980 150)"><rect width="460" height="300" rx="10" fill="#a9d6f0" /><rect width="460" height="300" rx="10" fill="url(#lf-glass)" />
+        <rect width="460" height="300" rx="10" fill="none" stroke="#f7f3ea" strokeWidth="14" /><path d="M0 220 Q120 170 240 205 T460 190 V300 H0z" fill="#d8c8a4" /></g>
+      {/* fruit crates */}
+      {[[960, "#e63946"], [1110, "#f4a261"], [1260, "#90be6d"]].map(([x, c], i) => (
+        <g key={i} transform={`translate(${x} 700)`}><rect width="130" height="70" fill="#b08050" />{Array.from({ length: 6 }, (_, j) => <circle key={j} cx={20 + (j % 3) * 45} cy={j < 3 ? 8 : -12} r="20" fill={c as string} />)}</g>
+      ))}
+      {/* the counter with a scale */}
+      <rect x="1180" y="560" width="400" height="270" fill="#9a6b42" /><rect x="1170" y="548" width="420" height="20" rx="6" fill="#7a5232" />
+      <g transform="translate(1330 548)"><rect x="-50" y="-26" width="100" height="26" rx="6" fill="#dfe3e7" /><rect x="-60" y="-34" width="120" height="10" rx="5" fill="#b8c0c8" />
+        <rect x="-30" y="-20" width="60" height="16" rx="3" fill="#1d2b2a" /><text x="0" y="-8" fill="#6cf08a" fontSize="14" textAnchor="middle">{(Math.floor(t) % 10) / 10 + 1}</text></g>
+      <rect y="830" width="1600" height="70" fill="#cbbfa8" />
+    </g>
+  );
+}
+
 /* ---------------------------------------------------------------- the living room in the evening */
 function Home({ t }: { t: number }) {
   return (
@@ -283,5 +374,8 @@ export function SetView({ name, t, riders, sign, children }: { name: SetName; t:
   if (name === "street") return <Street t={t} />;
   if (name === "road") return <Road t={t} riders={riders} sign={sign} />;
   if (name === "dash") return <Dash t={t}>{children}</Dash>;
+  if (name === "class") return <Classroom v={1} t={t} />;
+  if (name === "park") return <Park t={t} />;
+  if (name === "shop") return <Shop t={t} />;
   return <Home t={t} />;
 }

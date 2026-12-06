@@ -7,7 +7,7 @@ def Q(id, prompt, opts, ans):
 
 FAMILY_CAR = [dict(who="dad", seat=0), dict(who="boy", seat=1), dict(who="girl", seat=2)]
 
-FILMS = {
+PILOT = {
     # Grade 4 maths, term 1, unit 1 lesson 1: place value up to the hundred thousands
     "grade4-math-t1/u1-01-place-value.json": dict(type="life", title="من حياتنا العملية: رحلة العدّاد", shots=[
         dict(set="street", cam="wide", who="dad", cast=[dict(who="girl", x=470, pose="idle"), dict(who="boy", x=610, pose="idle"), dict(who="dad", x=1000, pose="wave")],
@@ -46,3 +46,12 @@ def fix(film):
         p = s.get("prop")
         if p and "from_" in p: p["from"] = p.pop("from_")
     return film
+
+
+import glob, importlib, os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from lib import FILMS as _ALL
+for _f in sorted(glob.glob(os.path.join(os.path.dirname(__file__), "f_*.py"))):
+    importlib.import_module(os.path.basename(_f)[:-3])
+FILMS = dict(_ALL)
+FILMS.update(PILOT)

@@ -43,6 +43,144 @@
    ]
   },
   {
+   "type": "life",
+   "title": "صيد في العقبة",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "إحنا عند البحر بالعقبة! يلّا نلعب لعبة الصيّاد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u1-08-game-fisher-01"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "رميت حجر النرد وطلع خمسة، بصطاد السمكة رقم خمسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎲",
+      "t": "5"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u1-08-game-fisher-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "سؤال السمكة: كم عشرة بالعدد خمسين؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐟",
+      "t": "50"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "كم عشرةً في العدد 50؟",
+      "options": [
+       {
+        "text": "5"
+       },
+       {
+        "text": "50"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-matht1-u1-08-game-fisher-1"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u1-08-game-fisher-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "خمس عشرات! صدتي السمكة يا ليان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u1-08-game-fisher-04"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "question",
    "q": {
     "type": "number",

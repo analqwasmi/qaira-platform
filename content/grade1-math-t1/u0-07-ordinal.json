@@ -125,6 +125,181 @@
    ]
   },
   {
+   "type": "life",
+   "title": "دور الباص",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "الباص جاي! اوقفوا على الدور يا ولاد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u0-07-ordinal-01"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "أنا الأولى بالدور، وسامي التاني.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "👧",
+        "t": "الأوّل"
+       },
+       {
+        "e": "👦",
+        "t": "الثاني"
+       },
+       {
+        "e": "🧒",
+        "t": "الثالث"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u0-07-ordinal-02"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "وصاحبي عمر التالت. ما حدا بيزاحم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u0-07-ordinal-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "مين طلع أوّل واحد على الباص؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "مَن كانت الأولى في الدور؟",
+      "options": [
+       {
+        "text": "ليان"
+       },
+       {
+        "text": "سامي"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-matht1-u0-07-ordinal-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u0-07-ordinal-04"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "أنا! الأوّل، الثاني، الثالث... كلنا ركبنا بالترتيب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u0-07-ordinal-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "أيُّ كتكوتٍ سيصلُ إلى أمّه أوّلاً؟ الكتكوتُ الأقربُ إليها!",
    "title": "أَسْتَكْشِفُ",

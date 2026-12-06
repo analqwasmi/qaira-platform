@@ -125,6 +125,187 @@
    ]
   },
   {
+   "type": "life",
+   "title": "سلّة الفواكه",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "أهلين يا شباب! شو بدكم من الدكّانة اليوم؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u0-02-numbers-1-3-01"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "بدنا تفاحة وحدة، وموزتين، وتلات برتقالات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🍎",
+        "t": "1"
+       },
+       {
+        "e": "🍌🍌",
+        "t": "2"
+       },
+       {
+        "e": "🍊🍊🍊",
+        "t": "3"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u0-02-numbers-1-3-02"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "يلّا نعدّ البرتقال مع بعض: واحد، اتنين، تلاتة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍊🍊🍊",
+      "t": "3"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u0-02-numbers-1-3-03"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "والموز اتنين. يعني أكتر من التفاحة بوحدة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كم موزةً اشترى الأولاد؟",
+      "options": [
+       {
+        "text": "1"
+       },
+       {
+        "text": "2"
+       },
+       {
+        "text": "3"
+       }
+      ],
+      "answer": 1,
+      "id": "life-g1-matht1-u0-02-numbers-1-3-1"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u0-02-numbers-1-3-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "صحّتين! العدّ بيساعدنا نشتري صح.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u0-02-numbers-1-3-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "كم فراشةً في الحديقة؟ نعدُّ الفراشاتِ في كلِّ صورة.",
    "title": "أَسْتَكْشِفُ",

@@ -13,26 +13,28 @@ import { Person, NAMES, HEIGHT, type Pose, type Who } from "./People";
 import { FLOOR, Odometer, SetDefs, SetView, type SetName } from "./sets";
 import "./life.css";
 
-export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean; hl?: number; big?: boolean };
+export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean; hl?: number; big?: boolean }
+  /** an insert shot: the thing the characters look at, close up (a paper, a phone screen, a sign, a page) */
+  | { kind: "card"; e?: string; t?: string; items?: { e?: string; t?: string }[]; look?: "paper" | "phone" | "sign" };
 export type LifeShot = {
   set: SetName;
   cast?: { who: Who; x: number; pose?: Pose; flip?: boolean }[];   // x on the 1600-wide set
   riders?: { who: Who; seat: 0 | 1 | 2 }[];                       // road set: who sits where in the car
   sign?: string;                                                  // road set: a road sign passes by
   who?: Who;                                                      // the speaker (none = narrator)
-  say: string; audio?: string; dialect?: "jo";
+  say: string; audio?: string; dialect?: "jo"; id?: string;
   cam?: "wide" | "two" | "close" | "push" | "pan";
   at?: number;                                                    // x the camera frames for two/close/push
   prop?: LifeProp;
   dur?: number; stop?: Question;
 };
-export type LifeStep = { type: "life"; title: string; shots: LifeShot[] };
+export type LifeStep = { type: "life"; title: string; shots: LifeShot[]; lang?: "ar" | "en" };
 
 const words = (t: string) => t.split(/\s+/).filter(Boolean);
 const minTime = (s: LifeShot) => s.dur ?? Math.max(3.2, 1.4 + words(s.say).length * 0.48);
 const PITCH: Record<Who, number> = { dad: 0.78, seller: 0.85, teacher: 1.05, mom: 1.08, boy: 1.35, girl: 1.5 };
 
-function voice(s: LifeShot, onEnd: () => void): () => void {
+function voice(s: LifeShot, lang: "ar" | "en", onEnd: () => void): () => void {
   let done = false;
   const end = () => { if (!done) { done = true; onEnd(); } };
   const safety = setTimeout(end, 25000);
@@ -43,8 +45,8 @@ function voice(s: LifeShot, onEnd: () => void): () => void {
   if (typeof window === "undefined" || !window.speechSynthesis) { end(); return () => clearTimeout(safety); }
   window.speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(s.say);
-  u.lang = "ar-SA"; u.rate = 0.92; u.pitch = s.who ? PITCH[s.who] : 1;
-  const v = window.speechSynthesis.getVoices().find((x) => x.lang.toLowerCase().startsWith("ar"));
+  u.lang = lang === "en" ? "en-US" : "ar-SA"; u.rate = 0.92; u.pitch = s.who ? PITCH[s.who] : 1;
+  const v = window.speechSynthesis.getVoices().find((x) => x.lang.toLowerCase().startsWith(lang));
   if (v) u.voice = v;
   u.onend = end; u.onerror = end;
   window.speechSynthesis.speak(u);
@@ -56,9 +58,10 @@ function camOf(s: LifeShot): [number, number, number, number, number, number] {
   const fy = s.set === "road" ? 880 : FLOOR[s.set];   // on the road the car is the subject: frame its windows
   const tx = s.at ?? (s.who && s.cast ? s.cast.find((c) => c.who === s.who)?.x : undefined) ?? 800;
   const head = s.who ? fy - HEIGHT[s.who] * 0.72 : fy - 250;
+  const kid = s.who === "boy" || s.who === "girl";
   switch (s.cam) {
     case "close": return [2.05, tx, head + 40, 2.25, tx, head + 30];
-    case "two": return [1.45, tx, fy - 260, 1.58, tx, fy - 270];
+    case "two": return kid ? [1.7, tx, fy - 185, 1.82, tx, fy - 190] : [1.45, tx, fy - 260, 1.58, tx, fy - 270];
     case "push": return [1.0, 800, 450, 1.5, tx, fy - 280];
     case "pan": return [1.25, 560, 470, 1.25, 1040, 470];
     default: return [1.04, 790, 455, 1.1, 810, 445];
@@ -80,7 +83,7 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
   const p = s.prop;
   const u = Math.min(1, t / Math.max(1, dur * 0.8));
   const eased = 1 - Math.pow(1 - u, 3);
-  const v = p ? p.from + (p.to - p.from) * eased : 0;
+  const v = p?.kind === "odo" ? p.from + (p.to - p.from) * eased : 0;
   return (
     <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" className="absolute inset-0 h-full w-full">
       <SetDefs />
@@ -90,6 +93,7 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
       {s.cast?.map((c, i) => (
         <Person key={i} who={c.who} x={c.x} y={fy} pose={c.pose} flip={c.flip} t={t} talking={talking && c.who === s.who} />
       ))}
+      {p?.kind === "card" && <Card p={p} />}
       {p?.kind === "odo" && p.big && (
         <g>
           <rect width="1600" height="900" fill="#0b0d10" opacity=".72" />
@@ -121,16 +125,17 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep;
     const tm = setTimeout(() => { timed = true; finish(); }, minTime(sc) * 1000);
     const lead = setTimeout(() => setTalking(true), 350);
     let cancel = () => {};
-    const start = setTimeout(() => { cancel = voice(sc, () => { spoke = true; setTalking(false); finish(); }); }, 350);
+    const start = setTimeout(() => { cancel = voice(sc, s.lang ?? "ar", () => { spoke = true; setTalking(false); finish(); }); }, 350);
     return () => { clearTimeout(tm); clearTimeout(lead); clearTimeout(start); cancel(); setTalking(false); };
   }, [k, state, run]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => () => stopSpeaking(), []);
 
   const sc = shots[k];
+  const T = (ar: string, en: string) => (s.lang === "en" ? en : ar);
   return (
     <div className="mx-auto max-w-4xl">
       <h3 className="display mb-4 text-center text-3xl">{s.title}</h3>
-      <div className={`lf ${state === "pause" || state === "stop" ? "lf-paused" : ""} relative aspect-video overflow-clip rounded-[28px] bg-black shadow-[0_20px_40px_rgba(20,30,60,.3)] ring-[6px] ring-white`} dir="rtl" style={{ containerType: "size" }}>
+      <div className={`lf ${state === "pause" || state === "stop" ? "lf-paused" : ""} relative aspect-video overflow-clip rounded-[28px] bg-black shadow-[0_20px_40px_rgba(20,30,60,.3)] ring-[6px] ring-white`} dir={s.lang === "en" ? "ltr" : "rtl"} style={{ containerType: "size" }}>
         {state !== "idle" && (
           <div key={`${k}-${run}`} className={`lf-cut-${k % 3} absolute inset-0`}>
             <div className="lf-cam absolute inset-0" style={camStyle(sc, minTime(sc))}>
@@ -145,7 +150,7 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep;
         {(state === "play" || state === "pause") && (
           <div key={`cc-${k}-${run}`} className="lf-sub pointer-events-none absolute inset-x-0 bottom-[9cqh] z-[6] flex justify-center px-[4cqh]">
             <p className="max-w-[88%] rounded-[1.6cqh] bg-black/70 px-[2.4cqh] py-[1.2cqh] text-center text-[4.1cqh] font-bold leading-snug text-white">
-              {sc.who && <span className="me-[1.2cqh] rounded-full px-[1.4cqh] py-[0.2cqh] text-[3.2cqh] font-extrabold text-black" style={{ background: WHO_COLOR[sc.who] }}>{NAMES[sc.who]}</span>}
+              {sc.who && <span className="me-[1.2cqh] rounded-full px-[1.4cqh] py-[0.2cqh] text-[3.2cqh] font-extrabold text-black" style={{ background: WHO_COLOR[sc.who] }}>{s.lang === "en" ? EN_NAMES[sc.who] : NAMES[sc.who]}</span>}
               {sc.say}
             </p>
           </div>
@@ -155,8 +160,8 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep;
             <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" className="absolute inset-0 h-full w-full"><SetDefs /><SetView name={shots[0].set} t={0} />
               {shots[0].cast?.map((c, i) => <Person key={i} who={c.who} x={c.x} y={FLOOR[shots[0].set]} t={0} flip={c.flip} />)}</svg>
             <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-black/20" />
-            <span className="relative rounded-full bg-[#ffb02e] px-[2.4cqh] py-[0.6cqh] text-[3.4cqh] font-extrabold text-black">🎞️ من حياتنا العملية</span>
-            <span className="display relative px-[4cqh] text-center text-[7.5cqh] leading-tight drop-shadow-lg">{s.title.replace(/^من حياتنا العملية:?\s*/, "")}</span>
+            <span className="relative rounded-full bg-[#ffb02e] px-[2.4cqh] py-[0.6cqh] text-[3.4cqh] font-extrabold text-black">🎞️ {T("من حياتنا العملية", "Real Life")}</span>
+            <span className="display relative px-[4cqh] text-center text-[7.5cqh] leading-tight drop-shadow-lg">{s.title.replace(/^(من حياتنا العملية|Real Life):?\s*/, "")}</span>
             <span className="relative flex h-[17cqh] w-[17cqh] items-center justify-center rounded-full bg-white/95 text-[7cqh] text-[#e8475f] shadow-xl">▶</span>
           </button>
         )}
@@ -167,8 +172,8 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep;
         )}
         {state === "stop" && sc.stop && (
           <div className="absolute inset-0 z-30 overflow-y-auto bg-[#fffaf0] p-5 text-ink md:p-8">
-            <p className="mb-4 inline-block rounded-full bg-[#e8475f] px-4 py-1 text-lg font-extrabold text-white">وقفة: سؤال من القصة ✋</p>
-            <QuestionView q={sc.stop} lang="ar" onDone={(ok) => {
+            <p className="mb-4 inline-block rounded-full bg-[#e8475f] px-4 py-1 text-lg font-extrabold text-white">{T("وقفة: سؤال من القصة", "Stop: a question from the story")} ✋</p>
+            <QuestionView q={sc.stop} lang={s.lang ?? "ar"} onDone={(ok) => {
               record(sc.stop!, ok); answered.current.add(k);
               if (k + 1 < shots.length) { setK(k + 1); setState("play"); } else setState("end");
             }} />
@@ -176,9 +181,9 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep;
         )}
         {state === "end" && (
           <div className="absolute inset-0 z-30 flex flex-col items-center justify-center gap-[3cqh] bg-black/75 text-white">
-            <span className="display text-[8cqh]">النهاية</span>
-            <span className="text-[3.6cqh] opacity-80">من حياتنا العملية · QAIRA</span>
-            <button type="button" onClick={() => { setK(0); setRun((r) => r + 1); setState("play"); }} className="rounded-full bg-white px-[4cqh] py-[1.3cqh] text-[4cqh] font-extrabold text-[#e8475f]">↺ شاهد مرة أخرى</button>
+            <span className="display text-[8cqh]">{T("النهاية", "The End")}</span>
+            <span className="text-[3.6cqh] opacity-80">{T("من حياتنا العملية", "Real Life")} · QAIRA</span>
+            <button type="button" onClick={() => { setK(0); setRun((r) => r + 1); setState("play"); }} className="rounded-full bg-white px-[4cqh] py-[1.3cqh] text-[4cqh] font-extrabold text-[#e8475f]">↺ {T("شاهد مرة أخرى", "Watch again")}</button>
           </div>
         )}
       </div>
@@ -195,13 +200,49 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep;
       </div>
       <div className="mt-6 text-center">
         <button type="button" onClick={() => { stopSpeaking(); onNext(); }} disabled={state !== "end" && !unlocked} className="btn btn-ink !px-10 !py-3.5 text-lg">
-          {state === "end" || unlocked ? "التالي" : "شاهد الفيلم حتى النهاية"}
+          {state === "end" || unlocked ? T("التالي", "Next") : T("شاهد الفيلم حتى النهاية", "Watch to the end")}
         </button>
       </div>
     </div>
   );
 }
 
+function Card({ p }: { p: Extract<LifeProp, { kind: "card" }> }) {
+  const look = p.look ?? "paper";
+  const [x, y, w, h] = look === "phone" ? [560, 70, 480, 760] : [300, 110, 1000, 640];
+  const items = p.items ?? [];
+  return (
+    <g>
+      <rect width="1600" height="900" fill="#0b0d10" opacity=".55" />
+      {look === "phone" ? <rect x={x - 26} y={y - 30} width={w + 52} height={h + 60} rx="60" fill="#15181c" stroke="#59616b" strokeWidth="6" />
+        : look === "sign" ? <rect x={x - 24} y={y - 24} width={w + 48} height={h + 48} rx="28" fill="#1f6b3a" />
+        : <rect x={x + 14} y={y + 18} width={w} height={h} rx="12" fill="#000" opacity=".3" />}
+      <rect x={x} y={y} width={w} height={h} rx={look === "phone" ? 36 : 12} fill={look === "sign" ? "#1f6b3a" : "#fffdf6"} />
+      {look === "paper" && Array.from({ length: 9 }, (_, i) => <line key={i} x1={x + 40} x2={x + w - 40} y1={y + 90 + i * 62} y2={y + 90 + i * 62} stroke="#cfe0f2" strokeWidth="2" />)}
+      <foreignObject x={x} y={y} width={w} height={h}>
+        <div className="flex h-full w-full flex-col items-center justify-center gap-[4%] px-[6%] text-center" style={{ color: look === "sign" ? "#fff" : "#1d2b5c" }}>
+          {items.length > 0 ? (
+            <div className="flex flex-wrap items-end justify-center gap-x-[6%] gap-y-[3%]">
+              {items.map((it, j) => (
+                <div key={j} className="lf-pop" style={{ display: "flex", flexDirection: "column", alignItems: "center", animationDelay: `${0.3 + j * 0.5}s` }}>
+                  {it.e && <span style={{ fontSize: Math.min(h * 0.26, (w * 0.8) / Math.min(4, items.length) * 0.55), lineHeight: 1.05 }}>{it.e}</span>}
+                  {it.t && <span className="kv-font font-extrabold" style={{ fontSize: Math.min(h * 0.09, (w * 0.8) / Math.min(4, items.length) / Math.max(4, it.t.length) * 1.7) }}>{it.t}</span>}
+                </div>
+              ))}
+            </div>
+          ) : (
+            <>
+              {p.e && <span className="lf-pop" style={{ fontSize: h * (p.t ? 0.32 : 0.5), lineHeight: 1.05, filter: "drop-shadow(0 10px 8px rgba(0,0,0,.2))" }}>{p.e}</span>}
+              {p.t && <span className="lf-write kv-font font-extrabold leading-snug" style={{ fontSize: h * (p.t.length < 18 ? 0.12 : p.t.length < 40 ? 0.085 : 0.062), animationDelay: ".4s" }}>{p.t}</span>}
+            </>
+          )}
+        </div>
+      </foreignObject>
+    </g>
+  );
+}
+
+const EN_NAMES: Record<Who, string> = { dad: "Dad", mom: "Mum", boy: "Sami", girl: "Layan", seller: "Shopkeeper", teacher: "Teacher" };
 const WHO_COLOR: Record<Who, string> = { teacher: "#c9b6ff", dad: "#8fb8de", mom: "#f2a6c0", boy: "#7ad3a6", girl: "#ffd23f", seller: "#e9c46a" };
 
 function Clocked({ s, talking, paused, dur }: { s: LifeShot; talking: boolean; paused: boolean; dur: number }) {

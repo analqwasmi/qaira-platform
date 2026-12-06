@@ -67,6 +67,183 @@
    ]
   },
   {
+   "type": "life",
+   "title": "علب البيض",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "عندي بيض بعلب، كل علبة فيها عشر بيضات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u1-02-ones-tens-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "أخدنا تلات علب، وتمان بيضات لحالهم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "📦📦📦",
+        "t": "3 عشرات"
+       },
+       {
+        "e": "🥚",
+        "t": "8 آحاد"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u1-02-ones-tens-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "يعني تلاتين وتمانية: تمانية وتلاتين بيضة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🥚",
+      "t": "38"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u1-02-ones-tens-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "شاطرة! العشرات بالعلب، والآحاد لحالها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "3 عشرات و8 آحاد تساوي:",
+      "options": [
+       {
+        "text": "38"
+       },
+       {
+        "text": "83"
+       },
+       {
+        "text": "11"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-matht1-u1-02-ones-tens-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u1-02-ones-tens-04"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "هيك بنعرف العدد بسرعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u1-02-ones-tens-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "كم عشرةً في الشكل؟ وكم يبقى؟",
    "title": "أَسْتَكْشِفُ",

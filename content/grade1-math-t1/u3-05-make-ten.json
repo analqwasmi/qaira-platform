@@ -72,6 +72,172 @@
    ]
   },
   {
+   "type": "life",
+   "title": "صندوق التفاح",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "الصندوق بيساع عشر تفاحات، فيه سبعة. وعندي أربعة كمان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u3-05-make-ten-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "بحطّ تلاتة بالصندوق، بيصير عشرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍎",
+      "t": "7 + 3 = 10"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u3-05-make-ten-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "وبتضل وحدة برّا: عشرة وواحد، أحدعش!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍎",
+      "t": "10 + 1 = 11"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u3-05-make-ten-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "يعني سبعة زائد أربعة أحدعش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "8 + 3 = ؟ (أكمل إلى العشرة)",
+      "options": [
+       {
+        "text": "11"
+       },
+       {
+        "text": "12"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-matht1-u3-05-make-ten-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u3-05-make-ten-04"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "الإكمال للعشرة بيسهّل الجمع!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u3-05-make-ten-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "كيف يمكنُ ترتيبُ الفراشاتِ ليصبحَ جمعُها سهلاً؟ 🦋",
    "title": "أَسْتَكْشِفُ",
