@@ -10,6 +10,7 @@ import { stopSpeaking } from "./speak";
 import { Art } from "./art";
 import { CineShot } from "./cine/Cine";
 import { Kid, camera, cut, poseFor } from "./film";
+import { autoCine, pickSet } from "./cine/auto";
 import { Hl } from "./Hl";
 import MathShot from "./math/MathShot";
 import "./kids-video.css";
@@ -308,9 +309,12 @@ export default function AnimStep({ s, lang, onNext, record, start, unlocked }: {
   const wtext = useMemo(() => `${s.title ?? ""} ${scenes.map((x) => x.say ?? "").join(" ")}`, [s]); // eslint-disable-line react-hooks/exhaustive-deps
   const world = useMemo(() => (isWorld(s.world) ? s.world : pickWorld(wtext, scenes.length)), [s, scenes, wtext]);
   const wv = useMemo(() => textSeed(wtext), [wtext]);
+  /* film the story shots on a big set when the video's words fit one */
+  const filmed = useMemo(() => { if (scenes.some((x) => x.kind === "cine")) return scenes.map(() => null); const set = pickSet(wtext); return set ? autoCine(scenes, set) : scenes.map(() => null); }, [scenes, wtext]);
   const go = (n: number) => { if (n <= furthest) { setK(n); setRun((r) => r + 1); setState("play"); } };
   const cheer = state === "end" || (state === "play" && (k === 0 || (!!sc.emoji && PRAISE.includes(sc.emoji))));
-  const full = !!sc.art || sc.kind === "cine";
+  const shot: Scene = filmed[k] ? { ...sc, kind: "cine", cine: filmed[k]! } : sc;
+  const full = !!shot.art || shot.kind === "cine";
 
   return (
     <div className="mx-auto max-w-4xl">
@@ -319,7 +323,7 @@ export default function AnimStep({ s, lang, onNext, record, start, unlocked }: {
         dir={lang === "en" ? "ltr" : "rtl"} style={{ containerType: "size", ...palVars(p) }}>
         <World name={world} shot={state === "idle" ? 0 : k} v={wv} />
         {state !== "idle" && (full ? (
-          <div key={`${k}-${run}`} className={`absolute inset-0 ${cut(k)}`}><div className="relative h-full"><Shot s={sc} p={p} i={k} /></div></div>
+          <div key={`${k}-${run}`} className={`absolute inset-0 ${cut(k)}`}><div className="relative h-full"><Shot s={shot} p={p} i={k} /></div></div>
         ) : (
           <div key={`${k}-${run}`} className={`absolute inset-0 overflow-clip ${cut(k)}`}>
             <div className="kv-cam absolute inset-0" style={camera(sc, k, minTime(sc), MATH_KINDS.has(sc.kind))}>

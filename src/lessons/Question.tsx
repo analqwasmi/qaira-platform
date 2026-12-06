@@ -149,7 +149,7 @@ function OrderQ({ items, audio, lang, seed, done, onRight, onWrong }: { items: s
   const [picked, setPicked] = useState<number[]>([]);
   useEffect(() => {
     if (picked.length !== items.length) return;
-    if (picked.every((v, k) => v === k)) onRight(); else { onWrong(); setTimeout(() => setPicked([]), 500); }
+    if (picked.every((v, k) => items[v] === items[k])) onRight(); else { onWrong(); setTimeout(() => setPicked([]), 500); }
   }, [picked]); // eslint-disable-line react-hooks/exhaustive-deps
   const shown = done ? items.map((_, i) => i) : picked;
   return (
@@ -173,27 +173,32 @@ function OrderQ({ items, audio, lang, seed, done, onRight, onWrong }: { items: s
 function MatchQ({ pairs, audio, lang, seed, done, onRight, onWrong }: { pairs: [string, string][]; audio?: [string | null, string | null][]; lang: "ar" | "en"; seed: string; done: boolean; onRight: () => void; onWrong: () => void }) {
   const right = useMemo(() => shuffle(pairs.map((p, i) => ({ t: p[1], i })), seed), [pairs, seed]);
   const [sel, setSel] = useState<number | null>(null);
-  const [ok, setOk] = useState<Set<number>>(new Set());
-  const [mistakes, setMistakes] = useState(0);
+  const [okL, setOkL] = useState<Set<number>>(new Set());
+  const [okR, setOkR] = useState<Set<number>>(new Set());
+  /* A pair counts when the words match (two rows may share the same word). A wrong pair plays the "try again" voice at
+   * once; finishing every pair always ends on praise, so the voice never says "try again" over a correct board. */
   const pick = (i: number) => {
     if (sel === null) return;
-    if (i === sel) { const n = new Set(ok); n.add(i); setOk(n); setSel(null); if (n.size === pairs.length) (mistakes ? onWrong : onRight)(); }
-    else { setMistakes((m) => m + 1); setSel(null); if (mistakes + 1 >= 2) onWrong(); }
+    if (pairs[i][1] === pairs[sel][1]) {
+      const l = new Set(okL).add(sel), r = new Set(okR).add(i);
+      setOkL(l); setOkR(r); setSel(null);
+      if (l.size === pairs.length) onRight();
+    } else { setSel(null); onWrong(); }
   };
-  const isOk = (i: number) => done || ok.has(i);
+  const okLeft = (i: number) => done || okL.has(i), okRight = (i: number) => done || okR.has(i);
   return (
     <div className="grid grid-cols-2 gap-6">
       <div className="space-y-3">{pairs.map((p, i) => (
         <div key={i} className="relative">
-          <button type="button" disabled={isOk(i)} onClick={() => setSel(i)}
-            className={`w-full rounded-xl border-2 px-4 py-4 text-xl ${isOk(i) ? "border-ok bg-ok/10" : sel === i ? "border-ink bg-mint" : "border-line bg-white"}`}><MathText text={p[0]} /></button>
+          <button type="button" disabled={okLeft(i)} onClick={() => setSel(i)}
+            className={`w-full rounded-xl border-2 px-4 py-4 text-xl ${okLeft(i) ? "border-ok bg-ok/10" : sel === i ? "border-ink bg-mint" : "border-line bg-white"}`}><MathText text={p[0]} /></button>
           {audio?.[i]?.[0] && <Ear text={p[0]} audio={audio[i][0] ?? undefined} lang={lang} className="absolute end-2 top-1/2 -translate-y-1/2" />}
         </div>
       ))}</div>
       <div className="space-y-3">{right.map(({ t, i }) => (
         <div key={i} className="relative">
-          <button type="button" disabled={isOk(i)} onClick={() => pick(i)}
-            className={`w-full rounded-xl border-2 px-4 py-4 text-xl ${isOk(i) ? "border-ok bg-ok/10" : "border-line bg-white hover:border-ink"}`}><MathText text={t} /></button>
+          <button type="button" disabled={okRight(i)} onClick={() => pick(i)}
+            className={`w-full rounded-xl border-2 px-4 py-4 text-xl ${okRight(i) ? "border-ok bg-ok/10" : "border-line bg-white hover:border-ink"}`}><MathText text={t} /></button>
           {audio?.[i]?.[1] && <Ear text={t} audio={audio[i][1] ?? undefined} lang={lang} className="absolute end-2 top-1/2 -translate-y-1/2" />}
         </div>
       ))}</div>

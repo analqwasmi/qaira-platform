@@ -15,17 +15,38 @@ const AR_DIGITS = (n: number) => n.toLocaleString("ar-EG");
 export const ayahUrl = (s: number, a: number) => `/lessons/quran/${String(s).padStart(3, "0")}${String(a).padStart(3, "0")}.mp3`;
 export const QFONT = { fontFamily: '"Amiri Quran", "Noto Naskh Arabic", serif' } as const;
 
-/** Plays one ayah; resolves when it ends. `missing` is called when there is no recording yet. */
+/** A full recitation of every ayah (Al-Husary), used for ayahs the lesson has no recording of yet. */
+const fullUrl = (s: number, a: number) => `https://everyayah.com/data/Husary_128kbps/${String(s).padStart(3, "0")}${String(a).padStart(3, "0")}.mp3`;
+
+/* One audio element for the whole recitation. Phones only let a page play sound from a tap, so the element is started
+ * inside the tap and then reused for every following ayah (a new element per ayah was blocked after the first one). */
+let player: HTMLAudioElement | null = null;
+function unlock() {
+  if (typeof window === "undefined") return null;
+  player ??= new Audio();
+  return player;
+}
+
+/** Plays one ayah on the shared element; resolves when it ends. `missing` is called when no recording can be played. */
 function playAyah(ay: Ayah, missing: () => void): Promise<void> {
   stopSpeaking();
+  const el = unlock();
+  if (!el) return Promise.resolve();
+  const urls = [ay.audio ? `/lessons/quran/${ay.audio}.mp3` : ayahUrl(ay.s, ay.a), ...(ay.audio ? [] : [fullUrl(ay.s, ay.a)])];
   return new Promise((done) => {
-    const el = new Audio(ay.audio ? `/lessons/quran/${ay.audio}.mp3` : ayahUrl(ay.s, ay.a));
-    const end = () => done();
-    el.addEventListener("ended", end, { once: true });
-    el.addEventListener("error", () => { missing(); done(); }, { once: true });
-    el.play().catch(() => { missing(); done(); });
+    let k = 0;
+    const clean = () => { el.onended = null; el.onerror = null; };
+    const next = () => {
+      if (k >= urls.length) { clean(); missing(); done(); return; }
+      el.src = urls[k++];
+      el.play().catch((e: Error) => { if (e?.name === "NotAllowedError") { clean(); missing(); done(); } });
+    };
+    el.onended = () => { clean(); done(); };
+    el.onerror = next;
+    next();
   });
 }
+const stopAyah = () => { if (player) { player.onended = null; player.onerror = null; player.pause(); } };
 
 /** ﴿٣﴾ ayah-end ornament. */
 const End = ({ n }: { n: number }) => <span className="mx-1 inline-flex h-[1.5em] min-w-[1.5em] items-center justify-center rounded-full border-2 border-[#c9a227] bg-[#fff8dc] px-1 align-middle text-[.5em] font-bold text-[#8a6d10]" style={{ fontFamily: "system-ui, sans-serif", lineHeight: 1 }}>{AR_DIGITS(n)}</span>;
@@ -44,7 +65,7 @@ export function QuranStepView({ s, lang, onNext }: { s: QuranStep; lang: "ar" | 
   const [peek, setPeek] = useState<Set<string>>(new Set());
   const [noAudio, setNoAudio] = useState(false);
   const run = useRef(0);
-  useEffect(() => () => { run.current++; stopSpeaking(); }, []);
+  useEffect(() => () => { run.current++; stopAyah(); stopSpeaking(); }, []);
 
   const playFrom = async (k: number, pause: boolean) => {
     const id = ++run.current;
@@ -55,7 +76,7 @@ export function QuranStepView({ s, lang, onNext }: { s: QuranStep; lang: "ar" | 
     }
     if (run.current === id) setOn(null);
   };
-  const stop = () => { run.current++; stopSpeaking(); setOn(null); };
+  const stop = () => { run.current++; stopAyah(); stopSpeaking(); setOn(null); };
 
   return (
     <div className="mx-auto max-w-3xl rounded-3xl border-4 border-[#e9dcb0] bg-[#fffdf5] p-6 md:p-10" dir="rtl">

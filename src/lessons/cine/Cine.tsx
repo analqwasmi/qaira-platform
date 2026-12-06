@@ -6,6 +6,7 @@
 import { useMemo, type ReactNode } from "react";
 import { useClock } from "../social/space";
 import { SETS, Ship } from "./sets";
+import { SETS2 } from "./sets2";
 
 export type CineCam = [number, number, number];               // centre x, centre y, visible width (the set's units)
 export type CineTag = { at: number; x: number; y: number; t: string; to?: "up" | "down" };
@@ -21,7 +22,7 @@ function along<T extends number[]>(keys: T[], u: number): T {
 
 export function CineShot({ c, dur }: { c: Cine; dur: number }) {
   const t = useClock(true);
-  const set = SETS[c.set];
+  const set = SETS[c.set] ?? SETS2[c.set];
   const u = Math.min(1, t / Math.max(1, dur - 0.6));
   const [x, y, w] = along(c.cam, u);
   const h = (w * 9) / 16;
