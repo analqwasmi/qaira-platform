@@ -1,0 +1,13 @@
+/* «من حياتنا العملية» film: camera drift inside a shot and film cuts between shots */
+@keyframes lf-cam { from { transform: var(--lf-a); } to { transform: var(--lf-b); } }
+.lf-cam { animation: lf-cam var(--lf-d, 6s) cubic-bezier(.45,.05,.35,1) both; will-change: transform; transform-origin: 50% 50%; }
+.lf-paused .lf-cam { animation-play-state: paused; }
+@keyframes lf-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes lf-whip { from { opacity: .2; transform: translateX(-14%); filter: blur(10px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes lf-zoom { from { opacity: 0; transform: scale(1.18); } to { opacity: 1; transform: none; } }
+.lf-cut-0 { animation: lf-fade .55s ease-out both; }
+.lf-cut-1 { animation: lf-whip .5s cubic-bezier(.3,.7,.2,1) both; }
+.lf-cut-2 { animation: lf-zoom .6s cubic-bezier(.3,.8,.3,1) both; }
+@keyframes lf-sub { from { opacity: 0; transform: translateY(1.5cqh); } to { opacity: 1; transform: none; } }
+.lf-sub { animation: lf-sub .35s .3s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .lf-cam, .lf-cut-1, .lf-cut-2 { animation-duration: .01s !important; } }
