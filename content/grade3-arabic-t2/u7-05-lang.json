@@ -89,6 +89,194 @@
    ]
   },
   {
+   "type": "life",
+   "title": "الفطور",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "شو أكلتوا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u7-05-lang-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "أكلتُ خبزاً وجبنةً، ثمّ شربتُ حليباً.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🥛",
+      "t": "و · ثمّ · أو"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u7-05-lang-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "بدّك شاي أو عصير؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u7-05-lang-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "شو الحرف للترتيب؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "حرفُ الترتيبِ مع مهلة",
+      "options": [
+       {
+        "text": "ثمّ"
+       },
+       {
+        "text": "أو"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-arabict2-u7-05-lang-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u7-05-lang-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "فطور طيّب!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u7-05-lang-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "حُرُوفُ الْعَطْفِ تَرْبِطُ الْكَلِمَاتِ وَالْجُمَلَ:\nوَ: لِلْجَمْعِ بَيْنَ الشَّيْئَيْنِ: قَرَأَ عَلِيٌّ كِتَابًا عَنِ الشَّمْسِ وَالْقَمَرِ.\nثُمَّ: لِلتَّرْتِيبِ مَعَ مُهْلَةٍ: تَنَاوَلَتْ سَلْمَى فُطُورَهَا ثُمَّ ذَهَبَتْ إِلَى الْمَدْرَسَةِ.\nأَوْ: لِلِاخْتِيَارِ بَيْنَ شَيْئَيْنِ: سَأَقْرَأُ قِصَّةً عَنِ التَّعَاوُنِ أَوِ التَّنَافُسِ.",
    "title": "أُحَاكِي نَمَطًا",

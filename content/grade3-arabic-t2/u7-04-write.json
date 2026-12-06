@@ -81,6 +81,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "أكرم واستمع",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "اكتبوا: أكرم، استمع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u7-04-write-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "أكرم: همزة قطع، بتنكتب!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✍️",
+      "t": "أكرم · استمع"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u7-04-write-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "واستمع: همزة وصل، ما بتنكتب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u7-04-write-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "«استمع» همزتها شو؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "همزةُ استمع",
+      "options": [
+       {
+        "text": "وصل"
+       },
+       {
+        "text": "قطع"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-arabict2-u7-04-write-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u7-04-write-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ممتاز!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u7-04-write-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "هَمْزَةُ الْقَطْعِ: تُنْطَقُ فِي أَوَّلِ الْكَلَامِ وَفِي وَسَطِهِ، وَتُرْسَمُ هَكَذَا (أَ، أُ، إِ): أَمَانَةٌ، أُحِبُّ، إِحْسَانٌ.\nهَمْزَةُ الْوَصْلِ: تُنْطَقُ فِي أَوَّلِ الْكَلَامِ، وَلَا تُنْطَقُ عِنْدَ وَصْلِهَا بِمَا قَبْلَهَا، وَتُرْسَمُ أَلِفًا (ا): اقْرَأْ، احْتِرَامُ، اخْتِيَارُ.",
    "title": "أَتَذَكَّرُ",

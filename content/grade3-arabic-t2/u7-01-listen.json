@@ -111,6 +111,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "رفع العلم",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الصبح منرفع العلم بالطابور.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u7-01-listen-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "ومنغنّي السلام الملكي بفخر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🇯🇴",
+      "t": "علم فوق مدرستي"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u7-01-listen-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "العلم رمز وطننا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u7-01-listen-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شو منعمل لمّا يرتفع العلم؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا نفعلُ عندَ رفعِ العلم؟",
+      "options": [
+       {
+        "text": "نقفُ باحترام"
+       },
+       {
+        "text": "نلعب"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-arabict2-u7-01-listen-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u7-01-listen-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "عاش الأردن!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u7-01-listen-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "مِنْ آدَابِ الِاسْتِمَاعِ: أُنْصِتُ إِلَى الْمُتَحَدِّثِ، وَأُظْهِرُ الِاحْتِرَامَ لَهُ.",
    "title": "أَسْتَعِدُّ لِلِاسْتِمَاعِ",

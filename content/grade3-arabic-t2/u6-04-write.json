@@ -81,6 +81,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "قالت ماما",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "اكتبوا: قالت الأمّ: نظّفوا الغرفة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u6-04-write-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "بعد «قالت» نقطتين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✍️",
+      "t": "النقطتان :"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u6-04-write-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "والفاصلة المنقوطة بين جملتين مرتبطتين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u6-04-write-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شو منحطّ بعد «قال»؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا نضعُ بعدَ قال؟",
+      "options": [
+       {
+        "text": "نقطتين :"
+       },
+       {
+        "text": "فاصلة ،"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-arabict2-u6-04-write-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u6-04-write-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ممتاز!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u6-04-write-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "النُّقْطَتَانِ (:) تُوضَعَانِ بعدَ القولِ، وقبلَ التعدادِ والتفصيل:\nقالتِ الجدّةُ: حسناً يا أحبّتي.\nللأمانةِ صورٌ كثيرة: أداءُ الحقوقِ، وحفظُ الأسرار.\n\nالْفَاصِلَةُ الْمَنْقُوطَةُ (؛) توضعُ بينَ جملتينِ تكونُ الثانيةُ سبباً للأولى:\nأحبُّ الأمانةَ؛ لأنّها من أخلاقِ الأنبياء.",
    "title": "أَتَذَكَّرُ",

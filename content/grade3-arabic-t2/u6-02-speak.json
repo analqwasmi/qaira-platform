@@ -93,6 +93,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "المحفظة الضايعة",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "لقيتوا محفظة على الرصيف!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u6-02-speak-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "منرجّعها لصاحبها، فيها هويّته.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👛",
+      "t": "الأمانة"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u6-02-speak-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "الأمانة أهمّ من المصاري.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u6-02-speak-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "شو منعمل بالمحفظة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا نفعلُ بالمحفظة؟",
+      "options": [
+       {
+        "text": "نعيدُها لصاحبِها"
+       },
+       {
+        "text": "نأخذُها"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-arabict2-u6-02-speak-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u6-02-speak-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "أمناء متل الكبار!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u6-02-speak-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "مِنْ آدَابِ التَّحَدُّثِ: أَلْتَزِمُ النِّظَامَ وَالْأَدَبَ عِنْدَ طَلَبِ الِاشْتِرَاكِ فِي الْمُنَاقَشَةِ وَالْحِوَارِ.",
    "title": "أَسْتَعِدُّ لِلتَّحَدُّثِ",

@@ -95,6 +95,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "مين كتب؟",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين كتب عاللوح؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u6-05-lang-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "سامي كتبَ، وليان كتبتْ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✍️",
+      "t": "كتبَ · كتبتْ"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u6-05-lang-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "التاء للبنت: زرعتْ، لعبتْ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u6-05-lang-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ليان ...؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ليانُ (كتب)",
+      "options": [
+       {
+        "text": "كتبتْ"
+       },
+       {
+        "text": "كتبَ"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-arabict2-u6-05-lang-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u6-05-lang-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تاء التأنيث!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u6-05-lang-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "الْفِعْلُ الْمَاضِي: حدثٌ وقعَ وانتهى.\nإذا تحدّثنا عن مؤنّثٍ نضيفُ إلى آخرِه تاءً ساكنة (ـتْ):\nكَتَبَ ← كَتَبَتْ    نَمَا ← نَمَتْ    دَرَسَ ← دَرَسَتْ\nوإذا انتهى الفعلُ بألف (رجا، دعا، سما، جرى) نحذفُها: رَجَا ← رَجَتْ، سَمَا ← سَمَتْ.\nوإذا انتهى بياءٍ مقصورة (قضى، بكى) نحذفُها أيضاً: قَضَى ← قَضَتْ.",
    "title": "أُحَاكِي نَمَطًا",

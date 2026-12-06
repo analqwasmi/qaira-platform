@@ -87,6 +87,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "مين بيعمل شو؟",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "شوفوا الناس بالشارع!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u9-05-lang-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "اللي بيلعب لاعب، واللي بيكتب كاتب!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧑‍🍳",
+      "t": "اسم الفاعل"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u9-05-lang-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "واللي بيخبز خابز!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u9-05-lang-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "اللي بيرسم شو؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "اسمُ الفاعلِ من رسم",
+      "options": [
+       {
+        "text": "راسم"
+       },
+       {
+        "text": "مرسوم"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-arabict2-u9-05-lang-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u9-05-lang-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "شطّار!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u9-05-lang-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "اسْمُ الْفَاعِلِ: اسْمٌ يَدُلُّ عَلَى مَنْ قَامَ بِالْفِعْلِ، وَنَصُوغُهُ مِنَ الْفِعْلِ الثُّلَاثِيِّ عَلَى وَزْنِ (فَاعِل):\nلَعِبَ الْوَلَدُ، فَهُوَ: لَاعِبٌ.\nكَتَبَ الرَّجُلُ، فَهُوَ: كَاتِبٌ.\nقَرَأَ الطِّفْلُ، فَهُوَ: قَارِئٌ.",
    "title": "أُحَاكِي نَمَطًا",

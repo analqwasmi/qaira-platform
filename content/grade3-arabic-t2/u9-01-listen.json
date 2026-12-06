@@ -111,6 +111,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "البذرة",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "بذرة صغيرة، بس بتصير شجرة كبيرة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u9-01-listen-01"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "منزرعها ومنصبر عليها!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌱",
+      "t": "البذرة الكنز"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u9-01-listen-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "الصبر بيعطي ثمر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u9-01-listen-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "شو بتحتاج البذرة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا تحتاجُ البذرة؟",
+      "options": [
+       {
+        "text": "العنايةَ والصبر"
+       },
+       {
+        "text": "لا شيء"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-arabict2-u9-01-listen-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u9-01-listen-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "رح ناكل من ثمرها!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u9-01-listen-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "مِنْ آدَابِ الِاسْتِمَاعِ: أُنْصِتُ وَأَتَوَجَّهُ بِالنَّظَرِ إِلَى الْمُتَحَدِّثِ.",
    "title": "أَسْتَعِدُّ لِلِاسْتِمَاعِ",

@@ -81,6 +81,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "لا تلعب بالشارع",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "سامي بدّه يلعب بالشارع!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u10-05-lang-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "لا تلعبْ في الشارع! هاي نهي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚫",
+      "t": "النهي والنفي"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u10-05-lang-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "وأنا لا ألعبُ في الشارع: هاي نفي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u10-05-lang-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "«لا تلعبْ» شو؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "«لا تلعبْ» أسلوب...",
+      "options": [
+       {
+        "text": "نهي"
+       },
+       {
+        "text": "نفي"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-arabict2-u10-05-lang-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u10-05-lang-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "منلعب بالحديقة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u10-05-lang-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "أُسْلُوبُ النَّهْيِ: نَطْلُبُ بِهِ مِنْ أَحَدٍ أَلَّا يَفْعَلَ شَيْئًا: لَا تَلْعَبْ فِي الشَّارِعِ يَا يَاسِرُ. (آخِرُ الْفِعْلِ سَاكِنٌ)\nأُسْلُوبُ النَّفْيِ: نُخْبِرُ بِهِ أَنَّ الْفِعْلَ لَا يَحْدُثُ: لَا يَلْعَبُ يَاسِرٌ فِي الشَّارِعِ. (آخِرُ الْفِعْلِ مَضْمُومٌ)\nلَا تَجْلِسِي يَا صَفَاءُ / لَا تَجْلِسُ صَفَاءُ — لَا تَتْرُكَا دُرُوسَكُمَا أَيُّهَا الطَّالِبَانِ / لَا يَتْرُكُ الطَّالِبَانِ دُرُوسَهُمَا.",
    "title": "أُحَاكِي نَمَطًا",

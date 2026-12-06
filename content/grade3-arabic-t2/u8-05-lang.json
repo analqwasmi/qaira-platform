@@ -81,6 +81,194 @@
    ]
   },
   {
+   "type": "life",
+   "title": "ما بحبّ",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "سامي، بتحبّ الباذنجان؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u8-05-lang-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "لا أحبُّ الباذنجان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍆",
+      "t": "لا النافية"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u8-05-lang-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وأنا لا أشربُ القهوة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u8-05-lang-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "كيف منقول بالفصحى «ما بحبّ»؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كيفَ ننفي؟",
+      "options": [
+       {
+        "text": "لا أحبُّ"
+       },
+       {
+        "text": "أحبُّ"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-arabict2-u8-05-lang-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u8-05-lang-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "كل واحد إله ذوقه!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t2-u8-05-lang-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "أُسْلُوبُ النَّفْيِ: نَنْفِي بِهِ حُدُوثَ الْفِعْلِ، وَمِنْ أَدَوَاتِهِ: لَا، مَا، لَمْ.\nسَافَرَتْ فُلُونَةُ عَبْرَ الْبَحْرِ ← مَا سَافَرَتْ فُلُونَةُ عَبْرَ الْبَحْرِ.\nيُحِبُّ مُعَاذٌ أَكْلَ الْحَلْوَى ← لَا يُحِبُّ مُعَاذٌ أَكْلَ الْحَلْوَى.\nتَلْعَبُ سَبَأُ مَعَ صَدِيقَتِهَا ← لَمْ تَلْعَبْ سَبَأُ مَعَ صَدِيقَتِهَا.",
    "title": "أُحَاكِي نَمَطًا",

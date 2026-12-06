@@ -103,6 +103,194 @@
    ]
   },
   {
+   "type": "life",
+   "title": "قائمة السوق",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "اكتبوا القائمة: الخبز، الزيت، اللبن.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t1-u1-04-write-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "الخبز: لام قمريّة، بنلفظها!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✍️",
+      "t": "الخبز · الزيت"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t1-u1-04-write-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "والزيت: لام شمسيّة، ما بنلفظها: أزّيت!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t1-u1-04-write-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "بأيّ كلمة اللام شمسيّة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "في أيِّ كلمةٍ اللامُ شمسيّة؟",
+      "options": [
+       {
+        "text": "الزيت"
+       },
+       {
+        "text": "الخبز"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-arabict1-u1-04-write-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t1-u1-04-write-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "قائمة مرتّبة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t1-u1-04-write-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "فَأَلْقَى الرُّكَّابُ أَمْتِعَتَهُمْ حَتَّى يُخَفِّفُوا مِنْ حِمْلِ الْمَرْكَبِ.\nلَفَظَ الْحُوتُ يُونُسَ عَلَى الشَّاطِئِ، فَاسْتَظَلَّ تَحْتَ شَجَرَةٍ.",
    "title": "أَقْرَأُ وَأَنْتَبِهُ لِنُطْقِ الْحُرُوفِ",

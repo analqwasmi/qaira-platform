@@ -97,6 +97,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "رسالة الرحلة",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "اكتبوا: الطلّاب ذهبوا إلى الرحلة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t1-u3-04-write-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "ذهبوا: واو الجماعة وبعدها ألف!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✍️",
+      "t": "ذهبوا"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t1-u3-04-write-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وجلسوا، ولعبوا، نفس الشي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t1-u3-04-write-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شو بنكتب بعد واو الجماعة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا نكتبُ بعدَ واوِ الجماعة؟",
+      "options": [
+       {
+        "text": "ألفاً"
+       },
+       {
+        "text": "تاءً"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-arabict1-u3-04-write-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t1-u3-04-write-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ممتاز!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g3-arabic-t1-u3-04-write-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "سَافَرَ الْأَصْدِقَاءُ مَعًا، وَاسْتَمْتَعُوا بِأَجْوَاءِ الطَّبِيعَةِ الْخَلَّابَةِ.\nيَدْعُو الْمُعَلِّمُ الطَّلَبَةَ لِيَتَعَاوَنُوا مِنْ أَجْلِ مُسْتَقْبَلٍ أَخْضَرَ.\nتَنْمُو الْأَشْجَارُ فِي رُبُوعِ بِلَادِنَا.",
    "title": "أَقْرَأُ وَأَنْتَبِهُ لِنُطْقِ الْحُرُوفِ",
