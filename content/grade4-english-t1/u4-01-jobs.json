@@ -1,0 +1,420 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Name twelve jobs.",
+  "Say where people work and play a guessing game."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "What do you want to be when you grow up? Let's learn job words!",
+   "title": "All about jobs",
+   "emoji": "👷"
+  },
+  {
+   "type": "anim",
+   "title": "Video: All about jobs",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "All about jobs",
+     "say": "What do you want to be when you grow up?",
+     "emoji": "👷",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🧑‍🔬",
+       "text": "scientist"
+      },
+      {
+       "emoji": "🧑‍🌾",
+       "text": "farmer"
+      },
+      {
+       "emoji": "🧑‍🚒",
+       "text": "firefighter"
+      }
+     ],
+     "say": "scientist, farmer, firefighter",
+     "stop": {
+      "id": "g4en1-jobs-v1",
+      "type": "choice",
+      "prompt": "🧑‍🚒",
+      "options": [
+       {
+        "text": "firefighter"
+       },
+       {
+        "text": "farmer"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "👮",
+       "text": "police officer"
+      },
+      {
+       "emoji": "🤵",
+       "text": "waiter"
+      },
+      {
+       "emoji": "🧑‍🏫",
+       "text": "teacher"
+      }
+     ],
+     "say": "police officer, waiter, teacher"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🧑‍🔧",
+       "text": "mechanic"
+      },
+      {
+       "emoji": "🧑‍⚕️",
+       "text": "doctor"
+      },
+      {
+       "emoji": "🧑‍🍳",
+       "text": "chef"
+      }
+     ],
+     "say": "mechanic, doctor, chef"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🐾",
+       "text": "vet"
+      },
+      {
+       "emoji": "🪚",
+       "text": "carpenter"
+      },
+      {
+       "emoji": "🚌",
+       "text": "bus driver"
+      }
+     ],
+     "say": "vet, carpenter, bus driver",
+     "stop": {
+      "id": "g4en1-jobs-v2",
+      "type": "choice",
+      "prompt": "Who helps animals?",
+      "options": [
+       {
+        "text": "a vet"
+       },
+       {
+        "text": "a chef"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "I want to be a scientist!",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "scientist 🧑‍🔬   farmer 🧑‍🌾   firefighter 🧑‍🚒   police officer 👮   waiter / waitress 🤵   teacher 🧑‍🏫\nmechanic 🧑‍🔧   doctor 🧑‍⚕️   chef 🧑‍🍳   vet 🐾   carpenter 🪚   bus driver 🚌",
+   "title": "New words: jobs",
+   "emoji": "👷"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧑‍🚒 Who is it?",
+    "options": [
+     {
+      "text": "firefighter"
+     },
+     {
+      "text": "farmer"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en1-jobs-w-fire"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧑‍🔧 Who is it?",
+    "options": [
+     {
+      "text": "mechanic"
+     },
+     {
+      "text": "doctor"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en1-jobs-w-mech"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧑‍🔬 Who is it?",
+    "options": [
+     {
+      "text": "scientist"
+     },
+     {
+      "text": "chef"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en1-jobs-w-sci"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Who works with animals?",
+    "options": [
+     {
+      "text": "a vet"
+     },
+     {
+      "text": "a bus driver"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en1-jobs-animals"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Who helps ill people?",
+    "options": [
+     {
+      "text": "a doctor"
+     },
+     {
+      "text": "a carpenter"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en1-jobs-ill"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Where do they work?",
+   "say": "Where does each person work? Put them in the right place.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Think. Where does this person go to work?",
+    "doctor": "A doctor works in a hospital.",
+    "chef": "A chef works in a restaurant.",
+    "waiter": "A waiter works in a restaurant.",
+    "teacher": "A teacher works in a school.",
+    "farmer": "A farmer works on a farm.",
+    "vet": "A vet helps animals, on farms too."
+   },
+   "tasks": [
+    {
+     "id": "hospital",
+     "t": "hospital"
+    },
+    {
+     "id": "restaurant",
+     "t": "restaurant"
+    },
+    {
+     "id": "school",
+     "t": "school"
+    },
+    {
+     "id": "farm",
+     "t": "farm"
+    }
+   ],
+   "bins": [
+    {
+     "id": "hospital",
+     "e": "🏥",
+     "t": "hospital"
+    },
+    {
+     "id": "restaurant",
+     "e": "🍽️",
+     "t": "restaurant"
+    },
+    {
+     "id": "school",
+     "e": "🏫",
+     "t": "school"
+    },
+    {
+     "id": "farm",
+     "e": "🚜",
+     "t": "farm"
+    }
+   ],
+   "items": [
+    {
+     "id": "doctor",
+     "e": "🧑‍⚕️",
+     "t": "doctor",
+     "bin": "hospital"
+    },
+    {
+     "id": "chef",
+     "e": "🧑‍🍳",
+     "t": "chef",
+     "bin": "restaurant"
+    },
+    {
+     "id": "waiter",
+     "e": "🤵",
+     "t": "waiter",
+     "bin": "restaurant"
+    },
+    {
+     "id": "teacher",
+     "e": "🧑‍🏫",
+     "t": "teacher",
+     "bin": "school"
+    },
+    {
+     "id": "farmer",
+     "e": "🧑‍🌾",
+     "t": "farmer",
+     "bin": "farm"
+    },
+    {
+     "id": "vet",
+     "e": "🐄",
+     "t": "vet",
+     "bin": "farm"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "say",
+   "text": "Does this person help animals? No.\nDoes this person work in a restaurant? Yes.\nIs this person a chef? Yes!",
+   "title": "Game: guess the job",
+   "emoji": "🤔"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "This person drives people to school every day.",
+    "options": [
+     {
+      "text": "a bus driver"
+     },
+     {
+      "text": "a police officer"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en1-jobs-guess"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Super! Ask your family: What's your job?",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: All about jobs",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🪚 Who builds with wood?",
+     "options": [
+      {
+       "text": "a carpenter"
+      },
+      {
+       "text": "a vet"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en1-jobs-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "Who works in a restaurant?",
+     "options": [
+      {
+       "text": "a waiter"
+      },
+      {
+       "text": "a farmer"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en1-jobs-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "🧑‍🏫",
+     "options": [
+      {
+       "text": "teacher"
+      },
+      {
+       "text": "scientist"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en1-jobs-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "Who puts out fires?",
+     "options": [
+      {
+       "text": "a firefighter"
+      },
+      {
+       "text": "a mechanic"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en1-jobs-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "A mechanic fixes cars.",
+     "answer": true,
+     "id": "g4en1-jobs-quiz-5"
+    }
+   ]
+  }
+ ]
+}

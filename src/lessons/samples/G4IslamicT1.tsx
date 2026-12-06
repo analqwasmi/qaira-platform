@@ -4,7 +4,7 @@ import type { LabProps } from "@/labs/types";
 import { G4IS_T1 } from "./g4is-t1";
 
 /** الصفّ الرابع · التربية الإسلاميّة · الفصل الدراسيّ الأوّل: the whole book in order. */
-const kindOf = (l: BookLesson) => (l.title.startsWith("مراجعة") ? { icon: "📝", label: "مراجعة الوحدة" } : { icon: "🔬", label: "درس ومختبر" });
+const kindOf = (l: BookLesson) => (l.title.startsWith("مراجعة") ? { icon: "📝", label: "مراجعة الوحدة" } : (l.title.startsWith("سورة") || l.title.startsWith("آية") ? { icon: "📖", label: "تلاوة وحفظ" } : { icon: "🌙", label: "درس ونشاط" }));
 
 export default function G4IslamicT1(p: LabProps) {
   return <Book lessons={G4IS_T1} meta={{ id: "g4is-t1", subtitle: "الصفّ الرابع · التربية الإسلاميّة · الفصل الدراسيّ الأوّل", kindOf,

@@ -4,7 +4,7 @@ import type { LabProps } from "@/labs/types";
 import { G4SS_T1 } from "./g4ss-t1";
 
 /** الصفّ الرابع · الدراسات الاجتماعيّة · الفصل الدراسيّ الأوّل: the whole book in order. */
-const kindOf = (l: BookLesson) => (l.title.startsWith("مراجعة") ? { icon: "📝", label: "مراجعة الوحدة" } : { icon: "🔬", label: "درس ومختبر" });
+const kindOf = (l: BookLesson) => (l.title.startsWith("مراجعة") ? { icon: "📝", label: "مراجعة الوحدة" } : { icon: "🗺️", label: "درس ونشاط" });
 
 export default function G4SocialT1(p: LabProps) {
   return <Book lessons={G4SS_T1} meta={{ id: "g4ss-t1", subtitle: "الصفّ الرابع · الدراسات الاجتماعيّة · الفصل الدراسيّ الأوّل", kindOf,

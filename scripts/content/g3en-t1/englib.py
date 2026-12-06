@@ -17,9 +17,9 @@ def sql(lesson, title, unit_no, unit_title, lesson_no, minutes, summary):
     js = json.dumps(lesson, ensure_ascii=False).replace("'", "''")
     t, sm, ut = title.replace("'", "''"), summary.replace("'", "''"), unit_title.replace("'", "''")
     return f"""-- الصف الثالث · English · الفصل الأول · الوحدة {unit_no} {unit_title} · {lesson_no}: {title}
-delete from public.content_items where kind='lesson' and subject='{SUBJECT}' and grade_min=3 and term=2 and unit_no={unit_no} and lesson_no={lesson_no};
+delete from public.content_items where kind='lesson' and subject='{SUBJECT}' and grade_min=3 and term=1 and unit_no={unit_no} and lesson_no={lesson_no};
 insert into public.content_items (kind,title,subject,grade_min,grade_max,term,unit_no,unit_title,lesson_no,minutes,summary,published,lesson)
-values ('lesson','{t}','{SUBJECT}',3,3,2,{unit_no},'{ut}',{lesson_no},{minutes},'{sm}',true,'{js}'::jsonb);
+values ('lesson','{t}','{SUBJECT}',3,3,1,{unit_no},'{ut}',{lesson_no},{minutes},'{sm}',true,'{js}'::jsonb);
 """
 lib2.CONTENT = CONTENT
 lib2.sql = sql

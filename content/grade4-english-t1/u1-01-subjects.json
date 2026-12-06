@@ -1,0 +1,446 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Name nine school subjects.",
+  "Name people and places in school.",
+  "Ask and answer about favourite subjects."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hamed is starting a new school today! Let's learn the school words.",
+   "title": "New school",
+   "emoji": "🏫"
+  },
+  {
+   "type": "anim",
+   "title": "Video: My new school",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "A new school",
+     "say": "Hamed is starting a new school today!",
+     "emoji": "🏫",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "➗",
+       "text": "Maths"
+      },
+      {
+       "emoji": "🔬",
+       "text": "Science"
+      },
+      {
+       "emoji": "📖",
+       "text": "Arabic"
+      }
+     ],
+     "say": "Maths, Science, Arabic"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🔤",
+       "text": "English"
+      },
+      {
+       "emoji": "🎨",
+       "text": "Art"
+      },
+      {
+       "emoji": "⚽",
+       "text": "PE"
+      }
+     ],
+     "say": "English, Art, PE",
+     "stop": {
+      "id": "g4en1-subj-v1",
+      "type": "choice",
+      "prompt": "🎨",
+      "options": [
+       {
+        "text": "Art"
+       },
+       {
+        "text": "English"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🕌",
+       "text": "Islamic Studies"
+      },
+      {
+       "emoji": "🗺️",
+       "text": "Social Studies"
+      },
+      {
+       "emoji": "💻",
+       "text": "Digital Skills"
+      }
+     ],
+     "say": "Islamic Studies, Social Studies, Digital Skills"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "👨‍💼",
+       "text": "headteacher"
+      },
+      {
+       "emoji": "👩‍⚕️",
+       "text": "school nurse"
+      },
+      {
+       "emoji": "🧪",
+       "text": "science lab"
+      }
+     ],
+     "say": "the headteacher, the school nurse, the science lab",
+     "stop": {
+      "id": "g4en1-subj-v2",
+      "type": "choice",
+      "prompt": "Who helps you when you're ill?",
+      "options": [
+       {
+        "text": "the school nurse"
+       },
+       {
+        "text": "the headteacher"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "What's your favourite subject?",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "Maths ➗   Science 🔬   Arabic 📖   English 🔤   Social Studies 🗺️\nPE ⚽   Art 🎨   Islamic Studies 🕌   Digital Skills 💻",
+   "title": "New words: school subjects",
+   "emoji": "📚"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🎨 Which subject?",
+    "options": [
+     {
+      "text": "Art"
+     },
+     {
+      "text": "Maths"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en1-subj-w-art"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "⚽ Which subject?",
+    "options": [
+     {
+      "text": "PE"
+     },
+     {
+      "text": "Science"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en1-subj-w-pe"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "💻 Which subject?",
+    "options": [
+     {
+      "text": "Digital Skills"
+     },
+     {
+      "text": "Social Studies"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en1-subj-w-digital"
+   }
+  },
+  {
+   "type": "say",
+   "text": "headteacher 👨‍💼   school nurse 👩‍⚕️   science lab 🧪",
+   "title": "New words: people and places in school",
+   "emoji": "🏫"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🤒 Who helps you when you are ill at school?",
+    "options": [
+     {
+      "text": "the school nurse"
+     },
+     {
+      "text": "the headteacher"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en1-subj-nurse"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧪 Where do we do experiments?",
+    "options": [
+     {
+      "text": "in the science lab"
+     },
+     {
+      "text": "in the office"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en1-subj-lab"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Subjects, people and places",
+   "say": "Read each card. Is it a school subject, a person or a place?",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Think again. Do we study it, is it a person, or is it a place?",
+    "maths": "Maths is a school subject.",
+    "science": "Science is a school subject.",
+    "digital": "Digital Skills is a school subject.",
+    "islamic": "Islamic Studies is a school subject.",
+    "head": "The headteacher works at school.",
+    "nurse": "The school nurse helps us when we are ill.",
+    "lab": "We do experiments in the science lab.",
+    "office": "We can go to the school office for help."
+   },
+   "tasks": [
+    {
+     "id": "subj",
+     "t": "School subjects"
+    },
+    {
+     "id": "people",
+     "t": "People"
+    },
+    {
+     "id": "places",
+     "t": "Places"
+    }
+   ],
+   "bins": [
+    {
+     "id": "subj",
+     "e": "📚",
+     "t": "School subjects"
+    },
+    {
+     "id": "people",
+     "e": "🧑‍🏫",
+     "t": "People"
+    },
+    {
+     "id": "places",
+     "e": "🏫",
+     "t": "Places"
+    }
+   ],
+   "items": [
+    {
+     "id": "maths",
+     "e": "➗",
+     "t": "Maths",
+     "bin": "subj"
+    },
+    {
+     "id": "science",
+     "e": "🔬",
+     "t": "Science",
+     "bin": "subj"
+    },
+    {
+     "id": "digital",
+     "e": "💻",
+     "t": "Digital Skills",
+     "bin": "subj"
+    },
+    {
+     "id": "islamic",
+     "e": "🕌",
+     "t": "Islamic Studies",
+     "bin": "subj"
+    },
+    {
+     "id": "head",
+     "e": "👨‍💼",
+     "t": "headteacher",
+     "bin": "people"
+    },
+    {
+     "id": "nurse",
+     "e": "👩‍⚕️",
+     "t": "school nurse",
+     "bin": "people"
+    },
+    {
+     "id": "lab",
+     "e": "🧪",
+     "t": "science lab",
+     "bin": "places"
+    },
+    {
+     "id": "office",
+     "e": "🗂️",
+     "t": "school office",
+     "bin": "places"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "say",
+   "text": "What subjects do you like? I like Maths and Digital Skills.\nWhat's your favourite subject? English is my favourite subject.\nLaila likes Maths. Her favourite subject is English.",
+   "title": "Ask and answer: favourite subjects",
+   "emoji": "💬"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What's your favourite subject?",
+    "options": [
+     {
+      "text": "My favourite subject is Science."
+     },
+     {
+      "text": "I'm from Science."
+     }
+    ],
+    "answer": 0,
+    "id": "g4en1-subj-fav"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Laila likes Art. ___ favourite subject is Art.",
+    "sentence": "Laila likes Art. ___ favourite subject is Art.",
+    "options": [
+     "Her",
+     "His"
+    ],
+    "answer": 0,
+    "id": "g4en1-subj-her"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Great! Tell your family about your favourite subject today.",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: New school",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🔬",
+     "options": [
+      {
+       "text": "Science"
+      },
+      {
+       "text": "Social Studies"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en1-subj-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "Who is the boss of the school?",
+     "options": [
+      {
+       "text": "the headteacher"
+      },
+      {
+       "text": "the school nurse"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en1-subj-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "🕌",
+     "options": [
+      {
+       "text": "Islamic Studies"
+      },
+      {
+       "text": "Arabic"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en1-subj-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "What's your favourite subject?",
+     "options": [
+      {
+       "text": "My favourite subject is Art."
+      },
+      {
+       "text": "Yes, I do."
+      }
+     ],
+     "answer": 0,
+     "id": "g4en1-subj-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "PE is a place in school.",
+     "answer": false,
+     "id": "g4en1-subj-quiz-5"
+    }
+   ]
+  }
+ ]
+}
