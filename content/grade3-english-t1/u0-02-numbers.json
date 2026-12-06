@@ -1,0 +1,365 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Say and read the numbers 11–20.",
+  "Ask and answer: How many … can you see?"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Let's count! How many desks can you see in your classroom?",
+   "title": "Numbers 11–20",
+   "emoji": "🔢"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Count with me!",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Count with me!",
+     "say": "Let's count from eleven to twenty!",
+     "emoji": "🔢",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "1️⃣1️⃣",
+       "text": "eleven"
+      },
+      {
+       "emoji": "1️⃣2️⃣",
+       "text": "twelve"
+      },
+      {
+       "emoji": "1️⃣3️⃣",
+       "text": "thirteen"
+      }
+     ],
+     "say": "eleven, twelve, thirteen",
+     "stop": {
+      "id": "g3en1-num-v1",
+      "type": "choice",
+      "prompt": "What comes after twelve?",
+      "options": [
+       {
+        "text": "thirteen"
+       },
+       {
+        "text": "eleven"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "1️⃣7️⃣",
+       "text": "seventeen"
+      },
+      {
+       "emoji": "1️⃣8️⃣",
+       "text": "eighteen"
+      },
+      {
+       "emoji": "2️⃣0️⃣",
+       "text": "twenty"
+      }
+     ],
+     "say": "seventeen, eighteen, twenty"
+    },
+    {
+     "kind": "title",
+     "text": "Kites in the tree",
+     "say": "Twenty kites in the tree!",
+     "emoji": "🪁",
+     "stop": {
+      "id": "g3en1-num-v2",
+      "type": "choice",
+      "prompt": "How many kites?",
+      "options": [
+       {
+        "text": "twenty"
+       },
+       {
+        "text": "two"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! You can count to twenty!",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "11 eleven   12 twelve   13 thirteen   14 fourteen   15 fifteen\n16 sixteen   17 seventeen   18 eighteen   19 nineteen   20 twenty",
+   "title": "New words: numbers",
+   "emoji": "🔢"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "13 Say the number.",
+    "options": [
+     {
+      "text": "thirteen"
+     },
+     {
+      "text": "thirty"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-num-w-13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "16 Say the number.",
+    "options": [
+     {
+      "text": "sixteen"
+     },
+     {
+      "text": "sixty"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-num-w-16"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "20 Say the number.",
+    "options": [
+     {
+      "text": "twenty"
+     },
+     {
+      "text": "twelve"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-num-w-20"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "11 Say the number.",
+    "options": [
+     {
+      "text": "eleven"
+     },
+     {
+      "text": "seven"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-num-w-11"
+   }
+  },
+  {
+   "type": "say",
+   "text": "♪ 11, 12, 13 kites in the tree. Come on, everyone. Count with me.\n14, 15, 16 kites in the tree. Come on, everyone. Count with me.\n17, 18, 19, 20 in the tree! Come on, everyone. Count with me. ♪",
+   "title": "Listen and chant",
+   "emoji": "🪁"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the numbers in order.",
+    "items": [
+     "fifteen",
+     "sixteen",
+     "seventeen",
+     "eighteen",
+     "nineteen"
+    ],
+    "id": "g3en1-num-count"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the number and the word.",
+    "pairs": [
+     [
+      "12",
+      "twelve"
+     ],
+     [
+      "14",
+      "fourteen"
+     ],
+     [
+      "18",
+      "eighteen"
+     ],
+     [
+      "19",
+      "nineteen"
+     ]
+    ],
+    "id": "g3en1-num-match"
+   }
+  },
+  {
+   "type": "say",
+   "text": "♪ My things are on the desk. Let's have a look. These are crayons. This is a book. Those are pencils. That is a pen. Come on, everyone. Let's sing it again! ♪",
+   "title": "Listen and sing",
+   "emoji": "🎵"
+  },
+  {
+   "type": "say",
+   "text": "How many desks can you see? I can see fifteen desks.",
+   "title": "Ask and answer",
+   "emoji": "🪑"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🪑×15 How many desks can you see?",
+    "options": [
+     {
+      "text": "I can see fifteen desks."
+     },
+     {
+      "text": "I can see fifty desks."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-num-desks"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "10 + 7 = ?",
+    "options": [
+     {
+      "text": "seventeen"
+     },
+     {
+      "text": "seventy"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-num-add"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🪁 How many kites? 🪁🪁🪁🪁🪁🪁🪁🪁🪁🪁🪁🪁",
+    "options": [
+     {
+      "text": "twelve"
+     },
+     {
+      "text": "eleven"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-num-kites"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Super counting! Count the books in your bag tonight.",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Back to school",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "17",
+     "options": [
+      {
+       "text": "seventeen"
+      },
+      {
+       "text": "seventy"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-num-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "What comes after nineteen?",
+     "options": [
+      {
+       "text": "twenty"
+      },
+      {
+       "text": "eighteen"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-num-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "How many desks can you see? 🪑×13",
+     "options": [
+      {
+       "text": "I can see thirteen desks."
+      },
+      {
+       "text": "This is a desk."
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-num-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "fourteen + one = ?",
+     "options": [
+      {
+       "text": "fifteen"
+      },
+      {
+       "text": "sixteen"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-num-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "twelve = 12",
+     "answer": true,
+     "id": "g3en1-num-quiz-5"
+    }
+   ]
+  }
+ ]
+}

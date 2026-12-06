@@ -1,0 +1,347 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Read about school buses.",
+  "Buy tickets and ask about times.",
+  "Hear and say wh."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "How do children go to school around the world? Let's see!",
+   "title": "School buses",
+   "emoji": "🚌"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Going to school",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Going to school",
+     "say": "How do you go to school?",
+     "emoji": "🚌",
+     "dialect": "jo"
+    },
+    {
+     "kind": "title",
+     "text": "Yellow buses",
+     "say": "Many children in India go by yellow school bus.",
+     "emoji": "🟡",
+     "stop": {
+      "id": "g3en1-cu4-v1",
+      "type": "choice",
+      "prompt": "What colour are the buses?",
+      "options": [
+       {
+        "text": "yellow"
+       },
+       {
+        "text": "blue"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Our class graph",
+     "say": "Ten by bus, eight by car, five on foot.",
+     "emoji": "📊"
+    },
+    {
+     "kind": "title",
+     "text": "Tickets, please!",
+     "say": "Four bus tickets, please. The next bus is at eight.",
+     "emoji": "🎫",
+     "stop": {
+      "id": "g3en1-cu4-v2",
+      "type": "choice",
+      "prompt": "When is the next bus?",
+      "options": [
+       {
+        "text": "at eight o'clock"
+       },
+       {
+        "text": "by train"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "wh",
+     "say": "The whale has a wheel and a whistle!",
+     "emoji": "🐋",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "Many children in India go to school by school bus. The buses are yellow!\nSome children go by bike or on foot. Some go by car with their parents.\nIn our class, ten children go by bus, eight go by car and five walk to school.",
+   "title": "Culture: going to school",
+   "emoji": "🌍"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What colour are school buses in India?",
+    "options": [
+     {
+      "emoji": "🟡",
+      "text": "yellow"
+     },
+     {
+      "emoji": "🔴",
+      "text": "red"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-cu4-india"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "In our class, how many children go by bus?",
+    "options": [
+     {
+      "text": "ten"
+     },
+     {
+      "text": "five"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-cu4-graph"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Four bus tickets, please. Here you are. What time is the next bus? At eight o'clock. Thank you!",
+   "title": "English in action: buying tickets",
+   "emoji": "🎫"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "You want two tickets. What do you say?",
+    "options": [
+     {
+      "text": "Two bus tickets, please."
+     },
+     {
+      "text": "Two buses, thanks."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-cu4-ticket"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What time is the next bus?",
+    "options": [
+     {
+      "text": "At eight o'clock."
+     },
+     {
+      "text": "By bus."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-cu4-next"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: wh words",
+   "say": "Listen to each word. Which sound has it got? Put it with its letters.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Listen again. Which sound can you hear?",
+    "what": "what: wh.",
+    "when": "when: wh.",
+    "wheel": "wheel: wh.",
+    "whistle": "whistle: wh.",
+    "whale": "whale: wh.",
+    "window": "window: w.",
+    "water": "water: w."
+   },
+   "tasks": [
+    {
+     "id": "wh",
+     "t": "wh"
+    },
+    {
+     "id": "w",
+     "t": "w"
+    }
+   ],
+   "bins": [
+    {
+     "id": "wh",
+     "e": "wh",
+     "t": ""
+    },
+    {
+     "id": "w",
+     "e": "w",
+     "t": ""
+    }
+   ],
+   "items": [
+    {
+     "id": "what",
+     "e": "❓",
+     "t": "what",
+     "bin": "wh"
+    },
+    {
+     "id": "when",
+     "e": "🕐",
+     "t": "when",
+     "bin": "wh"
+    },
+    {
+     "id": "wheel",
+     "e": "🛞",
+     "t": "wheel",
+     "bin": "wh"
+    },
+    {
+     "id": "whistle",
+     "e": "📯",
+     "t": "whistle",
+     "bin": "wh"
+    },
+    {
+     "id": "whale",
+     "e": "🐋",
+     "t": "whale",
+     "bin": "wh"
+    },
+    {
+     "id": "window",
+     "e": "🪟",
+     "t": "window",
+     "bin": "w"
+    },
+    {
+     "id": "water",
+     "e": "💧",
+     "t": "water",
+     "bin": "w"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "say",
+   "text": "The whale has a wheel and a whistle.",
+   "title": "Tongue twister",
+   "emoji": "👅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "___eel 🛞",
+    "options": [
+     {
+      "text": "wh"
+     },
+     {
+      "text": "w"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-cu4-ph"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Fantastic! Make a graph: how does your class go to school?",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: School buses · Four bus tickets, please.",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "___ale 🐋",
+     "options": [
+      {
+       "text": "wh"
+      },
+      {
+       "text": "w"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-cu4-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "Three train tickets, ___.",
+     "options": [
+      {
+       "text": "please"
+      },
+      {
+       "text": "go"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-cu4-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "School buses in India are …",
+     "options": [
+      {
+       "text": "yellow"
+      },
+      {
+       "text": "green"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-cu4-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "___at is your name?",
+     "options": [
+      {
+       "text": "Wh"
+      },
+      {
+       "text": "W"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-cu4-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "Some children walk to school.",
+     "answer": true,
+     "id": "g3en1-cu4-quiz-5"
+    }
+   ]
+  }
+ ]
+}

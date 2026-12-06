@@ -22,6 +22,7 @@ import { G2T1_SOCIAL } from "./SocialLabsG2T1";
 import { G2T1_ISLAMIC } from "./IslamicLabsG2T1";
 import { G3T1_SOCIAL } from "./SocialLabsG3T1";
 import { G3T1_ISLAMIC } from "./IslamicLabsG3T1";
+import { G3T1_ENGLISH } from "./EnglishLabsG3T1";
 
 export type SApi = {
   say: (k: string) => void; mark: (k: string) => void; done: Set<string>;
@@ -387,5 +388,5 @@ function BuildLab(a: SApi) {
 export const SOCIAL_LABS: Record<string, (a: SApi) => ReactNode> = {
   sort: (a) => <Sorter a={a} />, day: (a) => <Sorter a={a} top={(last) => <DayScene last={last} />} />,
   compass: (a) => <CompassLab {...a} />, build: (a) => <BuildLab {...a} />, jordan: (a) => <JordanLab {...a} />, weather: (a) => <WeatherLab {...a} />,
-  ...G1T1_SOCIAL, ...G1T1_ENGLISH, ...G2T1_SOCIAL, ...G2T1_ISLAMIC, ...G2T1_ENGLISH, ...G2T1_ARABIC, ...G3T1_SOCIAL, ...G3T1_ISLAMIC, ...G2_SOCIAL, ...G3_SOCIAL, ...G4_SOCIAL, ...G4_ENGLISH,
+  ...G1T1_SOCIAL, ...G1T1_ENGLISH, ...G2T1_SOCIAL, ...G2T1_ISLAMIC, ...G2T1_ENGLISH, ...G2T1_ARABIC, ...G3T1_SOCIAL, ...G3T1_ISLAMIC, ...G3T1_ENGLISH, ...G2_SOCIAL, ...G3_SOCIAL, ...G4_SOCIAL, ...G4_ENGLISH,
 };

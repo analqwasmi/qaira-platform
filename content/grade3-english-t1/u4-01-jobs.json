@@ -1,0 +1,416 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Name ten jobs.",
+  "Say I want to be a/an …"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "What do you want to be? A doctor? A pilot? Let's learn about jobs!",
+   "title": "I want to be a teacher!",
+   "emoji": "💼"
+  },
+  {
+   "type": "anim",
+   "title": "Video: What do you want to be?",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "What do you want to be?",
+     "say": "Let's meet people and their jobs!",
+     "emoji": "💼",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "👩‍🏫",
+       "text": "teacher"
+      },
+      {
+       "emoji": "🧑‍⚕️",
+       "text": "doctor"
+      },
+      {
+       "emoji": "👩‍⚕️",
+       "text": "nurse"
+      }
+     ],
+     "say": "a teacher, a doctor, a nurse",
+     "stop": {
+      "id": "g3en1-jb4-v1",
+      "type": "choice",
+      "prompt": "🧑‍⚕️ What's the job?",
+      "options": [
+       {
+        "text": "doctor"
+       },
+       {
+        "text": "chef"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🧑‍🚒",
+       "text": "firefighter"
+      },
+      {
+       "emoji": "👮",
+       "text": "police officer"
+      },
+      {
+       "emoji": "👷",
+       "text": "builder"
+      }
+     ],
+     "say": "a firefighter, a police officer, a builder"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🧑‍🚀",
+       "text": "astronaut"
+      },
+      {
+       "emoji": "🧑‍✈️",
+       "text": "pilot"
+      },
+      {
+       "emoji": "🧑‍🎨",
+       "text": "artist"
+      }
+     ],
+     "say": "an astronaut, a pilot, an artist",
+     "stop": {
+      "id": "g3en1-jb4-v2",
+      "type": "choice",
+      "prompt": "I want to be ___ astronaut.",
+      "options": [
+       {
+        "text": "an"
+       },
+       {
+        "text": "a"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "I want to be a … What about you?",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "teacher 👩‍🏫   doctor 🧑‍⚕️   nurse 👩‍⚕️   firefighter 🧑‍🚒   astronaut 🧑‍🚀\npilot 🧑‍✈️   police officer 👮   builder 👷   chef 🧑‍🍳   artist 🧑‍🎨",
+   "title": "New words",
+   "emoji": "📖"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧑‍🚒 What's the job?",
+    "options": [
+     {
+      "text": "firefighter"
+     },
+     {
+      "text": "police officer"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-jb4-w-ff"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "👩‍⚕️ What's the job?",
+    "options": [
+     {
+      "text": "nurse"
+     },
+     {
+      "text": "chef"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-jb4-w-nurse"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧑‍🚀 What's the job?",
+    "options": [
+     {
+      "text": "astronaut"
+     },
+     {
+      "text": "pilot"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-jb4-w-astro"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "👷 What's the job?",
+    "options": [
+     {
+      "text": "builder"
+     },
+     {
+      "text": "artist"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-jb4-w-bld"
+   }
+  },
+  {
+   "type": "say",
+   "text": "♪ I want to be a doctor. I want to help people. I want to be a pilot. I want to fly a plane.\nI want to be an astronaut. I want to go to space! What do you want to be? ♪",
+   "title": "Listen and chant",
+   "emoji": "🎵"
+  },
+  {
+   "type": "say",
+   "text": "I want to be a teacher. I want to be an artist.\nWe say an before a, e, i, o, u: an astronaut, an artist.",
+   "title": "Grammar: I want to be a/an …",
+   "emoji": "✏️"
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: a or an?",
+   "say": "Do we say a or an? Put each job in the right box.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Listen to the first sound: a, e, i, o, u? Then say an.",
+    "teacher": "a teacher",
+    "doctor": "a doctor",
+    "pilot": "a pilot",
+    "astronaut": "an astronaut",
+    "artist": "an artist",
+    "chef": "a chef"
+   },
+   "tasks": [
+    {
+     "id": "a",
+     "t": "a …"
+    },
+    {
+     "id": "an",
+     "t": "an …"
+    }
+   ],
+   "bins": [
+    {
+     "id": "a",
+     "e": "🅰️",
+     "t": "a …"
+    },
+    {
+     "id": "an",
+     "e": "🔤",
+     "t": "an …"
+    }
+   ],
+   "items": [
+    {
+     "id": "teacher",
+     "e": "👩‍🏫",
+     "t": "teacher",
+     "bin": "a"
+    },
+    {
+     "id": "doctor",
+     "e": "🧑‍⚕️",
+     "t": "doctor",
+     "bin": "a"
+    },
+    {
+     "id": "pilot",
+     "e": "🧑‍✈️",
+     "t": "pilot",
+     "bin": "a"
+    },
+    {
+     "id": "astronaut",
+     "e": "🧑‍🚀",
+     "t": "astronaut",
+     "bin": "an"
+    },
+    {
+     "id": "artist",
+     "e": "🧑‍🎨",
+     "t": "artist",
+     "bin": "an"
+    },
+    {
+     "id": "chef",
+     "e": "🧑‍🍳",
+     "t": "chef",
+     "bin": "a"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧑‍🚀 I want to be ___ astronaut.",
+    "options": [
+     {
+      "text": "an"
+     },
+     {
+      "text": "a"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-jb4-an"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧑‍⚕️ I want to be ___ doctor.",
+    "options": [
+     {
+      "text": "a"
+     },
+     {
+      "text": "an"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-jb4-a"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the job and the place.",
+    "pairs": [
+     [
+      "🧑‍🍳 chef",
+      "kitchen"
+     ],
+     [
+      "👩‍🏫 teacher",
+      "school"
+     ],
+     [
+      "🧑‍⚕️ doctor",
+      "hospital"
+     ],
+     [
+      "🧑‍✈️ pilot",
+      "plane"
+     ]
+    ],
+    "id": "g3en1-jb4-match"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Great! Tell your family: I want to be …",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: I want to be a teacher!",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "👮",
+     "options": [
+      {
+       "text": "police officer"
+      },
+      {
+       "text": "firefighter"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-jb4-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "I want to be ___ artist.",
+     "options": [
+      {
+       "text": "an"
+      },
+      {
+       "text": "a"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-jb4-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "🧑‍🍳 A chef works in a …",
+     "options": [
+      {
+       "text": "kitchen"
+      },
+      {
+       "text": "plane"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-jb4-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "🧑‍🚒",
+     "options": [
+      {
+       "text": "firefighter"
+      },
+      {
+       "text": "builder"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-jb4-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "I want to be a nurse. ✅",
+     "answer": true,
+     "id": "g3en1-jb4-quiz-5"
+    }
+   ]
+  }
+ ]
+}

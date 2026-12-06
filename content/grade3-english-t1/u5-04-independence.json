@@ -1,0 +1,303 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Name Independence Day words.",
+  "Read and say a short poem."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Happy Independence Day, Jordan! Let's celebrate together!",
+   "title": "Independence Day",
+   "emoji": "🇯🇴"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Happy Independence Day!",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Happy Independence Day!",
+     "say": "The twenty-fifth of May. Happy Independence Day, Jordan!",
+     "emoji": "🇯🇴",
+     "dialect": "jo"
+    },
+    {
+     "kind": "title",
+     "text": "The parade",
+     "say": "We wave the flag and watch the parade.",
+     "emoji": "🥁",
+     "stop": {
+      "id": "g3en1-ind-v1",
+      "type": "choice",
+      "prompt": "What do we wave?",
+      "options": [
+       {
+        "text": "the flag"
+       },
+       {
+        "text": "the band"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "The air show",
+     "say": "Look at the planes in the sky!",
+     "emoji": "✈️"
+    },
+    {
+     "kind": "title",
+     "text": "Family dinner",
+     "say": "We eat mansaf and dessert with our family.",
+     "emoji": "🍲",
+     "stop": {
+      "id": "g3en1-ind-v2",
+      "type": "choice",
+      "prompt": "What do we eat?",
+      "options": [
+       {
+        "text": "mansaf"
+       },
+       {
+        "text": "cereal"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Fireworks",
+     "say": "Fireworks sparkle in the sky!",
+     "emoji": "🎆",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "flag 🇯🇴   fireworks 🎆   crafts 🧵   parade 🥁   mansaf 🍲   air show ✈️   band 🎺   dessert 🍮",
+   "title": "New words",
+   "emoji": "📖"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🎆 What's this?",
+    "options": [
+     {
+      "text": "fireworks"
+     },
+     {
+      "text": "flag"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-ind-w-fw"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🎺 What's this?",
+    "options": [
+     {
+      "text": "band"
+     },
+     {
+      "text": "parade"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-ind-w-band"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🍲 What's this?",
+    "options": [
+     {
+      "text": "mansaf"
+     },
+     {
+      "text": "dessert"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-ind-w-mansaf"
+   }
+  },
+  {
+   "type": "say",
+   "text": "On the twenty-fifth of May we celebrate Independence Day in Jordan. We wave the flag and watch the parade.\nThere's a band and an air show. In the evening, we eat mansaf and dessert with our family. Then we watch the fireworks!",
+   "title": "Listen and read",
+   "emoji": "📖"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "When is Independence Day in Jordan?",
+    "options": [
+     {
+      "text": "the twenty-fifth of May"
+     },
+     {
+      "text": "the first of January"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-ind-date"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What do they eat?",
+    "options": [
+     {
+      "text": "mansaf and dessert"
+     },
+     {
+      "text": "pizza"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-ind-eat"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🎆 When do they watch the fireworks?",
+    "options": [
+     {
+      "text": "in the evening"
+     },
+     {
+      "text": "in the morning"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-ind-evening"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Red, green, white and black, our flag is high. Fireworks sparkle in the sky.\nWe sing, we dance, we clap and play. Happy Independence Day!",
+   "title": "Our poem",
+   "emoji": "📝"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "🇯🇴",
+      "flag"
+     ],
+     [
+      "✈️",
+      "air show"
+     ],
+     [
+      "🧵",
+      "crafts"
+     ],
+     [
+      "🍮",
+      "dessert"
+     ]
+    ],
+    "id": "g3en1-ind-match"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Wonderful! Make a fireworks picture for Independence Day.",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Festivals",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🇯🇴 The ___ is red, green, white and black.",
+     "options": [
+      {
+       "text": "flag"
+      },
+      {
+       "text": "band"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-ind-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "Independence Day is in …",
+     "options": [
+      {
+       "text": "May"
+      },
+      {
+       "text": "March"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-ind-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "✈️",
+     "options": [
+      {
+       "text": "air show"
+      },
+      {
+       "text": "boat"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-ind-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "🎺",
+     "options": [
+      {
+       "text": "band"
+      },
+      {
+       "text": "crafts"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-ind-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "We eat mansaf on Independence Day.",
+     "answer": true,
+     "id": "g3en1-ind-quiz-5"
+    }
+   ]
+  }
+ ]
+}

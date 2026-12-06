@@ -1,0 +1,274 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Read and understand a picture story.",
+  "Follow your dreams."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "It's the job fair at school! People come and talk about their jobs. Let's read!",
+   "title": "The job fair",
+   "emoji": "🎪"
+  },
+  {
+   "type": "anim",
+   "title": "Video: The job fair",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "The job fair",
+     "say": "Welcome to our job fair!",
+     "emoji": "🎪",
+     "dialect": "jo"
+    },
+    {
+     "kind": "title",
+     "text": "Aunt Maha",
+     "say": "She's an artist. She paints beautiful pictures.",
+     "emoji": "🧑‍🎨"
+    },
+    {
+     "kind": "title",
+     "text": "Mr Hani",
+     "say": "He's a pilot. He flies planes.",
+     "emoji": "🧑‍✈️",
+     "stop": {
+      "id": "g3en1-st4-v1",
+      "type": "choice",
+      "prompt": "Mr Hani is a …",
+      "options": [
+       {
+        "text": "pilot"
+       },
+       {
+        "text": "chef"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Mrs Halima",
+     "say": "She's a chef. She makes delicious food.",
+     "emoji": "🧑‍🍳"
+    },
+    {
+     "kind": "title",
+     "text": "Mr Kareem",
+     "say": "He's a doctor. He helps Lisa.",
+     "emoji": "💊",
+     "stop": {
+      "id": "g3en1-st4-v2",
+      "type": "choice",
+      "prompt": "Who is the doctor?",
+      "options": [
+       {
+        "text": "Mr Kareem"
+       },
+       {
+        "text": "Aunt Maha"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Follow your dreams",
+     "say": "Follow your dreams!",
+     "emoji": "🌟",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "Welcome to our job fair! Look, it's Aunt Maha! What does she do? She's an artist. She paints beautiful pictures.\nThis is Mr Hani. He's a pilot. He flies planes to many countries. I want to be a pilot!\nMrs Halima is a chef. She makes delicious food. Mmm! Can I have a cake, please?",
+   "title": "Story part 1",
+   "emoji": "📖"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What does Aunt Maha do?",
+    "options": [
+     {
+      "emoji": "🧑‍🎨",
+      "text": "She's an artist."
+     },
+     {
+      "emoji": "🧑‍🍳",
+      "text": "She's a chef."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-st4-maha"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧑‍✈️ Mr Hani is a …",
+    "options": [
+     {
+      "text": "pilot"
+     },
+     {
+      "text": "doctor"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-st4-hani"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Oh, no! Lisa has a stomach ache. Too much cake! Mr Kareem is a doctor. He gives Lisa some medicine. Thank you, Mr Kareem!\nI want to be a doctor. I want to help people. Follow your dreams, Lisa!",
+   "title": "Story part 2",
+   "emoji": "📖"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Who helps Lisa?",
+    "options": [
+     {
+      "text": "Mr Kareem, the doctor"
+     },
+     {
+      "text": "Mr Hani, the pilot"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-st4-kareem"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Mrs Halima makes cakes.",
+    "answer": true,
+    "id": "g3en1-st4-cake"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the story in order.",
+    "items": [
+     "🧑‍🎨 Aunt Maha paints.",
+     "🧑‍✈️ Mr Hani flies planes.",
+     "🍰 Lisa eats cake.",
+     "💊 Mr Kareem gives Lisa medicine."
+    ],
+    "id": "g3en1-st4-story"
+   }
+  },
+  {
+   "type": "say",
+   "text": "What do you want to be? Work hard and follow your dreams!",
+   "title": "Values: follow your dreams",
+   "emoji": "🌟"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "I want to be an astronaut. What can I do?",
+    "options": [
+     {
+      "text": "Work hard and follow my dream."
+     },
+     {
+      "text": "Stop dreaming."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-st4-value"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Lovely! Draw yourself in your dream job.",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Story",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "Mrs Halima is a …",
+     "options": [
+      {
+       "text": "chef"
+      },
+      {
+       "text": "pilot"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-st4-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "Lisa has a …",
+     "options": [
+      {
+       "text": "stomach ache"
+      },
+      {
+       "text": "new bike"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-st4-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "What does Lisa want to be?",
+     "options": [
+      {
+       "text": "a doctor"
+      },
+      {
+       "text": "a builder"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-st4-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "Aunt Maha paints …",
+     "options": [
+      {
+       "text": "pictures"
+      },
+      {
+       "text": "cars"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-st4-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "Mr Hani flies planes.",
+     "answer": true,
+     "id": "g3en1-st4-quiz-5"
+    }
+   ]
+  }
+ ]
+}

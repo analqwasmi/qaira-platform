@@ -1,0 +1,381 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Say the days of the week in order.",
+  "Ask and answer: Does he/she …? Yes, he/she does. No, he/she doesn't."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Seven days in a week! Let's learn the days and talk about our week.",
+   "title": "Days of the week",
+   "emoji": "📅"
+  },
+  {
+   "type": "anim",
+   "title": "Video: My busy week",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "My busy week",
+     "say": "Seven days, seven fun things!",
+     "emoji": "📅",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "1️⃣",
+       "text": "Sunday"
+      },
+      {
+       "emoji": "2️⃣",
+       "text": "Monday"
+      },
+      {
+       "emoji": "3️⃣",
+       "text": "Tuesday"
+      }
+     ],
+     "say": "Sunday, Monday, Tuesday",
+     "stop": {
+      "id": "g3en1-wk3-v1",
+      "type": "choice",
+      "prompt": "What comes after Sunday?",
+      "options": [
+       {
+        "text": "Monday"
+       },
+       {
+        "text": "Saturday"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "4️⃣",
+       "text": "Wednesday"
+      },
+      {
+       "emoji": "5️⃣",
+       "text": "Thursday"
+      }
+     ],
+     "say": "Wednesday, Thursday"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "6️⃣",
+       "text": "Friday"
+      },
+      {
+       "emoji": "7️⃣",
+       "text": "Saturday"
+      }
+     ],
+     "say": "Friday and Saturday: the weekend!",
+     "stop": {
+      "id": "g3en1-wk3-v2",
+      "type": "choice",
+      "prompt": "The weekend is …",
+      "options": [
+       {
+        "text": "Friday and Saturday"
+       },
+       {
+        "text": "Monday and Tuesday"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Now sort Laila's week!",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "Sunday  Monday  Tuesday  Wednesday  Thursday\nFriday and Saturday are the weekend.",
+   "title": "New words",
+   "emoji": "📖"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the days in order.",
+    "items": [
+     "Sunday",
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday"
+    ],
+    "id": "g3en1-wk3-days"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What comes after Wednesday?",
+    "options": [
+     {
+      "text": "Thursday"
+     },
+     {
+      "text": "Tuesday"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-wk3-after"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Which days are the weekend in Jordan?",
+    "options": [
+     {
+      "text": "Friday and Saturday"
+     },
+     {
+      "text": "Sunday and Monday"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-wk3-weekend"
+   }
+  },
+  {
+   "type": "say",
+   "text": "♪ Sunday, Monday, Tuesday, too. Wednesday, Thursday, what do you do?\nFriday, Saturday, it's the weekend! Let's play together with our friends! ♪",
+   "title": "Listen and sing",
+   "emoji": "🎵"
+  },
+  {
+   "type": "say",
+   "text": "Does she play tennis on Sunday? Yes, she does.\nDoes he do karate on Monday? No, he doesn't.",
+   "title": "Grammar: Does she …?",
+   "emoji": "✏️"
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Laila's week",
+   "say": "Read Laila's timetable. Put each activity on the right day.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Look at the timetable again.",
+    "karate": "She does karate on Sunday.",
+    "tennis": "She plays tennis on Tuesday.",
+    "skate": "She roller skates on Thursday.",
+    "read": "She reads books on Saturday.",
+    "badminton": "She plays badminton on Sunday, too.",
+    "tv": "She watches TV on Saturday, too."
+   },
+   "tasks": [
+    {
+     "id": "sun",
+     "t": "Sunday"
+    },
+    {
+     "id": "tue",
+     "t": "Tuesday"
+    },
+    {
+     "id": "thu",
+     "t": "Thursday"
+    },
+    {
+     "id": "sat",
+     "t": "Saturday"
+    }
+   ],
+   "bins": [
+    {
+     "id": "sun",
+     "e": "1️⃣",
+     "t": "Sunday"
+    },
+    {
+     "id": "tue",
+     "e": "3️⃣",
+     "t": "Tuesday"
+    },
+    {
+     "id": "thu",
+     "e": "5️⃣",
+     "t": "Thursday"
+    },
+    {
+     "id": "sat",
+     "e": "7️⃣",
+     "t": "Saturday"
+    }
+   ],
+   "items": [
+    {
+     "id": "karate",
+     "e": "🥋",
+     "t": "do karate",
+     "bin": "sun"
+    },
+    {
+     "id": "tennis",
+     "e": "🎾",
+     "t": "play tennis",
+     "bin": "tue"
+    },
+    {
+     "id": "skate",
+     "e": "🛼",
+     "t": "roller skate",
+     "bin": "thu"
+    },
+    {
+     "id": "read",
+     "e": "📚",
+     "t": "read books",
+     "bin": "sat"
+    },
+    {
+     "id": "badminton",
+     "e": "🏸",
+     "t": "play badminton",
+     "bin": "sun"
+    },
+    {
+     "id": "tv",
+     "e": "📺",
+     "t": "watch TV",
+     "bin": "sat"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🎾 Tuesday ✅ Does she play tennis on Tuesday?",
+    "options": [
+     {
+      "text": "Yes, she does."
+     },
+     {
+      "text": "No, she doesn't."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-wk3-does"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🥋 Monday ❌ Does he do karate on Monday?",
+    "options": [
+     {
+      "text": "No, he doesn't."
+     },
+     {
+      "text": "Yes, he does."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-wk3-doesnt"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Great! Make your own timetable for the week.",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Does she play tennis on Sunday?",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "What comes before Monday?",
+     "options": [
+      {
+       "text": "Sunday"
+      },
+      {
+       "text": "Tuesday"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-wk3-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "Does she read books on Saturday? ✅",
+     "options": [
+      {
+       "text": "Yes, she does."
+      },
+      {
+       "text": "No, she don't."
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-wk3-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "___ he play badminton?",
+     "options": [
+      {
+       "text": "Does"
+      },
+      {
+       "text": "Do"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-wk3-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "Friday and Saturday are the …",
+     "options": [
+      {
+       "text": "weekend"
+      },
+      {
+       "text": "morning"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-wk3-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "There are seven days in a week.",
+     "answer": true,
+     "id": "g3en1-wk3-quiz-5"
+    }
+   ]
+  }
+ ]
+}
