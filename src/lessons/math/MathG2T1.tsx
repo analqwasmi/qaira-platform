@@ -12,6 +12,7 @@ import type { Question, G2Tally } from "../schema";
 import { speak } from "../speak";
 import { numWord } from "./MathQ";
 import { useSvgDrags } from "../Viewer";
+import { PV4View, PV4MatQ, Col4View, Col4CalcQ, G3T1Extras, g3t1Body, big4 } from "./MathG3T1";
 
 type Q<T extends Question["type"]> = Extract<Question, { type: T }>;
 type P<T extends Question["type"]> = { q: Q<T>; lang: "ar" | "en"; done: boolean; onRight: () => void; onWrong: () => void };
@@ -24,7 +25,7 @@ const sayN = (n: number, lang: "ar" | "en") => speak(lang === "ar" ? numWord(n) 
 const BLUE = "#3d8bff", GREEN = "#2fb35a", PINK = "#ff6b9a";
 
 /* ------------------------------------------------------------------ base-ten blocks, drawn like the wooden ones */
-function Flat({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
+export function Flat({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
   return (<g transform={`translate(${x} ${y}) scale(${s})`}>
     <path d="M0 0 h50 l6 -6 v50 l-6 6z" fill="#1f5fbf" /><path d="M0 0 l6 -6 h50 l-6 6z" fill="#8cc0ff" />
     <rect width="50" height="50" fill={BLUE} stroke="#1a4fa0" strokeWidth="1" />
@@ -32,19 +33,19 @@ function Flat({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
     <rect width="50" height="50" fill="url(#pv-shine)" />
   </g>);
 }
-function Rod({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
+export function Rod({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
   return (<g transform={`translate(${x} ${y}) scale(${s})`}>
     <path d="M5 0 l3 -3 v50 l-3 3z" fill="#1d8a44" /><path d="M0 0 l3 -3 h5 l-3 3z" fill="#9be3b2" />
     <rect width="5" height="50" fill={GREEN} stroke="#17693a" strokeWidth=".6" />
     {Array.from({ length: 9 }, (_, i) => <line key={i} x1="0" y1={(i + 1) * 5} x2="5" y2={(i + 1) * 5} stroke="#17693a" strokeWidth=".6" />)}
   </g>);
 }
-function Cube({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
+export function Cube({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
   return (<g transform={`translate(${x} ${y}) scale(${s})`}>
     <path d="M5 0 l3 -3 v5 l-3 3z" fill="#d1405f" /><path d="M0 0 l3 -3 h5 l-3 3z" fill="#ffc0d2" /><rect width="5" height="5" fill={PINK} stroke="#b02c4c" strokeWidth=".5" />
   </g>);
 }
-const SHINE = <defs><linearGradient id="pv-shine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#fff" stopOpacity=".28" /><stop offset=".5" stopColor="#fff" stopOpacity="0" /></linearGradient></defs>;
+export const SHINE = <defs><linearGradient id="pv-shine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#fff" stopOpacity=".28" /><stop offset=".5" stopColor="#fff" stopOpacity="0" /></linearGradient></defs>;
 
 /** n as hundreds flats, tens rods and ones cubes, with the place-value chart under them. */
 export function PVView({ n, big, delay, chart = true }: { n: number; big?: boolean; delay?: number; chart?: boolean }) {
@@ -213,7 +214,7 @@ export function ColCalcQ({ q, lang, done, onRight, onWrong }: P<"colcalc">) {
 }
 
 /* ------------------------------------------------------------------ rounding hill */
-export function RoundView({ n, to, big, delay, ball }: { n: number; to: 10 | 100; big?: boolean; delay?: number; ball?: number }) {
+export function RoundView({ n, to, big, delay, ball }: { n: number; to: 10 | 100 | 1000; big?: boolean; delay?: number; ball?: number }) {
   const lo = Math.floor(n / to) * to, hi = lo + to, step = to / 10;
   const X = (v: number) => 30 + ((v - lo) / to) * 340, Y = (v: number) => 150 - Math.sin(((v - lo) / to) * Math.PI) * 90;
   const end = n - lo >= to / 2 ? hi : lo, bx = ball ?? n;
@@ -360,20 +361,21 @@ export function PLineQ({ q, lang, done, onRight, onWrong }: P<"pline">) {
 /** Pictures above any question (Grade 2 term 1 extras). */
 export function G2T1Extras({ q }: { q: Question }) {
   return <>
-    {q.pv !== undefined && <div className="mt-5"><PVView n={q.pv} chart={!q.pvHide} /></div>}
-    {q.col3 && <div className="mt-5"><Col3View {...q.col3} show={false} /></div>}
+    {q.pv !== undefined && <div className="mt-5">{q.pv >= 1000 ? <PV4View n={q.pv} chart={!q.pvHide} /> : <PVView n={q.pv} chart={!q.pvHide} />}</div>}
+    {q.col3 && <div className="mt-5">{big4(q.col3.a, q.col3.b, q.col3.op) ? <Col4View {...q.col3} show={false} /> : <Col3View {...q.col3} show={false} />}</div>}
     {q.pl && <div className="mt-5"><PLineView {...q.pl} /></div>}
     {q.tally && <div className="mt-5"><TallyView t={q.tally} counts={!q.tally.hideCounts} /></div>}
+    <G3T1Extras q={q} />
   </>;
 }
 export function g2t1Body(q: Question, lang: "ar" | "en", done: boolean, onRight: () => void, onWrong: () => void): ReactNode | null {
   const p = { lang, done, onRight, onWrong };
   switch (q.type) {
-    case "pvmat": return <PVMatQ q={q} {...p} />;
-    case "colcalc": return <ColCalcQ q={q} {...p} />;
+    case "pvmat": return q.target >= 1000 ? <PV4MatQ q={q} {...p} /> : <PVMatQ q={q} {...p} />;
+    case "colcalc": return big4(q.a, q.b, q.op) ? <Col4CalcQ q={q} {...p} /> : <ColCalcQ q={q} {...p} />;
     case "round": return <RoundQ q={q} {...p} />;
     case "tally": return <TallyQ q={q} {...p} />;
     case "pline": return <PLineQ q={q} {...p} />;
-    default: return null;
+    default: return g3t1Body(q, lang, done, onRight, onWrong);
   }
 }

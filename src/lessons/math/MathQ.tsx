@@ -14,7 +14,8 @@ const AR_NUM = ["صفر", "واحد", "اثنان", "ثلاثة", "أربعة", 
 const TENS = ["", "عشرة", "عشرون", "ثلاثون", "أربعون", "خمسون", "ستون", "سبعون", "ثمانون", "تسعون"];
 const HUNDS = ["", "مئة", "مئتان", "ثلاثمئة", "أربعمئة", "خمسمئة", "ستّمئة", "سبعمئة", "ثمانمئة", "تسعمئة"];
 export const numWord = (n: number): string => AR_NUM[n] ?? (n < 100 ? (n % 10 ? `${AR_NUM[n % 10]} و${TENS[Math.floor(n / 10)]}` : TENS[n / 10])
-  : n < 1000 ? HUNDS[Math.floor(n / 100)] + (n % 100 ? ` و${numWord(n % 100)}` : "") : String(n));
+  : n < 1000 ? HUNDS[Math.floor(n / 100)] + (n % 100 ? ` و${numWord(n % 100)}` : "")
+  : n < 10000 ? (({ 1: "ألف", 2: "ألفان" } as Record<number, string>)[Math.floor(n / 1000)] ?? `${AR_NUM[Math.floor(n / 1000)]} آلاف`) + (n % 1000 ? ` و${numWord(n % 1000)}` : "") : String(n));
 const say = (n: number, lang: "ar" | "en") => speak(lang === "ar" ? numWord(n) : String(n), lang);
 
 const CHECK = ({ onClick, children, disabled }: { onClick: () => void; children: ReactNode; disabled?: boolean }) => (
