@@ -120,6 +120,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "المستهلك الذكي",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "شو بدكم تشتروا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-social-t2-u4-04-consumer-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "بقرأ تاريخ الصلاحيّة أوّل!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧾",
+      "t": "تاريخ الصلاحيّة"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-social-t2-u4-04-consumer-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "وبشتري اللي بحتاجه بس، وبقارن الأسعار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-social-t2-u4-04-consumer-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "شو منفحص قبل ما نشتري؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا نتفحّصُ قبلَ الشراء؟",
+      "options": [
+       {
+        "text": "تاريخَ الصلاحيّة"
+       },
+       {
+        "text": "لونَ الكيس"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-socialt2-u4-04-consumer-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g3-social-t2-u4-04-consumer-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "مستهلكين أذكياء!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g3-social-t2-u4-04-consumer-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "المستهلكُ الذكيُّ يشتري ما يحتاجُه، ويحافظُ على دخلِه.\nالاستهلاك: Consumption    السلع: Goods    الدخل: Income    الادّخار: Saving",
    "title": "الْفِكْرَةُ الرَّئِيسَةُ",

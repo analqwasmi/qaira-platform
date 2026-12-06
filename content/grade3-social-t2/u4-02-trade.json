@@ -124,6 +124,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "من المقايضة للبطاقة",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "زمان كانوا يبدّلوا قمح بتمر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-social-t2-u4-02-trade-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "هاي المقايضة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔄",
+      "t": "مقايضة ← نقود ← بطاقة"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-social-t2-u4-02-trade-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "وهلّق منشتري بالمصاري والبطاقة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-social-t2-u4-02-trade-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "شو المقايضة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ما المقايضة؟",
+      "options": [
+       {
+        "text": "تبادلُ سلعةٍ بسلعة"
+       },
+       {
+        "text": "الشراءُ بالبطاقة"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-socialt2-u4-02-trade-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g3-social-t2-u4-02-trade-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "التجارة تطوّرت!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g3-social-t2-u4-02-trade-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "تطوّرتِ التجارةُ في وطني بينَ الماضي والحاضر.\nالتجارة: Trade    السلع: Goods    الخدمات: Services    المقايضة: Barter",
    "title": "الْفِكْرَةُ الرَّئِيسَةُ",

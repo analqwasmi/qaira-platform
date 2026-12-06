@@ -96,6 +96,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "الدور بالمخبز",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "الدور طويل اليوم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-social-t1-u2-02-rules-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "منوقف بالدور، وما منتجاوز حدا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧍",
+      "t": "النظام يحمينا"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-social-t1-u2-02-rules-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "والنظام بيخلّي الكل ياخد حقّه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-social-t1-u2-02-rules-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "ليش منوقف بالدور؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "لماذا نقفُ في الدور؟",
+      "options": [
+       {
+        "text": "ليأخذَ الجميعُ حقَّهم"
+       },
+       {
+        "text": "لنتأخّر"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-socialt1-u2-02-rules-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g3-social-t1-u2-02-rules-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "تفضّلوا، خبز سخن!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g3-social-t1-u2-02-rules-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "النظامُ مجموعةٌ من القواعدِ والتعليماتِ التي تنظّمُ حياتَنا، والالتزامُ بالتعليماتِ يجعلُنا نشعرُ بالأمان. والالتزامُ بالأنظمةِ والتعليماتِ يساعدُ على تنظيمِ حياتِنا، ويحافظُ على سلامتِنا وسلامةِ الآخرين.",
    "title": "مَا النِّظَامُ؟",

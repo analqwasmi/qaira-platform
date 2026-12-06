@@ -92,6 +92,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "طابور الصبح",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! شو قوانين صفّنا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-social-t1-u1-02-school-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "منيجي عالوقت، ومنحافظ على نظافة الصفّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏫",
+      "t": "مدرستي بيتي الثاني"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-social-t1-u1-02-school-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ومنحترم المعلّمين وزملاءنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g3-social-t1-u1-02-school-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ليش منلتزم بالقوانين؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "لماذا نلتزمُ بالأنظمة؟",
+      "options": [
+       {
+        "text": "ليكونَ يومُنا مرتّباً"
+       },
+       {
+        "text": "لا داعي"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-socialt1-u1-02-school-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g3-social-t1-u1-02-school-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صفّ مثالي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g3-social-t1-u1-02-school-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "تتنوّعُ واجباتُ الطلبةِ ومسؤوليّاتُهم في المدرسة. وأحرصُ على أداءِ واجباتي تجاهَ مدرستي: ألتزمُ بالتعليماتِ ولا أخالفُ النظام، وأحافظُ على نظافةِ مرافقِ المدرسة، وأشاركُ في الأنشطةِ التي تناسبُ اهتماماتي، وأحترمُ الآخرين.",
    "title": "وَاجِبَاتِي تُجَاهَ مَدْرَسَتِي",
