@@ -190,26 +190,36 @@ function SpinLab({ say, mark, done }: Api) {
 /* ------------------------------------------------------------------ orbit: the seasons in the northern half */
 const POS = [{ k: "spring", x: 300, y: 50, t: "ربيع" }, { k: "summer", x: 90, y: 150, t: "صيف" }, { k: "autumn", x: 300, y: 250, t: "خريف" }, { k: "winter", x: 510, y: 150, t: "شتاء" }] as const;
 function OrbitLab({ say, mark, done }: Api) {
-  const [p, setP] = useState<(typeof POS)[number] | null>(null);
+  /* by hand: the child carries the Earth around its orbit; at each of the four marked places the season shows */
+  const [ang, setAng] = useState(-Math.PI / 2 + 0.6), [moved, setMoved] = useState(false);
   const t = useClock(true);
-  const pick = (x: (typeof POS)[number]) => { setP(x); mark(x.k); say(x.k); };
+  const ex = 300 + 210 * Math.cos(ang), ey = 150 + 100 * Math.sin(ang);
+  const dif = (q: number) => Math.abs(Math.atan2(Math.sin(ang - q), Math.cos(ang - q)));
+  const AT: Record<string, number> = { spring: -Math.PI / 2, summer: Math.PI, autumn: Math.PI / 2, winter: 0 };
+  const here = POS.find((x) => dif(AT[x.k]) < 0.22) ?? null;
+  const drag = useSvgDrag((_dx, _dy, x, y) => { setMoved(true); setAng(Math.atan2((y - 150) / 100, (x - 300) / 210)); }, () => { if (here) { mark(here.k); say(here.k); } });
+  const dx = 300 - ex, dy = 150 - ey, d = Math.hypot(dx, dy) || 1, ux = dx / d, uy = dy / d, rr = 30;
+  const cen: [number, number] = [20 + t * 30, 15];
   return (<>
     <Stage h={300}>
       <Starfield w={600} h={300} id="orb" t={t} n={100} />
       <ellipse cx="300" cy="150" rx="210" ry="100" fill="none" stroke="#9fb3d9" strokeOpacity=".35" strokeWidth="1.5" />
       <ellipse cx="300" cy="150" rx="210" ry="100" fill="none" stroke="#fde68a" strokeOpacity=".6" strokeWidth="2" strokeDasharray="4 16" strokeDashoffset={-t * 20} />
       <Sun x={300} y={150} r={34} t={t} id="orb" />
-      {POS.map((x) => { const on = p?.k === x.k, dx = 300 - x.x, dy = 150 - x.y, d = Math.hypot(dx, dy) || 1, ux = dx / d, uy = dy / d, rr = on ? 30 : 25;
-        const cen: [number, number] = [20 + t * 30, 15]; return (<g key={x.k} onClick={() => pick(x)} style={{ cursor: "pointer" }}>
-        {on && <circle cx={x.x} cy={x.y} r={rr + 8} fill="none" stroke="#fde047" strokeWidth="2.5" opacity={0.6 + 0.4 * Math.sin(t * 4)} />}
-        <line x1={x.x + Math.sin(0.41) * (rr + 14)} y1={x.y - Math.cos(0.41) * (rr + 14)} x2={x.x - Math.sin(0.41) * (rr + 14)} y2={x.y + Math.cos(0.41) * (rr + 14)} stroke="#f87171" strokeWidth="2" />
-        <Globe cx={x.x} cy={x.y} r={rr} center={cen} sun={[cen[0] + 88 * ux, cen[1] - 88 * uy]} id={`orb${x.k}`} tilt={23.4} highlight={[]} />
-        <text x={x.x + Math.sin(0.41) * (rr + 22)} y={x.y - Math.cos(0.41) * (rr + 22)} fill="#cbd5e1" fontSize="12" textAnchor="middle">ش</text>
-        {done.has(x.k) && <text x={x.x} y={x.y + rr + 24} fill="#fde68a" fontSize="15" fontWeight="700" textAnchor="middle">{x.t}</text>}
-      </g>); })}
-      <text x="300" y="293" fill="#94a3b8" fontSize="13" textAnchor="middle">ألمسُ الأرضَ في كلِّ موقعٍ لأعرفَ الفصلَ في نصفِ الكرةِ الشماليّ</text>
+      {POS.map((x, i) => <g key={x.k}>
+        <circle cx={x.x} cy={x.y} r="9" fill={here?.k === x.k ? "#fde047" : "#334155"} stroke="#cbd5e1" strokeWidth="1.5" />
+        <text x={x.x} y={x.y + 1} fontSize="11" fill={here?.k === x.k ? "#1e293b" : "#e2e8f0"} textAnchor="middle" dominantBaseline="central" fontWeight="700">{"١٢٣٤"[i]}</text>
+        {done.has(x.k) && <text x={x.x} y={x.y + (x.y > 200 ? -48 : 50)} fill="#fde68a" fontSize="15" fontWeight="700" textAnchor="middle">{x.t}</text>}
+      </g>)}
+      <g {...drag}>
+        <circle cx={ex} cy={ey} r={rr + 16} fill="transparent" />
+        {here && <circle cx={ex} cy={ey} r={rr + 8} fill="none" stroke="#fde047" strokeWidth="2.5" opacity={0.6 + 0.4 * Math.sin(t * 4)} />}
+        <line x1={ex + Math.sin(0.41) * (rr + 14)} y1={ey - Math.cos(0.41) * (rr + 14)} x2={ex - Math.sin(0.41) * (rr + 14)} y2={ey + Math.cos(0.41) * (rr + 14)} stroke="#f87171" strokeWidth="2" />
+        <Globe cx={ex} cy={ey} r={rr} center={cen} sun={[cen[0] + 88 * ux, cen[1] - 88 * uy]} id="orbE" tilt={23.4} highlight={[]} />
+        <text x={ex + Math.sin(0.41) * (rr + 22)} y={ey - Math.cos(0.41) * (rr + 22)} fill="#cbd5e1" fontSize="12" textAnchor="middle">ش</text>
+      </g>
+      <text x="300" y="293" fill="#94a3b8" fontSize="13" textAnchor="middle">{moved ? "أوقفِ الأرضَ عند كلِّ رقمٍ لأعرفَ الفصلَ في نصفِ الكرةِ الشماليّ" : "👆 اسحبِ الأرضَ بإصبعك حولَ الشمس"}</text>
     </Stage>
-    <div className="mt-4 flex flex-wrap justify-center gap-2">{POS.map((x, i) => <Btn key={x.k} on={p?.k === x.k} onClick={() => pick(x)}>🌍 الموقع {"١٢٣٤"[i]}{done.has(x.k) ? ` · ${x.t}` : ""}</Btn>)}</div>
   </>);
 }
 
@@ -263,35 +273,39 @@ function ForcesLab({ say, mark }: Api) {
 
 /* ------------------------------------------------------------------ energy: potential energy turns into kinetic energy */
 function EnergyLab({ say, mark, done }: Api) {
-  const [h, setH] = useState<"low" | "high">("low"), [t, setT] = useState(0), [run, setRun] = useState(false), [dents, setDents] = useState<string[]>([]);
-  const top = h === "high" ? 40 : 150, ground = 236;
-  useLoop(run, (dt) => setT((x) => Math.min(1, x + dt / (h === "high" ? 0.9 : 0.6))));
-  useEffect(() => { if (run && t >= 1) { setRun(false); setDents((d) => [...d.filter((v) => v !== h), h]); mark(h); say(h); } }, [run, t, h, mark, say]);
-  const y = top + (ground - top) * t * t, pe = 1 - t * t, scale = (ground - top) / (ground - 40);
+  /* by hand: the child lifts the ball up the stand to any height and lets go; the higher it starts, the deeper the dent */
+  const ground = 236, LOW = 150, HIGH = 40;
+  const [top, setTop] = useState(LOW), [t, setT] = useState(0), [run, setRun] = useState(false), [dents, setDents] = useState<{ x: number; d: number }[]>([]), [held, setHeld] = useState(false);
+  const fall = 0.45 + 0.45 * (ground - top) / (ground - HIGH);
+  useLoop(run, (dt) => setT((x) => Math.min(1, x + dt / fall)));
+  const bx = t >= 1 && !run && dents.length ? dents[dents.length - 1].x : 300 + (dents.length % 3 - 1) * 46;
+  useEffect(() => { if (run && t >= 1) {
+    setRun(false); const depth = (ground - top) / (ground - HIGH);
+    setDents((d) => [...d.slice(-2), { x: bx, d: depth }]);
+    const k = depth > 0.78 ? "high" : depth < 0.5 ? "low" : null; if (k) { mark(k); say(k); }
+  } }, [run, t, top, bx, mark, say]);
+  const y = top + (ground - top) * t * t, pe = 1 - t * t, scale = (ground - top) / (ground - HIGH);
+  const drag = useSvgDrag((_dx, dy) => { if (run) return; const from = t > 0 ? Math.min(210, y) : top; setHeld(true); setT(0); setTop(Math.max(HIGH, Math.min(210, from + dy))); }, () => { setHeld(false); setT(0); setRun(true); });
   return (<>
     <Stage h={300}>
       <LabRoom h={300} bench={262} id="en" />
       <defs><linearGradient id="enclay" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#b9a58f" /><stop offset="1" stopColor="#7d6a55" /></linearGradient></defs>
       <rect x="176" y="246" width="248" height="22" rx="6" fill="#5b4a3a" /><rect x="180" y="248" width="240" height="16" rx="5" fill="url(#enclay)" />
       <text x="300" y="285" fontSize="13" textAnchor="middle" fill="#fff" fontWeight="700">طين</text>
-      {dents.includes("low") && <ellipse cx="260" cy="252" rx="16" ry="5" fill="#4a3b2c" />}
-      {dents.includes("high") && <ellipse cx="340" cy="254" rx="24" ry="9" fill="#3a2d20" />}
+      {dents.map((v, i) => <ellipse key={i} cx={v.x} cy={251 + v.d * 3} rx={10 + v.d * 16} ry={3 + v.d * 6} fill={v.d > 0.6 ? "#3a2d20" : "#4a3b2c"} />)}
       <rect x="146" y="30" width="8" height="232" rx="3" fill="#9aa3ad" />
-      {[40, 150].map((yy) => <g key={yy}><rect x="146" y={yy - 2} width="40" height="4" fill="#6b7280" /></g>)}
+      {[HIGH, LOW].map((yy) => <rect key={yy} x="146" y={yy - 2} width="40" height="4" fill="#6b7280" />)}
       <text x="196" y="44" fontSize="13" textAnchor="start" fill="#334155" fontWeight="700">عالٍ</text><text x="196" y="154" fontSize="13" textAnchor="start" fill="#334155" fontWeight="700">منخفض</text>
-      <Floor x={h === "high" ? 340 : 260} y={250} rx={8 + 10 * t * t} o={0.1 + 0.25 * t * t} />
-      <Ball x={h === "high" ? 340 : 260} y={y} r={14} c="#6b7280" id="enball" />
+      {(held || !run) && t === 0 && <line x1="154" y1={top} x2={bx - 16} y2={top} stroke="#64748b" strokeDasharray="4 4" />}
+      <Floor x={bx} y={250} rx={8 + 10 * t * t} o={0.1 + 0.25 * t * t} />
+      <g {...drag}><circle cx={bx} cy={y} r="30" fill="transparent" /><Ball x={bx} y={y} r={14} c="#6b7280" id="enball" /></g>
+      {!run && t === 0 && !held && <text x={bx + 40} y={top - 26} fontSize="13" fill="#334155" fontWeight="700" textAnchor="middle">👆 ارفعِ الكرةَ ثمّ أفلتْها</text>}
       <g><text x="500" y="40" fontSize="13" textAnchor="middle" fill="#334155" fontWeight="700">طاقةُ الوضع</text><rect x="470" y="50" width="60" height="100" rx="6" fill="#e2e8f0" stroke="#94a3b8" />
         <rect x="470" y={150 - 100 * pe * scale} width="60" height={100 * pe * scale} rx="6" fill="#8b5cf6" /></g>
       <g><text x="500" y="180" fontSize="13" textAnchor="middle" fill="#334155" fontWeight="700">الطاقةُ الحركيّة</text><rect x="470" y="190" width="60" height="70" rx="6" fill="#e2e8f0" stroke="#94a3b8" />
         <rect x="470" y={260 - 70 * (1 - pe) * scale} width="60" height={70 * (1 - pe) * scale} rx="6" fill="#f97316" /></g>
       {done.has("low") && done.has("high") && <text x="300" y="20" fontSize="14" textAnchor="middle" fill="#7c3aed" fontWeight="700">كلّما زادَ الارتفاعُ زادتْ طاقةُ الوضع، فغاصتِ الكرةُ أكثر</text>}
     </Stage>
-    <div className="mt-4 flex flex-wrap justify-center gap-2">
-      <Btn on={h === "low"} onClick={() => { setH("low"); setT(0); setRun(false); }}>⬇️ ارتفاعٌ منخفض</Btn>
-      <Btn on={h === "high"} onClick={() => { setH("high"); setT(0); setRun(false); }}>⬆️ ارتفاعٌ عالٍ</Btn>
-      <Btn on={run} onClick={() => { setT(0); setRun(true); }}>✋ أُفلتُ الكرة</Btn>
-    </div>
   </>);
 }
 
