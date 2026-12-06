@@ -173,6 +173,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g2-science-t1", format: "lesson", title: { ar: "العلوم · الصف الثاني · الفصل الأول", en: "Grade 2 Science · Term 1" }, subject: { ar: "علوم", en: "Science" },
+    grades: { ar: "الصف الثاني", en: "Grade 2" }, minutes: 200,
+    summary: { ar: "كتاب العلوم للصف الثاني، الفصل الأول، بالترتيب: خصائص الكائنات الحيّة وصفاتها، وتفاعل الكائنات الحيّة في البيئة، والأرض والشمس. مختبرات باليد: يزرع الطفل العدس ويسقيه ويحرّك الشمس أسبوعين ثمّ يقيس طوله بالمسطرة، ويطابق صغار الأرانب بآبائها، وينقل الحيوانات إلى مأواها، ويبحث بعدسة مكبّرة عن حيوانات مموّهة، ويفحص الصخور والتربة، وينفخ على الرمل ويسكب الماء ليرى التعرية، ويُبعد كرات متساوية ليفهم لماذا تبدو الشمس كبيرة، وكلّ درس بفيديو من QAIRA.", en: "The Jordanian Grade 2 science book, term 1, in order: features of living things, living things in their environment, and the Earth and the Sun. Hands-on labs: grow lentils and measure them, match young rabbits to their parents, take animals to their shelters, hunt for camouflaged animals with a magnifying glass, examine rocks and soil, blow and pour on sand to see erosion, and roll equal balls away to see why the Sun looks big, with a QAIRA-made video per lesson (Arabic only)." },
+    objectives: [{ ar: "يذكر خصائص الكائنات الحيّة ويفسّر الوراثة", en: "Features of living things and heredity" }, { ar: "يوضّح المأوى والسلسلة الغذائيّة والتكيّف", en: "Shelter, food chains and adaptation" }, { ar: "يفسّر التجوية والتعرية ولماذا تبدو الشمس كبيرة", en: "Weathering, erosion and why the Sun looks big" }],
+    sample: true,
+  },
+  {
     slug: "g2-science-t2", format: "lesson", title: { ar: "العلوم · الصف الثاني · الفصل الثاني", en: "Grade 2 Science · Term 2" }, subject: { ar: "علوم", en: "Science" },
     grades: { ar: "الصف الثاني", en: "Grade 2" }, minutes: 230,
     summary: { ar: "كتاب العلوم للصف الثاني، الفصل الثاني، بالترتيب: جسم الإنسان وصحّته، والصوت والضوء، والمادّة. في كلّ درس مختبر افتراضيّ: قلب ينبض ورئتان تتنفّسان، وأكواب الماء اليوميّة، وطبل يعلو صوته ويخفت، ومسطرة تهتزّ بنغمة حادّة وغليظة، ومصباح يمرّ ضوؤه عبر موادّ مختلفة، وميزان ذو كفّتين، وملاعق تسخن، وماء يتجمّد ويتبخّر، وكلّ درس بفيديو من QAIRA.", en: "The Jordanian Grade 2 science book, term 2, in order: the human body and health, sound and light, and matter. Every lesson has a virtual lab: a beating heart and breathing lungs, daily water cups, a drum played soft and loud, a ruler twanged high and low, a flashlight shone through different materials, a two-pan balance, spoons that heat up, and water that freezes and evaporates, with a QAIRA-made video per lesson (Arabic only)." },
