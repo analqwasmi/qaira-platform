@@ -145,6 +145,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g3-social-t1", format: "lesson", title: { ar: "الدراسات الاجتماعية · الصف الثالث · الفصل الأول", en: "Grade 3 Social Studies · Term 1" }, subject: { ar: "دراسات اجتماعية", en: "Social Studies" },
+    grades: { ar: "الصف الثالث", en: "Grade 3" }, minutes: 200,
+    summary: { ar: "كتاب الدراسات الاجتماعيّة للصف الثالث، الفصل الأول، بالترتيب: واجبي ومسؤوليّتي، والمواطنة، وأعتزّ بوطني. أنشطة باليد: يرتّب الطفل غرفته، ويفرز النفايات في حاويات إعادة التدوير، ويغلق الصنبور ويطفئ الضوء ويركّب لوحاً شمسيّاً، ويبني علم الأردنّ، ويصنّف الحقائق والآراء والقواعد وإنجازات جلالة الملك، وكلّ درس بفيديو من QAIRA.", en: "The Jordanian Grade 3 social studies book, term 1, in order: my duties and responsibility, citizenship, and pride in my homeland. Hands-on activities: tidy a bedroom, sort litter into recycling bins, close the tap, switch off the light and mount a solar panel, build the flag of Jordan, and sort facts vs opinions, rules by place and the King's achievements, with a QAIRA-made video per lesson (Arabic only)." },
+    objectives: [{ ar: "يتحمّل مسؤوليّاته في الأسرة والمدرسة والمجتمع والوطن", en: "Responsibilities at home, school, community and homeland" }, { ar: "يعبّر عن رأيه بأدب ويلتزم بالأنظمة ويحافظ على الموارد", en: "Opinion, rules and natural resources" }, { ar: "يتعرّف إلى جلالة الملك ووليّ العهد ورموز الوطن", en: "The King, the Crown Prince and national symbols" }],
+    sample: true,
+  },
+  {
     slug: "g3-social-t2", format: "lesson", title: { ar: "الدراسات الاجتماعيّة · الصف الثالث · الفصل الثاني", en: "Grade 3 Social Studies · Term 2" }, subject: { ar: "دراسات اجتماعية", en: "Social studies" },
     grades: { ar: "الصف الثالث", en: "Grade 3" }, minutes: 180,
     summary: { ar: "كتاب الدراسات الاجتماعيّة للصف الثالث، الفصل الثاني، بالترتيب: حياتنا بين الماضي والحاضر، والمعالم الطبيعيّة لسطح الأرض، ووطني الأردنّ. أنشطة تفاعليّة: خطّ زمن التجارة ورحلة الحليب والقمح، وسوق المستهلك الذكيّ بعشرة دنانير وحصّالة، ومستكشف سطح الأرض، وحارس البيئة، والجهات الثمانية، وعناصر خريطة الأردنّ، وخرائط معالم الأردنّ الطبيعيّة وآثاره. وفي كلّ درس فيديو من QAIRA.", en: "The Jordanian Grade 3 social studies book, term 2, in order: our life between past and present, the natural features of the Earth's surface, and my homeland Jordan. Activities: timelines of trade, milk and bread, a smart-shopper market with ten dinars and a piggy bank, a landforms explorer, an environment guard, the eight directions, the parts of a map of Jordan, and maps of Jordan's natural landmarks and antiquities, with a QAIRA-made video per lesson (Arabic only)." },
