@@ -124,6 +124,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "بالسوق",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "أهلاً! عندي خضرا وخبز وأواعي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u5-03-goods-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "هاي سلع، منشتريها ومنستفيد منها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🛍️",
+      "t": "سلع"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u5-03-goods-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "والمدرسة والمستشفى خدمات بتقدّمها الدولة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u5-03-goods-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "الخبز سلعة ولّا خدمة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "الخبزُ...",
+      "options": [
+       {
+        "text": "سلعة"
+       },
+       {
+        "text": "خدمة"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-socialt2-u5-03-goods-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u5-03-goods-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "تفضّلوا، والله يعطيكم العافية!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u5-03-goods-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "يحتاجُ الإنسانُ إلى كثيرٍ من الأشياءِ في حياتِه.\nالسلع: Goods    الخدمات: Services",
    "title": "الْفِكْرَةُ الرَّئِيسَةُ",

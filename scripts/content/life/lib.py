@@ -99,3 +99,21 @@ def hunt(file, title, set, host, name, words, right, wrong, end):
         S(set, host, f"شاطرين! أي كلمة فيها {name}؟", stop=Q(f"أيُّ كلمةٍ فيها {name}؟", opts, a)),
         S(set, host, end, p="girl:cheer boy:cheer"),
     ])
+
+
+_CLOSER = {"home": "mom", "street": "dad", "park": "dad", "class": "teacher", "shop": "seller", "road": "dad", "dash": "dad"}
+
+
+def T(file, title, set, host, open, kid1, card, kid2, q, opts, ans, close, closer=None, set2=None):
+    """The common five-shot film: the host opens, the boy answers with a card, the girl adds, the host asks a question
+    stop, and a closing line with both kids cheering. `set2` moves the last three shots to a second set."""
+    s2 = set2 or set
+    h2 = host if set2 is None else _CLOSER[s2]
+    c = closer or ({"mom": "dad", "dad": "mom"}.get(h2, h2) if s2 == "home" else h2)
+    F(file, title, [
+        S(set, host, open),
+        S(set, "boy", kid1, card=card),
+        S(s2, "girl", kid2, p="girl:point"),
+        S(s2, h2, q[0], stop=Q(q[1], opts, ans)),
+        S(s2, c, close, p="girl:cheer boy:cheer"),
+    ])

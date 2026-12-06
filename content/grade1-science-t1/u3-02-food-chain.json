@@ -105,6 +105,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "مين بياكل مين؟",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "شوفوا: الجرادة عم توكل العشب!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u3-02-food-chain-01"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "والضفدع رح ياكل الجرادة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌿",
+      "t": "عشب ← جرادة ← ضفدع"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u3-02-food-chain-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "والأفعى بتاكل الضفدع. هاي سلسلة غذائيّة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u3-02-food-chain-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "بشو بتبدأ السلسلة الغذائيّة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "بماذا تبدأُ السلسلةُ الغذائيّة؟",
+      "options": [
+       {
+        "text": "بالنبات"
+       },
+       {
+        "text": "بالأفعى"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-sciencet1-u3-02-food-chain-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u3-02-food-chain-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "النبات بيصنع غذاه بنفسه، فهو أوّل السلسلة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u3-02-food-chain-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "ترتبطُ الكائناتُ الحيّةُ بعلاقاتٍ غذائيّة، تمثَّلُ مع بعضِها ما تُسمّى السلسلةَ الغذائيّة. فمثلاً: الجرادةُ تأكلُ العشب، والضفدعُ يأكلُ الجرادة، والأفعى تأكلُ الضفدع، والصقرُ يأكلُ الأفعى.",
    "title": "مَا السِّلْسِلَةُ الْغِذَائِيَّةُ؟",

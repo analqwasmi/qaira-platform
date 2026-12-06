@@ -111,6 +111,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "عند الطبيب البيطري",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "عصفورنا مريض، رايحين للطبيب البيطري.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u3-04-review-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "الطبيب البيطري بيفحص الحيوانات وبيعالجها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🩺",
+      "t": "الطبيب البيطري"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u3-04-review-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "والعصفور بيعيش بالشجر، والسمكة بالمي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u3-04-review-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "مين بيعالج الحيوانات؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "مَن يعالجُ الحيوانات؟",
+      "options": [
+       {
+        "text": "الطبيبُ البيطري"
+       },
+       {
+        "text": "الخبّاز"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-sciencet1-u3-04-review-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u3-04-review-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "العصفور صار منيح! شكراً يا دكتور.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u3-04-review-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "الطبيبُ البيطريُّ متخصّصٌ في علاجِ الحيوانات؛ إذ إنّه يفحصُها، ويتفقّدُ حالتَها الصحّيّة، ويشخّصُ الأمراضَ التي تصيبُها، ويحدّدُ لها أفضلَ الأدوية، ويعالجُ جروحَها المختلفة. وله دورٌ في رعايةِ الحيواناتِ في المحميّاتِ الطبيعيّة.",
    "title": "الْإِثْرَاءُ وَالتَّوَسُّعُ",

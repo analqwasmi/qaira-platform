@@ -132,6 +132,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "لعبة الكوكب",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يلّا نلعب: أنا بسأل وإنتو بتجاوبوا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u6-05-review-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "الأرض كرويّة، فيها مي ويابسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌍",
+      "t": "كوكبنا"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u6-05-review-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وفيها جبال وسهول، والطقس بيتغيّر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u6-05-review-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شو منعمل لنحافظ على كوكبنا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كيفَ نحافظُ على كوكبِنا؟",
+      "options": [
+       {
+        "text": "نحافظُ على نظافةِ البيئة"
+       },
+       {
+        "text": "نرمي النفايات"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-socialt2-u6-05-review-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u6-05-review-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "فزتوا كلكم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u6-05-review-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "تعلّمتُ في هذه الوحدة:\nالكرةُ الأرضيّةُ كرويّةُ الشكل، وتتكوّنُ من اليابسةِ والماء، ويحيطُ بها الهواء.\nأشكالُ سطحِ الأرض: الجبل، والسهل، والوادي، والنهر، والبحر.\nفي بيئتي عناصرُ حيّةٌ وغيرُ حيّة، وأحافظُ عليها.\nالطقسُ حالةُ الجوِّ خلالَ مدّةٍ قصيرة.",
    "title": "مَاذَا تَعَلَّمْتُ؟",
