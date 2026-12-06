@@ -98,6 +98,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "عدّ الكراسي",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بالحفلة، كل صفّ فيه عشر كراسي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u2-01-skip-count-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "10، 20، 30، 40!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🪑",
+      "t": "نعدّ بالعشرات"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u2-01-skip-count-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وبالمسرح الكبير منعدّ بالمئات: 100، 200، 300!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u2-01-skip-count-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شو بعد 40 لمّا نعدّ بالعشرات؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "40، 50، ...؟",
+      "options": [
+       {
+        "text": "60"
+       },
+       {
+        "text": "41"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-matht1-u2-01-skip-count-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u2-01-skip-count-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صارت الكراسي جاهزة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u2-01-skip-count-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "أحمدُ يعدُّ 300، 301، 302… وفارسُ يعدُّ 310، 320، 330… ونورُ تعدُّ 300، 400، 500… أيُّهم يصلُ إلى 900 أسرع؟",
    "title": "أَسْتَكْشِفُ",

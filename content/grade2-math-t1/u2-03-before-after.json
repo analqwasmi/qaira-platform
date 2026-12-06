@@ -97,6 +97,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "علبة الفراولة",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "بالعلبة 124 حبّة فراولة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u2-03-before-after-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "إذا زدنا حبّة بتصير 125!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍓",
+      "t": "124 ← 125"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u2-03-before-after-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "وإذا أكلنا حبّة بتصير 123!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u2-03-before-after-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "شو العدد اللي بعد 124؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "العددُ التالي لـ 124",
+      "options": [
+       {
+        "text": "125"
+       },
+       {
+        "text": "123"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-matht1-u2-03-before-after-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u2-03-before-after-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "تفضّلوا، فراولة طازة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u2-03-before-after-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "إذا وضعَتْ لانا حبّةَ فراولةٍ أخرى في الصندوقِ الذي فيه 124 حبّة، فكم يصبحُ عددُ الحبّات؟",
    "title": "أَسْتَكْشِفُ",

@@ -100,6 +100,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "صندوق الدكّانة",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "بالصندوق 400 قرش، ودفعت 156.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u4-06-zeros-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "أصفار! بنستلف من المئات للعشرات للآحاد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🪙",
+      "t": "400 − 156 = 244"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u4-06-zeros-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "ضلّ 244 قرش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u4-06-zeros-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "400 − 156 = ؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "400 − 156",
+      "options": [
+       {
+        "text": "244"
+       },
+       {
+        "text": "356"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-matht1-u4-06-zeros-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u4-06-zeros-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "حسابات دقيقة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u4-06-zeros-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "في صندوقِ الدكّانِ 400 قرش، دُفِعَ منها 127 قرشاً. كم قرشاً بقي؟",
    "title": "أَسْتَكْشِفُ",

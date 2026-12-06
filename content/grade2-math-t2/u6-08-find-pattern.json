@@ -77,6 +77,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "طابور الكشّافة",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "الكشّافة: صفّ 2، صفّ 4، صفّ 6...",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u6-08-find-pattern-01"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "بيزيد 2 كل مرّة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔢",
+      "t": "2، 4، 6، ؟"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u6-08-find-pattern-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "يعني الجاي 8!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u6-08-find-pattern-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "شو بعد 2، 4، 6؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "2، 4، 6، ...",
+      "options": [
+       {
+        "text": "8"
+       },
+       {
+        "text": "7"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-matht2-u6-08-find-pattern-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u6-08-find-pattern-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "لقيتوا النمط!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u6-08-find-pattern-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "في عرضٍ لطلبةِ الكشّافةِ المدرسيّة، اصطفَّ الطلبةُ في 5 صفوف، في كلٍّ منها 3 طلبة. ما عددُ طلبةِ الكشّافةِ جميعِهم؟ لحلِّ المسألةِ أتّبعُ الخطواتِ الأربع: أفهمُ، أخطّطُ، أحلُّ، أتحقّق.",
    "title": "أَسْتَكْشِفُ",
