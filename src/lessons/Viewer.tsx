@@ -117,3 +117,22 @@ export function useSvgDrag(onDrag: (dx: number, dy: number, x: number, y: number
     style: { cursor: "grab", touchAction: "none" } as const,
   };
 }
+
+/** Like useSvgDrag for many things at once: `grip(key)` gives the handlers for one of them. */
+export function useSvgDrags(onDrag: (k: string, dx: number, dy: number, x: number, y: number) => void, onEnd?: (k: string) => void) {
+  const last = useRef<{ k: string; x: number; y: number; id: number } | null>(null), moved = useRef(0);
+  const cb = useRef({ onDrag, onEnd }); cb.current = { onDrag, onEnd };
+  const pt = (e: RPE<SVGElement>) => {
+    const svg = (e.currentTarget as SVGElement).ownerSVGElement ?? (e.currentTarget as unknown as SVGSVGElement);
+    const m = svg.getScreenCTM(); if (!m) return { x: 0, y: 0 };
+    const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(m.inverse()); return { x: p.x, y: p.y };
+  };
+  return (k: string) => ({
+    onPointerDown: (e: RPE<SVGElement>) => { e.stopPropagation(); (e.currentTarget as Element).setPointerCapture(e.pointerId); last.current = { k, ...pt(e), id: e.pointerId }; moved.current = 0; },
+    onPointerMove: (e: RPE<SVGElement>) => { const l = last.current; if (!l || l.id !== e.pointerId || l.k !== k) return; const p = pt(e); moved.current += Math.abs(p.x - l.x) + Math.abs(p.y - l.y); cb.current.onDrag(k, p.x - l.x, p.y - l.y, p.x, p.y); last.current = { k, ...p, id: e.pointerId }; },
+    onPointerUp: (e: RPE<SVGElement>) => { if (last.current?.id !== e.pointerId || last.current.k !== k) return; last.current = null; cb.current.onEnd?.(k); },
+    onPointerCancel: () => { if (last.current?.k !== k) return; last.current = null; cb.current.onEnd?.(k); },
+    onClickCapture: (e: RME) => { if (moved.current > 6) { e.stopPropagation(); moved.current = 0; } },
+    style: { cursor: "grab", touchAction: "none" } as const,
+  });
+}

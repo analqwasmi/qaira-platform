@@ -69,7 +69,7 @@ function Sorter({ a, top }: { a: SApi; top?: (last: string | null) => ReactNode 
   const left = items.filter((i) => !placed.has(i.id));
   return (<>
     {top?.(last)}
-    <div className="mt-3 flex min-h-[64px] flex-wrap justify-center gap-2">
+    <div className="mt-3 flex min-h-[64px] px-12 flex-wrap justify-center gap-2">
       {left.map((i) => (
         <button key={i.id} type="button" onClick={() => setSel(i.id)} onPointerDown={grab(i.id)} style={{ touchAction: "none", opacity: ghost?.id === i.id ? 0.35 : 1 }}
           className={`cursor-grab rounded-2xl border-2 px-3 py-2 text-lg transition ${sel === i.id ? "-translate-y-1 border-ink bg-[#fff7e0] shadow-lg" : "border-line bg-white hover:border-ink"}`}>
@@ -180,6 +180,12 @@ const LAND3: Record<string, [number, number, number, number, string, string]> = 
   badia: [37.5, 31.8, 38.3, 32.5, "🐪", "الْبَادِيَةُ الْأُرْدُنِّيَّةُ"], gulf: [34.98, 29.45, 34.95, 30.25, "🌊", "خَلِيجُ الْعَقَبَةِ"],
   rum: [35.42, 29.6, 36.55, 29.8, "🌕", "وَادِي رَمٍّ"], ummdami: [35.37, 29.32, 36.7, 29.3, "⛰️", "جَبَلُ أُمِّ الدَّامِي"],
 };
+/* Grade 1 science: the nature reserves of Jordan named in the book (lesson «المحميّات الطبيعيّة») */
+const RES: Record<string, [number, number, number, number, string, string]> = {
+  barqash: [35.73, 32.42, 34.98, 32.95, "🐦", "مَحْمِيَّةُ غَابَاتِ بُرْقُشَ"], ajloun: [35.78, 32.36, 36.6, 33.1, "🌳", "مَحْمِيَّةُ عَجْلُونَ"],
+  azraq: [36.82, 31.83, 37.55, 32.45, "🦆", "مَحْمِيَّةُ الْأَزْرَقِ الْمَائِيَّةُ"], shaumari: [36.95, 31.74, 37.75, 31.25, "🦌", "مَحْمِيَّةُ الشُّومَرِيِّ"],
+  dana: [35.62, 30.67, 34.98, 30.4, "🐐", "مَحْمِيَّةُ ضَانَا"],
+};
 /* the twelve governorate centres: real place, marker place (leader line), emoji, name */
 const CITY: Record<string, [number, number, number, number, string, string]> = {
   irbid: [35.85, 32.55, 35.6, 33.28, "🌾", "إِرْبِدُ"], jerash: [35.9, 32.28, 36.45, 33.05, "🏛️", "جَرَشُ"], mafraq: [36.21, 32.34, 37.1, 32.75, "🐪", "الْمَفْرَقُ"],
@@ -190,8 +196,8 @@ const CITY: Record<string, [number, number, number, number, string, string]> = {
 function JordanLab(a: SApi) {
   const [on, setOn] = useState<string | null>(null);
   const go = (k: string) => { setOn(k); a.say(k); a.mark(k); };
-  const land = a.mode === "land" || a.mode === "land2" || a.mode === "land3", cities = a.mode === "cities", [cx, cy] = cities ? P(38.1, 31.6) : P(36.6, 31.2);
-  const MARK = cities ? CITY : a.mode === "land3" ? LAND3 : a.mode === "land2" ? LAND2 : land ? LAND : null;
+  const land = a.mode === "land" || a.mode === "land2" || a.mode === "land3" || a.mode === "reserves", cities = a.mode === "cities", [cx, cy] = cities ? P(38.1, 31.6) : P(36.6, 31.2);
+  const MARK = cities ? CITY : a.mode === "reserves" ? RES : a.mode === "land3" ? LAND3 : a.mode === "land2" ? LAND2 : land ? LAND : null;
   return (<>
     <svg viewBox="0 0 640 500" className="w-full select-none rounded-2xl">
       <defs>
@@ -216,13 +222,13 @@ function JordanLab(a: SApi) {
           <circle cx={x} cy={y} r="24" fill={on === k ? "#ffd166" : a.done.has(k) ? "#e6f8ec" : "#fff"} stroke="#1d6fa5" strokeWidth="3" />
           <E x={x} y={y} s={26}>{e}</E>
           {cities ? <Tx x={x} y={y + 36} s={15} c={on === k ? "#c2185b" : "#1f2937"} w={on === k ? 800 : 600}>{t}</Tx>
-            : on === k && <g><rect x={x + 26} y={y - 16} width="150" height="32" rx="16" fill="#fff" stroke="#1d6fa5" /><Tx x={x + 101} y={y} s={16}>{t}</Tx></g>}
+            : on === k && (() => { const w = Math.max(150, t.length * 8), lx = x + 26 + w > 636 ? x - 26 - w : x + 26; return <g><rect x={lx} y={y - 16} width={w} height="32" rx="16" fill="#fff" stroke="#1d6fa5" /><Tx x={lx + w / 2} y={y} s={16}>{t}</Tx></g>; })()}
         </g>); })}
     </svg>
     {!MARK && <div className="mt-4 flex flex-wrap justify-center gap-2">
       {Object.entries(NB).map(([k, v]) => <Btn key={k} on={on === k} onClick={() => go(k)}>{v[3]}</Btn>)}
     </div>}
-    <p className="mt-3 text-center text-slate">{cities ? "ألمسُ كلَّ مدينةٍ على الخريطة لأتعرّفَ إليها." : land ? "ألمسُ كلَّ علامةٍ على الخريطة لأتعرّفَ إلى شكلِ سطحِ الأرضِ فيها." : "ألمسُ كلَّ جهة لأعرفَ الدولةَ التي تحدُّ الأردنَّ منها."}</p>
+    <p className="mt-3 text-center text-slate">{cities ? "ألمسُ كلَّ مدينةٍ على الخريطة لأتعرّفَ إليها." : a.mode === "reserves" ? "👆 ألمسُ كلَّ محميّةٍ على الخريطة لأتعرّفَ إليها." : land ? "ألمسُ كلَّ علامةٍ على الخريطة لأتعرّفَ إلى شكلِ سطحِ الأرضِ فيها." : "ألمسُ كلَّ جهة لأعرفَ الدولةَ التي تحدُّ الأردنَّ منها."}</p>
   </>);
 }
 

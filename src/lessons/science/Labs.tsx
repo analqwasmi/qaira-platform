@@ -12,6 +12,7 @@ import { Globe } from "../globe";
 import { G2_LABS } from "./LabsG2";
 import { G3_LABS } from "./LabsG3";
 import { G4_LABS } from "./LabsG4";
+import { G1T1_LABS } from "./LabsG1T1";
 import type { Step } from "../schema";
 import { speak, stopSpeaking, chime } from "../speak";
 import { SOCIAL_LABS } from "../social/SocialLabs";
@@ -336,7 +337,7 @@ function StateLab({ say, mark }: Api) {
 const LABS: Record<string, (a: Api) => ReactNode> = {
   motion: (a) => <MotionLab {...a} />, force: (a) => <ForceLab {...a} />, magnet: (a) => <MagnetLab {...a} />, sky: (a) => <SkyLab {...a} />,
   seasons: (a) => <SeasonLab {...a} />, dune: (a) => <DuneLab {...a} />, tap: (a) => <TapLab {...a} />, material: (a) => <MaterialLab {...a} />,
-  states: (a) => <StateLab {...a} />, ...G2_LABS, ...G3_LABS, ...G4_LABS,
+  states: (a) => <StateLab {...a} />, ...G2_LABS, ...G3_LABS, ...G4_LABS, ...G1T1_LABS,
 };
 
 /** The lab step: intro line, the lab, the task chips, and «التالي» once every task is done. */

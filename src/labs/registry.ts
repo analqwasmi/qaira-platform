@@ -187,6 +187,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g1-science-t1", format: "lesson", title: { ar: "العلوم · الصف الأول · الفصل الأول", en: "Grade 1 Science · Term 1" }, subject: { ar: "علوم", en: "Science" },
+    grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 260,
+    summary: { ar: "كتاب العلوم للصف الأول، الفصل الأول، بالترتيب: الإنسان والصحّة، والنباتات والحيوانات، وأماكن عيش الكائنات الحيّة. في كلّ درس مختبر يعمل فيه الطفل بيده: يغسل يديه فتزول الجراثيم، ويبني نبتة جزءاً جزءاً، ويسقي نبتتين ويحرّك الشمس أيّاماً، ويطعم البقرة والأسد، وينقل الحيوانات إلى بيئاتها، ويبني سلسلة غذائيّة، ويستكشف محميّات الأردنّ، وكلّ درس بفيديو من QAIRA.", en: "The Jordanian Grade 1 science book, term 1, in order: people and health, plants and animals, and where living things live. Every lesson has a hands-on lab: wash germs off hands, build a plant part by part, water two plants and drag the sun through the days, feed a cow and a lion, carry animals to their habitats, build a food chain and explore Jordan's nature reserves, with a QAIRA-made video per lesson (Arabic only)." },
+    objectives: [{ ar: "يحدّد حاجات الإنسان والنبات والحيوان", en: "Needs of people, plants and animals" }, { ar: "يسمّي أجزاء النبات والحيوان", en: "Parts of plants and animals" }, { ar: "يربط الكائنات ببيئاتها ويرتّب السلسلة الغذائيّة", en: "Habitats and food chains" }],
+    sample: true,
+  },
+  {
     slug: "g1-science-t2", format: "lesson", title: { ar: "العلوم · الصف الأول · الفصل الثاني", en: "Grade 1 Science · Term 2" }, subject: { ar: "علوم", en: "Science" },
     grades: { ar: "الصف الأول", en: "Grade 1" }, minutes: 240,
     summary: { ar: "كتاب العلوم للصف الأول، الفصل الثاني، بالترتيب: الحركة والقوّة، وعلوم الأرض والفضاء، والمادّة في عالمنا. في كلّ درس مختبر افتراضيّ يجرّب فيه الطفل بنفسه: يدفع السيّارة ويسحبها، ويقرّب المغناطيسين، ويقلّب الفصول على شجرة، ويصنع كثباناً رمليّة، ويختبر الموادّ بالماء والمغناطيس، ويضع الصلب والسائل والغاز في أوعية مختلفة، وكلّ درس بفيديو من QAIRA.", en: "The Jordanian Grade 1 science book, term 2, in order: motion and forces, Earth and space, and materials. Every lesson has a virtual lab the child runs: push, pull and stop a car, bring magnets together, flip a tree through the seasons, blow sand into dunes, test materials with water and a magnet, and pour solids, liquids and gases into different containers, with a QAIRA-made video per lesson (Arabic only)." },
