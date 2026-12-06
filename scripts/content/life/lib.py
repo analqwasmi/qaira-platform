@@ -85,3 +85,17 @@ def F(file, title, shots):
             grade = file.split("/")[0].replace("grade", "g").replace("-t", "t")
             s["stop"] = dict(s["stop"], id=f"life-{grade}-{stem}-{n}")
     FILMS[file] = dict(type="life", title=title, shots=shots)
+
+
+def hunt(file, title, set, host, name, words, right, wrong, end):
+    """a short hunt for a letter (or a word pattern) in real words around the family; file is relative to content/"""
+    (w1e, w1), (w2e, w2), (w3e, w3) = words
+    a = len(title) % 2
+    opts = [right, wrong] if a == 0 else [wrong, right]
+    return F(file, title, [
+        S(set, host, f"يلّا نلعب لعبة صيد الحروف! مين بيلاقي {name} حوالينا؟"),
+        S(set, "girl", f"لقيته! بكلمة {w1}.", card=(w1e, w1)),
+        S(set, "boy", f"وأنا لقيته بكلمة {w2}، وبكلمة {w3} كمان!", card=[(w2e, w2), (w3e, w3)]),
+        S(set, host, f"شاطرين! أي كلمة فيها {name}؟", stop=Q(f"أيُّ كلمةٍ فيها {name}؟", opts, a)),
+        S(set, host, end, p="girl:cheer boy:cheer"),
+    ])

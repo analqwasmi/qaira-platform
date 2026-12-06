@@ -1,6 +1,6 @@
 "use client";
 /* eslint-disable @next/next/no-img-element */
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { MathText } from "./math/Frac";
 import type { Lesson, Question, Step } from "./schema";
 import { allQuestions, reviewable } from "./schema";
@@ -11,6 +11,7 @@ import { QuranStepView } from "./quran/Quran";
 import { LabStepView } from "./science/Labs";
 import SongStep from "./SongVideo";
 import LifeFilm from "./life/LifeFilm";
+import LessonMap, { type MapPart } from "./LessonMap";
 import { Art } from "./art";
 import { Hl } from "./Hl";
 import type { LabProps } from "@/labs/types";
@@ -40,18 +41,36 @@ function sectionsOf(steps: Step[]): Section[] {
   return out;
 }
 const UNLOCK = (k: string) => `qaira-unlocked:${k}`;
+const DONE = (k: string) => `qaira-parts:${k}`;
+
+/** the lesson's parts for the map: sections with their end, the welcome line before the video taken out as the greeting */
+function partsOf(steps: Step[]): { parts: MapPart[]; hello?: Extract<Step, { type: "say" }>; title?: string } {
+  const secs = sectionsOf(steps);
+  const parts: MapPart[] = secs.map((x, n) => {
+    const end = n + 1 < secs.length ? secs[n + 1].start : steps.length;
+    return { title: x.title, icon: x.icon, start: x.start, end, shots: x.shots, kinds: steps.slice(x.start, end).map((s) => s.type) };
+  });
+  const v = parts.findIndex((p) => p.kinds[0] === "anim" || p.kinds[0] === "video");
+  if (v === 1 && parts[0].kinds.length === 1 && parts[0].kinds[0] === "say") {
+    const hello = steps[0] as Extract<Step, { type: "say" }>;
+    return { parts: parts.slice(1), hello, title: hello.title };
+  }
+  return { parts };
+}
 
 export default function LessonPlayer({ lesson, onComplete, lessonKey }: { lesson: Lesson; lessonKey?: string } & LabProps) {
   const lang = lesson.lang;
+  const steps = lesson.steps;
+  const { parts, hello, title } = useMemo(() => partsOf(steps), [steps]);
+  const [mode, setMode] = useState<"map" | "play">("map");
+  const [cur, setCur] = useState(0);
   const [i, setI] = useState(0);
-  const [furthest, setFurthest] = useState(0);
+  const [doneParts, setDoneParts] = useState<Set<number>>(new Set());
   const [unlocked, setUnlocked] = useState(false);   // finished once: every part (and every video shot) can be opened
   const [shot, setShot] = useState<number | undefined>(undefined);
-  const [tocOpen, setTocOpen] = useState(false);
   const [first, setFirst] = useState<Record<string, boolean>>({});
   const [quizScore, setQuizScore] = useState<number | null>(null);
   const [done, setDone] = useState(false);
-  const steps = lesson.steps;
   const firstRef = useRef<Record<string, boolean>>({});
   const root = useRef<HTMLDivElement>(null);
   // Keep the lesson in view without jumping to the top of the page: scroll only if its top went above the screen.
@@ -59,22 +78,40 @@ export default function LessonPlayer({ lesson, onComplete, lessonKey }: { lesson
   const record = (q: Question, ok: boolean) => { if (!(q.id in firstRef.current)) firstRef.current = { ...firstRef.current, [q.id]: ok }; setFirst(firstRef.current); };
 
   useEffect(() => () => stopSpeaking(), []);
-  useEffect(() => { try { if (lessonKey && localStorage.getItem(UNLOCK(lessonKey))) setUnlocked(true); } catch { /* ignore */ } }, [lessonKey]);
-  const sections = sectionsOf(lesson.steps);
-  const jump = (to: number, sh?: number) => { stopSpeaking(); setDone(false); setI(to); setShot(sh); setTocOpen(false); keepInView(); };
+  useEffect(() => {
+    try {
+      if (!lessonKey) return;
+      if (localStorage.getItem(UNLOCK(lessonKey))) setUnlocked(true);
+      const d = JSON.parse(localStorage.getItem(DONE(lessonKey)) ?? "[]");
+      if (Array.isArray(d)) setDoneParts(new Set(d.filter((n) => typeof n === "number" && n < parts.length)));
+    } catch { /* ignore */ }
+  }, [lessonKey, parts.length]);
+  const nextPart = parts.findIndex((_, n) => !doneParts.has(n));
 
-  const next = (finalQuiz?: number) => {
-    stopSpeaking();
-    if (i + 1 < steps.length) { setI(i + 1); setShot(undefined); setFurthest((f) => Math.max(f, i + 1)); keepInView(); return; }
+  const openPart = (n: number, sh?: number) => { stopSpeaking(); setDone(false); setCur(n); setI(parts[n].start); setShot(sh); setMode("play"); keepInView(); };
+  const toMap = () => { stopSpeaking(); setMode("map"); setShot(undefined); keepInView(); };
+
+  const finish = (finalQuiz?: number) => {
     setUnlocked(true);
     try { if (lessonKey) localStorage.setItem(UNLOCK(lessonKey), "1"); } catch { /* ignore */ }
-    // finished
     const qs = allQuestions(lesson);
     if (finalQuiz !== undefined) setQuizScore(finalQuiz);
     const firstTry = { ...firstRef.current };
     const pct = finalQuiz ?? quizScore ?? (qs.length ? Math.round((qs.filter((q) => firstTry[q.id]).length / qs.length) * 100) : 100);
     setDone(true);
     onComplete?.({ score: pct, data: { firstTry, review: qs.filter(reviewable).map((q) => q.id) } });
+  };
+
+  const next = (finalQuiz?: number) => {
+    stopSpeaking();
+    if (finalQuiz !== undefined) setQuizScore(finalQuiz);
+    if (i + 1 < parts[cur].end) { setI(i + 1); setShot(undefined); keepInView(); return; }
+    // the part is over: mark it, then back to the lesson's map (or the finish card after the last part)
+    const d = new Set(doneParts).add(cur);
+    setDoneParts(d);
+    try { if (lessonKey) localStorage.setItem(DONE(lessonKey), JSON.stringify([...d])); } catch { /* ignore */ }
+    if (d.size >= parts.length && doneParts.size < parts.length) { setMode("map"); finish(finalQuiz); return; }
+    toMap();
   };
 
   if (done) {
@@ -86,72 +123,41 @@ export default function LessonPlayer({ lesson, onComplete, lessonKey }: { lesson
         <h3 className="display mt-4 text-4xl">{pct >= 80 ? L(lang, "رائع! أنهيت الدرس", "Brilliant! Lesson complete") : L(lang, "أنهيت الدرس", "Lesson complete")}</h3>
         <p className="num mt-3 text-5xl text-green">{pct}%</p>
         <p className="mt-4 text-slate">{L(lang, "ستعود إليك بعض الأسئلة في «مراجعة اليوم» حتى تثبت في ذاكرتك.", "Some questions will come back in “Today’s review” so they stick.")}</p>
-        <button type="button" onClick={() => { setI(0); firstRef.current = {}; setFirst({}); setQuizScore(null); setDone(false); }} className="btn btn-line mt-8">{L(lang, "أعد الدرس", "Replay lesson")}</button>
-        <div className="mt-8 text-start">
-          <p className="mb-2 text-sm font-semibold text-slate">{L(lang, "أو ارجع إلى جزء معيّن:", "Or go back to one part:")}</p>
-          <Toc sections={sections} cur={-1} reach={steps.length} unlocked lang={lang} onJump={jump} />
+        <div className="mt-8 flex flex-wrap justify-center gap-3">
+          <button type="button" onClick={() => setDone(false)} className="btn btn-ink">{L(lang, "كل أجزاء الدرس", "All lesson parts")}</button>
+          <button type="button" onClick={() => { firstRef.current = {}; setFirst({}); setQuizScore(null); setDoneParts(new Set()); setDone(false); openPart(0); }} className="btn btn-line">{L(lang, "أعد الدرس", "Replay lesson")}</button>
         </div>
       </div>
     );
   }
 
+  if (mode === "map") return (
+    <div ref={root} className="scroll-mt-24" dir={lang === "ar" ? "rtl" : "ltr"} lang={lang}>
+      <LessonMap title={title} hello={hello} lang={lang} parts={parts} done={doneParts} next={nextPart} unlocked={unlocked} onOpen={openPart} />
+    </div>
+  );
+
   const s = steps[i];
-  const reach = unlocked ? steps.length : furthest;
-  const curSec = sections.reduce((a, x, n) => (x.start <= i ? n : a), 0);
+  const p = parts[cur];
+  const inPart = p.end - p.start;
   return (
     <div ref={root} className="scroll-mt-24" dir={lang === "ar" ? "rtl" : "ltr"} lang={lang}>
-      <div className="relative mb-8">
-        <div className="flex items-center gap-3">
-          <button type="button" onClick={() => setTocOpen(!tocOpen)} aria-expanded={tocOpen}
-            className={`shrink-0 rounded-full border-2 px-4 py-1.5 text-sm font-semibold transition ${tocOpen ? "border-ink bg-ink text-paper" : "border-line bg-white hover:border-ink"}`}>
-            📑 {L(lang, "فهرس الدرس", "Lesson index")}
-          </button>
-          <div className="h-3 flex-1 overflow-hidden rounded-full bg-sage">
-            <div className="h-full rounded-full bg-orange transition-all duration-500" style={{ width: `${(i / steps.length) * 100}%` }} />
-          </div>
-          <span className="num text-sm text-slate">{i + 1}/{steps.length}</span>
-        </div>
-        <p className="mt-2 text-sm text-slate">{sections[curSec]?.icon} {sections[curSec]?.title}</p>
-        {tocOpen && (
-          <div className="absolute inset-x-0 top-12 z-40 max-h-[70vh] overflow-y-auto rounded-3xl bg-white p-4 shadow-2xl ring-1 ring-line md:w-[26rem]">
-            <Toc sections={sections} cur={curSec} reach={reach} unlocked={unlocked} lang={lang} onJump={jump} />
-          </div>
+      <div className="mb-8 flex items-center gap-3">
+        <button type="button" onClick={toMap} className="shrink-0 rounded-full border-2 border-line bg-white px-4 py-1.5 text-sm font-semibold transition hover:border-ink">
+          {lang === "ar" ? "→" : "←"} {L(lang, "أجزاء الدرس", "Lesson parts")}
+        </button>
+        <p className="min-w-0 truncate text-sm font-semibold">{p.icon} {p.title}</p>
+        {inPart > 1 && (
+          <>
+            <div className="h-2.5 flex-1 overflow-hidden rounded-full bg-sage"><div className="h-full rounded-full bg-orange transition-all duration-500" style={{ width: `${((i - p.start) / inPart) * 100}%` }} /></div>
+            <span className="num text-sm text-slate">{i - p.start + 1}/{inPart}</span>
+          </>
         )}
       </div>
       <div key={`${i}-${shot ?? ""}`} className="rise">
         <StepView s={s} lang={lang} onNext={next} record={record} shot={shot} unlocked={unlocked} />
       </div>
     </div>
-  );
-}
-
-/** The lesson's index. Parts already reached (or all, once the lesson is finished) can be opened; video shots too. */
-function Toc({ sections, cur, reach, unlocked, lang, onJump }: { sections: Section[]; cur: number; reach: number; unlocked: boolean; lang: "ar" | "en"; onJump: (step: number, shot?: number) => void }) {
-  return (
-    <ol className="space-y-1">
-      {sections.map((x, n) => {
-        const open = x.start <= reach;
-        return (
-          <li key={n}>
-            <button type="button" disabled={!open} onClick={() => onJump(x.start)}
-              className={`flex w-full items-center gap-3 rounded-2xl px-3 py-2 text-start transition ${n === cur ? "bg-gold-soft/50 font-bold" : open ? "hover:bg-paper" : "opacity-45"}`}>
-              <span className="num w-5 text-center text-xs text-slate">{(n + 1).toLocaleString(lang === "ar" ? "ar-EG" : "en")}</span>
-              <span aria-hidden>{x.icon}</span>
-              <span className="flex-1">{x.title}</span>
-              {!open && <span aria-hidden className="text-xs">🔒</span>}
-            </button>
-            {x.shots && unlocked && (
-              <div className="mb-1 ms-11 flex flex-wrap gap-1.5">
-                {x.shots.map((t, k) => (
-                  <button key={k} type="button" onClick={() => onJump(x.start, k)} className="rounded-full bg-bone px-2.5 py-0.5 text-xs hover:bg-gold-soft">{t}</button>
-                ))}
-              </div>
-            )}
-          </li>
-        );
-      })}
-      {!unlocked && <li className="px-3 pt-2 text-xs text-slate">{L(lang, "🔒 الأجزاء الجديدة بتنفتح لمّا توصلها، وكل الدرس بينفتح لمّا تخلّصه.", "🔒 New parts open as you reach them; the whole lesson opens once you finish it.")}</li>}
-    </ol>
   );
 }
 
