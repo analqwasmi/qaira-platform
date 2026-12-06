@@ -147,6 +147,205 @@
    ]
   },
   {
+   "type": "life",
+   "title": "الشدّة على علبة السكّر",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "يا ولاد، بدّي أكتب أسماء على علب المطبخ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u7-03-shadda-01"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "سكّر! الكاف فيها شدّة: سك كر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍬",
+      "t": "سُكَّر"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u7-03-shadda-02"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "ورزّ كمان! الزاي فيها شدّة: رزّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🍚",
+        "t": "رُزّ"
+       },
+       {
+        "e": "🧂",
+        "t": "ملح"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u7-03-shadda-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "الشدّة بتخلّي الحرف يصير حرفين. وين الشدّة بكلمة سكّر؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "على أيِّ حرفٍ الشدّةُ في «سُكَّر»؟",
+      "options": [
+       {
+        "text": "السين"
+       },
+       {
+        "text": "الكاف"
+       }
+      ],
+      "answer": 1,
+      "id": "life-g1-arabict2-u7-03-shadda-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u7-03-shadda-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "صار المطبخ مرتّب وكل علبة إلها اسم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u7-03-shadda-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "الحرفُ المشدَّدُ هو حرفانِ متكرّران: الأوّلُ ساكنٌ، والثاني متحرّك.   بْ + بَ = بَّ",
    "title": "مَا الشَّدَّةُ؟",

@@ -104,6 +104,197 @@
    ]
   },
   {
+   "type": "life",
+   "title": "تاء مفتوحة وتاء مربوطة",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "بدنا نكتب لافتات للغرف: بيت، مدرسة، غرفة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u10-05-write-01"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "بيت: بنوقف عليها بنسمع تاء، فبنكتبها مفتوحة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏠",
+      "t": "بيت"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u10-05-write-02"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "ومدرسة: بنوقف بنسمع هاء، فبنكتبها مربوطة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏫",
+      "t": "مدرسة"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u10-05-write-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "غرفة، التاء مفتوحة ولّا مربوطة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "التاءُ في «غرفة»:",
+      "options": [
+       {
+        "text": "مفتوحة"
+       },
+       {
+        "text": "مربوطة"
+       }
+      ],
+      "answer": 1,
+      "id": "life-g1-arabict2-u10-05-write-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u10-05-write-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "عرفتوا السرّ: نوقف ونسمع!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u10-05-write-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "إذا وقفنا على آخرِ الكلمة:  إذا لفظناها تاءً نكتبُها مفتوحةً ( ت ):  بَيْتْ   وإذا لفظناها هاءً نكتبُها مربوطةً ( ة ، ـة ):  مَدْرَسَهْ ← مَدْرَسَةٌ",
    "title": "سِرُّ التَّاءِ",

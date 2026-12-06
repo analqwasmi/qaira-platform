@@ -173,6 +173,180 @@
    ]
   },
   {
+   "type": "life",
+   "title": "صيد الذال بالسوق",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "يلّا نلعب لعبة صيد الحروف! مين بيلاقي حرف الذال حوالينا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u6-04-dhal-01"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "لقيته! بكلمة ذرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌽",
+      "t": "ذرة"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u6-04-dhal-02"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "وأنا لقيته بكلمة ذهب، وبكلمة ذيب كمان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🪙",
+        "t": "ذهب"
+       },
+       {
+        "e": "🦊",
+        "t": "ذيب"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u6-04-dhal-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "شاطرين! أي كلمة فيها حرف الذال؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ كلمةٍ فيها حرف الذال؟",
+      "options": [
+       {
+        "text": "ذرة"
+       },
+       {
+        "text": "تين"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict2-u6-04-dhal-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u6-04-dhal-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "الذال طرف اللسان بين الأسنان: ذذذ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u6-04-dhal-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "حرفُ الذال له شكلٌ واحد:  ذ  ولا يتّصلُ بالحرفِ الذي يليه. انتبه: نُخرِجُ طرفَ اللسانِ قليلاً عندما ننطقُه.",
    "title": "لَهُ شَكْلٌ وَاحِدٌ",

@@ -112,6 +112,205 @@
    ]
   },
   {
+   "type": "life",
+   "title": "أسماء على الهدايا",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "بدنا نكتب على الهدايا: كتابٌ، كرةً، دميةٍ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u8-05-write-01"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "تنوين الضمّ ضمّتين: كتابٌ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📕",
+      "t": "كتابٌ"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u8-05-write-02"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وتنوين الفتح فتحتين وألف: كرةً. وتنوين الكسر كسرتين: دميةٍ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "⚽",
+        "t": "كرةً"
+       },
+       {
+        "e": "🪆",
+        "t": "دميةٍ"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u8-05-write-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "شو تنوين الكسر؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "تنوينُ الكسرِ هو:",
+      "options": [
+       {
+        "text": "ضمّتان"
+       },
+       {
+        "text": "كسرتان"
+       }
+      ],
+      "answer": 1,
+      "id": "life-g1-arabict2-u8-05-write-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u8-05-write-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "كتابتكم مرتّبة كثير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u8-05-write-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "تَنْوِينُ الضَّمِّ ( ٌ ): نَجْمَةٌ     تَنْوِينُ الْفَتْحِ ( ً ): نَجْمَةً     تَنْوِينُ الْكَسْرِ ( ٍ ): نَجْمَةٍ",
    "title": "أَنْوَاعُ التَّنْوِينِ",

@@ -123,6 +123,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "زيارة مكتبة الحيّ",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "اليوم رح نروح على مكتبة الحيّ، ونستعير كتب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u7-01-listen-01"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "بالمكتبة بنحكي بصوت واطي، وبنحافظ على الكتب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📚",
+      "t": "نحافظُ على الكتب"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u7-01-listen-02"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "وبعد ما نخلّص القراءة، بنرجّع الكتاب بموعده.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u7-01-listen-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "شو بنعمل بالكتاب بعد ما نقرأه؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا نفعلُ بالكتابِ المُستعار؟",
+      "options": [
+       {
+        "text": "نرجعُه في موعده"
+       },
+       {
+        "text": "نحتفظُ به"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict2-u7-01-listen-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u7-01-listen-04"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "يلّا! بدّي كتاب عن الفضاء!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u7-01-listen-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "المستمع الشاطر بيجلس جلسة صحيحة، وبيبعد عن الحركة الزايدة، وبضلّ مركّز لآخر القصّة.",
    "title": "أَجْلِسُ جِلْسَةً صَحِيحَةً",
