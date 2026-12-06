@@ -1,0 +1,274 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Name kite words: kite, string, sky, tail.",
+  "Describe a kite."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! It's windy today. It's Kite Festival Day!",
+   "title": "Kite Festival Day",
+   "emoji": "🪁"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Kite Festival Day",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "A windy day",
+     "say": "It's windy! It's Kite Festival Day!",
+     "emoji": "🌬️",
+     "dialect": "jo"
+    },
+    {
+     "kind": "title",
+     "text": "A bird kite",
+     "say": "Look! A bird kite. It's blue.",
+     "emoji": "🐦"
+    },
+    {
+     "kind": "title",
+     "text": "A fish kite",
+     "say": "And a fish kite with a long tail!",
+     "emoji": "🐟",
+     "stop": {
+      "id": "g2en1-fest2-v1",
+      "type": "choice",
+      "prompt": "The fish kite has got a long …",
+      "options": [
+       {
+        "text": "tail"
+       },
+       {
+        "text": "string"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Hold the string",
+     "say": "Hold the string. Up, up, up into the sky!",
+     "emoji": "🧵",
+     "stop": {
+      "id": "g2en1-fest2-v2",
+      "type": "choice",
+      "prompt": "The kites go …",
+      "options": [
+       {
+        "text": "up"
+       },
+       {
+        "text": "down"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! Let's fly the kites.",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "kite 🪁   string 🧵   sky ☁️   tail 🎀\nbird 🐦   fish 🐟   horse 🐴   teddy 🧸",
+   "title": "Kite words",
+   "emoji": "🪁"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🎀 What's this on the kite?",
+    "options": [
+     {
+      "text": "tail"
+     },
+     {
+      "text": "string"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-fest2-tail"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Look at my kite! It's a fish kite. It's orange.\nIt's got a long tail. It's in the sky!",
+   "title": "My kite",
+   "emoji": "🐟"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "The kites are in the …",
+    "options": [
+     {
+      "text": "sky"
+     },
+     {
+      "text": "bag"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-fest2-sky"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "kitefly",
+   "title": "My activity: Fly the kites",
+   "say": "It's Kite Festival Day! Pull each kite up, up, up into the sky.",
+   "msgs": {
+    "bird": "Look! A bird kite in the sky!",
+    "fish": "Look! A fish kite in the sky!",
+    "horse": "Look! A horse kite in the sky!",
+    "low": "Higher! Pull it up into the sky!"
+   },
+   "tasks": [
+    {
+     "id": "bird",
+     "t": "bird kite"
+    },
+    {
+     "id": "fish",
+     "t": "fish kite"
+    },
+    {
+     "id": "horse",
+     "t": "horse kite"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🐴 It's a … kite.",
+    "options": [
+     {
+      "text": "horse"
+     },
+     {
+      "text": "teddy"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-fest2-shape"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete.",
+    "sentence": "My kite has got a long ___.",
+    "options": [
+     "tail",
+     "sky"
+    ],
+    "answer": 0,
+    "id": "g2en1-fest2-fill"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make the word: kite",
+    "items": [
+     "k",
+     "i",
+     "t",
+     "e"
+    ],
+    "id": "g2en1-fest2-spell"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Great! Make a kite and fly it with your family!",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: Festivals",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🧵 is the …",
+     "options": [
+      {
+       "text": "string"
+      },
+      {
+       "text": "tail"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-fest2-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "🐦 It's a … kite.",
+     "options": [
+      {
+       "text": "bird"
+      },
+      {
+       "text": "fish"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-fest2-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "Kites fly in the …",
+     "options": [
+      {
+       "text": "sky"
+      },
+      {
+       "text": "sea"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-fest2-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "Kite Festival Day is …",
+     "options": [
+      {
+       "text": "windy"
+      },
+      {
+       "text": "rainy"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-fest2-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "A kite has got a string.",
+     "answer": true,
+     "id": "g2en1-fest2-quiz-5"
+    }
+   ]
+  }
+ ]
+}

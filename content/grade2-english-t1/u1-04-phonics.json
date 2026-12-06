@@ -1,0 +1,354 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Ask politely: Excuse me. Can I play with it, please?",
+  "Hear and read i-e and a-e.",
+  "Say a tongue twister."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! Let's be polite and ask to play. Then let's play with sounds!",
+   "title": "Can I play?",
+   "emoji": "🙋"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Can I play with it?",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "A new scooter",
+     "say": "Excuse me. What's this? It's my new scooter.",
+     "emoji": "🛴",
+     "dialect": "jo"
+    },
+    {
+     "kind": "title",
+     "text": "Please!",
+     "say": "Can I play with it, please? Yes, here you are!",
+     "emoji": "🙋",
+     "stop": {
+      "id": "g2en1-toy4-v1",
+      "type": "choice",
+      "prompt": "What do you say?",
+      "options": [
+       {
+        "text": "Can I play with it, please?"
+       },
+       {
+        "text": "No!"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "5️⃣",
+       "text": "five"
+      },
+      {
+       "emoji": "🚲",
+       "text": "bike"
+      },
+      {
+       "emoji": "🪁",
+       "text": "kite"
+      }
+     ],
+     "say": "i-e, five. i-e, bike. i-e, kite."
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🎂",
+       "text": "cake"
+      },
+      {
+       "emoji": "✈️",
+       "text": "plane"
+      },
+      {
+       "emoji": "🎲",
+       "text": "game"
+      }
+     ],
+     "say": "a-e, cake. a-e, plane. a-e, game.",
+     "stop": {
+      "id": "g2en1-toy4-v2",
+      "type": "choice",
+      "prompt": "🎂 cake has …",
+      "options": [
+       {
+        "text": "a-e"
+       },
+       {
+        "text": "i-e"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Tongue twister",
+     "say": "I've got nine cakes, five bikes and a plane!",
+     "emoji": "👅"
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! Let's sort the sounds.",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "Excuse me. What's this?\nIt's my new scooter.\nCan I play with it, please?\nYes, here you are!",
+   "title": "English in action",
+   "emoji": "🛴"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "You want to play with a toy. You say …",
+    "options": [
+     {
+      "text": "Can I play with it, please?"
+     },
+     {
+      "text": "Give me that!"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-toy4-polite"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "To ask a question, you start with …",
+    "options": [
+     {
+      "text": "Excuse me."
+     },
+     {
+      "text": "Goodbye."
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-toy4-excuse"
+   }
+  },
+  {
+   "type": "say",
+   "text": "i-e: five 5️⃣, bike 🚲, kite 🪁, nine 9️⃣\na-e: cake 🎂, plane ✈️, game 🎲",
+   "title": "Phonics: i-e and a-e",
+   "emoji": "🔤"
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: i-e or a-e?",
+   "say": "Listen to the middle sound. Is it i-e like five, or a-e like cake?",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Listen again!",
+    "five": "Five! i-e.",
+    "bike": "Bike! i-e.",
+    "kite": "Kite! i-e.",
+    "nine": "Nine! i-e.",
+    "cake": "Cake! a-e.",
+    "plane": "Plane! a-e.",
+    "game": "Game! a-e."
+   },
+   "tasks": [
+    {
+     "id": "ie",
+     "t": "i-e"
+    },
+    {
+     "id": "ae",
+     "t": "a-e"
+    }
+   ],
+   "bins": [
+    {
+     "id": "ie",
+     "e": "i-e",
+     "t": ""
+    },
+    {
+     "id": "ae",
+     "e": "a-e",
+     "t": ""
+    }
+   ],
+   "items": [
+    {
+     "id": "five",
+     "e": "5️⃣",
+     "t": "five",
+     "bin": "ie"
+    },
+    {
+     "id": "bike",
+     "e": "🚲",
+     "t": "bike",
+     "bin": "ie"
+    },
+    {
+     "id": "kite",
+     "e": "🪁",
+     "t": "kite",
+     "bin": "ie"
+    },
+    {
+     "id": "nine",
+     "e": "9️⃣",
+     "t": "nine",
+     "bin": "ie"
+    },
+    {
+     "id": "cake",
+     "e": "🎂",
+     "t": "cake",
+     "bin": "ae"
+    },
+    {
+     "id": "plane",
+     "e": "✈️",
+     "t": "plane",
+     "bin": "ae"
+    },
+    {
+     "id": "game",
+     "e": "🎲",
+     "t": "game",
+     "bin": "ae"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "I've got nine cakes, five bikes and a plane!",
+   "title": "Tongue twister",
+   "emoji": "👅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🎂 cake has the sound …",
+    "options": [
+     {
+      "text": "a-e"
+     },
+     {
+      "text": "i-e"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-toy4-sound"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make the word: bike",
+    "items": [
+     "b",
+     "i",
+     "k",
+     "e"
+    ],
+    "id": "g2en1-toy4-spell"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Super! Say the tongue twister fast!",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: English in action and phonics",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🚲 bike has the sound …",
+     "options": [
+      {
+       "text": "i-e"
+      },
+      {
+       "text": "a-e"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-toy4-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "✈️ plane has the sound …",
+     "options": [
+      {
+       "text": "a-e"
+      },
+      {
+       "text": "i-e"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-toy4-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "Can I play with it, …?",
+     "options": [
+      {
+       "text": "please"
+      },
+      {
+       "text": "goodbye"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-toy4-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "Excuse me. What's …?",
+     "options": [
+      {
+       "text": "this"
+      },
+      {
+       "text": "name"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-toy4-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "5️⃣ five has the sound a-e.",
+     "answer": false,
+     "id": "g2en1-toy4-quiz-5"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,369 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Hear and read ee and ar.",
+  "Say a tongue twister with actions."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! Let's play with sounds and move our bodies!",
+   "title": "Phonics",
+   "emoji": "🔤"
+  },
+  {
+   "type": "anim",
+   "title": "Video: In the park",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "In the park",
+     "say": "Let's go to the park and move!",
+     "emoji": "🏞️",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🦶",
+       "text": "feet"
+      },
+      {
+       "emoji": "🦵",
+       "text": "knees"
+      },
+      {
+       "emoji": "🌳",
+       "text": "tree"
+      }
+     ],
+     "say": "ee, feet. ee, knees. ee, tree.",
+     "stop": {
+      "id": "g2en1-body4-v1",
+      "type": "choice",
+      "prompt": "🦶 feet has …",
+      "options": [
+       {
+        "text": "ee"
+       },
+       {
+        "text": "ar"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "💪",
+       "text": "arms"
+      },
+      {
+       "emoji": "🏞️",
+       "text": "park"
+      },
+      {
+       "emoji": "⭐",
+       "text": "star"
+      }
+     ],
+     "say": "ar, arms. ar, park. ar, star.",
+     "stop": {
+      "id": "g2en1-body4-v2",
+      "type": "choice",
+      "prompt": "💪 arms has …",
+      "options": [
+       {
+        "text": "ar"
+       },
+       {
+        "text": "ee"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Tongue twister",
+     "say": "In the park I touch my feet, stretch my arms and bend my knees!",
+     "emoji": "👅"
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! Let's sort the sounds.",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "ee: feet 🦶, knees 🦵, tree 🌳, bee 🐝\nar: arms 💪, park 🏞️, car 🚗, star ⭐",
+   "title": "Phonics: ee and ar",
+   "emoji": "🔤"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🦵 knees has the sound …",
+    "options": [
+     {
+      "text": "ee"
+     },
+     {
+      "text": "ar"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-body4-ee"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "⭐ star has the sound …",
+    "options": [
+     {
+      "text": "ar"
+     },
+     {
+      "text": "ee"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-body4-ar"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: ee or ar?",
+   "say": "Listen to the sound. Is it ee like feet, or ar like arms?",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Listen again!",
+    "feet": "Feet! ee.",
+    "knees": "Knees! ee.",
+    "tree": "Tree! ee.",
+    "bee": "Bee! ee.",
+    "arms": "Arms! ar.",
+    "park": "Park! ar.",
+    "car": "Car! ar.",
+    "star": "Star! ar."
+   },
+   "tasks": [
+    {
+     "id": "ee",
+     "t": "ee"
+    },
+    {
+     "id": "ar",
+     "t": "ar"
+    }
+   ],
+   "bins": [
+    {
+     "id": "ee",
+     "e": "ee",
+     "t": ""
+    },
+    {
+     "id": "ar",
+     "e": "ar",
+     "t": ""
+    }
+   ],
+   "items": [
+    {
+     "id": "feet",
+     "e": "🦶",
+     "t": "feet",
+     "bin": "ee"
+    },
+    {
+     "id": "knees",
+     "e": "🦵",
+     "t": "knees",
+     "bin": "ee"
+    },
+    {
+     "id": "tree",
+     "e": "🌳",
+     "t": "tree",
+     "bin": "ee"
+    },
+    {
+     "id": "bee",
+     "e": "🐝",
+     "t": "bee",
+     "bin": "ee"
+    },
+    {
+     "id": "arms",
+     "e": "💪",
+     "t": "arms",
+     "bin": "ar"
+    },
+    {
+     "id": "park",
+     "e": "🏞️",
+     "t": "park",
+     "bin": "ar"
+    },
+    {
+     "id": "car",
+     "e": "🚗",
+     "t": "car",
+     "bin": "ar"
+    },
+    {
+     "id": "star",
+     "e": "⭐",
+     "t": "star",
+     "bin": "ar"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "In the park I touch my feet, stretch my arms and bend my knees!",
+   "title": "Tongue twister",
+   "emoji": "👅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make the word: park",
+    "items": [
+     "p",
+     "ar",
+     "k"
+    ],
+    "id": "g2en1-body4-spell"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make the word: feet",
+    "items": [
+     "f",
+     "ee",
+     "t"
+    ],
+    "id": "g2en1-body4-spell2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "feet",
+      "🦶"
+     ],
+     [
+      "park",
+      "🏞️"
+     ],
+     [
+      "bee",
+      "🐝"
+     ],
+     [
+      "car",
+      "🚗"
+     ]
+    ],
+    "id": "g2en1-body4-pd"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Super! Say the tongue twister and do the actions!",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: Phonics",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🌳 tree has the sound …",
+     "options": [
+      {
+       "text": "ee"
+      },
+      {
+       "text": "ar"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-body4-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "💪 arms has the sound …",
+     "options": [
+      {
+       "text": "ar"
+      },
+      {
+       "text": "ee"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-body4-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "🚗 car has the sound …",
+     "options": [
+      {
+       "text": "ar"
+      },
+      {
+       "text": "ee"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-body4-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "In the park I touch my …",
+     "options": [
+      {
+       "text": "feet"
+      },
+      {
+       "text": "car"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-body4-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "🐝 bee has the sound ar.",
+     "answer": false,
+     "id": "g2en1-body4-quiz-5"
+    }
+   ]
+  }
+ ]
+}

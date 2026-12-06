@@ -1,0 +1,346 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Talk about Independence Day in Jordan.",
+  "Learn Earth Day words and recycle by type."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! Let's celebrate two special days: Independence Day and Earth Day!",
+   "title": "Festivals",
+   "emoji": "🎉"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Two special days",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Independence Day",
+     "say": "It's Independence Day in Jordan!",
+     "emoji": "🇯🇴",
+     "dialect": "jo"
+    },
+    {
+     "kind": "title",
+     "text": "The parade",
+     "say": "Look at the parade and the flags!",
+     "emoji": "🥁"
+    },
+    {
+     "kind": "title",
+     "text": "Fireworks",
+     "say": "At night there are fireworks. Wow!",
+     "emoji": "🎆",
+     "stop": {
+      "id": "g2en1-fest1-v1",
+      "type": "choice",
+      "prompt": "🎆 are …",
+      "options": [
+       {
+        "text": "fireworks"
+       },
+       {
+        "text": "kites"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Earth Day",
+     "say": "On Earth Day we help our planet.",
+     "emoji": "🌍"
+    },
+    {
+     "kind": "title",
+     "text": "Recycle",
+     "say": "We pick up rubbish and recycle cans, bottles and paper.",
+     "emoji": "♻️",
+     "stop": {
+      "id": "g2en1-fest1-v2",
+      "type": "choice",
+      "prompt": "We recycle …",
+      "options": [
+       {
+        "text": "bottles"
+       },
+       {
+        "text": "trees"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Plant a tree",
+     "say": "Let's plant a tree!",
+     "emoji": "🌳",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "Independence Day in Jordan is in May. 🇯🇴\nWe see the flag, a parade, an air show and fireworks at night! 🎆\nThere are decorations everywhere. It's a big celebration!",
+   "title": "Independence Day",
+   "emoji": "🇯🇴"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Independence Day in Jordan is in …",
+    "options": [
+     {
+      "text": "May"
+     },
+     {
+      "text": "October"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-fest1-may"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🎆 At night we see …",
+    "options": [
+     {
+      "text": "fireworks"
+     },
+     {
+      "text": "kites"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-fest1-night"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "flag",
+      "🇯🇴"
+     ],
+     [
+      "fireworks",
+      "🎆"
+     ],
+     [
+      "parade",
+      "🥁"
+     ],
+     [
+      "air show",
+      "✈️"
+     ]
+    ],
+    "id": "g2en1-fest1-ind"
+   }
+  },
+  {
+   "type": "say",
+   "text": "On Earth Day we help our planet. 🌍\nWe pick up rubbish. We recycle cans, bottles and paper. ♻️\nWe plant a tree! 🌳",
+   "title": "Earth Day",
+   "emoji": "🌍"
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Earth Day recycling",
+   "say": "It's Earth Day! Put the rubbish in the right recycling bin.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Oops! Look at the bin again.",
+    "can": "A can goes in the cans bin.",
+    "soda": "A drink can goes in the cans bin.",
+    "bottle": "A bottle goes in the bottles bin.",
+    "water": "A water bottle goes in the bottles bin.",
+    "news": "A newspaper goes in the paper bin.",
+    "box": "A paper box goes in the paper bin."
+   },
+   "tasks": [
+    {
+     "id": "cans",
+     "t": "cans"
+    },
+    {
+     "id": "bottles",
+     "t": "bottles"
+    },
+    {
+     "id": "paper",
+     "t": "paper"
+    }
+   ],
+   "bins": [
+    {
+     "id": "cans",
+     "e": "🥫",
+     "t": "cans"
+    },
+    {
+     "id": "bottles",
+     "e": "🍾",
+     "t": "bottles"
+    },
+    {
+     "id": "paper",
+     "e": "📰",
+     "t": "paper"
+    }
+   ],
+   "items": [
+    {
+     "id": "can",
+     "e": "🥫",
+     "t": "can",
+     "bin": "cans"
+    },
+    {
+     "id": "soda",
+     "e": "🥤",
+     "t": "drink can",
+     "bin": "cans"
+    },
+    {
+     "id": "bottle",
+     "e": "🍶",
+     "t": "bottle",
+     "bin": "bottles"
+    },
+    {
+     "id": "water",
+     "e": "💧",
+     "t": "water bottle",
+     "bin": "bottles"
+    },
+    {
+     "id": "news",
+     "e": "📰",
+     "t": "newspaper",
+     "bin": "paper"
+    },
+    {
+     "id": "box",
+     "e": "📦",
+     "t": "box",
+     "bin": "paper"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "On Earth Day we plant a …",
+    "options": [
+     {
+      "text": "tree"
+     },
+     {
+      "text": "car"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-fest1-plant"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "We recycle paper and bottles.",
+    "answer": true,
+    "id": "g2en1-fest1-recycle"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Great! Help our planet: pick up rubbish and recycle!",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: Festivals",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🇯🇴 is the …",
+     "options": [
+      {
+       "text": "flag"
+      },
+      {
+       "text": "tree"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-fest1-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "We … cans and bottles.",
+     "options": [
+      {
+       "text": "recycle"
+      },
+      {
+       "text": "throw"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-fest1-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "Independence Day is a …",
+     "options": [
+      {
+       "text": "celebration"
+      },
+      {
+       "text": "school day"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-fest1-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "On Earth Day we … rubbish.",
+     "options": [
+      {
+       "text": "pick up"
+      },
+      {
+       "text": "drop"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-fest1-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "Fireworks are at night.",
+     "answer": true,
+     "id": "g2en1-fest1-quiz-5"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,370 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Name ten family words.",
+  "Ask and answer: Who's this? It's my …"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "Hello! Let's look at Sami's family photo!",
+   "title": "Meet my family",
+   "emoji": "👨‍👩‍👧‍👦"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Sami's family photo",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "A family photo",
+     "say": "Look! This is Sami's family photo.",
+     "emoji": "🖼️",
+     "dialect": "jo"
+    },
+    {
+     "kind": "word",
+     "emoji": "👴",
+     "text": "grandad",
+     "say": "Who's this? It's my grandad.",
+     "stop": {
+      "id": "g2en1-fam1-v1",
+      "type": "choice",
+      "prompt": "👴 Who's this?",
+      "options": [
+       {
+        "text": "grandad"
+       },
+       {
+        "text": "uncle"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "word",
+     "emoji": "👵",
+     "text": "granny",
+     "say": "Who's this? It's my granny."
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "👩",
+       "text": "mum"
+      },
+      {
+       "emoji": "👨",
+       "text": "dad"
+      },
+      {
+       "emoji": "👦",
+       "text": "brother"
+      },
+      {
+       "emoji": "👧",
+       "text": "sister"
+      }
+     ],
+     "say": "Mum, dad, brother, sister."
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🧔",
+       "text": "uncle"
+      },
+      {
+       "emoji": "👩‍🦱",
+       "text": "aunt"
+      },
+      {
+       "emoji": "🧒",
+       "text": "cousin"
+      }
+     ],
+     "say": "Uncle, aunt, cousin.",
+     "stop": {
+      "id": "g2en1-fam1-v2",
+      "type": "choice",
+      "prompt": "🧒 is my …",
+      "options": [
+       {
+        "text": "cousin"
+       },
+       {
+        "text": "granny"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "Well done! Let's sort the family.",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "granny 👵   grandad 👴   mum 👩   dad 👨   uncle 🧔\naunt 👩‍🦱   brother 👦   sister 👧   me 🙋   cousin 🧒",
+   "title": "My family",
+   "emoji": "👪"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "👵 Who's this?",
+    "options": [
+     {
+      "text": "granny"
+     },
+     {
+      "text": "aunt"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-fam1-granny"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧔 Who's this?",
+    "options": [
+     {
+      "text": "uncle"
+     },
+     {
+      "text": "brother"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-fam1-uncle"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Who's this? — It's my grandad.\nWho's this? — It's my cousin.",
+   "title": "Who's this?",
+   "emoji": "❓"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "👴 Who's this?",
+    "options": [
+     {
+      "text": "It's my grandad."
+     },
+     {
+      "text": "It's my sister."
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-fam1-who"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Who's this?",
+   "say": "Is it a man or a woman? Sort the family.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Look again! He or she?",
+    "grandad": "He's my grandad.",
+    "dad": "He's my dad.",
+    "uncle": "He's my uncle.",
+    "granny": "She's my granny.",
+    "mum": "She's my mum.",
+    "aunt": "She's my aunt."
+   },
+   "tasks": [
+    {
+     "id": "he",
+     "t": "he"
+    },
+    {
+     "id": "she",
+     "t": "she"
+    }
+   ],
+   "bins": [
+    {
+     "id": "he",
+     "e": "👨",
+     "t": "he"
+    },
+    {
+     "id": "she",
+     "e": "👩",
+     "t": "she"
+    }
+   ],
+   "items": [
+    {
+     "id": "grandad",
+     "e": "👴",
+     "t": "grandad",
+     "bin": "he"
+    },
+    {
+     "id": "dad",
+     "e": "👨",
+     "t": "dad",
+     "bin": "he"
+    },
+    {
+     "id": "uncle",
+     "e": "🧔",
+     "t": "uncle",
+     "bin": "he"
+    },
+    {
+     "id": "granny",
+     "e": "👵",
+     "t": "granny",
+     "bin": "she"
+    },
+    {
+     "id": "mum",
+     "e": "👩",
+     "t": "mum",
+     "bin": "she"
+    },
+    {
+     "id": "aunt",
+     "e": "👩‍🦱",
+     "t": "aunt",
+     "bin": "she"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete.",
+    "sentence": "___ this? It's my aunt.",
+    "options": [
+     "Who's",
+     "What's"
+    ],
+    "answer": 0,
+    "id": "g2en1-fam1-fill"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "mum",
+      "👩"
+     ],
+     [
+      "dad",
+      "👨"
+     ],
+     [
+      "sister",
+      "👧"
+     ],
+     [
+      "granny",
+      "👵"
+     ]
+    ],
+    "id": "g2en1-fam1-fam"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Great! Draw your family and say: It's my …",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: Meet my family",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "👵 Who's this?",
+     "options": [
+      {
+       "text": "It's my granny."
+      },
+      {
+       "text": "It's my uncle."
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-fam1-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "My mum's sister is my …",
+     "options": [
+      {
+       "text": "aunt"
+      },
+      {
+       "text": "uncle"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-fam1-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "👨 He's my …",
+     "options": [
+      {
+       "text": "dad"
+      },
+      {
+       "text": "mum"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-fam1-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "___ this? It's my cousin.",
+     "options": [
+      {
+       "text": "Who's"
+      },
+      {
+       "text": "Where's"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-fam1-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "🧔 is my aunt.",
+     "answer": false,
+     "id": "g2en1-fam1-quiz-5"
+    }
+   ]
+  }
+ ]
+}
