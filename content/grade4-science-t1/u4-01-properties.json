@@ -127,6 +127,194 @@
    ]
   },
   {
+   "type": "life",
+   "title": "مختبر المطبخ",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "يلّا نقيس الكتلة والحجم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-science-t1-u4-01-properties-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "الميزان: التفّاحة 150 غرام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⚖️",
+      "t": "الكتلة والحجم"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-science-t1-u4-01-properties-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "والكاسة المدرّجة: 200 مل مي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g4-science-t1-u4-01-properties-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "بشو منقيس الكتلة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "بماذا نقيسُ الكتلة؟",
+      "options": [
+       {
+        "text": "بالميزان"
+       },
+       {
+        "text": "بالمسطرة"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-sciencet1-u4-01-properties-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g4-science-t1-u4-01-properties-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "علماء المطبخ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g4-science-t1-u4-01-properties-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "تحيطُ بنا الكثيرُ من الأشياءِ المتنوّعة، منها الأثاثُ الذي في بيوتِنا، والأطعمةُ التي نتناولُها، والألعابُ التي نلهو بها، والملابسُ التي نرتديها، والكتبُ والأقلامُ والورق. ويُطلَقُ على هذه الأشياءِ اسمُ المادّة؛ فالمادّةُ هي كلُّ شيءٍ له كتلةٌ وحجمٌ ويشغلُ حيّزاً.",
    "title": "مَا الْمَادَّةُ؟",

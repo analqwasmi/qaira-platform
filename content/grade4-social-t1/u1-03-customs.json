@@ -119,6 +119,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "عرس بالقرية",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "عرس ابن عمّكم! الكل بيساعد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-social-t1-u1-03-customs-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "الدبكة والزفّة والمنسف!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💃",
+      "t": "عاداتنا"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-social-t1-u1-03-customs-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "والجاهة بتطلب العروس بالاحترام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g4-social-t1-u1-03-customs-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "شو من عادات العرس؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ما مِن عاداتِ العرس؟",
+      "options": [
+       {
+        "text": "الجاهةُ والدبكة"
+       },
+       {
+        "text": "الصمت"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-socialt1-u1-03-customs-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g4-social-t1-u1-03-customs-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "ألف مبروك!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g4-social-t1-u1-03-customs-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "العاداتُ والتقاليدُ مجموعةٌ من القواعدِ والسلوكاتِ المتوارثة، تتناقلُها الأجيالُ جيلاً بعدَ جيل. ومن الأمثلةِ عليها: إكرامُ الضيف، والعاداتُ والتقاليدُ المرتبطةُ بالأفراحِ والأتراح، والاحتفالُ بالمناسباتِ الاجتماعيّةِ والدينيّةِ والوطنيّة، والتعاونُ ومساعدةُ الآخرين. وتتغيّرُ العاداتُ والتقاليدُ في المجتمعات، وتتطوّرُ معَ تطوّرِ الحياة.",
    "title": "الْعَادَاتُ وَالتَّقَالِيدُ",

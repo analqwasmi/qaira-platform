@@ -99,6 +99,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "يوم الانتخابات",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "اليوم رايحين ننتخب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-social-t1-u3-02-rule-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "الناس بتختار نوّاب يمثّلوها!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🗳️",
+      "t": "الانتخابات"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-social-t1-u3-02-rule-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "ونظام الحكم نيابيّ ملكيّ وراثيّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g4-social-t1-u3-02-rule-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "مين بيختار النوّاب؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "مَن يختارُ النوّاب؟",
+      "options": [
+       {
+        "text": "الشعب"
+       },
+       {
+        "text": "الأطفال"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-socialt1-u3-02-rule-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g4-social-t1-u3-02-rule-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "صوتك أمانة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g4-social-t1-u3-02-rule-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "نظامُ الحكمِ في الأردنِّ نيابيٌّ ملكيٌّ وراثيّ؛ فهو نيابيٌّ لأنَّ الشعبَ ينتخبُ نوّابَه، وملكيٌّ لأنَّ الملكَ رأسُ الدولة، ووراثيٌّ لأنَّ الحكمَ ينتقلُ في أسرةِ الملكِ عبدِ اللهِ الأوّلِ ابنِ الحسين.",
    "title": "نِيَابِيٌّ مَلَكِيٌّ وِرَاثِيٌّ",

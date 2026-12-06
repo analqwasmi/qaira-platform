@@ -107,6 +107,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "شرطي السير",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "الشرطي أعطى السيّارة مخالفة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-social-t1-u3-03-laws-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "لأنها قطعت الإشارة الحمرا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚦",
+      "t": "القانون يحمينا"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-social-t1-u3-03-laws-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "القانون بيحمي الكل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g4-social-t1-u3-03-laws-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "ليش في قوانين؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "لماذا توجدُ القوانين؟",
+      "options": [
+       {
+        "text": "لتحميَ الناس"
+       },
+       {
+        "text": "لتزعجَهم"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-socialt1-u3-03-laws-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g4-social-t1-u3-03-laws-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "منلتزم بالقانون!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g4-social-t1-u3-03-laws-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "القانونُ مجموعةٌ من القواعدِ التي تضعُها السلطةُ التشريعيّة، وتنظّمُ حياةَ الناسِ وعلاقاتِهم، ويُعاقَبُ من يخالفُها. أمّا الأنظمةُ فتضعُها السلطةُ التنفيذيّةُ لتنفيذِ القوانين، مثلُ أنظمةِ المدارسِ والسير.",
    "title": "الْقَانُونُ وَالنِّظَامُ",

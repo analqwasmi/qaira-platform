@@ -103,6 +103,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "الأطلس",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "فتحنا الأطلس!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-social-t2-u8-02-map-types-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "خريطة طبيعيّة: جبال وأنهار!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📕",
+      "t": "أنواع الخرائط"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-social-t2-u8-02-map-types-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وخريطة سياسيّة: دول وحدود!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g4-social-t2-u8-02-map-types-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الخريطة اللي فيها حدود الدول شو؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "الخريطةُ التي تبيّنُ حدودَ الدول",
+      "options": [
+       {
+        "text": "سياسيّة"
+       },
+       {
+        "text": "طبيعيّة"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-socialt2-u8-02-map-types-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-social-t2-u8-02-map-types-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أطلس مفيد!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-social-t2-u8-02-map-types-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "تتنوّعُ الخرائطُ حسبَ الغرضِ منها، ومنها الخرائطُ الطبيعيّةُ والسياسيّة.",
    "title": "الْفِكْرَةُ الرَّئِيسَةُ",

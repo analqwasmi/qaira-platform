@@ -115,6 +115,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "غابة دبين",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "يا حرام! حدا قطع شجر وترك زبالة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-social-t1-u4-04-human-01"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "هاد بيأذي الغابة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌲",
+      "t": "أثر الإنسان"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-social-t1-u4-04-human-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "منزرع بدالها، ومنلمّ الزبالة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g4-social-t1-u4-04-human-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "شو بيأذي الغابة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ما الذي يضرُّ الغابة؟",
+      "options": [
+       {
+        "text": "قطعُ الأشجار"
+       },
+       {
+        "text": "زراعةُ الأشجار"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-socialt1-u4-04-human-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g4-social-t1-u4-04-human-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "رجعت الغابة نظيفة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g4-social-t1-u4-04-human-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "يمارسُ الإنسانُ أنشطةً تؤثّرُ في البيئة، منها: قطعُ الأشجارِ وإزالةُ الغابات، والرعيُ الجائرُ الذي يدمّرُ الغطاءَ النباتيّ، والاستخدامُ المفرطُ للمياهِ والموارد، ورميُ النفاياتِ والبلاستيك، ودخانُ المصانعِ والسيّاراتِ الذي يزيدُ غازَ ثاني أكسيدِ الكربونِ في الهواء.",
    "title": "أَنْشِطَةٌ تَضُرُّ الْبِيئَةَ",
