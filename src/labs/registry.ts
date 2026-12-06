@@ -110,6 +110,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g2-arabic-t1", format: "lesson", title: { ar: "العربية لغتي · الصف الثاني · الفصل الأول", en: "Grade 2 Arabic · Term 1" }, subject: { ar: "لغة عربية", en: "Arabic" },
+    grades: { ar: "الصف الثاني", en: "Grade 2" }, minutes: 450,
+    summary: { ar: "الفصل الأوّل من «العربية لغتي» للصف الثاني بالترتيب: في حبّ الوطن، وكوكبنا، ومن قصص الحيوان، وأحبّ أن أكون، وقصص القرآن. لكلّ وحدة استماع وتحدّث، وقصّة قراءة بطلاقة وفهم مع نشيدها، وكتابة وإملاء وخطّ نسخ، وأبني لغتي، مع مختبرات باليد: يدير الطفل الكرة الأرضيّة بإصبعه فيرى الليل والنهار، ويرفع الشمس فيتبخّر الماء وتتجمّع القطرات وتمطر، ويُسقط الحصى في جرّة الغراب حتّى يرتفع الماء، ويصنّف اللامين الشمسيّة والقمريّة والهمزات والتاء المربوطة، وكلّ درس بفيديو من QAIRA.", en: "Term 1 of the Jordanian Grade 2 Arabic book, in order: love of the homeland, our planet, animal stories, I want to be, and Quran stories. Each unit has listening, speaking, a reading story with its song, writing, dictation and naskh handwriting, and grammar patterns, with hands-on labs (spin the Earth for day and night, lift the sun to drive the water cycle, drop pebbles into the crow's pitcher) and sorting activities, plus a QAIRA-made video per lesson (Arabic only)." },
+    objectives: [{ ar: "يميّز اللام الشمسيّة والقمريّة والتاء المربوطة والهاء والألف المتطرّفة", en: "Sun/moon lam, ta marbuta vs ha, final alif forms" }, { ar: "يقرأ قصصاً بطلاقة وفهم ويحدّد عناصر القصّة", en: "Read stories fluently and name story elements" }, { ar: "يكتب بطاقة التعريف والأمنية والشكر والفقرة", en: "Write ID, wish and thank-you cards and a paragraph" }],
+    sample: true,
+  },
+  {
     slug: "g2-arabic-t2", format: "lesson", title: { ar: "العربية لغتي · الصف الثاني · الفصل الثاني", en: "Grade 2 Arabic · Term 2" }, subject: { ar: "لغة عربية", en: "Arabic" },
     grades: { ar: "الصف الثاني", en: "Grade 2" }, minutes: 450,
     summary: { ar: "الفصل الثاني من «العربية لغتي» للصف الثاني بالترتيب: مدن بلدي، وبرنامجي المفضّل، ومن القصص العالميّة، والرياضة حياة، والصدق ينجي. لكلّ وحدة استماع وتحدّث، وقصّة قراءة بطلاقة وفهم مع نشيدها، وكتابة وإملاء وخطّ نسخ، وأبني لغتي، مع أنشطة تفاعليّة: خريطة الأردنّ، وتصنيف همزتي الوصل والقطع والتنوين وعلامات الترقيم، وكلّ درس بفيديو من QAIRA.", en: "Term 2 of the Jordanian Grade 2 Arabic book, in order: my country's cities, my favourite programme, world stories, sport is life and honesty saves. Each unit has listening, speaking, a reading story with its song, writing, dictation and naskh handwriting, and grammar patterns, with interactive activities (a Jordan map, sorting hamza types, tanween and punctuation) and a QAIRA-made video per lesson (Arabic only)." },
