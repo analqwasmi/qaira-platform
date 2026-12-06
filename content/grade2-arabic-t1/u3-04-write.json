@@ -103,6 +103,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "أحمد وابنه",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "اكتبوا: «أحمد» و«ابن».",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t1-u3-04-write-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "أحمد: همزة قطع، بنلفظها دايماً!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✍️",
+      "t": "أَحمد · ابن"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t1-u3-04-write-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وابن: همزة وصل، بتختفي بنصّ الكلام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t1-u3-04-write-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أحمد فيها همزة شو؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "في كلمةِ (أحمد) همزة...",
+      "options": [
+       {
+        "text": "قطع"
+       },
+       {
+        "text": "وصل"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-arabict1-u3-04-write-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t1-u3-04-write-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أحسنتم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t1-u3-04-write-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "هَمْزَةُ الْوَصْلِ: تُلفَظُ في أوّلِ الكلامِ ولا تُلفَظُ عندَ وصلِها بما قبلَها، وتُرسَمُ ألفاً (ا): احْذَرْ ← وَاحْذَرْ.\nهَمْزَةُ الْقَطْعِ: تُلفَظُ في أوّلِ الكلامِ ووسطِه، وتُرسَمُ همزةً (أ، إ): أَحْجَارٌ، إِنَاءٌ.",
    "title": "أَتَذَكَّرُ",

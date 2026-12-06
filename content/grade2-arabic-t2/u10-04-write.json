@@ -99,6 +99,194 @@
    ]
   },
   {
+   "type": "life",
+   "title": "رسالة لستّي",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "يلّا نكتب رسالة لستّي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t2-u10-04-write-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "ستّي، أحبّك، أشتاق إليكِ، وأدعو لكِ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✍️",
+      "t": "الفاصلة ،"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t2-u10-04-write-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ما أحلى زيارتك! حطّينا علامة تعجّب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t2-u10-04-write-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "شو منحطّ بعد «ما أحلى»؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا نضعُ بعدَ ما أحلى؟",
+      "options": [
+       {
+        "text": "علامة تعجّب !"
+       },
+       {
+        "text": "فاصلة ،"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-arabict2-u10-04-write-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t2-u10-04-write-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "رسالة حلوة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t2-u10-04-write-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "شَعَرَ الصَّبِيُّ بِالْمَلَلِ، وَقَرَّرَ أَنْ يَحْتَالَ عَلَى سُكَّانِ الْقَرْيَةِ.\nقَالَ الصَّبِيُّ فِي نَفْسِهِ: مَا أَجْمَلَ هَذِهِ الْحِيلَةَ!\n\nالْفَاصِلَةُ (،): نضعُها بينَ الجملِ أو الكلماتِ المتتابعة، ونقفُ عندها وقفةً قصيرة.\nعَلَامَةُ التَّعَجُّبِ (!): نضعُها بعدَ جملةِ التعجّب: ما أجملَ…!",
    "title": "أَتَعَرَّفُ عَلَامَتَيِ التَّرْقِيمِ",

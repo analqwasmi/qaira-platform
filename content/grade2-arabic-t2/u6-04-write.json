@@ -103,6 +103,194 @@
    ]
   },
   {
+   "type": "life",
+   "title": "ورقة الوظيفة",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "اقرأوا: «أخذ» و«استمع».",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t2-u6-04-write-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "أخذ همزتها قطع، بنكتبها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✍️",
+      "t": "أَخذ · استمع"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t2-u6-04-write-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "واستمع همزتها وصل، ما بنكتبها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t2-u6-04-write-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "استمع همزتها شو؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "في (استمع) همزة...",
+      "options": [
+       {
+        "text": "وصل"
+       },
+       {
+        "text": "قطع"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-arabict2-u6-04-write-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t2-u6-04-write-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "أحسنتم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t2-u6-04-write-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "هَمْزَةُ الْوَصْلِ: تُلفَظُ في أوّلِ الكلام، ولا تُلفَظُ عندَ وصلِها بما قبلَها، وتُرسَمُ ألفاً (ا): الْمَفْرَقُ ← وَالْمَفْرَقُ.\nهَمْزَةُ الْقَطْعِ: تُلفَظُ في أوّلِ الكلامِ ووسطِه، وتُرسَمُ همزةً (أ، إ): أَطْفَالٌ، إِرْبِدُ.",
    "title": "أَتَذَكَّرُ",

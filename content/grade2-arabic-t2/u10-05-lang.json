@@ -87,6 +87,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "أنا وإنت",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "مين بيعمل شو؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t2-u10-05-lang-01"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "أنا ألعبُ كرة القدم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧒",
+      "t": "أنا · أنتَ · هو · هي"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t2-u10-05-lang-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "وأنتَ تركضُ، وهي ترسمُ، وهو يقرأُ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t2-u10-05-lang-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "بنقول للبنت؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "نقولُ للبنتِ الغائبة...",
+      "options": [
+       {
+        "text": "هي"
+       },
+       {
+        "text": "هو"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-arabict2-u10-05-lang-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t2-u10-05-lang-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "كلنا مشغولين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t2-u10-05-lang-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "يَرْسُمُ لَوْحَةً ← هُوَ يَرْسُمُ لَوْحَةً.\nتَأْكُلُ تُفَّاحَةً ← هِيَ تَأْكُلُ تُفَّاحَةً.\nأَلْعَبُ كُرَةَ الْقَدَمِ ← أَنَا أَلْعَبُ كُرَةَ الْقَدَمِ.\nتَجْلِسُ عَلَى الْمَقْعَدِ ← أَنْتَ تَجْلِسُ عَلَى الْمَقْعَدِ.",
    "title": "أُحَاكِي نَمَطًا",

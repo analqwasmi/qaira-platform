@@ -95,6 +95,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "اسم صاحبي",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "اكتبوا: خليلٌ، خليلاً، خليلٍ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t2-u8-04-write-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "بنسمع نون بالآخر، بس ما منكتبها!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✍️",
+      "t": "التنوين"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t2-u8-04-write-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ضمّتين، فتحتين، كسرتين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t2-u8-04-write-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شو اسم هالنون؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ما اسمُ النونِ التي نسمعُها ولا نكتبُها؟",
+      "options": [
+       {
+        "text": "التنوين"
+       },
+       {
+        "text": "الشدّة"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-arabict2-u8-04-write-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t2-u8-04-write-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ممتاز!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t2-u8-04-write-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "قَرَأَ خَلِيلٌ كِتَابًا فِي مَكْتَبَةٍ هَادِئَةٍ.\n\nتنوينُ الضمّ (ـٌ): يُكتَبُ فوقَ الحرفِ الأخير: خَلِيلٌ.\nتنوينُ الفتح (ـً): يُكتَبُ فوقَ الحرفِ الأخير، وتلحقُه ألفٌ: كِتَابًا (إلّا إذا انتهتِ الكلمةُ بتاءٍ مربوطةٍ أو همزةٍ بعدَ ألف: سَمَكَةً، مَسَاءً).\nتنوينُ الكسر (ـٍ): يُكتَبُ تحتَ الحرفِ الأخير: مَكْتَبَةٍ.",
    "title": "أَتَعَرَّفُ أَنْوَاعَ التَّنْوِينِ",

@@ -103,6 +103,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "شجرة ووجه",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "اكتبوا: «شجرة» و«وجه».",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t1-u5-04-write-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "شجرة آخرها تاء مربوطة، عليها نقطتين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✍️",
+      "t": "شجرة · وجه"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t1-u5-04-write-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ووجه آخرها هاء، بلا نقط.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t1-u5-04-write-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شو آخر كلمة «مدرسة»؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "تنتهي (مدرسة) بـ...",
+      "options": [
+       {
+        "text": "تاء مربوطة"
+       },
+       {
+        "text": "هاء"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-arabict1-u5-04-write-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t1-u5-04-write-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ممتاز!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g2-arabic-t1-u5-04-write-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "هَذِهِ السَّيِّدَةُ هَاجَرُ زَوْجَةُ سَيِّدِنَا إِبْرَاهِيمَ عَلَيْهِ السَّلَامُ.",
    "title": "أَقْرَأُ وَأُلَاحِظُ",
