@@ -87,6 +87,169 @@
    ]
   },
   {
+   "type": "life",
+   "title": "نداء الجمعة",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "أذّن للجمعة! بسكّر المحلّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-islamic-t1-u4-03-jumua3-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "وأنا بترك اللعب ورايح عالمسجد!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🕌",
+      "t": "نداء الجمعة"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-islamic-t1-u4-03-jumua3-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "وبعد الصلاة منرجع لشغلنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g4-islamic-t1-u4-03-jumua3-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "شو منعمل لمّا ينادي للجمعة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا نفعلُ عندَ نداءِ الجمعة؟",
+      "options": [
+       {
+        "text": "نذهبُ إلى الصلاة"
+       },
+       {
+        "text": "نكملُ البيع"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-islamict1-u4-03-jumua3-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g4-islamic-t1-u4-03-jumua3-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "جمعة مباركة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g4-islamic-t1-u4-03-jumua3-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "من آدابِ تلاوةِ القرآنِ الكريم: الإنصاتُ والخشوعُ عندَ سماعِه، كما يفعلُ المصلّونَ في المسجد.",
    "title": "أَتَهَيَّأُ وَأَسْتَكْشِفُ",

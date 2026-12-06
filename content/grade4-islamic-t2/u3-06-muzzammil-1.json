@@ -87,6 +87,194 @@
    ]
   },
   {
+   "type": "life",
+   "title": "قيام الليل",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "بليالي رمضان منقوم بالليل منصلّي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-islamic-t2-u3-06-muzzammil-1-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "ومنقرأ القرآن بترتيل، شوي شوي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌙",
+      "t": "قيام الليل"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-islamic-t2-u3-06-muzzammil-1-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "الترتيل يعني نقرأ بهدوء وتجويد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g4-islamic-t2-u3-06-muzzammil-1-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "شو يعني ترتيل؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ما الترتيل؟",
+      "options": [
+       {
+        "text": "القراءةُ بتمهّلٍ وتجويد"
+       },
+       {
+        "text": "القراءةُ بسرعة"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-islamict2-u3-06-muzzammil-1-1"
+     },
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g4-islamic-t2-u3-06-muzzammil-1-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "تقبّل الله.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g4-islamic-t2-u3-06-muzzammil-1-05"
+    }
+   ],
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "قالَ رسولُ اللهِ ﷺ: «يُقالُ لصاحبِ القرآنِ إذا دخلَ الجنّة: اقرأْ واصعدْ، فيقرأُ ويصعدُ بكلِّ آيةٍ درجةً حتّى يقرأَ آخرَ شيءٍ معه». (رواه ابن ماجه)",
    "title": "أَتَهَيَّأُ وَأَسْتَكْشِفُ",
