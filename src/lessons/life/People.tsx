@@ -7,10 +7,17 @@
 export type Who = "dad" | "mom" | "boy" | "girl" | "seller" | "teacher";
 export type Pose = "idle" | "point" | "wave" | "think" | "cheer" | "hold";
 export const NAMES: Record<Who, string> = { dad: "أبو سامي", mom: "أم سامي", boy: "سامي", girl: "ليان", seller: "البائع", teacher: "المعلّمة" };
+/** the second cast (crew "b"), used by «من حياتنا العملية» so its people differ from the lesson film's: the family of
+ *  يزن and his sister جنى, their teacher الأستاذ and another shopkeeper */
+export type Crew = "a" | "b";
+export const NAMES_B: Record<Who, string> = { dad: "أبو يزن", mom: "أم يزن", boy: "يزن", girl: "جنى", seller: "أبو خليل", teacher: "الأستاذ" };
+export const EN_NAMES_B: Record<Who, string> = { dad: "Dad", mom: "Mum", boy: "Yazan", girl: "Jana", seller: "Abu Khalil", teacher: "Teacher" };
+export const nameOf = (who: Who, crew?: Crew) => (crew === "b" ? NAMES_B : NAMES)[who];
 /** height on the set (set units, the sets are 1600 × 900) */
 export const HEIGHT: Record<Who, number> = { dad: 360, mom: 335, boy: 245, girl: 232, seller: 350, teacher: 338 };
 
-type Look = { adult: boolean; skin: string; skinD: string; hair: string; top: string; top2: string; legs: string; shoe: string; hijab?: string; beard?: boolean; dress?: boolean; pony?: boolean; apron?: string };
+type Look = { adult: boolean; skin: string; skinD: string; hair: string; top: string; top2: string; legs: string; shoe: string; hijab?: string; beard?: boolean; dress?: boolean; pony?: boolean; apron?: string;
+  glasses?: boolean; mustache?: boolean; cap?: string; curly?: boolean; braids?: string; tie?: string; band?: string };
 const LOOK: Record<Who, Look> = {
   dad: { adult: true, skin: "#e9b48c", skinD: "#c98d66", hair: "#1e1611", top: "#8fb8de", top2: "#6f9cc7", legs: "#3b4252", shoe: "#2a211c", beard: true },
   mom: { adult: true, skin: "#f0c4a0", skinD: "#d4a07c", hair: "#2b1d12", top: "#2f7f7a", top2: "#256864", legs: "#2f7f7a", shoe: "#3a2a24", hijab: "#7a3550", dress: true },
@@ -18,6 +25,15 @@ const LOOK: Record<Who, Look> = {
   girl: { adult: false, skin: "#f5cba8", skinD: "#dba680", hair: "#5a3420", top: "#e86a92", top2: "#c9527a", legs: "#f3e7ef", shoe: "#7a2f4f", dress: true, pony: true },
   teacher: { adult: true, skin: "#efc29c", skinD: "#cf9b76", hair: "#2b1d12", top: "#3b5b8c", top2: "#2f4a74", legs: "#3b5b8c", shoe: "#2a211c", hijab: "#e6ddd0", dress: true },
   seller: { adult: true, skin: "#d9a57e", skinD: "#b9845e", hair: "#3a3a3a", top: "#f4f1ea", top2: "#d9d3c6", legs: "#4a4f5a", shoe: "#2a211c", beard: true, apron: "#b5532f" },
+};
+
+const LOOK_B: Record<Who, Look> = {
+  dad: { adult: true, skin: "#d9a27a", skinD: "#b98260", hair: "#3b3b3b", top: "#c8693a", top2: "#a4542c", legs: "#2e3b2f", shoe: "#2a211c", mustache: true, glasses: true },
+  mom: { adult: true, skin: "#e9b995", skinD: "#cc9a76", hair: "#2b1d12", top: "#d9a33f", top2: "#b9862c", legs: "#d9a33f", shoe: "#5a3a24", hijab: "#2f5d8a", dress: true },
+  boy: { adult: false, skin: "#e2ae86", skinD: "#c48e68", hair: "#17110c", top: "#1f9bd1", top2: "#1880ab", legs: "#4b5563", shoe: "#b91c1c", curly: true, glasses: true },
+  girl: { adult: false, skin: "#f0c3a0", skinD: "#d6a07c", hair: "#2a1a10", top: "#7b5cd6", top2: "#6247b8", legs: "#efe7ff", shoe: "#3b2a6e", dress: true, braids: "#ff6fa5", band: "#ff6fa5" },
+  teacher: { adult: true, skin: "#e3ae86", skinD: "#c48f69", hair: "#241a14", top: "#f3f5f7", top2: "#d6dbe1", legs: "#3a3f4b", shoe: "#1f1a17", glasses: true, mustache: true, tie: "#2c5aa0" },
+  seller: { adult: true, skin: "#cf9a72", skinD: "#ad7b55", hair: "#5a5a5a", top: "#e9e4d8", top2: "#cfc8b8", legs: "#3f4652", shoe: "#2a211c", mustache: true, cap: "#2f7f4f", apron: "#2a6f97" },
 };
 
 const deg = (d: number) => d;
@@ -34,8 +50,8 @@ function arms(pose: Pose, t: number, talking: boolean): [number, number] {
   }
 }
 
-export function Person({ who, x, y, pose = "idle", flip = false, talking = false, t, scale = 1 }: { who: Who; x: number; y: number; pose?: Pose; flip?: boolean; talking?: boolean; t: number; scale?: number }) {
-  const L = LOOK[who];
+export function Person({ who, x, y, pose = "idle", flip = false, talking = false, t, scale = 1, crew }: { who: Who; x: number; y: number; pose?: Pose; flip?: boolean; talking?: boolean; t: number; scale?: number; crew?: Crew }) {
+  const L = (crew === "b" ? LOOK_B : LOOK)[who];
   const k = (HEIGHT[who] / 200) * scale;
   const ph = (x * 0.013) % 6.28;                       // each person breathes on their own beat
   const breathe = 1 + Math.sin(t * 2.2 + ph) * 0.012;
@@ -50,7 +66,7 @@ export function Person({ who, x, y, pose = "idle", flip = false, talking = false
   const sy = A ? 54 : 70, wy = A ? 118 : 124;         // shoulder line, waist line
   const shW = A ? 26 : 21;                             // half shoulder width
   const armL = A ? 62 : 46;
-  const id = `p-${who}`;
+  const id = `p-${crew ?? "a"}-${who}`;
   return (
     <g transform={`translate(${x} ${y + hop}) scale(${flip ? -k : k} ${k})`}>
       <g transform="translate(-50 -200)">
@@ -88,8 +104,9 @@ export function Person({ who, x, y, pose = "idle", flip = false, talking = false
             </>
           )}
           {L.apron && <path d={`M${50 - shW + 8} ${sy + 18} h${shW * 2 - 16} l4 ${wy - sy + 30} h${-(shW * 2 - 8)}z`} fill={L.apron} opacity=".95" />}
-          {who === "dad" && <path d={`M50 ${sy - 2} V${wy}`} stroke="#5d86ad" strokeWidth="1.6" strokeDasharray="1 7" />}
+          {who === "dad" && crew !== "b" && <path d={`M50 ${sy - 2} V${wy}`} stroke="#5d86ad" strokeWidth="1.6" strokeDasharray="1 7" />}
           {!L.hijab && <path d={`M${50 - 8} ${sy - 4} l8 9 l8 -9`} fill="none" stroke="#fff" strokeOpacity=".75" strokeWidth="3" />}
+          {L.tie && <path d={`M47 ${sy + 4} h6 l3 ${(wy - sy) * 0.62} l-6 7 l-6 -7z`} fill={L.tie} />}
         </g>
         {/* neck + head */}
         {!L.hijab && <rect x="44" y={hy + hr - 6} width="12" height={sy - hy - hr + 10} rx="4" fill={L.skinD} />}
@@ -100,14 +117,29 @@ export function Person({ who, x, y, pose = "idle", flip = false, talking = false
               <path d={`M${50 - hr - 9} ${hy + 2} q-4 ${hr + 14} -12 ${hr + 24} q35 18 66 0 q-8 -10 -12 ${-hr - 24}`} fill={L.hijab} opacity=".92" />
             </>
           )}
+          {L.braids && [-1, 1].map((sd) => (
+            <g key={sd}>
+              {[0, 1, 2, 3].map((j) => <ellipse key={j} cx={50 + sd * (hr - 1) + sd * j * 0.6} cy={hy + 4 + j * 9} rx="5.2" ry="6" fill={L.hair} />)}
+              <circle cx={50 + sd * (hr + 1)} cy={hy + 40} r="3.6" fill={L.braids} />
+            </g>
+          ))}
           <circle cx="50" cy={hy} r={hr} fill={L.skin} />
           <circle cx="50" cy={hy} r={hr} fill={`url(#${id}-face)`} />
           {!L.hijab && <><ellipse cx={50 - hr} cy={hy + 2} rx="3.6" ry="5.4" fill={L.skinD} /><ellipse cx={50 + hr} cy={hy + 2} rx="3.6" ry="5.4" fill={L.skinD} /></>}
           {/* hair */}
           {L.hijab ? (
             <path d={`M${50 - hr + 1} ${hy - 2} q${hr - 1} ${-hr + 2} ${hr * 2 - 2} 0 q-2 ${-hr + 6} ${-hr + 1} ${-hr + 4} q${-hr + 3} 0 ${-hr + 1} ${hr - 4}z`} fill={L.hijab} />
+          ) : L.curly ? (
+            <g fill={L.hair}>{[-0.95, -0.6, -0.2, 0.2, 0.6, 0.95].map((a, j) => <circle key={j} cx={50 + Math.sin(a) * hr * 0.92} cy={hy - Math.cos(a) * hr * 0.88 + 2} r={hr * 0.36} />)}</g>
           ) : (
             <path d={`M${50 - hr} ${hy - 2} q2 ${-hr - 2} ${hr + 2} ${-hr - 1} q${hr - 2} 0 ${hr - 1} ${hr - 4} q-6 -8 ${-hr + 4} -8 q-8 5 -16 3 q-5 3 ${-hr / 2 + 2} 9z`} fill={L.hair} />
+          )}
+          {L.band && <path d={`M${50 - hr + 2} ${hy - hr * 0.45} q${hr - 2} ${-hr * 0.75} ${hr * 2 - 4} 0`} fill="none" stroke={L.band} strokeWidth="4.5" strokeLinecap="round" />}
+          {L.cap && (
+            <g>
+              <path d={`M${50 - hr - 1} ${hy - 4} q0 ${-hr - 6} ${hr + 1} ${-hr - 6} q${hr + 1} 0 ${hr + 1} ${hr + 6}z`} fill={L.cap} />
+              <path d={`M${50 - hr - 14} ${hy - 4} h${hr + 14} v4 h${-hr - 12} q-4 0 -2 -4z`} fill={L.cap} opacity=".85" />
+            </g>
           )}
           {L.pony && (
             <>
@@ -126,6 +158,13 @@ export function Person({ who, x, y, pose = "idle", flip = false, talking = false
           {!A && <><ellipse cx={50 - hr * 0.62} cy={hy + hr * 0.42} rx="4.5" ry="2.6" fill="#ff8a8a" opacity=".45" /><ellipse cx={50 + hr * 0.62} cy={hy + hr * 0.42} rx="4.5" ry="2.6" fill="#ff8a8a" opacity=".45" /></>}
           {/* nose */}
           <path d={`M50 ${hy + 2} q-2 ${hr * 0.25} 1 ${hr * 0.3}`} stroke={L.skinD} strokeWidth="1.6" fill="none" strokeLinecap="round" />
+          {L.glasses && (
+            <g fill="none" stroke="#2b2b2b" strokeWidth="1.8">
+              <circle cx={50 - hr * 0.36} cy={hy + 1} r={A ? 5.6 : 6.6} /><circle cx={50 + hr * 0.36} cy={hy + 1} r={A ? 5.6 : 6.6} />
+              <path d={`M${50 - hr * 0.36 + (A ? 5.6 : 6.6)} ${hy} h${hr * 0.72 - (A ? 11.2 : 13.2)}`} />
+            </g>
+          )}
+          {L.mustache && !L.beard && <path d={`M${50 - 8} ${hy + hr * 0.47} q8 -5 16 0 q-8 3 -16 0z`} fill={L.hair} />}
           {/* beard and mustache */}
           {L.beard && <path d={`M${50 - hr + 2} ${hy + 2} q2 ${hr + 2} ${hr - 2} ${hr + 2} q${hr - 4} 0 ${hr - 2} ${-hr - 2} q-3 ${hr * 0.6} -6 ${hr * 0.6} q${-hr + 8} 6 ${-hr * 2 + 16} 0 q-3 0 -6 ${-hr * 0.6}z`} fill={L.hair} opacity=".88" />}
           {L.beard && <path d={`M${50 - 7} ${hy + hr * 0.48} q7 -4 14 0`} stroke={L.hair} strokeWidth="3.2" fill="none" strokeLinecap="round" />}

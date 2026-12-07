@@ -1,0 +1,58 @@
+/** Voices for lesson films («فيديو الدرس») and «من حياتنا العملية» films with Azure Speech, one mp3 per line.
+ *
+ *    azure_speech_key=… node scripts/film-audio.mjs grade4-math-t1/u1-01-place-value.json [more lesson files] [--force]
+ *
+ * Every character keeps one voice in every film (crew "a" = the lesson film's family and teacher, crew "b" = the
+ * «من حياتنا العملية» cast). Children are read by a voice set a little higher. Files go to public/lessons/film/<id>.mp3
+ * and public/lessons/life/<id>.mp3; then run scripts/content/life/apply.py and scripts/content/teach/apply.py so the
+ * lessons point at them. Recorded human voices, once they arrive, simply replace these files. */
+import fs from "node:fs";
+import path from "node:path";
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+const KEY = process.env.azure_speech_key ?? process.env.AZURE_SPEECH_KEY;
+const REGION = process.env.AZURE_SPEECH_REGION ?? "eastus";
+const VOICES = {
+  a: { teacher: ["ar-JO-SanaNeural", "0%"], dad: ["ar-JO-TaimNeural", "0%"], mom: ["ar-SY-AmanyNeural", "-2%"],
+       boy: ["ar-LB-LaylaNeural", "+12%"], girl: ["ar-SY-AmanyNeural", "+22%"], seller: ["ar-SY-LaithNeural", "-6%"] },
+  b: { teacher: ["ar-LB-RamiNeural", "0%"], dad: ["ar-SY-LaithNeural", "0%"], mom: ["ar-JO-SanaNeural", "-3%"],
+       boy: ["ar-LB-LaylaNeural", "+16%"], girl: ["ar-JO-SanaNeural", "+24%"], seller: ["ar-JO-TaimNeural", "-8%"] },
+};
+const NARRATOR = ["ar-JO-SanaNeural", "0%"];
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const clean = (s) => s.replace(/[\u{1F000}-\u{1FFFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE0F}\u{200D}]/gu, "").replace(/km²/g, "كيلومتر مربع").replace(/…/g, "، ").trim();
+
+async function say(text, [voice, pitch], rate) {
+  const ssml = `<speak version="1.0" xml:lang="ar-JO"><voice name="${voice}"><prosody pitch="${pitch}" rate="${rate}">${esc(clean(text))}</prosody></voice></speak>`;
+  for (let attempt = 0; ; attempt++) {
+    const r = await fetch(`https://${REGION}.tts.speech.microsoft.com/cognitiveservices/v1`, {
+      method: "POST",
+      headers: { "Ocp-Apim-Subscription-Key": KEY, "Content-Type": "application/ssml+xml", "X-Microsoft-OutputFormat": "audio-24khz-96kbitrate-mono-mp3", "User-Agent": "qaira-film-audio" },
+      body: ssml,
+    });
+    if (r.status === 429 && attempt < 6) { await new Promise((ok) => setTimeout(ok, 4000 * (attempt + 1))); continue; }
+    if (!r.ok) throw new Error(`azure ${r.status}: ${await r.text()}`);
+    return Buffer.from(await r.arrayBuffer());
+  }
+}
+
+const args = process.argv.slice(2), force = args.includes("--force");
+let made = 0, kept = 0;
+for (const rel of args.filter((a) => !a.startsWith("--"))) {
+  const lesson = JSON.parse(fs.readFileSync(path.join(ROOT, "content", rel), "utf8"));
+  for (const st of lesson.steps) {
+    if (st.type !== "film" && st.type !== "life") continue;
+    const dir = path.join(ROOT, "public/lessons", st.type === "film" ? "film" : "life");
+    fs.mkdirSync(dir, { recursive: true });
+    const crew = st.crew === "b" ? "b" : "a";
+    for (const sh of st.shots) {
+      if (!sh.id || !sh.say) continue;
+      const out = path.join(dir, `${sh.id}.mp3`);
+      if (fs.existsSync(out) && !force) { kept++; continue; }
+      const v = sh.who ? VOICES[crew][sh.who] : NARRATOR;
+      fs.writeFileSync(out, await say(sh.say, v, st.type === "film" ? "-6%" : "-3%"));
+      made++;
+    }
+  }
+}
+console.log("made", made, "kept", kept);

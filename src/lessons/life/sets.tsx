@@ -3,7 +3,7 @@
  * Every set says where its floor is, so the cast stands on it. Moving sets (the desert road, the dashboard) take the
  * film clock t. Props are teaching objects filmed in the story, like the car's odometer whose drums really roll. */
 import type { ReactNode } from "react";
-import { Person, type Who } from "./People";
+import { Person, type Crew, type Who } from "./People";
 
 export type SetName = "street" | "road" | "dash" | "home" | "class" | "park" | "shop";
 export const FLOOR: Record<SetName, number> = { street: 790, road: 700, dash: 900, home: 830, class: 830, park: 800, shop: 830 };
@@ -37,7 +37,7 @@ function Building({ x, w, h, tone, floors, t }: { x: number; w: number; h: numbe
   );
 }
 
-export function FamilyCar({ x, y, t, moving, riders = [], s = 1 }: { x: number; y: number; t: number; moving?: boolean; riders?: { who: Who; seat: 0 | 1 | 2; talking?: boolean }[]; s?: number }) {
+export function FamilyCar({ x, y, t, moving, riders = [], s = 1 }: { x: number; y: number; t: number; moving?: boolean; riders?: { who: Who; seat: 0 | 1 | 2; talking?: boolean; crew?: Crew }[]; s?: number }) {
   const spin = moving ? (t * 720) % 360 : 0, bob = moving ? Math.sin(t * 9) * 2 : 0;
   const seatX = [-150, 40, 140];
   return (
@@ -51,7 +51,7 @@ export function FamilyCar({ x, y, t, moving, riders = [], s = 1 }: { x: number; 
       <rect x="-205" y="-262" width="395" height="90" fill="#3d5a73" />
       <g clipPath="url(#lf-win)">
         <rect x="-205" y="-262" width="395" height="90" fill="#5d7f9b" />
-        {riders.map((r, i) => <Person key={i} who={r.who} x={seatX[r.seat]} y={r.who === "dad" || r.who === "mom" ? 30 : -48} t={t} talking={r.talking} scale={0.78} />)}
+        {riders.map((r, i) => <Person key={i} who={r.who} x={seatX[r.seat]} y={r.who === "dad" || r.who === "mom" ? 30 : -48} t={t} talking={r.talking} scale={0.78} crew={r.crew} />)}
         <path d="M-205 -175 L-140 -262 H95 L190 -175 Z" fill="url(#lf-glass)" opacity=".55" />
         <path d="M-150 -250 L-60 -250 L-130 -180 Z" fill="#fff" opacity=".18" />
       </g>
@@ -109,7 +109,7 @@ function Street({ t }: { t: number }) {
 }
 
 /* ---------------------------------------------------------------- the Desert Highway to Aqaba */
-function Road({ t, riders, sign }: { t: number; riders?: { who: Who; seat: 0 | 1 | 2; talking?: boolean }[]; sign?: string }) {
+function Road({ t, riders, sign }: { t: number; riders?: { who: Who; seat: 0 | 1 | 2; talking?: boolean; crew?: Crew }[]; sign?: string }) {
   const far = (t * 18) % 1600, mid = (t * 90) % 1600, near = (t * 900) % 400;
   const signX = sign ? 1900 - ((t * 260) % 2600) : -999;
   return (
@@ -370,7 +370,7 @@ export function SetDefs() {
   );
 }
 
-export function SetView({ name, t, riders, sign, children }: { name: SetName; t: number; riders?: { who: Who; seat: 0 | 1 | 2; talking?: boolean }[]; sign?: string; children?: ReactNode }) {
+export function SetView({ name, t, riders, sign, children }: { name: SetName; t: number; riders?: { who: Who; seat: 0 | 1 | 2; talking?: boolean; crew?: Crew }[]; sign?: string; children?: ReactNode }) {
   if (name === "street") return <Street t={t} />;
   if (name === "road") return <Road t={t} riders={riders} sign={sign} />;
   if (name === "dash") return <Dash t={t}>{children}</Dash>;

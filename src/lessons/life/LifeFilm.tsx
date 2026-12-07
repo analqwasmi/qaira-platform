@@ -11,7 +11,7 @@ import QuestionView from "../Question";
 import { stopSpeaking, talk } from "../speak";
 import { useTheater } from "../theater";
 import { useClock } from "../social/space";
-import { Person, NAMES, HEIGHT, type Pose, type Who } from "./People";
+import { Person, HEIGHT, nameOf, EN_NAMES_B, type Crew, type Pose, type Who } from "./People";
 import { FLOOR, Odometer, SetDefs, SetView, type SetName } from "./sets";
 import { Mixed, Over, u } from "./Over";
 import { PvChart, type PvProp } from "./PvChart";
@@ -35,10 +35,11 @@ export type LifeShot = {
   at?: number;                                                    // x the camera frames for two/close/push
   prop?: LifeProp;
   dur?: number; stop?: Question;
+  crew?: Crew;                                                    // filled in from the film: which cast plays it
 };
-export type LifeStep = { type: "life"; title: string; shots: LifeShot[]; lang?: "ar" | "en" };
+export type LifeStep = { type: "life"; title: string; shots: LifeShot[]; lang?: "ar" | "en"; crew?: Crew };
 /** the lesson film: the whole lesson explained as one story (same engine, shown first as «فيديو الدرس») */
-export type FilmStep = { type: "film"; title: string; shots: LifeShot[]; lang?: "ar" | "en" };
+export type FilmStep = { type: "film"; title: string; shots: LifeShot[]; lang?: "ar" | "en"; crew?: Crew };
 
 const words = (t: string) => t.split(/\s+/).filter(Boolean);
 const minTime = (s: LifeShot) => s.dur ?? Math.max(3.2, 1.4 + words(s.say).length * 0.48);
@@ -53,7 +54,7 @@ function voice(s: LifeShot, lang: "ar" | "en", onEnd: () => void): () => void {
     return () => { done = true; clearTimeout(safety); a.pause(); };
   }
   if (typeof window === "undefined" || !window.speechSynthesis) { end(); return () => clearTimeout(safety); }
-  const stop = talk(s.say, lang, { rate: 0.92, pitch: s.who ? PITCH[s.who] : 1, onEnd: end });
+  const stop = talk(s.say, lang, { rate: 0.92, pitch: s.who ? (s.who === "teacher" && s.crew === "b" ? 0.85 : PITCH[s.who]) : 1, onEnd: end });
   return () => { done = true; clearTimeout(safety); stop(); };
 }
 
@@ -92,11 +93,11 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
   return (
     <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" className="absolute inset-0 h-full w-full">
       <SetDefs />
-      <SetView name={s.set} t={t} sign={s.sign} riders={s.riders?.map((r) => ({ ...r, talking: talking && r.who === s.who }))}>
+      <SetView name={s.set} t={t} sign={s.sign} riders={s.riders?.map((r) => ({ ...r, crew: s.crew, talking: talking && r.who === s.who }))}>
         {p?.kind === "odo" && !p.big && <Odometer v={v} x={800} y={600} w={300} />}
       </SetView>
       {s.cast?.map((c, i) => (
-        <Person key={i} who={c.who} x={c.x} y={fy} pose={c.pose} flip={c.flip} t={t} talking={talking && c.who === s.who} />
+        <Person key={i} who={c.who} x={c.x} y={fy} pose={c.pose} flip={c.flip} t={t} talking={talking && c.who === s.who} crew={s.crew} />
       ))}
       {p?.kind === "card" && <Card p={p} />}
       {p?.kind === "pv" && <PvChart p={p} t={t} dur={dur} />}
@@ -112,7 +113,7 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
 }
 
 export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep | FilmStep; onNext: () => void; record: (q: Question, ok: boolean) => void; unlocked?: boolean }) {
-  const shots = s.shots;
+  const shots = s.crew ? s.shots.map((x) => ({ ...x, crew: s.crew })) : s.shots;
   const [k, setK] = useState(0);
   const [state, setState] = useState<"idle" | "play" | "pause" | "stop" | "end">("idle");
   const [talking, setTalking] = useState(false);
@@ -168,7 +169,7 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep 
         {(state === "play" || state === "pause") && (
           <div key={`cc-${k}-${run}`} className="lf-sub pointer-events-none absolute inset-x-0 bottom-[9cqh] z-[6] flex justify-center px-[4cqh]">
             <p dir={/[\u0600-\u06FF]/.test(sc.say) ? "rtl" : "ltr"} className={`${main ? "max-w-[92%] text-[3.6cqh]" : "max-w-[88%] text-[4.1cqh]"} rounded-[1.6cqh] bg-black/70 px-[2.4cqh] py-[1.2cqh] text-center font-bold leading-snug text-white`}>
-              {sc.who && <span className="me-[1.2cqh] rounded-full px-[1.4cqh] py-[0.2cqh] text-[3.2cqh] font-extrabold text-black" style={{ background: WHO_COLOR[sc.who] }}>{/[\u0600-\u06FF]/.test(sc.say) ? NAMES[sc.who] : EN_NAMES[sc.who]}</span>}
+              {sc.who && <span className="me-[1.2cqh] rounded-full px-[1.4cqh] py-[0.2cqh] text-[3.2cqh] font-extrabold text-black" style={{ background: WHO_COLOR[sc.who] }}>{/[\u0600-\u06FF]/.test(sc.say) ? nameOf(sc.who, s.crew) : (s.crew === "b" ? EN_NAMES_B : EN_NAMES)[sc.who]}</span>}
               <Mixed text={sc.say} />
             </p>
           </div>
@@ -176,7 +177,7 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep 
         {state === "idle" && (
           <button type="button" onClick={() => { if (window.innerWidth < 700) th.open(); setState("play"); }} className="absolute inset-0 z-10 flex flex-col items-center justify-center gap-[2.5cqh] overflow-hidden text-white">
             <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" className="absolute inset-0 h-full w-full"><SetDefs /><SetView name={shots[0].set} t={0} />
-              {shots[0].cast?.map((c, i) => <Person key={i} who={c.who} x={c.x} y={FLOOR[shots[0].set]} t={0} flip={c.flip} />)}</svg>
+              {shots[0].cast?.map((c, i) => <Person key={i} who={c.who} x={c.x} y={FLOOR[shots[0].set]} t={0} flip={c.flip} crew={s.crew} />)}</svg>
             <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-black/20" />
             <span className="relative rounded-full bg-[#ffb02e] px-[2.4cqh] py-[0.6cqh] text-[3.4cqh] font-extrabold text-black">{badge}</span>
             <span className="display relative px-[4cqh] text-center text-[7.5cqh] leading-tight drop-shadow-lg">{s.title.replace(/^(من حياتنا العملية|Real Life|فيديو الدرس|Lesson video):?\s*/, "")}</span>
@@ -252,7 +253,7 @@ export function ShotStill({ s, t, main }: { s: LifeShot; t: number; main?: boole
       <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[5] h-[7cqh] bg-black" />
       <div className="pointer-events-none absolute inset-x-0 bottom-[9cqh] z-[6] flex justify-center px-[4cqh]">
         <p dir="rtl" className={`${main ? "max-w-[92%] text-[3.6cqh]" : "max-w-[88%] text-[4.1cqh]"} rounded-[1.6cqh] bg-black/70 px-[2.4cqh] py-[1.2cqh] text-center font-bold leading-snug text-white`}>
-          {s.who && <span className="me-[1.2cqh] rounded-full px-[1.4cqh] py-[0.2cqh] text-[3.2cqh] font-extrabold text-black" style={{ background: WHO_COLOR[s.who] }}>{NAMES[s.who]}</span>}
+          {s.who && <span className="me-[1.2cqh] rounded-full px-[1.4cqh] py-[0.2cqh] text-[3.2cqh] font-extrabold text-black" style={{ background: WHO_COLOR[s.who] }}>{nameOf(s.who, s.crew)}</span>}
           <Mixed text={s.say} />
         </p>
       </div>
