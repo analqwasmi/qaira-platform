@@ -18,7 +18,8 @@ export function Over({ x, y, w, h, className, style, children }: { x: number; y:
  *  and every fraction (2/3, 2 1/4) is kept left to right as written, so a right-to-left line never shows it backwards, and a sign standing alone (> أكبرُ
  *  من) is never mirrored. The spaces around a run stay outside it. */
 const N = "(?:[0-9]+\\s+(?=[0-9]+/[0-9]))?[0-9]+(?:[.,][0-9]+)*";   // a mixed number (2 1/4) keeps its whole part
-const RUN = new RegExp(`((?:[−+×÷]\\s*)?(?:${N}|□)(?:\\s*[-−+×÷=<>≠≈○؟?/]\\s*(?:${N}|□|\\?|؟|…))*(?:\\s*(?:km|cm|mm|m|kg|g|L|mL)[²³]?(?![a-zA-Z]))?|[<>=≠≈](?=\\s|$))`);
+const VAR = "(?<![a-zA-Z])[a-zA-Z](?![a-zA-Z])";   // a one-letter variable (x + 3 = 8)
+const RUN = new RegExp(`((?:[−+×÷]\\s*)?(?:${N}|□|${VAR})(?:\\s*[-−+×÷=<>≠≈○؟?/→]\\s*(?:${N}|□|${VAR}|\\?|؟|…))*(?:\\s*(?:km|cm|mm|m|kg|g|L|mL)[²³]?(?![a-zA-Z]))?|[<>=≠≈](?=\\s|$))`);
 export function Mixed({ text }: { text: string }) {
   const parts = text.split(RUN);
   return <>{parts.map((p, i) => (i % 2 ? <span key={i} dir="ltr" style={{ unicodeBidi: "isolate" }}>{p}</span> : p))}</>;

@@ -36,6 +36,9 @@ function mathRun(run: string): ReactNode[] {
 export function MathText({ text }: { text: string }) {
   // a sign on its own (an answer button "<") would be mirrored in a right-to-left line
   if (/^[\s<>=≠≤≥○]+$/.test(text)) return <span dir="ltr" style={{ unicodeBidi: "isolate" }}>{text}</span>;
+  // a maths-only answer that starts with a sign ("÷ 2", "+ 60") would also be shown backwards: keep all of it left to right
+  if (/^[\s0-9a-zA-Z.,/+\-−×÷=<>≈○→?…()²]+$/.test(text) && /[−+×÷=<>≈→]/.test(text) && /[0-9]/.test(text))
+    return <span dir="ltr" className="num inline-flex flex-wrap items-center gap-x-[.25em]" style={{ unicodeBidi: "isolate" }}>{mathRun(text).map((x, j) => <Fragment key={j}>{x}</Fragment>)}</span>;
   if (!HAS_FRAC.test(text) && !HAS_OP.test(text)) return <>{text}</>;
   const parts = text.split(RUN);
   return <>{parts.map((p, i) => (i % 2 && (p.includes("/") || HAS_OP.test(p))

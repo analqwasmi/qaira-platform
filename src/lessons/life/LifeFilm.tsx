@@ -22,6 +22,7 @@ import { NumInsert, type NumProp } from "./NumInsert";
 import { GeoInsert, type GeoProp } from "./GeoInsert";
 import { FracInsert, type FracProp } from "./FracInsert";
 import { DecInsert, type DecProp } from "./DecInsert";
+import { AlgInsert, type AlgProp } from "./AlgInsert";
 import "./life.css";
 
 export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean; hl?: number; big?: boolean }
@@ -43,6 +44,8 @@ export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean
   | FracProp
   /** decimals: tenths, hundredths, decimal numbers, fractions to decimals, money, comparing, rounding (life/DecInsert.tsx) */
   | DecProp
+  /** patterns and early algebra: number patterns, input-output machine, shape patterns, expressions, balance equations (life/AlgInsert.tsx) */
+  | AlgProp
   /** words written on the classroom's smart board while the teacher explains (class set only) */
   | { kind: "board"; lines: string[]; e?: string; hl?: string };
 export type LifeShot = {
@@ -151,6 +154,7 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
       {(p?.kind === "gfig" || p?.kind === "asweep" || p?.kind === "prot" || p?.kind === "lpair" || p?.kind === "fold" || p?.kind === "symlines" || p?.kind === "refl") && <GeoInsert p={p} t={t} dur={dur} />}
       {(p?.kind === "feq" || p?.kind === "fadd" || p?.kind === "fmix" || p?.kind === "fcmp" || p?.kind === "forder") && <FracInsert p={p} t={t} dur={dur} />}
       {(p?.kind === "dten" || p?.kind === "dhund" || p?.kind === "dnum" || p?.kind === "dconv" || p?.kind === "dmoney" || p?.kind === "dcmp" || p?.kind === "dround") && <DecInsert p={p} t={t} dur={dur} />}
+      {(p?.kind === "pat" || p?.kind === "iom" || p?.kind === "spat" || p?.kind === "expr" || p?.kind === "bal") && <AlgInsert p={p} t={t} dur={dur} />}
       {p?.kind === "odo" && p.big && (
         <g>
           <rect width="1600" height="900" fill="#0b0d10" opacity=".72" />
