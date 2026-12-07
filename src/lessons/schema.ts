@@ -116,6 +116,12 @@ export type Question =
   /* ---- Islamic education (src/lessons/quran) ---- */
   /* ---- voice (src/lessons/voice) ---- */
   | (QBase & { type: "saynum"; n: number; readAudio?: string })                  // read the number aloud; the recogniser checks it place by place
+  /* ---- lesson games «ألعبُ وأتعلّم» (src/lessons/games), built from the lesson's own questions ---- */
+  | (QBase & { type: "memory"; pairs: [string, string][] })                      // flip two cards at a time and find each pair
+  | (QBase & { type: "bins"; bins: { t: string; e?: string }[]; items: { t: string; e?: string; b: number }[]; hint?: string }) // drag each card into its basket
+  | (QBase & { type: "pop"; rounds: { q: string; say?: string; options: string[]; answer: number }[] }) // pop the bubble with the right answer
+  | (QBase & { type: "spell"; lang: "ar" | "en"; words: { w: string; e?: string; say?: string }[] }) // tap the scattered letters in order
+  | (QBase & { type: "sayit"; lang: "ar" | "en"; items: { t: string; e?: string; say?: string; audio?: string }[] }) // say it into the microphone
   | (QBase & { type: "recite"; ayahs: { s: number; a: number; text: string }[]; hidden?: boolean }); // recite into the microphone; words light up as heard                 // tap coins into the purse to pay exactly `target` piastres
 
 /** One shot of a code-made animated video ("anim" step). The narration (say/audio) drives the timing. */

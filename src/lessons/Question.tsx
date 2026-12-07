@@ -9,6 +9,11 @@ import { T2Extras } from "./math/MathT2";
 import { MathText } from "./math/Frac";
 import { ReciteQ, QFONT } from "./quran/Quran";
 import { SayNumQ } from "./voice/SayNumQ";
+import { MemoryQ } from "./games/Memory";
+import { BinsQ } from "./games/Bins";
+import { PopQ } from "./games/Pop";
+import { SpellQ } from "./games/Spell";
+import { SayItQ } from "./games/SayIt";
 
 type Props = { q: Question; lang: "ar" | "en"; onDone: (firstTry: boolean) => void; autoSpeak?: boolean };
 
@@ -119,6 +124,16 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
     body = <ReciteQ q={q} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
   } else if (q.type === "saynum") {
     body = <SayNumQ q={q} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
+  } else if (q.type === "memory") {
+    body = <MemoryQ q={q} done={solved || reveal} onRight={right} />;
+  } else if (q.type === "bins") {
+    body = <BinsQ q={q} done={solved || reveal} onRight={right} />;
+  } else if (q.type === "pop") {
+    body = <PopQ q={q} lang={lang} done={solved || reveal} onRight={right} />;
+  } else if (q.type === "spell") {
+    body = <SpellQ q={q} done={solved || reveal} onRight={right} />;
+  } else if (q.type === "sayit") {
+    body = <SayItQ q={q} done={solved || reveal} onRight={right} />;
   } else if (q.type === "trace") {
     body = <TraceQ letter={q.letter} lang={lang} onRight={right} onWrong={() => wrong()} />;
   } else {

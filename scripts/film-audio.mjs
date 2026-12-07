@@ -45,7 +45,7 @@ async function say(text, [voice, pitch], rate) {
 
 const args = process.argv.slice(2), force = args.includes("--force");
 let made = 0, kept = 0;
-for (const rel of args.filter((a) => !a.startsWith("--"))) {
+for (const rel of args.filter((a) => !a.startsWith("--") && a.endsWith(".json") && !a.includes("/tmp") && !a.startsWith("/"))) {
   const lesson = JSON.parse(fs.readFileSync(path.join(ROOT, "content", rel), "utf8"));
   for (const st of lesson.steps) {
     if (st.type !== "film" && st.type !== "life") continue;
@@ -77,7 +77,7 @@ if (args.includes("--all")) {
     await one(x.say || x.prompt, x.say || x.prompt);
     if (x.type === "saynum") await one(`saynum:${x.n}`, arWords(x.n));
   };
-  for (const rel of args.filter((a) => !a.startsWith("--"))) {
+  for (const rel of args.filter((a) => !a.startsWith("--") && a.endsWith(".json") && !a.startsWith("/"))) {
     const lesson = JSON.parse(fs.readFileSync(path.join(ROOT, "content", rel), "utf8"));
     for (const st of lesson.steps) {
       if (st.type === "say") await one(st.say || st.text, st.say || st.text);
@@ -85,6 +85,17 @@ if (args.includes("--all")) {
       else if (st.type === "quiz") for (const x of st.questions) await q(x);
       else if (st.type === "film" || st.type === "life") for (const sh of st.shots) if (sh.stop) await q(sh.stop);
     }
+  }
+}
+
+/* --texts file.json: voice a list of Fusha texts (e.g. the games' fixed prompts) by the same hash naming */
+const ti = args.indexOf("--texts");
+if (ti >= 0) {
+  const dir = path.join(ROOT, "public/lessons/voice"); fs.mkdirSync(dir, { recursive: true });
+  for (const t of JSON.parse(fs.readFileSync(args[ti + 1], "utf8"))) {
+    const out = path.join(dir, `${hash(t)}.mp3`);
+    if (fs.existsSync(out) && !force) { kept++; continue; }
+    fs.writeFileSync(out, await say(t, FUSHA, "-4%")); made++;
   }
 }
 console.log("made", made, "kept", kept);
