@@ -78,6 +78,15 @@ def G(who, say, kind, stop=None, dur=None, set="class", **k):
     return s
 
 
+def I(who, say, kind, stop=None, dur=None, set="class", **k):
+    """any animated insert by its kind and props, e.g. the fraction boards (life/FracInsert.tsx): "feq" (n, d, m, rev),
+    "fadd" (a, b, d, op "+" | "-"), "fmix" (w, n, d, dir "toImp" | "toMix"), "fcmp" (a=[n, d], b=[n, d]),
+    "forder" (items=[[n, d] | [w, n, d], …], dir "asc" | "desc", tags=[names])"""
+    s = S(set, who, say, stop=stop, dur=dur)
+    s["prop"] = dict(kind=kind, **k)
+    return s
+
+
 EXPLAIN = ("أَسْتَكْشِفُ", "أَتَعَلَّمُ", "أَتَحَدَّثُ", "جاهز للاختبار", "أَحْسَنْتَ")
 
 

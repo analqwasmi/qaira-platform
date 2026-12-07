@@ -20,6 +20,7 @@ import { MulInsert, type MulProp } from "./MulInsert";
 import { DivInsert, type DivProp } from "./DivInsert";
 import { NumInsert, type NumProp } from "./NumInsert";
 import { GeoInsert, type GeoProp } from "./GeoInsert";
+import { FracInsert, type FracProp } from "./FracInsert";
 import "./life.css";
 
 export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean; hl?: number; big?: boolean }
@@ -37,6 +38,8 @@ export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean
   | NumProp
   /** geometry: figures, angles, the protractor, line pairs, symmetry, reflection (life/GeoInsert.tsx) */
   | GeoProp
+  /** fractions: equivalent bars, adding like fractions, mixed numbers on pies, comparing, ordering (life/FracInsert.tsx) */
+  | FracProp
   /** words written on the classroom's smart board while the teacher explains (class set only) */
   | { kind: "board"; lines: string[]; e?: string; hl?: string };
 export type LifeShot = {
@@ -143,6 +146,7 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
       {(p?.kind === "divz" || p?.kind === "ldiv" || p?.kind === "cdiv" || p?.kind === "ops") && <DivInsert p={p} t={t} dur={dur} />}
       {(p?.kind === "dvt" || p?.kind === "fact" || p?.kind === "sieve") && <NumInsert p={p} t={t} dur={dur} />}
       {(p?.kind === "gfig" || p?.kind === "asweep" || p?.kind === "prot" || p?.kind === "lpair" || p?.kind === "fold" || p?.kind === "symlines" || p?.kind === "refl") && <GeoInsert p={p} t={t} dur={dur} />}
+      {(p?.kind === "feq" || p?.kind === "fadd" || p?.kind === "fmix" || p?.kind === "fcmp" || p?.kind === "forder") && <FracInsert p={p} t={t} dur={dur} />}
       {p?.kind === "odo" && p.big && (
         <g>
           <rect width="1600" height="900" fill="#0b0d10" opacity=".72" />

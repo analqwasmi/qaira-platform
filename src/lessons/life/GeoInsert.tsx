@@ -21,8 +21,8 @@ export type GeoProp =
   | { kind: "symlines"; items: string[] }
   | { kind: "refl"; w: number; h: number; axis: "v" | "h"; cells: [number, number][] };
 
-const INK = "#14213d", GREY = "#94a3b8", GREEN = "#16a34a", RED = "#dc2626", PURPLE = "#7c3aed";
-const Pill = ({ x, y, w, h = 48, fill, children, fs = 25, c = "#fff", ltr = false, o = 1 }: { x: number; y: number; w: number; h?: number; fill: string; children: string; fs?: number; c?: string; ltr?: boolean; o?: number }) => (
+export const INK = "#14213d", GREY = "#94a3b8", GREEN = "#16a34a", RED = "#dc2626", PURPLE = "#7c3aed";
+export const Pill = ({ x, y, w, h = 48, fill, children, fs = 25, c = "#fff", ltr = false, o = 1 }: { x: number; y: number; w: number; h?: number; fill: string; children: string; fs?: number; c?: string; ltr?: boolean; o?: number }) => (
   <g opacity={o}><rect x={x - w / 2} y={y - h / 2} width={w} height={h} rx={h / 2} fill={fill} /><T x={x} y={y} s={fs} c={c} ltr={ltr}>{children}</T></g>
 );
 const rad = (d: number) => (d * Math.PI) / 180;
@@ -31,7 +31,7 @@ const Arrow = ({ x, y, d, c, s = 22 }: { x: number; y: number; d: number; c: str
   const [x1, y1] = pol(x, y, -s, d - 28), [x2, y2] = pol(x, y, -s, d + 28);
   return <path d={`M ${x1} ${y1} L ${x} ${y} L ${x2} ${y2}`} fill="none" stroke={c} strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />;
 };
-const Dot = ({ x, y, c = INK, r = 11 }: { x: number; y: number; c?: string; r?: number }) => <circle cx={x} cy={y} r={r} fill={c} />;
+export const Dot = ({ x, y, c = INK, r = 11 }: { x: number; y: number; c?: string; r?: number }) => <circle cx={x} cy={y} r={r} fill={c} />;
 /** columns right to left (the first item on the right) */
 const colX = (n: number, i: number, w = 1200) => 800 + ((n - 1) / 2 - i) * (w / n);
 

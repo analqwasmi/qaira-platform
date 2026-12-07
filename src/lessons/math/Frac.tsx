@@ -34,6 +34,8 @@ function mathRun(run: string): ReactNode[] {
 
 /** Text with every fraction stacked. */
 export function MathText({ text }: { text: string }) {
+  // a sign on its own (an answer button "<") would be mirrored in a right-to-left line
+  if (/^[\s<>=≠≤≥○]+$/.test(text)) return <span dir="ltr" style={{ unicodeBidi: "isolate" }}>{text}</span>;
   if (!HAS_FRAC.test(text) && !HAS_OP.test(text)) return <>{text}</>;
   const parts = text.split(RUN);
   return <>{parts.map((p, i) => (i % 2 && (p.includes("/") || HAS_OP.test(p))
