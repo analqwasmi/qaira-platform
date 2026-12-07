@@ -8,6 +8,7 @@ import { mathBody, Blocks, CubeTrain, Chart } from "./math/MathQ";
 import { T2Extras } from "./math/MathT2";
 import { MathText } from "./math/Frac";
 import { ReciteQ, QFONT } from "./quran/Quran";
+import { SayNumQ } from "./voice/SayNumQ";
 
 type Props = { q: Question; lang: "ar" | "en"; onDone: (firstTry: boolean) => void; autoSpeak?: boolean };
 
@@ -116,6 +117,8 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
     body = <MatchQ pairs={q.pairs} audio={q.pairsAudio} lang={lang} seed={q.id} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
   } else if (q.type === "recite") {
     body = <ReciteQ q={q} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
+  } else if (q.type === "saynum") {
+    body = <SayNumQ q={q} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
   } else if (q.type === "trace") {
     body = <TraceQ letter={q.letter} lang={lang} onRight={right} onWrong={() => wrong()} />;
   } else {

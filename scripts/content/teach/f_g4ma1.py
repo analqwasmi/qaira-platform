@@ -9,9 +9,13 @@ W89 = ("تسعةٌ وثمانون ألفاً", "ثلاثُمئةٍ واثنان 
 W905 = ("تسعُمئةٍ وخمسةُ آلاف", "ثلاثُمئةٍ وسبعةٌ وعشرون")
 
 
+OWN_IDS = {"g4ma1-pv-learn-1", "g4ma1-pv-learn-2", "g4ma1-pv-talk-1", "g4ma1-pv-say-1", "g4ma1-pv-say-2"}
+OWN_TITLES = ("أُطَبِّقُ", "أقرأُ بصوتي")
+
+
 def pv_practice(steps):
-    """after the film: exercises only. The book's «أستكشف / أتعلّم / أتحدّث» explanations are in the film now."""
-    by_id = {s["q"]["id"]: s for s in steps if s["type"] == "question"}
+    """after the film: exercises only. The book's «أستكشف / أتعلّم / أتحدّث» explanations are in the film now.
+    Idempotent: the steps this function adds are dropped and added again on every run."""
     say = lambda title, text, emoji: dict(type="say", title=title, text=text, emoji=emoji)
     out = [steps[0], steps[1]]                                   # greeting, film
     out += [s for s in steps if s["type"] == "life"]
@@ -22,13 +26,16 @@ def pv_practice(steps):
                                      pairs=[["148250", "40000"], ["562413", "400"], ["724019", "4000"], ["409876", "400000"]], id="g4ma1-pv-learn-2")),
         dict(type="question", q=dict(type="truefalse", prompt="الأصفارُ قيمتُها صفر، لذلك العددُ 450000 يساوي العددَ 45.", answer=False,
                                      explain="الأصفارُ تحفظُ المنازل: في 450000 قيمةُ الرقمِ 4 هي 400000، أمّا في 45 فقيمتُه 40.", id="g4ma1-pv-talk-1")),
+        say("أقرأُ بصوتي", "ألمسُ الميكروفون وأقرأُ العددَ كاملاً، دورةً دورة. أقرأُ بالفصحى أو بلهجتي، والميكروفونُ يتحقّقُ من قراءتي.", "🎙️"),
+        dict(type="question", q=dict(type="saynum", prompt="أقرأُ هذا العددَ بصوتي", n=471305, id="g4ma1-pv-say-1")),
+        dict(type="question", q=dict(type="saynum", prompt="أقرأُ العددَ بصوتي، وأنتبهُ للأصفار", n=308040, id="g4ma1-pv-say-2")),
     ]
     rest = []
     for s in steps[2:]:
         if s["type"] in ("life", "film"): continue
         t = s.get("title", "") if s["type"] == "say" else ""
-        if s["type"] == "say" and any(k in t for k in ("أَسْتَكْشِفُ", "أَتَعَلَّمُ", "أَتَحَدَّثُ", "جاهز للاختبار", "أَحْسَنْتَ")): continue
-        if s["type"] == "question" and s["q"]["id"] in ("g4ma1-pv-explore-1", "g4ma1-pv-learn-1"): continue
+        if s["type"] == "say" and any(k in t for k in ("أَسْتَكْشِفُ", "أَتَعَلَّمُ", "أَتَحَدَّثُ", "جاهز للاختبار", "أَحْسَنْتَ") + OWN_TITLES): continue
+        if s["type"] == "question" and s["q"]["id"] in {"g4ma1-pv-explore-1"} | OWN_IDS: continue
         if s["type"] == "question" and s["q"]["id"] == "g4ma1-pv-life-1": s["q"]["id"] = "g4ma1-pv-life-q1"   # the life film's stop has that id
         rest.append(s)
     return out + rest

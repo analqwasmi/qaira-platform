@@ -114,6 +114,8 @@ export type Question =
   | (QBase & { type: "iotable"; rule: string; head: [string, string]; rows: [number, number][]; hide: number[] }) // complete the outputs of the machine
   | (QBase & { type: "barset"; title?: string; rows: { e?: string; t: string; n: number }[]; step?: number; max?: number; horiz?: boolean }) // draw the bars
   /* ---- Islamic education (src/lessons/quran) ---- */
+  /* ---- voice (src/lessons/voice) ---- */
+  | (QBase & { type: "saynum"; n: number; readAudio?: string })                  // read the number aloud; the recogniser checks it place by place
   | (QBase & { type: "recite"; ayahs: { s: number; a: number; text: string }[]; hidden?: boolean }); // recite into the microphone; words light up as heard                 // tap coins into the purse to pay exactly `target` piastres
 
 /** One shot of a code-made animated video ("anim" step). The narration (say/audio) drives the timing. */

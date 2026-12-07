@@ -1,7 +1,10 @@
 """Put each lesson film («فيديو الدرس») into its lesson in place of the old lesson video, and rewrite the steps after it
 into practice (exercises only), in the JSON and its SQL. Run after (re)building a subject and after life/apply.py:
-    python3 scripts/content/teach/apply.py   (idempotent)"""
-import copy, glob, importlib, json, os, sys
+    python3 scripts/content/teach/apply.py   (idempotent)
+A practice function runs on every apply, so it must be idempotent: drop the steps it adds before adding them again.
+Voice clips made by scripts/film-audio.mjs --all (public/lessons/voice/<hash>.mp3, named by the spoken text) are linked
+to the say steps, question prompts and readings here."""
+import copy, glob, hashlib, importlib, json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from lib import FILMS  # noqa: E402
@@ -9,6 +12,32 @@ for f in sorted(glob.glob(os.path.join(HERE, "f_*.py"))):
     importlib.import_module(os.path.basename(f)[:-3])
 ROOT = os.path.abspath(os.path.join(HERE, "../../../content"))
 PUB = os.path.abspath(os.path.join(HERE, "../../../public/lessons/film"))
+VOICE = os.path.abspath(os.path.join(HERE, "../../../public/lessons/voice"))
+
+
+def clip(text):
+    """the voice clip of this text, when one was made (same naming as scripts/film-audio.mjs)"""
+    h = hashlib.sha1(text.encode("utf-8")).hexdigest()[:14]
+    return f"/lessons/voice/{h}.mp3" if os.path.exists(os.path.join(VOICE, h + ".mp3")) else None
+
+
+def link_voice(steps):
+    def q_(q):
+        a = clip(q.get("say") or q["prompt"])
+        if a and not q.get("audio"): q["audio"] = a
+        if q["type"] == "saynum":
+            from_words = clip(f"saynum:{q['n']}")
+            if from_words: q["readAudio"] = from_words
+    for s in steps:
+        if s["type"] == "say":
+            a = clip(s.get("say") or s["text"])
+            if a and not s.get("audio"): s["audio"] = a
+        elif s["type"] == "question": q_(s["q"])
+        elif s["type"] == "quiz":
+            for q in s["questions"]: q_(q)
+        elif s["type"] in ("film", "life"):
+            for sh in s["shots"]:
+                if sh.get("stop"): q_(sh["stop"])
 
 for rel, entry in FILMS.items():
     path = os.path.join(ROOT, rel)
@@ -23,7 +52,8 @@ for rel, entry in FILMS.items():
         sh["id"] = f"{base}-{n:02d}"
         if os.path.exists(os.path.join(PUB, sh["id"] + ".mp3")): sh["audio"] = f"/lessons/film/{sh['id']}.mp3"
     steps.insert(at, film)
-    if entry["practice"] and not lesson.get("practiced"): steps = entry["practice"](steps)
+    if entry["practice"]: steps = entry["practice"](steps)
+    link_voice(steps)
     lesson["steps"] = steps
     lesson["practiced"] = True
     json.dump(lesson, open(path, "w"), ensure_ascii=False, indent=1)
