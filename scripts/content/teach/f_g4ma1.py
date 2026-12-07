@@ -1,5 +1,5 @@
 """Grade 4 maths, term 1: lesson films (pilot: unit 1 lesson 1, place value up to the hundred thousands)."""
-from lib import B, F, M, N, PV, Q, S, X, practice, q, say
+from lib import B, F, G, M, N, PV, Q, S, X, practice, q, say
 
 # ------------------------------------------------------------------ u1-01 place value: «سرّ نقاط سامي»
 # Sami scores 905327 points in a game and reads it digit by digit like a phone number; in class the teacher builds the
@@ -1063,4 +1063,210 @@ F("grade4-math-t1/u4-04-review.json", "لعبة اللوحات", [
     q(type="number", prompt="ما أصغرُ عددٍ يقبلُ القسمةَ على 2 و 3 و 5 معاً؟", answer=30, id="g4ma1-rev4-try-1"),
     q(type="bins", prompt="أفرزُ الأعداد", bins=[dict(t="أوّليّ", e="🔐"), dict(t="يقبلُ القسمةَ على 5", e="5️⃣")],
       items=[dict(t="31", b=0), dict(t="45", b=1), dict(t="43", b=0), dict(t="70", b=1), dict(t="37", b=0), dict(t="115", b=1)], id="g4ma1-rev4-sort-1"),
+]))
+
+
+# ------------------------------------------------------------------ u5-01 lines, rays and angles: «طيّارة الورق»
+# Kite day in the park: the kite's string, the sun's rays, the road whose ends nobody sees, the corners of the kite.
+# Dad says they all have names. In class: point, segment, ray and line drawn and compared, the angle (two rays from one
+# vertex), one arm opening from 0° to 180° through acute, right, obtuse and straight, angles around us. Back in the park
+# the twins name everything they see.
+F("grade4-math-t1/u5-01-lines.json", "طيّارة الورق", [
+    S("park", "dad", "اليوم يوم طيّارات الورق! شوفوا: الطيّارة إلها خيط، وإلها أطراف، وإلها زوايا.", p="dad:hold", cam="wide"),
+    S("park", "girl", "وشوفوا أشعّة الشمس! طالعة من الشمس وماشية لبعيد، ما إلها آخر.", p="girl:point"),
+    S("park", "boy", "والشارع اللي جنب الحديقة دغري، ما بشوف أوّله ولا آخره!", p="boy:point"),
+    S("park", "dad", "كل هاي أشكال هندسية، وإلها أسماء. بكرة اسألوا معلّمتكم عنها، وارجعوا علّموني.", p="dad:point"),
+    # class
+    G("teacher", "خلّينا نتعرّف عليهم واحد واحد. النقطة: موقع محدّد، زي رأس القلم على الورقة. القطعة المستقيمة: إلها نقطتين نهاية، زي خيط الطيّارة من إيد بابا للطيّارة. "
+      "الشعاع: إله نقطة بداية، وبيمتد بدون نهاية باتّجاه واحد، زي شعاع الشمس. والمستقيم بيمتد بالاتّجاهين بدون نهاية، زي الشارع اللي ما بتشوفوا آخره.", "gfig",
+      items=["point", "segment", "ray", "line"],
+      stop=dict(type="geopick", prompt="ألمسُ الشعاع", opts=["line", "point", "segment", "ray"], answer=3, id="g4ma1-lines-f1")),
+    B("teacher", "ولمّا يطلع شعاعين من نفس النقطة، بيعملوا زاوية. النقطة المشتركة اسمها رأس الزاوية، والشعاعين اسمهم ضلعا الزاوية.",
+      ["الزاوية: شعاعانِ من نقطةٍ واحدة", "النقطةُ المشتركة: الرأس", "الشعاعان: ضلعا الزاوية"], e="📐"),
+    G("teacher", "هلّق شوفوا الضلع وهو بيفتح. لمّا الزاوية أصغر من زاوية الدفتر، اسمها حادّة. لمّا تصير زي زاوية الدفتر بالزبط، 90 درجة، اسمها قائمة، ومنعلّمها بمربّع صغير. "
+      "أكبر من القائمة وأصغر من 180 درجة، اسمها منفرجة. ولمّا الضلعين يصيروا على خط واحد، 180 درجة، اسمها زاوية مستقيمة.", "asweep",
+      stop=Q("عقربا الساعةِ عندَ الساعةِ 4:00 يصنعان زاويةً:", ["منفرجة", "حادّة", "قائمة"], 0, id="g4ma1-lines-f2")),
+    S("class", "boy", "يعني زاوية ركن الباب قائمة!", p="boy:point"),
+    S("class", "girl", "وزاوية طرف شقفة البيتزا حادّة!", p="girl:cheer"),
+    B("teacher", "بالزبط! الزوايا حوالينا بكل مكان. وتذكّروا: القطعة إلها نهايتين، والشعاع إله بداية بس، والمستقيم ما إله نهاية.",
+      ["القطعة: نهايتان", "الشعاع: بدايةٌ فقط", "المستقيم: بلا نهاية"], e="⭐",
+      stop=Q("أيُّ شكلٍ له نقطتا نهاية؟", ["القطعةُ المستقيمة", "الشعاع", "المستقيم"], 0, id="g4ma1-lines-f3")),
+    # park
+    S("park", "girl", "بابا، خيط الطيّارة قطعة مستقيمة: إلها نهايتين، إيدك والطيّارة!", p="girl:point", cam="wide"),
+    S("park", "boy", "وشعاع الشمس شعاع، والشارع مستقيم. وطيّارتنا فيها زاويتين حادّتين، وزاويتين منفرجتين!", p="boy:cheer"),
+    S("park", "dad", "صرتوا مهندسين صغار! يلّا نطيّرها!", p="dad:cheer girl:cheer boy:cheer", cam="wide"),
+], practice=practice(add=[
+    say("أسمّي الأشكال", "لكلِّ شكلٍ اسمٌ وصفة.", "📐"),
+    q(type="match", prompt="أصلُ كلَّ شكلٍ بوصفِه", pairs=[["النقطة", "موقعٌ محدّد"], ["القطعةُ المستقيمة", "لها نقطتا نهاية"], ["الشعاع", "له نقطةُ بدايةٍ فقط"], ["المستقيم", "بلا نهايةٍ في الاتّجاهين"]], id="g4ma1-lines-match-1"),
+    q(type="bins", prompt="أصنّفُ الزوايا", bins=[dict(t="حادّة", e="🔺"), dict(t="منفرجة", e="📖")],
+      items=[dict(t="35°", b=0), dict(t="120°", b=1), dict(t="89°", b=0), dict(t="91°", b=1), dict(t="10°", b=0), dict(t="170°", b=1)],
+      hint="الحادّةُ أقلُّ من 90°، والمنفرجةُ بين 90° و 180°.", id="g4ma1-lines-sort-1"),
+]))
+
+
+# ------------------------------------------------------------------ u5-02 measuring and drawing angles: «منحدر السيّارات»
+# Sami's toy-car ramp (a board on books) sends the car a different distance every time; Layan: the slope changes, we must
+# measure it; Dad brings a protractor. In class: the protractor's two scales, measuring 50° step by step (and why the
+# other scale says 130°), checking by the type of the angle, drawing 40°. At home the twins measure the ramp: 20°, 30°, 40°.
+F("grade4-math-t1/u5-02-protractor.json", "منحدر السيّارات", [
+    S("home", "boy", "شوفي يا ليان، عملت منحدر لسيّاراتي من لوح وكتب. بس كل مرّة السيّارة بتوصل لمكان غير!", p="boy:hold", cam="push", at=570),
+    S("home", "girl", "لأنّك كل مرّة بتغيّر ميلان اللوح. لازم نقيس زاوية المنحدر بالزبط.", p="girl:think"),
+    S("home", "dad", "حادّة أو منفرجة ما بتكفي هون. بدكم أداة بتقيس الزاوية بالدرجات، اسمها المنقلة.", p="dad:hold", card=("📐", "المنقلة: من 0° إلى 180°")),
+    # class
+    B("teacher", "المنقلة نص دائرة مقسومة لـ 180 درجة، وعليها تدريجين: واحد بيبدأ من اليمين، وواحد بيبدأ من الشمال. وكل واحد إله صفره.",
+      ["المنقلة: من 0° إلى 180°", "تدريجان: خارجيٌّ وداخليّ", "لكلٍّ منهما صفرُه"], e="📐", p="teacher:wave", cam="wide"),
+    G("teacher", "لنقيس زاوية: أوّل إشي بنحطّ مركز المنقلة على رأس الزاوية. تاني إشي بنطابق خط الصفر مع أحد الضلعين. وبعدين بنعدّ من نفس هالصفر لحد الضلع التاني: 50 درجة. "
+      "وانتبهوا، التدريج التاني مكتوب عليه 130، بس هاد مش إلنا، لأنّا ما بلّشنا من صفره.", "prot", deg=50,
+      stop=dict(type="choice", prompt="ما قياسُ هذه الزاوية؟", options=[dict(text="125°"), dict(text="55°"), dict(text="115°")], answer=0, prot=125, id="g4ma1-prot-f1")),
+    B("teacher", "وفي حيلة للتأكّد: طلّعوا على الزاوية بعيونكم أوّل. إذا حادّة، لازم الرقم يكون أقل من 90. وإذا منفرجة، أكبر من 90.",
+      ["حادّة ← أقلُّ من 90°", "منفرجة ← أكبرُ من 90°"], e="👀"),
+    G("teacher", "ولنرسم زاوية 40 درجة: بنرسم شعاع. بنحطّ مركز المنقلة على بدايته، وخط الصفر عليه. بنعدّ لحد 40 وبنحطّ نقطة. وبنوصل الرأس بالنقطة. صارت عنّا زاوية 40 درجة!", "prot", deg=40, mode="draw",
+      stop=dict(type="protractor", prompt="أرسمُ زاويةً قياسُها 65°", deg=65, id="g4ma1-prot-f2")),
+    S("class", "girl", "يعني الغلطة الكبيرة إنّا نقرأ من التدريج التاني.", p="girl:think",
+      stop=Q("قاسَ وليدٌ زاويةً منفرجةً فقال: 40°. ما الخطأ؟", ["قرأ التدريجَ الآخر، والصحيح 140°", "لا خطأ"], 0, id="g4ma1-prot-f3")),
+    # home
+    S("home", "girl", "قسنا زاوية المنحدر: 20 درجة. خلّينا نجرّب 30، وبعدين 40!", p="girl:point", cam="wide"),
+    S("home", "boy", "مع 40 درجة السيّارة طارت لآخر الصالة!", p="boy:cheer"),
+    S("home", "dad", "شفتوا؟ لمّا نقيس بالدرجات، بنقدر نعيد التجربة بالزبط، ونقارن.", p="dad:point girl:cheer boy:cheer", cam="wide"),
+], practice=practice(add=[
+    say("أقيسُ وأرسم", "المركزُ على الرأس، والصفرُ على الضلع، وأعدُّ من الصفرِ نفسِه.", "📐"),
+    q(type="protractor", prompt="أرسمُ زاويةً قياسُها 25°", deg=25, id="g4ma1-prot-try-1"),
+    q(type="choice", prompt="ما قياسُ هذه الزاوية؟", options=[dict(text="35°"), dict(text="145°"), dict(text="45°")], answer=0, prot=35, id="g4ma1-prot-try-2"),
+    q(type="bins", prompt="أصنّفُ الزوايا", bins=[dict(t="حادّة: أقلُّ من 90°", e="🔺"), dict(t="منفرجة: أكبرُ من 90°", e="📖")],
+      items=[dict(t="75°", b=0), dict(t="105°", b=1), dict(t="15°", b=0), dict(t="165°", b=1), dict(t="88°", b=0), dict(t="92°", b=1)], id="g4ma1-prot-sort-1"),
+]))
+
+
+# ------------------------------------------------------------------ u5-03 parallel and intersecting lines: «خطوط الموقف»
+# Dad paints the lines of the building's new car park and the twins help; Sami would paint them anyhow, Dad: the lines
+# must keep the same distance and never meet. In class: parallel, intersecting and perpendicular lines, every
+# perpendicular pair intersects but not the other way round, the sides of a rectangle. Back in the car park: parallel
+# bay lines and a back line perpendicular to them.
+F("grade4-math-t1/u5-03-parallel.json", "خطوط الموقف", [
+    S("street", "dad", "اليوم رح ندهن خطوط موقف السيّارات الجديد بالعمارة. بدّي مساعدين!", p="dad:hold", cam="wide"),
+    S("street", "boy", "سهلة! بندهن خطوط كيف ما إجت.", p="boy:cheer"),
+    S("street", "dad", "لا يا سامي! إذا الخطوط مش مضبوطة، السيّارات بتصدم ببعض. لازم الخطوط تضلّ بنفس البعد عن بعض، وما تلتقي أبداً.", p="dad:think"),
+    S("street", "girl", "يعني خطوط زي سكّة القطار! المعلّمة رح تشرحلنا اليوم عن هيك خطوط.", p="girl:point"),
+    # class
+    G("teacher", "في تلات أوضاع لمستقيمين. متوازيين: ما بيلتقوا أبداً مهما امتدّوا، والبعد بينهم ثابت، زي سطور الدفتر. متقاطعين: بيلتقوا بنقطة وحدة، زي شارعين عند الإشارة. "
+      "ومتعامدين: متقاطعين بزاوية قائمة، 90 درجة، زي ضلعين بزاوية الشبّاك.", "lpair", items=["parallel", "cross", "perp"],
+      stop=Q("جسرٌ يقطعُ نهراً بزاويةٍ قائمة. الجسرُ والنهر:", ["متعامدان", "متوازيان", "لا يلتقيان"], 0, id="g4ma1-par-f1")),
+    S("class", "boy", "يعني كل مستقيمين متعامدين، هم كمان متقاطعين؟", p="boy:think"),
+    B("teacher", "صح! كل متعامدين متقاطعين، بس مش كل متقاطعين متعامدين. لازم تكون الزاوية بينهم قائمة.",
+      ["كلُّ متعامدَين متقاطعان ✓", "ليس كلُّ متقاطعَين متعامدَين"], e="🤔",
+      stop=Q("مستقيمان يتقاطعان بزاويةٍ قياسُها 70°. هما:", ["متقاطعان غيرُ متعامدين", "متعامدان", "متوازيان"], 0, id="g4ma1-par-f2")),
+    B("teacher", "وبالأشكال كمان: بالمستطيل، كل ضلعين متقابلين متوازيين، وكل ضلعين متجاورين متعامدين.",
+      ["المستطيل: المتقابلان متوازيان", "المتجاوران متعامدان"], e="▭",
+      stop=Q("في الحرفِ H خطّان:", ["متوازيان، وخطٌّ يعامدُهما", "متقاطعان فقط", "متوازيان فقط"], 0, id="g4ma1-par-f3")),
+    # car park
+    S("street", "girl", "بابا، خطوط الموقف لازم تكون متوازية، بنفس البعد. وخط آخر الموقف بيقطعهم بزاوية قائمة، يعني متعامد عليهم.", p="girl:point", cam="wide"),
+    S("street", "dad", "بالزبط! بندهن خطّ، وبنقيس تلات متر، وبندهن اللي بعده.", p="dad:point"),
+    S("street", "boy", "وهيك كل سيّارة بتصفّ بمكانها، وما حدا بيصدم حدا!", p="boy:cheer dad:cheer girl:cheer", cam="wide"),
+], practice=practice(add=[
+    say("حولي خطوط", "أبحثُ عن المتوازي والمتعامدِ حولي.", "🅿️"),
+    q(type="bins", prompt="أصنّفُ كلَّ زوجٍ من الخطوط", bins=[dict(t="متوازيان", e="〰️"), dict(t="متعامدان", e="📐")],
+      items=[dict(t="حافّتا المسطرةِ الطويلتان", b=0), dict(t="ضلعا ركنِ الكتاب", b=1), dict(t="أوتارُ العود", b=0), dict(t="عقربا الساعةِ عندَ 3:00", b=1), dict(t="سطورُ الدفتر", b=0), dict(t="الحائطُ والأرض", b=1)],
+      id="g4ma1-par-sort-1"),
+    q(type="truefalse", prompt="كلُّ مستقيمين متقاطعين متعامدان.", answer=False, explain="المتعامدان متقاطعان بزاويةٍ قائمةٍ فقط، وقد يتقاطعُ مستقيمان بزاويةٍ أخرى.", id="g4ma1-par-tf-1"),
+]))
+
+
+# ------------------------------------------------------------------ u5-04 symmetry: «زينة العيد»
+# Mum and the twins cut paper decorations for Eid: fold, cut, open. Layan's lantern opens with two matching halves,
+# Sami's F opens into a strange shape. In class: line of symmetry, folding a lantern, A, B and F, shapes with more lines
+# (rectangle, square, regular pentagon, circle), completing a symmetric dome on a grid. At home Sami cuts an H.
+F("grade4-math-t1/u5-04-symmetry.json", "زينة العيد", [
+    S("home", "mom", "يلّا نعمل زينة للعيد! بنطوي الورقة من النص، وبنقصّ، وبنفتحها.", p="mom:hold", cam="wide"),
+    S("home", "girl", "واو! انفتحت فانوس، والنصّين متطابقين بالزبط!", p="girl:cheer", card=("🏮", "فانوسٌ من الورق")),
+    S("home", "boy", "وأنا قصّيت حرف F… بس لمّا فتحته طلع شكل غريب، مش F!", p="boy:think"),
+    S("home", "mom", "في أشكال بتنطبق على حالها، وأشكال لأ. اسألوا المعلّمة ليش.", p="mom:point"),
+    # class
+    B("teacher", "إذا قدرنا نطوي الشكل على خط، والنصّين انطبقوا تماماً، بنقول الشكل متماثل، والخط اسمه خطّ التماثل. وكل نص صورة للتاني بالمراية.",
+      ["خطُّ التماثل:", "يقسمُ الشكلَ نصفين متطابقين"], e="🪞", p="teacher:wave", cam="wide"),
+    G("teacher", "خلّينا نجرّب نطوي. الفانوس على خط عمودي: انطبق. الحرف A كمان انطبق. الحرف B ما بينطبق على خط عمودي، بس بينطبق على خط أفقي بالنص. أمّا F: طويناه، وما انطبق.", "fold",
+      items=[dict(s="lantern", axis="v"), dict(s="A", axis="v"), dict(s="B", axis="h"), dict(s="F", axis="v")],
+      stop=Q("أيُّ الحروفِ ليس له خطُّ تماثل؟", ["J", "T", "O"], 0, id="g4ma1-sym-f1")),
+    S("class", "boy", "وفي أشكال إلها أكتر من خط تماثل؟", p="boy:think"),
+    G("teacher", "طبعاً. المستطيل إله خطّين. المربّع أربع خطوط: العمودي والأفقي والقطرين. الخماسي المنتظم خمس خطوط. والدائرة: أيّ خط بيمرّ بمركزها هو خط تماثل، يعني عدد لا نهائي!", "symlines",
+      items=["rect", "square", "pent", "circle"],
+      stop=Q("كم خطَّ تماثلٍ للحرفِ H؟", ["2", "1", "4"], 0, id="g4ma1-sym-f2")),
+    G("teacher", "ولنكمّل شكل متماثل على الشبكة: بنعدّ كم مربّع بيبعد كل مربّع عن خطّ التماثل، وبنعدّ نفس العدد بالجهة التانية. شوفوا القبّة كيف بتكمل!", "refl",
+      w=8, h=6, axis="v", cells=[[0, 3], [1, 3], [2, 2], [2, 3], [3, 1], [3, 2], [3, 3], [4, 1], [4, 2], [4, 3], [5, 1], [5, 3]],
+      stop=dict(type="mirror", prompt="أكملُ الشكلَ ليصبحَ متماثلاً", w=6, h=4, axis="v", cells=[[0, 2], [1, 1], [1, 2], [2, 0], [2, 2], [3, 1]], id="g4ma1-sym-f3")),
+    # home
+    S("home", "boy", "ماما! عرفت ليش F طلع غريب: ما إله خط تماثل. هالمرّة قصّيت H، وطلع مزبوط!", p="boy:cheer", cam="wide"),
+    S("home", "girl", "وأنا عملت نجمة بخمس رؤوس، إلها خمس خطوط تماثل!", p="girl:hold"),
+    S("home", "mom", "زينتنا صارت أحلى زينة بالحارة! كل عام وإنتو بخير.", p="mom:cheer girl:cheer boy:cheer", cam="wide"),
+], practice=practice(add=[
+    say("أبحثُ عن التماثل", "أطوي الشكلَ في خيالي: هل ينطبقُ النصفان؟", "🪞"),
+    q(type="bins", prompt="هل للحرفِ خطُّ تماثل؟", bins=[dict(t="له خطُّ تماثل", e="✅"), dict(t="ليس له", e="❌")],
+      items=[dict(t="A", b=0), dict(t="F", b=1), dict(t="T", b=0), dict(t="G", b=1), dict(t="O", b=0), dict(t="R", b=1)], id="g4ma1-sym-sort-1"),
+    q(type="match", prompt="أصلُ كلَّ شكلٍ بعددِ خطوطِ تماثلِه", pairs=[["المستطيل", "2"], ["المربّع", "4"], ["المثلّثُ المتطابقُ الأضلاع", "3"], ["الدائرة", "عددٌ لا نهائيّ"]], id="g4ma1-sym-match-1"),
+    q(type="mirror", prompt="أكملُ الشكلَ ليصبحَ متماثلاً", w=8, h=5, axis="v", cells=[[0, 3], [1, 2], [1, 3], [2, 1], [2, 2], [2, 3], [3, 2], [3, 3], [4, 3]], id="g4ma1-sym-try-1"),
+]))
+
+
+# ------------------------------------------------------------------ u5-05 reflection: «لعبة المراية»
+# The twins play the mirror game: Layan moves and Sami copies her like her image; she raises her right hand and so does
+# he, which is wrong. In class: reflection over a line, same shape and size, flipped; an arrow pointing left reflected
+# over a vertical line (every square counted to the line and the same count beyond it), a tree over a horizontal line,
+# symmetry versus reflection. At home Sami plays a perfect image, and Dad explains the mirrored word on ambulances.
+F("grade4-math-t1/u5-05-reflection.json", "لعبة المراية", [
+    S("home", "girl", "سامي، تعال نلعب لعبة المراية! أنا بتحرّك، وإنت بتعمل متلي بالزبط، كأنك صورتي بالمراية.", p="girl:wave", cam="wide"),
+    S("home", "girl", "رفعت إيدي اليمين!", p="girl:point"),
+    S("home", "boy", "وأنا رفعت إيدي اليمين كمان!", p="boy:point"),
+    S("home", "dad", "لا يا سامي! لو إنت صورتها بالمراية، لازم ترفع إيدك اليسار.", p="dad:point"),
+    S("home", "boy", "ليش اليسار؟ هي رفعت اليمين!", p="boy:think"),
+    S("home", "dad", "لأنّ المراية بتقلب الصورة يمين ويسار. هاد اسمه الانعكاس، وبكرة المعلّمة بتشرحلكم كيف.", p="dad:hold"),
+    # class
+    B("teacher", "الانعكاس بيقلب الشكل حول خط اسمه خط الانعكاس، زي المراية. والصورة بتضلّ بنفس الشكل والحجم، بس مقلوبة.",
+      ["الانعكاس: قلبُ الشكلِ حولَ خطّ", "الصورةُ بالشكلِ والحجمِ نفسِه", "لكنّها مقلوبة"], e="🪞", p="teacher:wave", cam="wide"),
+    G("teacher", "شوفوا السهم اللي بيأشّر لليسار. بنعكسه حول الخط: كل مربّع بنعدّ كم بيبعد عن الخط، وبنعدّ نفس العدد بالجهة التانية. والصورة صارت بتأشّر لليمين!", "refl",
+      w=8, h=5, axis="v", cells=[[2, 0], [1, 1], [2, 1], [3, 1], [2, 2], [2, 3]],
+      stop=dict(type="mirror", prompt="أرسمُ صورةَ الشكلِ بالانعكاسِ حولَ الخطِّ الرأسيّ", w=6, h=4, axis="v", cells=[[0, 0], [1, 0], [1, 1], [2, 1], [3, 2]], id="g4ma1-refl-f1")),
+    S("class", "boy", "وإذا كان الخط أفقي؟", p="boy:think"),
+    G("teacher", "نفس الفكرة، بس بنعدّ لتحت. زي صورة الشجرة على وجه البركة: المربّع اللي بيبعد صفّين فوق الخط، صورته بتبعد صفّين تحته.", "refl",
+      w=6, h=6, axis="h", cells=[[0, 2], [0, 3], [1, 1], [1, 2], [1, 3], [1, 4], [2, 2], [2, 3]],
+      stop=Q("نقطةٌ تبعدُ مربّعين فوقَ خطِّ الانعكاسِ الأفقيّ. أينَ صورتُها؟", ["مربّعين تحتَ الخطّ", "4 مربّعات تحتَ الخطّ", "مربّعين فوقَ الخطّ"], 0, id="g4ma1-refl-f2")),
+    B("teacher", "والفرق بين التماثل والانعكاس: بالتماثل عنّا شكل واحد، نصّه بينطبق على نصّه التاني. وبالانعكاس عنّا شكل وصورته، يعني شكلين.",
+      ["التماثل: شكلٌ واحدٌ ينطبقُ نصفاه", "الانعكاس: شكلٌ وصورتُه"], e="⚖️",
+      stop=Q("الصورةُ بالانعكاس:", ["مطابقةٌ للشكلِ لكنّها مقلوبة", "أكبرُ من الشكل", "أصغرُ من الشكل"], 0, id="g4ma1-refl-f3")),
+    # home
+    S("home", "boy", "ليان، يلّا نعيدها! ارفعي إيدك اليمين… وأنا برفع اليسار، لأنّي صورتك بالمراية!", p="boy:cheer girl:cheer", cam="wide"),
+    S("home", "dad", "برافو! وعشان هيك بعض سيّارات الإسعاف مكتوب عليها الكلمة بالمقلوب: لتنقرا صح بمراية السيّارة اللي قدّامها.", p="dad:point"),
+    S("home", "girl", "يعني الانعكاس بيساعد الإسعاف يوصل أسرع! واو.", p="girl:cheer"),
+], practice=practice(add=[
+    say("أعكسُ الأشكال", "أعدُّ المربّعاتِ إلى الخطّ، ثمّ العددَ نفسَه في الجهةِ الأخرى.", "🪞"),
+    q(type="mirror", prompt="أرسمُ الصورةَ حولَ الخطِّ الأفقيّ", w=6, h=6, axis="h", cells=[[0, 0], [0, 1], [1, 1], [2, 1], [2, 4]], id="g4ma1-refl-try-1"),
+    q(type="choice", prompt="سهمٌ يشيرُ إلى الأعلى، وخطُّ الانعكاسِ أفقيٌّ تحتَه. إلى أينَ تشيرُ صورتُه؟", options=[dict(text="الأسفل"), dict(text="الأعلى"), dict(text="اليمين")], answer=0, id="g4ma1-refl-try-2"),
+    q(type="truefalse", prompt="في الانعكاس، كلُّ نقطةٍ وصورتُها على البُعدِ نفسِه من الخطّ.", answer=True, id="g4ma1-refl-tf-1"),
+]))
+
+
+# ------------------------------------------------------------------ u5-06 unit review: «مشوار الحارة»
+# The last day of term: Dad and the twins walk round the neighbourhood and score a point for every shape they spot: the
+# lamp's light (a ray), the corner where a side street meets the main one (measured: 120°), the zebra crossing (parallel
+# and perpendicular), the arched mosque door (one line of symmetry), their reflection in a shop window.
+F("grade4-math-t1/u5-06-review.json", "مشوار الحارة", [
+    S("street", "dad", "آخر يوم بالفصل! يلّا نتمشّى بالحارة، وكل واحد بيلاقي شكل هندسي بياخد نقطة.", p="dad:wave", cam="wide"),
+    S("street", "girl", "ضوّ المصباح! بيطلع من المصباح، وبيمتد لبعيد.", p="girl:point",
+      stop=Q("ضوءُ المصباحِ يبدأُ منه ويمتدُّ بلا نهاية. يشبه:", ["الشعاع", "القطعةَ المستقيمة", "النقطة"], 0, id="g4ma1-rev5-f1")),
+    S("street", "boy", "والشارع الفرعي بيلتقي بالشارع الرئيسي بزاوية… أكبر من القائمة!", p="boy:point"),
+    G("dad", "خلّينا نقيسها بالمنقلة: المركز على الرأس، والصفر على الضلع، ونعدّ من نفس الصفر: 120 درجة. يعني منفرجة!", "prot", deg=120, set="street",
+      stop=dict(type="protractor", prompt="أرسمُ زاويةً قياسُها 120°", deg=120, id="g4ma1-rev5-f2")),
+    S("street", "girl", "وخطوط ممرّ المشاة! كلّها متوازية. والرصيف بيقطع الشارع بزاوية قائمة.", p="girl:point"),
+    G("dad", "صح: خطوط الممرّ متوازية، ما بتلتقي، والبعد بينها ثابت. والرصيف والشارع متعامدين.", "lpair", items=["parallel", "perp"], set="street",
+      stop=Q("خطوطُ ممرِّ المشاةِ البيضاء:", ["متوازية", "متقاطعة", "متعامدة"], 0, id="g4ma1-rev5-f3")),
+    S("street", "boy", "وباب الجامع إله قوس من فوق. إذا طويناه من النص، بينطبق!", p="boy:cheer",
+      stop=Q("بابٌ مستطيلٌ له قوسٌ في أعلاه. كم خطَّ تماثلٍ له؟", ["1", "2", "4"], 0, id="g4ma1-rev5-f4")),
+    S("street", "girl", "وهاي صورتنا بشبّاك المحل! انعكاس.", p="girl:wave"),
+    S("street", "dad", "وإذا بتبعدي تلات خطوات عن الشبّاك، صورتك كمان بتبعد تلات خطوات وراه.", p="dad:point",
+      stop=Q("وقفَ سامي على بُعدِ 3 خطواتٍ من المرآة. كم تبعدُ صورتُه عنها؟", ["3 خطوات", "6 خطوات", "لا تبعد"], 0, id="g4ma1-rev5-f5")),
+    S("street", "dad", "جمعتوا كل النقاط! راجعتوا الوحدة كلّها: الأشكال والزوايا، والمنقلة، والمتوازي والمتعامد، والتماثل والانعكاس. ومبروك، خلّصتوا رياضيات الفصل الأوّل!", p="dad:cheer girl:cheer boy:cheer", cam="wide"),
+], practice=practice(add=[
+    say("أختمُ الفصل", "أطبّقُ كلَّ ما تعلّمتُه في الهندسة.", "🏁"),
+    q(type="bins", prompt="أصنّفُ الزوايا", bins=[dict(t="حادّة"), dict(t="قائمة"), dict(t="منفرجة")],
+      items=[dict(t="45°", b=0), dict(t="90°", b=1), dict(t="135°", b=2), dict(t="60°", b=0), dict(t="150°", b=2), dict(t="30°", b=0)], id="g4ma1-rev5-sort-1"),
+    q(type="number", prompt="زاويتان تكوّنان معاً زاويةً مستقيمة، إحداهما 40°. ما قياسُ الأخرى؟", answer=140, expr="180 − 40 = ?", id="g4ma1-rev5-try-1"),
+    q(type="match", prompt="أصلُ كلَّ مصطلحٍ بمعناه", pairs=[["متوازيان", "لا يلتقيان"], ["متقاطعان", "يلتقيان في نقطة"], ["متعامدان", "بزاويةٍ قائمة"], ["خطُّ التماثل", "نصفانِ متطابقان"]], id="g4ma1-rev5-match-1"),
 ]))

@@ -19,6 +19,7 @@ import { MathOver, MathPanel, type MathProp } from "./MathInsert";
 import { MulInsert, type MulProp } from "./MulInsert";
 import { DivInsert, type DivProp } from "./DivInsert";
 import { NumInsert, type NumProp } from "./NumInsert";
+import { GeoInsert, type GeoProp } from "./GeoInsert";
 import "./life.css";
 
 export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean; hl?: number; big?: boolean }
@@ -34,6 +35,8 @@ export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean
   | DivProp
   /** number properties: divisibility tests, factor rectangles, the sieve (life/NumInsert.tsx) */
   | NumProp
+  /** geometry: figures, angles, the protractor, line pairs, symmetry, reflection (life/GeoInsert.tsx) */
+  | GeoProp
   /** words written on the classroom's smart board while the teacher explains (class set only) */
   | { kind: "board"; lines: string[]; e?: string; hl?: string };
 export type LifeShot = {
@@ -139,6 +142,7 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
       {(p?.kind === "mulz" || p?.kind === "lmul") && <MulInsert p={p} t={t} dur={dur} />}
       {(p?.kind === "divz" || p?.kind === "ldiv" || p?.kind === "cdiv" || p?.kind === "ops") && <DivInsert p={p} t={t} dur={dur} />}
       {(p?.kind === "dvt" || p?.kind === "fact" || p?.kind === "sieve") && <NumInsert p={p} t={t} dur={dur} />}
+      {(p?.kind === "gfig" || p?.kind === "asweep" || p?.kind === "prot" || p?.kind === "lpair" || p?.kind === "fold" || p?.kind === "symlines" || p?.kind === "refl") && <GeoInsert p={p} t={t} dur={dur} />}
       {p?.kind === "odo" && p.big && (
         <g>
           <rect width="1600" height="900" fill="#0b0d10" opacity=".72" />

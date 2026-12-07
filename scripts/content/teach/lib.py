@@ -68,6 +68,16 @@ def N(who, say, kind, n, stop=None, dur=None, set="class", **k):
     return s
 
 
+def G(who, say, kind, stop=None, dur=None, set="class", **k):
+    """a geometry board: kind "gfig" (items=["point", "segment", "ray", "line"]), "asweep" (an angle opening 0° to 180°),
+    "prot" (deg=60, mode="measure" | "draw"), "lpair" (items=["parallel", "cross", "perp"]), "fold" (items=[dict(s="A",
+    axis="v"), …], shapes house, lantern, A, H, B, F, M, rect, square, circle, tri, pent), "symlines" (items=["rect", …])
+    or "refl" (w, h, axis "v" | "h", cells=[[row, col], …] on one side of the line)"""
+    s = S(set, who, say, stop=stop, dur=dur)
+    s["prop"] = dict(kind=kind, **k)
+    return s
+
+
 EXPLAIN = ("أَسْتَكْشِفُ", "أَتَعَلَّمُ", "أَتَحَدَّثُ", "جاهز للاختبار", "أَحْسَنْتَ")
 
 
