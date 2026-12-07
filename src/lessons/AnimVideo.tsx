@@ -306,6 +306,14 @@ export default function AnimStep({ s, lang, onNext, record, start, unlocked }: {
   /* film the story shots on a big set when the video's words fit one */
   const filmed = useMemo(() => { if (scenes.some((x) => x.kind === "cine")) return scenes.map(() => null); const set = pickSet(wtext); return set ? autoCine(scenes, set) : scenes.map(() => null); }, [scenes, wtext]);
   const go = (n: number) => { if (n <= furthest) { setK(n); setRun((r) => r + 1); setState("play"); } };
+  /* jump back or forward to any shot; going forward still stops at a question the child has not answered yet */
+  const seek = (n: number) => {
+    if (n < 0) return;
+    if (n <= furthest) return go(n);
+    for (let j = k; j < Math.min(n, scenes.length); j++) if (scenes[j].stop && !answered.current.has(j)) { stopSpeaking(); setK(j); setFurthest((f) => Math.max(f, j)); setState("stop"); return; }
+    if (n >= scenes.length) { stopSpeaking(); setState("end"); return; }
+    setFurthest((f) => Math.max(f, n)); setK(n); setRun((r) => r + 1); setState("play");
+  };
   const cheer = state === "end" || (state === "play" && (k === 0 || (!!sc.emoji && PRAISE.includes(sc.emoji))));
   const shot: Scene = filmed[k] ? { ...sc, kind: "cine", cine: filmed[k]! } : sc;
   /* story shots (a picture and words) are filmed in a real place with people instead of a big emoji */
@@ -380,12 +388,14 @@ export default function AnimStep({ s, lang, onNext, record, start, unlocked }: {
 
       <div className="mt-4 flex items-center gap-2.5 rounded-full bg-white px-3 py-2 shadow-[0_3px_0_rgba(0,0,0,.06)] ring-1 ring-black/5" dir="rtl">
         <RoundBtn aria-label="play/pause" color="#ff4f8b" disabled={state === "idle" || state === "stop" || state === "end"} onClick={() => setState(state === "play" ? "pause" : "play")}>{state === "play" ? "❚❚" : "▶"}</RoundBtn>
+        <RoundBtn aria-label={L(lang, "المشهد السابق", "Previous shot")} title={L(lang, "رجوع", "Back")} color="#8a7bff" disabled={state === "idle" || k === 0} onClick={() => seek(k - 1)}><span className="text-base">▶▶</span></RoundBtn>
         <RoundBtn aria-label="replay shot" color="#2f9bff" disabled={state === "idle"} onClick={() => go(k)}>↺</RoundBtn>
+        <RoundBtn aria-label={L(lang, "المشهد التالي", "Next shot")} title={L(lang, "تقديم", "Forward")} color="#8a7bff" disabled={state === "idle" || state === "end"} onClick={() => seek(k + 1)}><span className="text-base">◀◀</span></RoundBtn>
         <div className="flex flex-1 items-center gap-1">
           {scenes.map((x, n) => {
             const done = n < k || state === "end", cur = n === k && state !== "idle";
             return (
-              <button key={n} type="button" aria-label={`shot ${n + 1}`} onClick={() => go(n)} disabled={n > furthest}
+              <button key={n} type="button" aria-label={`shot ${n + 1}`} onClick={() => (state === "idle" ? undefined : seek(n))} disabled={state === "idle"}
                 className={`relative flex h-6 flex-1 items-center justify-center rounded-full text-[11px] font-bold transition ${cur ? "bg-gold-soft scale-y-110" : ""}`}
                 style={{ background: done ? PALS[n % PALS.length].tiles[0] : cur ? "#ffd23f" : "#eef0f6" }}>
                 {x.stop ? <span className={done ? "text-white" : "text-[#7a3cff]"}>?</span> : done ? <span className="text-white">★</span> : null}

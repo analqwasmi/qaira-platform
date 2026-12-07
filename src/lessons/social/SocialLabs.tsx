@@ -9,6 +9,7 @@ import { createPortal } from "react-dom";
  * Every sentence an activity says is in the lesson JSON (s.msgs), so it is recorded like any other line. */
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { chime } from "../speak";
+import { freeScroll, holdScroll } from "../noScroll";
 import { Relief, Shadow } from "./mapfx";
 import { G2_SOCIAL } from "./SocialLabsG2";
 import { G3_SOCIAL } from "./SocialLabsG3";
@@ -63,10 +64,11 @@ function Sorter({ a, top }: { a: SApi; top?: (last: string | null) => ReactNode 
   const [ghost, setGhost] = useState<{ id: string; x: number; y: number } | null>(null), [over, setOver] = useState<string | null>(null);
   const binAt = (x: number, y: number) => (document.elementFromPoint(x, y)?.closest("[data-bin]") as HTMLElement | null)?.dataset.bin ?? null;
   const grab = (id: string) => (e: React.PointerEvent) => {
+    holdScroll(e.pointerId);
     if (e.button > 0) return;
     setSel(id); const x0 = e.clientX, y0 = e.clientY; let moved = false;
     const mv = (ev: PointerEvent) => { if (!moved && Math.hypot(ev.clientX - x0, ev.clientY - y0) < 8) return; moved = true; ev.preventDefault(); setGhost({ id, x: ev.clientX, y: ev.clientY }); setOver(binAt(ev.clientX, ev.clientY)); };
-    const up = (ev: PointerEvent) => { window.removeEventListener("pointermove", mv); window.removeEventListener("pointerup", up); setGhost(null); setOver(null);
+    const up = (ev: PointerEvent) => { freeScroll(ev.pointerId); window.removeEventListener("pointermove", mv); window.removeEventListener("pointerup", up); setGhost(null); setOver(null);
       if (moved) { const b = binAt(ev.clientX, ev.clientY); if (b) drop(b, id); } };
     window.addEventListener("pointermove", mv, { passive: false }); window.addEventListener("pointerup", up);
   };

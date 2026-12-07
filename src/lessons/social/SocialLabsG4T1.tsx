@@ -116,7 +116,8 @@ function TlineLab(a: SApi) {
     {items.map((it) => { const [x, y] = pos[it.id], on = put.has(it.id), w = on ? Math.min(128, gap - 10) : 128;
       return <g key={it.id} {...(on ? {} : grip(it.id))}><rect x={x - w / 2} y={y - 28} width={w} height="56" rx="10" fill="#fff" stroke={on ? "#16a34a" : "#cbd5e1"} strokeWidth="2.5" />
         <text x={x + w / 2 - 16} y={y + 1} fontSize="18" textAnchor="middle" dominantBaseline="central">{it.e}</text>
-        <foreignObject x={x - w / 2 + 4} y={y - 26} width={w - 34} height="52"><div style={{ fontSize: 11, fontWeight: 700, lineHeight: 1.2, height: 52, display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", color: "#1f2937" }}>{it.t}</div></foreignObject></g>; })}
+        {/* plain SVG text (Safari leaves HTML in a foreignObject blank inside a zoomed view) */}
+        {(() => { const ls = wrapWords(it.t, Math.max(8, Math.floor((w - 34) / 6.2))); return <text x={x - 15} y={y - ((ls.length - 1) * 13) / 2} fontSize="11" fontWeight="700" fill="#1f2937" textAnchor="middle" dominantBaseline="central">{ls.map((l, li) => <tspan key={li} x={x - 15} dy={li ? 13 : 0}>{l}</tspan>)}</text>; })()}</g>; })}
     <Pill x={320} y={24}>{put.size === items.length ? "خطُّ الزمنِ مكتمل!" : "👆 اسحبْ كلَّ حدثٍ إلى سنتِه على خطِّ الزمن"}</Pill>
   </svg>);
 }
@@ -310,3 +311,11 @@ export const G4T1_SOCIAL: Record<string, (a: SApi) => ReactNode> = {
   ancient: (a) => <AncientLab {...a} />, tline: (a) => <TlineLab {...a} />, costume: (a) => <CostumeLab {...a} />,
   farm2: (a) => <Farm2Lab {...a} />, power: (a) => <PowerLab {...a} />, reserve4: (a) => <Reserve4Lab {...a} />,
 };
+
+/** words split into lines of at most n letters, for SVG text */
+function wrapWords(s: string, n: number): string[] {
+  const out: string[] = []; let cur = "";
+  for (const w of s.split(/\s+/)) { if (cur && (cur + " " + w).length > n) { out.push(cur); cur = w; } else cur = cur ? cur + " " + w : w; }
+  if (cur) out.push(cur);
+  return out.slice(0, 4);
+}

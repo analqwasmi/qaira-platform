@@ -3,6 +3,7 @@
  * the mouse wheel) to look closer, and move around the zoomed scene with two fingers. One finger is left to the lab
  * itself (tapping, dragging and turning things), and a double tap on the scene puts the view back. */
 import { useCallback, useEffect, useRef, useState, type MouseEvent as RME, type PointerEvent as RPE, type ReactNode } from "react";
+import { freeScroll, holdScroll } from "./noScroll";
 
 type View = { s: number; x: number; y: number };
 const ONE: View = { s: 1, x: 0, y: 0 };
@@ -108,10 +109,10 @@ export function useSvgDrag(onDrag: (dx: number, dy: number, x: number, y: number
     return { x: p.x, y: p.y };
   };
   return {
-    onPointerDown: (e: RPE<SVGElement>) => { e.stopPropagation(); (e.currentTarget as Element).setPointerCapture(e.pointerId); const p = pt(e); last.current = { ...p, id: e.pointerId }; moved.current = 0; },
+    onPointerDown: (e: RPE<SVGElement>) => { e.stopPropagation(); holdScroll(e.pointerId); (e.currentTarget as Element).setPointerCapture(e.pointerId); const p = pt(e); last.current = { ...p, id: e.pointerId }; moved.current = 0; },
     onPointerMove: (e: RPE<SVGElement>) => { const l = last.current; if (!l || l.id !== e.pointerId) return; const p = pt(e); moved.current += Math.abs(p.x - l.x) + Math.abs(p.y - l.y); cb.current.onDrag(p.x - l.x, p.y - l.y, p.x, p.y); last.current = { ...p, id: e.pointerId }; },
-    onPointerUp: (e: RPE<SVGElement>) => { if (last.current?.id !== e.pointerId) return; last.current = null; cb.current.onEnd?.(); },
-    onPointerCancel: () => { last.current = null; cb.current.onEnd?.(); },
+    onPointerUp: (e: RPE<SVGElement>) => { freeScroll(e.pointerId); if (last.current?.id !== e.pointerId) return; last.current = null; cb.current.onEnd?.(); },
+    onPointerCancel: (e: RPE<SVGElement>) => { freeScroll(e.pointerId); last.current = null; cb.current.onEnd?.(); },
     /* a tap (not a drag) still reaches onClick; a drag never does */
     onClickCapture: (e: RME) => { if (moved.current > 6) { e.stopPropagation(); moved.current = 0; } },
     style: { cursor: "grab", touchAction: "none" } as const,
@@ -128,10 +129,10 @@ export function useSvgDrags(onDrag: (k: string, dx: number, dy: number, x: numbe
     const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(m.inverse()); return { x: p.x, y: p.y };
   };
   return (k: string) => ({
-    onPointerDown: (e: RPE<SVGElement>) => { e.stopPropagation(); (e.currentTarget as Element).setPointerCapture(e.pointerId); last.current = { k, ...pt(e), id: e.pointerId }; moved.current = 0; },
+    onPointerDown: (e: RPE<SVGElement>) => { e.stopPropagation(); holdScroll(e.pointerId); (e.currentTarget as Element).setPointerCapture(e.pointerId); last.current = { k, ...pt(e), id: e.pointerId }; moved.current = 0; },
     onPointerMove: (e: RPE<SVGElement>) => { const l = last.current; if (!l || l.id !== e.pointerId || l.k !== k) return; const p = pt(e); moved.current += Math.abs(p.x - l.x) + Math.abs(p.y - l.y); cb.current.onDrag(k, p.x - l.x, p.y - l.y, p.x, p.y); last.current = { k, ...p, id: e.pointerId }; },
-    onPointerUp: (e: RPE<SVGElement>) => { if (last.current?.id !== e.pointerId || last.current.k !== k) return; last.current = null; cb.current.onEnd?.(k); },
-    onPointerCancel: () => { if (last.current?.k !== k) return; last.current = null; cb.current.onEnd?.(k); },
+    onPointerUp: (e: RPE<SVGElement>) => { freeScroll(e.pointerId); if (last.current?.id !== e.pointerId || last.current.k !== k) return; last.current = null; cb.current.onEnd?.(k); },
+    onPointerCancel: (e: RPE<SVGElement>) => { freeScroll(e.pointerId); if (last.current?.k !== k) return; last.current = null; cb.current.onEnd?.(k); },
     onClickCapture: (e: RME) => { if (moved.current > 6) { e.stopPropagation(); moved.current = 0; } },
     style: { cursor: "grab", touchAction: "none" } as const,
   });

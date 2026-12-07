@@ -10,6 +10,7 @@ import { Hl } from "../Hl";
 import { useClock } from "../social/space";
 import { Person, HEIGHT, type Who, type Pose } from "./People";
 import { SetDefs, SetView, Classroom, Park } from "./sets";
+import { Over, u } from "./Over";
 import "./life.css";
 
 export type StageSet = "class" | "home" | "street" | "park" | "road";
@@ -33,8 +34,7 @@ const LAYOUT: Record<StageSet, { board: [number, number, number, number]; host: 
   road: { board: [560, 110, 520, 300], host: "dad", hostX: 1260, kids: [300, 450], floor: 700, frame: true },
 };
 
-function Board({ s, x, y, w, h, frame, i }: { s: Scene; x: number; y: number; w: number; h: number; frame?: boolean; i: number }) {
-  const items = s.kind === "row" ? s.items ?? [] : [];
+function Board({ x, y, w, h, frame, i }: { x: number; y: number; w: number; h: number; frame?: boolean; i: number }) {
   return (
     <g>
       {frame && (
@@ -45,28 +45,67 @@ function Board({ s, x, y, w, h, frame, i }: { s: Scene; x: number; y: number; w:
         </g>
       )}
       <rect x={x} y={y} width={w} height={h} rx="10" fill="#fdfcf8" />
-      <foreignObject x={x} y={y} width={w} height={h}>
+      <rect x={x} y={y} width={w} height={h} rx="10" fill="url(#lf-glass)" opacity=".35" pointerEvents="none" />
+      {i === 0 && <rect x={x} y={y} width={w} height={h} rx="10" fill="none" stroke="#ffb02e" strokeWidth="6" className="lf-glow" />}
+    </g>
+  );
+}
+
+
+function BoardText({ s, x, y, w, h }: { s: Scene; x: number; y: number; w: number; h: number }) {
+  const items = s.kind === "row" ? s.items ?? [] : [];
+  return (
+    <Over x={x} y={y} w={w} h={h}>
         <div className="lf-board flex h-full w-full flex-col items-center justify-center gap-[3%] px-[5%] text-center" style={{ color: "#1d2b5c" }}>
           {items.length > 0 ? (
             <div className="flex flex-nowrap items-end justify-center gap-[5%]">
               {items.map((it, j) => (
                 <div key={j} className="lf-pop" style={{ display: "flex", flexDirection: "column", alignItems: "center", animationDelay: `${0.4 + j * 0.6}s` }}>
-                  {it.emoji && <span style={{ fontSize: Math.min(h * 0.32, w / (items.length * 1.6)), lineHeight: 1, filter: "drop-shadow(0 8px 6px rgba(0,0,0,.22))" }}>{it.emoji}</span>}
-                  {it.text && <span className="kv-font font-extrabold" style={{ fontSize: Math.min(h * 0.1, w / (items.length * 4.2)) }}><Hl text={it.text} hl={s.hl} /></span>}
+                  {it.emoji && <span style={{ fontSize: u(Math.min(h * 0.32, w / (items.length * 1.6))), lineHeight: 1, filter: "drop-shadow(0 8px 6px rgba(0,0,0,.22))" }}>{it.emoji}</span>}
+                  {it.text && <span className="kv-font font-extrabold" style={{ fontSize: u(Math.min(h * 0.1, w / (items.length * 4.2))) }}><Hl text={it.text} hl={s.hl} /></span>}
                 </div>
               ))}
             </div>
           ) : (
             <>
-              {s.emoji && <span className="lf-pop" style={{ fontSize: h * (s.text ? 0.38 : 0.55), lineHeight: 1, filter: "drop-shadow(0 10px 8px rgba(0,0,0,.22))" }}>{s.emoji}</span>}
-              {s.text && <span className="lf-write kv-font font-extrabold leading-tight" style={{ fontSize: h * (s.text.length < 22 ? 0.13 : s.text.length < 48 ? 0.095 : 0.072), animationDelay: ".5s" }}><Hl text={s.text} hl={s.hl ?? ""} /></span>}
+              {s.emoji && <span className="lf-pop" style={{ fontSize: u(h * (s.text ? 0.38 : 0.55)), lineHeight: 1, filter: "drop-shadow(0 10px 8px rgba(0,0,0,.22))" }}>{s.emoji}</span>}
+              {s.text && <BoardWords text={s.text} hl={s.hl ?? ""} h={h} />}
             </>
           )}
         </div>
-      </foreignObject>
-      <rect x={x} y={y} width={w} height={h} rx="10" fill="url(#lf-glass)" opacity=".35" pointerEvents="none" />
-      {i === 0 && <rect x={x} y={y} width={w} height={h} rx="10" fill="none" stroke="#ffb02e" strokeWidth="6" className="lf-glow" />}
-    </g>
+    </Over>
+  );
+}
+
+/** the words of a shot, written on the board: "heading · line" puts a small heading over the line, new lines stay lines,
+ * and "a | b | c" (with ‖ between groups) becomes a row of labelled cells, like a place-value chart */
+function BoardWords({ text, hl, h }: { text: string; hl: string; h: number }) {
+  const parts = text.split(" · ");
+  const head = parts.length > 1 && parts[0].length < 30 ? parts.shift()! : null;
+  const body = parts.join(" · ");
+  const lines = body.split("\n");
+  const longest = Math.max(...lines.map((l) => l.length));
+  const fs = h * (longest < 22 && lines.length < 3 ? 0.13 : longest < 32 && lines.length < 4 ? 0.095 : 0.07) * (lines.length > 3 ? 0.85 : 1);
+  return (
+    <>
+      {head && <span className="lf-pop kv-font rounded-full px-[3%] font-extrabold" style={{ fontSize: u(h * 0.075), background: "#ffe8b8", color: "#7a4a00" }}>{head}</span>}
+      {body.includes(" | ") ? (
+        <div className="lf-write flex w-full items-stretch justify-center gap-[1.2%]" style={{ animationDelay: ".5s" }}>
+          {body.split(/\s*‖\s*/).map((grp, gi) => (
+            <div key={gi} className="flex flex-1 gap-[2%] rounded-[1.2cqh] p-[1.5%]" style={{ background: gi % 2 ? "#e3f1ff" : "#e6f6ec" }}>
+              {grp.split(/\s*\|\s*/).map((c, ci) => (
+                <span key={ci} className="kv-font flex flex-1 items-center justify-center rounded-[1cqh] bg-white px-[2%] py-[4%] font-extrabold leading-tight" style={{ fontSize: u(h * 0.058) }}>{c}</span>
+              ))}
+            </div>
+          ))}
+        </div>
+      ) : (
+        <span className="lf-write kv-font font-extrabold leading-tight" style={{ fontSize: u(fs), animationDelay: ".5s" }}>
+          {/* a line of only numbers and signs reads left to right, as written in the book */}
+          {lines.map((l, li) => <span key={li} className="block" dir={/[\u0600-\u06FF]/.test(l) ? undefined : "ltr"}><Hl text={l} hl={hl} /></span>)}
+        </span>
+      )}
+    </>
   );
 }
 
@@ -109,11 +148,12 @@ export function StageShot({ s, i, set, v, talking, dur }: { s: Scene; i: number;
         <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" className="absolute inset-0 h-full w-full">
           <SetDefs />
           {place}
-          <Board s={s} x={bx} y={by} w={bw} h={bh} frame={L.frame} i={i} />
+          <Board x={bx} y={by} w={bw} h={bh} frame={L.frame} i={i} />
           <Person who="girl" x={L.kids[0]} y={L.floor} t={t} pose={kidPose === "think" ? "idle" : kidPose} flip />
           <Person who="boy" x={L.kids[1]} y={L.floor} t={t} pose={kidPose} flip />
           <Person who={L.host} x={L.hostX} y={L.floor} t={t} pose={cheer && i > 0 ? "cheer" : hostPose} talking={talking} />
         </svg>
+        <BoardText s={s} x={bx} y={by} w={bw} h={bh} />
       </div>
       <div className="pointer-events-none absolute inset-0" style={{ background: "radial-gradient(ellipse at center, transparent 58%, rgba(0,0,0,.3))" }} />
     </div>

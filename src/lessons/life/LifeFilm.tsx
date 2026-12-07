@@ -11,6 +11,7 @@ import { stopSpeaking, talk } from "../speak";
 import { useClock } from "../social/space";
 import { Person, NAMES, HEIGHT, type Pose, type Who } from "./People";
 import { FLOOR, Odometer, SetDefs, SetView, type SetName } from "./sets";
+import { Over, u } from "./Over";
 import "./life.css";
 
 export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean; hl?: number; big?: boolean }
@@ -126,6 +127,14 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep;
 
   const sc = shots[k];
   const T = (ar: string, en: string) => (s.lang === "en" ? en : ar);
+  /* jump back or forward to any shot; going forward still stops at a question not answered yet */
+  const seek = (n: number) => {
+    if (n < 0) return;
+    stopSpeaking();
+    for (let j = k; j < Math.min(n, shots.length); j++) if (shots[j].stop && !answered.current.has(j)) { setK(j); setState("stop"); return; }
+    if (n >= shots.length) { setState("end"); return; }
+    setK(n); setRun((r) => r + 1); setState("play");
+  };
   return (
     <div className="mx-auto max-w-4xl">
       <h3 className="display mb-4 text-center text-3xl">{s.title}</h3>
@@ -184,11 +193,17 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep;
       <div className="mt-4 flex items-center gap-2.5 rounded-full bg-white px-3 py-2 ring-1 ring-black/5" dir="rtl">
         <button type="button" aria-label="play/pause" disabled={state === "idle" || state === "stop" || state === "end"} onClick={() => setState(state === "play" ? "pause" : "play")}
           className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#e8475f] text-white disabled:opacity-40">{state === "play" ? "❚❚" : "▶"}</button>
+        <button type="button" aria-label={T("المشهد السابق", "Previous shot")} disabled={state === "idle" || k === 0} onClick={() => seek(k - 1)}
+          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#8a7bff] text-xs text-white disabled:opacity-40">▶▶</button>
         <button type="button" aria-label="replay shot" disabled={state === "idle"} onClick={() => { setRun((r) => r + 1); setState("play"); }}
           className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#2f9bff] text-white disabled:opacity-40">↺</button>
+        <button type="button" aria-label={T("المشهد التالي", "Next shot")} disabled={state === "idle" || state === "end"} onClick={() => seek(k + 1)}
+          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#8a7bff] text-xs text-white disabled:opacity-40">◀◀</button>
         <div className="flex flex-1 items-center gap-1">
           {shots.map((x, n) => (
-            <span key={n} className="h-2.5 flex-1 rounded-full" style={{ background: n < k || state === "end" ? "#e8475f" : n === k && state !== "idle" ? "#ffb02e" : "#eef0f6" }} />
+            <button key={n} type="button" aria-label={`shot ${n + 1}`} disabled={state === "idle"} onClick={() => seek(n)} className="flex h-6 flex-1 items-center">
+              <span className="h-2.5 w-full rounded-full" style={{ background: n < k || state === "end" ? "#e8475f" : n === k && state !== "idle" ? "#ffb02e" : "#eef0f6" }} />
+            </button>
           ))}
         </div>
       </div>
@@ -204,7 +219,6 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep;
 function Card({ p }: { p: Extract<LifeProp, { kind: "card" }> }) {
   const look = p.look ?? "paper";
   const [x, y, w, h] = look === "phone" ? [560, 70, 480, 760] : [300, 110, 1000, 640];
-  const items = p.items ?? [];
   return (
     <g>
       <rect width="1600" height="900" fill="#0b0d10" opacity=".55" />
@@ -213,25 +227,6 @@ function Card({ p }: { p: Extract<LifeProp, { kind: "card" }> }) {
         : <rect x={x + 14} y={y + 18} width={w} height={h} rx="12" fill="#000" opacity=".3" />}
       <rect x={x} y={y} width={w} height={h} rx={look === "phone" ? 36 : 12} fill={look === "sign" ? "#1f6b3a" : "#fffdf6"} />
       {look === "paper" && Array.from({ length: 9 }, (_, i) => <line key={i} x1={x + 40} x2={x + w - 40} y1={y + 90 + i * 62} y2={y + 90 + i * 62} stroke="#cfe0f2" strokeWidth="2" />)}
-      <foreignObject x={x} y={y} width={w} height={h}>
-        <div className="flex h-full w-full flex-col items-center justify-center gap-[4%] px-[6%] text-center" style={{ color: look === "sign" ? "#fff" : "#1d2b5c" }}>
-          {items.length > 0 ? (
-            <div className="flex flex-wrap items-end justify-center gap-x-[6%] gap-y-[3%]">
-              {items.map((it, j) => (
-                <div key={j} className="lf-pop" style={{ display: "flex", flexDirection: "column", alignItems: "center", animationDelay: `${0.3 + j * 0.5}s` }}>
-                  {it.e && <span style={{ fontSize: Math.min(h * 0.26, (w * 0.8) / Math.min(4, items.length) * 0.55), lineHeight: 1.05 }}>{it.e}</span>}
-                  {it.t && <span className="kv-font font-extrabold" style={{ fontSize: Math.min(h * 0.09, (w * 0.8) / Math.min(4, items.length) / Math.max(4, it.t.length) * 1.7) }}>{it.t}</span>}
-                </div>
-              ))}
-            </div>
-          ) : (
-            <>
-              {p.e && <span className="lf-pop" style={{ fontSize: h * (p.t ? 0.32 : 0.5), lineHeight: 1.05, filter: "drop-shadow(0 10px 8px rgba(0,0,0,.2))" }}>{p.e}</span>}
-              {p.t && <span className="lf-write kv-font font-extrabold leading-snug" style={{ fontSize: h * (p.t.length < 18 ? 0.12 : p.t.length < 40 ? 0.085 : 0.062), animationDelay: ".4s" }}>{p.t}</span>}
-            </>
-          )}
-        </div>
-      </foreignObject>
     </g>
   );
 }
@@ -241,5 +236,32 @@ const WHO_COLOR: Record<Who, string> = { teacher: "#c9b6ff", dad: "#8fb8de", mom
 
 function Clocked({ s, talking, paused, dur }: { s: LifeShot; talking: boolean; paused: boolean; dur: number }) {
   const t = useClock(!paused);
-  return <Frame s={s} t={t} talking={talking} dur={dur} />;
+  return <><Frame s={s} t={t} talking={talking} dur={dur} />{s.prop?.kind === "card" && <CardText p={s.prop} />}</>;
+}
+
+function CardText({ p }: { p: Extract<LifeProp, { kind: "card" }> }) {
+  const look = p.look ?? "paper";
+  const [x, y, w, h] = look === "phone" ? [560, 70, 480, 760] : [300, 110, 1000, 640];
+  const items = p.items ?? [];
+  return (
+    <Over x={x} y={y} w={w} h={h}>
+        <div className="flex h-full w-full flex-col items-center justify-center gap-[4%] px-[6%] text-center" style={{ color: look === "sign" ? "#fff" : "#1d2b5c" }}>
+          {items.length > 0 ? (
+            <div className="flex flex-wrap items-end justify-center gap-x-[6%] gap-y-[3%]">
+              {items.map((it, j) => (
+                <div key={j} className="lf-pop" style={{ display: "flex", flexDirection: "column", alignItems: "center", animationDelay: `${0.3 + j * 0.5}s` }}>
+                  {it.e && <span style={{ fontSize: u(Math.min(h * 0.26, (w * 0.8) / Math.min(4, items.length) * 0.55)), lineHeight: 1.05 }}>{it.e}</span>}
+                  {it.t && <span className="kv-font font-extrabold" style={{ fontSize: u(Math.min(h * 0.09, (w * 0.8) / Math.min(4, items.length) / Math.max(4, it.t.length) * 1.7))}}>{it.t}</span>}
+                </div>
+              ))}
+            </div>
+          ) : (
+            <>
+              {p.e && <span className="lf-pop" style={{ fontSize: u(h * (p.t ? 0.32 : 0.5)), lineHeight: 1.05, filter: "drop-shadow(0 10px 8px rgba(0,0,0,.2))" }}>{p.e}</span>}
+              {p.t && <span className="lf-write kv-font font-extrabold leading-snug" style={{ fontSize: u(h * (p.t.length < 18 ? 0.12 : p.t.length < 40 ? 0.085 : 0.062)), animationDelay: ".4s" }}>{p.t}</span>}
+            </>
+          )}
+        </div>
+    </Over>
+  );
 }

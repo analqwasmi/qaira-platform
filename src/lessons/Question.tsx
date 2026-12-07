@@ -3,6 +3,7 @@
 import { createContext, useContext, useEffect, useMemo, useRef, useState } from "react";
 import type { Question, Choice } from "./schema";
 import { speak, chime, feedback } from "./speak";
+import { freeScroll, holdScroll } from "./noScroll";
 import { mathBody, Blocks, CubeTrain, Chart } from "./math/MathQ";
 import { T2Extras } from "./math/MathT2";
 import { MathText } from "./math/Frac";
@@ -224,7 +225,7 @@ function TraceQ({ letter, lang, onRight, onWrong }: { letter: string; lang: "ar"
   useEffect(() => { document.fonts?.ready.then(guide); guide(); }, [letter]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const pos = (e: React.PointerEvent) => { const r = ref.current!.getBoundingClientRect(); return [((e.clientX - r.left) / r.width) * W, ((e.clientY - r.top) / r.height) * H]; };
-  const down = (e: React.PointerEvent) => { drawing.current = true; ref.current!.setPointerCapture(e.pointerId); const g = ref.current!.getContext("2d")!; const [x, y] = pos(e); g.beginPath(); g.moveTo(x, y); };
+  const down = (e: React.PointerEvent) => { drawing.current = true; holdScroll(e.pointerId); ref.current!.setPointerCapture(e.pointerId); const g = ref.current!.getContext("2d")!; const [x, y] = pos(e); g.beginPath(); g.moveTo(x, y); };
   const move = (e: React.PointerEvent) => {
     if (!drawing.current) return; const g = ref.current!.getContext("2d")!; const [x, y] = pos(e);
     g.strokeStyle = "rgba(255,138,31,.85)"; g.lineWidth = BRUSH; g.lineCap = "round"; g.lineJoin = "round"; g.lineTo(x, y); g.stroke();
@@ -246,7 +247,7 @@ function TraceQ({ letter, lang, onRight, onWrong }: { letter: string; lang: "ar"
   };
   return (
     <div className="flex flex-col items-center gap-4">
-      <canvas ref={ref} width={W} height={H} onPointerDown={down} onPointerMove={move} onPointerUp={() => (drawing.current = false)}
+      <canvas ref={ref} width={W} height={H} onPointerDown={down} onPointerMove={move} onPointerUp={(e) => { drawing.current = false; freeScroll(e.pointerId); }} onPointerCancel={(e) => { drawing.current = false; freeScroll(e.pointerId); }}
         className={`${word ? "aspect-[2/1] max-w-[600px]" : "aspect-square max-w-[360px]"} w-full touch-none rounded-3xl border-2 border-line bg-white`} />
       {msg && <p className="text-bad">{msg}</p>}
       <div className="flex gap-3">
