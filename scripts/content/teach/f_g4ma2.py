@@ -561,3 +561,214 @@ F("grade4-math-t2/u8-05-equations.json", "ميزان الدكّان", [
     q(type="number", prompt="y + 12 = 30، إذن y = …", answer=18, id="g4ma2-eqn-try-1"),
     q(type="number", prompt="5 × n = 35، إذن n = …", answer=7, id="g4ma2-eqn-try-2"),
 ]))
+
+
+LEN = dict(units=["km", "m", "dm", "cm", "mm"], f=[1000, 10, 10, 10], names=["كيلومتر", "متر", "ديسيمتر", "سنتيمتر", "مليمتر"])
+MASS = dict(units=["ton", "kg", "g"], f=[1000, 1000], names=["طنّ", "كيلوغرام", "غرام"])
+
+
+def cv(id, expr, answer, units, f, fr, to, prompt="أكمل"):
+    """a «convert the measure» stop or exercise, with the unit ladder drawn above it"""
+    return dict(type="number", prompt=prompt, answer=answer, expr=expr, conv=dict(units=units, f=f, **{"from": fr, "to": to}), id=id)
+
+
+# ------------------------------------------------------------------ u9-01 units of length: «سباق المدرسة»
+# The school charity run is 3 km and Sami thinks «only 3» is easy; the school field is only 100 m. In class: the five
+# units with everyday benchmarks, the unit ladder (× going to a smaller unit, ÷ going to a bigger one), 3 km in metres,
+# Layan's 400 cm rope in metres, cm to mm and choosing a sensible unit. Race day: 3000 m, thirty fields in a row.
+F("grade4-math-t2/u9-01-length.json", "سباق المدرسة", [
+    S("home", "dad", "سباق المدرسة الخيري يوم الجمعة: طوله تلاتة كيلومتر.", p="dad:hold", cam="wide", card=("🏃", "سباقُ 3 km")),
+    S("home", "boy", "بس تلاتة؟ سهلة!", p="boy:cheer"),
+    S("home", "girl", "تلاتة كيلومتر يعني كم متر؟ ملعب المدرسة كلّه ميّة متر بس…", p="girl:think"),
+    S("home", "dad", "اسألوا المعلّمة عن وحدات الطول، وبتعرفوا إذا سهلة ولا لأ.", p="dad:point"),
+    # class
+    B("teacher", "بنقيس الطول بخمس وحدات. حبّة السمسم طولها حوالي تلاتة مليمتر. عرض حبّة الفول سنتيمتر. عرض كفّ الإيد ديسيمتر. عرض الباب حوالي متر. وعشر ملاعب ورا بعض: كيلومتر.",
+      ["حبّةُ السمسم: 3 mm تقريباً", "عرضُ حبّةِ الفول: 1 cm", "عرضُ كفِّ اليد: 1 dm", "عرضُ الباب: 1 m تقريباً", "10 ملاعبَ متتالية: 1 km"], e="📏", p="teacher:wave", cam="wide"),
+    I("teacher", "هاد سلّم الوحدات: من فوق الأكبر، ولتحت الأصغر. الكيلومتر ألف متر. لمّا ننزل لوحدة أصغر بنضرب: تلاتة ضرب ألف: تلات آلاف متر. يعني السباق تلاتين ملعب!", "conv",
+      v=3, fr=0, to=1, dur=22, **LEN, stop=cv("g4ma2-len-f1", "5 km = ? m", 5000, ["km", "m", "cm", "mm"], [1000, 100, 10], 0, 1)),
+    S("class", "boy", "وإذا بدّنا نطلع من وحدة صغيرة لوحدة أكبر؟", p="boy:think"),
+    I("teacher", "ليان قاست حبل النطّ: أربعمية سنتيمتر. لنحوّله لمتر بنطلع على السلّم، يعني بنقسم: على عشرة للديسيمتر، وكمان على عشرة للمتر: أربعة متر. يعني قسمنا على ميّة، لأنّ المتر ميّة سنتيمتر.", "conv",
+      v=400, fr=3, to=1, dur=24, **LEN, stop=cv("g4ma2-len-f2", "600 cm = ? m", 6, ["km", "m", "cm", "mm"], [1000, 100, 10], 2, 1)),
+    B("teacher", "ومن السنتيمتر للمليمتر بننزل درجة: بنضرب في عشرة. وكمان لازم نختار الوحدة المناسبة: الممحاة بالسنتيمتر، والملعب بالمتر، والطريق بين مدينتين بالكيلومتر.",
+      ["7 cm = 7 × 10 = 70 mm", "ممحاة ← cm", "ملعب ← m", "بينَ مدينتين ← km"], e="🎯",
+      stop=Q("طولُ ممحاةٍ تقريباً 5 …", ["cm", "m", "km"], 0, id="g4ma2-len-f3")),
+    # park
+    S("park", "girl", "خلّصنا السباق! تلات آلاف متر ركض!", p="girl:cheer", cam="wide"),
+    S("park", "boy", "تلاتين ملعب ورا بعض… طلعت مش سهلة أبداً!", p="boy:think"),
+    S("park", "dad", "بس وصلتوا للآخر. هيك بيكون البطل!", p="dad:cheer girl:cheer boy:cheer", cam="wide"),
+], practice=practice(drop=["g4ma2-length-units-explore-1"], add=[
+    say("أتنقّلُ على سلّمِ الوحدات", "إلى وحدةٍ أصغر أضربُ، وإلى وحدةٍ أكبر أقسمُ.", "📏"),
+    q(type="match", prompt="أصلُ كلَّ شيءٍ بطولِه المناسب", pairs=[["سماكةُ قطعةِ النقود", "2 mm"], ["طولُ القلم", "15 cm"], ["ارتفاعُ الباب", "2 m"], ["طولُ شارعٍ طويل", "3 km"]], id="g4ma2-len-match-1"),
+    cv("g4ma2-len-try-1", "8 m = ? cm", 800, ["km", "m", "cm", "mm"], [1000, 100, 10], 1, 2),
+    q(type="bins", prompt="أطولُ من 1 m أم أقصرُ منه؟", bins=[dict(t="أطولُ من 1 m", e="⬆️"), dict(t="أقصرُ من 1 m", e="⬇️")],
+      items=[dict(t="150 cm", b=0), dict(t="80 cm", b=1), dict(t="1200 mm", b=0), dict(t="9 dm", b=1), dict(t="2000 mm", b=0), dict(t="95 cm", b=1)], id="g4ma2-len-sort-1"),
+    q(type="order", prompt="أرتّبُ من الأقصرِ إلى الأطول", items=["50 mm", "8 cm", "1 m"], id="g4ma2-len-order-1"),
+]))
+
+
+# ------------------------------------------------------------------ u9-02 units of mass: «حقيبة السفر»
+# The airline allows 23 kg and the bag already weighs 20 kg; Sami's box of sweets for Grandma says 3000 g and he panics.
+# In class: ton, kilogram and gram, 3000 g up the ladder to 3 kg, comparing 3 kg with 2900 g on a balance, tons for very
+# heavy things. At home the bag weighs exactly 23 kg.
+F("grade4-math-t2/u9-02-mass.json", "حقيبة السفر", [
+    S("home", "mom", "شركة الطيران بتسمح بتلاتة وعشرين كيلو بالشنطة. وزنتها هلّق: عشرين كيلو.", p="mom:hold", cam="wide", card=("🧳", "20 kg")),
+    S("home", "boy", "بدّي أحطّ علبة الحلو لستّي: مكتوب عليها تلات آلاف غرام! تلات آلاف؟ الشنطة رح تنفجر!", p="boy:point", card=("🍬", "3000 g")),
+    S("home", "girl", "استنّى، الغرام مش كيلو…", p="girl:think"),
+    S("home", "mom", "بكرة المعلّمة بتحكيلكم عن وحدات الكتلة.", p="mom:point"),
+    # class
+    B("teacher", "بنقيس الكتلة بالطنّ للأشياء التقيلة كتير زي الشاحنة، وبالكيلوغرام لكيس الطحين، وبالغرام للأشياء الخفيفة زي الممحاة. الطنّ ألف كيلوغرام، والكيلوغرام ألف غرام.",
+      ["1 ton = 1000 kg", "1 kg = 1000 g"], e="⚖️", p="teacher:wave", cam="wide"),
+    I("teacher", "علبة الحلو تلات آلاف غرام. من الغرام للكيلوغرام بنطلع لوحدة أكبر، فبنقسم على ألف: تلاتة كيلو بس. يعني الشنطة بتصير تلاتة وعشرين بالزبط!", "conv",
+      v=3000, fr=2, to=1, dur=20, **MASS, stop=cv("g4ma2-mass-f1", "5 kg = ? g", 5000, ["ton", "kg", "g"], [1000, 1000], 1, 2)),
+    S("class", "girl", "وإذا بدّنا نقارن غرام بكيلو؟", p="girl:think"),
+    I("teacher", "علبة الحلو تلاتة كيلو، ومرطبان العسل ألفين وتسعمية غرام. قبل ما نقارن بنوحّد الوحدة: تلاتة كيلو يعني تلات آلاف غرام. وتلات آلاف أكبر من ألفين وتسعمية، فالحلو أتقل، والميزان بيميل لجهته.", "ucmp",
+      a=[3, "kg"], b=[2900, "g"], f=1000, look="bal", emo=["🍬", "🍯"], dur=24, stop=cmpq("g4ma2-mass-f2", "4 kg", "3900 g", ">")),
+    B("teacher", "والطنّ للأشياء التقيلة كتير: الطيّارة بتحمل شنط كتلتها طنّين، يعني ألفين كيلوغرام.",
+      ["2 ton = 2 × 1000 = 2000 kg"], e="✈️", stop=cv("g4ma2-mass-f3", "7 ton = ? kg", 7000, ["ton", "kg", "g"], [1000, 1000], 0, 1)),
+    # home
+    S("home", "mom", "حطّينا علبة الحلو، ووزنّا: تلاتة وعشرين كيلو بالزبط!", p="mom:cheer", cam="wide"),
+    S("home", "boy", "يعني تلات آلاف غرام طلعت تلاتة كيلو بس. والحلو لستّي واصل!", p="boy:cheer"),
+    S("home", "girl", "دايماً بنوحّد الوحدة قبل ما نجمع أو نقارن.", p="girl:cheer mom:cheer boy:cheer", cam="wide"),
+], practice=practice(drop=["g4ma2-mass-units-explore-1"], add=[
+    say("أزنُ وأحوّل", "أوحّدُ الوحدةَ قبلَ أن أقارن.", "⚖️"),
+    q(type="bins", prompt="أقيسُها بالكيلوغرام أم بالغرام؟", bins=[dict(t="kg", e="🧳"), dict(t="g", e="✏️")],
+      items=[dict(t="بطّيخة", b=0), dict(t="ممحاة", b=1), dict(t="كيسُ طحين", b=0), dict(t="حبّةُ عنب", b=1), dict(t="حقيبةُ سفر", b=0), dict(t="ملعقة", b=1)], id="g4ma2-mass-sort-1"),
+    q(type="order", prompt="أرتّبُ من الأخفِّ إلى الأثقل", items=["900 g", "2 kg", "2500 g"], id="g4ma2-mass-order-1"),
+    cv("g4ma2-mass-try-1", "4000 kg = ? ton", 4, ["ton", "kg", "g"], [1000, 1000], 1, 0),
+    q(type="truefalse", prompt="1 kg = 100 g", answer=False, id="g4ma2-mass-tf-1"),
+]))
+
+
+# ------------------------------------------------------------------ u9-03 units of capacity: «عصير الحفلة»
+# Mum bought three 2 L bottles of juice and the party cups hold 250 mL: enough for 20 children? In class: capacity,
+# litres and millilitres, four cups poured into a 1 L jug, L to mL (× 1000) and mL to L (÷ 1000). At home: 6 L is 24
+# cups, enough for everyone with 4 to spare.
+F("grade4-math-t2/u9-03-capacity.json", "عصير الحفلة", [
+    S("home", "mom", "جبت تلات عبوات عصير، كل وحدة لترين. وكاسات الحفلة صغار: كل كاسة ميتين وخمسين مليلتر.", p="mom:hold", cam="wide", card=[("🧃", "3 × 2 L"), ("🥤", "250 mL")]),
+    S("home", "girl", "جاي عالحفلة عشرين ولد، كل واحد كاسة. العصير بيكفّي؟", p="girl:think"),
+    S("home", "boy", "لتر ومليلتر… مش نفس الوحدة! ما بنقدر نحسبها.", p="boy:think"),
+    S("home", "mom", "بتقدروا، بس اسألوا المعلّمة أوّل.", p="mom:point"),
+    # class
+    B("teacher", "السعة يعني قدّيش الوعاء بيوسع من السائل. ووحداتها اللتر والمليلتر، واللتر ألف مليلتر. ملعقة الدوا خمسة مليلتر، وخزّان المي على السطح ألف لتر.",
+      ["1 L = 1000 mL", "ملعقةُ الدواء: 5 mL", "خزّانُ الماء: 1000 L"], e="💧", p="teacher:wave", cam="wide"),
+    I("teacher", "خلّينا نجرّب: بنعبّي إبريق سعته لتر، بكاسات ميتين وخمسين مليلتر: وحدة، تنتين، تلاتة، أربعة. أربع كاسات عبّوا اللتر: أربعة ضرب ميتين وخمسين: ألف مليلتر، يعني لتر.", "jug",
+      cup=250, n=4, dur=24, stop=dict(type="number", prompt="كم كوباً سعتُه 500 mL يملأُ إبريقاً سعتُه 1 L؟", answer=2, id="g4ma2-cap-f1")),
+    S("class", "boy", "يعني العبوة اللي لترين فيها تمان كاسات!", p="boy:cheer"),
+    I("teacher", "صح! ومن اللتر للمليلتر بننزل لوحدة أصغر، فبنضرب في ألف: لترين يعني ألفين مليلتر.", "conv",
+      v=2, units=["L", "mL"], f=[1000], names=["لتر", "مليلتر"], fr=0, to=1, dur=16, stop=cv("g4ma2-cap-f2", "4 L = ? mL", 4000, ["L", "mL"], [1000], 0, 1)),
+    B("teacher", "وبالعكس: من المليلتر للتر بنقسم على ألف. خمس آلاف مليلتر: خمسة لتر.",
+      ["5000 mL = 5000 ÷ 1000 = 5 L"], e="🔄", stop=cv("g4ma2-cap-f3", "8000 mL = ? L", 8, ["L", "mL"], [1000], 1, 0)),
+    # home
+    S("home", "girl", "تلات عبوات، كل وحدة لترين: ستّة لتر. وكل لتر أربع كاسات: أربعة وعشرين كاسة!", p="girl:point", cam="wide"),
+    S("home", "boy", "بتكفّي العشرين ولد، وبيضلّ أربع كاسات إلنا!", p="boy:cheer"),
+    S("home", "mom", "يلّا نصبّ العصير.", p="mom:cheer girl:cheer boy:cheer", cam="wide"),
+], practice=practice(drop=["g4ma2-capacity-units-explore-1"], add=[
+    say("أملأُ وأحوّل", "في اللترِ 1000 مليلتر.", "💧"),
+    q(type="bins", prompt="أقيسُها باللترِ أم بالمليلتر؟", bins=[dict(t="L", e="🛢️"), dict(t="mL", e="🥄")],
+      items=[dict(t="ملعقةُ دواء", b=1), dict(t="خزّانُ ماء", b=0), dict(t="كوبُ شاي", b=1), dict(t="حوضُ استحمام", b=0), dict(t="قطّارةُ عين", b=1), dict(t="برميلُ زيت", b=0)], id="g4ma2-cap-sort-1"),
+    cv("g4ma2-cap-try-1", "9 L = ? mL", 9000, ["L", "mL"], [1000], 0, 1),
+    q(type="order", prompt="أرتّبُ من الأصغرِ إلى الأكبر", items=["750 mL", "1 L", "1500 mL"], id="g4ma2-cap-order-1"),
+    q(type="truefalse", prompt="2 L = 2000 mL", answer=True, id="g4ma2-cap-tf-1"),
+]))
+
+
+# ------------------------------------------------------------------ u9-04 units of time: «عيد ميلاد سامي»
+# Sami turns ten and wants his age in months; the party lasts two hours. In class: hours, minutes and seconds, then days,
+# weeks, months and years; the minute hand going round twice (120 min), the second hand three times (180 s), 10 years
+# in months, and going back up (÷ 60). At the party: 120 months old and a 120-minute party.
+F("grade4-math-t2/u9-04-time.json", "عيد ميلاد سامي", [
+    S("home", "girl", "سامي اليوم صار عمره عشر سنين!", p="girl:cheer", cam="wide", card=("🎂", "10 سنوات")),
+    S("home", "boy", "يعني عمري كم شهر؟ وكم يوم؟", p="boy:think"),
+    S("home", "mom", "والحفلة بتطوّل ساعتين. يعني كم دقيقة؟", p="mom:hold"),
+    S("home", "dad", "المعلّمة عندها الجواب.", p="dad:point"),
+    # class
+    B("teacher", "الساعة ستّين دقيقة، والدقيقة ستّين ثانية. واليوم أربعة وعشرين ساعة، والأسبوع سبع أيّام، والشهر أربع أسابيع تقريباً، والسنة اتناعش شهر.",
+      ["1 h = 60 min", "1 min = 60 s", "يومٌ = 24 h", "أسبوعٌ = 7 أيّام", "سنةٌ = 12 شهراً"], e="⏰", p="teacher:wave", cam="wide"),
+    I("teacher", "عقرب الدقايق بيلفّ لفّة كاملة كل ستّين دقيقة. حفلة سامي ساعتين: لفّتين: ستّين وستّين: ميّة وعشرين دقيقة. يعني ساعتين ضرب ستّين.", "tclock",
+      n=2, unit="h", dur=20, stop=cv("g4ma2-time-f1", "4 h = ? min", 240, ["h", "min", "s"], [60, 60], 0, 1)),
+    S("class", "girl", "والثواني؟", p="girl:think"),
+    I("teacher", "عقرب الثواني بيلفّ لفّة كاملة كل دقيقة: ستّين ثانية. الغنّية ونفخ الشموع بياخدوا تلات دقايق: تلات لفّات: ميّة وتمانين ثانية.", "tclock",
+      n=3, unit="min", dur=20, stop=cv("g4ma2-time-f2", "6 min = ? s", 360, ["h", "min", "s"], [60, 60], 1, 2)),
+    I("teacher", "والسنين والشهور: السنة اتناعش شهر. سامي عمره عشر سنين: عشرة ضرب اتناعش: ميّة وعشرين شهر!", "conv",
+      v=10, units=["years", "months", "weeks", "days", "h"], f=[12, 4, 7, 24], names=["سنة", "شهر", "أسبوع", "يوم", "ساعة"], fr=0, to=1, dur=16,
+      stop=cv("g4ma2-time-f3", "5 weeks = ? days", 35, ["week", "day", "h"], [7, 24], 0, 1)),
+    B("teacher", "ومن وحدة صغيرة لوحدة أكبر بنقسم: تلاتمية ثانية على ستّين: خمس دقايق.",
+      ["300 s = 300 ÷ 60 = 5 min"], e="🔄", stop=cv("g4ma2-time-f4", "180 s = ? min", 3, ["h", "min", "s"], [60, 60], 2, 1)),
+    # home
+    S("home", "boy", "عمري ميّة وعشرين شهر!", p="boy:cheer", cam="wide"),
+    S("home", "girl", "والحفلة ميّة وعشرين دقيقة… نفس الرقم!", p="girl:cheer"),
+    S("home", "mom", "يلّا نطفي الشموع قبل ما تخلص الدقايق!", p="mom:cheer dad:cheer boy:cheer girl:cheer", cam="wide"),
+], practice=practice(drop=["g4ma2-time-units-explore-1"], add=[
+    say("أحسبُ الوقت", "في الساعةِ 60 دقيقة، وفي الدقيقةِ 60 ثانية.", "⏰"),
+    q(type="match", prompt="أصلُ كلَّ وحدةٍ بما تساويه", pairs=[["ساعة", "60 دقيقة"], ["دقيقة", "60 ثانية"], ["يوم", "24 ساعة"], ["سنة", "12 شهراً"]], id="g4ma2-time-match-1"),
+    cv("g4ma2-time-try-1", "3 days = ? h", 72, ["week", "day", "h"], [7, 24], 1, 2),
+    q(type="order", prompt="أرتّبُ من الأقصرِ إلى الأطول", items=["100 s", "2 min", "1 h"], id="g4ma2-time-order-1"),
+    q(type="truefalse", prompt="2 h = 120 min", answer=True, id="g4ma2-time-tf-1"),
+]))
+
+
+# ------------------------------------------------------------------ u9-05 perimeter: «سياج الحاكورة»
+# Dad wants a fence round the 8 m × 3 m vegetable patch so the hens keep out; Sami says 11 m of netting. In class: the
+# perimeter as the sum of the sides, a ladybird walking round (8 + 3 + 8 + 3), the rule (2 × l) + (2 × w), the square
+# 4 × s, building a rectangle on a grid. At home: 22 m, not 11.
+F("grade4-math-t2/u9-05-perimeter.json", "سياج الحاكورة", [
+    S("home", "dad", "بدّي أعمل سياج حوالين الحاكورة عشان الجاجات ما يخرّبوا الخضرة. طولها تمانية متر وعرضها تلاتة.", p="dad:point", cam="wide", card=("🐔", "8 m × 3 m")),
+    S("home", "boy", "سهلة: منشتري أحدعش متر شبك. تمانية زائد تلاتة!", p="boy:cheer"),
+    S("home", "girl", "بس الحاكورة إلها أربع جهات، مش جهتين…", p="girl:think"),
+    S("home", "dad", "اسألوا المعلّمة عن المحيط قبل ما نشتري.", p="dad:think"),
+    # class
+    B("teacher", "المحيط: مجموع أطوال أضلاع الشكل كلّها. وبالمستطيل كل ضلعين متقابلين متساويين: الضلع الطويل اسمه الطول، والقصير اسمه العرض.",
+      ["المحيطُ: مجموعُ أطوالِ الأضلاع", "في المستطيل: كلُّ ضلعين متقابلين متساويان"], e="🐞", p="teacher:wave", cam="wide"),
+    I("teacher", "الدعسوقة بتمشي حوالين الحاكورة: تمانية، وتلاتة، وتمانية، وتلاتة: اتنين وعشرين متر. وبطريقة أسرع: مرّتين الطول ومرّتين العرض: ستّطعش وستّة: اتنين وعشرين.", "perim",
+      l=8, w=3, u="m", dur=26, stop=dict(type="number", prompt="مستطيلٌ طولُه 9 m وعرضُه 6 m. ما محيطُه؟", answer=30, expr="P = ? m", id="g4ma2-perim-f1")),
+    S("class", "girl", "وإذا الشكل مربّع؟", p="girl:think"),
+    I("teacher", "المربّع أضلاعه الأربعة متساوية، فبنضرب طول الضلع في أربعة. صندوق الرمل ضلعه أربعة متر: أربعة ضرب أربعة: ستّطعش متر.", "perim",
+      l=4, w=4, u="m", sq=True, dur=22, stop=dict(type="number", prompt="مربّعٌ طولُ ضلعِه 13 cm. ما محيطُه؟", answer=52, expr="P = ? cm", id="g4ma2-perim-f2")),
+    B("teacher", "وهلّق ابنوا بإيديكم: مستطيل على شبكة المربّعات، محيطه معروف. عدّوا الأضلاع وأنتو بتبنوا.",
+      ["محيطُ المربّع: 4 × s", "محيطُ المستطيل: (2 × l) + (2 × w)"], e="✍️",
+      stop=dict(type="cells", prompt="أبني على الشبكةِ مستطيلاً محيطُه 12 وحدة", R=6, C=8, perim=12, rect=True, id="g4ma2-perim-f3")),
+    # home
+    S("home", "boy", "بابا! بدنا اتنين وعشرين متر شبك، مش أحدعش.", p="boy:point", cam="wide"),
+    S("home", "dad", "صح. لو اشترينا أحدعش، كان نصّ الحاكورة ضلّ بلا سياج!", p="dad:cheer"),
+    S("home", "girl", "والجاجات كانت أكلت الخسّ كلّه!", p="girl:cheer dad:cheer boy:cheer", cam="wide"),
+], practice=practice(drop=["g4ma2-perimeter-explore-1"], add=[
+    say("أمشي حولَ الشكل", "المحيطُ مجموعُ أطوالِ الأضلاعِ كلِّها.", "🐞"),
+    q(type="cells", prompt="أبني على الشبكةِ مستطيلاً محيطُه 16 وحدة", R=6, C=8, perim=16, rect=True, id="g4ma2-perim-try-1"),
+    q(type="number", prompt="مستطيلٌ طولُه 12 m وعرضُه 5 m. ما محيطُه؟", answer=34, expr="P = ? m", id="g4ma2-perim-try-2"),
+    q(type="number", prompt="سلكٌ طولُه 36 cm شُكّلَ منه مربّع. ما طولُ ضلعِه؟", answer=9, expr="s = ? cm", id="g4ma2-perim-try-3"),
+    q(type="truefalse", prompt="محيطُ مربّعٍ طولُ ضلعِه 5 cm يساوي 20 cm", answer=True, id="g4ma2-perim-tf-1"),
+]))
+
+
+# ------------------------------------------------------------------ u9-06 area: «سجّادة غرفة ليان»
+# Layan wants a carpet over her whole floor, 4 m × 3 m, and carpet is sold by the square metre. In class: area as the
+# number of unit squares, cm² and m², covering the floor row by row (3 rows of 4), the rule l × w, the square s × s,
+# perimeter versus area, building a rectangle on a grid. At the end: a 12 m² carpet that fits exactly.
+F("grade4-math-t2/u9-06-area.json", "سجّادة غرفة ليان", [
+    S("home", "girl", "بدّي سجّادة جديدة تغطّي أرض غرفتي كلّها.", p="girl:hold", cam="wide"),
+    S("home", "mom", "غرفتك طولها أربعة متر وعرضها تلاتة. والسجّاد بيتباع بالمتر المربّع.", p="mom:point", card=("🟦", "4 m × 3 m")),
+    S("home", "boy", "متر مربّع؟ شو يعني متر مربّع؟", p="boy:think"),
+    S("home", "mom", "بكرة المعلّمة بتشرحلكم.", p="mom:think"),
+    # class
+    B("teacher", "المساحة: عدد الوحدات المربّعة اللي بتغطّي الشكل. المربّع اللي ضلعه سنتيمتر اسمه سنتيمتر مربّع، واللي ضلعه متر اسمه متر مربّع.",
+      ["المساحةُ: عددُ الوحداتِ المربّعةِ التي تغطّي الشكل", "1 cm²", "1 m²"], e="🟦", p="teacher:wave", cam="wide"),
+    I("teacher", "منغطّي أرض الغرفة بمربّعات، كل مربّع متر مربّع. الصفّ الأوّل أربعة، والتاني أربعة، والتالت أربعة: تلات صفوف كل صفّ أربعة: اتناعش متر مربّع. يعني الطول ضرب العرض.", "area",
+      l=4, w=3, u="m", dur=26, stop=dict(type="number", prompt="مستطيلٌ طولُه 7 cm وعرضُه 5 cm. ما مساحتُه؟", answer=35, expr="A = ? cm²", id="g4ma2-area-f1")),
+    S("class", "boy", "وغرفتي أنا مربّعة!", p="boy:point"),
+    I("teacher", "المربّع طوله وعرضه متساويين، فبنضرب طول الضلع في نفسه. غرفة سامي ضلعها خمسة متر: خمسة ضرب خمسة: خمسة وعشرين متر مربّع.", "area",
+      l=5, w=5, u="m", sq=True, dur=24, stop=dict(type="number", prompt="مربّعٌ طولُ ضلعِه 6 m. ما مساحتُه؟", answer=36, expr="A = ? m²", id="g4ma2-area-f2")),
+    B("teacher", "وانتبهوا للفرق: المحيط طول حوالين الشكل، بالمتر. والمساحة مربّعات جوّا الشكل، بالمتر المربّع. غرفة ليان محيطها أربعطعش متر، ومساحتها اتناعش متر مربّع.",
+      ["المحيطُ: حولَ الشكل، ويُقاسُ بـ m", "المساحةُ: داخلَ الشكل، وتُقاسُ بـ m²", "P = 14 m", "A = 12 m²"], e="⚠️",
+      stop=dict(type="cells", prompt="أبني على الشبكةِ مستطيلاً مساحتُه 10 وحداتٍ مربّعة", R=6, C=8, area=10, rect=True, id="g4ma2-area-f3")),
+    # home
+    S("home", "girl", "ماما، بدنا سجّادة اتناعش متر مربّع: أربعة بتلاتة.", p="girl:point", cam="wide"),
+    S("home", "mom", "والسجّادة اللي شفناها بالمحل بالزبط أربعة بتلاتة!", p="mom:cheer"),
+    S("home", "boy", "وأنا بدّي خمسة وعشرين متر مربّع لغرفتي!", p="boy:cheer girl:cheer mom:cheer", cam="wide"),
+], practice=practice(drop=["g4ma2-area-explore-1"], add=[
+    say("أغطّي بالمربّعات", "المساحةُ = الطولُ × العرض.", "🟦"),
+    q(type="cells", prompt="أبني على الشبكةِ مستطيلاً مساحتُه 18 وحدةً مربّعة", R=6, C=8, area=18, rect=True, id="g4ma2-area-try-1"),
+    q(type="bins", prompt="أحتاجُ إلى المحيطِ أم إلى المساحة؟", bins=[dict(t="المحيط", e="🐞"), dict(t="المساحة", e="🟦")],
+      items=[dict(t="سياجٌ حولَ حديقة", b=0), dict(t="سجّادةٌ للأرض", b=1), dict(t="إطارٌ لصورة", b=0), dict(t="دهانُ جدار", b=1), dict(t="شريطٌ حولَ هديّة", b=0), dict(t="بلاطٌ للمطبخ", b=1)], id="g4ma2-area-sort-1"),
+    q(type="number", prompt="مستطيلٌ طولُه 9 m وعرضُه 4 m. ما مساحتُه؟", answer=36, expr="A = ? m²", id="g4ma2-area-try-2"),
+    q(type="truefalse", prompt="مساحةُ مربّعٍ طولُ ضلعِه 3 m تساوي 12 m²", answer=False, id="g4ma2-area-tf-1"),
+]))
