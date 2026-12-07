@@ -13,78 +13,419 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: مقارنة الأعداد العشرية وترتيبها",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: أثقل بطّيخة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "كمّيّاتُ الأمطار",
-     "say": "يبيّنُ الجدولُ كمّيّاتِ الأمطارِ الهاطلةِ على بعضِ مناطقِ البلقاءِ خلالَ ثلاثةِ أيّام. أرتّبُها تصاعديّاً.",
-     "emoji": "🌧️",
-     "dialect": "jo"
-    },
-    {
-     "kind": "dgrid",
-     "dgrid": {
-      "n": 10,
-      "of": 100
-     },
-     "say": "الأعدادُ العشريّةُ التي لها القيمةُ نفسُها تسمّى أعداداً عشريّةً متكافئة: عشرةٌ من مئةٍ تساوي واحداً من عشرة. إضافةُ صفرٍ إلى يمينِ العددِ العشريِّ لا تغيّرُ قيمتَه.",
-     "dur": 3.3,
-     "text": "0.10 = 0.1"
-    },
-    {
-     "kind": "title",
-     "text": "0.7 > 0.07",
-     "say": "لمقارنةِ سبعةِ أعشارٍ وسبعةٍ من مئة: أكتبُ العددين في لوحةِ المنازل، وأبدأُ بالمنزلةِ الكبرى. الآحادُ متساوية، وفي منزلةِ أجزاءِ العشرةِ سبعةٌ أكبرُ من صفر.",
-     "stop": {
-      "id": "g4ma2-compare-decimals-v1",
-      "type": "choice",
-      "prompt": "0.43 ○ 0.48",
-      "options": [
+     "set": "shop",
+     "who": "seller",
+     "say": "مسابقة اليوم: اللي بيعرف أتقل بطّيخة، بياخدها هديّة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
        {
-        "text": "<"
+        "e": "🍉",
+        "t": "7.5 kg"
        },
        {
+        "e": "🍉",
+        "t": "7.45 kg"
+       },
+       {
+        "e": "🍉",
+        "t": "7.08 kg"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t2-u7-06-compare-decimals-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "أكيد سبعة فاصلة أربعة خمسة! لأنّ خمسة وأربعين أكبر من خمسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t2-u7-06-compare-decimals-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "مش متأكّدة… خلّينا نسأل المعلّمة قبل ما نجاوب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t2-u7-06-compare-decimals-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "معكم لبكرة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "fm-g4-math-t2-u7-06-compare-decimals-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أوّل إشي: صفر فاصلة خمسة وصفر فاصلة خمسين إلهم نفس القيمة. إذا زدنا أصفار على يمين الكسر العشري، القيمة ما بتتغيّر. وهدول اسمهم أعداد عشرية متكافئة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "0.5 = 0.50",
+       "الأصفارُ على اليمينِ لا تغيّرُ القيمة"
+      ],
+      "e": "🍉"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t2-u7-06-compare-decimals-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بنكتب العددين بلوحة المنازل، الفاصلة فوق الفاصلة، وبنكمّل المنازل بأصفار: سبعة فاصلة خمسين. وبنقارن من اليسار: الآحاد سبعة وسبعة، متساويين. أجزاء العشرة: خمسة وأربعة، هون اختلفوا! والخمسة أكبر، فسبعة فاصلة خمسة هي الأتقل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 24,
+     "stop": {
+      "type": "choice",
+      "prompt": "2.6 ○ 2.58",
+      "options": [
+       {
         "text": ">"
+       },
+       {
+        "text": "<"
        },
        {
         "text": "="
        }
       ],
-      "answer": 0
+      "answer": 0,
+      "id": "g4ma2-dcmp-f1"
      },
-     "emoji": "🏠"
+     "prop": {
+      "kind": "dcmp",
+      "items": [
+       "7.5",
+       "7.45"
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t2-u7-06-compare-decimals-06"
     },
     {
-     "kind": "title",
-     "text": "16.4 < 16.48 < 16.53 < 16.58",
-     "say": "شاركَ أربعةُ طلبةٍ في سباق. لأرتّبَ أزمنتَهم: أرتّبُ الفواصلَ فوقَ بعضِها، وأضعُ أصفاراً لتتساوى المنازل، ثمّ أقارنُ من اليسار.",
+     "set": "class",
+     "who": "boy",
+     "say": "يعني غلطت! ما بنقارن خمسة وأربعين بخمسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t2-u7-06-compare-decimals-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ولنرتّب التلاتة من الأتقل للأخفّ: نفس الطريقة. الآحاد كلّها سبعة. أجزاء العشرة: خمسة، وأربعة، وصفر. فالترتيب: سبعة فاصلة خمسة، بعدين سبعة فاصلة أربعة خمسة، بعدين سبعة فاصلة صفر تمانية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
      "stop": {
-      "id": "g4ma2-compare-decimals-v2",
+      "type": "order",
+      "prompt": "أرتّبُ تنازليّاً (من الأكبرِ إلى الأصغر)",
+      "items": [
+       "3.9",
+       "3.62",
+       "3.07"
+      ],
+      "id": "g4ma2-dcmp-f2"
+     },
+     "prop": {
+      "kind": "dcmp",
+      "items": [
+       "7.5",
+       "7.45",
+       "7.08"
+      ],
+      "dir": "desc"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t2-u7-06-compare-decimals-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وعلى خط الأعداد: كل ما رحنا لليمين، العدد بيكبر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
       "type": "choice",
-      "prompt": "أيُّها الأكبر؟",
+      "prompt": "على خطِّ الأعداد، أيُّهما أبعدُ إلى اليمين؟",
       "options": [
        {
-        "text": "1.88"
+        "text": "0.3"
        },
        {
-        "text": "1.4"
-       },
-       {
-        "text": "1.62"
+        "text": "0.25"
        }
       ],
-      "answer": 0
+      "answer": 0,
+      "id": "g4ma2-dcmp-f3"
      },
-     "emoji": "🏃"
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g4-math-t2-u7-06-compare-decimals-09"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! رتّب الفواصل تحت بعض، وزيد أصفار، وقارن من اليسار.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "shop",
+     "who": "girl",
+     "say": "عمّو! أتقل بطّيخة هي سبعة فاصلة خمسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g4-math-t2-u7-06-compare-decimals-10"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "صح! تفضّلي هديّتك.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "fm-g4-math-t2-u7-06-compare-decimals-11"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "وأنا تعلّمت: بنقارن منزلة منزلة من اليسار، مش الرقم كلّه مرّة وحدة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g4-math-t2-u7-06-compare-decimals-12"
     }
    ]
   },
@@ -279,46 +620,72 @@
   },
   {
    "type": "say",
-   "text": "يبيّنُ الجدولُ المجاورُ كمّيّةَ الأمطارِ الهاطلةِ على بعضِ مناطقِ محافظةِ البلقاءِ خلالَ 3 أيّام. أرتّبُ كمّيّاتِ الأمطارِ تصاعديّاً.",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🌧️"
+   "title": "أقارنُ الأعدادَ العشريّة",
+   "text": "الفاصلةُ تحتَ الفاصلة، ثمّ أقارنُ من اليسار.",
+   "emoji": "🍉"
   },
   {
    "type": "question",
    "q": {
     "type": "order",
-    "prompt": "أرتّبُ كمّيّاتِ الأمطار (mm) تصاعديّاً",
+    "prompt": "أرتّبُ تصاعديّاً",
     "items": [
-     "5.16",
-     "5.21",
-     "5.7",
-     "5.9"
+     "0.09",
+     "0.3",
+     "0.45"
     ],
-    "tbl": {
-     "head": [
-      "المنطقة",
-      "كمّيّةُ الأمطار (mm)"
-     ],
-     "rows": [
-      [
-       "سيحان",
-       "5.21"
-      ],
-      [
-       "أمّ العمد",
-       "5.7"
-      ],
-      [
-       "عيرا",
-       "5.9"
-      ],
-      [
-       "الرميمين",
-       "5.16"
-      ]
-     ]
-    },
-    "id": "g4ma2-compare-decimals-explore-1"
+    "id": "g4ma2-dcmp-try-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أكبرُ من 0.5 أم أصغرُ منه؟",
+    "bins": [
+     {
+      "t": "أكبرُ من 0.5"
+     },
+     {
+      "t": "أصغرُ من 0.5"
+     }
+    ],
+    "items": [
+     {
+      "t": "0.62",
+      "b": 0
+     },
+     {
+      "t": "0.48",
+      "b": 1
+     },
+     {
+      "t": "0.7",
+      "b": 0
+     },
+     {
+      "t": "0.09",
+      "b": 1
+     },
+     {
+      "t": "0.51",
+      "b": 0
+     },
+     {
+      "t": "0.4",
+      "b": 1
+     }
+    ],
+    "id": "g4ma2-dcmp-sort-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "0.40 = 0.4",
+    "answer": true,
+    "id": "g4ma2-dcmp-tf-1"
    }
   },
   {
@@ -361,12 +728,6 @@
     "answer": true,
     "id": "g4ma2-compare-decimals-concept-3"
    }
-  },
-  {
-   "type": "say",
-   "text": "يمكنُني استعمالُ لوحةِ المنازلِ أو خطِّ الأعدادِ لمقارنةِ الأعدادِ العشريّة:\n1) أكتبُ كلّاً من العددين في لوحةِ المنازل، وأجعلُ لهما عددَ المنازلِ نفسَه بإضافةِ أصفار.\n2) أبدأُ بالمنزلةِ الكبرى، وأقارنُ بينَ رقميهما، وإذا تساويا أنتقلُ إلى المنزلةِ التالية.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️"
   },
   {
    "type": "question",
@@ -512,16 +873,11 @@
   },
   {
    "type": "say",
-   "text": "كيف أقارنُ بينَ العددين العشريّين 1.17 و 1.71 على خطِّ الأعداد؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️"
-  },
-  {
-   "type": "say",
    "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
    "title": "تَمارينُ إضافِيَّةٌ",
    "emoji": "⭐",
-   "dialect": "jo"
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
   },
   {
    "type": "question",
@@ -802,13 +1158,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -873,9 +1222,42 @@
   {
    "type": "question",
    "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g4-math-t2-u7-06-compare-decimals-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "0.40 = 0.4",
+      "b": 0
+     },
+     {
+      "t": "0.50 = 0.5",
+      "b": 0
+     },
+     {
+      "t": "أفكّر: إضافةُ أصفارٍ بيمينِ العددِ العشريِّ لا تغيّرُ قيمتَه: 0.3 = 0.30",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
     "type": "saynum",
     "prompt": "أقرأُ العددَ بصوتي",
-    "id": "gm-g4-math-t2-u7-06-compare-decimals-saynum1",
+    "id": "gm-g4-math-t2-u7-06-compare-decimals-saynum2",
     "n": 24,
     "audio": "/lessons/voice/2d7ddf172b8755.mp3"
    }
@@ -885,7 +1267,7 @@
    "q": {
     "type": "saynum",
     "prompt": "أقرأُ العددَ بصوتي",
-    "id": "gm-g4-math-t2-u7-06-compare-decimals-saynum2",
+    "id": "gm-g4-math-t2-u7-06-compare-decimals-saynum3",
     "n": 50,
     "audio": "/lessons/voice/2d7ddf172b8755.mp3"
    }
@@ -986,13 +1368,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: نقرأُ مع طفلي أسعارَ ثلاثِ سلعٍ من نشرةِ عروضٍ أو فاتورة، ونرتّبُها من الأرخصِ إلى الأغلى، ونشرحُ كيف قارنّا بدءاً من المنزلةِ الكبرى."
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت ترتّب الأعداد العشرية مثل الحكم بالسباق.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }
