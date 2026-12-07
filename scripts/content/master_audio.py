@@ -71,8 +71,8 @@ def lesson_files(d):
     for f in sorted(os.listdir(d)):
         if f.endswith(".json") and os.path.exists(os.path.join(d, f[:-5] + ".sql")): yield f
 def title_of(les):
-    a = [s for s in les["steps"] if s["type"] == "anim"]
-    return (a[0].get("title", "") if a else les.get("title", "")).replace("فيديو: ", "").replace("Video: ", "")
+    a = [s for s in les["steps"] if s["type"] in ("anim", "film")]
+    return (a[0].get("title", "") if a else les.get("title", "")).replace("فيديو الدرس: ", "").replace("فيديو: ", "").replace("Video: ", "")
 
 films = []
 for d in sorted(glob.glob(CONTENT + "grade*-*-t*/")):
@@ -82,7 +82,7 @@ for d in sorted(glob.glob(CONTENT + "grade*-*-t*/")):
     for f in lesson_files(d):
         les = json.load(open(d + f))
         for st in les["steps"]:
-            if st["type"] != "life": continue
+            if st["type"] not in ("life", "film"): continue   # «من حياتنا العملية» and the lesson film itself
             shots = st["shots"]
             for i, sh in enumerate(shots):
                 if not sh.get("say"): continue

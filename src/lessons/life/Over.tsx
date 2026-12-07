@@ -13,3 +13,12 @@ export function Over({ x, y, w, h, className, style, children }: { x: number; y:
     </div>
   );
 }
+
+/** Arabic words with numbers and signs in them: every run of numbers and signs (900000 + 5000 + 300) is kept left to
+ *  right as written, so a right-to-left line never shows it backwards. The spaces around a run stay outside it. */
+const N = "[0-9]+(?:[.,][0-9]+)*";
+const RUN = new RegExp(`(${N}(?:\\s*[-+×÷=<>≠]\\s*(?:${N}|\\?|…))*(?:\\s*(?:km|cm|mm|m|kg|g|L|mL)[²³]?(?![a-zA-Z]))?)`);
+export function Mixed({ text }: { text: string }) {
+  const parts = text.split(RUN);
+  return <>{parts.map((p, i) => (i % 2 ? <span key={i} dir="ltr" style={{ unicodeBidi: "isolate" }}>{p}</span> : p))}</>;
+}

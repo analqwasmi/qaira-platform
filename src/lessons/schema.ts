@@ -181,7 +181,9 @@ export type Step =
       caption?: boolean }
   | { type: "song"; title: string; world?: string; kind: "lesson" | "unit"; lines: { t: string; chorus?: boolean }[]; bpm: number; audio?: string; times?: number[] }
   /** «من حياتنا العملية»: a short cartoon film of the lesson in a family's day (src/lessons/life/LifeFilm.tsx). */
-  | import("./life/LifeFilm").LifeStep;
+  | import("./life/LifeFilm").LifeStep
+  /** the lesson film: the whole lesson explained as one story with its own places and cast (shown first, «فيديو الدرس») */
+  | import("./life/LifeFilm").FilmStep;
 
 export type Lesson = { v: 1; lang: "ar" | "en"; objectives?: string[]; steps: Step[] };
 
@@ -193,7 +195,7 @@ export function allQuestions(l: Lesson): Question[] {
     if (s.type === "quiz") out.push(...s.questions);
     if (s.type === "video") out.push(...s.stops.map((x) => x.q));
     if (s.type === "anim") out.push(...s.scenes.flatMap((x) => (x.stop ? [x.stop] : [])));
-    if (s.type === "life") out.push(...s.shots.flatMap((x) => (x.stop ? [x.stop] : [])));
+    if (s.type === "life" || s.type === "film") out.push(...s.shots.flatMap((x) => (x.stop ? [x.stop] : [])));
   }
   return out;
 }
@@ -206,8 +208,8 @@ export function validateLesson(x: unknown): string | null {
   if (!l || typeof l !== "object" || !Array.isArray(l.steps) || l.steps.length === 0) return "steps[] is required";
   const ids = new Set<string>();
   for (const [i, s] of l.steps.entries()) {
-    if (!["say", "video", "anim", "question", "quiz", "song", "quran", "lab", "life"].includes(s.type)) return `step ${i + 1}: unknown type`;
-    const qs = s.type === "question" ? [s.q] : s.type === "quiz" ? s.questions : s.type === "video" ? s.stops.map((t) => t.q) : s.type === "anim" ? s.scenes.flatMap((t) => (t.stop ? [t.stop] : [])) : s.type === "life" ? s.shots.flatMap((t) => (t.stop ? [t.stop] : [])) : [];
+    if (!["say", "video", "anim", "question", "quiz", "song", "quran", "lab", "life", "film"].includes(s.type)) return `step ${i + 1}: unknown type`;
+    const qs = s.type === "question" ? [s.q] : s.type === "quiz" ? s.questions : s.type === "video" ? s.stops.map((t) => t.q) : s.type === "anim" ? s.scenes.flatMap((t) => (t.stop ? [t.stop] : [])) : (s.type === "life" || s.type === "film") ? s.shots.flatMap((t) => (t.stop ? [t.stop] : [])) : [];
     if (s.type === "anim" && (!Array.isArray(s.scenes) || !s.scenes.length)) return `step ${i + 1}: anim needs scenes[]`;
     for (const q of qs) {
       if (!q?.id || !q.type || !q.prompt) return `step ${i + 1}: question needs id, type, prompt`;

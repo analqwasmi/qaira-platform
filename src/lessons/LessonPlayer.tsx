@@ -11,6 +11,7 @@ import { QuranStepView } from "./quran/Quran";
 import { LabStepView } from "./science/Labs";
 import SongStep from "./SongVideo";
 import LifeFilm from "./life/LifeFilm";
+import { Mixed } from "./life/Over";
 import LessonMap, { type MapPart } from "./LessonMap";
 import { Art } from "./art";
 import { Hl } from "./Hl";
@@ -33,6 +34,7 @@ function sectionsOf(steps: Step[]): Section[] {
     else if (s.type === "anim") add(s.title ?? "الفيديو", "🎬", s.scenes.map((x, n) => x.text || x.letter || (x.n !== undefined ? String(x.n) : x.a !== undefined ? `${x.a} ${x.op ?? "؟"} ${x.b}` : "") || x.items?.map((it) => it.text).filter(Boolean).join("، ") || x.emoji || `${n + 1}`));
     else if (s.type === "video") add("الفيديو", "🎬");
     else if (s.type === "life") add("من حياتنا العملية", "🎞️");
+    else if (s.type === "film") add(s.title, "🎬", s.shots.map((x) => x.say.slice(0, 40)));
     else if (s.type === "quiz") add(s.title ?? "الاختبار", "📝");
     else if (s.type === "say" && s.title && (!last || strip(last.title) !== strip(s.title))) add(s.title, i === steps.length - 1 ? "🏁" : "📖");
     else if (s.type === "question" && last?.icon === "🎬") add("تدريبات", "✏️");
@@ -50,7 +52,7 @@ function partsOf(steps: Step[]): { parts: MapPart[]; hello?: Extract<Step, { typ
     const end = n + 1 < secs.length ? secs[n + 1].start : steps.length;
     return { title: x.title, icon: x.icon, start: x.start, end, shots: x.shots, kinds: steps.slice(x.start, end).map((s) => s.type) };
   });
-  const v = parts.findIndex((p) => p.kinds[0] === "anim" || p.kinds[0] === "video");
+  const v = parts.findIndex((p) => p.kinds[0] === "anim" || p.kinds[0] === "video" || p.kinds[0] === "film");
   if (v === 1 && parts[0].kinds.length === 1 && parts[0].kinds[0] === "say") {
     const hello = steps[0] as Extract<Step, { type: "say" }>;
     return { parts: parts.slice(1), hello, title: hello.title };
@@ -102,10 +104,11 @@ export default function LessonPlayer({ lesson, onComplete, lessonKey }: { lesson
     onComplete?.({ score: pct, data: { firstTry, review: qs.filter(reviewable).map((q) => q.id) } });
   };
 
-  const next = (finalQuiz?: number) => {
+  const next = (finalQuiz?: number) => nextFrom(i, finalQuiz);
+  const nextFrom = (at: number, finalQuiz?: number) => {
     stopSpeaking();
     if (finalQuiz !== undefined) setQuizScore(finalQuiz);
-    if (i + 1 < parts[cur].end) { setI(i + 1); setShot(undefined); keepInView(); return; }
+    if (at + 1 < parts[cur].end) { setI(at + 1); setShot(undefined); keepInView(); return; }
     // the part is over: mark it, then back to the lesson's map (or the finish card after the last part)
     const d = new Set(doneParts).add(cur);
     setDoneParts(d);
@@ -140,6 +143,9 @@ export default function LessonPlayer({ lesson, onComplete, lessonKey }: { lesson
   const s = steps[i];
   const p = parts[cur];
   const inPart = p.end - p.start;
+  /* a task's words right before its question are not a page of their own: they become the task card on top of it */
+  const nx = steps[i + 1];
+  const lead = s.type === "say" && i + 1 < p.end && (nx?.type === "question" || nx?.type === "lab") ? s : null;
   return (
     <div ref={root} className="scroll-mt-24" dir={lang === "ar" ? "rtl" : "ltr"} lang={lang}>
       <div className="mb-8 flex items-center gap-3">
@@ -155,7 +161,19 @@ export default function LessonPlayer({ lesson, onComplete, lessonKey }: { lesson
         )}
       </div>
       <div key={`${i}-${shot ?? ""}`} className="rise">
-        <StepView s={s} lang={lang} onNext={next} record={record} shot={shot} unlocked={unlocked} />
+        {lead && nx?.type === "question" ? (
+          <div className="mx-auto max-w-3xl space-y-5">
+            <TaskCard s={lead} lang={lang} also={nx.q.prompt} />
+            <QuestionView q={nx.q} lang={lang} autoSpeak={false} onDone={(ok) => { record(nx.q, ok); nextFrom(i + 1); }} />
+          </div>
+        ) : lead && nx?.type === "lab" ? (
+          <div className="space-y-5">
+            <div className="mx-auto max-w-3xl"><TaskCard s={lead} lang={lang} /></div>
+            <StepView s={nx} lang={lang} onNext={() => nextFrom(i + 1)} record={record} shot={shot} unlocked={unlocked} />
+          </div>
+        ) : (
+          <StepView s={s} lang={lang} onNext={next} record={record} shot={shot} unlocked={unlocked} />
+        )}
       </div>
     </div>
   );
@@ -166,7 +184,7 @@ function StepView({ s, lang, onNext, record, shot, unlocked }: { s: Step; lang: 
   if (s.type === "question") return <QuestionView q={s.q} lang={lang} onDone={(ok) => { record(s.q, ok); onNext(); }} />;
   if (s.type === "anim") return <AnimStep s={s} lang={lang} onNext={() => onNext()} record={record} start={shot} unlocked={unlocked} />;
   if (s.type === "song") return <SongStep s={s} lang={lang} onNext={() => onNext()} />;
-  if (s.type === "life") return <LifeFilm s={s} onNext={() => onNext()} record={record} unlocked={unlocked} />;
+  if (s.type === "life" || s.type === "film") return <LifeFilm s={s} onNext={() => onNext()} record={record} unlocked={unlocked} />;
   if (s.type === "quran") return <QuranStepView s={s} lang={lang} onNext={() => onNext()} />;
   if (s.type === "lab") return <LabStepView s={s} lang={lang} onNext={() => onNext()} />;
   if (s.type === "video") return <VideoStep s={s} lang={lang} onNext={() => onNext()} record={record} />;
@@ -174,6 +192,37 @@ function StepView({ s, lang, onNext, record, shot, unlocked }: { s: Step; lang: 
 }
 
 const isWordCard = (t: string) => t.trim().split(/\s+/).filter((w) => /\p{L}/u.test(w)).length <= 4 && !/[:!؟?.،]/.test(t);
+
+/* the colour and picture of a task card, from the section it belongs to */
+const TASK_LOOK: [RegExp, string, string, string][] = [
+  [/أستكشف|استكشف|explore/i, "#2f80ed", "#e8f1ff", "🔍"],
+  [/أتعلّم|أتعلم|أطبّق|أطبق|learn/i, "#f2994a", "#fff2e6", "✏️"],
+  [/أتحدّث|أتحدث|talk|speak/i, "#eb5c8c", "#ffe9f1", "🗣️"],
+  [/أتحقّق|أتحقق|check/i, "#27ae60", "#e7f7ee", "✅"],
+  [/الحياة|life/i, "#16a085", "#e3f6f2", "🌍"],
+  [/المسألة|problem/i, "#8e44ad", "#f3e8fb", "🧠"],
+  [/تمارين|تدريب|practi|exercis/i, "#d4a017", "#fff8dc", "⭐"],
+];
+function TaskCard({ s, lang, also }: { s: Extract<Step, { type: "say" }>; lang: "ar" | "en"; also?: string }) {
+  const [, tone, bg, icon] = TASK_LOOK.find(([re]) => re.test(s.title ?? "")) ?? [/./, "#0f766e", "#e6f5f3", "📌"];
+  const said = s.say ?? s.text;
+  useEffect(() => { speak(also ? `${said} ${also}` : said, lang, also ? undefined : s.audio); }, [s]); // eslint-disable-line react-hooks/exhaustive-deps
+  return (
+    <div className="relative overflow-hidden rounded-[28px] p-5 shadow-[0_10px_30px_rgba(15,23,42,.08)] md:p-7" style={{ background: `linear-gradient(135deg, ${bg}, #ffffff 70%)`, boxShadow: `inset 0 0 0 2px ${tone}33` }}>
+      <div className="pointer-events-none absolute -end-10 -top-10 h-40 w-40 rounded-full opacity-20" style={{ background: tone }} />
+      <div className="relative flex items-start gap-4">
+        <div className="grid h-16 w-16 shrink-0 place-items-center rounded-2xl text-4xl shadow-md md:h-20 md:w-20 md:text-5xl" style={{ background: "#fff", boxShadow: `0 6px 0 ${tone}40` }}>
+          {s.emoji ?? icon}
+        </div>
+        <div className="min-w-0 flex-1">
+          {s.title && <span className="inline-block rounded-full px-3 py-1 text-sm font-extrabold text-white" style={{ background: tone }}>{s.title}</span>}
+          <p dir="auto" className="mt-2 text-xl font-semibold leading-[1.9] text-ink md:text-2xl">{s.text.includes("/") ? <MathText text={s.text} /> : <Mixed text={s.text} />}</p>
+        </div>
+        <SpeakButton text={also ? `${said} ${also}` : said} lang={lang} audio={also ? undefined : s.audio} />
+      </div>
+    </div>
+  );
+}
 
 function SayStep({ s, lang, onNext }: { s: Extract<Step, { type: "say" }>; lang: "ar" | "en"; onNext: () => void }) {
   useEffect(() => { speak(s.say ?? s.text, lang, s.audio); }, [s]); // eslint-disable-line react-hooks/exhaustive-deps

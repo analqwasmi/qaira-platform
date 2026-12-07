@@ -20,7 +20,9 @@ function look(p: MapPart, lang: "ar" | "en"): { tag: string; tone: string; ring:
   if (has("song")) return { tag: L(lang, "نشيد", "Song"), tone: "from-[#fbe9ff] to-[#f1d2fb]", ring: "text-[#8a2fa8]" };
   if (has("quran")) return { tag: L(lang, "تلاوة", "Recitation"), tone: "from-[#eef7e9] to-[#d8edcc]", ring: "text-[#3f7a1f]" };
   if (p.kinds.every((k) => k === "question")) return { tag: L(lang, "تدريب", "Practice"), tone: "from-[#fff8dc] to-[#ffefb0]", ring: "text-[#8a6a00]" };
-  return { tag: L(lang, "شرح", "Explanation"), tone: "from-mint to-sage", ring: "text-green" };
+  /* after the lesson video every part is practice: a task with its questions, or an activity */
+  if (has("question")) return { tag: L(lang, "تمرين", "Exercise"), tone: "from-[#fff8dc] to-[#ffefb0]", ring: "text-[#8a6a00]" };
+  return { tag: L(lang, "نشاط", "Activity"), tone: "from-mint to-sage", ring: "text-green" };
 }
 
 function Thumb({ children }: { children: ReactNode }) {
@@ -44,7 +46,7 @@ export default function LessonMap({ title, hello, lang, parts, done, next, unloc
   parts: MapPart[]; done: Set<number>; next: number; unlocked: boolean; onOpen: (part: number, shot?: number) => void;
 }) {
   const state = (n: number) => (done.has(n) ? "done" : n === next ? "next" : unlocked || n < next ? "open" : "locked") as "done" | "next" | "open" | "locked";
-  const video = parts.findIndex((p) => p.kinds[0] === "anim" || p.kinds[0] === "video");
+  const video = parts.findIndex((p) => p.kinds[0] === "anim" || p.kinds[0] === "video" || p.kinds[0] === "film");
   const life = parts.findIndex((p) => p.kinds[0] === "life");
   const rest = parts.map((_, n) => n).filter((n) => n !== video && n !== life);
   const pct = Math.round((done.size / Math.max(1, parts.length)) * 100);

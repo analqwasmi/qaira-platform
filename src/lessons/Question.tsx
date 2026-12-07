@@ -100,7 +100,8 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
             ))}
           </p>
         )}
-        <div className={`mt-6 grid gap-3 ${opts.length === 2 ? "grid-cols-2" : opts.length === 3 ? "grid-cols-3" : "grid-cols-2 md:grid-cols-4"}`}>
+        {/* long options (a sentence, an expanded number) get a row each on a phone instead of a narrow column */}
+        <div className={`mt-6 grid gap-3 ${Math.max(...opts.map((o) => (o.text ?? "").length)) > 14 ? (opts.length === 2 ? "grid-cols-1 sm:grid-cols-2" : "grid-cols-1") : opts.length === 2 ? "grid-cols-2" : opts.length === 3 ? "grid-cols-3" : "grid-cols-2 md:grid-cols-4"}`}>
           {shown.map((c, i) => (
             <ChoiceTile key={i} c={c} lang={lang}
               state={(solved || reveal) && i === answer ? "ok" : bad === i ? "bad" : solved ? "dim" : "idle"}

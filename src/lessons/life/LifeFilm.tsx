@@ -5,18 +5,25 @@
  * itself appears as a subtitle with the speaker's name. Lines play the recorded clip when there is one, otherwise
  * the device voice, pitched per character. Question stops pause the film like in the lesson video. */
 import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { createPortal } from "react-dom";
 import type { Question } from "../schema";
 import QuestionView from "../Question";
 import { stopSpeaking, talk } from "../speak";
+import { useTheater } from "../theater";
 import { useClock } from "../social/space";
 import { Person, NAMES, HEIGHT, type Pose, type Who } from "./People";
 import { FLOOR, Odometer, SetDefs, SetView, type SetName } from "./sets";
-import { Over, u } from "./Over";
+import { Mixed, Over, u } from "./Over";
+import { PvChart, type PvProp } from "./PvChart";
 import "./life.css";
 
 export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean; hl?: number; big?: boolean }
   /** an insert shot: the thing the characters look at, close up (a paper, a phone screen, a sign, a page) */
-  | { kind: "card"; e?: string; t?: string; items?: { e?: string; t?: string }[]; look?: "paper" | "phone" | "sign" };
+  | { kind: "card"; e?: string; t?: string; items?: { e?: string; t?: string }[]; look?: "paper" | "phone" | "sign" }
+  /** the place-value chart as a big animated insert (life/PvChart.tsx) */
+  | PvProp
+  /** words written on the classroom's smart board while the teacher explains (class set only) */
+  | { kind: "board"; lines: string[]; e?: string; hl?: string };
 export type LifeShot = {
   set: SetName;
   cast?: { who: Who; x: number; pose?: Pose; flip?: boolean }[];   // x on the 1600-wide set
@@ -24,12 +31,14 @@ export type LifeShot = {
   sign?: string;                                                  // road set: a road sign passes by
   who?: Who;                                                      // the speaker (none = narrator)
   say: string; audio?: string; dialect?: "jo"; id?: string;
-  cam?: "wide" | "two" | "close" | "push" | "pan";
+  cam?: "wide" | "two" | "close" | "push" | "pan" | "board";
   at?: number;                                                    // x the camera frames for two/close/push
   prop?: LifeProp;
   dur?: number; stop?: Question;
 };
 export type LifeStep = { type: "life"; title: string; shots: LifeShot[]; lang?: "ar" | "en" };
+/** the lesson film: the whole lesson explained as one story (same engine, shown first as «فيديو الدرس») */
+export type FilmStep = { type: "film"; title: string; shots: LifeShot[]; lang?: "ar" | "en" };
 
 const words = (t: string) => t.split(/\s+/).filter(Boolean);
 const minTime = (s: LifeShot) => s.dur ?? Math.max(3.2, 1.4 + words(s.say).length * 0.48);
@@ -59,6 +68,7 @@ function camOf(s: LifeShot): [number, number, number, number, number, number] {
     case "two": return kid ? [1.7, tx, fy - 185, 1.82, tx, fy - 190] : [1.45, tx, fy - 260, 1.58, tx, fy - 270];
     case "push": return [1.0, 800, 450, 1.5, tx, fy - 280];
     case "pan": return [1.25, 560, 470, 1.25, 1040, 470];
+    case "board": return [1.2, 940, 370, 1.3, 950, 360];   // class: the smart board, the teacher at its side
     default: return [1.04, 790, 455, 1.1, 810, 445];
   }
 }
@@ -89,6 +99,7 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
         <Person key={i} who={c.who} x={c.x} y={fy} pose={c.pose} flip={c.flip} t={t} talking={talking && c.who === s.who} />
       ))}
       {p?.kind === "card" && <Card p={p} />}
+      {p?.kind === "pv" && <PvChart p={p} t={t} dur={dur} />}
       {p?.kind === "odo" && p.big && (
         <g>
           <rect width="1600" height="900" fill="#0b0d10" opacity=".72" />
@@ -100,13 +111,14 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
   );
 }
 
-export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep; onNext: () => void; record: (q: Question, ok: boolean) => void; unlocked?: boolean }) {
+export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep | FilmStep; onNext: () => void; record: (q: Question, ok: boolean) => void; unlocked?: boolean }) {
   const shots = s.shots;
   const [k, setK] = useState(0);
   const [state, setState] = useState<"idle" | "play" | "pause" | "stop" | "end">("idle");
   const [talking, setTalking] = useState(false);
   const [run, setRun] = useState(0);
   const answered = useRef(new Set<number>());
+  const th = useTheater();
 
   useEffect(() => {
     if (state !== "play") return;
@@ -127,6 +139,8 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep;
 
   const sc = shots[k];
   const T = (ar: string, en: string) => (s.lang === "en" ? en : ar);
+  const main = s.type === "film";   // the lesson film itself, not «من حياتنا العملية»
+  const badge = main ? T("🎬 فيديو الدرس", "🎬 Lesson video") : T("🎞️ من حياتنا العملية", "🎞️ Real Life");
   /* jump back or forward to any shot; going forward still stops at a question not answered yet */
   const seek = (n: number) => {
     if (n < 0) return;
@@ -135,9 +149,10 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep;
     if (n >= shots.length) { setState("end"); return; }
     setK(n); setRun((r) => r + 1); setState("play");
   };
-  return (
-    <div className="mx-auto max-w-4xl">
-      <h3 className="display mb-4 text-center text-3xl">{s.title}</h3>
+  const view = (
+    <div className={th.big ? "fixed inset-0 z-[200] flex items-center justify-center overflow-hidden bg-black" : "mx-auto max-w-4xl"}>
+      {!th.big && <h3 className="display mb-4 text-center text-3xl">{s.title}</h3>}
+      <div style={th.box}>
       <div className={`lf ${state === "pause" || state === "stop" ? "lf-paused" : ""} relative aspect-video overflow-clip rounded-[28px] bg-black shadow-[0_20px_40px_rgba(20,30,60,.3)] ring-[6px] ring-white`} dir={s.lang === "en" ? "ltr" : "rtl"} style={{ containerType: "size" }}>
         {state !== "idle" && (
           <div key={`${k}-${run}`} className={`lf-cut-${k % 3} absolute inset-0`}>
@@ -152,19 +167,20 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep;
         <div className="pointer-events-none absolute inset-0 z-[4]" style={{ background: "radial-gradient(ellipse at center, transparent 58%, rgba(0,0,0,.38))" }} />
         {(state === "play" || state === "pause") && (
           <div key={`cc-${k}-${run}`} className="lf-sub pointer-events-none absolute inset-x-0 bottom-[9cqh] z-[6] flex justify-center px-[4cqh]">
-            <p dir={/[\u0600-\u06FF]/.test(sc.say) ? "rtl" : "ltr"} className="max-w-[88%] rounded-[1.6cqh] bg-black/70 px-[2.4cqh] py-[1.2cqh] text-center text-[4.1cqh] font-bold leading-snug text-white">
+            <p dir={/[\u0600-\u06FF]/.test(sc.say) ? "rtl" : "ltr"} className={`${main ? "max-w-[92%] text-[3.6cqh]" : "max-w-[88%] text-[4.1cqh]"} rounded-[1.6cqh] bg-black/70 px-[2.4cqh] py-[1.2cqh] text-center font-bold leading-snug text-white`}>
               {sc.who && <span className="me-[1.2cqh] rounded-full px-[1.4cqh] py-[0.2cqh] text-[3.2cqh] font-extrabold text-black" style={{ background: WHO_COLOR[sc.who] }}>{/[\u0600-\u06FF]/.test(sc.say) ? NAMES[sc.who] : EN_NAMES[sc.who]}</span>}
-              {sc.say}
+              <Mixed text={sc.say} />
             </p>
           </div>
         )}
         {state === "idle" && (
-          <button type="button" onClick={() => setState("play")} className="absolute inset-0 z-10 flex flex-col items-center justify-center gap-[2.5cqh] overflow-hidden text-white">
+          <button type="button" onClick={() => { if (window.innerWidth < 700) th.open(); setState("play"); }} className="absolute inset-0 z-10 flex flex-col items-center justify-center gap-[2.5cqh] overflow-hidden text-white">
             <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" className="absolute inset-0 h-full w-full"><SetDefs /><SetView name={shots[0].set} t={0} />
               {shots[0].cast?.map((c, i) => <Person key={i} who={c.who} x={c.x} y={FLOOR[shots[0].set]} t={0} flip={c.flip} />)}</svg>
             <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-black/20" />
-            <span className="relative rounded-full bg-[#ffb02e] px-[2.4cqh] py-[0.6cqh] text-[3.4cqh] font-extrabold text-black">🎞️ {T("من حياتنا العملية", "Real Life")}</span>
-            <span className="display relative px-[4cqh] text-center text-[7.5cqh] leading-tight drop-shadow-lg">{s.title.replace(/^(من حياتنا العملية|Real Life):?\s*/, "")}</span>
+            <span className="relative rounded-full bg-[#ffb02e] px-[2.4cqh] py-[0.6cqh] text-[3.4cqh] font-extrabold text-black">{badge}</span>
+            <span className="display relative px-[4cqh] text-center text-[7.5cqh] leading-tight drop-shadow-lg">{s.title.replace(/^(من حياتنا العملية|Real Life|فيديو الدرس|Lesson video):?\s*/, "")}</span>
+            {main && <span className="relative text-[3.2cqh] opacity-85">{T(`${shots.length} مشهداً · ${Math.round(shots.reduce((a, x) => a + minTime(x), 0) / 60)} دقائق تقريباً`, `${shots.length} shots · about ${Math.round(shots.reduce((a, x) => a + minTime(x), 0) / 60)} min`)}</span>}
             <span className="relative flex h-[17cqh] w-[17cqh] items-center justify-center rounded-full bg-white/95 text-[7cqh] text-[#e8475f] shadow-xl">▶</span>
           </button>
         )}
@@ -175,7 +191,7 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep;
         )}
         {state === "stop" && sc.stop && (
           <div className="absolute inset-0 z-30 overflow-y-auto bg-[#fffaf0] p-5 text-ink md:p-8">
-            <p className="mb-4 inline-block rounded-full bg-[#e8475f] px-4 py-1 text-lg font-extrabold text-white">{T("وقفة: سؤال من القصة", "Stop: a question from the story")} ✋</p>
+            <p className="mb-4 inline-block rounded-full bg-[#e8475f] px-4 py-1 text-lg font-extrabold text-white">{main ? T("وقفة: سؤال", "Stop: a question") : T("وقفة: سؤال من القصة", "Stop: a question from the story")} ✋</p>
             <QuestionView q={sc.stop} lang={s.lang ?? "ar"} onDone={(ok) => {
               record(sc.stop!, ok); answered.current.add(k);
               if (k + 1 < shots.length) { setK(k + 1); setState("play"); } else setState("end");
@@ -185,18 +201,23 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep;
         {state === "end" && (
           <div className="absolute inset-0 z-30 flex flex-col items-center justify-center gap-[3cqh] bg-black/75 text-white">
             <span className="display text-[8cqh]">{T("النهاية", "The End")}</span>
-            <span className="text-[3.6cqh] opacity-80">{T("من حياتنا العملية", "Real Life")} · QAIRA</span>
-            <button type="button" onClick={() => { setK(0); setRun((r) => r + 1); setState("play"); }} className="rounded-full bg-white px-[4cqh] py-[1.3cqh] text-[4cqh] font-extrabold text-[#e8475f]">↺ {T("شاهد مرة أخرى", "Watch again")}</button>
+            <span className="text-[3.6cqh] opacity-80">{main ? T("فيديو الدرس", "Lesson video") : T("من حياتنا العملية", "Real Life")} · QAIRA</span>
+            <div className="flex gap-[2cqh]">
+              <button type="button" onClick={() => { setK(0); setRun((r) => r + 1); setState("play"); }} className="rounded-full bg-white px-[4cqh] py-[1.3cqh] text-[4cqh] font-extrabold text-[#e8475f]">↺ {T("شاهد مرة أخرى", "Watch again")}</button>
+              {th.big && <button type="button" onClick={th.close} className="rounded-full bg-[#ffb02e] px-[4cqh] py-[1.3cqh] text-[4cqh] font-extrabold text-black">{T("تابع الدرس", "Continue")} ✕</button>}
+            </div>
           </div>
         )}
       </div>
-      <div className="mt-4 flex items-center gap-2.5 rounded-full bg-white px-3 py-2 ring-1 ring-black/5" dir="rtl">
+      <div className={`${th.big ? "mt-2" : "mt-4"} flex items-center gap-2.5 rounded-full bg-white px-3 py-2 ring-1 ring-black/5`} dir="rtl">
         <button type="button" aria-label="play/pause" disabled={state === "idle" || state === "stop" || state === "end"} onClick={() => setState(state === "play" ? "pause" : "play")}
           className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#e8475f] text-white disabled:opacity-40">{state === "play" ? "❚❚" : "▶"}</button>
         <button type="button" aria-label={T("المشهد السابق", "Previous shot")} disabled={state === "idle" || k === 0} onClick={() => seek(k - 1)}
           className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#8a7bff] text-xs text-white disabled:opacity-40">▶▶</button>
         <button type="button" aria-label="replay shot" disabled={state === "idle"} onClick={() => { setRun((r) => r + 1); setState("play"); }}
           className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#2f9bff] text-white disabled:opacity-40">↺</button>
+        <button type="button" aria-label={th.big ? T("تصغير", "Exit full screen") : T("ملء الشاشة", "Full screen")} onClick={th.toggle}
+          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#14213d] text-white">{th.big ? "✕" : "⛶"}</button>
         <button type="button" aria-label={T("المشهد التالي", "Next shot")} disabled={state === "idle" || state === "end"} onClick={() => seek(k + 1)}
           className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#8a7bff] text-xs text-white disabled:opacity-40">◀◀</button>
         <div className="flex flex-1 items-center gap-1">
@@ -207,10 +228,33 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep;
           ))}
         </div>
       </div>
-      <div className="mt-6 text-center">
+      </div>
+      {!th.big && <div className="mt-6 text-center">
         <button type="button" onClick={() => { stopSpeaking(); onNext(); }} disabled={state !== "end" && !unlocked} className="btn btn-ink !px-10 !py-3.5 text-lg">
-          {state === "end" || unlocked ? T("التالي", "Next") : T("شاهد الفيلم حتى النهاية", "Watch to the end")}
+          {state === "end" || unlocked ? T("التالي", "Next") : main ? T("شاهد الفيديو حتى النهاية", "Watch to the end") : T("شاهد الفيلم حتى النهاية", "Watch to the end")}
         </button>
+      </div>}
+    </div>
+  );
+  /* the big screen leaves the page (a moving parent would otherwise hold a fixed box inside itself) */
+  return th.big ? createPortal(view, document.body) : view;
+}
+
+/** one shot frozen at time t with the camera at its end, for checking every shot by screenshot */
+export function ShotStill({ s, t, main }: { s: LifeShot; t: number; main?: boolean }) {
+  const dur = minTime(s);
+  return (
+    <div className="lf relative aspect-video overflow-clip rounded-[28px] bg-black" dir="rtl" style={{ containerType: "size" }}>
+      <div className="absolute inset-0" style={{ ...camStyle(s, dur), transform: "var(--lf-b)", transformOrigin: "50% 50%" }}>
+        <Frame s={s} t={t} talking={false} dur={dur} />{s.prop?.kind === "card" && <CardText p={s.prop} />}{s.prop?.kind === "board" && s.set === "class" && <BoardLines p={s.prop} />}
+      </div>
+      <div className="pointer-events-none absolute inset-x-0 top-0 z-[5] h-[7cqh] bg-black" />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[5] h-[7cqh] bg-black" />
+      <div className="pointer-events-none absolute inset-x-0 bottom-[9cqh] z-[6] flex justify-center px-[4cqh]">
+        <p dir="rtl" className={`${main ? "max-w-[92%] text-[3.6cqh]" : "max-w-[88%] text-[4.1cqh]"} rounded-[1.6cqh] bg-black/70 px-[2.4cqh] py-[1.2cqh] text-center font-bold leading-snug text-white`}>
+          {s.who && <span className="me-[1.2cqh] rounded-full px-[1.4cqh] py-[0.2cqh] text-[3.2cqh] font-extrabold text-black" style={{ background: WHO_COLOR[s.who] }}>{NAMES[s.who]}</span>}
+          <Mixed text={s.say} />
+        </p>
       </div>
     </div>
   );
@@ -236,7 +280,7 @@ const WHO_COLOR: Record<Who, string> = { teacher: "#c9b6ff", dad: "#8fb8de", mom
 
 function Clocked({ s, talking, paused, dur }: { s: LifeShot; talking: boolean; paused: boolean; dur: number }) {
   const t = useClock(!paused);
-  return <><Frame s={s} t={t} talking={talking} dur={dur} />{s.prop?.kind === "card" && <CardText p={s.prop} />}</>;
+  return <><Frame s={s} t={t} talking={talking} dur={dur} />{s.prop?.kind === "card" && <CardText p={s.prop} />}{s.prop?.kind === "board" && s.set === "class" && <BoardLines p={s.prop} />}</>;
 }
 
 function CardText({ p }: { p: Extract<LifeProp, { kind: "card" }> }) {
@@ -251,17 +295,34 @@ function CardText({ p }: { p: Extract<LifeProp, { kind: "card" }> }) {
               {items.map((it, j) => (
                 <div key={j} className="lf-pop" style={{ display: "flex", flexDirection: "column", alignItems: "center", animationDelay: `${0.3 + j * 0.5}s` }}>
                   {it.e && <span style={{ fontSize: u(Math.min(h * 0.26, (w * 0.8) / Math.min(4, items.length) * 0.55)), lineHeight: 1.05 }}>{it.e}</span>}
-                  {it.t && <span className="kv-font font-extrabold" style={{ fontSize: u(Math.min(h * 0.09, (w * 0.8) / Math.min(4, items.length) / Math.max(4, it.t.length) * 1.7))}}>{it.t}</span>}
+                  {it.t && <span className="kv-font font-extrabold" style={{ fontSize: u(Math.min(h * 0.09, (w * 0.8) / Math.min(4, items.length) / Math.max(4, it.t.length) * 1.7))}}><Mixed text={it.t} /></span>}
                 </div>
               ))}
             </div>
           ) : (
             <>
               {p.e && <span className="lf-pop" style={{ fontSize: u(h * (p.t ? 0.32 : 0.5)), lineHeight: 1.05, filter: "drop-shadow(0 10px 8px rgba(0,0,0,.2))" }}>{p.e}</span>}
-              {p.t && <span className="lf-write kv-font font-extrabold leading-snug" style={{ fontSize: u(h * (p.t.length < 18 ? 0.12 : p.t.length < 40 ? 0.085 : 0.062)), animationDelay: ".4s" }}>{p.t}</span>}
+              {p.t && <span className="lf-write kv-font font-extrabold leading-snug" style={{ fontSize: u(h * (p.t.length < 18 ? 0.12 : p.t.length < 40 ? 0.085 : 0.062)), animationDelay: ".4s" }}><Mixed text={p.t} /></span>}
             </>
           )}
         </div>
+    </Over>
+  );
+}
+
+/** the classroom smart board (606, 126, 708 × 418 on the class set): each line is written in turn */
+function BoardLines({ p }: { p: Extract<LifeProp, { kind: "board" }> }) {
+  const n = p.lines.length, long = Math.max(...p.lines.map((l) => l.length));
+  const fs = 418 * (n <= 2 && long < 18 ? 0.15 : n <= 3 && long < 26 ? 0.11 : n <= 4 && long < 34 ? 0.085 : 0.068);
+  return (
+    <Over x={606} y={126} w={708} h={418}>
+      <div className="flex h-full w-full flex-col items-center justify-center gap-[3%] px-[5%] text-center" style={{ color: "#1d2b5c" }}>
+        {p.e && <span className="lf-pop" style={{ fontSize: u(418 * (n > 2 ? 0.16 : 0.24)), lineHeight: 1 }}>{p.e}</span>}
+        {p.lines.map((l, i) => (
+          <span key={i} className="lf-write kv-font block font-extrabold leading-tight" dir={/[\u0600-\u06FF]/.test(l) ? undefined : "ltr"}
+            style={{ fontSize: u(fs), animationDelay: `${0.4 + i * 0.9}s`, color: p.hl && l.includes(p.hl) ? "#c2410c" : undefined }}><Mixed text={l} /></span>
+        ))}
+      </div>
     </Over>
   );
 }

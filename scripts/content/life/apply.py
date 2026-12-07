@@ -10,7 +10,7 @@ for rel, film in FILMS.items():
     lesson = json.load(open(path))
     old_js = json.dumps(lesson, ensure_ascii=False).replace("'", "''")
     steps = [s for s in lesson["steps"] if s["type"] != "life"]
-    at = next((i + 1 for i, s in enumerate(steps) if s["type"] in ("anim", "video")), 1)
+    at = next((i + 1 for i, s in enumerate(steps) if s["type"] in ("anim", "video", "film")), 1)
     film = fix(copy.deepcopy(film))
     film["lang"] = "ar"   # films talk Jordanian Arabic; in English lessons the English words inside are read in English
     # recorded lines: /lessons/life/<id>.mp3 is used only once the file exists (otherwise the device voice reads it)
