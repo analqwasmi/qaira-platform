@@ -60,6 +60,14 @@ def X(who, say, kind, a, b=None, stop=None, dur=None, set="class"):
     return s
 
 
+def N(who, say, kind, n, stop=None, dur=None, set="class", **k):
+    """a number-properties board: kind "dvt" (divisibility tests, tests=[2, 5, 10, 3]), "fact" (factor rectangles and
+    the factor rainbow, rects=False for the rainbow only) or "sieve" (the primes up to n = 30 or 50)"""
+    s = S(set, who, say, stop=stop, dur=dur)
+    s["prop"] = dict(kind=kind, n=n, **k)
+    return s
+
+
 EXPLAIN = ("أَسْتَكْشِفُ", "أَتَعَلَّمُ", "أَتَحَدَّثُ", "جاهز للاختبار", "أَحْسَنْتَ")
 
 

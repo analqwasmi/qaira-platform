@@ -18,7 +18,7 @@ export function Over({ x, y, w, h, className, style, children }: { x: number; y:
  *  is kept left to right as written, so a right-to-left line never shows it backwards, and a sign standing alone (> أكبرُ
  *  من) is never mirrored. The spaces around a run stay outside it. */
 const N = "[0-9]+(?:[.,][0-9]+)*";
-const RUN = new RegExp(`(${N}(?:\\s*[-−+×÷=<>≠≈○؟?]\\s*(?:${N}|\\?|؟|…))*(?:\\s*(?:km|cm|mm|m|kg|g|L|mL)[²³]?(?![a-zA-Z]))?|[<>=≠≈](?=\\s|$))`);
+const RUN = new RegExp(`((?:[−+×÷]\\s*)?(?:${N}|□)(?:\\s*[-−+×÷=<>≠≈○؟?]\\s*(?:${N}|□|\\?|؟|…))*(?:\\s*(?:km|cm|mm|m|kg|g|L|mL)[²³]?(?![a-zA-Z]))?|[<>=≠≈](?=\\s|$))`);
 export function Mixed({ text }: { text: string }) {
   const parts = text.split(RUN);
   return <>{parts.map((p, i) => (i % 2 ? <span key={i} dir="ltr" style={{ unicodeBidi: "isolate" }}>{p}</span> : p))}</>;

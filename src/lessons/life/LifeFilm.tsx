@@ -18,6 +18,7 @@ import { PvChart, type PvProp } from "./PvChart";
 import { MathOver, MathPanel, type MathProp } from "./MathInsert";
 import { MulInsert, type MulProp } from "./MulInsert";
 import { DivInsert, type DivProp } from "./DivInsert";
+import { NumInsert, type NumProp } from "./NumInsert";
 import "./life.css";
 
 export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean; hl?: number; big?: boolean }
@@ -31,6 +32,8 @@ export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean
   | MulProp
   /** division and the order of operations worked out on a board (life/DivInsert.tsx) */
   | DivProp
+  /** number properties: divisibility tests, factor rectangles, the sieve (life/NumInsert.tsx) */
+  | NumProp
   /** words written on the classroom's smart board while the teacher explains (class set only) */
   | { kind: "board"; lines: string[]; e?: string; hl?: string };
 export type LifeShot = {
@@ -135,6 +138,7 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
       {p?.kind === "math" && <MathPanel p={p} />}
       {(p?.kind === "mulz" || p?.kind === "lmul") && <MulInsert p={p} t={t} dur={dur} />}
       {(p?.kind === "divz" || p?.kind === "ldiv" || p?.kind === "cdiv" || p?.kind === "ops") && <DivInsert p={p} t={t} dur={dur} />}
+      {(p?.kind === "dvt" || p?.kind === "fact" || p?.kind === "sieve") && <NumInsert p={p} t={t} dur={dur} />}
       {p?.kind === "odo" && p.big && (
         <g>
           <rect width="1600" height="900" fill="#0b0d10" opacity=".72" />
