@@ -14,64 +14,733 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: طرح الأعداد",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: تحدّي القراءة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "الملعب",
-     "say": "في ملعبٍ 45000 مقعد، جلسَ على 28675 منها مشجّعون. كم مقعداً بقيَ فارغاً؟",
-     "emoji": "🏟️",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "يا أبطال! هدف مدرستنا بتحدّي القراءة 45000 صفحة. ولحدّ اليوم قرأنا كلّنا 28675 صفحة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "🎯 الهدف: 45000 صفحة",
+       "📚 قرأنا: 28675 صفحة"
+      ],
+      "e": "📖"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-06-subtraction-01"
     },
     {
-     "kind": "col3",
-     "col3": {
-      "a": 45000,
-      "b": 28675,
-      "op": "-"
+     "set": "class",
+     "who": "boy",
+     "say": "يعني كم صفحة لسّا ضايل علينا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-06-subtraction-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "بنطرح! بس الرقم الأول كلّه أصفار… كيف بدنا نطرح من صفر؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-06-subtraction-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "سؤال ممتاز يا ليان. أوّل اشي بنقدّر: 45000 ناقص 30000، يعني الجواب تقريباً 15000.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "45000 − 28675 = ؟",
+       "≈ 45000 − 30000 = 15000"
+      ],
+      "e": "🎯"
      },
-     "say": "أطرحُ من الآحاد. إذا كان الرقمُ في الأعلى أصغرَ، أعيدُ التجميع: آخذُ واحداً من المنزلةِ التالية.",
-     "dur": 10,
-     "text": "45000 − 28675",
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-06-subtraction-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وبنطرح بالأعمدة متل الجمع: الكبير فوق، ومنبدأ من الآحاد. وإذا الرقم اللي فوق أصغر، بنستلف من الجار: منفكّ واحد من المنزلة اللي على يساره، فبيصير عنّا عشرة زيادة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 13,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "① الكبيرُ في الأعلى",
+       "② أبدأُ من الآحاد",
+       "③ الأعلى أصغر؟ أعيدُ التجميع"
+      ],
+      "e": "🪜"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-06-subtraction-05"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "بس جيران الآحاد كلّهم أصفار! العشرات صفر، والمئات صفر، والألوف صفر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-06-subtraction-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صح، فبنروح لأوّل جار عنده: خمسة بآحاد الألوف. منفكّ واحد منها، فبتصير أربعة، والمئات بتصير عشرة. ومن المئات منفكّ واحد للعشرات، ومن العشرات واحد للآحاد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 14,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "5000 = 4000 + 900 + 90 + 10",
+       "الآحادُ تصبحُ 10"
+      ],
+      "e": "🔓"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-06-subtraction-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شوفوا: الآحاد عشرة ناقص خمسة: خمسة. العشرات تسعة ناقص سبعة: اتنين. المئات تسعة ناقص ستّة: تلاتة. الألوف أربعة ناقص تمانية؟ منفكّ من عشرات الألوف: أربعتعش ناقص تمانية ستّة. وعشرات الألوف تلاتة ناقص اتنين: واحد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "col3",
+       "col3": {
+        "a": 45000,
+        "b": 28675,
+        "op": "-"
+       }
+      },
+      "pal": 0,
+      "title": "45000 − 28675"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-06-subtraction-08"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "16325 صفحة! وقريب من التقدير 15000.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-06-subtraction-09"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "يا مِس، كيف بنتأكّد إنّه الجواب صح مية بالمية؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-06-subtraction-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بالجمع! بنجمع الناتج مع العدد اللي طرحناه، لازم يرجعلنا العدد الكبير: 16325 زائد 28675 بيساوي 45000.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
      "stop": {
-      "id": "g4ma1-sub-v1",
       "type": "choice",
-      "prompt": "0 − 5 لا يمكن، فماذا أفعل؟",
+      "prompt": "أتحقّقُ من ناتجِ الطرحِ بـ:",
       "options": [
        {
-        "text": "أعيدُ التجميع"
+        "text": "جمعِ الناتجِ مع المطروح"
        },
        {
-        "text": "أكتبُ 5"
+        "text": "طرحِ الناتجِ مرّةً أخرى"
+       },
+       {
+        "text": "التقريبِ فقط"
        }
       ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "title",
-     "text": "أتحقّقُ بالجمع · 16325 + 28675 = 45000",
-     "say": "أجمعُ الناتجَ مع المطروح: 16325 + 28675 = 45000، فالطرحُ صحيح.",
-     "emoji": "🔁"
-    },
-    {
-     "kind": "col3",
-     "col3": {
-      "a": 604215,
-      "b": 278439,
-      "op": "-"
+      "answer": 0,
+      "id": "g4ma1-sub-f1"
      },
-     "say": "وفي الأعدادِ ذاتِ الستِّ منازلَ أطرحُ بالطريقةِ نفسِها.",
-     "dur": 10,
-     "text": "604215 − 278439"
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "16325 + 28675",
+       "= 45000 ✓"
+      ],
+      "e": "✅",
+      "hl": "= 45000 ✓"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-06-subtraction-11"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! صرت بطل الطرح.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "هلّق ست منازل: 604215 ناقص 278439. وبالنص صفر بعشرات الألوف، انتبهوا عليه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "604215 − 278439 = ؟"
+      ],
+      "e": "✍️"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-06-subtraction-12"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الآحاد خمسة ناقص تسعة؟ منفكّ من العشرات: خمستعش ناقص تسعة ستّة. العشرات صارت صفر، ناقص تلاتة؟ منفكّ من المئات: عشرة ناقص تلاتة سبعة. المئات صارت واحد، ناقص أربعة؟ منفكّ من الألوف: أحدعش ناقص أربعة سبعة. الألوف صارت تلاتة، ناقص تمانية؟ عشرات الألوف صفر، فمنفكّ من مئات الألوف: تلاتطعش ناقص تمانية خمسة. عشرات الألوف صارت تسعة، ناقص سبعة اتنين. ومئات الألوف صارت خمسة، ناقص اتنين تلاتة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 24,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "col3",
+       "col3": {
+        "a": 604215,
+        "b": 278439,
+        "op": "-"
+       }
+      },
+      "pal": 0,
+      "title": "604215 − 278439"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-06-subtraction-13"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "325776! خلّيني أتأكّد بالجمع: 325776 زائد 278439… 604215! صح!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ما ناتجُ 50000 − 1؟",
+      "options": [
+       {
+        "text": "49999"
+       },
+       {
+        "text": "49000"
+       },
+       {
+        "text": "4999"
+       }
+      ],
+      "answer": 0,
+      "id": "g4ma1-sub-f2"
+     },
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-06-subtraction-14"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "يا مِس، أنا حلّيت 70000 ناقص 32548 وطلع معي 47452.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🤔",
+      "t": "70000 − 32548 = 47452 ؟"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-06-subtraction-15"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يلّا نتأكّد بالجمع: 47452 زائد 32548 بيساوي 80000، مش 70000! يعني في غلطة. الصحيح 37452.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "47452 + 32548 = 80000 ✗",
+       "70000 − 32548 = 37452 ✓"
+      ],
+      "e": "🔍"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-06-subtraction-16"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "آه! نسيت إنّي فكّيت من السبعة، وضلّيت كاتبها سبعة بدل ستّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-06-subtraction-17"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: بنقدّر، بنطرح من الآحاد، بنعيد التجميع لمّا الأعلى أصغر حتّى لو عبر الأصفار، وبنتأكّد بالجمع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أقدّرُ أوّلاً",
+       "الأعلى أصغر؟ أعيدُ التجميع",
+       "الصفرُ؟ أنتقلُ للجارِ التالي",
+       "أتحقّقُ بالجمع"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-06-subtraction-18"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ماما، هدفي الشخصي 1200 صفحة، وقرأت لحدّ اليوم 785.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-06-subtraction-19"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "أنا بحسبلك! 1200 ناقص 785… بنفكّ من المئات والعشرات: 415 صفحة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-06-subtraction-20"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "وتأكّدتوا بالجمع؟ 415 زائد 785 بيساوي 1200. برافو! يلّا، كل يوم صفحات أكتر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 760,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-06-subtraction-21"
     }
    ]
   },
@@ -241,9 +910,81 @@
   },
   {
    "type": "say",
-   "text": "في ملعبٍ 45000 مقعد، جلسَ على 28675 منها مشجّعون. كم مقعداً بقيَ فارغاً؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🔍"
+   "title": "أتحقّقُ بالجمع",
+   "text": "أطرحُ، ثمّ أجمعُ الناتجَ مع المطروحِ للتأكّد.",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الطرح: 30000 − 12456",
+    "a": 30000,
+    "b": 12456,
+    "op": "-",
+    "id": "g4ma1-sub-try-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أصلُ كلَّ عمليّةِ طرحٍ بعمليّةِ الجمعِ التي تتحقّقُ منها",
+    "pairs": [
+     [
+      "9000 − 3500",
+      "5500 + 3500"
+     ],
+     [
+      "7200 − 1800",
+      "5400 + 1800"
+     ],
+     [
+      "10000 − 6250",
+      "3750 + 6250"
+     ],
+     [
+      "8100 − 900",
+      "7200 + 900"
+     ]
+    ],
+    "id": "g4ma1-sub-match-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "drill",
+    "prompt": "طرحٌ سريعٌ بالأصفار",
+    "facts": [
+     [
+      90000,
+      "-",
+      40000
+     ],
+     [
+      100000,
+      "-",
+      1
+     ],
+     [
+      500000,
+      "-",
+      200000
+     ],
+     [
+      70000,
+      "-",
+      25000
+     ],
+     [
+      1000,
+      "-",
+      999
+     ]
+    ],
+    "id": "g4ma1-sub-drill-1"
+   }
   },
   {
    "type": "question",
@@ -257,12 +998,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "لأطرحَ أعداداً كبيرة:\n• أكتبُها رأسيّاً، وأبدأُ بالآحاد.\n• إذا كان الرقمُ في الأعلى أصغرَ من الذي تحتَه، أعيدُ التجميع: آخذُ 1 من المنزلةِ التالية فيصبحُ 10 هنا.\n• إذا كان في المنزلةِ التاليةِ صفر، أنتقلُ إلى المنزلةِ التي بعدَها.\n• أتحقّقُ بالجمع: الناتج + المطروح = المطروحُ منه.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️"
-  },
-  {
    "type": "question",
    "q": {
     "type": "colcalc",
@@ -272,12 +1007,6 @@
     "op": "-",
     "id": "g4ma1-sub-learn-1"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أعيدُ التجميعَ عندما يكونُ في المنزلةِ التاليةِ صفر؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️"
   },
   {
    "type": "say",
@@ -314,7 +1043,8 @@
     "prompt": "أكمل",
     "answer": 99999,
     "expr": "100000 − 1 = ?",
-    "id": "g4ma1-sub-check-3"
+    "id": "g4ma1-sub-check-3",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -362,7 +1092,8 @@
    "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
    "title": "تَمارينُ إضافِيَّةٌ",
    "emoji": "⭐",
-   "dialect": "jo"
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
   },
   {
    "type": "question",
@@ -394,13 +1125,6 @@
     "answer": true,
     "id": "g4ma1-sub-ex-3"
    }
-  },
-  {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
   },
   {
    "type": "say",
@@ -459,11 +1183,28 @@
   {
    "type": "question",
    "q": {
-    "type": "saynum",
-    "prompt": "أقرأُ العددَ بصوتي",
-    "id": "gm-g4-math-t1-u1-06-subtraction-saynum1",
-    "n": 16325,
-    "audio": "/lessons/voice/2d7ddf172b8755.mp3"
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g4-math-t1-u1-06-subtraction-memory1",
+    "pairs": [
+     [
+      "9000 − 3500",
+      "5500 + 3500"
+     ],
+     [
+      "7200 − 1800",
+      "5400 + 1800"
+     ],
+     [
+      "10000 − 6250",
+      "3750 + 6250"
+     ],
+     [
+      "8100 − 900",
+      "7200 + 900"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
    }
   },
   {
@@ -472,7 +1213,17 @@
     "type": "saynum",
     "prompt": "أقرأُ العددَ بصوتي",
     "id": "gm-g4-math-t1-u1-06-subtraction-saynum2",
-    "n": 28675,
+    "n": 12456,
+    "audio": "/lessons/voice/2d7ddf172b8755.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "saynum",
+    "prompt": "أقرأُ العددَ بصوتي",
+    "id": "gm-g4-math-t1-u1-06-subtraction-saynum3",
+    "n": 16325,
     "audio": "/lessons/voice/2d7ddf172b8755.mp3"
    }
   },
@@ -494,7 +1245,8 @@
      "prompt": "أكمل",
      "answer": 450000,
      "expr": "900000 − 450000 = ?",
-     "id": "g4ma1-sub-quiz-2"
+     "id": "g4ma1-sub-quiz-2",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "colcalc",
@@ -532,13 +1284,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أكتبُ مع طفلي عددَ سكّانِ مدينتين، ونجدُ الفرقَ بينهما، ثمّ نتحقّقُ بالجمع."
-  },
-  {
-   "type": "say",
-   "text": "برافو! طرحك ممتاز.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

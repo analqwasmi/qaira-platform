@@ -34,17 +34,65 @@ def B(who, say, lines, e=None, hl=None, p="", stop=None, dur=None, cam="board"):
     return s
 
 
-def PV(who, say, n, phase, hl=None, drop=None, words=None, note=None, stop=None, dur=None):
-    """the place-value chart insert (filmed over the classroom)"""
-    s = S("class", who, say, stop=stop, dur=dur)
-    s["prop"] = dict(kind="pv", n=n, phase=phase, **({"hl": hl} if hl is not None else {}), **({"drop": drop} if drop is not None else {}),
+def PV(who, say, n, phase, hl=None, drop=None, words=None, note=None, stop=None, dur=None, m=None, set="class"):
+    """the place-value chart insert (filmed over the set; phase "cmp" compares n with m house by house)"""
+    s = S(set, who, say, stop=stop, dur=dur)
+    s["prop"] = dict(kind="pv", n=n, phase=phase, **({"m": m} if m is not None else {}), **({"hl": hl} if hl is not None else {}), **({"drop": drop} if drop is not None else {}),
                      **({"words": list(words)} if words else {}), **({"note": note} if note else {}))
     return s
+
+
+def M(who, say, scene, title=None, stop=None, dur=None, set="class", pal=0):
+    """a maths insert: any lesson-video maths shot (src/lessons/math/MathShot.tsx) as a big board over the set, e.g.
+    M("teacher", "…", dict(kind="col3", col3=dict(a=4521, b=1376, op="+")), dur=12)"""
+    s = S(set, who, say, stop=stop, dur=dur)
+    s["prop"] = dict(kind="math", s=scene, pal=pal, **({"title": title} if title else {}))
+    return s
+
+
+EXPLAIN = ("أَسْتَكْشِفُ", "أَتَعَلَّمُ", "أَتَحَدَّثُ", "جاهز للاختبار", "أَحْسَنْتَ")
+
+
+def say(title, text, emoji=None):
+    return dict(type="say", title=title, text=text, **({"emoji": emoji} if emoji else {}))
+
+
+def q(**k):
+    return dict(type="question", q=k)
+
+
+def practice(add=(), drop=()):
+    """the usual practice after a lesson film: greeting, film, the life film, then `add` (new exercises: say cards that
+    head them and question steps), then the book's exercises and activities without its explanation cards
+    («أستكشف / أتعلّم / أتحدّث», «جاهز للاختبار؟», «أحسنت»), without the questions the film asks as stops, and without
+    the question ids in `drop`. Idempotent: what it adds is dropped and added again on every run."""
+    add = list(add)
+    own_ids = {s["q"]["id"] for s in add if s["type"] == "question"} | set(drop)
+    own_titles = {s["title"] for s in add if s["type"] == "say"}
+
+    def fn(steps):
+        film = next(s for s in steps if s["type"] == "film")
+        stops = {sh["stop"]["id"] for sh in film["shots"] if sh.get("stop")}
+        out = [steps[0], film] + [s for s in steps if s["type"] == "life"]
+        rest = []
+        for s in steps[1:]:
+            if s["type"] in ("life", "film"): continue
+            if s["type"] == "say" and (any(k in s.get("title", "") for k in EXPLAIN) or s.get("title") in own_titles): continue
+            if s["type"] == "question" and s["q"].get("id") in own_ids | stops: continue
+            rest.append(s)
+        return out + [dict(x) for x in add] + rest
+    return fn
 
 
 def F(file, title, shots, practice=None):
     """register the lesson film of a lesson file (relative to content/)"""
     _auto_cam(shots)
+    kid = 0
+    for s in shots:                       # the twins talk a lot in class: alternate the two-shot with a close-up of the speaker
+        if s["set"] == "class" and s.get("who") in ("boy", "girl") and s.get("cam") == "two" and not s.get("prop"):
+            kid += 1
+            if kid % 2 == 0:
+                s["cam"] = "close"; s["at"] = next(c["x"] for c in s["cast"] if c["who"] == s["who"])
     stem = file.split("/")[-1].replace(".json", "")
     grade = file.split("/")[0].replace("grade", "g").replace("-t", "t")
     n = 0

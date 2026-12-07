@@ -6,10 +6,11 @@
  * of the number are written one under the other. Everything stays above y ≈ 650 so the subtitle never covers it. */
 import type { ReactNode } from "react";
 
-export type PvPhase = "houses" | "periods" | "digits" | "value" | "expanded" | "drop" | "read" | "forms";
+export type PvPhase = "houses" | "periods" | "digits" | "value" | "expanded" | "drop" | "read" | "forms" | "cmp" | "round";
 export type PvProp = {
   kind: "pv"; n: number; phase: PvPhase;
-  hl?: number[];                 // houses to light (0 = ones … 5 = hundred thousands)
+  m?: number;                    // cmp: the second number, written under the first
+  hl?: number[];                 // houses to light (0 = ones … 5 = hundred thousands); round: [the house rounded to]
   drop?: number;                 // drop: the house whose digit is lifted out (the zero)
   words?: [string, string];      // read: the thousands part and the ones part, as said; forms: the word form in [0]
   note?: string;                 // a line written under the chart
@@ -53,6 +54,91 @@ function Forms({ p, u }: { p: PvProp; u: number }) {
   );
 }
 
+/** cmp: two numbers in the chart, one under the other; a light runs over the houses from the left (the biggest place)
+ *  until two digits differ, then the sign between the numbers appears. More houses wins at once. */
+function Cmp({ p, u }: { p: PvProp; u: number }) {
+  const a = String(p.n).split("").reverse().map(Number), b = String(p.m ?? 0).split("").reverse().map(Number);
+  const top = Math.max(a.length, b.length) - 1;
+  let at = -1;                                                     // the place where they first differ (from the left)
+  if (a.length === b.length) for (let q = top; q >= 0; q--) if (a[q] !== b[q]) { at = q; break; }
+  const longer = a.length !== b.length;
+  const sym = p.n === (p.m ?? 0) ? "=" : p.n > (p.m ?? 0) ? ">" : "<";
+  const steps = longer ? 1 : (at < 0 ? top + 1 : top - at + 1);   // houses the light visits
+  const scan = clamp(u * 1.6) * steps;                               // 0 … steps
+  const H0 = TOP + 30, RA = H0 + 74, RH = 116, RB = RA + RH + 40;
+  const cell = (q: number) => X0 + (5 - q) * CW;
+  const out: ReactNode[] = [];
+  for (let q = 0; q < 6; q++) {
+    const used = q <= top, k = top - q;                              // k = visiting order from the left
+    const visited = !longer && scan > k, here = !longer && Math.floor(scan) === k && scan < steps, hit = visited && q === at;
+    const extra = longer && q > Math.min(a.length, b.length) - 1 && q <= top;
+    out.push(<g key={q} opacity={used ? 1 : 0.25}>
+      <rect x={cell(q) + 8} y={H0} width={CW - 16} height={56} rx="12" fill={TONE[q]} />
+      <T x={cx(q)} y={H0 + 28} s={q >= 3 ? 24 : 30} c="#fff">{PLACES[q]}</T>
+      {(here || hit || (extra && u > 0.2)) && <rect x={cell(q) + 4} y={RA - 10} width={CW - 8} height={RB + RH - RA + 20} rx="20" fill={hit || extra ? "#ffb020" : "#7fb2ff"} opacity=".28" />}
+      {[RA, RB].map((y, r) => <rect key={r} x={cell(q) + 8} y={y} width={CW - 16} height={RH} rx="16" fill="#fff" stroke={TONE[q]} strokeWidth={hit || (extra && u > 0.2) ? 9 : 4} />)}
+      {q < a.length && <T x={cx(q)} y={RA + RH / 2} s={86} w={900} c="#14213d">{a[q]}</T>}
+      {q < b.length && <T x={cx(q)} y={RB + RH / 2} s={86} w={900} c="#14213d">{b[q]}</T>}
+      {visited && !hit && q < a.length && q < b.length && <T x={cx(q)} y={RA + RH + 20} s={40} w={900} c="#2fb35a">=</T>}
+      {hit && <T x={cx(q)} y={RA + RH + 20} s={44} w={900} c="#e8475f">{a[q] > b[q] ? "∨" : "∧"}</T>}
+    </g>);
+  }
+  const done = ease((u - 0.68) * 4);
+  return (
+    <g>
+      {out}
+      <rect x={X0 + 3 * CW - 3} y={H0} width="6" height={RB + RH - H0} fill="#14213d" opacity=".5" />
+      <g opacity={done}>
+        <rect x={330} y={RB + RH + 30} width={940} height={96} rx="24" fill="#fff8e1" stroke="#f0c75e" strokeWidth="4" />
+        <T x={800} y={RB + RH + 78} s={62} w={900} c="#14213d" ltr>{`${p.n}  ${sym}  ${p.m}`}</T>
+      </g>
+    </g>
+  );
+}
+
+/** round: the house we round to is underlined, the digit on its right lights up and decides (5 or more: add 1; less
+ *  than 5: keep), then the rounded number is written under it with zeros in the houses on the right, and n ≈ r. */
+function Rnd({ p, u }: { p: PvProp; u: number }) {
+  const at = p.hl?.[0] ?? 3, to = 10 ** at;
+  const a = String(p.n).split("").reverse().map(Number);
+  const r = Math.round(p.n / to) * to, b = String(r).split("").reverse().map(Number);
+  const up = a[at - 1] >= 5, top = Math.max(a.length, b.length) - 1, tone = up ? "#c2410c" : "#2563eb";
+  const H0 = TOP + 30, RA = H0 + 74, RH = 104, RB = RA + RH + 92;
+  const cell = (q: number) => X0 + (5 - q) * CW;
+  const line = ease((u - 0.05) * 6), look = ease((u - 0.2) * 5), write = (q: number) => ease((u - 0.42 - (top - q) * 0.035) * 6);
+  const out: ReactNode[] = [];
+  for (let q = 0; q < 6; q++) {
+    const used = q <= top, isAt = q === at, isLook = q === at - 1, right = q < at;
+    out.push(<g key={q} opacity={used ? 1 : 0.25}>
+      <rect x={cell(q) + 8} y={H0} width={CW - 16} height={56} rx="12" fill={TONE[q]} />
+      <T x={cx(q)} y={H0 + 28} s={q >= 3 ? 24 : 30} c="#fff">{PLACES[q]}</T>
+      {isLook && <rect x={cell(q) + 4} y={RA - 8} width={CW - 8} height={RH + 16} rx="20" fill={tone} opacity={0.3 * look} />}
+      {[RA, RB].map((y, k) => <rect key={k} x={cell(q) + 8} y={y} width={CW - 16} height={RH} rx="16" fill="#fff" stroke={TONE[q]} strokeWidth={isAt ? 8 : 4} />)}
+      {q < a.length && <T x={cx(q)} y={RA + RH / 2} s={80} w={900} c={isAt ? "#c2410c" : "#14213d"}>{a[q]}</T>}
+      {isAt && <rect x={cx(q) - 40} y={RA + RH - 18} width={80 * line} height="8" rx="4" fill="#c2410c" />}
+      {q < b.length && <g opacity={write(q)}><T x={cx(q)} y={RB + RH / 2} s={80} w={900} c={right ? "#94a3b8" : isAt && b[q] !== a[q] ? "#e8475f" : "#14213d"}>{b[q]}</T></g>}
+    </g>);
+  }
+  const lx = cx(at - 1), ax = cx(at), mid = (lx + ax) / 2, gy = RA + RH;
+  const done = ease((u - 0.72) * 4);
+  return (
+    <g>
+      {out}
+      <rect x={X0 + 3 * CW - 3} y={H0} width="6" height={RB + RH - H0} fill="#14213d" opacity=".5" />
+      <g opacity={look}>
+        <path d={`M${lx} ${gy + 6} Q ${mid} ${gy + 40} ${ax} ${gy + 6}`} fill="none" stroke={tone} strokeWidth="6" strokeLinecap="round" />
+        <path d={`M${ax} ${gy + 4} l-6 18 l18 -6 z`} fill={tone} />
+        <rect x={mid - 130} y={gy + 44} width="260" height="42" rx="21" fill={tone} />
+        <T x={mid} y={gy + 65} s={26} c="#fff">{up ? "5 فأكثر: أضيفُ 1" : "أقلُّ من 5: يبقى"}</T>
+      </g>
+      <g opacity={done}>
+        <rect x={330} y={RB + RH + 26} width={940} height={90} rx="24" fill="#fff8e1" stroke="#f0c75e" strokeWidth="4" />
+        <T x={800} y={RB + RH + 71} s={58} w={900} c="#14213d" ltr>{`${p.n}  ≈  ${r}`}</T>
+      </g>
+    </g>
+  );
+}
+
 export function PvChart({ p, t, dur }: { p: PvProp; t: number; dur: number }) {
   const u = clamp(t / Math.max(1.5, dur * 0.8));
   const digits = String(p.n).split("").reverse().map(Number);   // digits[0] = ones
@@ -67,6 +153,8 @@ export function PvChart({ p, t, dur }: { p: PvProp; t: number; dur: number }) {
     </>
   );
   if (p.phase === "forms") return <g>{panel(540)}<Forms p={p} u={u} /></g>;
+  if (p.phase === "cmp") return <g>{panel(540)}<Cmp p={p} u={u} /></g>;
+  if (p.phase === "round") return <g>{panel(540)}<Rnd p={p} u={u} /></g>;
 
   /* how far each house has been built (houses: from the ones, one after another) */
   const built = (q: number) => (p.phase === "houses" ? ease(u * 7 - q) : 1);

@@ -225,7 +225,7 @@ export function RoundView({ n, to, big, delay, ball }: { n: number; to: 10 | 100
       <line x1="20" y1="150" x2="380" y2="150" stroke="#1d1b3a" strokeWidth="3" />
       {Array.from({ length: 11 }, (_, i) => { const v = lo + i * step, main = i === 0 || i === 10; return (
         <g key={i}><line x1={X(v)} y1="144" x2={X(v)} y2="158" stroke="#1d1b3a" strokeWidth={main ? 3 : 1.5} />
-          <text x={X(v)} y={main ? 186 : 174} textAnchor="middle" fontSize={main ? 20 : 11} fontWeight={main ? 900 : 600} fill={main ? "#ff4f8b" : "#475569"}>{v}</text></g>); })}
+          {(main || String(hi).length < 5 || i === 5) && <text x={X(v)} y={main ? 186 : 174} textAnchor="middle" fontSize={main ? (String(hi).length > 5 ? 15 : String(hi).length > 4 ? 17 : 20) : 11} fontWeight={main ? 900 : 600} fill={main ? "#ff4f8b" : "#475569"}>{v}</text>}</g>); })}
       <g style={delay !== undefined ? { animation: `rh-roll 1.6s ease-in ${delay + 1.5}s both`, ["--dx" as string]: `${X(end) - X(n)}px`, ["--dy" as string]: `${150 - Y(n) - 14 + 14}px` } : undefined}>
         <circle cx={X(bx)} cy={Y(bx) - 14} r="13" fill="#ffb020" stroke="#b36b00" strokeWidth="2" /><text x={X(bx)} y={Y(bx) - 30 - 4} textAnchor="middle" fontSize="16" fontWeight="900" fill="#1d1b3a">{n}</text>
       </g>
@@ -256,7 +256,7 @@ export function RoundQ({ q, lang, done, onRight, onWrong }: P<"round">) {
         <line x1="20" y1="150" x2="380" y2="150" stroke="#1d1b3a" strokeWidth="3" />
         {Array.from({ length: 11 }, (_, i) => { const t = lo + (i * q.to) / 10, main = i === 0 || i === 10; return (
           <g key={i}><line x1={X(t)} y1="144" x2={X(t)} y2="158" stroke="#1d1b3a" strokeWidth={main ? 3 : 1.5} />
-            <text x={X(t)} y={main ? 186 : 174} textAnchor="middle" fontSize={main ? 20 : 11} fontWeight={main ? 900 : 600} fill={main ? "#ff4f8b" : "#475569"}>{t}</text></g>); })}
+            {(main || String(hi).length < 5 || i === 5) && <text x={X(t)} y={main ? 186 : 174} textAnchor="middle" fontSize={main ? (String(hi).length > 5 ? 15 : String(hi).length > 4 ? 17 : 20) : 11} fontWeight={main ? 900 : 600} fill={main ? "#ff4f8b" : "#475569"}>{t}</text>}</g>); })}
         <g {...(done ? {} : grip("ball"))} style={{ transition: rolled !== null ? "transform .7s ease-in" : undefined }}>
           <circle cx={X(bx)} cy={Y(bx) - 14} r="22" fill="transparent" />
           <circle cx={X(bx)} cy={Y(bx) - 14} r="13" fill="#ffb020" stroke="#b36b00" strokeWidth="2" />
@@ -331,17 +331,18 @@ export function PLineView({ min, max, step, minor, at, big, delay, onDrag, grip 
   onDrag?: boolean; grip?: Record<string, unknown> }) {
   const X = (v: number) => 30 + ((v - min) / (max - min)) * 540, mn = minor ?? step;
   const ticks = Array.from({ length: Math.round((max - min) / mn) + 1 }, (_, i) => min + i * mn);
+  const long = String(max).length, fs = long >= 6 ? 13.5 : long >= 5 ? 15.5 : 17, fw = Math.max(50, String(at ?? "").length * 10 + 12);   // big numbers: smaller labels, room at the ends
   return (
-    <svg viewBox="0 0 600 130" style={{ width: big ? "120cqh" : "100%", direction: "ltr", touchAction: "none" }} className={big ? "" : "max-w-2xl select-none"}>
+    <svg viewBox={long >= 5 ? "-26 0 652 130" : "0 0 600 130"} style={{ width: big ? "120cqh" : "100%", direction: "ltr", touchAction: "none" }} className={big ? "" : "max-w-2xl select-none"}>
       <line x1="16" y1="80" x2="584" y2="80" stroke="#1d1b3a" strokeWidth="4" strokeLinecap="round" />
       <path d="M584 80 l-10 -6 v12z M16 80 l10 -6 v12z" fill="#1d1b3a" />
       {ticks.map((v) => { const main = (v - min) % step === 0; return (
         <g key={v}><line x1={X(v)} y1={main ? 68 : 73} x2={X(v)} y2={main ? 92 : 87} stroke="#1d1b3a" strokeWidth={main ? 3 : 1.6} />
-          {main && <text x={X(v)} y="114" textAnchor="middle" fontSize="17" fontWeight="800" fill="#1d1b3a">{v}</text>}</g>); })}
+          {main && <text x={X(v)} y="114" textAnchor="middle" fontSize={fs} fontWeight="800" fill="#1d1b3a">{v}</text>}</g>); })}
       {at !== undefined && <g {...(grip ?? {})} style={delay !== undefined ? { animation: `kv-pop .5s ease ${delay}s both` } : undefined}>
         <rect x={X(at) - 26} y="0" width="52" height="84" fill="transparent" />
         <line x1={X(at)} y1="24" x2={X(at)} y2="80" stroke="#ff4f8b" strokeWidth="3" />
-        <rect x={X(at) - 25} y="4" width="50" height="24" rx="8" fill="#ff4f8b" /><text x={X(at)} y="21" textAnchor="middle" fontSize="15" fontWeight="900" fill="#fff">{onDrag ? "؟" : at}</text>
+        <rect x={X(at) - (onDrag ? 25 : fw / 2)} y="4" width={onDrag ? 50 : fw} height="24" rx="8" fill="#ff4f8b" /><text x={X(at)} y="21" textAnchor="middle" fontSize="15" fontWeight="900" fill="#fff">{onDrag ? "؟" : at}</text>
         <circle cx={X(at)} cy="80" r="7" fill="#ff4f8b" stroke="#fff" strokeWidth="2" /></g>}
     </svg>
   );

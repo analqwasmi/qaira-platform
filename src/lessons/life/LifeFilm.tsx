@@ -15,6 +15,7 @@ import { Person, HEIGHT, nameOf, EN_NAMES_B, type Crew, type Pose, type Who } fr
 import { FLOOR, Odometer, SetDefs, SetView, type SetName } from "./sets";
 import { Mixed, Over, u } from "./Over";
 import { PvChart, type PvProp } from "./PvChart";
+import { MathOver, MathPanel, type MathProp } from "./MathInsert";
 import "./life.css";
 
 export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean; hl?: number; big?: boolean }
@@ -22,6 +23,8 @@ export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean
   | { kind: "card"; e?: string; t?: string; items?: { e?: string; t?: string }[]; look?: "paper" | "phone" | "sign" }
   /** the place-value chart as a big animated insert (life/PvChart.tsx) */
   | PvProp
+  /** any maths working of the lesson videos as a big insert (life/MathInsert.tsx) */
+  | MathProp
   /** words written on the classroom's smart board while the teacher explains (class set only) */
   | { kind: "board"; lines: string[]; e?: string; hl?: string };
 export type LifeShot = {
@@ -45,10 +48,32 @@ const words = (t: string) => t.split(/\s+/).filter(Boolean);
 const minTime = (s: LifeShot) => s.dur ?? Math.max(3.2, 1.4 + words(s.say).length * 0.48);
 const PITCH: Record<Who, number> = { dad: 0.78, seller: 0.85, teacher: 1.05, mom: 1.08, boy: 1.35, girl: 1.5 };
 
+/** The subtitle of a shot. A long explanation is shown a sentence or two at a time, in step with the voice (by its
+ *  share of the words), so it never covers the board or the working on the screen. */
+function chunks(say: string): string[] {
+  if (words(say).length <= 26) return [say];
+  const parts = say.match(/[^.!?؟]+[.!?؟]*\s*/g) ?? [say];
+  const out: string[] = [];
+  for (const p of parts) {
+    const last = out[out.length - 1];
+    if (last !== undefined && words(last).length + words(p).length <= 22) out[out.length - 1] = last + p; else out.push(p);
+  }
+  return out.map((x) => x.trim()).filter(Boolean);
+}
+function Sub({ say, paused }: { say: string; paused: boolean }) {
+  const cs = chunks(say);
+  const t = useClock(!paused && cs.length > 1);
+  if (cs.length === 1) return <Mixed text={say} />;
+  const total = words(say).length, f = Math.max(0, t - 0.4) / (total * 0.46 + 0.6);
+  let acc = 0, i = 0;
+  for (; i < cs.length - 1; i++) { acc += words(cs[i]).length / total; if (f < acc) break; }
+  return <span key={i} className="lf-sub-in inline"><Mixed text={cs[i]} /></span>;
+}
+
 function voice(s: LifeShot, lang: "ar" | "en", onEnd: () => void): () => void {
   let done = false;
   const end = () => { if (!done) { done = true; onEnd(); } };
-  const safety = setTimeout(end, 25000);
+  const safety = setTimeout(end, Math.max(25000, words(s.say).length * 700 + 8000));   // a long explanation must not be cut
   if (s.audio) {
     const a = new Audio(s.audio); a.addEventListener("ended", end); a.addEventListener("error", end); a.play().catch(end);
     return () => { done = true; clearTimeout(safety); a.pause(); };
@@ -101,6 +126,7 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
       ))}
       {p?.kind === "card" && <Card p={p} />}
       {p?.kind === "pv" && <PvChart p={p} t={t} dur={dur} />}
+      {p?.kind === "math" && <MathPanel p={p} />}
       {p?.kind === "odo" && p.big && (
         <g>
           <rect width="1600" height="900" fill="#0b0d10" opacity=".72" />
@@ -170,7 +196,7 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep 
           <div key={`cc-${k}-${run}`} className="lf-sub pointer-events-none absolute inset-x-0 bottom-[9cqh] z-[6] flex justify-center px-[4cqh]">
             <p dir={/[\u0600-\u06FF]/.test(sc.say) ? "rtl" : "ltr"} className={`${main ? "max-w-[92%] text-[3.6cqh]" : "max-w-[88%] text-[4.1cqh]"} rounded-[1.6cqh] bg-black/70 px-[2.4cqh] py-[1.2cqh] text-center font-bold leading-snug text-white`}>
               {sc.who && <span className="me-[1.2cqh] rounded-full px-[1.4cqh] py-[0.2cqh] text-[3.2cqh] font-extrabold text-black" style={{ background: WHO_COLOR[sc.who] }}>{/[\u0600-\u06FF]/.test(sc.say) ? nameOf(sc.who, s.crew) : (s.crew === "b" ? EN_NAMES_B : EN_NAMES)[sc.who]}</span>}
-              <Mixed text={sc.say} />
+              <Sub say={sc.say} paused={state !== "play"} />
             </p>
           </div>
         )}
@@ -247,7 +273,7 @@ export function ShotStill({ s, t, main }: { s: LifeShot; t: number; main?: boole
   return (
     <div className="lf relative aspect-video overflow-clip rounded-[28px] bg-black" dir="rtl" style={{ containerType: "size" }}>
       <div className="absolute inset-0" style={{ ...camStyle(s, dur), transform: "var(--lf-b)", transformOrigin: "50% 50%" }}>
-        <Frame s={s} t={t} talking={false} dur={dur} />{s.prop?.kind === "card" && <CardText p={s.prop} />}{s.prop?.kind === "board" && s.set === "class" && <BoardLines p={s.prop} />}
+        <Frame s={s} t={t} talking={false} dur={dur} />{s.prop?.kind === "card" && <CardText p={s.prop} />}{s.prop?.kind === "board" && s.set === "class" && <BoardLines p={s.prop} />}{s.prop?.kind === "math" && <MathOver p={s.prop} />}
       </div>
       <div className="pointer-events-none absolute inset-x-0 top-0 z-[5] h-[7cqh] bg-black" />
       <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[5] h-[7cqh] bg-black" />
@@ -281,7 +307,7 @@ const WHO_COLOR: Record<Who, string> = { teacher: "#c9b6ff", dad: "#8fb8de", mom
 
 function Clocked({ s, talking, paused, dur }: { s: LifeShot; talking: boolean; paused: boolean; dur: number }) {
   const t = useClock(!paused);
-  return <><Frame s={s} t={t} talking={talking} dur={dur} />{s.prop?.kind === "card" && <CardText p={s.prop} />}{s.prop?.kind === "board" && s.set === "class" && <BoardLines p={s.prop} />}</>;
+  return <><Frame s={s} t={t} talking={talking} dur={dur} />{s.prop?.kind === "card" && <CardText p={s.prop} />}{s.prop?.kind === "board" && s.set === "class" && <BoardLines p={s.prop} />}{s.prop?.kind === "math" && <MathOver p={s.prop} />}</>;
 }
 
 function CardText({ p }: { p: Extract<LifeProp, { kind: "card" }> }) {
@@ -291,7 +317,17 @@ function CardText({ p }: { p: Extract<LifeProp, { kind: "card" }> }) {
   return (
     <Over x={x} y={y} w={w} h={h}>
         <div className="flex h-full w-full flex-col items-center justify-center gap-[4%] px-[6%] text-center" style={{ color: look === "sign" ? "#fff" : "#1d2b5c" }}>
-          {items.length > 0 ? (
+          {items.length > 0 && items.length <= 3 && Math.max(...items.map((it) => (it.t ?? "").length)) > 9 ? (
+            /* a short list of long lines (a price list, two readings of a sign): one line each, big */
+            <div className="flex w-full flex-col items-stretch gap-[5%]">
+              {items.map((it, j) => (
+                <div key={j} className="lf-pop flex items-center justify-center gap-[4%]" style={{ animationDelay: `${0.3 + j * 0.6}s` }}>
+                  {it.e && <span style={{ fontSize: u(Math.min(h * 0.2, 150)), lineHeight: 1 }}>{it.e}</span>}
+                  {it.t && <span className="kv-font font-extrabold leading-tight" style={{ fontSize: u(Math.min(h * 0.11, (w * 0.62) / Math.max(6, (it.t ?? "").length) * 1.8)) }}><Mixed text={it.t} /></span>}
+                </div>
+              ))}
+            </div>
+          ) : items.length > 0 ? (
             <div className="flex flex-wrap items-end justify-center gap-x-[6%] gap-y-[3%]">
               {items.map((it, j) => (
                 <div key={j} className="lf-pop" style={{ display: "flex", flexDirection: "column", alignItems: "center", animationDelay: `${0.3 + j * 0.5}s` }}>

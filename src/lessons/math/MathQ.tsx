@@ -145,9 +145,9 @@ export function CompareQ({ q, lang, done, onRight, onWrong }: P<"compare">) {
   const right = q.a > q.b ? ">" : q.a < q.b ? "<" : "=";
   const [bad, setBad] = useState<string | null>(null);
   const side = (n: number) => (
-    <div className="flex min-h-40 flex-1 flex-col items-center justify-center gap-3 rounded-3xl bg-ivory p-4">
+    <div className="flex min-h-40 min-w-0 flex-1 flex-col items-center justify-center gap-3 rounded-3xl bg-ivory p-3 sm:p-4">
       {q.emoji && <div className="flex max-w-[14rem] flex-wrap justify-center gap-1.5 text-4xl">{[...Array(n)].map((_, k) => <span key={k}>{q.emoji}</span>)}</div>}
-      <Num className="text-5xl font-bold">{n}</Num>
+      <Num className={`${String(n).length > 6 ? "text-2xl sm:text-4xl" : String(n).length > 4 ? "text-3xl sm:text-5xl" : "text-5xl"} font-bold`}>{n}</Num>
     </div>
   );
   const pick = (s: string) => { if (s === right) onRight(); else { setBad(s); onWrong(); setTimeout(() => setBad(null), 500); } };

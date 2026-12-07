@@ -20,3 +20,7 @@
 @keyframes lf-write-l { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
 @keyframes lf-glow { 0%, 100% { stroke-opacity: .15; } 50% { stroke-opacity: .9; } }
 .lf-glow { animation: lf-glow 1.6s ease-in-out 3; }
+/* maths inserts of lesson films: the lesson-video shots leave room for a narrator on the left; the panel needs none */
+.lf-math .pl-\[22cqh\], .lf-math .pl-\[24cqh\] { padding-left: 3cqh; }
+@keyframes lf-sub-in { from { opacity: 0; } to { opacity: 1; } }
+.lf-sub-in { animation: lf-sub-in .3s ease-out both; }
