@@ -50,6 +50,13 @@ def M(who, say, scene, title=None, stop=None, dur=None, set="class", pal=0):
     return s
 
 
+def X(who, say, kind, a, b, stop=None, dur=None, set="class"):
+    """a multiplication board: kind "mulz" (multiples of 10/100/1000: basic fact + zeros) or "lmul" (partial products)"""
+    s = S(set, who, say, stop=stop, dur=dur)
+    s["prop"] = dict(kind=kind, a=a, b=b)
+    return s
+
+
 EXPLAIN = ("أَسْتَكْشِفُ", "أَتَعَلَّمُ", "أَتَحَدَّثُ", "جاهز للاختبار", "أَحْسَنْتَ")
 
 

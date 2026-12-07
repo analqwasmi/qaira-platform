@@ -16,6 +16,7 @@ import { FLOOR, Odometer, SetDefs, SetView, type SetName } from "./sets";
 import { Mixed, Over, u } from "./Over";
 import { PvChart, type PvProp } from "./PvChart";
 import { MathOver, MathPanel, type MathProp } from "./MathInsert";
+import { MulInsert, type MulProp } from "./MulInsert";
 import "./life.css";
 
 export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean; hl?: number; big?: boolean }
@@ -25,6 +26,8 @@ export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean
   | PvProp
   /** any maths working of the lesson videos as a big insert (life/MathInsert.tsx) */
   | MathProp
+  /** multiplication worked out on a board (life/MulInsert.tsx) */
+  | MulProp
   /** words written on the classroom's smart board while the teacher explains (class set only) */
   | { kind: "board"; lines: string[]; e?: string; hl?: string };
 export type LifeShot = {
@@ -127,6 +130,7 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
       {p?.kind === "card" && <Card p={p} />}
       {p?.kind === "pv" && <PvChart p={p} t={t} dur={dur} />}
       {p?.kind === "math" && <MathPanel p={p} />}
+      {(p?.kind === "mulz" || p?.kind === "lmul") && <MulInsert p={p} t={t} dur={dur} />}
       {p?.kind === "odo" && p.big && (
         <g>
           <rect width="1600" height="900" fill="#0b0d10" opacity=".72" />
@@ -317,7 +321,14 @@ function CardText({ p }: { p: Extract<LifeProp, { kind: "card" }> }) {
   return (
     <Over x={x} y={y} w={w} h={h}>
         <div className="flex h-full w-full flex-col items-center justify-center gap-[4%] px-[6%] text-center" style={{ color: look === "sign" ? "#fff" : "#1d2b5c" }}>
-          {items.length > 0 && items.length <= 3 && Math.max(...items.map((it) => (it.t ?? "").length)) > 9 ? (
+          {items.length > 1 && items.length <= 4 && items.every((it) => !it.e && it.t) ? (
+            /* a few written items without pictures (four products to compare): a big grid of tiles */
+            <div className="grid w-full grid-cols-2 gap-[5%] px-[4%]">
+              {items.map((it, j) => (
+                <div key={j} className="lf-pop kv-font rounded-[3cqh] bg-white/70 py-[4%] text-center font-extrabold shadow-[0_6px_0_rgba(0,0,0,.08)]" style={{ animationDelay: `${0.3 + j * 0.4}s`, fontSize: u(Math.min(h * 0.13, (w * 0.4) / Math.max(4, (it.t ?? "").length) * 1.8)) }}><Mixed text={it.t ?? ""} /></div>
+              ))}
+            </div>
+          ) : items.length > 0 && items.length <= 3 && Math.max(...items.map((it) => (it.t ?? "").length)) > 9 ? (
             /* a short list of long lines (a price list, two readings of a sign): one line each, big */
             <div className="flex w-full flex-col items-stretch gap-[5%]">
               {items.map((it, j) => (
