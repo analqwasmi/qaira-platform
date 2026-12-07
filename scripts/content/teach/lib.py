@@ -50,10 +50,13 @@ def M(who, say, scene, title=None, stop=None, dur=None, set="class", pal=0):
     return s
 
 
-def X(who, say, kind, a, b, stop=None, dur=None, set="class"):
-    """a multiplication board: kind "mulz" (multiples of 10/100/1000: basic fact + zeros) or "lmul" (partial products)"""
+def X(who, say, kind, a, b=None, stop=None, dur=None, set="class"):
+    """an arithmetic board worked out in step with the voice: kind "mulz" (multiples of 10/100/1000: basic fact + zeros),
+    "lmul" (partial products), "divz" (dividing multiples of 10/100/1000), "ldiv" (long division, the four steps),
+    "cdiv" (estimating a quotient with compatible numbers) or "ops" (a = an expression, worked out in the order of
+    operations, e.g. X("teacher", "…", "ops", "4 + 6 × (5 − 2)"))"""
     s = S(set, who, say, stop=stop, dur=dur)
-    s["prop"] = dict(kind=kind, a=a, b=b)
+    s["prop"] = dict(kind=kind, a=a, **({"b": b} if b is not None else {}))
     return s
 
 

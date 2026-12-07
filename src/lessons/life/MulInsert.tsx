@@ -9,22 +9,22 @@ import type { ReactNode } from "react";
 
 export type MulProp = { kind: "mulz"; a: number; b: number } | { kind: "lmul"; a: number; b: number };
 
-const clamp = (v: number) => Math.max(0, Math.min(1, v));
-const ease = (v: number) => 1 - Math.pow(1 - clamp(v), 3);
-const T = ({ x, y, s, c = "#14213d", w = 900, children, o = 1, a = "middle", ltr = true }: { x: number; y: number; s: number; c?: string; w?: number; children: ReactNode; o?: number; a?: "middle" | "start" | "end"; ltr?: boolean }) => (
+export const clamp = (v: number) => Math.max(0, Math.min(1, v));
+export const ease = (v: number) => 1 - Math.pow(1 - clamp(v), 3);
+export const T = ({ x, y, s, c = "#14213d", w = 900, children, o = 1, a = "middle", ltr = true }: { x: number; y: number; s: number; c?: string; w?: number; children: ReactNode; o?: number; a?: "middle" | "start" | "end"; ltr?: boolean }) => (
   <text x={x} y={y} fontSize={s} fontWeight={w} fill={c} opacity={o} textAnchor={a} dominantBaseline="central" direction={ltr ? "ltr" : undefined} style={{ fontFamily: "inherit", unicodeBidi: ltr ? "isolate" : undefined }}>{children}</text>
 );
-const Panel = () => (
+export const Panel = () => (
   <>
     <rect y="-100" width="1600" height="1100" fill="#0b1220" opacity=".8" />
     <rect x="150" y="100" width="1300" height="540" rx="36" fill="#f7f4ec" />
     <rect x="150" y="100" width="1300" height="540" rx="36" fill="none" stroke="#e3dccb" strokeWidth="4" />
   </>
 );
-const ORANGE = "#e8590c", TEAL = "#0f9d8a", PINK = "#e8475f", BLUE = "#2563eb";
+export const ORANGE = "#e8590c", TEAL = "#0f9d8a", PINK = "#e8475f", BLUE = "#2563eb";
 
 /** a string of characters, one per cell, centred on cx (cells of width cw) */
-function Chars({ s, cx, y, cw, fs, color }: { s: string; cx: number; y: number; cw: number; fs: number; color: (ch: string, i: number) => string }) {
+export function Chars({ s, cx, y, cw, fs, color }: { s: string; cx: number; y: number; cw: number; fs: number; color: (ch: string, i: number) => string }) {
   const x0 = cx - (s.length * cw) / 2 + cw / 2;
   return <>{s.split("").map((ch, i) => <T key={i} x={x0 + i * cw} y={y} s={fs} c={color(ch, i)}>{ch}</T>)}</>;
 }
