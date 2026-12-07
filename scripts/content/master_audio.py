@@ -19,11 +19,16 @@ SUB = {"arabic": "اللغة العربية", "math": "الرياضيات", "isl
 ORDER = list(SUB)
 TERM = {1: "الأول", 2: "الثاني"}
 
-recorded = set()
+recorded, machine = set(), set()
 for p in glob.glob(f"{ROOT}/public/lessons/**/*.mp3", recursive=True):
     recorded.add(os.path.basename(p))
+for sub in ("film", "life", "voice"):            # made by scripts/film-audio.mjs (Azure), to be replaced by human voices
+    for p in glob.glob(f"{ROOT}/public/lessons/{sub}/*.mp3"): machine.add(os.path.basename(p)[:-4])
 def has(fid):
-    return f"{fid}.mp3" in recorded or f"{fid}.wav" in recorded or fid in recorded
+    fid = str(fid).replace(".mp3", "")
+    return fid not in machine and (f"{fid}.mp3" in recorded or f"{fid}.wav" in recorded or fid in recorded)
+def status(fid):
+    return "مسجّل" if has(fid) else "صوت آلي مؤقّت" if str(fid).replace(".mp3", "") in machine else "مطلوب"
 
 clips, quran, songs, summary = [], {}, [], []
 for d in sorted(glob.glob(SRC + "grade*-*-t*/")):
@@ -60,12 +65,19 @@ for d in sorted(glob.glob(SRC + "grade*-*-t*/")):
 
 # ---------------------------------------------------------------- films and English-in-Arabic (read from the lessons)
 CONTENT = ROOT + "/content/"
-WHO = {"dad": ("الأب", "رجل أردني دافئ، 35–45 سنة، لهجة أردنيّة طبيعيّة"),
-       "mom": ("الأم", "امرأة أردنيّة دافئة وحنونة، 30–40 سنة"),
+WHO = {"dad": ("الأب (أبو سامي)", "رجل أردني دافئ، 35–45 سنة، لهجة أردنيّة طبيعيّة"),
+       "mom": ("الأم (أم سامي)", "امرأة أردنيّة دافئة وحنونة، 30–40 سنة"),
        "teacher": ("المعلّمة", "معلّمة صوتها واضح ولطيف، 30 سنة تقريباً"),
        "boy": ("سامي", "ولد عمره 9 سنين تقريباً، حيوي ومرح"),
        "girl": ("ليان", "بنت عمرها 8 سنين تقريباً، ذكيّة وفرحانة"),
        "seller": ("البيّاع", "رجل أكبر سنّاً، 50–60 سنة، ودود وبشوش")}
+# «من حياتنا العملية» has its own family (crew b), so the two films never sound like the same people
+WHO_B = {"dad": ("أبو يزن", "رجل أردني، 40–50 سنة، صوت أعمق من أبو سامي، هادئ ومزوح"),
+         "mom": ("أم يزن", "امرأة أردنيّة، 35–45 سنة، صوتها حنون وواثق (غير صوت أم سامي)"),
+         "teacher": ("الأستاذ", "معلّم رجل، 30–40 سنة، صوت واضح ومشجّع"),
+         "boy": ("يزن", "ولد عمره 10 سنين تقريباً، فضولي وبيحب يسأل (غير صوت سامي)"),
+         "girl": ("جنى", "بنت عمرها 8 سنين تقريباً، مرحة وسريعة البديهة (غير صوت ليان)"),
+         "seller": ("أبو خليل (البيّاع)", "رجل كبير، 55–65 سنة، ودود وبشوش، لابس طاقيّة")}
 EMO_RE = re.compile(r"[\U0001F000-\U0001FFFF☀-➿⬀-⯿️‍♪]")
 def lesson_files(d):
     for f in sorted(os.listdir(d)):
@@ -74,28 +86,74 @@ def title_of(les):
     a = [s for s in les["steps"] if s["type"] in ("anim", "film")]
     return (a[0].get("title", "") if a else les.get("title", "")).replace("فيديو الدرس: ", "").replace("فيديو: ", "").replace("Video: ", "")
 
-films = []
+# the Fusha reading of a number, as src/lessons/voice/arnum.ts arWords says it
+_U = ["", "واحد", "اثنان", "ثلاثة", "أربعة", "خمسة", "ستة", "سبعة", "ثمانية", "تسعة", "عشرة", "أحد عشر", "اثنا عشر", "ثلاثة عشر",
+      "أربعة عشر", "خمسة عشر", "ستة عشر", "سبعة عشر", "ثمانية عشر", "تسعة عشر"]
+_T = ["", "", "عشرون", "ثلاثون", "أربعون", "خمسون", "ستون", "سبعون", "ثمانون", "تسعون"]
+_H = ["", "مئة", "مئتان", "ثلاثمئة", "أربعمئة", "خمسمئة", "ستمئة", "سبعمئة", "ثمانمئة", "تسعمئة"]
+def _b1000(n):
+    h, r, out = n // 100, n % 100, []
+    if h: out.append(_H[h])
+    if r: out.append(_U[r] if r < 20 else f"{_U[r % 10]} و{_T[r // 10]}" if r % 10 else _T[r // 10])
+    return " و".join(out)
+def _scale(k, one, two, few, acc, gen):
+    if k == 1: return one
+    if k == 2: return two
+    r = k % 100
+    if r in (1, 2): return f"{_b1000(k - r)} و{one if r == 1 else two}"
+    return f"{_b1000(k)} {few if 3 <= r <= 10 else acc if r >= 11 else gen}"
+def ar_words(n):
+    if n == 0: return "صفر"
+    m, th, r, out = n // 1000000, (n % 1000000) // 1000, n % 1000, []
+    if m: out.append(_scale(m, "مليون", "مليونان", "ملايين", "مليونًا", "مليون"))
+    if th: out.append(_scale(th, "ألف", "ألفان", "آلاف", "ألفًا", "ألف"))
+    if r: out.append(_b1000(r))
+    return " و".join(out)
+
+films, lessonfilm, newlines, renewed = [], [], [], set()
+import hashlib
+hsh = lambda t: hashlib.sha1(t.encode("utf-8")).hexdigest()[:14]
 for d in sorted(glob.glob(CONTENT + "grade*-*-t*/")):
     m = re.search(r"grade(\d)-(\w+)-t(\d)/$", d)
     if not m: continue
     g, s, t = int(m[1]), m[2], int(m[3])
     for f in lesson_files(d):
         les = json.load(open(d + f))
+        m2 = re.search(r"values \('lesson','([^']*)'", open(d + f[:-5] + ".sql").read())
+        ltitle = m2[1].replace("''", "'") if m2 else title_of(les)
+        if les.get("practiced"):                       # a renewed lesson: its old lines go, its new lines are listed whole
+            renewed.add((g, s, t, ltitle))
+            seen = set()
+            def line(text, where, kind):
+                if not text or text in seen: return
+                seen.add(text)
+                newlines.append(dict(fid=hsh(text), g=g, s=s, t=t, lesson=ltitle, where=where, text=EMO_RE.sub("", text).strip(), kind=kind))
+            for st in les["steps"]:
+                qs = [st["q"]] if st["type"] == "question" else st.get("questions", []) if st["type"] == "quiz" else \
+                     [sh["stop"] for sh in st.get("shots", []) if sh.get("stop")] if st["type"] in ("film", "life") else []
+                if st["type"] == "say": line(st.get("say") or st["text"], "بطاقة: " + st.get("title", ""), "card")
+                for q in qs:
+                    line(q.get("say") or q["prompt"], "سؤال" + (" (وقفة بالفيديو)" if st["type"] in ("film", "life") else ""), "q")
+                    if q["type"] == "saynum":
+                        newlines.append(dict(fid=hsh(f"saynum:{q['n']}"), g=g, s=s, t=t, lesson=ltitle, where=f"قراءة العدد {q['n']} (زرّ «كيف يُقرأ؟»)",
+                                             text=ar_words(q["n"]), kind="reading"))
         for st in les["steps"]:
             if st["type"] not in ("life", "film"): continue   # «من حياتنا العملية» and the lesson film itself
             shots = st["shots"]
+            cast = WHO_B if st.get("crew") == "b" else WHO
             for i, sh in enumerate(shots):
                 if not sh.get("say"): continue
-                name, voice = WHO.get(sh.get("who"), ("الراوي", "راوٍ دافئ"))
+                name, voice = cast.get(sh.get("who"), ("الراوي", "راوٍ دافئ"))
                 poses = " ".join(c.get("pose", "") for c in sh.get("cast", []))
                 tone = ("سؤال لطيف للطفل، وقفة صغيرة بعده" if sh.get("stop") else
                         "فرح واحتفال، نهاية حلوة" if i == len(shots) - 1 or "cheer" in poses else
                         "حديث طبيعي كأنه مشهد حقيقي، مش قراءة")
                 mixed = bool(re.search(r"[A-Za-z]{2,}", sh["say"]))
-                films.append(dict(fid=sh.get("id") or f"lf-{g}-{s}-{t}-{f[:-5]}-{i+1:02d}", g=g, s=s, t=t, lesson=title_of(les), film=st.get("title", ""),
-                                  who=name, voice=voice, text=sh["say"], tone=tone,
-                                  lang="لهجة أردنيّة + كلمات إنجليزيّة (بلكنة إنجليزيّة سليمة)" if mixed else "لهجة أردنيّة"))
-for x in films: x["done"] = has(x["fid"])
+                (lessonfilm if st["type"] == "film" else films).append(
+                    dict(fid=sh.get("id") or f"lf-{g}-{s}-{t}-{f[:-5]}-{i+1:02d}", g=g, s=s, t=t, lesson=ltitle, film=st.get("title", ""),
+                         who=name, voice=voice, text=sh["say"], tone=tone,
+                         lang="لهجة أردنيّة + كلمات إنجليزيّة (بلكنة إنجليزيّة سليمة)" if mixed else "لهجة أردنيّة"))
+for x in films + lessonfilm + newlines: x["done"] = has(x["fid"]); x["st"] = status(x["fid"])
 
 ENAR = ROOT + "/scripts/content/en-ar/orig/"
 enar, gone = [], set()
@@ -123,12 +181,35 @@ for d in sorted(glob.glob(CONTENT + "grade*-english-t*/")):
 for x in enar: x["done"] = has(x["fid"])
 obsolete = sum(1 for c in clips if c.get("obsolete"))
 clips = [c for c in clips if not c.get("obsolete")]
+
+# ---------------------------------------------------------------- what to record now, what waits, what is dropped
+# Every lesson video is being remade as a full «فيديو الدرس» film (each lesson its own story), so the old video
+# narration and its stops are dropped; the cards after the video are reworked with it, so they wait. Questions, choices,
+# passages, labs, English words, Quran, songs and praise stay as they are: record them now.
+def plan(c):
+    w = str(c["where"] or "")
+    if c["s"] == "english":
+        parts = [p.strip() for p in w.split("·")]
+        k = parts[-1].split(" ")[0] if len(parts) > 1 else ""
+    else:
+        k = w.split(":")[0].split(" ")[0]
+    return "old" if k in ("فيديو", "وقفة") else "card" if k == "بطاقة" else "now"
+def renewed_lesson(c):
+    return any((c["g"], c["s"], c["t"]) == (g, s_, t) and title and title in str(c["lesson"] or "") for g, s_, t, title in renewed)
+for c in clips: c["plan"] = "renewed" if renewed_lesson(c) else plan(c)
+now = [c for c in clips if c["plan"] == "now"]
+wait = [c for c in clips if c["plan"] == "card"] + [dict(x, fid=x["fid"], s="english", unit=None, lang="لهجة أردنيّة + إنجليزي", voice="المعلّمة", tone="شرح لطيف وواضح", notes="", plan="card") for x in enar if x["where"] == "بطاقة"]
+dropped = [c for c in clips if c["plan"] in ("old", "renewed")]
+dropped_enar = sum(1 for x in enar if x["where"] != "بطاقة")
 for x in summary:
-    x["n"] = sum(1 for c in clips if (c["g"], c["s"], c["t"]) == (x["g"], x["s"], x["t"]))
-    x["rec"] = sum(1 for c in clips if (c["g"], c["s"], c["t"]) == (x["g"], x["s"], x["t"]) and c["done"])
+    k = (x["g"], x["s"], x["t"])
+    x["n"] = sum(1 for c in now if (c["g"], c["s"], c["t"]) == k)
+    x["rec"] = sum(1 for c in now if (c["g"], c["s"], c["t"]) == k and c["done"])
+    x["wait"] = sum(1 for c in wait if (c["g"], c["s"], c["t"]) == k)
+    x["drop"] = sum(1 for c in dropped if (c["g"], c["s"], c["t"]) == k)
 
 key = lambda c: (c["g"], c["t"], ORDER.index(c["s"]) if c["s"] in ORDER else 9)
-clips.sort(key=lambda c: (key(c), c["fid"]))
+for L in (now, wait, dropped, films, lessonfilm, newlines): L.sort(key=lambda c: (key(c), c["fid"]))
 summary.sort(key=key)
 
 # ---------------------------------------------------------------- workbook
@@ -136,8 +217,10 @@ wb = openpyxl.Workbook()
 RTL = lambda ws: setattr(ws.sheet_view, "rightToLeft", True)
 H = Font(bold=True, color="FFFFFF", size=12); HF = PatternFill("solid", fgColor="1F7A4D")
 DONE = PatternFill("solid", fgColor="E3F4E8"); TODO = PatternFill("solid", fgColor="FFF4E0")
+AUTO = PatternFill("solid", fgColor="E8F0FF"); GREY = PatternFill("solid", fgColor="F1F1F1")
 thin = Border(bottom=Side(style="thin", color="DDDDDD"))
 WR = Alignment(wrap_text=True, vertical="top")
+FILL = {"مسجّل": DONE, "مطلوب": TODO, "صوت آلي مؤقّت": AUTO}
 
 def table(ws, cols, data, widths, fill=None):
     ws.append(cols)
@@ -154,65 +237,89 @@ def table(ws, cols, data, widths, fill=None):
         for c in row: c.alignment = WR; c.border = thin
     ws.freeze_panes = "A2"; ws.auto_filter.ref = ws.dimensions; RTL(ws)
 
-total = len(clips) + len(films) + len(enar); rec = sum(c["done"] for c in clips) + sum(x["done"] for x in films) + sum(x["done"] for x in enar)
-fus = sum(1 for c in clips if c["lang"] and "فصحى" in str(c["lang"])); jo = sum(1 for c in clips if c["lang"] and "لهج" in str(c["lang"])); en = sum(1 for c in clips if c["s"] == "english")
+JO = re.compile(r"(يلّا|يلا |رح |شو |هلّق|كمان|منيح|بدّك|بدك|إنت|يا هلا|برافو|هيك|هاد |هاي |بنقرأ|بنتعلّم|خلّي|عشان|يعطيك العافية)")
+qs = sorted(quran.values(), key=lambda q: q["f"])
+groups = [("التسجيلات الأساسيّة (أسئلة، خيارات، قطع، مختبرات، إنجليزي)", now), ("أفلام «من حياتنا العملية»", films),
+          ("فيديو الدرس الجديد", lessonfilm), ("تمارين وبطاقات الدروس المجدّدة", newlines)]
+total_now = sum(len(L) for _, L in groups) + len(qs) + len(songs) + len(praise)
+rec_now = sum(sum(1 for x in L if x["done"]) for _, L in groups) + sum(q["done"] for q in qs) + sum(x["done"] for x in songs) + sum(1 for r in praise if has(r[0]))
+auto_now = sum(sum(1 for x in L if x.get("st") == "صوت آلي مؤقّت") for _, L in groups)
+n_renewed = len(renewed)
 
-ws = wb.active; ws.title = "اقرأني أوّلاً"; RTL(ws); ws.column_dimensions["A"].width = 120
+ws = wb.active; ws.title = "اقرأني أوّلاً"; RTL(ws); ws.column_dimensions["A"].width = 125
 lines = [
-    ("القائمة الشاملة لكل التسجيلات الصوتيّة — الصفوف ١ إلى ٤، كل المواد، الفصلين", "t"),
+    ("ملف الصوت الشامل بعد التعديل — الصفوف ١ إلى ٤، كل المواد، الفصلين", "t"),
     ("", None),
-    (f"المجموع الآن: {total:,} تسجيلاً   ·   مسجّل وجاهز: {rec:,}   ·   باقي: {total - rec:,}", "b"),
-    (f"• جمل أفلام «من حياتنا العملية»: {len(films):,} جملة (ورقة «أفلام من حياتنا العملية»)، لكل شخصيّة صوت ثابت.", None),
-    (f"• شرح دروس الإنجليزي صار بالعربي: {len(enar):,} جملة جديدة (ورقة «شرح الإنجليزي بالعربي»). شلنا {obsolete:,} جملة إنجليزيّة قديمة ما عادت مستعملة.", None),
-    (f"• شرح الدروس: بالفصحى {fus:,}، باللهجة الأردنيّة {jo:,}، بالإنجليزيّة {en - obsolete:,}. وفوقهم {len(quran)} تلاوة قرآن و{len(songs)} أغنية و{len(praise)} عبارة مديح عامّة.", None),
-    ("• الملف فيه كل المواد للصفوف ١–٤ بالفصلين الأوّل والثاني. أرقام ملفّات الفصل الأوّل بتبدأ ببادئة المادّة والصف (مثل ar4- أو ma3-) فما بتتعارض مع الفصل الثاني.", None),
-    ("• اللون الأخضر = مسجّل وموجود على المنصّة. البرتقالي = لسّا مطلوب.", None),
+    (f"سجّل الآن: {total_now:,} تسجيلاً   ·   مسجّل وجاهز: {rec_now:,}   ·   باقي: {total_now - rec_now:,}", "b"),
+    (f"انتظر (لا تسجّل هلّق): {len(wait):,} بطاقة   ·   انلغى (لا تسجّله أبداً): {len(dropped) + dropped_enar:,} سطر", "b"),
+    ("", None),
+    ("شو تغيّر؟", "b"),
+    ("• فيديو كل درس صار فيلم كامل بيشرح الدرس كلّه بقصّة خاصّة فيه (ورقة «٣ فيديو الدرس الجديد»). لهيك جمل الفيديوهات القديمة ووقفاتها انلغت، لا تسجّلها.", None),
+    ("• البطاقات (صفحات الشرح بعد الفيديو) عم تتحدّث مع كل فيلم جديد، فمنها اللي بينشال ومنها اللي بيتغيّر. لهيك هي بورقة «انتظر»: لا تسجّلها هلّق.", None),
+    (f"• الدروس اللي خلص تجديدها ({n_renewed} لحدّ الآن) جملها كلها بورقتين: «٣ فيديو الدرس الجديد» و«٤ تمارين الدروس المجدّدة»، وجملها القديمة انشالت.", None),
+    ("• «من حياتنا العملية» صار إلها عيلة تانية غير عيلة فيديو الدرس: أبو يزن، أم يزن، يزن، جنى، الأستاذ (معلّم رجل)، وأبو خليل البيّاع. كل شخصيّة إلها صوت ثابت بكل الأفلام.", None),
+    ("• بعد كل دفعة دروس بخلّصها ببعتلك نسخة محدّثة من هالملف، وبتلاقي الجديد بأوراق ٣ و٤ و«انتظر».", None),
+    ("", None),
+    ("الألوان والحالة", "b"),
+    ("• أخضر «مسجّل» = في تسجيل بشري على المنصّة.   برتقالي «مطلوب» = لسّا ما انسجّل.", None),
+    ("• أزرق «صوت آلي مؤقّت» = في صوت آلي (Azure) شغّال هلّق عشان العرض، وتسجيلك بيحلّ محلّه بنفس اسم الملف.", None),
     ("", None),
     ("طريقة التسجيل", "b"),
-    ("١. ملف واحد لكل سطر. اسم الملف = «رقم الملف» بالضبط (مثلاً t0001.mp3 أو .wav). هيك بينربط كل ملف بمكانه تلقائياً.", None),
-    ("٢. عمود «الصوت» بيحدّد مين بيقرأ، وعمود «النبرة والمشاعر» بيحدّد الإحساس. «ملاحظات النطق» مهمّة للأسماء والمصطلحات.", None),
-    ("٣. الفصحى بتشكيل كامل وبوضوح وبطء مناسب للطفل. اللهجة الأردنيّة طبيعيّة ودافئة كأنك بتحكي مع طفل.", None),
+    ("١. ملف واحد لكل سطر. اسم الملف = «رقم الملف» بالضبط (مثلاً ma4-0007.mp3 أو fm-g4-math-t1-u1-01-place-value-05.mp3). هيك بينربط كل ملف بمكانه تلقائياً.", None),
+    ("٢. عمود «الصوت» أو «الشخصيّة» بيحدّد مين بيقرأ، وعمود «النبرة» بيحدّد الإحساس.", None),
+    ("٣. الفصحى بتشكيل كامل وبوضوح وبطء مناسب للطفل. اللهجة الأردنيّة طبيعيّة ودافئة كأنها مشهد حقيقي، مش قراءة.", None),
     ("٤. تلاوات القرآن بصوت قارئ متقن (أو من تسجيل قارئ معروف مرخّص)، وما بتنقرأ أي آية ضمن الجمل العاديّة.", None),
     ("٥. ابعثلي الملفّات مضغوطة لكل مادّة أو لكل صف، وأنا بحطّها بمكانها وبحدّث هالقائمة.", None),
     ("", None),
     ("الأوراق", "b"),
-    ("• «ملخّص المواد»: كل صف ومادّة وفصل، كم تسجيل، كم مسجّل، ونطاق أرقام الملفّات.", None),
-    ("• «كل التسجيلات»: كل سطر مطلوب، مع الصف والمادّة والفصل. استعمل الفلتر بأوّل سطر لتختار صف أو مادّة أو «باقي».", None),
-    ("• «أفلام من حياتنا العملية»: كل جملة بالأفلام، مع الشخصيّة والصوت والنبرة. الأصوات: الأب، الأم، المعلّمة، سامي (ولد 9 سنين)، ليان (بنت 8 سنين)، البيّاع. نفس الشخص بيسجّل نفس الشخصيّة بكل الأفلام.", None),
-    ("• «شرح الإنجليزي بالعربي»: الشرح باللهجة الأردنيّة، والكلمات والجمل الإنجليزيّة جوّا السطر بتنقرأ بلكنة إنجليزيّة سليمة.", None),
-    ("• «تلاوات القرآن» و«الأغاني» و«عبارات المديح».", None),
+    ("• «ملخّص المواد»: لكل صف ومادّة وفصل: كم سطر تسجّل الآن، كم مسجّل، كم بينتظر، كم انلغى.", None),
+    ("• «١ سجّل الآن»: الأسئلة والخيارات والقطع والمختبرات وكلمات الإنجليزي. استعمل الفلتر بأوّل سطر لتختار صف أو مادّة.", None),
+    ("• «٢ من حياتنا العملية»: كل جمل الأفلام بالعيلة الجديدة، مع الشخصيّة والصوت والنبرة.", None),
+    ("• «٣ فيديو الدرس الجديد»: جمل أفلام الدروس الجديدة. عيلة سامي: سامي (ولد 9 سنين)، ليان (بنت 8 سنين)، المعلّمة، الأب، الأم.", None),
+    ("• «٤ تمارين الدروس المجدّدة»: أسئلة وبطاقات الدروس اللي خلص تجديدها، وقراءة الأعداد لتمرين «أقرأ بصوتي». كلها فصحى.", None),
+    ("• «تلاوات القرآن» و«الأغاني» و«عبارات المديح»: سجّلها الآن.", None),
+    ("• «انتظر» و«انلغى»: للعلم فقط.", None),
 ]
 for txt, st in lines:
     ws.append([txt]); c = ws.cell(ws.max_row, 1); c.alignment = Alignment(wrap_text=True, vertical="top")
     if st == "t": c.font = Font(bold=True, size=16, color="1F7A4D")
     elif st == "b": c.font = Font(bold=True, size=13)
 
+def cnt(L, done=None):
+    return len(L) if done is None else sum(1 for x in L if x["done"])
 ws = wb.create_sheet("ملخّص المواد")
-table(ws, ["الصف", "الفصل", "المادّة", "عدد التسجيلات", "مسجّل", "باقي", "من", "إلى"],
-      [[GR[x["g"]], TERM[x["t"]], SUB.get(x["s"], x["s"]), x["n"], x["rec"], x["n"] - x["rec"], x["first"], x["last"]] for x in summary]
-      + [["كل الصفوف", "", "أفلام من حياتنا العملية", len(films), sum(x["done"] for x in films), len(films) - sum(x["done"] for x in films), "", ""],
-         ["كل الصفوف", "", "شرح الإنجليزي بالعربي", len(enar), 0, len(enar), "", ""],
-         ["المجموع", "", "", total, rec, total - rec, "", ""]],
-      [10, 10, 22, 14, 10, 10, 10, 10], fill=lambda i: DONE if i < len(summary) and summary[i]["rec"] == summary[i]["n"] else None)
+table(ws, ["الصف", "الفصل", "المادّة", "سجّل الآن", "مسجّل", "باقي", "انتظر", "انلغى", "من", "إلى"],
+      [[GR[x["g"]], TERM[x["t"]], SUB.get(x["s"], x["s"]), x["n"], x["rec"], x["n"] - x["rec"], x["wait"], x["drop"], x["first"], x["last"]] for x in summary]
+      + [["كل الصفوف", "", "من حياتنا العملية", len(films), cnt(films, 1), len(films) - cnt(films, 1), "", "", "", ""],
+         ["كل الصفوف", "", "فيديو الدرس الجديد", len(lessonfilm), cnt(lessonfilm, 1), len(lessonfilm) - cnt(lessonfilm, 1), "", "", "", ""],
+         ["كل الصفوف", "", "تمارين الدروس المجدّدة", len(newlines), cnt(newlines, 1), len(newlines) - cnt(newlines, 1), "", "", "", ""],
+         ["كل الصفوف", "", "تلاوات القرآن + الأغاني + المديح", len(qs) + len(songs) + len(praise), sum(q["done"] for q in qs) + sum(x["done"] for x in songs) + sum(1 for r in praise if has(r[0])), "", "", "", "", ""],
+         ["كل الصفوف", "", "شرح الإنجليزي بالعربي", "", "", "", sum(1 for x in enar if x["where"] == "بطاقة"), dropped_enar, "", ""],
+         ["المجموع", "", "", total_now, rec_now, total_now - rec_now, len(wait), len(dropped) + dropped_enar, "", ""]],
+      [10, 10, 26, 12, 10, 10, 10, 10, 10, 10], fill=lambda i: DONE if i < len(summary) and summary[i]["n"] and summary[i]["rec"] == summary[i]["n"] else None)
 
-ws = wb.create_sheet("كل التسجيلات")
+ws = wb.create_sheet("١ سجّل الآن")
 table(ws, ["رقم الملف", "الصف", "الفصل", "المادّة", "الوحدة", "الدرس", "النص المطلوب قراءته", "اللغة", "الصوت", "النبرة والمشاعر", "ملاحظات النطق", "أين يظهر", "الحالة"],
-      [[c["fid"], GR[c["g"]], TERM[c["t"]], SUB.get(c["s"], c["s"]), c["unit"], c["lesson"], c["text"], c["lang"], c["voice"], c["tone"], c["notes"], c["where"], "مسجّل" if c["done"] else "مطلوب"] for c in clips],
-      [10, 8, 8, 16, 7, 22, 60, 11, 22, 26, 26, 24, 9], fill=lambda i: DONE if clips[i]["done"] else TODO)
+      [[c["fid"], GR[c["g"]], TERM[c["t"]], SUB.get(c["s"], c["s"]), c["unit"], c["lesson"], c["text"], c["lang"], c["voice"], c["tone"], c["notes"], c["where"], "مسجّل" if c["done"] else "مطلوب"] for c in now],
+      [10, 8, 8, 16, 7, 22, 60, 11, 22, 26, 26, 24, 9], fill=lambda i: DONE if now[i]["done"] else TODO)
 
-ws = wb.create_sheet("أفلام من حياتنا العملية")
-films.sort(key=lambda x: (key(x), x["fid"]))
+ws = wb.create_sheet("٢ من حياتنا العملية")
 table(ws, ["رقم الملف", "الصف", "الفصل", "المادّة", "الدرس", "الفيلم", "الشخصيّة", "الصوت", "النص المطلوب قراءته", "اللغة", "النبرة والمشاعر", "الحالة"],
-      [[x["fid"], GR[x["g"]], TERM[x["t"]], SUB.get(x["s"], x["s"]), x["lesson"], x["film"], x["who"], x["voice"], x["text"], x["lang"], x["tone"], "مسجّل" if x["done"] else "مطلوب"] for x in films],
-      [34, 8, 8, 16, 24, 22, 10, 30, 60, 18, 26, 9], fill=lambda i: DONE if films[i]["done"] else TODO)
+      [[x["fid"], GR[x["g"]], TERM[x["t"]], SUB.get(x["s"], x["s"]), x["lesson"], x["film"], x["who"], x["voice"], x["text"], x["lang"], x["tone"], x["st"]] for x in films],
+      [34, 8, 8, 16, 24, 22, 14, 34, 60, 18, 26, 12], fill=lambda i: FILL[films[i]["st"]])
 
-ws = wb.create_sheet("شرح الإنجليزي بالعربي")
-table(ws, ["رقم الملف", "الصف", "الفصل", "الدرس", "أين يظهر", "النص المطلوب قراءته", "الصوت", "النبرة", "الحالة"],
-      [[x["fid"], GR[x["g"]], TERM[x["t"]], x["lesson"], x["where"], x["text"], "المعلّمة: عربي أردني دافئ، والإنجليزي بلكنة سليمة", "شرح لطيف وواضح لطفل، ببطء", "مسجّل" if x["done"] else "مطلوب"] for x in enar],
-      [12, 8, 8, 26, 14, 70, 34, 26, 9], fill=lambda i: DONE if enar[i]["done"] else TODO)
+ws = wb.create_sheet("٣ فيديو الدرس الجديد")
+table(ws, ["رقم الملف", "الصف", "الفصل", "المادّة", "الدرس", "الفيلم", "الشخصيّة", "الصوت", "النص المطلوب قراءته", "اللغة", "النبرة والمشاعر", "الحالة"],
+      [[x["fid"], GR[x["g"]], TERM[x["t"]], SUB.get(x["s"], x["s"]), x["lesson"], x["film"], x["who"], x["voice"], x["text"], x["lang"], x["tone"], x["st"]] for x in lessonfilm],
+      [34, 8, 8, 16, 24, 22, 14, 34, 60, 18, 26, 12], fill=lambda i: FILL[lessonfilm[i]["st"]])
+
+ws = wb.create_sheet("٤ تمارين الدروس المجدّدة")
+table(ws, ["رقم الملف", "الصف", "الفصل", "المادّة", "الدرس", "أين يظهر", "النص المطلوب قراءته", "اللغة", "الصوت", "النبرة", "الحالة"],
+      [[x["fid"], GR[x["g"]], TERM[x["t"]], SUB.get(x["s"], x["s"]), x["lesson"], x["where"], x["text"], "لهجة أردنيّة" if JO.search(x["text"]) else "فصحى",
+        "المعلّمة (صوت دافئ وواضح)", "قراءة الأعداد ببطء ووضوح" if x["kind"] == "reading" else "تشجيع وسؤال لطيف للطفل" if x["kind"] == "q" else "شرح لطيف قصير", x["st"]] for x in newlines],
+      [16, 8, 8, 16, 24, 26, 60, 8, 24, 24, 12], fill=lambda i: FILL[newlines[i]["st"]])
 
 ws = wb.create_sheet("تلاوات القرآن")
-qs = sorted(quran.values(), key=lambda q: q["f"])
 table(ws, ["اسم الملف", "السورة", "الآية", "نصّ الآية (الرسم العثماني)", "ملاحظة", "أوّل درس تظهر فيه", "الحالة"],
       [[q["f"], q["sura"], q["aya"], q["text"], q["note"], q["first"], "مسجّل" if q["done"] else "مطلوب"] for q in qs],
       [16, 12, 7, 70, 30, 34, 9], fill=lambda i: DONE if qs[i]["done"] else TODO)
@@ -226,7 +333,18 @@ ws = wb.create_sheet("عبارات المديح")
 table(ws, ["رقم الملف", "النص", "اللغة", "الصوت", "النبرة", "ملاحظات", "الحالة"],
       [[r[0], r[3], r[4], r[5], r[6], r[7], "مسجّل" if has(r[0]) else "مطلوب"] for r in praise], [12, 30, 14, 26, 30, 40, 9])
 
-path = OUT + "كل-التسجيلات-الصفوف-١-٤-الفصلين.xlsx"
+ws = wb.create_sheet("انتظر")
+table(ws, ["رقم الملف", "الصف", "الفصل", "المادّة", "الدرس", "النص (ممكن يتغيّر)", "أين يظهر", "ليش ننتظر"],
+      [[c["fid"], GR[c["g"]], TERM[c["t"]], SUB.get(c["s"], c["s"]), c["lesson"], c["text"], c["where"], "بطاقة بتتحدّث مع فيديو الدرس الجديد"] for c in wait],
+      [12, 8, 8, 16, 24, 60, 26, 30], fill=lambda i: GREY)
+
+ws = wb.create_sheet("انلغى")
+table(ws, ["رقم الملف", "الصف", "الفصل", "المادّة", "الدرس", "النص", "أين كان", "السبب"],
+      [[c["fid"], GR[c["g"]], TERM[c["t"]], SUB.get(c["s"], c["s"]), c["lesson"], c["text"], c["where"],
+        "الدرس تجدّد: جمله الجديدة بورقتي ٣ و٤" if c["plan"] == "renewed" else "الفيديو القديم انلغى، بدله فيلم الدرس الجديد"] for c in dropped],
+      [12, 8, 8, 16, 24, 60, 26, 34], fill=lambda i: GREY)
+
+path = OUT + "ملف-الصوت-الشامل-بعد-التعديل-الصفوف-١-٤.xlsx"
 wb.save(path)
-print(path, total, rec, len(quran), len(songs), len(praise), "films", len(films), "enar", len(enar), "obsolete", obsolete)
-for x in summary: print(x["g"], x["s"], x["t"], x["n"], x["rec"])
+print(path, "now", total_now, "rec", rec_now, "auto", auto_now, "wait", len(wait), "dropped", len(dropped), dropped_enar,
+      "films", len(films), "lessonfilm", len(lessonfilm), "newlines", len(newlines), "renewed", renewed)
