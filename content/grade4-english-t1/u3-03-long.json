@@ -13,83 +13,183 @@
    "emoji": "📏"
   },
   {
-   "type": "anim",
-   "title": "Video: Come and find out!",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: تصويتُ الرحلة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Long words",
-     "say": "الكلمات القصيرة بناخذ er، والطويلة بناخذ more: Short words take -er. Long words take more!",
-     "emoji": "📏",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "رحلة الصف قرّبت! كل واحد بيوصف المكان اللي بيحبّه، وبعدين منصوّت.",
+     "cast": [
       {
-       "emoji": "🎢",
-       "text": "exciting"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🧐",
-       "text": "interesting"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "😋",
-       "text": "delicious"
-      },
-      {
-       "emoji": "🌸",
-       "text": "beautiful"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
-     "say": "مثير، ممتع، طيّب، جميل: exciting, interesting, delicious, beautiful.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🗳️",
+      "t": "the class vote"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u3-03-long-01"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "كلمات الوصف: exciting مثير، interesting ممتع ومفيد، delicious لذيذ، beautiful جميل، boring مملّ، colourful ملوّن، dangerous خطير، difficult صعب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 26,
      "stop": {
-      "id": "g4en1-long-v1",
       "type": "choice",
-      "prompt": "🎢 = ?",
+      "prompt": "🌈 Which word?",
       "options": [
        {
-        "text": "exciting"
+        "text": "colourful"
        },
        {
         "text": "boring"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g4en1-long-w-colourful"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🎢",
+        "w": "exciting",
+        "m": "مثير"
+       },
+       {
+        "e": "🧐",
+        "w": "interesting",
+        "m": "ممتع"
+       },
+       {
+        "e": "😋",
+        "w": "delicious",
+        "m": "لذيذ"
+       },
+       {
+        "e": "🌸",
+        "w": "beautiful",
+        "m": "جميل"
+       },
+       {
+        "e": "😴",
+        "w": "boring",
+        "m": "مملّ"
+       },
+       {
+        "e": "🌈",
+        "w": "colourful",
+        "m": "ملوّن"
+       },
+       {
+        "e": "⚠️",
+        "w": "dangerous",
+        "m": "خطير"
+       },
+       {
+        "e": "🧗",
+        "w": "difficult",
+        "m": "صعب"
+       }
+      ],
+      "title": "adjectives"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u3-03-long-02"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "boy",
+     "say": "أنا بدّي مدينة الألعاب! It's exciting-er! يعني أكثر إثارة!",
+     "cast": [
       {
-       "emoji": "😴",
-       "text": "boring"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🌈",
-       "text": "colourful"
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
       },
       {
-       "emoji": "⚠️",
-       "text": "dangerous"
-      },
-      {
-       "emoji": "🧗",
-       "text": "difficult"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
       }
      ],
-     "say": "مملّ، ملوّن، خطير، صعب: boring, colourful, dangerous, difficult."
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u3-03-long-03"
     },
     {
-     "kind": "title",
-     "text": "More exciting",
-     "say": "السباحة أكثر إثارة من المشي: Swimming is more exciting than walking.",
-     "emoji": "🏊",
+     "set": "class",
+     "who": "teacher",
+     "say": "لا يا سامي! الكلمات الطويلة ما بنزيدلها er، منحطّ قبلها more: more exciting than. وللأكثر بين الكل: the most exciting.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
      "stop": {
-      "id": "g4en1-long-v2",
       "type": "choice",
-      "prompt": "Swimming is ___ exciting than walking.",
+      "prompt": "Climbing is ___ difficult than swimming.",
       "options": [
        {
         "text": "more"
@@ -98,15 +198,312 @@
         "text": "most"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g4en1-long-more"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "The funfair is more exciting than the museum.",
+        "hl": [
+         "more",
+         "than"
+        ],
+        "m": "مدينةُ الألعابِ أكثرُ إثارةً من المتحف.",
+        "e": "🎢"
+       },
+       {
+        "t": "The museum is more interesting than the zoo.",
+        "hl": [
+         "more",
+         "than"
+        ],
+        "m": "المتحفُ أكثرُ إمتاعاً من حديقةِ الحيوان.",
+        "e": "🏛️"
+       },
+       {
+        "t": "Dana is the most beautiful place in Jordan!",
+        "hl": [
+         "the",
+         "most"
+        ],
+        "m": "ضانا أجملُ مكانٍ في الأردنّ!",
+        "e": "🌸"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u3-03-long-04"
     },
     {
-     "kind": "title",
-     "text": "The most exciting",
-     "say": "عمّان أكثر مدينة مثيرة بالعالم: Amman is the most exciting city in the world!",
-     "emoji": "🏙️",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "القاعدة: الكلمة القصيرة بتاخد er، والطويلة بتاخد more.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "✏️",
+        "t": "-er"
+       },
+       {
+        "e": "➕",
+        "t": "more …"
+       }
+      ],
+      "items": [
+       {
+        "e": "⬆️",
+        "t": "high → higher",
+        "b": 0
+       },
+       {
+        "e": "🎢",
+        "t": "exciting → more exciting",
+        "b": 1
+       },
+       {
+        "e": "⬇️",
+        "t": "deep → deeper",
+        "b": 0
+       },
+       {
+        "e": "🌸",
+        "t": "beautiful → more beautiful",
+        "b": 1
+       },
+       {
+        "e": "🛍️",
+        "t": "big → bigger",
+        "b": 0
+       },
+       {
+        "e": "⚠️",
+        "t": "dangerous → more dangerous",
+        "b": 1
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u3-03-long-05"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وأنا بقول: the Dead Sea is more interesting! بنطفي عالمي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u3-03-long-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يلّا نعدّ الأصوات: مين المكان الأكثر إثارة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "Which place is the most exciting? (12 votes)",
+      "options": [
+       {
+        "text": "the funfair"
+       },
+       {
+        "text": "the museum"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-long-f1"
+     },
+     "prop": {
+      "kind": "cmp",
+      "items": [
+       {
+        "e": "🏛️",
+        "t": "museum",
+        "v": 6
+       },
+       {
+        "e": "🌊",
+        "t": "Dead Sea",
+        "v": 9
+       },
+       {
+        "e": "🎢",
+        "t": "funfair",
+        "v": 12
+       }
+      ],
+      "forms": [
+       "exciting",
+       "more exciting than",
+       "the most exciting"
+      ],
+      "pair": [
+       1,
+       0
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u3-03-long-07"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "يس! The funfair is the most exciting place!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u3-03-long-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بس تذكّروا: The rollercoaster is dangerous. لازم نسمع التعليمات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "Chocolate ice cream is ___ than vanilla.",
+      "options": [
+       {
+        "text": "more delicious"
+       },
+       {
+        "text": "the most delicious"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-long-choc"
+     },
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u3-03-long-09"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "والمرّة الجاية: the Dead Sea!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌊",
+      "t": "next time!"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u3-03-long-10"
     }
    ]
   },
@@ -300,27 +697,26 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "exciting 🎢   interesting 🧐   delicious 😋   beautiful 🌸\nboring 😴   colourful 🌈   dangerous ⚠️   difficult 🧗",
-   "title": "New words: adjectives",
-   "emoji": "🌈",
-   "say": "صفات طويلة: exciting مثير، interesting ممتع، delicious طيّب، beautiful جميل، boring مملّ، colourful ملوّن، dangerous خطير، difficult صعب."
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g4en1-long-p1",
+    "prompt": "Choose the words.",
+    "sentence": "The Dead Sea is ___ interesting place in Jordan.",
+    "options": [
+     "the most",
+     "more"
+    ],
+    "answer": 0
+   }
   },
   {
    "type": "question",
    "q": {
-    "type": "choice",
-    "prompt": "🌈 Which word?",
-    "options": [
-     {
-      "text": "colourful"
-     },
-     {
-      "text": "boring"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en1-long-w-colourful"
+    "type": "truefalse",
+    "id": "g4en1-long-p2",
+    "prompt": "We say «more higher».",
+    "answer": false
    }
   },
   {
@@ -339,13 +735,6 @@
     "answer": 0,
     "id": "g4en1-long-w-dangerous"
    }
-  },
-  {
-   "type": "say",
-   "text": "Swimming is more exciting than walking.\nAmman is the most exciting city in the world!",
-   "title": "Grammar: more … than, the most …",
-   "emoji": "✏️",
-   "say": "مع الكلمات الطويلة ما بنزيد er، بنحطّ قبلها more، وللأكثر the most. اسمع: Swimming is more exciting than walking. Amman is the most exciting city in the world!"
   },
   {
    "type": "lab",
@@ -442,20 +831,6 @@
    "type": "question",
    "q": {
     "type": "fill",
-    "prompt": "Climbing is ___ difficult than swimming.",
-    "sentence": "Climbing is ___ difficult than swimming.",
-    "options": [
-     "more",
-     "most"
-    ],
-    "answer": 0,
-    "id": "g4en1-long-more"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "fill",
     "prompt": "This is the ___ beautiful island.",
     "sentence": "This is the ___ beautiful island.",
     "options": [
@@ -465,13 +840,6 @@
     "answer": 0,
     "id": "g4en1-long-most"
    }
-  },
-  {
-   "type": "say",
-   "text": "♪ Where's the highest mountain? Where's the deepest sea?\nWhere's the widest river? Come and find out with me!\nWhat's the most beautiful island? What's the most dangerous sea? ♪",
-   "title": "Song: Come and find out!",
-   "emoji": "🎵",
-   "say": "يلّا نغنّي: Where's the highest mountain? Where's the deepest sea? Where's the widest river? Come and find out with me! What's the most beautiful island? What's the most dangerous sea?"
   },
   {
    "type": "question",
@@ -491,29 +859,6 @@
    }
   },
   {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "Chocolate ice cream is ___ than vanilla.",
-    "options": [
-     {
-      "text": "more delicious"
-     },
-     {
-      "text": "the most delicious"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en1-long-choc"
-   }
-  },
-  {
-   "type": "say",
-   "text": "رائع! شو أكثر مكان مثير بتعرفه؟",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
    "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
@@ -527,14 +872,6 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g4-english-t1-u3-03-long-pop0",
     "rounds": [
-     {
-      "q": "🌈 Which word?",
-      "options": [
-       "colourful",
-       "boring"
-      ],
-      "answer": 0
-     },
      {
       "q": "🦈 Which word?",
       "options": [
@@ -552,79 +889,31 @@
       "answer": 0
      },
      {
-      "q": "Chocolate ice cream is ___ than vanilla.",
-      "options": [
-       "more delicious",
-       "the most delicious"
-      ],
-      "answer": 0
-     },
-     {
       "q": "Football is ___ than reading.",
       "options": [
        "more exciting",
        "excitinger"
       ],
       "answer": 0
+     },
+     {
+      "q": "It's ___ city in Jordan.",
+      "options": [
+       "the most interesting",
+       "more interesting"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "😋",
+      "options": [
+       "delicious",
+       "dangerous"
+      ],
+      "answer": 0
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g4-english-t1-u3-03-long-spell1",
-    "lang": "en",
-    "words": [
-     {
-      "w": "exciting",
-      "e": "🎢"
-     },
-     {
-      "w": "delicious",
-      "e": "😋"
-     },
-     {
-      "w": "beautiful",
-      "e": "🌸"
-     },
-     {
-      "w": "boring",
-      "e": "😴"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g4-english-t1-u3-03-long-sayit2",
-    "lang": "en",
-    "items": [
-     {
-      "t": "exciting",
-      "e": "🎢"
-     },
-     {
-      "t": "delicious",
-      "e": "😋"
-     },
-     {
-      "t": "beautiful",
-      "e": "🌸"
-     },
-     {
-      "t": "boring",
-      "e": "😴"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {
@@ -696,5 +985,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

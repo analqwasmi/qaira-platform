@@ -86,7 +86,7 @@ function Cards({ items, cols, title, hl, u }: { items: (ET & { s?: string })[]; 
   const cw = (1180 - (C - 1) * G) / C, ch = Math.min(R === 1 ? 270 : 240, (626 - y0 - (R - 1) * G) / R), span = 0.74 / n, vert = ch >= 165;
   const dy = Math.max(0, (626 - y0 - R * ch - (R - 1) * G) / 2) * (title ? 0.8 : 0.9);
   return <g>
-    {title && <T x={800} y={136} s={30} c={INK} ltr={false} o={ease(u / 0.05)}>{title}</T>}
+    {title && <T x={800} y={136} s={30} c={INK} ltr={!/[\u0600-\u06FF]/.test(title)} o={ease(u / 0.05)}>{title}</T>}
     {items.map((it, i) => {
       const r = Math.floor(i / C), c = i % C, inRow = r === R - 1 ? n - r * C : C, off = ((C - inRow) * (cw + G)) / 2;
       const x = 1390 - cw / 2 - c * (cw + G) - off, y = y0 + dy + r * (ch + G) + ch / 2, a = ease((u - 0.04 - i * span) / (span * 0.8));
@@ -198,7 +198,7 @@ function Key({ tree, walk, u }: { tree: KNode; walk: { e: string; path: string }
 function Cells({ views, title, u, t }: { views: { look: Look; t: string; one?: boolean }[]; title?: string; u: number; t: number }) {
   const n = views.length, r = n === 1 ? 200 : n === 2 ? 180 : 150, cy = title ? 366 : 344, gapX = n === 1 ? 0 : n === 2 ? 440 : 400, span = 0.8 / n;
   return <g>
-    {title && <T x={800} y={136} s={30} c={INK} ltr={false} o={ease(u / 0.05)}>{title}</T>}
+    {title && <T x={800} y={136} s={30} c={INK} ltr={!/[\u0600-\u06FF]/.test(title)} o={ease(u / 0.05)}>{title}</T>}
     {views.map((v, i) => {
       const x = 800 + ((n - 1) / 2 - i) * gapX, a = ease((u - 0.04 - i * span) / (span * 0.45)), lab = ease((u - 0.04 - i * span - span * 0.5) / (span * 0.3));
       return <g key={i}>

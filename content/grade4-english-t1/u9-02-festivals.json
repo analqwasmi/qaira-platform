@@ -13,68 +13,385 @@
    "emoji": "🎉"
   },
   {
-   "type": "anim",
-   "title": "Video: Special days",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: تقويمُ الصفّ",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Special days",
-     "say": "يلّا نحتفل بالأيّام المميّزة: Let's celebrate special days!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "اليوم منعلّق تقويم الأيّام المميّزة على حيط الصف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📅",
+      "t": "special days"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-02-festivals-01"
     },
     {
-     "kind": "title",
-     "text": "World Environment Day",
-     "say": "روح بالبسكليت وخفّف البلاستيك: Ride your bike and use less plastic!",
-     "emoji": "🌍",
+     "set": "class",
+     "who": "teacher",
+     "say": "عنّا ثلاث أيّام مميّزة: Flag Day يوم العلم بالأردن بـ 16 نيسان، World Environment Day يوم البيئة العالمي بـ 5 حزيران، و World Friendship Day يوم الصداقة العالمي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "prop": {
+      "kind": "tline",
+      "ev": [
+       {
+        "y": "16th April",
+        "e": "🇯🇴",
+        "t": "Flag Day"
+       },
+       {
+        "y": "5th June",
+        "e": "🌍",
+        "t": "World Environment Day"
+       },
+       {
+        "y": "30th July",
+        "e": "🤝",
+        "t": "World Friendship Day"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-02-festivals-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يوم البيئة: منفكّر كيف نساعد عالمنا: نروح عالمدرسة بالبسكليت، ونعيد التدوير، وناخد أكياس معنا عالسوق، ونستعمل قنّينة معدن، ونقلّل البلاستيك.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
      "stop": {
-      "id": "g4en1-fest-v1",
       "type": "choice",
-      "prompt": "How can we help the environment?",
+      "prompt": "How can you help the environment?",
       "options": [
        {
-        "text": "ride a bike"
+        "text": "use less plastic"
        },
        {
         "text": "drop litter"
        }
       ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "title",
-     "text": "World Friendship Day",
-     "say": "شكراً لأنك صاحبي: Thank you for being my friend!",
-     "emoji": "🤝"
-    },
-    {
-     "kind": "title",
-     "text": "Flag Day",
-     "say": "بنغنّي النشيد الوطني وبنرفرف بالأعلام: We sing the national anthem and wave our flags!",
-     "emoji": "🇯🇴",
-     "stop": {
-      "id": "g4en1-fest-v2",
-      "type": "choice",
-      "prompt": "When is Flag Day?",
-      "options": [
+      "answer": 0,
+      "id": "g4en1-fest-plastic"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
        {
-        "text": "the 16th of April"
+        "e": "🚲",
+        "t": "ride a bike to school"
        },
        {
-        "text": "the 5th of June"
+        "e": "♻️",
+        "t": "recycle more"
+       },
+       {
+        "e": "🛍️",
+        "t": "take bags to the market"
+       },
+       {
+        "e": "🧴",
+        "t": "use a metal water bottle"
+       },
+       {
+        "e": "🚫",
+        "t": "use less plastic"
        }
       ],
-      "answer": 0
-     }
+      "cols": 5,
+      "title": "World Environment Day: 5th June"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-02-festivals-03"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شو يومك المميّز المفضّل؟ What's your favourite special day?",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "class",
+     "who": "boy",
+     "say": "أنا رح آخذ قنّينة معدن بدل البلاستيك!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-02-festivals-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يوم الصداقة: منقول thank you لأصحابنا، ومنفكّر كيف نكون صديق منيح، ومنعمل بطاقات ورسائل، أو منعطي friendship bracelet إسوارة صداقة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 17,
+     "stop": {
+      "type": "choice",
+      "prompt": "On Friendship Day we say «thank you» to our friends.",
+      "options": [
+       {
+        "text": "True"
+       },
+       {
+        "text": "False"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-fest-friend"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "💌",
+        "t": "make a card"
+       },
+       {
+        "e": "✍️",
+        "t": "write a message"
+       },
+       {
+        "e": "📿",
+        "t": "give a friendship bracelet"
+       },
+       {
+        "e": "🙏",
+        "t": "say thank you"
+       }
+      ],
+      "cols": 4,
+      "title": "World Friendship Day"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-02-festivals-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يوم العلم بالأردن 16 نيسان: منحتفل بعلمنا ومنغنّي النشيد الوطني، ومنحكي عن الولاء والانتماء. وبالمدرسة في مسيرة وطابور مميّز، والأهالي بيجوا يحضروا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 19,
+     "stop": {
+      "type": "choice",
+      "prompt": "What happens at school on Flag Day?",
+      "options": [
+       {
+        "text": "a parade and an assembly"
+       },
+       {
+        "text": "a swimming race"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-fest-parade"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🇯🇴",
+        "t": "celebrate our flag"
+       },
+       {
+        "e": "🎶",
+        "t": "sing the national anthem"
+       },
+       {
+        "e": "🚶",
+        "t": "a parade around the school"
+       },
+       {
+        "e": "🏫",
+        "t": "a special assembly"
+       }
+      ],
+      "cols": 4,
+      "title": "Flag Day: 16th April"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-02-festivals-06"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "My favourite day is Flag Day! بحبّ لمّا نغنّي النشيد كلّنا سوا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🇯🇴",
+      "t": "Flag Day"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-02-festivals-07"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "وأنا بحبّ World Environment Day. رح أروح عالمدرسة بالبسكليت!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "When is World Environment Day?",
+      "options": [
+       {
+        "text": "the 5th of June"
+       },
+       {
+        "text": "the 16th of April"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-fest-env"
+     },
+     "cam": "close",
+     "at": 410,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-02-festivals-08"
     }
    ]
   },
@@ -243,84 +560,25 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "The 5th of June is World Environment Day. We think about how to help our world:\nride a bike to school, recycle more, take bags to the market, use a metal water bottle and use less plastic.",
-   "title": "World Environment Day",
-   "emoji": "🌍",
-   "say": "خمسة حزيران يوم البيئة العالمي، بنفكّر كيف نساعد كوكبنا. اسمع: The 5th of June is World Environment Day. We think about how to help our world:. ride a bike to school, recycle more, take bags to the market, use a metal water bottle and use less plastic."
-  },
-  {
    "type": "question",
    "q": {
-    "type": "choice",
-    "prompt": "When is World Environment Day?",
-    "options": [
-     {
-      "text": "the 5th of June"
-     },
-     {
-      "text": "the 16th of April"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en1-fest-env"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "How can you help the environment?",
-    "options": [
-     {
-      "text": "use less plastic"
-     },
-     {
-      "text": "drop litter"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en1-fest-plastic"
-   }
-  },
-  {
-   "type": "say",
-   "text": "On World Friendship Day, we say 'thank you' to our friends.\nWe think about how to be a good friend. Children make cards and write messages, or give a friendship bracelet.",
-   "title": "World Friendship Day",
-   "emoji": "🤝",
-   "say": "يوم الصداقة العالمي، بنشكر أصحابنا. اسمع: On World Friendship Day, we say 'thank you' to our friends. We think about how to be a good friend. Children make cards and write messages, or give a friendship bracelet."
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "truefalse",
-    "prompt": "On Friendship Day we say 'thank you' to our friends.",
-    "answer": true,
-    "id": "g4en1-fest-friend"
-   }
-  },
-  {
-   "type": "say",
-   "text": "We celebrate Flag Day on the 16th of April in Jordan. We celebrate our flag and sing the national anthem.\nWe talk about loyalty and belonging. There's a parade around the school and a special assembly. Our parents come to watch!",
-   "title": "Flag Day",
-   "emoji": "🇯🇴",
-   "say": "يوم العلم بالأردن بستّة عشر نيسان، بنغنّي النشيد الوطني وبنعمل استعراض. اسمع: We celebrate Flag Day on the 16th of April in Jordan. We celebrate our flag and sing the national anthem. We talk about loyalty and belonging. There's a parade around the school and a special assembly. Our parents come to watch!"
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "What happens at school on Flag Day?",
-    "options": [
-     {
-      "text": "a parade and an assembly"
-     },
-     {
-      "text": "a swimming race"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en1-fest-parade"
+    "type": "match",
+    "id": "g4en1-fest-p1",
+    "prompt": "Match the day and what we do.",
+    "pairs": [
+     [
+      "Flag Day",
+      "sing the national anthem"
+     ],
+     [
+      "World Environment Day",
+      "use less plastic"
+     ],
+     [
+      "World Friendship Day",
+      "make a card for a friend"
+     ]
+    ]
    }
   },
   {
@@ -411,12 +669,6 @@
   },
   {
    "type": "say",
-   "text": "رائع! شو يومك المميّز المفضّل؟ وليش؟",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -429,30 +681,6 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g4-english-t1-u9-02-festivals-pop0",
     "rounds": [
-     {
-      "q": "When is World Environment Day?",
-      "options": [
-       "the 5th of June",
-       "the 16th of April"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "How can you help the environment?",
-      "options": [
-       "use less plastic",
-       "drop litter"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "What happens at school on Flag Day?",
-      "options": [
-       "a parade and an assembly",
-       "a swimming race"
-      ],
-      "answer": 0
-     },
      {
       "q": "We celebrate Flag Day in …",
       "options": [
@@ -468,9 +696,48 @@
        "rockets"
       ],
       "answer": 0
+     },
+     {
+      "q": "Which helps the environment?",
+      "options": [
+       "a metal water bottle",
+       "a lot of plastic bags"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "On Flag Day we sing …",
+      "options": [
+       "the national anthem",
+       "a birthday song"
+      ],
+      "answer": 0
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g4-english-t1-u9-02-festivals-memory1",
+    "pairs": [
+     [
+      "Flag Day",
+      "sing the national anthem"
+     ],
+     [
+      "World Environment Day",
+      "use less plastic"
+     ],
+     [
+      "World Friendship Day",
+      "make a card for a friend"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
    }
   },
   {
@@ -542,5 +809,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

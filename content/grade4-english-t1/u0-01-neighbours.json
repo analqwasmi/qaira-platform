@@ -14,83 +14,451 @@
    "emoji": "🏠"
   },
   {
-   "type": "anim",
-   "title": "Video: Welcome, Hamed!",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: مخيّمُ العقبة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "New neighbours",
-     "say": "شوف! عيلة جديدة عم تسكن جنبنا: Look! A new family is moving in next door!",
-     "emoji": "🏠",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "road",
+     "who": "dad",
+     "say": "وصلنا مخيّم العقبة الصيفي! هون في ولاد من دول كثيرة.",
+     "riders": [
       {
-       "emoji": "🇯🇴",
-       "text": "Jordan: Jordanian"
+       "who": "dad",
+       "seat": 0
       },
       {
-       "emoji": "🇪🇬",
-       "text": "Egypt: Egyptian"
+       "who": "boy",
+       "seat": 1
       },
       {
-       "emoji": "🇪🇸",
-       "text": "Spain: Spanish"
+       "who": "girl",
+       "seat": 2
       }
      ],
-     "say": "الأردن وأردني، مصر ومصري، إسبانيا وإسباني: Jordan, Jordanian. Egypt, Egyptian. Spain, Spanish.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏕️",
+      "t": "Aqaba Summer Camp"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u0-01-neighbours-01"
+    },
+    {
+     "set": "road",
+     "who": "girl",
+     "say": "بابا، شايفة بنت لابسة قبّعة حمرا. بدّي أتعرّف عليها بس كيف أسألها من وين هي بالإنجليزي؟",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "two",
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u0-01-neighbours-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أنا مشرفة المخيّم. منسأل: Where are you from? يعني من وين إنت؟ والجواب: I'm from Jordan. وبعدها منقول الجنسيّة: I'm Jordanian.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 19,
      "stop": {
-      "id": "g4en1-nbr-v1",
       "type": "choice",
-      "prompt": "🇪🇬 She's ___.",
+      "prompt": "Where are you from?",
+      "options": [
+       {
+        "text": "I'm from Jordan."
+       },
+       {
+        "text": "I'm nine."
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-nbr-f1"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Where are you from?",
+        "hl": [
+         "Where",
+         "from?"
+        ],
+        "m": "مِن أين أنت؟",
+        "e": "❓"
+       },
+       {
+        "t": "I'm from Jordan.",
+        "hl": [
+         "from"
+        ],
+        "m": "أنا من الأردنّ.",
+        "e": "🇯🇴"
+       },
+       {
+        "t": "I'm Jordanian.",
+        "hl": [
+         "Jordanian."
+        ],
+        "m": "أنا أردنيّ.",
+        "e": "😊"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u0-01-neighbours-03"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ليان سألت البنت، وإجى ولاد ثانيين يعرّفوا عن حالهم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "Hi! Where are you from?",
+        "r": true
+       },
+       {
+        "e": "👱‍♀️",
+        "t": "I'm Lucia. I'm from Spain. I'm Spanish."
+       },
+       {
+        "e": "👦",
+        "t": "I'm Omar. I'm from Egypt. I'm Egyptian."
+       },
+       {
+        "e": "🧒",
+        "t": "I'm Harry. I'm from the UK. I'm British."
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u0-01-neighbours-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "كل دولة إلها جنسيّة: Jordan بتصير Jordanian، و Egypt بتصير Egyptian. بس انتبهوا: Spain بتصير Spanish، و the UK بتصير British، و Qatar بتصير Qatari، و the UAE بتصير Emirati.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "🇪🇬 Omar is from Egypt. He's …",
       "options": [
        {
         "text": "Egyptian"
        },
        {
-        "text": "Spanish"
+        "text": "Egypt"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g4en1-nbr-egypt"
+     },
+     "prop": {
+      "kind": "vform",
+      "items": [
+       {
+        "a": "Jordan",
+        "b": "Jordanian",
+        "e": "🇯🇴"
+       },
+       {
+        "a": "Egypt",
+        "b": "Egyptian",
+        "e": "🇪🇬"
+       },
+       {
+        "a": "Spain",
+        "b": "Spanish",
+        "e": "🇪🇸"
+       },
+       {
+        "a": "the UK",
+        "b": "British",
+        "e": "🇬🇧"
+       },
+       {
+        "a": "Qatar",
+        "b": "Qatari",
+        "e": "🇶🇦"
+       },
+       {
+        "a": "the UAE",
+        "b": "Emirati",
+        "e": "🇦🇪"
+       }
+      ],
+      "title": "country → nationality"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u0-01-neighbours-05"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "ولمّا منحكي عن ولد منقول he، وعن بنت منقول she: Where's she from? She's from Spain. She's Spanish.",
+     "cast": [
       {
-       "emoji": "🇬🇧",
-       "text": "the UK: British"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🇶🇦",
-       "text": "Qatar: Qatari"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🇦🇪",
-       "text": "the UAE: Emirati"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
-     "say": "بريطانيا وبريطاني، قطر وقطري، الإمارات وإماراتي: The United Kingdom, British. Qatar, Qatari. The United Arab Emirates, Emirati."
+     "dur": 18,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Where's she from?",
+        "hl": [
+         "she"
+        ],
+        "m": "مِن أين هي؟",
+        "e": "👱‍♀️"
+       },
+       {
+        "t": "She's from Spain. She's Spanish.",
+        "hl": [
+         "She's"
+        ],
+        "m": "هي من إسبانيا. هي إسبانيّة."
+       },
+       {
+        "t": "He's from Qatar. He's Qatari.",
+        "hl": [
+         "He's"
+        ],
+        "m": "هو من قطر. هو قطريّ.",
+        "e": "👦"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u0-01-neighbours-06"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "park",
+     "who": "boy",
+     "say": "بابا، الولد اللي من الإمارات بيحبّ الكانوي! شو يعني canoeing؟",
+     "cast": [
       {
-       "emoji": "⚽",
-       "text": "He likes football."
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🎾",
-       "text": "She doesn't like tennis."
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
       }
      ],
-     "say": "هو بيحبّ الكرة، وهي ما بتحبّ التنس: He likes football. She doesn't like tennis.",
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u0-01-neighbours-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "هاي هوايات بنحبّها: canoeing ركوب القارب الصغير، swimming سباحة، reading قراءة، going shopping تسوّق، و playing مع أسماء الألعاب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 24,
      "stop": {
-      "id": "g4en1-nbr-v2",
       "type": "choice",
-      "prompt": "He ___ football.",
+      "prompt": "🛶 What's this hobby?",
+      "options": [
+       {
+        "text": "canoeing"
+       },
+       {
+        "text": "going shopping"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-nbr-w-canoe"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🛶",
+        "w": "canoeing",
+        "m": "التجديفُ بالقارب"
+       },
+       {
+        "e": "🏊",
+        "w": "swimming",
+        "m": "السباحة"
+       },
+       {
+        "e": "📚",
+        "w": "reading",
+        "m": "القراءة"
+       },
+       {
+        "e": "🛍️",
+        "w": "going shopping",
+        "m": "التسوّق"
+       },
+       {
+        "e": "🏀",
+        "w": "playing basketball",
+        "m": "كرةُ السلّة"
+       },
+       {
+        "e": "⚽",
+        "w": "playing football",
+        "m": "كرةُ القدم"
+       },
+       {
+        "e": "🎾",
+        "w": "playing tennis",
+        "m": "التنس"
+       },
+       {
+        "e": "🏓",
+        "w": "playing table tennis",
+        "m": "تنسُ الطاولة"
+       }
+      ],
+      "title": "hobbies"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u0-01-neighbours-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ومنقول I like للحاجة اللي بنحبّها، و I don't like للّي ما بنحبّها. بس مع he و she منضيف s: He likes، و She doesn't like.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "Saeed ___ canoeing.",
       "options": [
        {
         "text": "likes"
@@ -99,15 +467,139 @@
         "text": "like"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g4en1-nbr-f2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "I like swimming.",
+        "hl": [
+         "like"
+        ],
+        "m": "أحبُّ السباحة.",
+        "e": "🏊"
+       },
+       {
+        "t": "I don't like tennis.",
+        "hl": [
+         "don't"
+        ],
+        "m": "لا أحبُّ التنس.",
+        "e": "🎾"
+       },
+       {
+        "t": "He likes canoeing.",
+        "hl": [
+         "likes"
+        ],
+        "m": "هو يحبُّ التجديف.",
+        "e": "🛶"
+       },
+       {
+        "t": "She doesn't like reading.",
+        "hl": [
+         "doesn't"
+        ],
+        "m": "هي لا تحبُّ القراءة.",
+        "e": "📚"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u0-01-neighbours-09"
     },
     {
-     "kind": "title",
-     "text": "Welcome to Amman!",
-     "say": "أهلاً فيك بعمّان يا حامد، يلّا نلعب: Welcome to Amman, Hamed! Let's play!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "park",
+     "who": "boy",
+     "say": "Saeed! I like canoeing, too! Let's go canoeing!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🛶",
+      "t": "Let's go canoeing!"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u0-01-neighbours-10"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "ولوسيّا بتحبّ القراءة متلي، بس ما بتحبّ التسوّق. She doesn't like going shopping!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u0-01-neighbours-11"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "شايف؟ بسؤال واحد صار عندكم أصحاب من كل العالم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌍",
+      "t": "friends from everywhere"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u0-01-neighbours-12"
     }
    ]
   },
@@ -276,68 +768,58 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "Katy and her little sister Millie look out of the window. A big van is in front of the next house.\nA boy jumps out with a football. There's a canoe on the van, too!\n\"Maybe he likes canoeing,\" says Katy. \"I like football, but I don't like tennis.\"\nThe boy waves. \"Hi! I'm Hamed. Are you my new neighbours?\"\n\"Yes! I'm Katy and this is Millie. I'm nine and Millie is eight.\"\n\"I'm nine, too! I'm from Aqaba. I'm Jordanian.\"\n\"Welcome to Amman, Hamed!\"",
-   "title": "Story: New neighbours",
-   "emoji": "📖",
-   "say": "اسمع القصّة بالإنجليزي، والصور بتساعدك تفهم: Katy and her little sister Millie look out of the window. A big van is in front of the next house. A boy jumps out with a football. There's a canoe on the van, too! \"Maybe he likes canoeing,\" says Katy. \"I like football, but I don't like tennis.\". The boy waves. \"Hi! I'm Hamed. Are you my new neighbours?\". \"Yes! I'm Katy and this is Millie. I'm nine and Millie is eight.\". \"I'm nine, too! I'm from Aqaba. I'm Jordanian.\". \"Welcome to Amman, Hamed!\""
+   "type": "question",
+   "q": {
+    "type": "match",
+    "id": "g4en1-nbr-p1",
+    "prompt": "Match the country and the nationality.",
+    "pairs": [
+     [
+      "Jordan",
+      "Jordanian"
+     ],
+     [
+      "Spain",
+      "Spanish"
+     ],
+     [
+      "the UK",
+      "British"
+     ],
+     [
+      "the UAE",
+      "Emirati"
+     ]
+    ]
+   }
   },
   {
    "type": "question",
    "q": {
     "type": "truefalse",
-    "prompt": "Katy is nine.",
-    "answer": true,
-    "id": "g4en1-nbr-nine"
+    "id": "g4en1-nbr-p2",
+    "prompt": "Read: «Lucia is from Spain. She likes reading.» Lucia is Spanish.",
+    "answer": true
    }
   },
   {
    "type": "question",
    "q": {
-    "type": "choice",
-    "prompt": "Where's Hamed from?",
-    "options": [
+    "type": "sayit",
+    "id": "g4en1-nbr-p3",
+    "prompt": "قلْ عن نفسِك",
+    "lang": "en",
+    "items": [
      {
-      "text": "Aqaba"
+      "t": "I'm from Jordan. I'm Jordanian.",
+      "e": "🇯🇴"
      },
      {
-      "text": "Amman"
+      "t": "I like swimming.",
+      "e": "🏊"
      }
-    ],
-    "answer": 0,
-    "id": "g4en1-nbr-from"
+    ]
    }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "How old is Millie?",
-    "options": [
-     {
-      "text": "eight"
-     },
-     {
-      "text": "nine"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en1-nbr-millie"
-   }
-  },
-  {
-   "type": "say",
-   "text": "Jordan → Jordanian   Egypt → Egyptian   Qatar → Qatari\nSpain → Spanish   the United Kingdom → British   the United Arab Emirates → Emirati",
-   "title": "New words: countries and nationalities",
-   "emoji": "🌍",
-   "say": "الدول والجنسيّات: الدولة وبعدها الجنسيّة. اسمع: Jordan → Jordanian, Egypt → Egyptian, Qatar → Qatari. Spain → Spanish, the United Kingdom → British, the United Arab Emirates → Emirati"
-  },
-  {
-   "type": "say",
-   "text": "Where are you from? I'm from Jordan. I'm Jordanian.\nWhere's she from? She's from Spain. She's Spanish.",
-   "title": "Grammar: Where are you from?",
-   "emoji": "✏️",
-   "say": "بنسأل: Where are you from? يعني من وين إنت؟ والجواب: I'm from Jordan. I'm Jordanian. اسمع: Where are you from? I'm from Jordan. I'm Jordanian. Where's she from? She's from Spain. She's Spanish."
   },
   {
    "type": "lab",
@@ -456,23 +938,6 @@
    "type": "question",
    "q": {
     "type": "choice",
-    "prompt": "🇪🇬 He's from Egypt. He's ___.",
-    "options": [
-     {
-      "text": "Egyptian"
-     },
-     {
-      "text": "Egypt"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en1-nbr-egypt"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
     "prompt": "🇬🇧 Where's she from?",
     "options": [
      {
@@ -485,13 +950,6 @@
     "answer": 0,
     "id": "g4en1-nbr-uk"
    }
-  },
-  {
-   "type": "say",
-   "text": "canoeing 🛶   going shopping 🛍️   playing basketball 🏀   playing football ⚽\nplaying table tennis 🏓   playing tennis 🎾   reading 📚   swimming 🏊",
-   "title": "New words: hobbies",
-   "emoji": "⚽",
-   "say": "الهوايات: canoeing تجديف، going shopping تسوّق، playing basketball سلّة، playing football كرة قدم، playing table tennis تنس طاولة، playing tennis تنس، reading قراءة، swimming سباحة."
   },
   {
    "type": "question",
@@ -509,30 +967,6 @@
     "answer": 0,
     "id": "g4en1-nbr-w-swim"
    }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "🛶 What does she like doing?",
-    "options": [
-     {
-      "text": "canoeing"
-     },
-     {
-      "text": "going shopping"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en1-nbr-w-canoe"
-   }
-  },
-  {
-   "type": "say",
-   "text": "I like swimming. I don't like tennis.\nHe likes playing football. She doesn't like going shopping.",
-   "title": "Grammar: like and likes",
-   "emoji": "💬",
-   "say": "بنقول I like و I don't like، ومع he و she: likes و doesn't like. اسمع: I like swimming. I don't like tennis. He likes playing football. She doesn't like going shopping."
   },
   {
    "type": "question",
@@ -564,12 +998,6 @@
   },
   {
    "type": "say",
-   "text": "برافو! اسأل صاحبك: Where are you from? What do you like doing?",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -583,30 +1011,6 @@
     "id": "gm-g4-english-t1-u0-01-neighbours-pop0",
     "rounds": [
      {
-      "q": "Where's Hamed from?",
-      "options": [
-       "Aqaba",
-       "Amman"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "How old is Millie?",
-      "options": [
-       "eight",
-       "nine"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "🇪🇬 He's from Egypt. He's ___.",
-      "options": [
-       "Egyptian",
-       "Egypt"
-      ],
-      "answer": 0
-     },
-     {
       "q": "🏊 What does he like doing?",
       "options": [
        "swimming",
@@ -615,10 +1019,34 @@
       "answer": 0
      },
      {
-      "q": "🛶 What does she like doing?",
+      "q": "🇶🇦 He's from Qatar. He's ___.",
       "options": [
-       "canoeing",
-       "going shopping"
+       "Qatari",
+       "Qatar"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Where are you from?",
+      "options": [
+       "I'm from Jordan.",
+       "I'm nine."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "She ___ reading.",
+      "options": [
+       "likes",
+       "like"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🏓",
+      "options": [
+       "playing table tennis",
+       "canoeing"
       ],
       "answer": 0
      }
@@ -629,53 +1057,28 @@
   {
    "type": "question",
    "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g4-english-t1-u0-01-neighbours-spell1",
-    "lang": "en",
-    "words": [
-     {
-      "w": "canoeing",
-      "e": "🛶"
-     },
-     {
-      "w": "reading",
-      "e": "📚"
-     },
-     {
-      "w": "swimming",
-      "e": "🏊"
-     }
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g4-english-t1-u0-01-neighbours-memory1",
+    "pairs": [
+     [
+      "Jordan",
+      "Jordanian"
+     ],
+     [
+      "Spain",
+      "Spanish"
+     ],
+     [
+      "the UK",
+      "British"
+     ],
+     [
+      "the UAE",
+      "Emirati"
+     ]
     ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g4-english-t1-u0-01-neighbours-sayit2",
-    "lang": "en",
-    "items": [
-     {
-      "t": "canoeing",
-      "e": "🛶"
-     },
-     {
-      "t": "reading",
-      "e": "📚"
-     },
-     {
-      "t": "swimming",
-      "e": "🏊"
-     },
-     {
-      "t": "going shopping",
-      "e": "🛍️"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
    }
   },
   {
@@ -747,5 +1150,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

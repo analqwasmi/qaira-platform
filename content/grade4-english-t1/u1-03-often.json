@@ -14,96 +14,522 @@
    "emoji": "🔁"
   },
   {
-   "type": "anim",
-   "title": "Video: How often?",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: لوحةُ النجوم",
+   "shots": [
     {
-     "kind": "title",
-     "text": "How often?",
-     "say": "قدّيش بتلعب كرة قدم؟ How often do you play football?",
-     "emoji": "🔁",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "mom",
+     "say": "علّقت لوحة النجوم عالثلّاجة: كل ما حدا رتّب غرفته بياخد نجمة.",
+     "cast": [
       {
-       "emoji": "✅",
-       "text": "always"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🔁",
-       "text": "often"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🤏",
-       "text": "sometimes"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
       },
       {
-       "emoji": "❌",
-       "text": "never"
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
       }
      ],
-     "say": "دايماً، غالباً، أحياناً، أبداً: always, often, sometimes, never.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "⭐",
+      "t": "star chart"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u1-03-often-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "ماما، أنا دايماً برتّب غرفتي! I always tidy my room!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u1-03-often-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "دايماً؟ عدّ النجوم يا سامي: نجمتين بس هالأسبوع!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u1-03-often-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شوفوا الأسبوع: always يعني كل يوم، often يعني أغلب الأيّام، sometimes يعني بعض الأيّام، و never يعني ولا يوم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
      "stop": {
-      "id": "g4en1-often-v1",
       "type": "choice",
-      "prompt": "❌ = ?",
+      "prompt": "Sami tidies his room on 2 days. He ___ tidies his room.",
       "options": [
        {
-        "text": "never"
+        "text": "sometimes"
        },
        {
         "text": "always"
        }
       ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "1️⃣",
-       "text": "once a week"
-      },
-      {
-       "emoji": "2️⃣",
-       "text": "twice a week"
-      },
-      {
-       "emoji": "3️⃣",
-       "text": "three times a week"
-      }
-     ],
-     "say": "مرّة بالأسبوع، مرّتين، ثلاث مرّات: once a week, twice a week, three times a week."
-    },
-    {
-     "kind": "title",
-     "text": "Busy Sami",
-     "say": "بيسبح ثلاث مرّات بالأسبوع: He goes swimming three times a week!",
-     "emoji": "🏊",
-     "stop": {
-      "id": "g4en1-often-v2",
-      "type": "choice",
-      "prompt": "How often does Sami go swimming?",
-      "options": [
+      "answer": 0,
+      "id": "g4en1-often-f1"
+     },
+     "prop": {
+      "kind": "freq",
+      "rows": [
        {
-        "text": "three times a week"
+        "w": "always",
+        "n": 7,
+        "m": "دائماً"
        },
        {
-        "text": "once a week"
+        "w": "often",
+        "n": 5,
+        "m": "غالباً"
+       },
+       {
+        "w": "sometimes",
+        "n": 2,
+        "m": "أحياناً"
+       },
+       {
+        "w": "never",
+        "n": 0,
+        "m": "أبداً"
        }
-      ],
-      "answer": 0
-     }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u1-03-often-04"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "أنا دايماً بحلّ واجبي: I always do my homework!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "وبنقدر نعدّ: once a week مرّة بالأسبوع، twice a week مرّتين، three times a week ثلاث مرّات، و every day كل يوم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "✅✅ He plays football ___ a week.",
+      "options": [
+       {
+        "text": "twice"
+       },
+       {
+        "text": "once"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-often-twice"
+     },
+     "prop": {
+      "kind": "freq",
+      "rows": [
+       {
+        "w": "once a week",
+        "n": 1,
+        "m": "مرّةً في الأسبوع"
+       },
+       {
+        "w": "twice a week",
+        "n": 2,
+        "m": "مرّتين في الأسبوع"
+       },
+       {
+        "w": "three times a week",
+        "n": 3,
+        "m": "ثلاثَ مرّات"
+       },
+       {
+        "w": "every day",
+        "n": 7,
+        "m": "كلَّ يوم"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u1-03-often-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وين منحطّ الكلمة؟ always قبل الفعل: I always brush my teeth. بس بعد is: She is always happy. و twice a week و every day بآخر الجملة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "Which is right?",
+      "options": [
+       {
+        "text": "I always eat breakfast."
+       },
+       {
+        "text": "I eat always breakfast."
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-often-f2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "I always brush my teeth.",
+        "hl": [
+         "always"
+        ],
+        "m": "أنظّفُ أسناني دائماً.",
+        "e": "🪥"
+       },
+       {
+        "t": "She is always happy.",
+        "hl": [
+         "is",
+         "always"
+        ],
+        "m": "هي سعيدةٌ دائماً.",
+        "e": "😊"
+       },
+       {
+        "t": "He plays chess twice a week.",
+        "hl": [
+         "twice",
+         "a",
+         "week."
+        ],
+        "m": "يلعبُ الشطرنجَ مرّتين في الأسبوع.",
+        "e": "♟️"
+       },
+       {
+        "t": "We visit Grandma at the weekend.",
+        "hl": [
+         "at",
+         "the",
+         "weekend."
+        ],
+        "m": "نزورُ جدّتي في عطلةِ نهايةِ الأسبوع.",
+        "e": "👵"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u1-03-often-06"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "طيب، بصراحة: I sometimes tidy my room. بس I never forget my homework!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u1-03-often-07"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "حلو! والأسبوع الجاي بدّي أشوفك often بترتّب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "cheer"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⭐",
+      "t": "often!"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u1-03-often-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وآخر شي: لمّا نضيف s للفعل مع he و she، بتطلع بثلاث أصوات: s متل walks، و z متل plays، و iz متل washes.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "washes: which sound?",
+      "options": [
+       {
+        "text": "iz"
+       },
+       {
+        "text": "s"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-often-f3"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🐍",
+        "t": "s"
+       },
+       {
+        "e": "🐝",
+        "t": "z"
+       },
+       {
+        "e": "🔔",
+        "t": "iz"
+       }
+      ],
+      "items": [
+       {
+        "e": "🚶",
+        "t": "walks",
+        "b": 0
+       },
+       {
+        "e": "🥤",
+        "t": "drinks",
+        "b": 0
+       },
+       {
+        "e": "🎮",
+        "t": "plays",
+        "b": 1
+       },
+       {
+        "e": "🏃",
+        "t": "runs",
+        "b": 1
+       },
+       {
+        "e": "🧼",
+        "t": "washes",
+        "b": 2
+       },
+       {
+        "e": "💃",
+        "t": "dances",
+        "b": 2
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u1-03-often-09"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "Sami often tidies his room now! شوف النجوم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "⭐",
+      "t": "⭐⭐⭐⭐⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u1-03-often-10"
     }
    ]
   },
@@ -272,18 +698,58 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "always = every day ✅✅✅✅✅✅✅\noften = most days ✅✅✅✅✅\nsometimes = some days ✅✅\nnever = no days ❌",
-   "title": "New words: always, often, sometimes, never",
-   "emoji": "🔁",
-   "say": "always يعني دايماً كل يوم، often يعني غالباً، sometimes يعني أحياناً، never يعني أبداً."
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "id": "g4en1-often-p1",
+    "prompt": "How often? Sort the cards.",
+    "bins": [
+     {
+      "e": "✅",
+      "t": "always (7 days)"
+     },
+     {
+      "e": "❌",
+      "t": "never (0 days)"
+     }
+    ],
+    "items": [
+     {
+      "e": "🪥",
+      "t": "I brush my teeth every day.",
+      "b": 0
+     },
+     {
+      "e": "🍰",
+      "t": "I don't eat cake for breakfast.",
+      "b": 1
+     },
+     {
+      "e": "😴",
+      "t": "I sleep at night every day.",
+      "b": 0
+     },
+     {
+      "e": "🐍",
+      "t": "I don't touch snakes.",
+      "b": 1
+     }
+    ]
+   }
   },
   {
-   "type": "say",
-   "text": "once a week = one time   twice a week = two times   three times a week = three times\nevery day   at the weekend",
-   "title": "New words: how many times?",
-   "emoji": "📅",
-   "say": "once a week مرّة بالأسبوع، twice a week مرّتين، three times a week ثلاث مرّات، every day كل يوم، at the weekend بالعطلة."
+   "type": "question",
+   "q": {
+    "type": "order",
+    "id": "g4en1-often-p2",
+    "prompt": "Make a sentence.",
+    "items": [
+     "He",
+     "is",
+     "always",
+     "happy."
+    ]
+   }
   },
   {
    "type": "lab",
@@ -381,13 +847,6 @@
    "caption": true
   },
   {
-   "type": "say",
-   "text": "♪ Busy Sami, busy Sami, he's always busy, you see!\nHe plays tennis twice a week, he goes swimming three times a week,\nHe reads his books every day… When can Sami play with me? ♪",
-   "title": "Song: Busy Sami",
-   "emoji": "🎵",
-   "say": "يلّا نغنّي عن سامي المشغول: Busy Sami, busy Sami, he's always busy, you see! He plays tennis twice a week, he goes swimming three times a week,. He reads his books every day… When can Sami play with me?"
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -403,13 +862,6 @@
     "answer": 0,
     "id": "g4en1-often-tennis"
    }
-  },
-  {
-   "type": "say",
-   "text": "I do my homework every day. Rami plays tennis twice a week.\nShe is always busy. She always eats fish for lunch.",
-   "title": "Grammar: where do the words go?",
-   "emoji": "✏️",
-   "say": "اسمع: I do my homework every day. Rami plays tennis twice a week. She is always busy. She always eats fish for lunch."
   },
   {
    "type": "question",
@@ -442,27 +894,6 @@
     "answer": 0,
     "id": "g4en1-often-never"
    }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "fill",
-    "prompt": "✅✅ He plays football ___ a week.",
-    "sentence": "He plays football ___ a week.",
-    "options": [
-     "twice",
-     "once"
-    ],
-    "answer": 0,
-    "id": "g4en1-often-twice"
-   }
-  },
-  {
-   "type": "say",
-   "text": "He makes some bread. She eats an apple. (s)\nHe reads his book. She goes to sleep. (z)\nHe brushes his teeth. She watches TV. (iz)",
-   "title": "Phonics: s, z, iz",
-   "emoji": "🔤",
-   "say": "الـ s بآخر الفعل إلها ثلاث أصوات: «س» زي makes، «ز» زي reads، «إز» زي watches. اسمع: He makes some bread. She eats an apple. (s). He reads his book. She goes to sleep. (z). He brushes his teeth. She watches TV. (iz)"
   },
   {
    "type": "lab",
@@ -566,12 +997,6 @@
   },
   {
    "type": "say",
-   "text": "ممتاز! شو بتعمل دايماً؟ وشو عمرك ما بتعمل؟",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -626,24 +1051,6 @@
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g4-english-t1-u1-03-often-sayit1",
-    "lang": "en",
-    "items": [
-     {
-      "t": "every day"
-     },
-     {
-      "t": "at the weekend"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {
@@ -715,5 +1122,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

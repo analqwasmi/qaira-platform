@@ -14,45 +14,330 @@
    "emoji": "🤖"
   },
   {
-   "type": "anim",
-   "title": "Video: Plants in water",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: حوضُ السمك",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Bo's Learning Club",
-     "say": "أهلاً بنادي Bo: Welcome to Bo's Learning Club!",
-     "emoji": "🤖",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "dad",
+     "say": "جبت حوض سمك! وين نحطّه؟",
+     "cast": [
       {
-       "emoji": "⬆️",
-       "text": "up"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "⬇️",
-       "text": "down"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🔼",
-       "text": "above"
+       "who": "dad",
+       "x": 960,
+       "pose": "hold"
       },
       {
-       "emoji": "🔽",
-       "text": "below"
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
-     "say": "فوق، تحت، أعلى من، أسفل من: up, down, above, below."
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🐠",
+      "t": "an aquarium"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-01-club-01"
     },
     {
-     "kind": "title",
-     "text": "A water lily",
-     "say": "زنبق الماء بيطوف على الميّ الحلوة: A water lily floats on freshwater.",
-     "emoji": "🪷",
+     "set": "home",
+     "who": "girl",
+     "say": "على الرفّ الفوقاني! بس أكل السمك وين؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-01-club-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "كلمات المكان: top فوق، bottom تحت، above فوق الشيء، below تحت الشيء، up لفوق، down لتحت. The fish food is on the top shelf. It's above the books.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
      "stop": {
-      "id": "g4en1-club-v1",
+      "type": "choice",
+      "prompt": "🔼 The fish food is ___ the books.",
+      "options": [
+       {
+        "text": "above"
+       },
+       {
+        "text": "below"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-club-f1"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🔝",
+        "t": "top",
+        "s": "the top shelf"
+       },
+       {
+        "e": "⏬",
+        "t": "bottom",
+        "s": "the bottom shelf"
+       },
+       {
+        "e": "🔼",
+        "t": "above",
+        "s": "above the books"
+       },
+       {
+        "e": "🔽",
+        "t": "below",
+        "s": "below the plant"
+       },
+       {
+        "e": "⬆️",
+        "t": "up",
+        "s": ""
+       },
+       {
+        "e": "⬇️",
+        "t": "down",
+        "s": ""
+       }
+      ],
+      "cols": 6,
+      "title": "where is it?"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-01-club-03"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بابا، بكرة رح نشتري سمك؟ بدّي أعرف كل شي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-01-club-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أسئلة الاستفهام: Where وين، When إمتى، Who مع مين، What شو، Why ليش. ومع المستقبل منقول will.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 24,
+     "stop": {
+      "type": "choice",
+      "prompt": "___ will you go? To the pet shop.",
+      "options": [
+       {
+        "text": "Where"
+       },
+       {
+        "text": "Who"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-club-f2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Where will you go? To the pet shop.",
+        "hl": [
+         "Where",
+         "will"
+        ],
+        "m": "إلى أين ستذهب؟ إلى متجرِ الحيوانات.",
+        "e": "📍"
+       },
+       {
+        "t": "When will you go? Tomorrow morning.",
+        "hl": [
+         "When",
+         "will"
+        ],
+        "m": "متى ستذهب؟ صباحَ الغد.",
+        "e": "⏰"
+       },
+       {
+        "t": "Who will you go with? With my dad.",
+        "hl": [
+         "Who",
+         "will"
+        ],
+        "m": "مع مَن ستذهب؟ مع أبي.",
+        "e": "👨"
+       },
+       {
+        "t": "What will you buy? Two fish.",
+        "hl": [
+         "What",
+         "will"
+        ],
+        "m": "ماذا ستشتري؟ سمكتين.",
+        "e": "🐟"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-01-club-05"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "و Why will you buy plants? ليش نباتات؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-01-club-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "لأنّ في نباتات بتعيش بالمي: water lily زنبق الماء بالمي العذبة، أوراقه كبيرة بتساعده يطفو. و seaweed الأعشاب البحريّة بالمي المالحة، جذوره طويلة بتمنعه يروح مع الموج. وكلّها بتحتاج ضوء الشمس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "stop": {
       "type": "choice",
       "prompt": "A water lily grows in …",
       "options": [
@@ -60,60 +345,140 @@
         "text": "freshwater"
        },
        {
-        "text": "the sea"
+        "text": "salty water"
        }
       ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "title",
-     "text": "Seaweed",
-     "say": "الطحالب بتطلع بالبحر المالح: Seaweed grows in the salty sea.",
-     "emoji": "🌊"
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "☀️",
-       "text": "Sun"
-      },
-      {
-       "emoji": "🪷",
-       "text": "water lily"
-      },
-      {
-       "emoji": "🐝",
-       "text": "bee"
-      },
-      {
-       "emoji": "🐸",
-       "text": "frog"
-      }
-     ],
-     "say": "الشمس، زنبق الماء، النحلة، الضفدع: the Sun, the water lily, the bee, the frog.",
-     "stop": {
-      "id": "g4en1-club-v2",
-      "type": "choice",
-      "prompt": "Who eats the bee?",
-      "options": [
+      "answer": 0,
+      "id": "g4en1-club-lily"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
        {
-        "text": "the frog"
+        "e": "🪷",
+        "t": "water lily",
+        "s": "freshwater, big leaves, floats"
        },
        {
-        "text": "the water lily"
+        "e": "🌿",
+        "t": "seaweed",
+        "s": "salty sea water, long roots"
+       },
+       {
+        "e": "☀️",
+        "t": "light from the Sun",
+        "s": "all plants need it"
        }
       ],
-      "answer": 0
-     }
+      "cols": 3,
+      "title": "plants in water"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-01-club-07"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "النباتات بتحتاج ضو لتكبر: Plants need light to grow!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "وبالبركة في سلسلة غذائيّة: بتبلّش بالشمس، النبتة بتاخد طاقتها، الحشرة بتاكل النبتة، السمكة بتاكل الحشرة، والطير بياكل السمكة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "Food chains start with …",
+      "options": [
+       {
+        "text": "the Sun"
+       },
+       {
+        "text": "the fish"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-club-f3"
+     },
+     "prop": {
+      "kind": "path",
+      "items": [
+       {
+        "e": "☀️",
+        "t": "the Sun"
+       },
+       {
+        "e": "🌿",
+        "t": "water plant"
+       },
+       {
+        "e": "🦟",
+        "t": "insect"
+       },
+       {
+        "e": "🐟",
+        "t": "fish"
+       },
+       {
+        "e": "🐦",
+        "t": "bird"
+       }
+      ],
+      "title": "a water food chain"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-01-club-08"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "جبنا سمكتين ونبتة! السمك فوق، والنبتة تحت بالـ bottom.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🐠",
+      "t": "two fish and a plant"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-01-club-09"
     }
    ]
   },
@@ -307,11 +672,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "up ⬆️   down ⬇️   top 🔝   bottom ⏬   above 🔼   below 🔽\nWhere's the juice? It's on the bottom shelf. It's below the bread.",
-   "title": "New words: up and down",
-   "emoji": "🗄️",
-   "say": "كلمات المكان: up فوق، down تحت، top أعلى، bottom أسفل، above فوق الشي، below تحت الشي. اسمع: up, down, top, bottom ⏬, above, below. Where's the juice? It's on the bottom shelf. It's below the bread."
+   "type": "question",
+   "q": {
+    "type": "match",
+    "id": "g4en1-club-p1",
+    "prompt": "Match the question and the answer.",
+    "pairs": [
+     [
+      "Where will you go?",
+      "To the pet shop."
+     ],
+     [
+      "When will you go?",
+      "Tomorrow."
+     ],
+     [
+      "Who will you go with?",
+      "With my dad."
+     ],
+     [
+      "Why will you buy plants?",
+      "For the fish."
+     ]
+    ]
+   }
   },
   {
    "type": "lab",
@@ -393,63 +777,6 @@
     }
    ],
    "caption": true
-  },
-  {
-   "type": "say",
-   "text": "Where will you go? I'll go to the supermarket.\nWhen will you go? This afternoon.   Who will you go with? With my mum.\nWhat will you buy? Some cupcakes.   Why will you buy cupcakes? For my sister's party!",
-   "title": "Question words: what, where, when, who, why",
-   "emoji": "❓",
-   "say": "كلمات السؤال: Where وين، When إمتى، Who مع مين، What شو، Why ليش. اسمع: Where will you go? I'll go to the supermarket. When will you go? This afternoon., Who will you go with? With my mum. What will you buy? Some cupcakes., Why will you buy cupcakes? For my sister's party!"
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "match",
-    "prompt": "Match the question and the answer.",
-    "pairs": [
-     [
-      "Where will you go?",
-      "To the supermarket."
-     ],
-     [
-      "When will you go?",
-      "This afternoon."
-     ],
-     [
-      "Who will you go with?",
-      "With my mum."
-     ],
-     [
-      "Why will you buy cupcakes?",
-      "For a party."
-     ]
-    ],
-    "id": "g4en1-club-qwords"
-   }
-  },
-  {
-   "type": "say",
-   "text": "Some plants grow in lakes, ponds and rivers. This water is freshwater. A water lily has got big leaves to help it float.\nSome plants grow in the sea. Sea water is salty. Seaweed is a green or brown sea plant. Its long roots stop it floating away.\nAll these plants need light from the Sun to grow.",
-   "title": "Science: Can plants grow in water?",
-   "emoji": "🪷",
-   "say": "نباتات بتعيش بالميّ: زنبق الماء بالميّ الحلوة، والطحالب بالبحر المالح. اسمع: Some plants grow in lakes, ponds and rivers. This water is freshwater. A water lily has got big leaves to help it float. Some plants grow in the sea. Sea water is salty. Seaweed is a green or brown sea plant. Its long roots stop it floating away. All these plants need light from the Sun to grow."
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "A water lily grows in …",
-    "options": [
-     {
-      "text": "freshwater"
-     },
-     {
-      "text": "salty water"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en1-club-lily"
-   }
   },
   {
    "type": "question",
@@ -560,12 +887,6 @@
   },
   {
    "type": "say",
-   "text": "عالم شاطر! ارسم سلسلة غذائيّة: سمكة كبيرة، سمكة صغيرة، وطحالب.",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -578,14 +899,6 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g4-english-t1-u9-01-club-pop0",
     "rounds": [
-     {
-      "q": "A water lily grows in …",
-      "options": [
-       "freshwater",
-       "salty water"
-      ],
-      "answer": 0
-     },
      {
       "q": "Why can't seaweed float away?",
       "options": [
@@ -617,6 +930,14 @@
        "fresh"
       ],
       "answer": 0
+     },
+     {
+      "q": "What do all water plants need?",
+      "options": [
+       "light",
+       "chocolate"
+      ],
+      "answer": 0
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
@@ -631,74 +952,22 @@
     "pairs": [
      [
       "Where will you go?",
-      "To the supermarket."
+      "To the pet shop."
      ],
      [
       "When will you go?",
-      "This afternoon."
+      "Tomorrow."
      ],
      [
       "Who will you go with?",
-      "With my mum."
+      "With my dad."
+     ],
+     [
+      "Why will you buy plants?",
+      "For the fish."
      ]
     ],
     "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g4-english-t1-u9-01-club-spell2",
-    "lang": "en",
-    "words": [
-     {
-      "w": "up",
-      "e": "⬆️"
-     },
-     {
-      "w": "down",
-      "e": "⬇️"
-     },
-     {
-      "w": "top",
-      "e": "🔝"
-     },
-     {
-      "w": "above",
-      "e": "🔼"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g4-english-t1-u9-01-club-sayit3",
-    "lang": "en",
-    "items": [
-     {
-      "t": "up",
-      "e": "⬆️"
-     },
-     {
-      "t": "down",
-      "e": "⬇️"
-     },
-     {
-      "t": "top",
-      "e": "🔝"
-     },
-     {
-      "t": "above",
-      "e": "🔼"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {
@@ -770,5 +1039,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

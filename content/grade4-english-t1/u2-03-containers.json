@@ -13,106 +13,466 @@
    "emoji": "🧺"
   },
   {
-   "type": "anim",
-   "title": "Video: Pack the basket",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: دكّانُ أبو خليل",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Pack the basket",
-     "say": "يلّا نعبّي سلّة الرحلة: Let's pack our picnic basket!",
-     "emoji": "🧺",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "shop",
+     "who": "girl",
+     "say": "مرحبا عمّو! ستّي بعتتنا نشتري أغراض. معي القائمة.",
+     "cast": [
       {
-       "emoji": "🥫",
-       "text": "a can of lemonade"
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
       },
       {
-       "emoji": "🍼",
-       "text": "a bottle of water"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
       }
      ],
-     "say": "علبة ليموناضة، قنينة ميّ: a can of lemonade, a bottle of water.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏪",
+      "t": "the corner shop"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u2-03-containers-01"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "أهلين! بس القائمة بالإنجليزي! يلّا نقرأها سوا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u2-03-containers-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الأشياء بتيجي بعلب وأوعية: a can of lemonade علبة ليموناضة، a bottle of water قنّينة ماي، a box of cereal علبة حبوب، a bag of fruit كيس فواكه، a cup of coffee فنجان قهوة، a glass of milk كاسة حليب، a bowl of soup زبديّة شوربة، a plate of sandwiches صحن سندويشات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 30,
      "stop": {
-      "id": "g4en1-cont-v1",
       "type": "choice",
-      "prompt": "Water comes in a …",
+      "prompt": "🥣 a ___ of soup",
       "options": [
        {
-        "text": "bottle"
+        "text": "bowl"
        },
-       {
-        "text": "plate"
-       }
-      ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "🥣",
-       "text": "a bowl of soup"
-      },
-      {
-       "emoji": "☕",
-       "text": "a cup of coffee"
-      }
-     ],
-     "say": "زبديّة شوربة، فنجان قهوة: a bowl of soup, a cup of coffee."
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "🥛",
-       "text": "a glass of milk"
-      },
-      {
-       "emoji": "🍽️",
-       "text": "a plate of sandwiches"
-      }
-     ],
-     "say": "كاسة حليب، صحن سندويشات: a glass of milk, a plate of sandwiches."
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "📦",
-       "text": "a box of cereal"
-      },
-      {
-       "emoji": "🛍️",
-       "text": "a bag of fruit"
-      }
-     ],
-     "say": "علبة حبوب، كيس فواكه: a box of cereal, a bag of fruit.",
-     "stop": {
-      "id": "g4en1-cont-v2",
-      "type": "choice",
-      "prompt": "🛍️🍎 a ___ of fruit",
-      "options": [
        {
         "text": "bag"
-       },
-       {
-        "text": "glass"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g4en1-cont-soup"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🥫",
+        "w": "a can of lemonade",
+        "m": "علبةُ ليمونادة"
+       },
+       {
+        "e": "💧",
+        "w": "a bottle of water",
+        "m": "قارورةُ ماء"
+       },
+       {
+        "e": "📦",
+        "w": "a box of cereal",
+        "m": "علبةُ حبوب"
+       },
+       {
+        "e": "🛍️",
+        "w": "a bag of fruit",
+        "m": "كيسُ فاكهة"
+       },
+       {
+        "e": "☕",
+        "w": "a cup of coffee",
+        "m": "فنجانُ قهوة"
+       },
+       {
+        "e": "🥛",
+        "w": "a glass of milk",
+        "m": "كأسُ حليب"
+       },
+       {
+        "e": "🥣",
+        "w": "a bowl of soup",
+        "m": "وعاءُ حساء"
+       },
+       {
+        "e": "🍽️",
+        "w": "a plate of sandwiches",
+        "m": "صحنُ شطائر"
+       }
+      ],
+      "title": "containers"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u2-03-containers-03"
     },
     {
-     "kind": "title",
-     "text": "Are there any cups?",
-     "say": "في كاسات؟ لا: Are there any cups? No, there aren't!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "shop",
+     "who": "boy",
+     "say": "ستّي بدها a box of cereal و two bottles of water.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u2-03-containers-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ولمّا بدنا نسأل إذا في: مع الجمع Are there any …? والجواب Yes, there are أو No, there aren't. ومع اللي ما بينعدّ Is there any …? والجواب Yes, there is أو No, there isn't.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 23,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Are there any apples?",
+        "hl": [
+         "Are",
+         "any"
+        ],
+        "m": "هل توجدُ تفّاحات؟",
+        "e": "🍎"
+       },
+       {
+        "t": "Yes, there are. / No, there aren't.",
+        "hl": [
+         "are.",
+         "aren't."
+        ]
+       },
+       {
+        "t": "Is there any milk?",
+        "hl": [
+         "Is",
+         "any"
+        ],
+        "m": "هل يوجدُ حليب؟",
+        "e": "🥛"
+       },
+       {
+        "t": "Yes, there is. / No, there isn't.",
+        "hl": [
+         "is.",
+         "isn't."
+        ]
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u2-03-containers-05"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ليان سألت عمّو أبو خليل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "dur": 21,
+     "stop": {
+      "type": "choice",
+      "prompt": "🍎🍎 Are there any apples?",
+      "options": [
+       {
+        "text": "Yes, there are."
+       },
+       {
+        "text": "Yes, there is."
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-cont-q1"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "Are there any apples?",
+        "r": true
+       },
+       {
+        "e": "🧔",
+        "t": "Yes, there are. A bag of apples!"
+       },
+       {
+        "e": "👧",
+        "t": "Is there any milk?",
+        "r": true
+       },
+       {
+        "e": "🧔",
+        "t": "No, there isn't. Sorry!"
+       },
+       {
+        "e": "👦",
+        "t": "Is there any lemonade?",
+        "r": true
+       },
+       {
+        "e": "🧔",
+        "t": "Yes, there is. A can of lemonade."
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u2-03-containers-06"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "الحليب خلص اليوم، بس في دكّان ثاني جنبي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u2-03-containers-07"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "Is there any coffee for Grandad?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "🚫☕ Is there any coffee?",
+      "options": [
+       {
+        "text": "No, there isn't."
+       },
+       {
+        "text": "No, there aren't."
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-cont-q2"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u2-03-containers-08"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "No, there isn't! بس عندي شاي طيّب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u2-03-containers-09"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ستّي! جبنا a box of cereal، two bottles of water، a bag of apples و a can of lemonade.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "📦",
+        "t": "a box of cereal"
+       },
+       {
+        "e": "💧",
+        "t": "two bottles of water"
+       },
+       {
+        "e": "🛍️",
+        "t": "a bag of apples"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u2-03-containers-10"
     }
    ]
   },
@@ -306,11 +666,44 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "a can of lemonade 🥫   a bottle of water 🍼   a bowl of soup 🥣   a cup of coffee ☕\na glass of milk 🥛   a plate of sandwiches 🍽️   a box of cereal 📦   a bag of fruit 🛍️",
-   "title": "New words: containers",
-   "emoji": "📦",
-   "say": "العبوات: a can علبة، a bottle قنينة، a bowl زبديّة، a cup فنجان، a glass كاسة، a plate صحن، a box علبة كرتون، a bag كيس. اسمع: a can of lemonade, a bottle of water, a bowl of soup, a cup of coffee. a glass of milk, a plate of sandwiches, a box of cereal, a bag of fruit"
+   "type": "question",
+   "q": {
+    "type": "match",
+    "id": "g4en1-cont-p1",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "a glass of",
+      "milk"
+     ],
+     [
+      "a bowl of",
+      "soup"
+     ],
+     [
+      "a box of",
+      "cereal"
+     ],
+     [
+      "a plate of",
+      "sandwiches"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g4en1-cont-p2",
+    "prompt": "Choose the word.",
+    "sentence": "___ there any olives? Yes, there are.",
+    "options": [
+     "Are",
+     "Is"
+    ],
+    "answer": 0
+   }
   },
   {
    "type": "lab",
@@ -418,23 +811,6 @@
    "type": "question",
    "q": {
     "type": "choice",
-    "prompt": "🥣 a ___ of soup",
-    "options": [
-     {
-      "text": "bowl"
-     },
-     {
-      "text": "bag"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en1-cont-soup"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
     "prompt": "🥛 a ___ of milk",
     "options": [
      {
@@ -446,54 +822,6 @@
     ],
     "answer": 0,
     "id": "g4en1-cont-milk"
-   }
-  },
-  {
-   "type": "say",
-   "text": "♪ Pack the basket, one, two, three! A bag of fruit for you and me!\nA bottle of water, a plate of bread, are there any cups? No, there aren't! ♪",
-   "title": "Song: Pack the basket",
-   "emoji": "🎵",
-   "say": "يلّا نغنّي: Pack the basket, one, two, three! A bag of fruit for you and me! A bottle of water, a plate of bread, are there any cups? No, there aren't!"
-  },
-  {
-   "type": "say",
-   "text": "Are there any apples? Yes, there are. / No, there aren't.\nIs there any coffee? Yes, there is. / No, there isn't.",
-   "title": "Grammar: Is there any …? Are there any …?",
-   "emoji": "❓",
-   "say": "بنسأل Are there any؟ للأشياء اللي بتنعدّ، و Is there any؟ للأشياء اللي ما بتنعدّ. اسمع: Are there any apples? Yes, there are. / No, there aren't. Is there any coffee? Yes, there is. / No, there isn't."
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "🍎🍎 Are there any apples?",
-    "options": [
-     {
-      "text": "Yes, there are."
-     },
-     {
-      "text": "Yes, there is."
-     }
-    ],
-    "answer": 0,
-    "id": "g4en1-cont-q1"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "🚫☕ Is there any coffee?",
-    "options": [
-     {
-      "text": "No, there isn't."
-     },
-     {
-      "text": "No, there aren't."
-     }
-    ],
-    "answer": 0,
-    "id": "g4en1-cont-q2"
    }
   },
   {
@@ -512,12 +840,6 @@
   },
   {
    "type": "say",
-   "text": "ممتاز! احكي لصاحبك شو بسلّة رحلتك.",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -531,34 +853,10 @@
     "id": "gm-g4-english-t1-u2-03-containers-pop0",
     "rounds": [
      {
-      "q": "🥣 a ___ of soup",
-      "options": [
-       "bowl",
-       "bag"
-      ],
-      "answer": 0
-     },
-     {
       "q": "🥛 a ___ of milk",
       "options": [
        "glass",
        "box"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "🍎🍎 Are there any apples?",
-      "options": [
-       "Yes, there are.",
-       "Yes, there is."
-      ],
-      "answer": 0
-     },
-     {
-      "q": "🚫☕ Is there any coffee?",
-      "options": [
-       "No, there isn't.",
-       "No, there aren't."
       ],
       "answer": 0
      },
@@ -569,6 +867,30 @@
        "cup"
       ],
       "answer": 0
+     },
+     {
+      "q": "🍽️ a ___ of sandwiches",
+      "options": [
+       "plate",
+       "can"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Is there any milk?",
+      "options": [
+       "Yes, there is.",
+       "Yes, there are."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Are there any olives?",
+      "options": [
+       "No, there aren't.",
+       "No, there isn't."
+      ],
+      "answer": 0
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
@@ -577,29 +899,28 @@
   {
    "type": "question",
    "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g4-english-t1-u2-03-containers-sayit1",
-    "lang": "en",
-    "items": [
-     {
-      "t": "a can of lemonade",
-      "e": "🥫"
-     },
-     {
-      "t": "a bottle of water",
-      "e": "🍼"
-     },
-     {
-      "t": "a bowl of soup",
-      "e": "🥣"
-     },
-     {
-      "t": "a cup of coffee",
-      "e": "☕"
-     }
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g4-english-t1-u2-03-containers-memory1",
+    "pairs": [
+     [
+      "a glass of",
+      "milk"
+     ],
+     [
+      "a bowl of",
+      "soup"
+     ],
+     [
+      "a box of",
+      "cereal"
+     ],
+     [
+      "a plate of",
+      "sandwiches"
+     ]
     ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
    }
   },
   {
@@ -671,5 +992,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

@@ -14,116 +14,543 @@
    "emoji": "🧺"
   },
   {
-   "type": "anim",
-   "title": "Video: Picnic food",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: قائمةُ الرحلة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Picnic time!",
-     "say": "يلّا نعمل رحلة بالحديقة: Let's have a picnic in the park!",
-     "emoji": "🧺",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "dad",
+     "say": "بكرة رحلة لدبّين! سامي، اكتب قائمة الأكل بالإنجليزي.",
+     "cast": [
       {
-       "emoji": "🍇",
-       "text": "fruit"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🥕",
-       "text": "vegetables"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🥪",
-       "text": "sandwiches"
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
       },
       {
-       "emoji": "🥣",
-       "text": "cereal"
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
-     "say": "فواكه، خضار، سندويشات، حبوب: fruit, vegetables, sandwiches, cereal.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📝",
+      "t": "shopping list"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u2-01-food-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "تمام! بس شو اسم الشيبس… قصدي شو اسم الأكلات بالإنجليزي؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u2-01-food-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "هاي أكلات ومشروبات: fruit فواكه، vegetables خضار، sandwiches سندويشات، cereal حبوب الفطور، noodles نودلز، olives زيتون، cupcakes كب كيك، salad سلطة، milkshake ميلك شيك، tea شاي، coffee قهوة، lemonade ليموناضة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 30,
      "stop": {
-      "id": "g4en1-food-v1",
       "type": "choice",
-      "prompt": "🥪",
+      "prompt": "🍜 What's this?",
       "options": [
        {
-        "text": "sandwiches"
+        "text": "noodles"
        },
        {
-        "text": "salad"
+        "text": "olives"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g4en1-food-w-noodles"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🍇",
+        "w": "fruit",
+        "m": "فاكهة"
+       },
+       {
+        "e": "🥕",
+        "w": "vegetables",
+        "m": "خضروات"
+       },
+       {
+        "e": "🥪",
+        "w": "sandwiches",
+        "m": "شطائر"
+       },
+       {
+        "e": "🥣",
+        "w": "cereal",
+        "m": "حبوبُ الفطور"
+       },
+       {
+        "e": "🍜",
+        "w": "noodles",
+        "m": "معكرونةُ النودلز"
+       },
+       {
+        "e": "🫒",
+        "w": "olives",
+        "m": "زيتون"
+       },
+       {
+        "e": "🧁",
+        "w": "cupcakes",
+        "m": "كعكاتٌ صغيرة"
+       },
+       {
+        "e": "🥗",
+        "w": "salad",
+        "m": "سلطة"
+       },
+       {
+        "e": "🥤",
+        "w": "milkshake",
+        "m": "حليبٌ مخفوق"
+       },
+       {
+        "e": "🍵",
+        "w": "tea",
+        "m": "شاي"
+       },
+       {
+        "e": "☕",
+        "w": "coffee",
+        "m": "قهوة"
+       },
+       {
+        "e": "🍋",
+        "w": "lemonade",
+        "m": "ليمونادة"
+       }
+      ],
+      "title": "food and drink"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u2-01-food-03"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "وفي أكل sweet حلو، وأكل savoury مالح. الكب كيك والميلك شيك sweet، والزيتون والنودلز savoury.",
+     "cast": [
       {
-       "emoji": "🍜",
-       "text": "noodles"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🫒",
-       "text": "olives"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🧁",
-       "text": "cupcakes"
-      },
-      {
-       "emoji": "🥗",
-       "text": "salad"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
-     "say": "نودلز، زيتون، كب كيك، سلطة: noodles, olives, cupcakes, salad."
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "🥤",
-       "text": "milkshake"
-      },
-      {
-       "emoji": "🍵",
-       "text": "tea"
-      },
-      {
-       "emoji": "☕",
-       "text": "coffee"
-      },
-      {
-       "emoji": "🍋",
-       "text": "lemonade"
-      }
-     ],
-     "say": "ميلك شيك، شاي، قهوة، ليموناضة: milkshake, tea, coffee, lemonade.",
+     "dur": 20,
      "stop": {
-      "id": "g4en1-food-v2",
       "type": "choice",
-      "prompt": "Which is a drink?",
+      "prompt": "Olives are …",
+      "options": [
+       {
+        "text": "savoury"
+       },
+       {
+        "text": "sweet"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-food-f1"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🍬",
+        "t": "sweet"
+       },
+       {
+        "e": "🧂",
+        "t": "savoury"
+       }
+      ],
+      "items": [
+       {
+        "e": "🧁",
+        "t": "cupcakes",
+        "b": 0
+       },
+       {
+        "e": "🫒",
+        "t": "olives",
+        "b": 1
+       },
+       {
+        "e": "🥤",
+        "t": "milkshake",
+        "b": 0
+       },
+       {
+        "e": "🍜",
+        "t": "noodles",
+        "b": 1
+       },
+       {
+        "e": "🍋",
+        "t": "lemonade",
+        "b": 0
+       },
+       {
+        "e": "🥪",
+        "t": "sandwiches",
+        "b": 1
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u2-01-food-04"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "خلصت القائمة! بس ماما بتقول لازم ترتيب الحروف ABC.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u2-01-food-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ترتيب ABC: منشوف أوّل حرف. c قبل f، و f قبل l، و l قبل o. وإذا أوّل حرف متشابه، منشوف الحرف الثاني: cereal قبل coffee لأنّ e قبل o.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 21,
+     "stop": {
+      "type": "choice",
+      "prompt": "Which comes first in ABC order?",
+      "options": [
+       {
+        "text": "cereal"
+       },
+       {
+        "text": "coffee"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-food-f2"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "1",
+        "t": "cereal"
+       },
+       {
+        "e": "2",
+        "t": "coffee"
+       },
+       {
+        "e": "3",
+        "t": "fruit"
+       },
+       {
+        "e": "4",
+        "t": "lemonade"
+       },
+       {
+        "e": "5",
+        "t": "olives"
+       },
+       {
+        "e": "6",
+        "t": "salad"
+       }
+      ],
+      "cols": 6,
+      "title": "ABC order"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u2-01-food-06"
+    },
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "بالسيّارة منلعب لعبة التخمين: Food or drink? Sweet or savoury?",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u2-01-food-07"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ليان فكّرت بأكلة، وسامي عم يخمّن.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "It's a drink. It's sweet. It's yellow. It's …",
       "options": [
        {
         "text": "lemonade"
        },
        {
-        "text": "noodles"
+        "text": "coffee"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g4en1-food-guess"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "Is it food or drink?",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "It's a drink."
+       },
+       {
+        "e": "👦",
+        "t": "Is it sweet or savoury?",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "It's sweet. It's brown and cold."
+       },
+       {
+        "e": "👦",
+        "t": "Is it a milkshake?",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "Yes!"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u2-01-food-08"
     },
     {
-     "kind": "title",
-     "text": "Sweet or savoury?",
-     "say": "الكب كيك حلو، والنودلز مالحة: Cupcakes are sweet. Noodles are savoury!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "park",
+     "who": "boy",
+     "say": "دوري! It's food. It's savoury. It's small and green.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "stop": {
+      "type": "choice",
+      "prompt": "It's food. It's savoury. It's small and green.",
+      "options": [
+       {
+        "text": "olives"
+       },
+       {
+        "text": "cupcakes"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-food-guess2"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u2-01-food-09"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "Olives! وهلّق يلّا ناكل: sandwiches and salad!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧺",
+      "t": "picnic time!"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u2-01-food-10"
     }
    ]
   },
@@ -292,27 +719,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "fruit 🍇   vegetables 🥕   sandwiches 🥪   cereal 🥣   noodles 🍜   olives 🫒\ncupcakes 🧁   salad 🥗   milkshake 🥤   tea 🍵   coffee ☕   lemonade 🍋",
-   "title": "New words: food and drink",
-   "emoji": "🍽️",
-   "say": "الأكل والشرب: fruit فواكه، vegetables خضار، sandwiches سندويشات، cereal حبوب، noodles نودلز، olives زيتون، cupcakes كب كيك، salad سلطة، milkshake ميلك شيك، tea شاي، coffee قهوة، lemonade ليموناضة."
-  },
-  {
    "type": "question",
    "q": {
-    "type": "choice",
-    "prompt": "🍜 What's this?",
-    "options": [
+    "type": "sayit",
+    "id": "g4en1-food-p1",
+    "prompt": "Say the words.",
+    "lang": "en",
+    "items": [
      {
-      "text": "noodles"
+      "t": "cupcakes",
+      "e": "🧁"
      },
      {
-      "text": "olives"
+      "t": "milkshake",
+      "e": "🥤"
+     },
+     {
+      "t": "olives",
+      "e": "🫒"
+     },
+     {
+      "t": "lemonade",
+      "e": "🍋"
      }
-    ],
-    "answer": 0,
-    "id": "g4en1-food-w-noodles"
+    ]
    }
   },
   {
@@ -348,13 +778,6 @@
     "answer": 0,
     "id": "g4en1-food-w-cereal"
    }
-  },
-  {
-   "type": "say",
-   "text": "Noodles: sweet or savoury? Savoury!\nLemonade: sweet or savoury? Sweet!",
-   "title": "Sweet or savoury?",
-   "emoji": "🧂",
-   "say": "sweet يعني حلو، و savoury يعني مالح. اسمع: Noodles: sweet or savoury? Savoury! Lemonade: sweet or savoury? Sweet!"
   },
   {
    "type": "lab",
@@ -448,69 +871,6 @@
    "caption": true
   },
   {
-   "type": "question",
-   "q": {
-    "type": "order",
-    "prompt": "Put the words in ABC order.",
-    "items": [
-     "cereal",
-     "coffee",
-     "fruit",
-     "lemonade",
-     "olives",
-     "salad"
-    ],
-    "id": "g4en1-food-abc"
-   }
-  },
-  {
-   "type": "say",
-   "text": "Food or drink? Food. Sweet or savoury? Sweet. Cupcakes? Yes!",
-   "title": "Game: guess the food",
-   "emoji": "🤔",
-   "say": "لعبة تخمين، اسمع: Food or drink? Food. Sweet or savoury? Sweet. Cupcakes? Yes!"
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "It's a drink. It's sweet. It's yellow. It's …",
-    "options": [
-     {
-      "text": "lemonade"
-     },
-     {
-      "text": "coffee"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en1-food-guess"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "It's food. It's savoury. It's small and green or black.",
-    "options": [
-     {
-      "text": "olives"
-     },
-     {
-      "text": "cupcakes"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en1-food-guess2"
-   }
-  },
-  {
-   "type": "say",
-   "text": "يمّ! أي أكل بتحبّ للرحلة؟",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
    "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
@@ -524,14 +884,6 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g4-english-t1-u2-01-food-pop0",
     "rounds": [
-     {
-      "q": "🍜 What's this?",
-      "options": [
-       "noodles",
-       "olives"
-      ],
-      "answer": 0
-     },
      {
       "q": "🥤 What's this?",
       "options": [
@@ -549,79 +901,31 @@
       "answer": 0
      },
      {
-      "q": "It's a drink. It's sweet. It's yellow. It's …",
+      "q": "🥗",
       "options": [
-       "lemonade",
-       "coffee"
+       "salad",
+       "sandwiches"
       ],
       "answer": 0
      },
      {
-      "q": "It's food. It's savoury. It's small and green or black.",
+      "q": "Olives are …",
       "options": [
-       "olives",
-       "cupcakes"
+       "savoury",
+       "sweet"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🍵",
+      "options": [
+       "tea",
+       "coffee"
       ],
       "answer": 0
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g4-english-t1-u2-01-food-spell1",
-    "lang": "en",
-    "words": [
-     {
-      "w": "fruit",
-      "e": "🍇"
-     },
-     {
-      "w": "cereal",
-      "e": "🥣"
-     },
-     {
-      "w": "noodles",
-      "e": "🍜"
-     },
-     {
-      "w": "olives",
-      "e": "🫒"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g4-english-t1-u2-01-food-sayit2",
-    "lang": "en",
-    "items": [
-     {
-      "t": "fruit",
-      "e": "🍇"
-     },
-     {
-      "t": "cereal",
-      "e": "🥣"
-     },
-     {
-      "t": "noodles",
-      "e": "🍜"
-     },
-     {
-      "t": "olives",
-      "e": "🫒"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {
@@ -693,5 +997,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

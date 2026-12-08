@@ -13,37 +13,68 @@
    "emoji": "👷"
   },
   {
-   "type": "anim",
-   "title": "Video: All about jobs",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: يومُ المهن",
+   "shots": [
     {
-     "kind": "title",
-     "text": "All about jobs",
-     "say": "شو بدّك تصير لما تكبر؟ What do you want to be when you grow up?",
-     "emoji": "👷",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "اليوم يوم المهن! أهالي الطلّاب جايين يحكولنا عن شغلهم.",
+     "cast": [
       {
-       "emoji": "🧑‍🔬",
-       "text": "scientist"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🧑‍🌾",
-       "text": "farmer"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🧑‍🚒",
-       "text": "firefighter"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
-     "say": "عالم، مزارع، إطفائي: scientist, farmer, firefighter.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "👷",
+      "t": "career day"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u4-01-jobs-01"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "المهن: scientist عالِم، farmer مزارع، firefighter إطفائي، police officer شرطي، waiter نادل، teacher معلّم، mechanic ميكانيكي، doctor طبيب، chef طبّاخ، vet طبيب بيطري، carpenter نجّار، bus driver سائق باص.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 32,
      "stop": {
-      "id": "g4en1-jobs-v1",
       "type": "choice",
-      "prompt": "🧑‍🚒",
+      "prompt": "🧑‍🚒 Who is it?",
       "options": [
        {
         "text": "firefighter"
@@ -52,83 +83,385 @@
         "text": "farmer"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g4en1-jobs-w-fire"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🧑‍🔬",
+        "w": "scientist",
+        "m": "عالِم"
+       },
+       {
+        "e": "🧑‍🌾",
+        "w": "farmer",
+        "m": "مزارع"
+       },
+       {
+        "e": "🧑‍🚒",
+        "w": "firefighter",
+        "m": "إطفائيّ"
+       },
+       {
+        "e": "👮",
+        "w": "police officer",
+        "m": "شرطيّ"
+       },
+       {
+        "e": "🤵",
+        "w": "waiter / waitress",
+        "m": "نادل / نادلة"
+       },
+       {
+        "e": "🧑‍🏫",
+        "w": "teacher",
+        "m": "معلّم"
+       },
+       {
+        "e": "🧑‍🔧",
+        "w": "mechanic",
+        "m": "ميكانيكيّ"
+       },
+       {
+        "e": "🧑‍⚕️",
+        "w": "doctor",
+        "m": "طبيب"
+       },
+       {
+        "e": "🧑‍🍳",
+        "w": "chef",
+        "m": "طاهٍ"
+       },
+       {
+        "e": "🐾",
+        "w": "vet",
+        "m": "طبيبٌ بيطريّ"
+       },
+       {
+        "e": "🪚",
+        "w": "carpenter",
+        "m": "نجّار"
+       },
+       {
+        "e": "🚌",
+        "w": "bus driver",
+        "m": "سائقُ حافلة"
+       }
+      ],
+      "title": "jobs"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u4-01-jobs-02"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "وكل مهنة إلها مكان: the doctor works in a hospital، the chef works in a restaurant، the farmer works on a farm، the mechanic works in a garage.",
+     "cast": [
       {
-       "emoji": "👮",
-       "text": "police officer"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🤵",
-       "text": "waiter"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🧑‍🏫",
-       "text": "teacher"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
-     "say": "شرطي، نادل، معلّم: police officer, waiter, teacher."
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "🧑‍🔧",
-       "text": "mechanic"
-      },
-      {
-       "emoji": "🧑‍⚕️",
-       "text": "doctor"
-      },
-      {
-       "emoji": "🧑‍🍳",
-       "text": "chef"
-      }
-     ],
-     "say": "ميكانيكي، دكتور، طبّاخ: mechanic, doctor, chef."
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "🐾",
-       "text": "vet"
-      },
-      {
-       "emoji": "🪚",
-       "text": "carpenter"
-      },
-      {
-       "emoji": "🚌",
-       "text": "bus driver"
-      }
-     ],
-     "say": "طبيب بيطري، نجّار، سائق باص: vet, carpenter, bus driver.",
+     "dur": 20,
      "stop": {
-      "id": "g4en1-jobs-v2",
       "type": "choice",
-      "prompt": "Who helps animals?",
+      "prompt": "Who works with animals?",
       "options": [
        {
         "text": "a vet"
        },
        {
-        "text": "a chef"
+        "text": "a bus driver"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g4en1-jobs-animals"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🏥",
+        "t": "hospital"
+       },
+       {
+        "e": "🍽️",
+        "t": "restaurant"
+       },
+       {
+        "e": "🚜",
+        "t": "farm"
+       },
+       {
+        "e": "🔧",
+        "t": "garage"
+       }
+      ],
+      "items": [
+       {
+        "e": "🧑‍⚕️",
+        "t": "doctor",
+        "b": 0
+       },
+       {
+        "e": "🧑‍🍳",
+        "t": "chef",
+        "b": 1
+       },
+       {
+        "e": "🧑‍🌾",
+        "t": "farmer",
+        "b": 2
+       },
+       {
+        "e": "🧑‍🔧",
+        "t": "mechanic",
+        "b": 3
+       },
+       {
+        "e": "🤵",
+        "t": "waiter",
+        "b": 1
+       },
+       {
+        "e": "🐄",
+        "t": "cows",
+        "b": 2
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u4-01-jobs-03"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "أنا بدّي أصير عالم: I want to be a scientist!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "class",
+     "who": "girl",
+     "say": "مِس! خلّينا نلعب لعبة تخمين المهنة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u4-01-jobs-04"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ليان فكّرت بمهنة، والصف بيسأل أسئلة جوابها yes أو no.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "dur": 24,
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "Does this person help animals?",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "No."
+       },
+       {
+        "e": "👦",
+        "t": "Does this person work in a restaurant?",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "Yes!"
+       },
+       {
+        "e": "👦",
+        "t": "Does this person cook food?",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "Yes!"
+       },
+       {
+        "e": "👦",
+        "t": "Is this person a chef?",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "Yes, a chef!"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u4-01-jobs-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "دوري: This person drives children to school every day.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "This person drives people to school every day.",
+      "options": [
+       {
+        "text": "a bus driver"
+       },
+       {
+        "text": "a police officer"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-jobs-guess"
+     },
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u4-01-jobs-06"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "وأنا لمّا أكبر بدّي أصير firefighter! بساعد الناس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🧑‍🚒",
+      "t": "I want to be a firefighter!"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u4-01-jobs-07"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وأنا vet، لأنّي بحبّ الحيوانات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐾",
+      "t": "I want to be a vet!"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Who helps ill people?",
+      "options": [
+       {
+        "text": "a doctor"
+       },
+       {
+        "text": "a carpenter"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-jobs-ill"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u4-01-jobs-08"
     }
    ]
   },
@@ -322,27 +655,56 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "scientist 🧑‍🔬   farmer 🧑‍🌾   firefighter 🧑‍🚒   police officer 👮   waiter / waitress 🤵   teacher 🧑‍🏫\nmechanic 🧑‍🔧   doctor 🧑‍⚕️   chef 🧑‍🍳   vet 🐾   carpenter 🪚   bus driver 🚌",
-   "title": "New words: jobs",
-   "emoji": "👷",
-   "say": "المهن: scientist عالم، farmer مزارع، firefighter إطفائي، police officer شرطي، waiter نادل، teacher معلّم، mechanic ميكانيكي، doctor دكتور، chef طبّاخ، vet طبيب بيطري، carpenter نجّار، bus driver سائق باص."
+   "type": "question",
+   "q": {
+    "type": "match",
+    "id": "g4en1-jobs-p1",
+    "prompt": "Match the job and the place.",
+    "pairs": [
+     [
+      "chef",
+      "restaurant"
+     ],
+     [
+      "doctor",
+      "hospital"
+     ],
+     [
+      "farmer",
+      "farm"
+     ],
+     [
+      "mechanic",
+      "garage"
+     ]
+    ]
+   }
   },
   {
    "type": "question",
    "q": {
-    "type": "choice",
-    "prompt": "🧑‍🚒 Who is it?",
-    "options": [
+    "type": "sayit",
+    "id": "g4en1-jobs-p2",
+    "prompt": "Say the jobs.",
+    "lang": "en",
+    "items": [
      {
-      "text": "firefighter"
+      "t": "scientist",
+      "e": "🧑‍🔬"
      },
      {
-      "text": "farmer"
+      "t": "carpenter",
+      "e": "🪚"
+     },
+     {
+      "t": "vet",
+      "e": "🐾"
+     },
+     {
+      "t": "firefighter",
+      "e": "🧑‍🚒"
      }
-    ],
-    "answer": 0,
-    "id": "g4en1-jobs-w-fire"
+    ]
    }
   },
   {
@@ -377,40 +739,6 @@
     ],
     "answer": 0,
     "id": "g4en1-jobs-w-sci"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "Who works with animals?",
-    "options": [
-     {
-      "text": "a vet"
-     },
-     {
-      "text": "a bus driver"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en1-jobs-animals"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "Who helps ill people?",
-    "options": [
-     {
-      "text": "a doctor"
-     },
-     {
-      "text": "a carpenter"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en1-jobs-ill"
    }
   },
   {
@@ -510,36 +838,6 @@
   },
   {
    "type": "say",
-   "text": "Does this person help animals? No.\nDoes this person work in a restaurant? Yes.\nIs this person a chef? Yes!",
-   "title": "Game: guess the job",
-   "emoji": "🤔",
-   "say": "لعبة تخمين المهنة، اسمع: Does this person help animals? No. Does this person work in a restaurant? Yes. Is this person a chef? Yes!"
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "This person drives people to school every day.",
-    "options": [
-     {
-      "text": "a bus driver"
-     },
-     {
-      "text": "a police officer"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en1-jobs-guess"
-   }
-  },
-  {
-   "type": "say",
-   "text": "ممتاز! اسأل عيلتك: What's your job? يعني شو شغلك؟",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -552,14 +850,6 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g4-english-t1-u4-01-jobs-pop0",
     "rounds": [
-     {
-      "q": "🧑‍🚒 Who is it?",
-      "options": [
-       "firefighter",
-       "farmer"
-      ],
-      "answer": 0
-     },
      {
       "q": "🧑‍🔧 Who is it?",
       "options": [
@@ -577,18 +867,26 @@
       "answer": 0
      },
      {
-      "q": "Who works with animals?",
+      "q": "🪚 Who builds with wood?",
       "options": [
-       "a vet",
-       "a bus driver"
+       "a carpenter",
+       "a vet"
       ],
       "answer": 0
      },
      {
-      "q": "Who helps ill people?",
+      "q": "Who works in a restaurant?",
       "options": [
-       "a doctor",
-       "a carpenter"
+       "a waiter",
+       "a farmer"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🧑‍🏫",
+      "options": [
+       "teacher",
+       "scientist"
       ],
       "answer": 0
      }
@@ -599,57 +897,28 @@
   {
    "type": "question",
    "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g4-english-t1-u4-01-jobs-spell1",
-    "lang": "en",
-    "words": [
-     {
-      "w": "scientist",
-      "e": "🧑‍🔬"
-     },
-     {
-      "w": "farmer",
-      "e": "🧑‍🌾"
-     },
-     {
-      "w": "teacher",
-      "e": "🧑‍🏫"
-     },
-     {
-      "w": "mechanic",
-      "e": "🧑‍🔧"
-     }
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g4-english-t1-u4-01-jobs-memory1",
+    "pairs": [
+     [
+      "chef",
+      "restaurant"
+     ],
+     [
+      "doctor",
+      "hospital"
+     ],
+     [
+      "farmer",
+      "farm"
+     ],
+     [
+      "mechanic",
+      "garage"
+     ]
     ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g4-english-t1-u4-01-jobs-sayit2",
-    "lang": "en",
-    "items": [
-     {
-      "t": "scientist",
-      "e": "🧑‍🔬"
-     },
-     {
-      "t": "farmer",
-      "e": "🧑‍🌾"
-     },
-     {
-      "t": "teacher",
-      "e": "🧑‍🏫"
-     },
-     {
-      "t": "mechanic",
-      "e": "🧑‍🔧"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
    }
   },
   {
@@ -721,5 +990,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

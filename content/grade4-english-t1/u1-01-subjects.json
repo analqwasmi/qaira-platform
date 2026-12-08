@@ -14,105 +14,343 @@
    "emoji": "🏫"
   },
   {
-   "type": "anim",
-   "title": "Video: My new school",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: استبيانُ ليان",
+   "shots": [
     {
-     "kind": "title",
-     "text": "A new school",
-     "say": "حامد بلّش اليوم بمدرسة جديدة: Hamed is starting a new school today!",
-     "emoji": "🏫",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "Good morning, class! اليوم منتعلّم أسماء المواد بالإنجليزي.",
+     "cast": [
       {
-       "emoji": "➗",
-       "text": "Maths"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🔬",
-       "text": "Science"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "📖",
-       "text": "Arabic"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
-     "say": "رياضيات، علوم، عربي: Maths, Science, Arabic."
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📚",
+      "t": "school subjects"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u1-01-subjects-01"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "المواد: Maths رياضيات، Science علوم، Arabic عربي، English إنجليزي، Social Studies اجتماعيّات، PE رياضة، Art فنّ، Islamic Studies تربية إسلاميّة، Digital Skills مهارات رقميّة.",
+     "cast": [
       {
-       "emoji": "🔤",
-       "text": "English"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🎨",
-       "text": "Art"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "⚽",
-       "text": "PE"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
-     "say": "إنجليزي، فنّ، رياضة: English, Art, PE.",
+     "dur": 28,
      "stop": {
-      "id": "g4en1-subj-v1",
       "type": "choice",
-      "prompt": "🎨",
+      "prompt": "🎨 Which subject?",
       "options": [
        {
         "text": "Art"
        },
        {
-        "text": "English"
+        "text": "Maths"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g4en1-subj-w-art"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "➗",
+        "w": "Maths",
+        "m": "الرياضيّات"
+       },
+       {
+        "e": "🔬",
+        "w": "Science",
+        "m": "العلوم"
+       },
+       {
+        "e": "📖",
+        "w": "Arabic",
+        "m": "العربيّة"
+       },
+       {
+        "e": "🔤",
+        "w": "English",
+        "m": "الإنجليزيّة"
+       },
+       {
+        "e": "🗺️",
+        "w": "Social Studies",
+        "m": "الاجتماعيّات"
+       },
+       {
+        "e": "⚽",
+        "w": "PE",
+        "m": "التربيةُ الرياضيّة"
+       },
+       {
+        "e": "🎨",
+        "w": "Art",
+        "m": "الفنّ"
+       },
+       {
+        "e": "🕌",
+        "w": "Islamic Studies",
+        "m": "التربيةُ الإسلاميّة"
+       },
+       {
+        "e": "💻",
+        "w": "Digital Skills",
+        "m": "المهاراتُ الرقميّة"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u1-01-subjects-02"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "girl",
+     "say": "مِس، بدّي أعمل استبيان: شو المادّة المفضّلة عند كل واحد بالصف؟",
+     "cast": [
       {
-       "emoji": "🕌",
-       "text": "Islamic Studies"
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
       },
       {
-       "emoji": "🗺️",
-       "text": "Social Studies"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "💻",
-       "text": "Digital Skills"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
       }
      ],
-     "say": "تربية إسلاميّة، اجتماعيّات، مهارات رقميّة: Islamic Studies, Social Studies, Digital Skills."
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u1-01-subjects-03"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "فكرة حلوة! بتسألي: What's your favourite subject? والجواب: My favourite subject is Science. أو: What subjects do you like? I like Maths and Art.",
+     "cast": [
       {
-       "emoji": "👨‍💼",
-       "text": "headteacher"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "👩‍⚕️",
-       "text": "school nurse"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🧪",
-       "text": "science lab"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
-     "say": "المدير، ممرّضة المدرسة، مختبر العلوم: the headteacher, the school nurse, the science lab.",
+     "dur": 22,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "What's your favourite subject?",
+        "hl": [
+         "favourite"
+        ],
+        "m": "ما مادّتُك المفضّلة؟",
+        "e": "❓"
+       },
+       {
+        "t": "My favourite subject is Science.",
+        "hl": [
+         "favourite"
+        ],
+        "m": "مادّتي المفضّلةُ هي العلوم.",
+        "e": "🔬"
+       },
+       {
+        "t": "What subjects do you like?",
+        "hl": [
+         "like?"
+        ],
+        "m": "ما الموادُّ التي تحبُّها؟"
+       },
+       {
+        "t": "I like Maths and Art.",
+        "hl": [
+         "like"
+        ],
+        "m": "أحبُّ الرياضيّاتِ والفنّ.",
+        "e": "😊"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u1-01-subjects-04"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ليان بلّشت تسأل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "dur": 16,
      "stop": {
-      "id": "g4en1-subj-v2",
       "type": "choice",
-      "prompt": "Who helps you when you're ill?",
+      "prompt": "What's your favourite subject?",
+      "options": [
+       {
+        "text": "My favourite subject is Science."
+       },
+       {
+        "text": "I'm from Science."
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-subj-fav"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "What's your favourite subject?",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "My favourite subject is PE!"
+       },
+       {
+        "e": "🧒",
+        "t": "I like Maths and Digital Skills."
+       },
+       {
+        "e": "👧🏽",
+        "t": "English is my favourite subject."
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u1-01-subjects-05"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "آخ! وقعت بحصّة الرياضة وانجرحت ركبتي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🩹"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u1-01-subjects-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "لمّا حدا يتعب بالمدرسة بيروح للـ school nurse ممرّضة المدرسة. ومدير المدرسة اسمه headteacher. والتجارب منعملها بالـ science lab مختبر العلوم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "🤒 Who helps you when you are ill at school?",
       "options": [
        {
         "text": "the school nurse"
@@ -121,15 +359,178 @@
         "text": "the headteacher"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g4en1-subj-nurse"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "👩‍⚕️",
+        "w": "school nurse",
+        "m": "ممرّضةُ المدرسة"
+       },
+       {
+        "e": "👨‍💼",
+        "w": "headteacher",
+        "m": "مديرُ المدرسة"
+       },
+       {
+        "e": "🧪",
+        "w": "science lab",
+        "m": "مختبرُ العلوم"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u1-01-subjects-07"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شو مادّتك المفضّلة؟ What's your favourite subject?",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "class",
+     "who": "girl",
+     "say": "وهاي نتيجة الاستبيان: أكثر مادّة بيحبّوها الصف هي Science!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🔬",
+        "t": "Science 9"
+       },
+       {
+        "e": "⚽",
+        "t": "PE 7"
+       },
+       {
+        "e": "🎨",
+        "t": "Art 5"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u1-01-subjects-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وبنحكي عن غيرنا: للبنت her، وللولد his. Layan likes Art. Her favourite subject is Art. Sami likes PE. His favourite subject is PE.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "Sami likes PE. ___ favourite subject is PE.",
+      "options": [
+       {
+        "text": "His"
+       },
+       {
+        "text": "Her"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-subj-f1"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Layan likes Art.",
+        "hl": [
+         "likes"
+        ],
+        "m": "ليان تحبُّ الفنّ.",
+        "e": "👧"
+       },
+       {
+        "t": "Her favourite subject is Art.",
+        "hl": [
+         "Her"
+        ],
+        "m": "مادّتُها المفضّلةُ هي الفنّ."
+       },
+       {
+        "t": "Sami likes PE.",
+        "hl": [
+         "likes"
+        ],
+        "m": "سامي يحبُّ الرياضة.",
+        "e": "👦"
+       },
+       {
+        "t": "His favourite subject is PE.",
+        "hl": [
+         "His"
+        ],
+        "m": "مادّتُه المفضّلةُ هي الرياضة."
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u1-01-subjects-09"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "ومع إنّي وقعت، لسّا الرياضة مادّتي المفضّلة! PE is my favourite subject!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u1-01-subjects-10"
     }
    ]
   },
@@ -298,27 +699,66 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "Maths ➗   Science 🔬   Arabic 📖   English 🔤   Social Studies 🗺️\nPE ⚽   Art 🎨   Islamic Studies 🕌   Digital Skills 💻",
-   "title": "New words: school subjects",
-   "emoji": "📚",
-   "say": "المواد: Maths رياضيات، Science علوم، Arabic عربي، English إنجليزي، Social Studies اجتماعيّات، PE رياضة، Art فنّ، Islamic Studies تربية إسلاميّة، Digital Skills مهارات رقميّة."
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "id": "g4en1-subj-p1",
+    "prompt": "Subject, person or place?",
+    "bins": [
+     {
+      "e": "📚",
+      "t": "subject"
+     },
+     {
+      "e": "🧑",
+      "t": "person"
+     },
+     {
+      "e": "🏫",
+      "t": "place"
+     }
+    ],
+    "items": [
+     {
+      "e": "🔬",
+      "t": "Science",
+      "b": 0
+     },
+     {
+      "e": "👩‍⚕️",
+      "t": "school nurse",
+      "b": 1
+     },
+     {
+      "e": "🧪",
+      "t": "science lab",
+      "b": 2
+     },
+     {
+      "e": "🎨",
+      "t": "Art",
+      "b": 0
+     },
+     {
+      "e": "👨‍💼",
+      "t": "headteacher",
+      "b": 1
+     }
+    ]
+   }
   },
   {
    "type": "question",
    "q": {
-    "type": "choice",
-    "prompt": "🎨 Which subject?",
+    "type": "fill",
+    "id": "g4en1-subj-p2",
+    "prompt": "Choose the word.",
+    "sentence": "Layan likes Art. ___ favourite subject is Art.",
     "options": [
-     {
-      "text": "Art"
-     },
-     {
-      "text": "Maths"
-     }
+     "Her",
+     "His"
     ],
-    "answer": 0,
-    "id": "g4en1-subj-w-art"
+    "answer": 0
    }
   },
   {
@@ -353,30 +793,6 @@
     ],
     "answer": 0,
     "id": "g4en1-subj-w-digital"
-   }
-  },
-  {
-   "type": "say",
-   "text": "headteacher 👨‍💼   school nurse 👩‍⚕️   science lab 🧪",
-   "title": "New words: people and places in school",
-   "emoji": "🏫",
-   "say": "وبالمدرسة: headteacher المدير، school nurse ممرّضة المدرسة، science lab مختبر العلوم."
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "🤒 Who helps you when you are ill at school?",
-    "options": [
-     {
-      "text": "the school nurse"
-     },
-     {
-      "text": "the headteacher"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en1-subj-nurse"
    }
   },
   {
@@ -498,50 +914,6 @@
   },
   {
    "type": "say",
-   "text": "What subjects do you like? I like Maths and Digital Skills.\nWhat's your favourite subject? English is my favourite subject.\nLaila likes Maths. Her favourite subject is English.",
-   "title": "Ask and answer: favourite subjects",
-   "emoji": "💬",
-   "say": "بنسأل: What's your favourite subject? يعني شو مادّتك المفضّلة؟ اسمع: What subjects do you like? I like Maths and Digital Skills. What's your favourite subject? English is my favourite subject. Laila likes Maths. Her favourite subject is English."
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "What's your favourite subject?",
-    "options": [
-     {
-      "text": "My favourite subject is Science."
-     },
-     {
-      "text": "I'm from Science."
-     }
-    ],
-    "answer": 0,
-    "id": "g4en1-subj-fav"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "fill",
-    "prompt": "Laila likes Art. ___ favourite subject is Art.",
-    "sentence": "Laila likes Art. ___ favourite subject is Art.",
-    "options": [
-     "Her",
-     "His"
-    ],
-    "answer": 0,
-    "id": "g4en1-subj-her"
-   }
-  },
-  {
-   "type": "say",
-   "text": "ممتاز! احكي لعيلتك عن مادّتك المفضّلة اليوم.",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -554,14 +926,6 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g4-english-t1-u1-01-subjects-pop0",
     "rounds": [
-     {
-      "q": "🎨 Which subject?",
-      "options": [
-       "Art",
-       "Maths"
-      ],
-      "answer": 0
-     },
      {
       "q": "⚽ Which subject?",
       "options": [
@@ -579,79 +943,31 @@
       "answer": 0
      },
      {
-      "q": "🤒 Who helps you when you are ill at school?",
-      "options": [
-       "the school nurse",
-       "the headteacher"
-      ],
-      "answer": 0
-     },
-     {
       "q": "🧪 Where do we do experiments?",
       "options": [
        "in the science lab",
        "in the office"
       ],
       "answer": 0
+     },
+     {
+      "q": "🔬",
+      "options": [
+       "Science",
+       "Social Studies"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Who is the boss of the school?",
+      "options": [
+       "the headteacher",
+       "the school nurse"
+      ],
+      "answer": 0
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g4-english-t1-u1-01-subjects-spell1",
-    "lang": "en",
-    "words": [
-     {
-      "w": "Maths",
-      "e": "➗"
-     },
-     {
-      "w": "Science",
-      "e": "🔬"
-     },
-     {
-      "w": "Arabic",
-      "e": "📖"
-     },
-     {
-      "w": "English",
-      "e": "🔤"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g4-english-t1-u1-01-subjects-sayit2",
-    "lang": "en",
-    "items": [
-     {
-      "t": "Maths",
-      "e": "➗"
-     },
-     {
-      "t": "Science",
-      "e": "🔬"
-     },
-     {
-      "t": "Arabic",
-      "e": "📖"
-     },
-     {
-      "t": "English",
-      "e": "🔤"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {
@@ -723,5 +1039,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

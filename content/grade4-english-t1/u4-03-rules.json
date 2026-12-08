@@ -13,75 +13,96 @@
    "emoji": "📋"
   },
   {
-   "type": "anim",
-   "title": "Video: Follow the rules",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: رحلةُ الباص",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Rules",
-     "say": "القوانين بتخلّينا بأمان ومبسوطين: Rules keep us safe and happy!",
-     "emoji": "📋",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "street",
+     "who": "dad",
+     "say": "يلّا بسرعة! باص الرحلة بيطلع الساعة سبعة.",
+     "cast": [
       {
-       "emoji": "🗑️",
-       "text": "You must put litter in the bin."
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🥤",
-       "text": "You mustn't drop litter."
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
       }
      ],
-     "say": "لازم تحطّ الزبالة بالسلّة، وممنوع ترميها: You must put litter in the bin. You mustn't drop litter.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🚌",
+      "t": "the school trip"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u4-03-rules-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "بابا، شو بصير إذا تأخّرت؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u4-03-rules-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "كلمات القوانين: arrive on time توصل عالوقت، be late تتأخّر، follow the rules تتبع القوانين، break the rules تكسر القوانين، be quiet تكون هادي، shout تصرّخ، put litter in the bin تحطّ الزبالة بالسلّة، drop litter ترمي الزبالة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 30,
      "stop": {
-      "id": "g4en1-rules-v1",
       "type": "choice",
-      "prompt": "🥤 You ___ drop litter.",
-      "options": [
-       {
-        "text": "mustn't"
-       },
-       {
-        "text": "must"
-       }
-      ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "🤫",
-       "text": "You must be quiet in class."
-      },
-      {
-       "emoji": "📢",
-       "text": "You mustn't shout."
-      }
-     ],
-     "say": "لازم تكون هادي بالصفّ، وممنوع تصرّخ: You must be quiet in class. You mustn't shout."
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "⏰",
-       "text": "You must arrive on time."
-      },
-      {
-       "emoji": "🐢",
-       "text": "You mustn't be late."
-      }
-     ],
-     "say": "لازم توصل عالوقت، وممنوع تتأخّر: You must arrive on time. You mustn't be late.",
-     "stop": {
-      "id": "g4en1-rules-v2",
-      "type": "choice",
-      "prompt": "⏰",
+      "prompt": "⏰ You must ___.",
       "options": [
        {
         "text": "arrive on time"
@@ -90,15 +111,367 @@
         "text": "be late"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g4en1-rules-late"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "⏰",
+        "w": "arrive on time",
+        "m": "أصلُ في الموعد"
+       },
+       {
+        "e": "🐢",
+        "w": "be late",
+        "m": "أتأخّر"
+       },
+       {
+        "e": "📋",
+        "w": "follow the rules",
+        "m": "أتبعُ القوانين"
+       },
+       {
+        "e": "💥",
+        "w": "break the rules",
+        "m": "أخالفُ القوانين"
+       },
+       {
+        "e": "🤫",
+        "w": "be quiet in class",
+        "m": "أهدأُ في الصفّ"
+       },
+       {
+        "e": "📢",
+        "w": "shout in class",
+        "m": "أصرخُ في الصفّ"
+       },
+       {
+        "e": "🗑️",
+        "w": "put litter in the bin",
+        "m": "أضعُ النفاياتِ في السلّة"
+       },
+       {
+        "e": "🥤",
+        "w": "drop litter",
+        "m": "أرمي النفايات"
+       }
+      ],
+      "title": "rules"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u4-03-rules-03"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "التزم بالقوانين وبتكون رائع: Follow the rules and you'll be great!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "road",
+     "who": "dad",
+     "say": "سائق الباص قال: You must wear your seat belt. You mustn't stand up!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u4-03-rules-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "must يعني لازم، و mustn't يعني ممنوع. You must follow the rules. You mustn't drop litter.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "You ___ be quiet in the library.",
+      "options": [
+       {
+        "text": "must"
+       },
+       {
+        "text": "mustn't"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-rules-must"
+     },
+     "prop": {
+      "kind": "fork",
+      "a": "You must ✅",
+      "b": "You mustn't ❌",
+      "items": [
+       {
+        "e": "📋",
+        "t": "follow the rules",
+        "k": 0
+       },
+       {
+        "e": "🥤",
+        "t": "drop litter",
+        "k": 1
+       },
+       {
+        "e": "⏰",
+        "t": "arrive on time",
+        "k": 0
+       },
+       {
+        "e": "📢",
+        "t": "shout",
+        "k": 1
+       },
+       {
+        "e": "🗑️",
+        "t": "put litter in the bin",
+        "k": 0
+       },
+       {
+        "e": "💥",
+        "t": "break the rules",
+        "k": 1
+       },
+       {
+        "e": "🤫",
+        "t": "be quiet in the library",
+        "k": 0
+       }
+      ],
+      "title": "rules"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u4-03-rules-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وصلنا المكتبة! أمينة المكتبة بتقول: You must be quiet. You mustn't eat near the books.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📚",
+      "t": "the library"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u4-03-rules-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "و must و mustn't بيضلّوا نفس الشي مع الكل: I must، he must، they mustn't. وبعدهم الفعل بدون s.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "You ___ play with fire.",
+      "options": [
+       {
+        "text": "mustn't"
+       },
+       {
+        "text": "must"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-rules-mustnt"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "You must be quiet in the library.",
+        "hl": [
+         "must"
+        ],
+        "m": "يجبُ أن تكونَ هادئاً في المكتبة.",
+        "e": "🤫"
+       },
+       {
+        "t": "He mustn't drop litter.",
+        "hl": [
+         "mustn't"
+        ],
+        "m": "يُمنعُ أن يرميَ النفايات.",
+        "e": "🥤"
+       },
+       {
+        "t": "We must buy a ticket.",
+        "hl": [
+         "must"
+        ],
+        "m": "يجبُ أن نشتريَ تذكرة.",
+        "e": "🎫"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u4-03-rules-07"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "مِس، هاد الولد رمى علبة عالأرض!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u4-03-rules-08"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "You mustn't drop litter! حطّها بالسلّة، الله يخلّيك.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "'You must buy a ticket.' Who says it?",
+      "options": [
+       {
+        "text": "the bus driver"
+       },
+       {
+        "text": "the chef"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-rules-where"
+     },
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u4-03-rules-09"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "بابا! وصلنا عالوقت، والكل اتبع القوانين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📋",
+      "t": "We followed the rules!"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u4-03-rules-10"
     }
    ]
   },
@@ -267,18 +640,49 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "put litter in the bin 🗑️   drop litter 🥤   follow the rules 📋   break the rules 💥\nshout in class 📢   be quiet in class 🤫   arrive on time ⏰   be late 🐢",
-   "title": "New words: rules",
-   "emoji": "📋",
-   "say": "put litter in the bin حطّ الزبالة بالسلّة، drop litter ترمي زبالة، follow the rules تلتزم بالقوانين، break the rules تكسر القوانين، shout in class تصرّخ بالصفّ، be quiet in class تكون هادي، arrive on time توصل عالوقت، be late تتأخّر."
-  },
-  {
-   "type": "say",
-   "text": "You must be quiet in class. You mustn't break the rules at school.\nThe bus driver says: You must buy a ticket. You mustn't drop litter!",
-   "title": "Grammar: must and mustn't",
-   "emoji": "✏️",
-   "say": "must يعني لازم، و mustn't يعني ممنوع. اسمع: You must be quiet in class. You mustn't break the rules at school. The bus driver says: You must buy a ticket. You mustn't drop litter!"
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "id": "g4en1-rules-p1",
+    "prompt": "must or mustn't?",
+    "bins": [
+     {
+      "e": "✅",
+      "t": "You must …"
+     },
+     {
+      "e": "❌",
+      "t": "You mustn't …"
+     }
+    ],
+    "items": [
+     {
+      "e": "⏰",
+      "t": "arrive on time",
+      "b": 0
+     },
+     {
+      "e": "📢",
+      "t": "shout in class",
+      "b": 1
+     },
+     {
+      "e": "🗑️",
+      "t": "put litter in the bin",
+      "b": 0
+     },
+     {
+      "e": "🥤",
+      "t": "drop litter",
+      "b": 1
+     },
+     {
+      "e": "💺",
+      "t": "wear a seat belt",
+      "b": 0
+     }
+    ]
+   }
   },
   {
    "type": "lab",
@@ -372,81 +776,6 @@
    "caption": true
   },
   {
-   "type": "question",
-   "q": {
-    "type": "fill",
-    "prompt": "You ___ play with fire.",
-    "sentence": "You ___ play with fire.",
-    "options": [
-     "mustn't",
-     "must"
-    ],
-    "answer": 0,
-    "id": "g4en1-rules-mustnt"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "fill",
-    "prompt": "You ___ be quiet in the library.",
-    "sentence": "You ___ be quiet in the library.",
-    "options": [
-     "must",
-     "mustn't"
-    ],
-    "answer": 0,
-    "id": "g4en1-rules-must"
-   }
-  },
-  {
-   "type": "say",
-   "text": "♪ What does the teacher say to you? Come to class on time, it's true!\nYou mustn't shout and you mustn't be late, follow the rules and you'll be great! ♪",
-   "title": "Song: Follow the rules",
-   "emoji": "🎵",
-   "say": "يلّا نغنّي: What does the teacher say to you? Come to class on time, it's true! You mustn't shout and you mustn't be late, follow the rules and you'll be great!"
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "'You must buy a ticket.' Who says it?",
-    "options": [
-     {
-      "text": "the bus driver"
-     },
-     {
-      "text": "the chef"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en1-rules-where"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "⏰ You must ___.",
-    "options": [
-     {
-      "text": "arrive on time"
-     },
-     {
-      "text": "be late"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en1-rules-late"
-   }
-  },
-  {
-   "type": "say",
-   "text": "ممتاز! شو قوانين صفّك؟",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
    "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
@@ -460,22 +789,6 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g4-english-t1-u4-03-rules-pop0",
     "rounds": [
-     {
-      "q": "'You must buy a ticket.' Who says it?",
-      "options": [
-       "the bus driver",
-       "the chef"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "⏰ You must ___.",
-      "options": [
-       "arrive on time",
-       "be late"
-      ],
-      "answer": 0
-     },
      {
       "q": "You ___ drop litter.",
       "options": [
@@ -499,37 +812,17 @@
        "shout"
       ],
       "answer": 0
+     },
+     {
+      "q": "Which is a good rule?",
+      "options": [
+       "follow the rules",
+       "break the rules"
+      ],
+      "answer": 0
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g4-english-t1-u4-03-rules-sayit1",
-    "lang": "en",
-    "items": [
-     {
-      "t": "drop litter",
-      "e": "🥤"
-     },
-     {
-      "t": "follow the rules",
-      "e": "📋"
-     },
-     {
-      "t": "break the rules",
-      "e": "💥"
-     },
-     {
-      "t": "shout in class",
-      "e": "📢"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {
@@ -601,5 +894,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }
