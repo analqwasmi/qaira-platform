@@ -36,6 +36,7 @@ import { EnInsert, EN_KINDS, type EnProp } from "./EnInsert";
 import { ArInsert, AR_KINDS, type ArProp } from "./ArInsert";
 import { TimeInsert, TIME_KINDS, type TimeProp } from "./TimeInsert";
 import { Meas3Insert, MEAS3_KINDS, type Meas3Prop } from "./Meas3Insert";
+import { Data3Insert, DATA3_KINDS, type Data3Prop } from "./Data3Insert";
 import "./life.css";
 
 export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean; hl?: number; big?: boolean }
@@ -64,7 +65,7 @@ export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean
   /** data and chance: dot plots, bar graphs, Venn diagrams and Venn problems, spinner events (life/DataInsert.tsx) */
   | DataProp
   /** science: sorting baskets, cards, life cycles, keys, microscopes, flowers, plants, relationships, senses, measuring, changes (life/SciInsert.tsx) */
-  | SciProp | Sci2Prop | Sci3Prop | Sci4Prop | SocProp | IslProp | Isl2Prop | EnProp | ArProp | TimeProp | Meas3Prop
+  | SciProp | Sci2Prop | Sci3Prop | Sci4Prop | SocProp | IslProp | Isl2Prop | EnProp | ArProp | TimeProp | Meas3Prop | Data3Prop
   /** words written on the classroom's smart board while the teacher explains (class set only) */
   | { kind: "board"; lines: string[]; e?: string; hl?: string };
 export type LifeShot = {
@@ -207,6 +208,7 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
       {p && AR_KINDS.includes(p.kind) && <ArInsert p={p as ArProp} t={t} dur={dur} />}
       {p && TIME_KINDS.includes(p.kind) && <TimeInsert p={p as TimeProp} t={t} dur={dur} />}
       {p && MEAS3_KINDS.includes(p.kind) && <Meas3Insert p={p as Meas3Prop} t={t} dur={dur} />}
+      {p && DATA3_KINDS.includes(p.kind) && <Data3Insert p={p as Data3Prop} t={t} dur={dur} />}
       {p?.kind === "odo" && p.big && (
         <g>
           <rect width="1600" height="900" fill="#0b0d10" opacity=".72" />
