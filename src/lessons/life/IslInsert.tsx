@@ -148,7 +148,7 @@ function Mushaf({ p, u, t }: { p: Extract<IslProp, { kind: "mushaf" }>; u: numbe
       return <g key={i} opacity={o} transform={`translate(${(1 - o) * 30} 0)`}>
         <rect x={190} y={yy} width={600} height={ch} rx={16} fill="#fff" stroke={hot ? GREEN : "#e4dcc8"} strokeWidth={hot ? 4 : 2} />
         <rect x={598} y={yy + 8} width={182} height={ch - 16} rx={12} fill="#ecfdf5" />
-        <Tx x={689} y={yy + ch / 2 + 2} s={Math.min(32, ch * 0.42)} c={DEEP} q>{w.w}</Tx>
+        <Tx x={689} y={yy + ch / 2 + 2} s={Math.min(32, ch * 0.42)} c={DEEP} q>{qshow(w.w)}</Tx>
         {ml.map((l, k) => <Tx key={k} x={580} y={yy + ch / 2 + (k - (ml.length - 1) / 2) * Math.min(24, ch * 0.3) * 1.25} s={Math.min(23, ch * 0.3)} a="start" w={700}>{l}</Tx>)}
       </g>;
     })}
@@ -719,3 +719,5 @@ export function IslInsert({ p, t, dur }: { p: IslProp; t: number; dur: number })
     }
   })()}</g>;
 }
+
+export { Tx, Card, Star8, Sky, mix, AR, wrap, GOLD, DEEP };

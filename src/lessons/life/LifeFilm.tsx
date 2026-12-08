@@ -31,6 +31,7 @@ import { SciInsert3, SCI3_KINDS, type Sci3Prop } from "./SciInsert3";
 import { SciInsert4, SCI4_KINDS, type Sci4Prop } from "./SciInsert4";
 import { SocInsert, SOC_KINDS, type SocProp } from "./SocInsert";
 import { IslInsert, ISL_KINDS, type IslProp } from "./IslInsert";
+import { IslInsert2, ISL2_KINDS, type Isl2Prop } from "./IslInsert2";
 import "./life.css";
 
 export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean; hl?: number; big?: boolean }
@@ -59,7 +60,7 @@ export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean
   /** data and chance: dot plots, bar graphs, Venn diagrams and Venn problems, spinner events (life/DataInsert.tsx) */
   | DataProp
   /** science: sorting baskets, cards, life cycles, keys, microscopes, flowers, plants, relationships, senses, measuring, changes (life/SciInsert.tsx) */
-  | SciProp | Sci2Prop | Sci3Prop | Sci4Prop | SocProp | IslProp
+  | SciProp | Sci2Prop | Sci3Prop | Sci4Prop | SocProp | IslProp | Isl2Prop
   /** words written on the classroom's smart board while the teacher explains (class set only) */
   | { kind: "board"; lines: string[]; e?: string; hl?: string };
 export type LifeShot = {
@@ -196,6 +197,7 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
       {p && SCI4_KINDS.includes(p.kind) && <SciInsert4 p={p as Sci4Prop} t={t} dur={dur} />}
       {p && SOC_KINDS.includes(p.kind) && <SocInsert p={p as SocProp} t={t} dur={dur} />}
       {p && ISL_KINDS.includes(p.kind) && <IslInsert p={p as IslProp} t={t} dur={dur} />}
+      {p && ISL2_KINDS.includes(p.kind) && <IslInsert2 p={p as Isl2Prop} t={t} dur={dur} />}
       {p?.kind === "odo" && p.big && (
         <g>
           <rect width="1600" height="900" fill="#0b0d10" opacity=".72" />
