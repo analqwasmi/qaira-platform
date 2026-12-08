@@ -9,7 +9,13 @@
  *   globe:  "spin" (the Earth seen from above its north pole turns once a day: the half facing the sun has day),
  *           "sky" (the sun seems to cross the sky from east to west over Amman), "orbit" (a year round the sun with a
  *           tilted axis; lab = name the seasons), "rays" (a torch upright or slanted on squared paper), "halves" (the
- *           tilted Earth: a long day in Amman, a short one in Cape Town), "sling" (a ball on a string models the moon). */
+ *           tilted Earth: a long day in Amman, a short one in Cape Town), "sling" (a ball on a string models the moon);
+ *   force:  "push" (push, pull, squeeze), "friction" (smooth tiles or a rough carpet), "tension" (a tow truck's chain),
+ *           "gravity" (a dropped ball, a ball thrown up), "magnet" (nails jump to a magnet; poles attract, then repel),
+ *           "static" (balloons rubbed with wool repel each other and pull at hair);
+ *   energy: "drop" (potential → kinetic, a higher ball sinks deeper in sand), "spring" (a spring car), "hill" (a bike
+ *           up and down a hill), "hydro" (a dam's falling water turns a turbine), "wind" (the wind farm);
+ *   xform:  energy changes: from → a device → to, each energy with its own colour and icon. */
 import { BLUE, clamp, ease, ORANGE, Panel, TEAL } from "./MulInsert";
 import { GREEN, INK, Pill, PURPLE, RED } from "./GeoInsert";
 import { Emo } from "./SciArt";
@@ -18,8 +24,11 @@ type ET = { e: string; t: string };
 export type Sci2Prop =
   | { kind: "beam"; phase: "holes" | "tube" | "reflect" | "see" | "moon" | "scope" }
   | { kind: "shade"; phase: "mat" | "sun" | "torch"; obj?: "tree" | "dial"; d?: number[] }
-  | { kind: "globe"; phase: "spin" | "sky" | "orbit" | "rays" | "halves" | "sling"; lab?: boolean };
-export const SCI2_KINDS = ["beam", "shade", "globe"];
+  | { kind: "globe"; phase: "spin" | "sky" | "orbit" | "rays" | "halves" | "sling"; lab?: boolean }
+  | { kind: "force"; phase: "push" | "friction" | "tension" | "gravity" | "magnet" | "static" }
+  | { kind: "energy"; phase: "drop" | "spring" | "hill" | "hydro" | "wind" }
+  | { kind: "xform"; rows: { e: string; t: string; a: string; b: string[] }[]; title?: string };
+export const SCI2_KINDS = ["beam", "shade", "globe", "force", "energy", "xform"];
 
 const YEL = "#fde047", GLOW = "#fef08a";
 const at = (u: number, a: number, d = 0.06) => ease((u - a) / d);
@@ -409,6 +418,253 @@ function Globe({ phase, lab, u, t }: { phase: string; lab?: boolean; u: number; 
   </g>;
 }
 
+/* ---------------------------------------------------------------- force */
+const Arrow = ({ x1, y1, x2, y2, c, w = 10, o = 1, label, ly = -34, fs = 20 }: { x1: number; y1: number; x2: number; y2: number; c: string; w?: number; o?: number; label?: string; ly?: number; fs?: number }) => {
+  const th = (Math.atan2(y2 - y1, x2 - x1) * 180) / Math.PI, L = Math.hypot(x2 - x1, y2 - y1);
+  if (L < 4 || o <= 0) return null;
+  return <g opacity={o}><g transform={`translate(${x1} ${y1}) rotate(${th})`}><rect x={0} y={-w / 2} width={Math.max(0, L - w * 2.2)} height={w} rx={w / 2} fill={c} /><path d={`M${L} 0 L${L - w * 2.6} ${-w * 1.5} L${L - w * 2.6} ${w * 1.5}z`} fill={c} /></g>
+    {label && <Lbl x={(x1 + x2) / 2} y={(y1 + y2) / 2 + ly} text={label} fill={c} fs={fs} />}</g>;
+};
+const Box = ({ x, y, w = 120, h = 90, c = "#c08a52", e }: { x: number; y: number; w?: number; h?: number; c?: string; e?: string }) => <g>
+  <rect x={x - w / 2} y={y - h} width={w} height={h} rx="8" fill={c} stroke="#7c5a3a" strokeWidth="3" /><path d={`M${x - w / 2} ${y - h + 22} h${w}`} stroke="#7c5a3a" strokeWidth="3" opacity=".5" />
+  {e && <Emo x={x} y={y - h / 2 + 8} s={h * 0.42}>{e}</Emo>}
+</g>;
+const Wheel = ({ x, y, r = 22, a = 0 }: { x: number; y: number; r?: number; a?: number }) => <g transform={`translate(${x} ${y}) rotate(${a})`}><circle r={r} fill="#1f2937" /><circle r={r * 0.45} fill="#9ca3af" /><path d={`M${-r * 0.45} 0 H${r * 0.45}`} stroke="#4b5563" strokeWidth="3" /></g>;
+const Magnet = ({ x, y, flip = false, w = 180 }: { x: number; y: number; flip?: boolean; w?: number }) => <g transform={`translate(${x} ${y})`}>
+  <rect x={-w / 2} y={-26} width={w / 2} height={52} rx="6" fill={flip ? "#2563eb" : "#dc2626"} /><rect x={0} y={-26} width={w / 2} height={52} rx="6" fill={flip ? "#dc2626" : "#2563eb"} />
+  <text x={-w / 4} y={2} fontSize="26" fontWeight="900" fill="#fff" textAnchor="middle" dominantBaseline="central">{flip ? "S" : "N"}</text><text x={w / 4} y={2} fontSize="26" fontWeight="900" fill="#fff" textAnchor="middle" dominantBaseline="central">{flip ? "N" : "S"}</text>
+</g>;
+function Force({ phase, u, t }: { phase: string; u: number; t: number }) {
+  const bg = <rect x={170} y={118} width={1260} height={504} rx="26" fill="#f1f5f9" />;
+  if (phase === "push") {
+    const F = 520, p1 = clamp((u - 0.1) / 0.18), m1 = ease(clamp((u - 0.2) / 0.2)), p2 = clamp((u - 0.36) / 0.18), m2 = ease(clamp((u - 0.44) / 0.2)), p3 = ease(clamp((u - 0.64) / 0.16));
+    return <g>{bg}
+      <rect x={170} y={F} width={1260} height={102} fill="#d6c7ae" />
+      {[1100, 760, 420].map((x) => <line key={x} x1={x + 170} y1={170} x2={x + 170} y2={F - 10} stroke="#cbd5e1" strokeWidth="3" strokeDasharray="8 8" />)}
+      {/* push */}
+      <Box x={1200 - 130 * m1} y={F} e="📚" />
+      <Arrow x1={1370 - 130 * m1} y1={F - 46} x2={1270 - 130 * m1} y2={F - 46} c={ORANGE} o={p1 * (1 - m1 * 0.3)} label="دفع" ly={-40} />
+      {/* pull */}
+      <g transform={`translate(${-120 * m2} 0)`}><rect x={780} y={F - 70} width={150} height={44} rx="8" fill="#ef4444" /><Emo x={855} y={F - 92} s={42}>🧸</Emo><Wheel x={805} y={F - 22} r={20} a={-m2 * 400} /><Wheel x={905} y={F - 22} r={20} a={-m2 * 400} />
+        <path d={`M780 ${F - 50} L${700 - 20 * p2} ${F - 90}`} stroke="#92400e" strokeWidth="5" /></g>
+      <Arrow x1={760 - 120 * m2} y1={F - 140} x2={640 - 120 * m2} y2={F - 140} c={BLUE} o={p2} label="سحب" ly={-38} />
+      {/* squeeze */}
+      <ellipse cx={420} cy={F - 60 + 22 * p3} rx={60 + 34 * p3} ry={60 - 36 * p3} fill="#f472b6" stroke="#be185d" strokeWidth="3" />
+      <Arrow x1={420} y1={F - 210} x2={420} y2={F - 128 + 30 * p3} c={PURPLE} o={at(u, 0.6)} label="ضغط" ly={0} />
+      <Lbl x={1200} y={F + 52} text="يتحرّكُ الساكن" fill="#9a3412" fs={20} o={at(u, 0.3)} />
+      <Lbl x={855} y={F + 52} text="يتحرّكُ نحوَ السحب" fill="#1e40af" fs={20} o={at(u, 0.52)} />
+      <Lbl x={420} y={F + 52} text="يتغيّرُ الشكل" fill={PURPLE} fs={20} o={at(u, 0.76)} />
+      <Lbl x={800} y={150} text="القوّة: دفعٌ أو سحب، تغيّرُ حالةَ الجسمِ الحركيّةَ أو شكلَه" fill={INK} fs={22} o={at(u, 0.84)} />
+    </g>;
+  }
+  if (phase === "friction") {
+    const go = clamp((u - 0.12) / 0.6), d1 = 600 * (1 - Math.pow(1 - go, 2)), d2 = 210 * (1 - Math.pow(1 - Math.min(1, go * 2.2), 2)), y1 = 330, y2 = 540;
+    const mov1 = go > 0 && go < 1, mov2 = go > 0 && go < 0.45;
+    return <g>{bg}
+      <rect x={200} y={y1} width={1200} height={30} fill="#e2e8f0" />{Array.from({ length: 12 }, (_, i) => <line key={i} x1={200 + i * 100} y1={y1} x2={200 + i * 100} y2={y1 + 30} stroke="#cbd5e1" strokeWidth="2" />)}
+      <rect x={200} y={y1} width={1200} height={6} fill="#fff" opacity=".8" />
+      <rect x={200} y={y2} width={1200} height={30} fill="#b91c1c" />{Array.from({ length: 120 }, (_, i) => <line key={i} x1={204 + i * 10} y1={y2} x2={200 + i * 10 + (i % 2 ? 4 : -2)} y2={y2 - 7} stroke="#7f1d1d" strokeWidth="2.5" />)}
+      <Box x={1280 - d1} y={y1} w={110} h={80} e="📦" /><Box x={1280 - d2} y={y2} w={110} h={80} e="📦" />
+      <Arrow x1={1240 - d1} y1={y1 + 18} x2={1290 - d1 + 30} y2={y1 + 18} c={RED} w={7} o={mov1 ? 0.9 : 0} />
+      <Arrow x1={1240 - d2} y1={y2 + 18} x2={1290 - d2 + 60} y2={y2 + 18} c={RED} w={10} o={mov2 ? 0.9 : 0} />
+      <Lbl x={520} y={y1 - 120} text="بلاطٌ أملس: احتكاكٌ قليل، ينزلقُ بعيداً" fill={BLUE} fs={21} o={at(u, 0.5)} />
+      <Lbl x={760} y={y2 - 120} text="سجّادةٌ خشنة: احتكاكٌ كبير، يتوقّفُ سريعاً" fill={RED} fs={21} o={at(u, 0.4)} />
+      <Lbl x={800} y={150} text="قوّةُ الاحتكاك: بين السطوحِ المتلامسة، تعاكسُ الانزلاق" fill={INK} fs={22} o={at(u, 0.72)} />
+    </g>;
+  }
+  if (phase === "tension") {
+    const sc = (t * 220) % 120, G = 520, pull = at(u, 0.1);
+    return <g>
+      <rect x={170} y={118} width={1260} height={504} rx="26" fill="#dbeafe" />
+      <rect x={170} y={G} width={1260} height={102} fill="#475569" />{Array.from({ length: 13 }, (_, i) => <rect key={i} x={170 + ((i * 120 + sc) % 1320) - 60} y={G + 46} width={60} height={8} fill="#fde047" />)}
+      {/* tow truck */}
+      <g><rect x={300} y={G - 130} width={250} height={90} rx="10" fill="#f59e0b" /><rect x={300} y={G - 200} width={110} height={74} rx="10" fill="#f59e0b" /><rect x={316} y={G - 188} width={80} height={44} rx="6" fill="#bae6fd" />
+        <path d={`M530 ${G - 130} L600 ${G - 230} L630 ${G - 220}`} stroke="#374151" strokeWidth="12" fill="none" strokeLinecap="round" />
+        <Wheel x={350} y={G - 34} r={34} a={t * 300} /><Wheel x={500} y={G - 34} r={34} a={t * 300} /></g>
+      {/* chain */}
+      <path d={`M630 ${G - 220} L${790} ${G - 90}`} stroke="#6b7280" strokeWidth="7" strokeDasharray="12 6" />
+      {/* car */}
+      <g><path d={`M790 ${G - 40} v-60 q10 -50 70 -56 h150 q60 4 90 50 l50 10 q20 6 20 30 v26z`} fill="#3b82f6" /><rect x={870} y={G - 146} width={60} height={40} rx="6" fill="#bae6fd" /><rect x={946} y={G - 146} width={70} height={40} rx="6" fill="#bae6fd" />
+        <Wheel x={850} y={G - 34} r={32} a={t * 300} /><Wheel x={1080} y={G - 34} r={32} a={t * 300} /></g>
+      <Arrow x1={760} y1={G - 140} x2={650} y2={G - 230} c={RED} w={9} o={pull} />
+      <Lbl x={720} y={G - 300} text="قوّةُ الشدّ في السلسلة" fill={RED} fs={22} o={pull} />
+      <Lbl x={800} y={150} text="قوّةُ الشدّ: سحبٌ بوساطةِ حبلٍ أو سلكٍ أو خيطٍ أو سلسلة" fill={INK} fs={21} o={at(u, 0.5)} />
+    </g>;
+  }
+  if (phase === "gravity") {
+    const G = 548, rel = 0.18, f = clamp((u - rel) / 0.22), y = 230 + (G - 36 - 230) * f * f, tu = clamp((u - 0.5) / 0.38), bx = 1150 - 260 * tu, by = G - 36 - 4 * 300 * tu * (1 - tu);
+    return <g>
+      <rect x={170} y={118} width={1260} height={504} rx="26" fill="#e0f2fe" />
+      <path d={`M170 ${G} Q800 ${G - 30} 1430 ${G} V622 H170z`} fill="#86efac" /><path d={`M170 ${G + 30} Q800 ${G} 1430 ${G + 30} V622 H170z`} fill="#65a30d" opacity=".5" />
+      <Emo x={500} y={190} s={70}>{u < rel ? "✊" : "🖐️"}</Emo>
+      <g transform={`translate(500 ${y})`}><circle r="34" fill="#f97316" /><path d="M-34 0 q34 -20 68 0 M0 -34 q-16 34 0 68" stroke="#fff" strokeWidth="3" fill="none" /></g>
+      <Arrow x1={590} y1={300} x2={590} y2={440} c={RED} o={at(u, rel)} label="الجاذبيّةُ الأرضيّة" ly={0} />
+      <text x={410} y={400} fontSize="20" fontWeight="800" fill="#0369a1" textAnchor="middle" opacity={at(u, 0.3)}>بلا تلامس</text>
+      <g opacity={at(u, 0.48)}><path d={`M1150 ${G - 36} Q1020 ${G - 36 - 600} 890 ${G - 36}`} stroke="#94a3b8" strokeWidth="3" strokeDasharray="8 8" fill="none" />
+        <g transform={`translate(${bx} ${by})`}><circle r="30" fill="#fff" stroke="#111" strokeWidth="3" /><path d="M0 -12 l11 8 -4 13 h-14 l-4 -13z" fill="#111" /></g>
+        <Lbl x={1020} y={300} text="⚽ ركلتُها إلى الأعلى… فعادتْ إلى الأرض" fill={PURPLE} fs={20} /></g>
+      <Lbl x={800} y={150} text="قوّةُ الجاذبيّةِ الأرضيّة تسحبُ الأجسامَ نحوَ الأرض" fill={INK} fs={22} o={at(u, 0.82)} />
+    </g>;
+  }
+  if (phase === "magnet") {
+    const mx = 1250 - 260 * ease(clamp((u - 0.06) / 0.2)), NAILS: [number, number][] = [[760, 330], [820, 250], [700, 280], [880, 320], [650, 230], [930, 260]];
+    const a2 = ease(clamp((u - 0.5) / 0.14)), r2 = ease(clamp((u - 0.76) / 0.12)), flip = u > 0.7;
+    return <g>{bg}
+      <line x1={190} y1={400} x2={1410} y2={400} stroke="#cbd5e1" strokeWidth="3" strokeDasharray="10 10" />
+      <Magnet x={mx} y={280} />
+      {NAILS.map(([x, y], i) => { const near = (mx - 90) - x < 150 + i * 20, j = near ? ease(clamp((u - 0.2 - i * 0.03) / 0.08)) : 0, tx = mx - 100 - (i % 3) * 8, ty = 262 + (i % 3) * 18;
+        return <g key={i} transform={`translate(${lerp(x, tx, j)} ${lerp(y, ty, j)}) rotate(${lerp(i * 50, 90, j)})`}><rect x={-26} y={-4} width={52} height={8} rx="3" fill="#6b7280" /><rect x={-30} y={-8} width={10} height={16} rx="3" fill="#4b5563" /></g>; })}
+      <Lbl x={760} y={160} text="🧲 يجذبُ المغناطيسُ المساميرَ الحديديّةَ من دونِ أن يلمسَها" fill={BLUE} fs={20} o={at(u, 0.22)} />
+      <g opacity={at(u, 0.46)}>
+        <Magnet x={flip ? 960 + 130 * r2 : 1000 - 60 * a2} y={520} />
+        <Magnet x={flip ? 640 - 130 * r2 : 600 + 60 * a2} y={520} flip={flip} />
+        {!flip && <Lbl x={800} y={452} text="قطبانِ مختلفان: تجاذب" fill={GREEN} fs={20} o={a2} />}
+        {flip && <Lbl x={800} y={452} text="قطبانِ متشابهان: تنافر" fill={RED} fs={20} o={r2} />}
+      </g>
+      <Lbl x={1250} y={590} text="القوّةُ المغناطيسيّة: تأثيرٌ عن بُعد" fill={INK} fs={19} o={at(u, 0.9)} />
+    </g>;
+  }
+  /* static: rubbed balloons push each other apart; a balloon pulls hair */
+  const rub = clamp((u - 0.06) / 0.2), sp = ease(clamp((u - 0.28) / 0.14)), hair = ease(clamp((u - 0.62) / 0.14)), PX = 1060, PY = 160;
+  return <g>{bg}
+    {[-1, 1].map((k) => { const ang = k * (0.05 + 0.32 * sp), bx = PX + Math.sin(ang) * 300, by = PY + Math.cos(ang) * 300; return <g key={k}>
+      <line x1={PX} y1={PY} x2={bx} y2={by - 70} stroke="#475569" strokeWidth="2.5" />
+      <ellipse cx={bx} cy={by - 140} rx={56} ry={70} fill={k > 0 ? "#ef4444" : "#f59e0b"} /><ellipse cx={bx - 18} cy={by - 166} rx={12} ry={20} fill="#fff" opacity=".45" />
+      {sp > 0.2 && [[-14, -150], [14, -126], [0, -104]].map(([dx, dy], i) => <text key={i} x={bx + dx} y={by + dy} fontSize="24" fontWeight="900" fill="#fff" textAnchor="middle" dominantBaseline="central">−</text>)}
+    </g>; })}
+    <rect x={PX - 80} y={PY - 12} width={160} height={12} rx="6" fill="#64748b" />
+    {rub > 0 && rub < 1 && <Emo x={PX - 40 + Math.sin(t * 18) * 30} y={340} s={70}>🧶</Emo>}
+    <Lbl x={PX} y={590} text="بالونانِ دلكناهما بالصوف: شحناتٌ متشابهة، يتنافران" fill={RED} fs={19} o={sp} />
+    <g opacity={at(u, 0.56)}>
+      <circle cx={400} cy={390} r={80} fill="#f1c9a5" />{Array.from({ length: 11 }, (_, i) => { const x0 = 336 + i * 13, lift = hair * (1 - Math.abs(i - 5) / 8); return <path key={i} d={`M${x0} 330 q${-6 + lift * 40} ${-30 - lift * 50} ${10 + lift * 90} ${-40 - lift * 30}`} stroke="#3f2a1d" strokeWidth="6" fill="none" strokeLinecap="round" />; })}
+      <circle cx={376} cy={398} r={7} fill="#1f2937" /><circle cx={424} cy={398} r={7} fill="#1f2937" /><path d="M380 432 q20 14 40 0" stroke="#9a3412" strokeWidth="4" fill="none" />
+      <ellipse cx={560} cy={210} rx={50} ry={62} fill="#a855f7" /><text x={560} y={210} fontSize="26" fontWeight="900" fill="#fff" textAnchor="middle" dominantBaseline="central">−</text>
+      <text x={440} y={290} fontSize="24" fontWeight="900" fill="#16a34a" textAnchor="middle">+ +</text>
+      <Lbl x={460} y={590} text="شحناتٌ مختلفة: البالونُ يجذبُ الشعر" fill={GREEN} fs={19} o={hair} />
+    </g>
+    <Lbl x={800} y={150} text="القوّةُ الكهربائيّة: تأثيرٌ عن بُعد" fill={INK} fs={22} o={at(u, 0.84)} />
+  </g>;
+}
+
+/* ---------------------------------------------------------------- energy */
+const Bars = ({ x, y, pe, ke, o = 1 }: { x: number; y: number; pe: number; ke: number; o?: number }) => <g opacity={o}>
+  <rect x={x - 130} y={y - 10} width={260} height={150} rx="16" fill="#fff" opacity=".95" />
+  {[["طاقةُ الوضع", pe, ORANGE], ["الطاقةُ الحركيّة", ke, GREEN]].map(([n, v, c], i) => <g key={i}>
+    <text x={x + 110} y={y + 26 + i * 64} fontSize="19" fontWeight="800" fill={INK} textAnchor="start" dominantBaseline="central">{n as string}</text>
+    <rect x={x - 110} y={y + 44 + i * 64} width={220} height={16} rx="8" fill="#e2e8f0" /><rect x={x - 110 + 220 * (1 - (v as number))} y={y + 44 + i * 64} width={220 * (v as number)} height={16} rx="8" fill={c as string} />
+  </g>)}
+</g>;
+function Energy({ phase, u, t }: { phase: string; u: number; t: number }) {
+  if (phase === "drop") {
+    const G = 540, cols: [number, number, number][] = [[1020, 150, 0.08], [560, 270, 0.5]], A = u < 0.5 ? 0 : 1;
+    const fall = (s: number) => clamp((u - s - 0.12) / 0.14), y = (k: number) => { const [, h, s] = cols[k], f = fall(s); return G - 30 - h * (1 - f * f); };
+    const f = fall(cols[A][2]), h = cols[A][1] / 270, pe = h * (1 - f * f), ke = h * f * f, bo = 1 - clamp((u - cols[A][2] - 0.34) / 0.06);
+    return <g>
+      <rect x={170} y={118} width={1260} height={504} rx="26" fill="#fefce8" />
+      {cols.map(([x, hh, s], k) => { const ff = fall(s), dent = ff >= 1 ? (k ? 30 : 15) : 0; return <g key={k} opacity={at(u, s - 0.04)}>
+        <rect x={x - 150} y={G} width={300} height={70} rx="8" fill="#e9c46a" /><rect x={x - 150} y={G} width={300} height={70} rx="8" fill="none" stroke="#b08a3a" strokeWidth="3" />
+        <ellipse cx={x} cy={G + 4} rx={44} ry={dent * 0.5 + 2} fill="#b08a3a" opacity={dent ? 0.8 : 0} />
+        <line x1={x + 120} y1={G} x2={x + 120} y2={G - 30 - hh} stroke="#94a3b8" strokeWidth="3" strokeDasharray="6 6" />
+        <text x={x + 140} y={G - 30 - hh / 2} fontSize="20" fontWeight="900" fill="#475569" textAnchor="start" dominantBaseline="central">{k ? "أعلى" : "منخفض"}</text>
+        {ff <= 0 && <Emo x={x} y={G - 30 - hh - 40} s={56}>✊</Emo>}
+        <g transform={`translate(${x} ${y(k) + dent * 0.4})`}><circle r="28" fill="#6b7280" /><circle cx="-9" cy="-9" r="8" fill="#d1d5db" /></g>
+        {ff >= 1 && <Lbl x={x} y={G + 46} text={k ? "غاصتْ أكثر: طاقةُ وضعٍ أكبر" : "غاصتْ قليلاً"} fill={k ? ORANGE : "#475569"} fs={18} />}
+      </g>; })}
+      <Bars x={1290} y={180} pe={pe} ke={ke} o={bo} />
+      <Lbl x={760} y={150} text="الكرةُ المرفوعة: طاقةُ وضع ← تسقط: طاقةٌ حركيّة" fill={INK} fs={21} o={at(u, 0.2)} />
+    </g>;
+  }
+  if (phase === "spring") {
+    const G = 520, sq = ease(clamp((u - 0.06) / 0.2)), go = clamp((u - 0.4) / 0.4), ext = go > 0 ? ease(Math.min(1, go * 5)) : 0, cx = 1110 - 640 * (1 - Math.pow(1 - go, 2)) - 70 * sq * (1 - ext) + 0;
+    const len = go > 0 ? lerp(60, 170, ext) : lerp(170, 60, sq), x0 = 1330;
+    return <g>
+      <rect x={170} y={118} width={1260} height={504} rx="26" fill="#f0fdf4" />
+      <rect x={170} y={G} width={1260} height={102} fill="#d6c7ae" /><rect x={x0} y={G - 200} width={40} height={200} fill="#94a3b8" />
+      <path d={Array.from({ length: 13 }, (_, i) => `${i ? "L" : "M"}${x0 - (len * i) / 12} ${G - 60 + (i % 2 ? -22 : 22) * (i && i < 12 ? 1 : 0)}`).join(" ")} stroke="#475569" strokeWidth="6" fill="none" strokeLinejoin="round" />
+      <g transform={`translate(${Math.min(cx, x0 - len - 70)} 0)`}><rect x={-80} y={G - 100} width={150} height={56} rx="14" fill="#16a34a" /><rect x={-50} y={G - 134} width={80} height={40} rx="10" fill="#22c55e" /><rect x={-40} y={G - 128} width={60} height={26} rx="6" fill="#bae6fd" />
+        <Wheel x={-50} y={G - 26} r={22} a={-go * 900} /><Wheel x={40} y={G - 26} r={22} a={-go * 900} /></g>
+      {go > 0.05 && go < 0.9 && [0, 1, 2].map((i) => <line key={i} x1={Math.min(cx, x0 - len - 70) + 90 + i * 10} y1={G - 90 + i * 18} x2={Math.min(cx, x0 - len - 70) + 150 + i * 16} y2={G - 90 + i * 18} stroke="#16a34a" strokeWidth="4" opacity=".5" />)}
+      <Bars x={360} y={170} pe={go > 0 ? 1 - ext : sq} ke={go > 0 ? ext * (1 - go * 0.8) : 0} />
+      <Lbl x={1100} y={190} text="نابضٌ مضغوط: طاقةُ وضعٍ مرونيّة" fill={ORANGE} fs={21} o={at(u, 0.16) * (1 - at(u, 0.5))} />
+      <Lbl x={1000} y={190} text="أفلتُّه: تحوّلتْ إلى طاقةٍ حركيّة" fill={GREEN} fs={21} o={at(u, 0.5)} />
+      <Lbl x={800} y={590} text="🎯 والشريطُ المطّاطيُّ المشدودُ يختزنُ طاقةَ وضعٍ مرونيّةً أيضاً" fill={INK} fs={19} o={at(u, 0.84)} />
+    </g>;
+  }
+  if (phase === "hill") {
+    const hy = (x: number) => 560 - 320 * Math.exp(-Math.pow((x - 800) / 260, 2)), f = clamp((u - 0.06) / 0.84);
+    const x = f < 0.55 ? lerp(1360, 800, ease(f / 0.55)) : lerp(800, 240, Math.pow((f - 0.55) / 0.45, 1.6)), y = hy(x), pe = (560 - y) / 320, ke = f < 0.55 ? 0.15 : Math.min(1, 1 - pe + 0.1);
+    const th = (Math.atan2(hy(x + 1) - hy(x - 1), 2) * 180) / Math.PI;
+    return <g>
+      <rect x={170} y={118} width={1260} height={504} rx="26" fill="#e0f2fe" />
+      <path d={`M170 ${hy(170)} ${Array.from({ length: 64 }, (_, i) => { const xx = 170 + i * 20; return `L${xx} ${hy(xx)}`; }).join(" ")} L1430 622 L170 622z`} fill="#84cc16" />
+      <g transform={`translate(${x} ${y - 34}) rotate(${th})`}><Emo x={0} y={0} s={74}>🚴</Emo></g>
+      {f > 0.6 && f < 0.98 && [0, 1, 2].map((i) => <line key={i} x1={x + 50 + i * 8} y1={y - 60 + i * 16} x2={x + 110 + i * 14} y2={y - 60 + i * 16} stroke="#0369a1" strokeWidth="4" opacity=".5" />)}
+      <Bars x={1250} y={160} pe={pe} ke={ke} />
+      <Lbl x={800} y={146} text="عندَ القمّة: طاقةُ الوضعِ أكبرُ ما يمكن" fill={ORANGE} fs={20} o={at(f, 0.5, 0.06)} />
+      <Lbl x={440} y={270} text="في النزول: طاقةٌ حركيّة، فتزدادُ السرعة" fill={GREEN} fs={20} o={at(f, 0.7, 0.06)} />
+    </g>;
+  }
+  if (phase === "hydro") {
+    const flow = (t * 160) % 40, sp = t * 400, on = at(u, 0.4);
+    return <g>
+      <rect x={170} y={118} width={1260} height={504} rx="26" fill="#e0f2fe" />
+      <path d="M1180 250 L1430 250 L1430 622 L1160 622z" fill="#3b82f6" opacity=".85" /><path d="M1100 220 L1180 220 L1200 622 L1060 622z" fill="#9ca3af" /><path d="M1100 220 L1180 220 L1186 260 L1096 260z" fill="#6b7280" />
+      <path d="M1140 330 C1060 360 1000 420 960 500" stroke="#60a5fa" strokeWidth="34" fill="none" />
+      <path d="M1140 330 C1060 360 1000 420 960 500" stroke="#bfdbfe" strokeWidth="8" fill="none" strokeDasharray="14 26" strokeDashoffset={-flow} />
+      <g transform={`translate(930 520) rotate(${sp})`}>{[0, 60, 120, 180, 240, 300].map((a) => <path key={a} d="M0 0 L44 -12 L44 12z" fill="#f59e0b" transform={`rotate(${a})`} />)}<circle r="14" fill="#78350f" /></g>
+      <rect x={720} y={470} width={140} height={100} rx="12" fill="#475569" /><text x={790} y={520} fontSize="40" textAnchor="middle" dominantBaseline="central">⚡</text><path d="M860 520 L900 520" stroke="#475569" strokeWidth="10" />
+      <path d="M720 500 C620 440 520 300 440 280 L340 300" stroke="#1f2937" strokeWidth="4" fill="none" /><rect x={634} y={340} width={8} height={170} fill="#374151" /><rect x={436} y={270} width={8} height={240} fill="#374151" />
+      {[0, 1, 2].map((i) => <g key={i} transform={`translate(${230 + i * 70} ${470 - (i % 2) * 20})`}><path d="M0 40 L0 0 L30 -26 L60 0 L60 40z" fill="#fde68a" /><rect x={20} y={8} width={18} height={18} fill={on > 0.5 ? "#facc15" : "#334155"} /><circle cx={29} cy={17} r={26} fill="#fde047" opacity={on * 0.35} /></g>)}
+      <Lbl x={1240} y={180} text="ماءٌ خلفَ السدّ" fill="#1e40af" fs={19} o={at(u, 0.04)} />
+      <Lbl x={1000} y={300} text="ماءٌ ساقط: طاقةٌ حركيّة" fill="#0369a1" fs={19} o={at(u, 0.12)} />
+      <Lbl x={930} y={600} text="التوربين يدور" fill="#b45309" fs={19} o={at(u, 0.24)} />
+      <Lbl x={790} y={430} text="المولّد ← طاقةٌ كهربائيّة" fill="#334155" fs={19} o={at(u, 0.34)} />
+      <Lbl x={330} y={400} text="كهرباءُ البيوت" fill={GREEN} fs={19} o={on} />
+      <Lbl x={640} y={160} text="طاقةٌ متجدّدة، بتكاليفَ قليلة، ولا تلوّثُ الهواء" fill={INK} fs={21} o={at(u, 0.7)} />
+    </g>;
+  }
+  /* wind farm */
+  const sp = t * 240, on = at(u, 0.4);
+  return <g>
+    <rect x={170} y={118} width={1260} height={504} rx="26" fill="#e0f2fe" />
+    {[0, 1, 2, 3].map((i) => <path key={i} d={`M${260 + ((t * 120 + i * 200) % 600)} ${200 + i * 40} q40 -14 80 0 t80 0`} stroke="#93c5fd" strokeWidth="4" fill="none" opacity=".8" />)}
+    <path d="M170 520 Q420 400 700 470 T1250 430 L1430 460 L1430 622 L170 622z" fill="#d6b98c" /><path d="M170 560 Q600 500 1430 540 L1430 622 L170 622z" fill="#c4a574" />
+    {[[900, 450, 1], [1080, 430, 0.85], [1250, 440, 0.95]].map(([x, y, k], i) => <g key={i} transform={`translate(${x} ${y}) scale(${k})`}>
+      <path d="M-6 0 L-3 -230 L3 -230 L6 0z" fill="#f8fafc" stroke="#cbd5e1" />
+      <g transform={`translate(0 -230) rotate(${sp + i * 40})`}>{[0, 120, 240].map((a) => <path key={a} d="M0 -4 L120 -10 L124 0 L0 6z" fill="#f8fafc" stroke="#cbd5e1" transform={`rotate(${a})`} />)}<circle r="10" fill="#e2e8f0" /></g>
+    </g>)}
+    <path d="M840 420 C700 380 600 400 520 430" stroke="#1f2937" strokeWidth="3" fill="none" />
+    {[0, 1, 2, 3].map((i) => <g key={i} transform={`translate(${260 + i * 64} ${470 - (i % 2) * 16})`}><path d="M0 40 L0 0 L28 -24 L56 0 L56 40z" fill="#fde68a" /><rect x={18} y={8} width={18} height={18} fill={on > 0.5 ? "#facc15" : "#334155"} /></g>)}
+    <Lbl x={420} y={180} text="الرياح: طاقةٌ حركيّة" fill="#0369a1" fs={20} o={at(u, 0.06)} />
+    <Lbl x={1080} y={150} text="المراوحُ تدور ← طاقةٌ كهربائيّة" fill="#334155" fs={20} o={at(u, 0.24)} />
+    <Lbl x={380} y={580} text="كهرباءُ البيوت" fill={GREEN} fs={19} o={on} />
+    <Lbl x={1000} y={590} text="مزرعةُ الرياحِ في الطفيلة: طاقةٌ متجدّدة" fill={INK} fs={20} o={at(u, 0.6)} />
+  </g>;
+}
+
+/* ---------------------------------------------------------------- xform */
+const ENER: [string, string, string][] = [["كهربائ", "⚡", "#2563eb"], ["حرار", "🔥", "#dc2626"], ["ضوئ", "💡", "#ca8a04"], ["حرك", "💨", "#16a34a"], ["كيميائ", "🧪", "#7c3aed"], ["صوت", "🔊", "#0d9488"], ["وضع", "⛰️", "#ea580c"]];
+const enr = (s: string) => ENER.find(([k]) => s.includes(k)) ?? ["", "✨", "#475569"];
+function Xform({ rows, title, u }: { rows: { e: string; t: string; a: string; b: string[] }[]; title?: string; u: number }) {
+  const n = rows.length, y0 = title ? 210 : 180, step = (590 - y0) / Math.max(1, n - 1 || 1), span = 0.84 / n;
+  const badge = (x: number, y: number, s: string, o: number) => { const [, ic, c] = enr(s), w = Math.max(140, s.length * 12 + 64); return <g opacity={o}>
+    <rect x={x - w / 2} y={y - 24} width={w} height={48} rx="24" fill={c} /><text x={x + w / 2 - 26} y={y + 1} fontSize="22" textAnchor="middle" dominantBaseline="central">{ic}</text>
+    <text x={x - 12} y={y + 1} fontSize="19" fontWeight="800" fill="#fff" textAnchor="middle" dominantBaseline="central">{s}</text></g>; };
+  return <g>
+    {title && <T2 x={800} y={140} text={title} />}
+    {rows.map((r, i) => { const y = n === 1 ? 380 : y0 + i * Math.min(step, 130), s0 = 0.04 + i * span, a = at(u, s0, span * 0.25), d = at(u, s0 + span * 0.25, span * 0.25), b = at(u, s0 + span * 0.5, span * 0.25);
+      return <g key={i}>
+        {badge(1230, y, r.a, a)}
+        <Arrow x1={1110} y1={y} x2={930} y2={y} c="#94a3b8" w={8} o={d} />
+        <g opacity={d}><rect x={690} y={y - 46} width={220} height={92} rx="20" fill="#fff" stroke="#cbd5e1" strokeWidth="3" /><Emo x={860} y={y} s={48}>{r.e}</Emo>
+          <text x={760} y={y + 1} fontSize={Math.min(24, 200 / (r.t.length * 0.5 + 1))} fontWeight="800" fill={INK} textAnchor="middle" dominantBaseline="central">{r.t}</text></g>
+        <Arrow x1={680} y1={y} x2={560} y2={y} c="#94a3b8" w={8} o={b} />
+        {r.b.map((x, j) => badge(r.b.length > 1 ? 466 - j * 180 : 440, y, x, b))}
+      </g>; })}
+  </g>;
+}
+const T2 = ({ x, y, text }: { x: number; y: number; text: string }) => <text x={x} y={y} fontSize="30" fontWeight="900" fill={INK} textAnchor="middle" dominantBaseline="central">{text}</text>;
+
 export function SciInsert2({ p, t, dur }: { p: Sci2Prop; t: number; dur: number }) {
   const u = clamp(t / Math.max(1.5, dur * 0.88));
   return <g><Panel />{(() => {
@@ -416,6 +672,9 @@ export function SciInsert2({ p, t, dur }: { p: Sci2Prop; t: number; dur: number 
       case "beam": return <Beam phase={p.phase} u={u} t={t} />;
       case "shade": return <Shade phase={p.phase} obj={p.obj} d={p.d} u={u} t={t} />;
       case "globe": return <Globe phase={p.phase} lab={p.lab} u={u} t={t} />;
+      case "force": return <Force phase={p.phase} u={u} t={t} />;
+      case "energy": return <Energy phase={p.phase} u={u} t={t} />;
+      case "xform": return <Xform rows={p.rows} title={p.title} u={u} />;
     }
   })()}</g>;
 }
