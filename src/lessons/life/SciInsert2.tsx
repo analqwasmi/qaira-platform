@@ -679,3 +679,4 @@ export function SciInsert2({ p, t, dur }: { p: Sci2Prop; t: number; dur: number 
   })()}</g>;
 }
 export type { ET };
+export { Lbl, at, lerp, Arrow, YEL, T2 };
