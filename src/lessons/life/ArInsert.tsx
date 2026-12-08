@@ -225,7 +225,7 @@ function Hamza({ p, u, t }: { p: Extract<ArProp, { kind: "hamza" }>; u: number; 
         {won && race > 0.5 && <Emo x={x + 92} y={y - 26} s={30}>👑</Emo>}
       </g>;
     })}
-    <g opacity={land}><Chip x={wx} y={540} text={`تُكتبُ ${SEAT[it.seat] ?? ""}${it.m ? ` · ${it.m}` : ""}`} fill={TEAL} fs={22} /></g>
+    <g opacity={land}><Chip x={wx} y={540} text={`تُكتبُ ${p.end && it.seat === "ئ" ? "على ياءٍ غيرِ منقوطة" : SEAT[it.seat] ?? ""}${it.m ? ` · ${it.m}` : ""}`} fill={TEAL} fs={22} /></g>
   </g>;
 }
 
