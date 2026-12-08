@@ -13,7 +13,7 @@ import { at, lerp } from "./SciInsert2";
 
 export type Mv = "pop" | "float" | "walk" | "fly" | "swim" | "sway" | "fall" | "glow" | "shake" | "spin" | "grow" | "bounce";
 export type TaleItem = { e: string; x: number; y: number; s?: number; a?: number; b?: number; m?: Mv; to?: [number, number]; n?: string; f?: boolean };
-export type TaleProp = { kind: "tale"; bg: string; items?: TaleItem[]; cap?: string; zoom?: "in" | "out" | "left" | "right"; fx?: "cool" | "flood" | "dawn" | "dusk" };
+export type TaleProp = { kind: "tale"; bg: string; items?: TaleItem[]; cap?: string; zoom?: "in" | "out" | "left" | "right"; fx?: "cool" | "flood" | "dawn" | "dusk" | "eve" };   // "eve": the scene in the evening (dimmed behind the items)
 
 const rnd = (i: number) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
 const mixc = (a: string, b: string, f: number) => {
@@ -476,6 +476,7 @@ export function Tale({ p, u, t }: { p: TaleProp; u: number; t: number }) {
     </defs>
     <g transform={`translate(${800 + dx} 450) scale(${sc}) translate(-800 -450)`}>
       <Scene name={p.bg} t={t} u={u} fx={p.fx} />
+      {p.fx === "eve" && <rect x={-200} y={-200} width={2000} height={1300} fill="#1e1b4b" opacity={0.42} />}
       {(p.items ?? []).map((it, i) => <Thing key={i} it={it} u={u} t={t} i={i} />)}
     </g>
     {dusk > 0 && <rect x={-200} y={-200} width={2000} height={1300} fill="#0b1240" opacity={dusk} />}
