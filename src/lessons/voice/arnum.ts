@@ -6,12 +6,13 @@
  * «905 ألف و327», «٩٠٥٣٢٧», «مية ألف», «ثلاث مئة», «أربعطاش». */
 
 const norm = (s: string) => s
+  .replace(/[\u200b-\u200f\u202a-\u202e\u2066-\u2069\u061c\ufeff«»"“”]/g, "")  // invisible direction marks (iPhone dictation wraps numbers in them), quotes
   .replace(/[ً-ْٰـ]/g, "")        // harakat, dagger alif, tatweel
   .replace(/[أإآٱ]/g, "ا").replace(/ة/g, "ه").replace(/ى/g, "ي").replace(/ؤ/g, "و").replace(/ئ/g, "ي")
   .replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x660))
   .replace(/[۰-۹]/g, (d) => String(d.charCodeAt(0) - 0x6f0))
-  .replace(/(\d)[,٬.،'٬](?=\d{3}(?!\d))/g, "$1")  // 905,327 / 905٬327
-  .replace(/(\d) (?=\d{3}(?!\d))/g, "$1");              // 905 327
+  .replace(/(\d)[,٬٫.،'’](?=\d{3}(?!\d))/g, "$1")  // 905,327 / 905٬327 / 905٫327
+  .replace(/(\d)[ \u00a0\u202f\u2009](?=\d{3}(?!\d))/g, "$1");  // 905 327 (also with no-break spaces)
 
 /* units 0..9 (every spelling we have heard from the recogniser, Fusha and Jordanian) */
 const UNIT: Record<string, number> = {
