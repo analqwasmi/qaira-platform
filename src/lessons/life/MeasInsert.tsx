@@ -15,7 +15,7 @@ export type MeasProp =
   | { kind: "ucmp"; a: [number, string]; b: [number, string]; f: number; look?: "bal" | "bar"; names?: [string, string]; emo?: [string, string] }
   | { kind: "jug"; cup: number; n: number }
   | { kind: "tclock"; n: number; unit?: "h" | "min" }
-  | { kind: "perim"; l: number; w: number; u: string; sq?: boolean }
+  | { kind: "perim"; l: number; w: number; u: string; sq?: boolean; g3?: boolean }   // g3: no formula, the sides add up
   | { kind: "area"; l: number; w: number; u: string; sq?: boolean };
 
 /** keeps a maths run left to right inside an Arabic SVG line */
@@ -164,7 +164,7 @@ function TClock({ n, unit = "h", u }: { n: number; unit?: "h" | "min"; u: number
 }
 
 /* ---------------------------------------------------------------- perim */
-function Perim({ l, w, unit, sq, u }: { l: number; w: number; unit: string; sq?: boolean; u: number }) {
+function Perim({ l, w, unit, sq, g3, u }: { l: number; w: number; unit: string; sq?: boolean; g3?: boolean; u: number }) {
   const sc = Math.min(860 / l, 230 / w), RW = l * sc, RH = w * sc, x0 = 800 - RW / 2, y0 = 156 + (230 - RH) / 2, P = 2 * (l + w);
   const sides = [[x0, y0, x0 + RW, y0, l], [x0 + RW, y0, x0 + RW, y0 + RH, w], [x0 + RW, y0 + RH, x0, y0 + RH, l], [x0, y0 + RH, x0, y0, w]] as const;
   const tot = 2 * (RW + RH), walk = clamp((u - 0.08) / 0.44) * tot;
@@ -189,7 +189,7 @@ function Perim({ l, w, unit, sq, u }: { l: number; w: number; unit: string; sq?:
     <T x={800} y={490} s={40} c={INK} o={ease((u - 0.1) / 0.05)}>{sum}</T>
     <g opacity={rule}>
       <rect x={340} y={524} width={920} height={60} rx="20" fill="#ecfdf3" stroke={GREEN} strokeWidth="4" />
-      <T x={800} y={554} s={34} c={GREEN}>{sq ? `P = 4 × s = 4 × ${l} = ${P} ${unit}` : `P = (2 × l) + (2 × w) = (2 × ${l}) + (2 × ${w}) = ${P} ${unit}`}</T>
+      {g3 ? <T x={800} y={554} s={36} c={GREEN} ltr={false}>{`طولُ الحدودِ كلِّها: المحيطُ = ${iso(`${P} ${unit}`)}`}</T> : <T x={800} y={554} s={34} c={GREEN}>{sq ? `P = 4 × s = 4 × ${l} = ${P} ${unit}` : `P = (2 × l) + (2 × w) = (2 × ${l}) + (2 × ${w}) = ${P} ${unit}`}</T>}
     </g>
     <Pill x={800} y={614} w={500} h={42} fill={TEAL} fs={22} o={pill}>المحيطُ: مجموعُ أطوالِ أضلاعِ الشكل</Pill>
   </g>;
@@ -232,6 +232,6 @@ export function MeasInsert({ p, t, dur }: { p: MeasProp; t: number; dur: number 
       : p.kind === "ucmp" ? <UCmp a={p.a} b={p.b} f={p.f} look={p.look} names={p.names} emo={p.emo} u={u} />
         : p.kind === "jug" ? <Jug cup={p.cup} n={p.n} u={u} />
           : p.kind === "tclock" ? <TClock n={p.n} unit={p.unit} u={u} />
-            : p.kind === "perim" ? <Perim l={p.l} w={p.w} unit={p.u} sq={p.sq} u={u} /> : <Area l={p.l} w={p.w} unit={p.u} sq={p.sq} u={u} />
+            : p.kind === "perim" ? <Perim l={p.l} w={p.w} unit={p.u} sq={p.sq} g3={p.g3} u={u} /> : <Area l={p.l} w={p.w} unit={p.u} sq={p.sq} u={u} />
   }</g>;
 }

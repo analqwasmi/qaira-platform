@@ -13,63 +13,509 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: المحيط",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: سياج الأرانب",
+   "shots": [
     {
-     "kind": "title",
-     "text": "إطارُ الصورة",
-     "say": "يريدُ هيثمُ تثبيتَ حوافِّ الصورةِ بالشريطِ اللاصق. طولُ الصورةِ ثلاثونَ سنتيمتراً، وعرضُها خمسةَ عشرَ سنتيمتراً. ما طولُ الشريطِ الذي يحتاجُ إليه؟",
-     "emoji": "🖼️",
-     "dialect": "jo"
+     "set": "park",
+     "who": "boy",
+     "say": "بدّنا نعمل سياج شبك حوالين بيت الأرانب، لا يهربوا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-05-perimeter-01"
     },
     {
-     "kind": "grid",
-     "grid": {
-      "R": 6,
-      "C": 8,
+     "set": "park",
+     "who": "dad",
+     "say": "المكان مستطيل: طوله 5 أمتار وعرضه 3 أمتار. قدّيش شبك بدّنا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-05-perimeter-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "سهلة: 5 و3: 8 أمتار!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-05-perimeter-03"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "بس السياج بيلفّ من كل الجهات… مش من جهتين بس!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-05-perimeter-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! اليوم المحيط: هو المسافة حوالين الشكل. كأنّنا بنمشي على حدوده كلّها لحدّ ما نرجع لمطرح ما بلّشنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 12,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "المحيط",
+       "المسافةُ حولَ الشكل"
+      ],
+      "e": "🐞"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-05-perimeter-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "على ورق المربّعات: ضلع المربّع الصغير وحدة طول. الدعسوقة بتمشي حوالين الشكل ومنعدّ كل ضلع: 1، 2، 3… لحدّ ما ترجع: 14 وحدة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 19,
+     "stop": {
+      "type": "number",
+      "prompt": "محيطُ الشكلِ المظلّل: … وحدة",
+      "answer": 12,
+      "grid": {
+       "R": 5,
+       "C": 5,
+       "cells": [
+        7,
+        11,
+        12,
+        13,
+        17
+       ]
+      },
+      "id": "g3ma2-perimeter-check-1"
+     },
+     "prop": {
+      "kind": "gperim",
+      "R": 5,
+      "C": 6,
       "cells": [
-       17,
-       18,
+       8,
+       14,
+       15,
        19,
        20,
        21,
-       25,
-       26,
-       27,
-       28,
-       29
+       22
       ]
      },
-     "say": "المحيطُ هو المسافةُ حولَ شكلٍ ما. أجدُ محيطَ الشكلِ المظلّل: أختارُ وحدةً أبدأُ العدَّ منها، ثمّ أعدُّ كلَّ وحدةٍ حولَ الشكل: واحد، اثنان… حتّى أربعةَ عشر.",
-     "dur": 6,
-     "text": "المحيط = 14 وحدة",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-05-perimeter-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وإذا بنعرف طول كل ضلع، منجمعهم. واجهة بيت العصافير: 5 و5 و6 و8 و6: المجموع 30 سنتيمتر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 17,
      "stop": {
-      "id": "g3ma2-perimeter-v1",
       "type": "number",
-      "prompt": "محيطُ مستطيلٍ أضلاعُه 10 و 4 و 10 و 4 cm:",
+      "prompt": "شكلٌ أضلاعُه: 6 cm، 5 cm، 7 cm، 8 cm، 7 cm، 5 cm. المحيط",
+      "answer": 38,
       "expr": "? cm",
-      "answer": 28
-     }
+      "id": "g3ma2-perimeter-check-3"
+     },
+     "prop": {
+      "kind": "poly",
+      "pts": [
+       [
+        0,
+        3
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        8,
+        3
+       ],
+       [
+        8,
+        9
+       ],
+       [
+        0,
+        9
+       ]
+      ],
+      "sides": [
+       5,
+       5,
+       6,
+       8,
+       6
+      ],
+      "unit": "cm"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-05-perimeter-07"
     },
     {
-     "kind": "title",
-     "text": "9 + 6 + 3 + 7 = 25",
-     "say": "ولإيجادِ محيطِ شكلٍ أضلاعُه تسعة وستّة وثلاثة وسبعة سنتيمترات، أجمعُ أطوالَ أضلاعِه: خمسةٌ وعشرونَ سنتيمتراً.",
-     "emoji": "📐"
+     "set": "class",
+     "who": "teacher",
+     "say": "وبيت الأرانب؟ منمشي حواليه: 5، و3، و5، و3. المستطيل إله ضلعين طوال وضلعين قصار: المحيط 16 متر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 17,
+     "stop": {
+      "type": "number",
+      "prompt": "مستطيلٌ طولُه 10 cm، وعرضُه 4 cm. ما محيطُه؟",
+      "answer": 28,
+      "expr": "? cm",
+      "id": "g3ma2-perim-f1"
+     },
+     "prop": {
+      "kind": "perim",
+      "l": 5,
+      "w": 3,
+      "u": "m",
+      "g3": true
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-05-perimeter-08"
     },
     {
-     "kind": "title",
-     "text": "30 + 15 + 30 + 15 = 90",
-     "say": "وشريطُ هيثم: ثلاثون زائد خمسةَ عشر زائد ثلاثين زائد خمسةَ عشر يساوي تسعينَ سنتيمتراً.",
-     "emoji": "🖼️"
+     "set": "class",
+     "who": "girl",
+     "say": "يعني أنا جمعت ضلعين بس… والسياج إله أربعة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-05-perimeter-09"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! المحيط = مجموع أطوال الأضلاع.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "وإذا الأضلاع متساوية؟ مربّع محيطه 20 سنتيمتر: 4 أضلاع متساوية، و5 + 5 + 5 + 5 = 20. يعني كل ضلع 5.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 14,
+     "stop": {
+      "type": "number",
+      "prompt": "نجمةٌ لها 10 أضلاعٍ متساوية، ومحيطُها 60 cm. طولُ كلِّ ضلع:",
+      "answer": 6,
+      "expr": "? cm",
+      "id": "g3ma2-perimeter-problem-1"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "5 + 5 + 5 + 5 = 20 cm",
+       "كلُّ ضلعٍ 5 cm"
+      ],
+      "e": "🟧"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-05-perimeter-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: المحيط = مجموع أطوال كل الأضلاع، حوالين الشكل كلّه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "المحيطُ: مجموعُ أطوالِ الأضلاعِ كلِّها"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-05-perimeter-11"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "جبنا 16 متر شبك، ولفّ حوالين البيت بالزبط.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-05-perimeter-12"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "منيح ما اشترينا 8 أمتار بس!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-05-perimeter-13"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "هلّق الأرانب بأمان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-05-perimeter-14"
     }
    ]
   },
@@ -264,9 +710,9 @@
   },
   {
    "type": "say",
-   "text": "يريدُ هيثمُ تثبيتَ حوافِّ الصورةِ بالشريطِ اللاصق. طولُ الصورة 30 cm، وعرضُها 15 cm. ما طولُ الشريطِ الذي يحتاجُ إليه؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🖼️"
+   "title": "المحيط",
+   "text": "المحيطُ هو المسافةُ حولَ الشكل: أجمعُ أطوالَ أضلاعِه كلِّها.",
+   "emoji": "🐞"
   },
   {
    "type": "question",
@@ -275,15 +721,9 @@
     "prompt": "أكمل",
     "answer": 90,
     "expr": "30 + 15 + 30 + 15 = ? cm",
-    "id": "g3ma2-perimeter-explore-1"
+    "id": "g3ma2-perimeter-explore-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "المحيطُ (perimeter) هو المسافةُ حولَ شكلٍ ما. على الشبكة: أختارُ وحدةً أبدأُ العدَّ منها، ثمّ أعدُّ كلَّ وحدةٍ حولَ الشكل. وإذا عرفتُ أطوالَ الأضلاع، أجمعُها.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "المحيطُ هو المسافةُ حولَ شكلٍ ما. على الشبكة: أختارُ وحدةً أبدأُ العدَّ منها، ثمّ أعدُّ كلَّ وحدةٍ حولَ الشكل. وإذا عرفتُ أطوالَ الأضلاع، أجمعُها."
   },
   {
    "type": "question",
@@ -322,36 +762,9 @@
   },
   {
    "type": "say",
-   "text": "كيف أجدُ محيطَ مستطيلٍ طولُه 10 cm وعرضُه 4 cm؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "say": "كيف أجدُ محيطَ مستطيلٍ طولُه عشرةُ سنتيمترات وعرضُه أربعة؟"
-  },
-  {
-   "type": "say",
    "text": "أجدُ محيطَ الشكلِ المظلّل، ومحيطَ الشكل.",
    "title": "أَتَحَقَّقُ مِنْ فَهْمي",
    "emoji": "✅"
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "number",
-    "prompt": "محيطُ الشكلِ المظلّل: … وحدة",
-    "answer": 12,
-    "grid": {
-     "R": 5,
-     "C": 5,
-     "cells": [
-      7,
-      11,
-      12,
-      13,
-      17
-     ]
-    },
-    "id": "g3ma2-perimeter-check-1"
-   }
   },
   {
    "type": "question",
@@ -372,16 +785,6 @@
      ]
     },
     "id": "g3ma2-perimeter-check-2"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "number",
-    "prompt": "شكلٌ أضلاعُه: 6 cm، 5 cm، 7 cm، 8 cm، 7 cm، 5 cm. المحيط",
-    "answer": 38,
-    "expr": "? cm",
-    "id": "g3ma2-perimeter-check-3"
    }
   },
   {
@@ -412,22 +815,12 @@
    "emoji": "⭐"
   },
   {
-   "type": "question",
-   "q": {
-    "type": "number",
-    "prompt": "طولُ الضلع",
-    "answer": 6,
-    "expr": "? cm",
-    "explain": "60 ÷ 10 = 6",
-    "id": "g3ma2-perimeter-problem-1"
-   }
-  },
-  {
    "type": "say",
    "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
    "title": "تَمارينُ إضافِيَّةٌ",
    "emoji": "⭐",
-   "dialect": "jo"
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
   },
   {
    "type": "question",
@@ -587,13 +980,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -718,13 +1104,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أطلبُ إلى طفلي قياسَ محيطِ بعضِ الأشياءِ في المنزل (مثل: صورة، أو بلاطة) باستعمالِ المسطرةِ أو الشريطِ المتريّ."
-  },
-  {
-   "type": "say",
-   "text": "برافو! لفّيت حوالين كل الأشكال.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

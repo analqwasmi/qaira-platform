@@ -861,7 +861,7 @@ F("grade3-math-t2/u10-05-elapsed-hours.json", "رحلة جرش", [
       ["الفترةُ بالساعاتِ والدقائق", "أعدُّ الساعاتِ أوّلاً ثمّ الدقائق"], e="🗺️", p="teacher:wave", cam="wide", dur=12),
     I("teacher", "من 1:40 لـ 4:52: منعدّ ساعات: 2:40، 3:40، 4:40: تلات ساعات. وبعدين بالخمسات: 4:45، 4:50، وبالآحاد: 4:51، 4:52. المجموع: 3 ساعات و12 دقيقة.",
       "tspan", a="1:40", b="4:52", dur=18,
-      stop=Q("البداية 2:10 p.m.، والنهاية 4:35 p.m. طولُ الفترة:", ["2 ساعة و 25 دقيقة", "2 ساعة و 35 دقيقة", "3 ساعات و 25 دقيقة"], 0)),
+      stop=Q("البداية 2:10 p.m.، والنهاية 4:35 p.m. طولُ الفترة:", ["ساعتان و25 دقيقة", "ساعتان و35 دقيقة", "3 ساعات و25 دقيقة"], 0)),
     B("teacher", "انتبهوا: قفزة الساعة بتخلّي الدقائق متل ما هي: 1:40، 2:40، 3:40. الدقائق منعدّها بالآخر.",
       ["قفزةُ الساعة: الدقائقُ لا تتغيّر", "1:40 · 2:40 · 3:40"], e="⚠️", dur=11),
     I("teacher", "ورحلة جرش؟ من 10:15 قبل الظهر لـ 1:40 بعد الظهر. ساعات: 11:15، 12:15، 1:15: تلاتة. وبالخمسات لـ 1:40: 25 دقيقة. يعني 3 ساعات و25 دقيقة.",
@@ -928,4 +928,280 @@ F("grade3-math-t2/u10-07-review.json", "يوم في المخيّم", [
     S("park", "boy", "بكرا آخر يوم بالمخيّم…", p="boy:think"),
     S("park", "dad", "ولا يهمّك: المخيّم الجاي بعد 12 شهر، سنة كاملة!", p="dad:cheer"),
     S("park", "girl", "ومنعدّلها بالتقويم يوم بيوم!", p="girl:cheer boy:cheer"),
+], practice=practice())
+
+
+# ================================================================== unit 11: measurement (length, mass, capacity, perimeter, area)
+def pic(*rows, pad=1):
+    """a shape on squared paper from rows of «#» (with a margin of empty squares): dict(R, C, cells)"""
+    C = max(len(r) for r in rows) + 2 * pad
+    cells = [(i + pad) * C + j + pad for i, r in enumerate(rows) for j, ch in enumerate(r) if ch == "#"]
+    return dict(R=len(rows) + 2 * pad, C=C, cells=cells)
+
+
+def pic2(a, b, ca="#ffc53d", cb="#3d8bff"):
+    """two shapes side by side on one sheet (one empty column between them), in two colours"""
+    h, wa, wb = max(len(a), len(b)), max(len(r) for r in a), max(len(r) for r in b)
+    C = wa + wb + 3
+    ca_ = [(i + 1) * C + j + 1 for i, r in enumerate(a) for j, ch in enumerate(r) if ch == "#"]
+    cb_ = [(i + 1) * C + j + wa + 2 for i, r in enumerate(b) for j, ch in enumerate(r) if ch == "#"]
+    return dict(kind="grid", grid=dict(R=h + 2, C=C, cells=ca_, cells2=cb_, color=ca, color2=cb))
+
+
+def rep(who, say, n, big, small, f, e, nm, **k):
+    """the unit pattern: n tiles of 1 big unit, each worth f small units, the running total under each"""
+    return I(who, say, "rep", n=n, big=big, small=small, f=f, e=e, nm=nm, **k)
+
+
+numq = lambda prompt, answer, id=None, **k: dict(type="number", prompt=prompt, answer=answer, **k, **({"id": id} if id else {}))
+cmpq = lambda id, a, b, ans: Q(f"{a} ○ {b}", [">", "<", "="], [">", "<", "="].index(ans), id=id)
+
+
+# ------------------------------------------------------------------ u11-01 metres and centimetres: «حبل المرجوحة»
+# Dad wants to hang a swing; the swing's card asks for a 300 cm rope, but the shop sells rope by the metre. In class:
+# 1 m = 100 cm (the metre stick of 100 small centimetres), the pattern 1 m, 2 m, 3 m = 100 + 100 + 100 = 300 cm, the
+# table up to 5 m; comparing a red rope of 3 m with a blue one of 350 cm (to centimetres first). In the park: 3 m is
+# exactly 300 cm.
+F("grade3-math-t2/u11-01-metre-centimetre.json", "حبل المرجوحة", [
+    S("shop", "dad", "بدّي حبل للمرجوحة. مكتوب على كرت المرجوحة: طول الحبل 300 سنتيمتر.", card=("🪢", "الحبل: 300 cm"), cam="wide"),
+    S("shop", "seller", "أهلين! بس الحبال عنّا بتنباع بالمتر، مش بالسنتيمتر.", p="seller:point"),
+    S("shop", "boy", "300؟! يعني بدّنا 300 متر حبل؟ هاد بيلفّ الحارة كلها!", p="boy:think"),
+    S("shop", "girl", "لا، 300 سنتيمتر. بس كم متر هدول؟ بدّنا نسأل المعلّمة.", p="girl:think"),
+    B("teacher", "صباح الخير! بلّشنا وحدة القياس. المتر والسنتيمتر وحدتين لقياس الطول. السنتيمتر صغير: قدّ عرض إصبعكم الصغير. والمتر أطول بكتير.",
+      ["المترُ (m) والسنتيمترُ (cm)", "1 cm: عرضُ الإصبعِ الصغير تقريباً", "1 m: من الأرضِ إلى خصرِك تقريباً"], e="📏", p="teacher:wave", cam="wide", dur=13),
+    B("teacher", "شوفوا مسطرة المتر: مقسومة لـ 100 سنتيمتر. يعني المتر الواحد = 100 سنتيمتر.", ["1 m = 100 cm"], e="📐",
+      stop=numq("أكمل", 100, expr="1 m = ? cm", id="g3ma2-m-cm-learn-1")),
+    rep("teacher", "ومترين؟ 100 ومعها 100: 200 سنتيمتر. وتلات أمتار: 100 و100 و100: 300 سنتيمتر. كل متر بيزيد 100.", 3, "m", "cm", 100, "📏", "متر", dur=17,
+        stop=numq("أكمل", 200, expr="2 m = ? cm", id="g3ma2-m-cm-check-1")),
+    M("teacher", "هاد هو النمط بالجدول: 1 متر 100، 2 متر 200، 3 متر 300، 4 متر 400، و5 أمتار 500 سنتيمتر.",
+      tbl(["m", "cm"], [[1, 100], [2, 200], [3, 300], [4, 400], [5, 500]]), dur=14,
+      stop=numq("أكمل", 700, expr="7 m = ? cm", id="g3ma2-m-cm-check-5")),
+    S("class", "boy", "يعني حبل المرجوحة… 300 سنتيمتر هي 3 أمتار بالزبط!", p="boy:cheer"),
+    I("teacher", "والبيّاع عنده حبل أحمر 3 أمتار، وحبل أزرق 350 سنتيمتر. مين أطول؟ أوّل شي منحوّل لوحدة وحدة: 3 أمتار = 300 سنتيمتر. و300 أصغر من 350: الأزرق أطول.",
+      "ucmp", a=[3, "m"], b=[350, "cm"], f=100, look="bar", names=["الأحمر", "الأزرق"], dur=18,
+      stop=cmpq("g3ma2-m-cm-check-c2", "250 cm", "2 m", ">")),
+    B("teacher", "انتبهوا: الرقم الكبير مش دايماً الطول الكبير. 6 أمتار و80 سنتيمتر: الـ 6 أمتار يعني 600 سنتيمتر، أطول بكتير من 80.",
+      ["6 m = 600 cm", "600 cm > 80 cm"], e="⚠️", dur=13,
+      stop=cmpq("g3ma2-m-cm-check-c4", "7 m", "70 cm", ">")),
+    B("teacher", "تذكّروا: المتر = 100 سنتيمتر. ولمّا نقارن، منحوّل للوحدة نفسها أوّل.", ["1 m = 100 cm", "أحوّلُ إلى الوحدةِ نفسِها ثمّ أقارن"], e="⭐"),
+    S("park", "dad", "جبنا الحبل الأحمر: 3 أمتار، يعني 300 سنتيمتر بالزبط.", p="dad:point", cam="wide"),
+    S("park", "girl", "متل ما مكتوب على الكرت!", p="girl:cheer"),
+    S("park", "boy", "يلّا، أنا أوّل واحد بيتمرجح!", p="boy:cheer girl:cheer"),
+], practice=practice(add=[
+    say("من المترِ إلى السنتيمتر", "1 m = 100 cm. أزيدُ 100 مع كلِّ متر.", "📏"),
+]))
+
+
+# ------------------------------------------------------------------ u11-02 the kilometre: «طريق مزرعة جدّو»
+# On the way to Grandpa's farm a sign says 3 km and Sami thinks it is close. In class: the kilometre for long distances
+# between towns, 1 km = 1000 m (about ten football pitches), the pattern 1, 2, 3 km; choosing the unit; comparing a
+# valley road of 2 km with a hill road of 2500 m; a walk round the farm of 2 km in three parts. Back on the road.
+F("grade3-math-t2/u11-02-kilometre.json", "طريق مزرعة جدّو", [
+    S("road", "dad", "شايفين اللوحة؟ ضايل لمزرعة جدّو 3 كيلومتر.", card=("🪧", "مزرعةُ الجدّ: 3 km"), cam="wide"),
+    S("road", "boy", "3 بس؟ يعني قريبة كتير! خلّينا ننزل نمشي.", p="boy:cheer"),
+    S("road", "girl", "استنّى! 3 شو؟ 3 كيلومتر مش 3 متر!", p="girl:think"),
+    B("teacher", "صباح الخير! المسافات الطويلة، متل بين مدينتين، ما بنقيسها بالمتر. منستعمل وحدة أكبر: الكيلومتر، ورمزه km.",
+      ["الكيلومتر (km)", "للمسافاتِ الطويلة: بينَ المدن"], e="🛣️", p="teacher:wave", cam="wide", dur=12),
+    B("teacher", "الكيلومتر الواحد = 1000 متر. يعني تقريباً 10 ملاعب كرة قدم ورا بعض!", ["1 km = 1000 m", "10 ملاعبَ متتالية تقريباً"], e="⚽",
+      stop=numq("أكمل", 1000, expr="1 km = ? m", id="g3ma2-km-learn-1")),
+    rep("teacher", "والنمط: كيلومتر 1000 متر، كيلومترين 1000 و1000: 2000، وتلاتة: 3000 متر. كل كيلومتر بيزيد 1000.", 3, "km", "m", 1000, "🛣️", "كيلومتر", dur=17,
+        stop=numq("أكمل", 5000, expr="5 km = ? m", id="g3ma2-km-check-1")),
+    B("teacher", "شو الوحدة المناسبة؟ طول القلم بالسنتيمتر، وطول الغرفة بالمتر، والطريق بين مدينتين بالكيلومتر.",
+      ["القلم: cm", "الغرفة: m", "بينَ مدينتين: km"], e="🎯", dur=13,
+      stop=Q("المسافةُ بينَ مدينتين تُقاسُ بـ:", ["الكيلومتر", "السنتيمتر", "المتر"], 0, id="g3ma2-km-explore-1")),
+    I("teacher", "للمزرعة في طريقين: طريق الوادي 2 كيلومتر، وطريق الجبل 2500 متر. منحوّل: 2 كيلومتر = 2000 متر، وهي أقلّ من 2500. طريق الوادي أقصر.",
+      "ucmp", a=[2, "km"], b=[2500, "m"], f=1000, look="bar", names=["الوادي", "الجبل"], dur=18,
+      stop=cmpq("g3ma2-km-check-c1", "7 km", "7500 m", "<")),
+    B("teacher", "مسألة: مشوار حول المزرعة طوله 2 كيلومتر: 800 متر للبير، و700 متر للشجر، وكم ضايل للبيت؟ 2 كيلومتر = 2000 متر. 800 و700 = 1500، وضايل 500 متر.",
+      ["2 km = 2000 m", "800 + 700 = 1500", "2000 − 1500 = 500 m"], e="🚶", dur=17,
+      stop=numq("أكمل", 250, expr="1250 m + 500 m + ? m = 2 km", id="g3ma2-km-problem-1")),
+    B("teacher", "تذكّروا: الكيلومتر = 1000 متر، للمسافات الطويلة.", ["1 km = 1000 m"], e="⭐"),
+    S("road", "dad", "وصلنا! عدّاد السيّارة زاد 3 كيلومتر: يعني 3000 متر.", p="dad:point"),
+    S("road", "boy", "3000 متر مشي؟! منيح إنّا ما نزلنا!", p="boy:think"),
+    S("road", "girl", "قلتلّك: الكيلومتر كبير!", p="girl:cheer boy:cheer"),
+], practice=practice(add=[
+    say("الكيلومتر", "1 km = 1000 m. للمسافاتِ الطويلة.", "🛣️"),
+]))
+
+
+# ------------------------------------------------------------------ u11-03 grams and kilograms: «أكياس الرزّ»
+# Mum's note asks for 3000 g of rice; the shop only has 1 kg bags. In class: mass, the gram (a paper clip) and the
+# kilogram, 1 kg = 1000 g, the pattern 1, 2, 3 kg; a balance with 1 kg of rice and 900 g of sugar; the mistake of
+# comparing 3 kg with 600 g by the numbers only. At home: three bags, 3000 g exactly.
+F("grade3-math-t2/u11-03-gram-kilogram.json", "أكياس الرزّ", [
+    S("shop", "boy", "ماما كاتبة على الورقة: رزّ 3000 غرام.", card=("📝", "رزّ: 3000 g"), cam="wide"),
+    S("shop", "seller", "الرزّ عنّا بأكياس كيلو، كل كيس كيلوغرام.", p="seller:point"),
+    S("shop", "girl", "كيلو وغرام… قدّيش كيس بدّنا ناخد؟", p="girl:think"),
+    B("teacher", "صباح الخير! الكتلة: قدّيش الشي تقيل. منقيسها بالغرام والكيلوغرام. مشبك الورق كتلته تقريباً غرام واحد.",
+      ["الغرامُ (g) والكيلوغرامُ (kg)", "مشبكُ الورق: 1 g تقريباً"], e="⚖️", p="teacher:wave", cam="wide", dur=12),
+    B("teacher", "والكيلوغرام أكبر بكتير: الكيلوغرام الواحد = 1000 غرام. يعني ألف مشبك!", ["1 kg = 1000 g"], e="📎",
+      stop=numq("أكمل", 1000, expr="1 kg = ? g", id="g3ma2-g-kg-learn-1")),
+    rep("teacher", "كيس واحد 1000 غرام، كيسين 1000 و1000: 2000، وتلات أكياس: 3000 غرام. كل كيلو بيزيد 1000.", 3, "kg", "g", 1000, "🛍️", "كيلوغرام", dur=17,
+        stop=numq("أكمل", 5000, expr="5 kg = ? g", id="g3ma2-g-kg-check-3")),
+    I("teacher", "على الميزان: كيس رزّ 1 كيلو، وكيس سكّر 900 غرام. منحوّل: 1 كيلو = 1000 غرام، و1000 أكبر من 900. الميزان بيميل لجهة الرزّ.",
+      "ucmp", a=[1, "kg"], b=[900, "g"], f=1000, look="bal", emo=["🍚", "🍬"], dur=18,
+      stop=cmpq("g3ma2-g-kg-check-c1", "8 kg", "850 g", ">")),
+    B("teacher", "واحد قال: 600 غرام أتقل من 3 كيلو، لأنّ 600 أكبر من 3. غلط! لازم نوحّد الوحدة: 3 كيلو = 3000 غرام، وهي أكبر من 600.",
+      ["3 kg = 3000 g", "3000 g > 600 g"], e="🔍", dur=15,
+      stop=Q("كيسُ بطاطا 2 kg، وكيسُ طحين 700 g. أيُّهما أثقل؟", ["البطاطا، لأنّ 2 kg = 2000 g > 700 g", "الطحينُ أثقل", "متساويان"], 0, id="g3ma2-g-kg-problem-1")),
+    B("teacher", "تذكّروا: الكيلوغرام = 1000 غرام. ولمّا نقارن، منحوّل للوحدة نفسها.", ["1 kg = 1000 g", "أحوّلُ ثمّ أقارن"], e="⭐"),
+    S("home", "mom", "جبتوا الرزّ؟", p="mom:point", cam="wide"),
+    S("home", "boy", "تلات أكياس كيلو: 3000 غرام بالزبط متل الورقة!", p="boy:cheer"),
+    S("home", "girl", "وكل كيس كتلته قدّ 1000 مشبك ورق!", p="girl:cheer mom:cheer"),
+], practice=practice(add=[
+    say("من الكيلوغرامِ إلى الغرام", "1 kg = 1000 g. أزيدُ 1000 مع كلِّ كيلوغرام.", "⚖️"),
+]))
+
+
+# ------------------------------------------------------------------ u11-04 litres and millilitres: «عصير الرحلة»
+# For the park trip the lemonade needs 1 L of water, but the only cup says 250 mL. In class: capacity, the millilitre
+# (a medicine spoon is about 5 mL) and the litre, four 250 mL cups fill a 1 L jug, 1 L = 1000 mL, the pattern 1, 2,
+# 3 L; comparing 6 L of orange juice with 5800 mL of lemonade; 250 mL a day for four days. In the park: one litre.
+F("grade3-math-t2/u11-04-litre-millilitre.json", "عصير الرحلة", [
+    S("home", "mom", "بدّنا لتر مي لعصير الرحلة. بس الكاسة الوحيدة عنّا مكتوب عليها 250 مليلتر.", card=("🥤", "الكاسة: 250 mL"), cam="wide"),
+    S("home", "boy", "لتر ومليلتر… كم كاسة بتعبّي اللتر؟", p="boy:think"),
+    S("home", "girl", "خلّينا نجرّب! أو نسأل المعلّمة بكرا.", p="girl:point"),
+    B("teacher", "صباح الخير! السعة: قدّيش السائل اللي بيوسعه الوعاء. منقيسها باللتر والمليلتر. معلقة الدوا تقريباً 5 مليلتر.",
+      ["اللترُ (L) والمليلترُ (mL)", "ملعقةُ الدواء: 5 mL تقريباً"], e="🧪", p="teacher:wave", cam="wide", dur=12),
+    I("teacher", "منعبّي إبريق لتر بكاسة 250 مليلتر: وحدة، تنتين، تلاتة، أربعة. أربع كاسات عبّوا اللتر: يعني اللتر = 1000 مليلتر.",
+      "jug", cup=250, n=4, dur=18,
+      stop=numq("أكمل", 1000, expr="1 L = ? mL", id="g3ma2-l-ml-learn-1")),
+    rep("teacher", "والنمط: لتر 1000 مليلتر، لترين 1000 و1000: 2000، تلات لترات: 3000 مليلتر.", 3, "L", "mL", 1000, "🧃", "لتر", dur=16,
+        stop=numq("أكمل", 4000, expr="4 L = ? mL", id="g3ma2-l-ml-check-1")),
+    I("teacher", "عصير برتقال 6 لتر، وعصير ليمون 5800 مليلتر. منحوّل: 6 لتر = 6000 مليلتر، وهي أكبر من 5800. البرتقال أكتر.",
+      "ucmp", a=[6, "L"], b=[5800, "mL"], f=1000, look="bar", names=["البرتقال", "الليمون"], dur=17,
+      stop=cmpq("g3ma2-l-ml-check-c2", "6800 mL", "7 L", "<")),
+    B("teacher", "مسألة: سامي بيشرب كل يوم 250 مليلتر حليب. بأربع أيّام: 250 و250 و250 و250 = 1000 مليلتر، يعني لتر بالزبط.",
+      ["250 + 250 + 250 + 250 = 1000 mL", "1000 mL = 1 L"], e="🥛", dur=15,
+      stop=Q("تشربُ بنتٌ 200 mL من الحليبِ يوميّاً. في 6 أيّامٍ تشرب:", ["أكثرَ من لتر: 1200 mL", "أقلَّ من لتر", "لتراً تماماً"], 0, id="g3ma2-l-ml-problem-1")),
+    B("teacher", "تذكّروا: اللتر = 1000 مليلتر.", ["1 L = 1000 mL"], e="⭐"),
+    S("park", "dad", "يلّا عالعصير! قدّيش عملتوا؟", p="dad:point", cam="wide"),
+    S("park", "girl", "أربع كاسات، كل وحدة 250 مليلتر: لتر كامل!", p="girl:cheer"),
+    S("park", "boy", "يعني 1000 مليلتر عصير… بدّي أول كاسة!", p="boy:cheer dad:cheer"),
+], practice=practice(add=[
+    say("من اللترِ إلى المليلتر", "1 L = 1000 mL. أزيدُ 1000 مع كلِّ لتر.", "🧃"),
+]))
+
+
+# ------------------------------------------------------------------ u11-05 perimeter: «سياج الأرانب»
+# In the park the twins want a wire fence round a rabbit pen, 5 m long and 3 m wide; Layan says 8 m. In class: the
+# perimeter is the distance all round a shape; on squared paper a ladybird counts every unit side round a staircase
+# shape (14 units); a birdhouse front from its side lengths (5 + 5 + 6 + 8 + 6 = 30 cm); the pen walked round:
+# 5 + 3 + 5 + 3 = 16 m; equal sides: a square of perimeter 20 cm has sides of 5 cm. Back in the park: 16 m of wire.
+STAIR = pic(".#..", ".##.", "####")
+F("grade3-math-t2/u11-05-perimeter.json", "سياج الأرانب", [
+    S("park", "boy", "بدّنا نعمل سياج شبك حوالين بيت الأرانب، لا يهربوا!", cam="wide"),
+    S("park", "dad", "المكان مستطيل: طوله 5 أمتار وعرضه 3 أمتار. قدّيش شبك بدّنا؟", p="dad:point"),
+    S("park", "girl", "سهلة: 5 و3: 8 أمتار!", p="girl:cheer"),
+    S("park", "boy", "بس السياج بيلفّ من كل الجهات… مش من جهتين بس!", p="boy:think"),
+    B("teacher", "صباح الخير! اليوم المحيط: هو المسافة حوالين الشكل. كأنّنا بنمشي على حدوده كلّها لحدّ ما نرجع لمطرح ما بلّشنا.",
+      ["المحيط", "المسافةُ حولَ الشكل"], e="🐞", p="teacher:wave", cam="wide", dur=12),
+    I("teacher", "على ورق المربّعات: ضلع المربّع الصغير وحدة طول. الدعسوقة بتمشي حوالين الشكل ومنعدّ كل ضلع: 1، 2، 3… لحدّ ما ترجع: 14 وحدة.",
+      "gperim", **STAIR, dur=19,
+      stop=numq("محيطُ الشكلِ المظلّل: … وحدة", 12, grid=dict(R=5, C=5, cells=[7, 11, 12, 13, 17]), id="g3ma2-perimeter-check-1")),
+    I("teacher", "وإذا بنعرف طول كل ضلع، منجمعهم. واجهة بيت العصافير: 5 و5 و6 و8 و6: المجموع 30 سنتيمتر.",
+      "poly", pts=[[0, 3], [4, 0], [8, 3], [8, 9], [0, 9]], sides=[5, 5, 6, 8, 6], unit="cm", dur=17,
+      stop=numq("شكلٌ أضلاعُه: 6 cm، 5 cm، 7 cm، 8 cm، 7 cm، 5 cm. المحيط", 38, expr="? cm", id="g3ma2-perimeter-check-3")),
+    I("teacher", "وبيت الأرانب؟ منمشي حواليه: 5، و3، و5، و3. المستطيل إله ضلعين طوال وضلعين قصار: المحيط 16 متر.",
+      "perim", l=5, w=3, u="m", g3=True, dur=17,
+      stop=numq("مستطيلٌ طولُه 10 cm، وعرضُه 4 cm. ما محيطُه؟", 28, expr="? cm", id="g3ma2-perim-f1")),
+    S("class", "girl", "يعني أنا جمعت ضلعين بس… والسياج إله أربعة!", p="girl:think"),
+    B("teacher", "وإذا الأضلاع متساوية؟ مربّع محيطه 20 سنتيمتر: 4 أضلاع متساوية، و5 + 5 + 5 + 5 = 20. يعني كل ضلع 5.",
+      ["5 + 5 + 5 + 5 = 20 cm", "كلُّ ضلعٍ 5 cm"], e="🟧", dur=14,
+      stop=numq("نجمةٌ لها 10 أضلاعٍ متساوية، ومحيطُها 60 cm. طولُ كلِّ ضلع:", 6, expr="? cm", id="g3ma2-perimeter-problem-1")),
+    B("teacher", "تذكّروا: المحيط = مجموع أطوال كل الأضلاع، حوالين الشكل كلّه.", ["المحيطُ: مجموعُ أطوالِ الأضلاعِ كلِّها"], e="⭐"),
+    S("park", "dad", "جبنا 16 متر شبك، ولفّ حوالين البيت بالزبط.", p="dad:point", cam="wide"),
+    S("park", "girl", "منيح ما اشترينا 8 أمتار بس!", p="girl:cheer"),
+    S("park", "boy", "هلّق الأرانب بأمان!", p="boy:cheer girl:cheer"),
+], practice=practice(add=[
+    say("المحيط", "المحيطُ هو المسافةُ حولَ الشكل: أجمعُ أطوالَ أضلاعِه كلِّها.", "🐞"),
+]))
+
+
+# ------------------------------------------------------------------ u11-06 area: «ملصقات الخزانة»
+# Layan wants to stick square stickers on her wardrobe in a heart shape and Sami in a rocket shape: who needs more?
+# In class: the area is how many unit squares cover a shape; the heart counted square by square (13), the rocket (15);
+# perimeter round a shape against area inside it; two different shapes with the same area. At home: 28 stickers.
+HEART = pic("##.##", "#####", ".###.", "..#..")
+ROCKET = pic("..#..", ".###.", ".###.", ".###.", "#####")
+F("grade3-math-t2/u11-06-area.json", "ملصقات الخزانة", [
+    S("home", "girl", "بدّي ألزق ملصقات مربّعة على باب خزانتي، على شكل قلب!", card=("❤️", "قلب من مربّعات"), cam="wide"),
+    S("home", "boy", "وأنا على شكل صاروخ! بس صاروخي أكبر.", p="boy:point"),
+    S("home", "mom", "كل واحد يقول قدّيش ملصق بدّه، لأشتري العدد المظبوط.", p="mom:point"),
+    B("teacher", "صباح الخير! المساحة: عدد الوحدات المربّعة اللي بتغطّي الشكل. كل مربّع صغير اسمه وحدة مربّعة.",
+      ["المساحة", "عددُ الوحداتِ المربّعةِ التي تغطّي الشكل"], e="🟦", p="teacher:wave", cam="wide", dur=12),
+    I("teacher", "شكل القلب: منختار مربّع نبلّش منه، ومنعدّ صفّ صفّ بدون ما ننسى ولا نكرّر: 1، 2، 3… 13 وحدة مربّعة.",
+      "garea", **HEART, dur=18,
+      stop=numq("مساحةُ الشكلِ المظلّل: … وحدة مربّعة", 8, grid=dict(R=5, C=6, cells=[7, 8, 13, 14, 15, 16, 19, 22]), id="g3ma2-area-check-1")),
+    I("teacher", "والصاروخ: 1، 2، 3… 15 وحدة مربّعة. يعني الصاروخ مساحته أكبر بمربّعين.",
+      "garea", **ROCKET, dur=16,
+      stop=numq("مساحةُ الشكلِ المظلّل: … وحدة مربّعة", 9, grid=dict(R=5, C=7, cells=[10, 16, 17, 18, 22, 23, 24, 25, 26]), id="g3ma2-area-check-3")),
+    B("teacher", "انتبهوا للفرق: المحيط منعدّه حوالين الشكل، والمساحة منعدّها جوّا الشكل.",
+      ["المحيط: حولَ الشكل", "المساحة: داخلَ الشكل"], e="⚠️",
+      stop=numq("مساحةُ الشكلِ المظلّل: … وحدة مربّعة", 10, grid=dict(R=5, C=6, cells=[8, 9, 13, 14, 15, 16, 19, 20, 21, 22]), id="g3ma2-area-check-4")),
+    M("teacher", "وشكلين مختلفين ممكن يكون إلهم المساحة نفسها: الأصفر 6 مربّعات، والأزرق كمان 6 مربّعات.",
+      pic2(["###", "###"], [".#.", "###", "#.#"]), dur=13,
+      stop=Q("الأشكال: (أ) 5 مربّعات، (ب) 5 مربّعات، (ج) 6 مربّعات، (د) 5 مربّعات. أيُّها مختلف؟", ["(ج)", "(أ)", "(ب)", "(د)"], 0, id="g3ma2-area-problem-1")),
+    B("teacher", "تذكّروا: المساحة = عدد المربّعات اللي بتغطّي الشكل. منعدّ كل مربّع مرّة وحدة.", ["المساحةُ: عددُ المربّعات", "أعدُّ كلَّ مربّعٍ مرّةً واحدة"], e="⭐"),
+    S("home", "girl", "القلب 13 ملصق، والصاروخ 15.", p="girl:point", cam="wide"),
+    S("home", "mom", "يعني 13 و15: 28 ملصق. هيك بعرف شو أشتري.", p="mom:cheer"),
+    S("home", "boy", "قلتلك صاروخي أكبر!", p="boy:cheer girl:cheer"),
+], practice=practice(add=[
+    say("المساحة", "المساحةُ عددُ الوحداتِ المربّعةِ التي تغطّي الشكل.", "🟦"),
+]))
+
+
+# ------------------------------------------------------------------ u11-07 area of a rectangle: «فرشات زاوية اللعب»
+# Dad buys square foam mats for the play corner: 4 rows of 5. Sami starts counting one by one. In class: rows × squares
+# in a row, 4 × 5 = 20 row by row; 3 rows of 7 = 21; the order does not matter (4 × 5 = 5 × 4); different rectangles
+# with the same area (2 × 6, 3 × 4). At home the corner is covered by 20 mats.
+F("grade3-math-t2/u11-07-rectangle-area.json", "فرشات زاوية اللعب", [
+    S("shop", "dad", "بدّي فرشات إسفنج مربّعة لزاوية اللعب: الزاوية بتوسع 4 صفوف، وبكل صفّ 5 فرشات.", card=("🧩", "4 صفوف · 5 في كلِّ صفّ"), cam="wide"),
+    S("shop", "seller", "تكرم. كم فرشة بدّك بالمجموع؟", p="seller:point"),
+    S("shop", "boy", "استنّى، رح أعدّ: 1، 2، 3، 4…", p="boy:think"),
+    S("shop", "girl", "أكيد في طريقة أسرع من العدّ واحد واحد!", p="girl:think"),
+    B("teacher", "صباح الخير! مساحة المستطيل: المربّعات فيه مرتّبة صفوف، وكل صفّ فيه العدد نفسه. فبدل ما نعدّ واحد واحد، منضرب.",
+      ["مساحةُ المستطيل", "صفوفٌ متساوية: أضرب"], e="🧩", p="teacher:wave", cam="wide", dur=12),
+    I("teacher", "4 صفوف، بكل صفّ 5: الصفّ الأوّل 5، التاني 10، التالت 15، الرابع 20. وبالضرب أسرع: 4 × 5 = 20 وحدة مربّعة.",
+      "garea", **pic("#####", "#####", "#####", "#####"), rows=True, dur=18,
+      stop=numq("3 × 4 = … وحدة مربّعة", 12, grid=dict(R=5, C=6, cells=[7, 8, 9, 10, 13, 14, 15, 16, 19, 20, 21, 22], color="#ff5c8a"), id="g3ma2-rect-area-check-1")),
+    I("teacher", "وهاد المستطيل: 3 صفوف، بكل صفّ 7. 3 × 7 = 21 وحدة مربّعة.",
+      "garea", **pic("#######", "#######", "#######"), rows=True, dur=15,
+      stop=numq("مستطيلٌ فيه صفّان، في كلٍّ منهما 9 مربّعات. مساحتُه:", 18, expr="2 × 9 = ?", id="g3ma2-rect-area-f1")),
+    B("teacher", "والترتيب ما بيفرق: 4 صفوف بكل صفّ 5، أو 5 صفوف بكل صفّ 4: نفس الـ 20.", ["4 × 5 = 20", "5 × 4 = 20"], e="🔄",
+      stop=numq("4 × 6 = … وحدة مربّعة", 24, grid=dict(R=6, C=8, cells=[9, 10, 11, 12, 13, 14, 17, 18, 19, 20, 21, 22, 25, 26, 27, 28, 29, 30, 33, 34, 35, 36, 37, 38], color="#3d8bff"), id="g3ma2-rect-area-check-2")),
+    B("teacher", "ومستطيلات مختلفة ممكن يكون إلها المساحة نفسها: 3 × 4 = 12، و2 × 6 = 12 كمان.", ["3 × 4 = 12", "2 × 6 = 12"], e="🟨", dur=12,
+      stop=Q("أيُّ هذه المستطيلاتِ مساحتُه 12 أيضاً؟", ["2 × 6", "2 × 5", "3 × 5"], 0, id="g3ma2-rect-area-problem-2")),
+    B("teacher", "تذكّروا: مساحة المستطيل = عدد الصفوف × عدد المربّعات بكل صفّ.", ["أضربُ عددَ الصفوفِ في عددِ مربّعاتِ الصفّ"], e="⭐"),
+    S("home", "dad", "رصّينا الفرشات: 4 صفوف، 5 بكل صفّ.", p="dad:point", cam="wide"),
+    S("home", "boy", "4 × 5 = 20 فرشة، بلا ما نعدّهم واحد واحد!", p="boy:cheer"),
+    S("home", "girl", "والزاوية صارت أحلى مكان بالبيت!", p="girl:cheer boy:cheer"),
+], practice=practice(add=[
+    say("مساحةُ المستطيل", "أضربُ عددَ الصفوفِ في عددِ المربّعاتِ في كلِّ صفّ.", "🧩"),
+]))
+
+
+# ------------------------------------------------------------------ u11-08 unit review, measurement: «يوم في مزرعة الجدّ»
+# A day at Grandpa's farm: the road (km to m), a 2 m hose (cm), a cheese tin and an olive jar on the balance, a 4 L
+# milk can in mL, the chicken run fenced (perimeter) and the mint bed planted in rows (area); the teacher sums up.
+F("grade3-math-t2/u11-08-review.json", "يوم في مزرعة الجدّ", [
+    S("road", "dad", "يلّا على مزرعة الجدّ! الطريق 4 كيلومتر، يعني 4000 متر.", card=("🪧", "مزرعةُ الجدّ: 4 km"), cam="wide"),
+    S("park", "girl", "جدّو بدّه خرطوم مي طوله 2 متر: يعني 200 سنتيمتر.", p="girl:point", cam="wide",
+      stop=numq("أكمل", 900, expr="9 m = ? cm", id="g3ma2-u11r-1")),
+    I("boy", "تنكة جبنة 2 كيلو، ومرطبان زيتون 1800 غرام. 2 كيلو = 2000 غرام، يعني الجبنة أتقل.",
+      "ucmp", a=[2, "kg"], b=[1800, "g"], f=1000, look="bal", emo=["🧀", "🫒"], set="park", dur=15,
+      stop=cmpq("g3ma2-u11r-2", "610 g", "6 kg", "<")),
+    S("park", "dad", "وسطل الحليب 4 لتر: 4000 مليلتر حليب طازة!", p="dad:point",
+      stop=numq("أكمل", 9000, expr="9 L = ? mL", id="g3ma2-u11r-3")),
+    I("dad", "وقنّ الجاج بدّه سياج: طوله 6 متر وعرضه 4. منلفّ حواليه: 6 و4 و6 و4: 20 متر.",
+      "perim", l=6, w=4, u="m", g3=True, set="park", dur=15,
+      stop=numq("شكلٌ أضلاعُه: 4 m، 9 m، 10 m، 5 m. المحيط", 28, expr="? m", id="g3ma2-u11r-4")),
+    I("girl", "وحوض النعنع مقسوم لمربّعات: 3 صفوف، بكل صفّ 6 مربّعات. 3 × 6 = 18 مربّع، وبكل مربّع شتلة.",
+      "garea", **pic("######", "######", "######"), rows=True, set="park", dur=15,
+      stop=numq("3 × 8 = … وحدة مربّعة", 24, grid=dict(R=5, C=10, cells=[11, 12, 13, 14, 15, 16, 17, 18, 21, 22, 23, 24, 25, 26, 27, 28, 31, 32, 33, 34, 35, 36, 37, 38], color="#ff8a3d"), id="g3ma2-u11r-5")),
+    B("teacher", "برافو! بوحدة القياس تعلّمنا: المتر 100 سنتيمتر، والكيلومتر 1000 متر، والكيلوغرام 1000 غرام، واللتر 1000 مليلتر. والمحيط حوالين الشكل، والمساحة جوّاه.",
+      ["1 m = 100 cm · 1 km = 1000 m", "1 kg = 1000 g · 1 L = 1000 mL", "المحيطُ حولَ الشكل · المساحةُ داخلَه"], e="🏆", cam="wide", dur=16),
+    S("park", "boy", "جدّو، بنرجع الأسبوع الجاي؟", p="boy:think"),
+    S("park", "dad", "أكيد، والطريق نفسه: 4 كيلومتر!", p="dad:cheer"),
+    S("park", "girl", "وبنقيس كل شي بالمزرعة!", p="girl:cheer boy:cheer"),
 ], practice=practice())

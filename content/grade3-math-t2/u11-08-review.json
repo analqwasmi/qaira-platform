@@ -13,20 +13,273 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: سباق إلى المنارة",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: يوم في مزرعة الجدّ",
+   "shots": [
     {
-     "kind": "title",
-     "text": "سباقٌ إلى المنارة",
-     "say": "لنلعبْ معاً! أرمي حجرَي النرد، وأجدُ مجموعَ العددين. أبحثُ عن المستطيلِ الذي يحملُ المجموع، ثمّ أجدُ مساحتَه بالضرب. مَن يحصلُ على مساحةٍ أكبرَ يتقدّمُ خطوةً باتّجاهِ المنارة.",
-     "emoji": "🗼",
-     "dialect": "jo"
+     "set": "road",
+     "who": "dad",
+     "say": "يلّا على مزرعة الجدّ! الطريق 4 كيلومتر، يعني 4000 متر.",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🪧",
+      "t": "مزرعةُ الجدّ: 4 km"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-08-review-01"
     },
     {
-     "kind": "grid",
-     "grid": {
-      "R": 6,
+     "set": "park",
+     "who": "girl",
+     "say": "جدّو بدّه خرطوم مي طوله 2 متر: يعني 200 سنتيمتر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "stop": {
+      "type": "number",
+      "prompt": "أكمل",
+      "answer": 900,
+      "expr": "9 m = ? cm",
+      "id": "g3ma2-u11r-1",
+      "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-08-review-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "تنكة جبنة 2 كيلو، ومرطبان زيتون 1800 غرام. 2 كيلو = 2000 غرام، يعني الجبنة أتقل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 15,
+     "stop": {
+      "type": "choice",
+      "prompt": "610 g ○ 6 kg",
+      "options": [
+       {
+        "text": ">"
+       },
+       {
+        "text": "<"
+       },
+       {
+        "text": "="
+       }
+      ],
+      "answer": 1,
+      "id": "g3ma2-u11r-2"
+     },
+     "prop": {
+      "kind": "ucmp",
+      "a": [
+       2,
+       "kg"
+      ],
+      "b": [
+       1800,
+       "g"
+      ],
+      "f": 1000,
+      "look": "bal",
+      "emo": [
+       "🧀",
+       "🫒"
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-08-review-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "وسطل الحليب 4 لتر: 4000 مليلتر حليب طازة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "number",
+      "prompt": "أكمل",
+      "answer": 9000,
+      "expr": "9 L = ? mL",
+      "id": "g3ma2-u11r-3",
+      "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-08-review-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "وقنّ الجاج بدّه سياج: طوله 6 متر وعرضه 4. منلفّ حواليه: 6 و4 و6 و4: 20 متر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 15,
+     "stop": {
+      "type": "number",
+      "prompt": "شكلٌ أضلاعُه: 4 m، 9 m، 10 m، 5 m. المحيط",
+      "answer": 28,
+      "expr": "? m",
+      "id": "g3ma2-u11r-4"
+     },
+     "prop": {
+      "kind": "perim",
+      "l": 6,
+      "w": 4,
+      "u": "m",
+      "g3": true
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-08-review-05"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "وحوض النعنع مقسوم لمربّعات: 3 صفوف، بكل صفّ 6 مربّعات. 3 × 6 = 18 مربّع، وبكل مربّع شتلة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 15,
+     "stop": {
+      "type": "number",
+      "prompt": "3 × 8 = … وحدة مربّعة",
+      "answer": 24,
+      "grid": {
+       "R": 5,
+       "C": 10,
+       "cells": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+       ],
+       "color": "#ff8a3d"
+      },
+      "id": "g3ma2-u11r-5"
+     },
+     "prop": {
+      "kind": "garea",
+      "R": 5,
       "C": 8,
       "cells": [
        9,
@@ -46,40 +299,132 @@
        27,
        28,
        29,
-       30,
-       33,
-       34,
-       35,
-       36,
-       37,
-       38
+       30
       ],
-      "color": "#ff5c8a"
+      "rows": true
      },
-     "say": "ظهرَ واحدٌ وواحد: المجموعُ اثنان. المستطيلُ رقمُ اثنين فيه أربعةُ صفوف، في كلٍّ منها ستّةُ مربّعات: مساحتُه أربعةٌ وعشرون.",
-     "dur": 6,
-     "text": "4 × 6 = 24",
-     "stop": {
-      "id": "g3ma2-review-v1",
-      "type": "choice",
-      "prompt": "مستطيلٌ 3 × 7 ومستطيلٌ 4 × 5. أيُّهما مساحتُه أكبر؟",
-      "options": [
-       {
-        "text": "3 × 7 = 21"
-       },
-       {
-        "text": "4 × 5 = 20"
-       }
-      ],
-      "answer": 0
-     }
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-08-review-06"
     },
     {
-     "kind": "title",
-     "text": "يلّا نلعب!",
-     "say": "الفائز اللي بيوصل المنارة أوّل. يلّا!",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو! بوحدة القياس تعلّمنا: المتر 100 سنتيمتر، والكيلومتر 1000 متر، والكيلوغرام 1000 غرام، واللتر 1000 مليلتر. والمحيط حوالين الشكل، والمساحة جوّاه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dur": 16,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "1 m = 100 cm · 1 km = 1000 m",
+       "1 kg = 1000 g · 1 L = 1000 mL",
+       "المحيطُ حولَ الشكل · المساحةُ داخلَه"
+      ],
+      "e": "🏆"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-08-review-07"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "جدّو، بنرجع الأسبوع الجاي؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-08-review-08"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "أكيد، والطريق نفسه: 4 كيلومتر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-08-review-09"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "وبنقيس كل شي بالمزرعة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-08-review-10"
     }
    ]
   },
@@ -375,7 +720,8 @@
     "prompt": "أكمل",
     "answer": 500,
     "expr": "5 m = ? cm",
-    "id": "g3ma2-review-t1"
+    "id": "g3ma2-review-t1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -385,7 +731,8 @@
     "prompt": "أكمل",
     "answer": 1000,
     "expr": "10 m = ? cm",
-    "id": "g3ma2-review-t2"
+    "id": "g3ma2-review-t2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -395,7 +742,8 @@
     "prompt": "أكمل",
     "answer": 9000,
     "expr": "9 kg = ? g",
-    "id": "g3ma2-review-t3"
+    "id": "g3ma2-review-t3",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -405,7 +753,8 @@
     "prompt": "أكمل",
     "answer": 6000,
     "expr": "6 L = ? mL",
-    "id": "g3ma2-review-t4"
+    "id": "g3ma2-review-t4",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -691,7 +1040,8 @@
     "prompt": "أكمل",
     "answer": 6335,
     "expr": "9461 − 3126 = ?",
-    "id": "g3ma2-review-c1"
+    "id": "g3ma2-review-c1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -701,7 +1051,8 @@
     "prompt": "أكمل",
     "answer": 1152,
     "expr": "5190 − 4038 = ?",
-    "id": "g3ma2-review-c2"
+    "id": "g3ma2-review-c2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -732,13 +1083,6 @@
     },
     "id": "g3ma2-review-c3"
    }
-  },
-  {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
   },
   {
    "type": "say",
@@ -813,14 +1157,16 @@
      "prompt": "أكمل",
      "answer": 4000,
      "expr": "4 km = ? m",
-     "id": "g3ma2-review-quiz-1"
+     "id": "g3ma2-review-quiz-1",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "number",
      "prompt": "أكمل",
      "answer": 2000,
      "expr": "2 kg = ? g",
-     "id": "g3ma2-review-quiz-2"
+     "id": "g3ma2-review-quiz-2",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "choice",
@@ -869,13 +1215,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: نلعبُ «سباق إلى المنارة» في البيت. ونعرضُ مشروعَ «المزرعة»: نجدُ محيطَ كلِّ منطقةٍ رسمناها ومساحتَها، ونعرضُ المخطّط."
-  },
-  {
-   "type": "say",
-   "text": "مبروك! خلّصت وحدة الهندسة والقياس كلها. إنت بطل!",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

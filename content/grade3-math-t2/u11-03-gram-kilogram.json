@@ -13,54 +13,465 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: الغرام والكيلوغرام",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: أكياس الرزّ",
+   "shots": [
     {
-     "kind": "title",
-     "text": "كيسُ التفّاح",
-     "say": "كتلةُ التفّاحِ في الكيسِ المجاور كيلوغرامان. كم غراماً كتلةُ التفّاح؟",
-     "emoji": "🍎",
-     "dialect": "jo"
-    },
-    {
-     "kind": "measure",
-     "measure": {
-      "kind": "mass",
-      "items": [
-       {
-        "e": "📎",
-        "v": 1
-       },
-       {
-        "e": "🍉",
-        "v": 3
-       }
-      ],
-      "unit": "kg"
+     "set": "shop",
+     "who": "boy",
+     "say": "ماما كاتبة على الورقة: رزّ 3000 غرام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📝",
+      "t": "رزّ: 3000 g"
      },
-     "say": "الغرامُ من وحداتِ قياسِ الكتلِ الصغيرة، مثلِ مشبكِ الورق، ويُرمزُ إليه بالرمز جي. والكيلوغرامُ من وحداتِ قياسِ الكتلِ الكبيرة، ويُرمزُ إليه بالرمز كيه جي.",
-     "dur": 5
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-03-gram-kilogram-01"
     },
     {
-     "kind": "title",
-     "text": "1 kg = 1000 g",
-     "say": "الكيلوغرامُ الواحدُ يساوي ألفَ غرام. إذن، ثلاثةُ كيلوغراماتٍ تساوي ثلاثةَ آلافِ غرام.",
+     "set": "shop",
+     "who": "seller",
+     "say": "الرزّ عنّا بأكياس كيلو، كل كيس كيلوغرام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-03-gram-kilogram-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "كيلو وغرام… قدّيش كيس بدّنا ناخد؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-03-gram-kilogram-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! الكتلة: قدّيش الشي تقيل. منقيسها بالغرام والكيلوغرام. مشبك الورق كتلته تقريباً غرام واحد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 12,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الغرامُ (g) والكيلوغرامُ (kg)",
+       "مشبكُ الورق: 1 g تقريباً"
+      ],
+      "e": "⚖️"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-03-gram-kilogram-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والكيلوغرام أكبر بكتير: الكيلوغرام الواحد = 1000 غرام. يعني ألف مشبك!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
      "stop": {
-      "id": "g3ma2-g-kg-v1",
       "type": "number",
       "prompt": "أكمل",
-      "expr": "2 kg = ? g",
-      "answer": 2000
+      "answer": 1000,
+      "expr": "1 kg = ? g",
+      "id": "g3ma2-g-kg-learn-1",
+      "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
      },
-     "emoji": "⚖️"
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "1 kg = 1000 g"
+      ],
+      "e": "📎"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-03-gram-kilogram-05"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! الكيلوغرام = 1000 غرام.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "كيس واحد 1000 غرام، كيسين 1000 و1000: 2000، وتلات أكياس: 3000 غرام. كل كيلو بيزيد 1000.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 17,
+     "stop": {
+      "type": "number",
+      "prompt": "أكمل",
+      "answer": 5000,
+      "expr": "5 kg = ? g",
+      "id": "g3ma2-g-kg-check-3",
+      "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+     },
+     "prop": {
+      "kind": "rep",
+      "n": 3,
+      "big": "kg",
+      "small": "g",
+      "f": 1000,
+      "e": "🛍️",
+      "nm": "كيلوغرام"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-03-gram-kilogram-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "على الميزان: كيس رزّ 1 كيلو، وكيس سكّر 900 غرام. منحوّل: 1 كيلو = 1000 غرام، و1000 أكبر من 900. الميزان بيميل لجهة الرزّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "8 kg ○ 850 g",
+      "options": [
+       {
+        "text": ">"
+       },
+       {
+        "text": "<"
+       },
+       {
+        "text": "="
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-g-kg-check-c1"
+     },
+     "prop": {
+      "kind": "ucmp",
+      "a": [
+       1,
+       "kg"
+      ],
+      "b": [
+       900,
+       "g"
+      ],
+      "f": 1000,
+      "look": "bal",
+      "emo": [
+       "🍚",
+       "🍬"
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-03-gram-kilogram-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "واحد قال: 600 غرام أتقل من 3 كيلو، لأنّ 600 أكبر من 3. غلط! لازم نوحّد الوحدة: 3 كيلو = 3000 غرام، وهي أكبر من 600.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 15,
+     "stop": {
+      "type": "choice",
+      "prompt": "كيسُ بطاطا 2 kg، وكيسُ طحين 700 g. أيُّهما أثقل؟",
+      "options": [
+       {
+        "text": "البطاطا، لأنّ 2 kg = 2000 g > 700 g"
+       },
+       {
+        "text": "الطحينُ أثقل"
+       },
+       {
+        "text": "متساويان"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-g-kg-problem-1"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "3 kg = 3000 g",
+       "3000 g > 600 g"
+      ],
+      "e": "🔍"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-03-gram-kilogram-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: الكيلوغرام = 1000 غرام. ولمّا نقارن، منحوّل للوحدة نفسها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "1 kg = 1000 g",
+       "أحوّلُ ثمّ أقارن"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-03-gram-kilogram-09"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "جبتوا الرزّ؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-03-gram-kilogram-10"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "تلات أكياس كيلو: 3000 غرام بالزبط متل الورقة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-03-gram-kilogram-11"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وكل كيس كتلته قدّ 1000 مشبك ورق!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u11-03-gram-kilogram-12"
     }
    ]
   },
@@ -230,9 +641,9 @@
   },
   {
    "type": "say",
-   "text": "كتلةُ التفّاحِ في الكيسِ المجاور 2 kg. كم غراماً كتلةُ التفّاح؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🍎"
+   "title": "من الكيلوغرامِ إلى الغرام",
+   "text": "1 kg = 1000 g. أزيدُ 1000 مع كلِّ كيلوغرام.",
+   "emoji": "⚖️"
   },
   {
    "type": "question",
@@ -251,24 +662,8 @@
      ],
      "unit": "kg"
     },
-    "id": "g3ma2-g-kg-explore-1"
-   }
-  },
-  {
-   "type": "say",
-   "text": "يمكنُني استعمالُ الأنماطِ للتحويلِ من وحدةِ الكيلوغرام إلى وحدةِ الغرام: 1 kg = 1000 g\n3 kg = 1000 g + 1000 g + 1000 g = 3000 g",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "يمكنُني استعمالُ الأنماطِ للتحويلِ من وحدةِ الكيلوغرام إلى وحدةِ الغرام: الكيلوغرامُ الواحدُ يساوي ألفَ غرام. إذن، ثلاثة كيلوغرامات تساوي ثلاثة آلاف غرام."
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "number",
-    "prompt": "أكمل",
-    "answer": 1000,
-    "expr": "1 kg = ? g",
-    "id": "g3ma2-g-kg-learn-1"
+    "id": "g3ma2-g-kg-explore-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -278,15 +673,9 @@
     "prompt": "أكمل",
     "answer": 3000,
     "expr": "3 kg = ? g",
-    "id": "g3ma2-g-kg-learn-2"
+    "id": "g3ma2-g-kg-learn-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كم غرام في 5 kg؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "say": "كم غرام في خمسة كيلوغرامات تساوي؟"
   },
   {
    "type": "say",
@@ -301,7 +690,8 @@
     "prompt": "أكمل",
     "answer": 2000,
     "expr": "2 kg = ? g",
-    "id": "g3ma2-g-kg-check-1"
+    "id": "g3ma2-g-kg-check-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -311,17 +701,8 @@
     "prompt": "أكمل",
     "answer": 9000,
     "expr": "9 kg = ? g",
-    "id": "g3ma2-g-kg-check-2"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "number",
-    "prompt": "أكمل",
-    "answer": 5000,
-    "expr": "5 kg = ? g",
-    "id": "g3ma2-g-kg-check-3"
+    "id": "g3ma2-g-kg-check-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -331,27 +712,8 @@
     "prompt": "أكمل",
     "answer": 7000,
     "expr": "7 kg = ? g",
-    "id": "g3ma2-g-kg-check-4"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "8 kg ○ 850 g",
-    "options": [
-     {
-      "text": ">"
-     },
-     {
-      "text": "<"
-     },
-     {
-      "text": "="
-     }
-    ],
-    "answer": 0,
-    "id": "g3ma2-g-kg-check-c1"
+    "id": "g3ma2-g-kg-check-4",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -421,32 +783,12 @@
    "emoji": "🥔"
   },
   {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "ما الصواب؟",
-    "options": [
-     {
-      "text": "البطاطا أثقل، لأنّ 2 kg = 2000 g > 700 g"
-     },
-     {
-      "text": "الطحينُ أثقل"
-     },
-     {
-      "text": "متساويان"
-     }
-    ],
-    "answer": 0,
-    "explain": "يجبُ أن أحوّلَ إلى الوحدةِ نفسِها قبلَ المقارنة.",
-    "id": "g3ma2-g-kg-problem-1"
-   }
-  },
-  {
    "type": "say",
    "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
    "title": "تَمارينُ إضافِيَّةٌ",
    "emoji": "⭐",
-   "dialect": "jo"
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
   },
   {
    "type": "question",
@@ -455,7 +797,8 @@
     "prompt": "أكمل",
     "answer": 2000,
     "expr": "2 kg = ? g",
-    "id": "g3ma2-g-kg-ex-1"
+    "id": "g3ma2-g-kg-ex-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -465,7 +808,8 @@
     "prompt": "أكمل",
     "answer": 7000,
     "expr": "7 kg = ? g",
-    "id": "g3ma2-g-kg-ex-2"
+    "id": "g3ma2-g-kg-ex-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -475,7 +819,8 @@
     "prompt": "أكمل",
     "answer": 9000,
     "expr": "9 kg = ? g",
-    "id": "g3ma2-g-kg-ex-3"
+    "id": "g3ma2-g-kg-ex-3",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -485,7 +830,8 @@
     "prompt": "أكمل",
     "answer": 4000,
     "expr": "4 kg = ? g",
-    "id": "g3ma2-g-kg-ex-4"
+    "id": "g3ma2-g-kg-ex-4",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -505,7 +851,8 @@
     "prompt": "أكمل",
     "answer": 800,
     "expr": "200 g × 4 = ? g",
-    "id": "g3ma2-g-kg-ex-6"
+    "id": "g3ma2-g-kg-ex-6",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -527,13 +874,6 @@
     "expr": "?",
     "id": "g3ma2-g-kg-ex-8"
    }
-  },
-  {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
   },
   {
    "type": "say",
@@ -607,7 +947,8 @@
      "prompt": "أكمل",
      "answer": 6000,
      "expr": "6 kg = ? g",
-     "id": "g3ma2-g-kg-quiz-1"
+     "id": "g3ma2-g-kg-quiz-1",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "choice",
@@ -664,13 +1005,6 @@
    "say": "نشاطٌ منزليّ مع أهلي: أذكرُ لطفلي كُتَلَ بعضِ الأشياءِ المنزليّة بوحدةِ الكيلوغرام (المكيّف، أسطوانة الغاز…)، وأطلبُ إليه تحويلَها إلى الغرام."
   },
   {
-   "type": "say",
-   "text": "برافو! صرت تحوّل من الكيلوغرام إلى الغرام بسهولة.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
-  },
-  {
    "type": "question",
    "q": {
     "type": "order",
@@ -685,5 +1019,6 @@
     "id": "g3ma2-g-kg-ex-9"
    }
   }
- ]
+ ],
+ "practiced": true
 }
