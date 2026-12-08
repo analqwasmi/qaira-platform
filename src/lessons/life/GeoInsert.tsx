@@ -1,7 +1,8 @@
 "use client";
 /* Geometry filmed as big inserts of a lesson film, animated by the film clock:
  *   gfig:     point, segment, ray and line drawn one after another, each with its name and what makes it different;
- *   asweep:   one arm of an angle turns from 0° to 180°, stopping at an acute, a right, an obtuse and a straight angle;
+ *   asweep:   one arm of an angle turns from 0° to 180°, stopping at an acute, a right, an obtuse and a straight angle
+ *             (g3: grade 3 has no degrees yet, so it stops at the obtuse angle and compares each one with the right angle);
  *   prot:     measuring an angle with a protractor (centre on the vertex, zero line on one arm, count from that zero),
  *             or drawing one (mode "draw": ray, protractor, a dot at the mark, the second arm);
  *   lpair:    parallel, intersecting and perpendicular lines side by side, with what marks each;
@@ -14,9 +15,9 @@ import { BLUE, clamp, ease, ORANGE, Panel, PINK, T, TEAL } from "./MulInsert";
 
 export type GeoProp =
   | { kind: "gfig"; items: string[] }
-  | { kind: "asweep" }
+  | { kind: "asweep"; g3?: boolean }
   | { kind: "prot"; deg: number; mode?: "measure" | "draw" }
-  | { kind: "lpair"; items: string[] }
+  | { kind: "lpair"; items: string[]; g3?: boolean }
   | { kind: "fold"; items: { s: string; axis: "v" | "h" }[] }
   | { kind: "symlines"; items: string[] }
   | { kind: "refl"; w: number; h: number; axis: "v" | "h"; cells: [number, number][] };
@@ -63,11 +64,13 @@ function GFig({ items, u }: { items: string[]; u: number }) {
 
 /* ---------------------------------------------------------------- asweep */
 const KIND = (a: number) => (a < 89.5 ? ["حادّة", "أقلُّ من 90°", GREEN] : a < 90.5 ? ["قائمة", "تساوي 90°", BLUE] : a < 179.5 ? ["منفرجة", "بين 90° و 180°", ORANGE] : ["مستقيمة", "تساوي 180°", PURPLE]) as [string, string, string];
-function ASweep({ u }: { u: number }) {
-  const keys: [number, number][] = [[0, 0], [0.1, 0], [0.2, 45], [0.32, 45], [0.4, 90], [0.52, 90], [0.6, 135], [0.72, 135], [0.8, 180], [1, 180]];
+const KIND3 = (a: number) => (a < 89.5 ? ["حادّة", "أصغرُ من القائمة", GREEN] : a < 90.5 ? ["قائمة", "مثلُ زاويةِ المربّع", BLUE] : ["منفرجة", "أكبرُ من القائمة", ORANGE]) as [string, string, string];
+function ASweep({ u, g3 = false }: { u: number; g3?: boolean }) {
+  const keys: [number, number][] = g3 ? [[0, 0], [0.1, 0], [0.24, 45], [0.4, 45], [0.52, 90], [0.7, 90], [0.82, 135], [1, 135]]
+    : [[0, 0], [0.1, 0], [0.2, 45], [0.32, 45], [0.4, 90], [0.52, 90], [0.6, 135], [0.72, 135], [0.8, 180], [1, 180]];
   let a = 0;
   for (let i = 1; i < keys.length; i++) if (u <= keys[i][0]) { const [t0, a0] = keys[i - 1], [t1, a1] = keys[i]; a = a0 + (a1 - a0) * ease((u - t0) / (t1 - t0)); break; } else a = keys[i][1];
-  const cx = 800, cy = 520, R = 300, [kx, ky] = pol(cx, cy, R, a), [name, note, col] = KIND(a), r = 70;
+  const cx = 800, cy = 520, R = 300, [kx, ky] = pol(cx, cy, R, a), [name, note, col] = (g3 ? KIND3 : KIND)(a), r = 70;
   const [ax, ay] = pol(cx, cy, r, a), big = a > 180 ? 1 : 0;
   return <g>
     <path d={`M ${cx + r} ${cy} A ${r} ${r} 0 ${big} 0 ${ax} ${ay}`} fill="none" stroke={col} strokeWidth="7" />
@@ -76,10 +79,12 @@ function ASweep({ u }: { u: number }) {
     <line x1={cx} y1={cy} x2={kx} y2={ky} stroke={col} strokeWidth="9" strokeLinecap="round" />
     <Dot x={cx} y={cy} c={INK} r={13} />
     <T x={cx} y={cy + 44} s={26} c="#475569" ltr={false}>الرأس</T>
-    <Pill x={800} y={170} w={430} h={70} fill={col} fs={38}>{`زاويةٌ ${name}`}</Pill>
-    <T x={800} y={238} s={30} c={col} ltr={false}>{note}</T>
-    <T x={1250} y={330} s={84} c={col}>{`${Math.round(a)}°`}</T>
-    {(["حادّة", "قائمة", "منفرجة", "مستقيمة"] as const).map((k, i) => {
+    {/* grade 3: the name stands to the right, clear of the arm (it stands straight up at the right angle) */}
+    <Pill x={g3 ? 1230 : 800} y={g3 ? 300 : 170} w={g3 ? 380 : 430} h={70} fill={col} fs={38}>{`زاويةٌ ${name}`}</Pill>
+    <T x={g3 ? 1230 : 800} y={g3 ? 372 : 238} s={30} c={col} ltr={false}>{note}</T>
+    {g3 ? <path d={`M ${cx} ${cy} L ${cx} ${cy - R}`} stroke={BLUE} strokeWidth="4" strokeDasharray="14 12" opacity={a > 0.5 ? 0.55 : 0} />
+      : <T x={1250} y={330} s={84} c={col}>{`${Math.round(a)}°`}</T>}
+    {(g3 ? ["حادّة", "قائمة", "منفرجة"] as const : ["حادّة", "قائمة", "منفرجة", "مستقيمة"] as const).map((k, i) => {
       const reached = [45, 90, 135, 180][i] <= a + 0.5, c = [GREEN, BLUE, ORANGE, PURPLE][i];
       return <Pill key={k} x={330} y={300 + i * 62} w={230} h={50} fill={reached ? c : "#e2e8f0"} c={reached ? "#fff" : GREY} fs={26}>{k}</Pill>;
     })}
@@ -132,7 +137,7 @@ function Prot({ deg, mode = "measure", u }: { deg: number; mode?: "measure" | "d
 
 /* ---------------------------------------------------------------- lpair */
 const LP: Record<string, [string, string]> = { parallel: ["متوازيان", "لا يلتقيان، والبُعدُ ثابت"], cross: ["متقاطعان", "يلتقيان في نقطةٍ واحدة"], perp: ["متعامدان", "يتقاطعان بزاويةٍ قائمة"] };
-function LPair({ items, u }: { items: string[]; u: number }) {
+function LPair({ items, u, g3 = false }: { items: string[]; u: number; g3?: boolean }) {
   const n = items.length, span = 0.84 / n;
   return <g>{items.map((k, i) => {
     const p = ease((u - 0.05 - i * span) / (span * 0.6)), m = ease((u - 0.05 - i * span - span * 0.6) / (span * 0.3)), cx = colX(n, i), cy = 320, L = 150, c = [BLUE, ORANGE, TEAL][i % 3];
@@ -142,7 +147,7 @@ function LPair({ items, u }: { items: string[]; u: number }) {
         <g opacity={m}>{[-70, 0, 70].map((t) => { const [x, y] = pol(cx, cy - 50, t, 20), [x3, y3] = pol(cx, cy + 50, t, 20); return <line key={t} x1={x} y1={y} x2={x3} y2={y3} stroke={GREY} strokeWidth="3" strokeDasharray="7 6" />; })}
           <Arrow x={pol(cx, cy - 50, 24, 20)[0]} y={pol(cx, cy - 50, 24, 20)[1]} d={20} c={c} s={18} /><Arrow x={pol(cx, cy + 50, 24, 20)[0]} y={pol(cx, cy + 50, 24, 20)[1]} d={20} c={c} s={18} /></g></>}
       {k === "cross" && <>{seg(25, 0, 0)}{seg(140, 0, 0)}<g opacity={m}><circle cx={cx} cy={cy} r="15" fill={PINK} /></g></>}
-      {k === "perp" && <>{seg(0, 0, 0)}{seg(90, 0, 0)}<g opacity={m}><path d={`M ${cx + 36} ${cy} V ${cy - 36} H ${cx}`} fill="none" stroke={PINK} strokeWidth="5" /><T x={cx + 66} y={cy - 58} s={28} c={PINK}>90°</T></g></>}
+      {k === "perp" && <>{seg(0, 0, 0)}{seg(90, 0, 0)}<g opacity={m}><path d={`M ${cx + 36} ${cy} V ${cy - 36} H ${cx}`} fill="none" stroke={PINK} strokeWidth="5" />{!g3 && <T x={cx + 66} y={cy - 58} s={28} c={PINK}>90°</T>}</g></>}
       <g opacity={m}>
         <T x={cx} y={505} s={40} c={c} ltr={false}>{`مستقيمان ${LP[k][0]}`}</T>
         <T x={cx} y={560} s={25} c="#475569" ltr={false}>{LP[k][1]}</T>
@@ -246,8 +251,8 @@ function Refl({ w, h, axis, cells, u }: { w: number; h: number; axis: "v" | "h";
 export function GeoInsert({ p, t, dur }: { p: GeoProp; t: number; dur: number }) {
   const u = clamp(t / Math.max(1.5, dur * 0.85));
   return <g><Panel />{
-    p.kind === "gfig" ? <GFig items={p.items} u={u} /> : p.kind === "asweep" ? <ASweep u={u} /> : p.kind === "prot" ? <Prot deg={p.deg} mode={p.mode} u={u} />
-      : p.kind === "lpair" ? <LPair items={p.items} u={u} /> : p.kind === "fold" ? <Fold items={p.items} u={u} /> : p.kind === "symlines" ? <SymLines items={p.items} u={u} />
+    p.kind === "gfig" ? <GFig items={p.items} u={u} /> : p.kind === "asweep" ? <ASweep u={u} g3={p.g3} /> : p.kind === "prot" ? <Prot deg={p.deg} mode={p.mode} u={u} />
+      : p.kind === "lpair" ? <LPair items={p.items} u={u} g3={p.g3} /> : p.kind === "fold" ? <Fold items={p.items} u={u} /> : p.kind === "symlines" ? <SymLines items={p.items} u={u} />
         : <Refl w={p.w} h={p.h} axis={p.axis} cells={p.cells} u={u} />
   }</g>;
 }

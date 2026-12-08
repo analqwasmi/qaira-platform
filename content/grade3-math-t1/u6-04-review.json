@@ -13,53 +13,491 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: مراجعة الوحدة: الهندسة والأنماط",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: صيد الأشكال",
+   "shots": [
     {
-     "kind": "title",
-     "text": "لِنَلْعَبْ مَعاً",
-     "say": "أرمي حجرَي النرد، وأجدُ مجموعَ العددين، وأبحثُ عن المجموعِ في الجدول، وأقرأُ اسمَ الشكلِ بصوتٍ مرتفع، ثمّ أبحثُ عنه في ورقةِ اللعبِ وأغطّيه بزرّ.",
-     "emoji": "🎲",
-     "dialect": "jo"
+     "set": "street",
+     "who": "dad",
+     "say": "يلّا نلعب صيد الأشكال! كل واحد بيلاقي شكل هندسي بالحارة، وبيقول اسمه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-04-review-01"
     },
     {
-     "kind": "geo",
-     "geo": "parallel",
-     "say": "ظهرَ المجموعُ اثنان: مستقيمان متوازيان! أبحثُ عنهما وأغطّيهما.",
-     "dur": 6,
-     "text": "2 ← مستقيمان متوازيان"
-    },
-    {
-     "kind": "ang",
-     "ang": 125,
-     "say": "ظهرَ المجموعُ خمسة: زاويةٌ منفرجة!",
-     "dur": 6,
-     "text": "5 ← زاوية منفرجة",
+     "set": "street",
+     "who": "girl",
+     "say": "عمود الكهربا لحدّ السلك: قطعة مستقيمة، إلها بداية ونهاية!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
      "stop": {
-      "id": "g3ma1-review6-v1",
       "type": "choice",
-      "prompt": "المجموعُ 3: زاويةٌ قائمة. أيُّ زاوية؟",
+      "prompt": "شكلٌ له نقطةُ بدايةٍ ويمتدُّ من جهةٍ واحدةٍ بلا نهاية:",
       "options": [
        {
-        "text": "90°: ركن المربّع"
+        "text": "شعاع"
        },
        {
-        "text": "أصغر من القائمة"
+        "text": "مستقيم"
        },
        {
-        "text": "أكبر من القائمة"
+        "text": "نقطة"
+       },
+       {
+        "text": "قطعةٌ مستقيمة"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g3ma1-rev6-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "geo",
+       "geo": "segment"
+      },
+      "pal": 0,
+      "title": "قطعةٌ مستقيمة"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-04-review-02"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! أنت جاهز لاختبار نهاية الوحدة الأخيرة.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "street",
+     "who": "boy",
+     "say": "ضوّ الشمس من ورا الغيمة: شعاع!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "☀️",
+      "t": "شعاع"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-04-review-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "وزاوية الرصيف؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📐",
+      "t": "زاويةٌ قائمة"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-04-review-04"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "قائمة! متل زاوية المربّع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "زاويةٌ أصغرُ من الزاويةِ القائمة:",
+      "options": [
+       {
+        "text": "حادّة"
+       },
+       {
+        "text": "منفرجة"
+       },
+       {
+        "text": "قائمة"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma1-rev6-f2"
+     },
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-04-review-05"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "وباب الكراج المفتوح لفوق كتير: زاوية منفرجة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "geo",
+       "geo": "obtuse"
+      },
+      "pal": 0,
+      "title": "زاويةٌ منفرجة"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-04-review-06"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "وخطوط الشارع اللي جنب بعض: متوازية، ما بتلتقي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "مستقيمان لا يلتقيان مهما امتدّا، والبعدُ بينهما ثابت:",
+      "options": [
+       {
+        "text": "متوازيان"
+       },
+       {
+        "text": "متقاطعان"
+       },
+       {
+        "text": "متعامدان"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma1-rev6-f3"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "geo",
+       "geo": "parallel"
+      },
+      "pal": 0,
+      "title": "مستقيمان متوازيان"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-04-review-07"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "وعمود الإشارة مع الأرض؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-04-review-08"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "متعامدين! بيعملوا زاوية قائمة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "مستقيمان متقاطعان يكوّنان زوايا قائمة:",
+      "options": [
+       {
+        "text": "متعامدان"
+       },
+       {
+        "text": "متوازيان"
+       },
+       {
+        "text": "شعاعان"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma1-rev6-f4"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "geo",
+       "geo": "perp"
+      },
+      "pal": 0,
+      "title": "مستقيمان متعامدان"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-04-review-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو! بوحدة الهندسة تعرّفنا على النقطة والقطعة والشعاع والمستقيم، وعلى الزوايا، والمستقيمات الخاصّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dur": 12,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "النقطة · القطعة · الشعاع · المستقيم",
+       "حادّة · قائمة · منفرجة",
+       "متوازيان · متقاطعان · متعامدان"
+      ],
+      "e": "🏆"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-04-review-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وهيك خلّصنا كتاب الرياضيات للفصل الأوّل كلّه. فخورة فيكم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أحسنتم!"
+      ],
+      "e": "🎉"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-04-review-11"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "مين ربح الصيد؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-04-review-12"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "كلكم! لقيتوا كل الأشكال.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-04-review-13"
     }
    ]
   },
@@ -565,7 +1003,8 @@
     "prompt": "أكمل",
     "answer": 36,
     "expr": "4 × 9 = ?",
-    "id": "g3ma1-review6-test-15"
+    "id": "g3ma1-review6-test-15",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -575,7 +1014,8 @@
     "prompt": "أكمل",
     "answer": 56,
     "expr": "8 × 7 = ?",
-    "id": "g3ma1-review6-test-16"
+    "id": "g3ma1-review6-test-16",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -585,7 +1025,8 @@
     "prompt": "أكمل",
     "answer": 7,
     "expr": "42 ÷ 6 = ?",
-    "id": "g3ma1-review6-test-17"
+    "id": "g3ma1-review6-test-17",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -595,15 +1036,9 @@
     "prompt": "أكمل",
     "answer": 9,
     "expr": "81 ÷ 9 = ?",
-    "id": "g3ma1-review6-test-18"
+    "id": "g3ma1-review6-test-18",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
   },
   {
    "type": "say",
@@ -740,13 +1175,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: ألعبُ مع طفلي «ألعبُ مع الزوايا والمستقيمات»، ونرسمُ على ورقةٍ منقّطةٍ زاويةً حادّةً ومنفرجةً وقائمة، ومستقيمين متقاطعين."
-  },
-  {
-   "type": "say",
-   "text": "مبروك! خلّصت كتاب الرياضيات للفصل الأول كله!",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

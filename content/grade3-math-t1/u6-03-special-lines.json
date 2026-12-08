@@ -13,60 +13,507 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: مستقيمات خاصة",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: سكّة القطار",
+   "shots": [
     {
-     "kind": "title",
-     "text": "صفوفُ البندورة",
-     "say": "يشتهرُ غورُ الأردنِّ بزراعةِ البندورة، وغالباً ما تُزرَعُ شتلاتُها في صفوفٍ تشبهُ القطعَ المستقيمة. ما العلاقةُ بين هذه الصفوف؟",
-     "emoji": "🌱",
-     "dialect": "jo"
+     "set": "street",
+     "who": "dad",
+     "say": "شوفوا سكّة القطار القديمة: خطّين حديد ماشيين جنب بعض.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🛤️",
+      "t": "سكّةُ القطار"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-03-special-lines-01"
     },
     {
-     "kind": "geo",
-     "geo": "cross",
-     "say": "المستقيمان المتقاطعان: مستقيمان يتقاطعان في نقطةٍ واحدة، مثلُ تقاطعِ شارعين.",
-     "dur": 6,
-     "text": "مستقيمان متقاطعان"
+     "set": "street",
+     "who": "boy",
+     "say": "بيضلّوا بعاد عن بعض بنفس المسافة؟ ولا بيلتقوا بالآخر؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-03-special-lines-02"
     },
     {
-     "kind": "geo",
-     "geo": "parallel",
-     "say": "المستقيمان المتوازيان: مستقيمان لا يتقاطعان مهما امتدّا، والبعدُ بينهما ثابت، مثلُ صفوفِ البندورةِ وخطوطِ ممرِّ المشاة.",
-     "dur": 6,
-     "text": "مستقيمان متوازيان",
+     "set": "street",
+     "who": "girl",
+     "say": "وهون الشارعين بيقطعوا بعض عند الإشارة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-03-special-lines-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! اليوم مستقيمات خاصّة: كيف بيكون مستقيمين مع بعض.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "متوازيان",
+       "متقاطعان",
+       "متعامدان"
+      ],
+      "e": "🛤️"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-03-special-lines-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "المستقيمان المتوازيان: ما بيلتقوا أبداً مهما امتدّوا، والبعد بينهم ثابت. متل خطّي السكّة وسطور الدفتر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
      "stop": {
-      "id": "g3ma1-special-lines-v1",
       "type": "choice",
-      "prompt": "صفوفُ البندورةِ في الحقل:",
+      "prompt": "أيُّ شيءٍ يشبهُ مستقيمين متوازيين؟",
       "options": [
        {
-        "text": "متوازية"
+        "text": "خطّا سكّةِ القطار"
        },
        {
-        "text": "متقاطعة"
+        "text": "شارعان عند الإشارة"
        },
        {
-        "text": "متعامدة"
+        "text": "عقربا الساعةِ عند 3"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g3ma1-sl-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "geo",
+       "geo": "parallel"
+      },
+      "pal": 0,
+      "title": "مستقيمان متوازيان"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-03-special-lines-05"
     },
     {
-     "kind": "geo",
-     "geo": "perp",
-     "say": "المستقيمان المتعامدان: مستقيمان متقاطعان يكوّنُ تقاطعُهما زوايا قائمة، مثلُ إطارِ النافذة.",
-     "dur": 6,
-     "text": "مستقيمان متعامدان"
+     "set": "class",
+     "who": "teacher",
+     "say": "المستقيمان المتقاطعان: بيلتقوا بنقطة وحدة. متل الشارعين عند الإشارة، أو المقصّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "geo",
+       "geo": "cross"
+      },
+      "pal": 0,
+      "title": "مستقيمان متقاطعان"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-03-special-lines-06"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! متوازيان، متقاطعان، متعامدان.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "والمتعامدان: متقاطعان، بس بيعملوا زوايا قائمة. متل خطوط الشبّاك، أو إشارة الزائد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "geo",
+       "geo": "perp"
+      },
+      "pal": 0,
+      "title": "مستقيمان متعامدان"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-03-special-lines-07"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "يعني المتعامدين نوع خاصّ من المتقاطعين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-03-special-lines-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شوفوهم جنب بعض: المتوازيان ما بيلتقوا. المتقاطعان بيلتقوا بنقطة. والمتعامدان بيلتقوا بزاوية قائمة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "مستقيمان يتقاطعان ويكوّنان زوايا قائمة:",
+      "options": [
+       {
+        "text": "متعامدان"
+       },
+       {
+        "text": "متوازيان"
+       },
+       {
+        "text": "متقاطعان فقط"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma1-sl-f2"
+     },
+     "prop": {
+      "kind": "lpair",
+      "items": [
+       "parallel",
+       "cross",
+       "perp"
+      ],
+      "g3": true
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-03-special-lines-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "انتبهوا: مستقيمين باينين إنّهم ما بيلتقوا، بس البعد بينهم بيقلّ. إذا امتدّوا، بيتقاطعوا! فمش متوازيين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "مستقيمان يقلُّ البعدُ بينهما كلّما امتدّا. هما:",
+      "options": [
+       {
+        "text": "متقاطعان إذا امتدّا"
+       },
+       {
+        "text": "متوازيان"
+       },
+       {
+        "text": "متعامدان"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma1-sl-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "البعدُ يقلّ؟",
+       "سيتقاطعان: ليسا متوازيين"
+      ],
+      "e": "🔎"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-03-special-lines-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: متوازيان ما بيلتقوا، متقاطعان بيلتقوا بنقطة، متعامدان بيلتقوا بزاوية قائمة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "متوازيان: لا يلتقيان",
+       "متقاطعان: يلتقيان في نقطة",
+       "متعامدان: زوايا قائمة"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-03-special-lines-11"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "بابا! السكّة متوازية، والشارعين متقاطعين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-03-special-lines-12"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "وخطوط شبّاك بيتنا متعامدة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-03-special-lines-13"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "صرتوا مهندسين! يلّا نكمّل المشوار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u6-03-special-lines-14"
     }
    ]
   },
@@ -236,9 +683,31 @@
   },
   {
    "type": "say",
-   "text": "يشتهرُ غورُ الأردنِّ بزراعةِ البندورة، وغالباً ما تُزرَعُ شتلاتُها في صفوفٍ تشبهُ القطعَ المستقيمة. ما العلاقةُ بين هذه الصفوف؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🌱"
+   "title": "أصفُ المستقيمات",
+   "text": "متوازيان، متقاطعان، أو متعامدان.",
+   "emoji": "🛤️"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أصلُ كلَّ شيءٍ بوصفِه",
+    "pairs": [
+     [
+      "سطورُ الدفتر",
+      "متوازيان"
+     ],
+     [
+      "شارعان عند الإشارة",
+      "متقاطعان"
+     ],
+     [
+      "إشارةُ الزائد +",
+      "متعامدان"
+     ]
+    ],
+    "id": "g3ma1-sl-p1"
+   }
   },
   {
    "type": "question",
@@ -253,13 +722,6 @@
     "answer": 0,
     "id": "g3ma1-special-lines-explore-1"
    }
-  },
-  {
-   "type": "say",
-   "text": "يمكنُ وصفُ المستقيماتِ وفقاً للطريقةِ التي تلتقي بها أو تتقاطعُ فيها:\nالمستقيمان المتقاطعان (intersecting lines): مستقيمان يتقاطعان في نقطةٍ واحدة.\nالمستقيمان المتوازيان (parallel lines): مستقيمان لا يتقاطعان مهما امتدّا، والبعدُ بينهما ثابت.\nالمستقيمان المتعامدان (perpendicular lines): مستقيمان متقاطعان يكوّنُ تقاطعُهما زوايا قائمة.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "يمكنُ وصفُ المستقيماتِ بالطريقةِ التي تلتقي بها: المتقاطعان يلتقيان في نقطةٍ واحدة، والمتوازيان لا يلتقيان مهما امتدّا والبعدُ بينهما ثابت، والمتعامدان متقاطعان يكوّنان زوايا قائمة."
   },
   {
    "type": "question",
@@ -288,12 +750,6 @@
     "answer": 2,
     "id": "g3ma1-special-lines-learn-2"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أميّزُ المستقيمين المتوازيين من غيرِهما؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️"
   },
   {
    "type": "say",
@@ -457,7 +913,8 @@
    "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
    "title": "تَمارينُ إضافِيَّةٌ",
    "emoji": "⭐",
-   "dialect": "jo"
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
   },
   {
    "type": "question",
@@ -472,13 +929,6 @@
     "answer": 0,
     "id": "g3ma1-special-lines-ex-1"
    }
-  },
-  {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
   },
   {
    "type": "say",
@@ -624,13 +1074,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أطلبُ إلى طفلي البحثَ عن أشياءَ في البيتِ يظهرُ فيها مستقيمان متوازيان، أو متقاطعان، أو متعامدان."
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تعرف المستقيمات الخاصة.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

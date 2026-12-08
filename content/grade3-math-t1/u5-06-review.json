@@ -13,45 +13,525 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: مراجعة الوحدة: حقائق القسمة",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: فرز الدكّان",
+   "shots": [
     {
-     "kind": "title",
-     "text": "لِنَلْعَبْ مَعاً: أمسكُ القرود",
-     "say": "أرمي حجرَ النرد، وأتحرّكُ بعددِه، ثمّ أجدُ العددَ المفقودَ في مسألةِ القسمة، وأغطّي القردَ الذي يحملُه.",
-     "emoji": "🐒",
-     "dialect": "jo"
+     "set": "shop",
+     "who": "seller",
+     "say": "أهلاً يا أبطال القسمة! اليوم بدّي مساعدة بتعبئة الأغراض.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-06-review-01"
     },
     {
-     "kind": "title",
-     "text": "48 ÷ ? = 6",
-     "say": "وقفتُ على أربعين وثمانية مقسوماً على كم يساوي ستّة؟ ستّة ضرب ثمانية يساوي ثمانيةً وأربعين، فالعددُ ثمانية. أمسكتُ القردَ ثمانية!",
+     "set": "shop",
+     "who": "seller",
+     "say": "عندي 18 تفّاحة، وبدّي بكل كيس 3. كم كيس؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍎",
+      "t": "18 تفّاحة · 3 في كلِّ كيس"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-06-review-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "منعمل مجموعات من 3: كيس، كيسين… 6 أكياس. يعني 18 ÷ 3 = 6.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
      "stop": {
-      "id": "g3ma1-review5-v1",
       "type": "choice",
-      "prompt": "63 ÷ ? = 7",
+      "prompt": "28 طالباً في 7 مجموعاتٍ بالتساوي. كم طالباً في كلِّ مجموعة؟",
       "options": [
        {
-        "text": "9"
+        "text": "4"
        },
        {
+        "text": "21"
+       },
+       {
+        "text": "35"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma1-rev5-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "arr",
+       "arr": {
+        "r": 6,
+        "c": 3,
+        "e": "🍎"
+       }
+      },
+      "pal": 0,
+      "title": "18 ÷ 3 = 6"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-06-review-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "وهاي 72 بيضة، بكل كرتونة 9. كم كرتونة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🥚",
+      "t": "72 ÷ 9"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-06-review-04"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "9 ضرب شو بيعطي 72؟ 9 × 8 = 72. يعني 8 كراتين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "72 ÷ 9 = …",
+      "options": [
+       {
         "text": "8"
+       },
+       {
+        "text": "9"
        },
        {
         "text": "7"
        }
       ],
-      "answer": 0
+      "answer": 0,
+      "id": "g3ma1-rev5-f2"
      },
-     "emoji": "🐒"
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-06-review-05"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! أنت جاهز لاختبار نهاية الوحدة.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "shop",
+     "who": "girl",
+     "say": "ومن هالأعداد مثلّث حقائق: 8 × 9 = 72، 9 × 8 = 72، 72 ÷ 8 = 9، 72 ÷ 9 = 8.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔺",
+      "t": "72 · 8 · 9"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-06-review-06"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "وهاي 5 علب عصير لـ 5 أولاد. وهاي 5 علب لولد واحد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🧃",
+        "t": "5 ÷ 5"
+       },
+       {
+        "e": "🧃",
+        "t": "5 ÷ 1"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-06-review-07"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "5 ÷ 5 = 1 لكل ولد. و5 ÷ 1 = 5 كلهم إله!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "مسألةُ القسمةِ التي ناتجُها هو الأكبر:",
+      "options": [
+       {
+        "text": "40 ÷ 1"
+       },
+       {
+        "text": "40 ÷ 5"
+       },
+       {
+        "text": "40 ÷ 8"
+       },
+       {
+        "text": "40 ÷ 10"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma1-rev5-f3"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-06-review-08"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "وآخر طلب: 23 قلم، بدّي بكل علبة 5. كم علبة بتتعبّى، وكم بيضلّ؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✏️",
+      "t": "23 ÷ 5"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-06-review-09"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "5 بالـ 23 بتدخل 4 مرّات: 4 × 5 = 20، و23 − 20 = 3. يعني 4 علب مليانة، والباقي 3 أقلام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "ldiv",
+      "a": 23,
+      "b": 5
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-06-review-10"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "والباقي 3 أصغر من 5، صح!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "17 ÷ 5 = 3 والباقي …",
+      "options": [
+       {
+        "text": "2"
+       },
+       {
+        "text": "3"
+       },
+       {
+        "text": "5"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma1-rev5-f4"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-06-review-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو! بوحدة القسمة تعلّمنا: معنى القسمة، وعلاقتها بالضرب، والحقائق المترابطة، وقواعد القسمة، والباقي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dur": 12,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "مفهومُ القسمة",
+       "القسمةُ والضرب",
+       "الحقائقُ المترابطة",
+       "خواصُّ القسمة",
+       "الباقي"
+      ],
+      "e": "🏆"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-06-review-12"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والسرّ دايماً: للقسمة منفكّر بالضرب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أقسمُ بالضرب"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-06-review-13"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "شكراً! أحسن مساعدين بالحارة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-06-review-14"
     }
    ]
   },
@@ -257,7 +737,8 @@
     "prompt": "أكمل",
     "answer": 5,
     "expr": "30 ÷ ? = 6",
-    "id": "g3ma1-review5-game-1"
+    "id": "g3ma1-review5-game-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -267,7 +748,8 @@
     "prompt": "أكمل",
     "answer": 2,
     "expr": "16 ÷ ? = 8",
-    "id": "g3ma1-review5-game-2"
+    "id": "g3ma1-review5-game-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -277,7 +759,8 @@
     "prompt": "أكمل",
     "answer": 3,
     "expr": "24 ÷ ? = 8",
-    "id": "g3ma1-review5-game-3"
+    "id": "g3ma1-review5-game-3",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -287,7 +770,8 @@
     "prompt": "أكمل",
     "answer": 4,
     "expr": "36 ÷ 9 = ?",
-    "id": "g3ma1-review5-game-4"
+    "id": "g3ma1-review5-game-4",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -297,7 +781,8 @@
     "prompt": "أكمل",
     "answer": 6,
     "expr": "54 ÷ 9 = ?",
-    "id": "g3ma1-review5-game-5"
+    "id": "g3ma1-review5-game-5",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -307,7 +792,8 @@
     "prompt": "أكمل",
     "answer": 10,
     "expr": "60 ÷ 6 = ?",
-    "id": "g3ma1-review5-game-6"
+    "id": "g3ma1-review5-game-6",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -346,7 +832,8 @@
     "prompt": "أكمل",
     "answer": 9,
     "expr": "63 ÷ 7 = ?",
-    "id": "g3ma1-review5-test-3"
+    "id": "g3ma1-review5-test-3",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -356,7 +843,8 @@
     "prompt": "أكمل",
     "answer": 10,
     "expr": "50 ÷ 5 = ?",
-    "id": "g3ma1-review5-test-4"
+    "id": "g3ma1-review5-test-4",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -366,7 +854,8 @@
     "prompt": "أكمل",
     "answer": 7,
     "expr": "42 ÷ 6 = ?",
-    "id": "g3ma1-review5-test-5"
+    "id": "g3ma1-review5-test-5",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -376,7 +865,8 @@
     "prompt": "أكمل",
     "answer": 7,
     "expr": "? × 5 = 35",
-    "id": "g3ma1-review5-test-6"
+    "id": "g3ma1-review5-test-6",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -386,7 +876,8 @@
     "prompt": "أكمل",
     "answer": 1,
     "expr": "9 ÷ ? = 9",
-    "id": "g3ma1-review5-test-7"
+    "id": "g3ma1-review5-test-7",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -474,13 +965,6 @@
     "answer": 0,
     "id": "g3ma1-review5-test-12"
    }
-  },
-  {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
   },
   {
    "type": "say",
@@ -580,14 +1064,16 @@
      "prompt": "أكمل",
      "answer": 9,
      "expr": "81 ÷ 9 = ?",
-     "id": "g3ma1-review5-quiz-1"
+     "id": "g3ma1-review5-quiz-1",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "number",
      "prompt": "أكمل",
      "answer": 0,
      "expr": "0 ÷ 8 = ?",
-     "id": "g3ma1-review5-quiz-2"
+     "id": "g3ma1-review5-quiz-2",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "longdiv",
@@ -628,13 +1114,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: ألعبُ مع طفلي «أمسكُ القرود»: أكتبُ مسائلَ قسمةٍ فيها عددٌ مفقودٌ على بطاقات، ويجدُ العددَ المفقودَ ليأخذَ البطاقة."
-  },
-  {
-   "type": "say",
-   "text": "مبروك! خلّصت حقائق القسمة.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }
