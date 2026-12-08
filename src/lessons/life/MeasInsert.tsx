@@ -85,7 +85,7 @@ function UCmp({ a, b, f, look = "bar", names, emo, u }: { a: [number, string]; b
     return <g>{rows.map(([val, c], i) => {
       const y = 300 + i * 110, w = (W * val / mx) * show;
       return <g key={i}>
-        {names && <T x={1330} y={y + 30} s={24} c="#475569" ltr={false} a="end">{names[i]}</T>}
+        {names && <T x={250} y={y + 30} s={24} c="#475569" ltr={false} a="start">{names[i]}</T>}
         <rect x={260} y={y} width={Math.max(4, w)} height={60} rx="14" fill={c} />
         <rect x={260} y={y} width={Math.max(4, w)} height={18} rx="9" fill="#ffffff44" />
         <T x={260 + Math.max(4, w) - 14} y={y + 31} s={28} c="#fff" a="end" o={show > 0.5 ? 1 : 0}>{lab(i as 0 | 1)}</T>

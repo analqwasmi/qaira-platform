@@ -772,3 +772,181 @@ F("grade4-math-t2/u9-06-area.json", "سجّادة غرفة ليان", [
     q(type="number", prompt="مستطيلٌ طولُه 9 m وعرضُه 4 m. ما مساحتُه؟", answer=36, expr="A = ? m²", id="g4ma2-area-try-2"),
     q(type="truefalse", prompt="مساحةُ مربّعٍ طولُ ضلعِه 3 m تساوي 12 m²", answer=False, id="g4ma2-area-tf-1"),
 ]))
+
+
+SURE = ["مُؤَكَّدٌ", "مُمْكِنٌ", "مُسْتَحيلٌ"]
+WALK = dict(xs=["5", "10", "15", "20", "25"], n=[3, 5, 4, 2, 1], label="دقائقُ المشي إلى المدرسة")
+BOOKS = dict(rows=[dict(e="📖", t="قصص", n=35), dict(e="🔬", t="علوم", n=20), dict(e="✏️", t="شعر", n=10), dict(e="🗺️", t="تاريخ", n=15)], step=5, horiz=True, title="كتبُ مكتبةِ الصف")
+
+
+# ------------------------------------------------------------------ u10-01 dot plots: «كم أخاً عندك؟»
+# Sami asked every classmate how many brothers and sisters they have and came home with a scribbled list. In class: the
+# dot plot (a number line, a dot for each answer), building one as the answers arrive, reading one (minutes walking to
+# school): the most common value, more than a value, the total. At home Sami finds his own answer on the plot.
+F("grade4-math-t2/u10-01-dot-plots.json", "كم أخاً عندك؟", [
+    S("home", "boy", "سألت كل ولاد صفّي: كم أخ وأخت عندك؟ وكتبت الأجوبة… بس صارت شخابيط!", p="boy:hold", cam="wide", card=("📝", "2، 1، 3، 2، 0، 4، 2، …")),
+    S("home", "girl", "وكيف بدنا نعرف شو أكتر جواب من هالشخابيط؟", p="girl:think"),
+    S("home", "mom", "في طريقة بالنقاط بتخلّي الأرقام ترتّب حالها. المعلّمة بتعرفها.", p="mom:point"),
+    # class
+    B("teacher", "التمثيل بالنقاط: منرسم خطّ أعداد فيه كل الأجوبة الممكنة، وكل ما حدا بيجاوب منحطّ نقطة فوق جوابه. كل نقطة مشاهدة وحدة.",
+      ["التمثيلُ بالنقاط: خطُّ أعدادٍ ونقاطٌ فوقَه", "كلُّ نقطةٍ تمثّلُ مشاهدةً واحدة"], e="📊", p="teacher:wave", cam="wide"),
+    I("teacher", "يلّا نرتّب شخابيط سامي: كل جواب نقطة فوق رقمه. شوفوا كيف النقاط بتطلع أعمدة! أعلى عمود فوق الاتنين: يعني أكتر جواب اتنين. ومجموع النقاط تمنطعش: يعني سامي سأل تمنطعش طالب.", "dotp",
+      xs=["0", "1", "2", "3", "4", "5"], n=[2, 4, 6, 3, 2, 1], label="عددُ الإخوةِ والأخوات", title="إخوةُ طلبةِ صفِّ سامي", dur=26,
+      stop=dict(type="dotset", prompt="أمثّلُ بالنقاط: كم قلماً في حقائبِ زملائي؟", xs=["1", "2", "3", "4", "5"], n=[2, 5, 3, 1, 4], title="عددُ الأقلامِ في الحقائب", label="عددُ الأقلام", id="g4ma2-dot-f1")),
+    S("class", "girl", "وكيف بنقرأ تمثيل جاهز؟", p="girl:think"),
+    I("teacher", "هاد تمثيل دقايق المشي للمدرسة. خمس نقاط فوق العشرة: خمس طلاب بيمشوا عشر دقايق. واللي بيمشوا أكتر من ربع ساعة: نقطتين فوق العشرين، ونقطة فوق الخمسة وعشرين: تلاتة.", "dotp",
+      title="كم دقيقةً تمشي إلى المدرسة؟", dur=24, **WALK,
+      stop=dict(type="number", prompt="كم طالباً يمشي أكثرَ من 15 دقيقة؟", answer=3, dots=WALK, id="g4ma2-dot-f2")),
+    B("teacher", "ومن التمثيل بالنقاط بنعرف: القيمة الأكتر تكرار، وهي أعلى عمود. والأقل تكرار. وعدد المشاهدات كلّها: بنعدّ كل النقاط.",
+      ["الأكثرُ تكراراً: أعلى عمودٍ من النقاط", "عددُ المشاهداتِ = عددُ النقاطِ كلِّها"], e="🔍",
+      stop=dict(Q("ما عددُ الدقائقِ الأكثرُ تكراراً في التمثيل؟", ["10", "5", "25"], 0, id="g4ma2-dot-f3"), dots=WALK)),
+    # home
+    S("home", "boy", "أكتر جواب بصفّنا: اتنين إخوة. وأنا عندي أخت وحدة بس!", p="boy:point", cam="wide"),
+    S("home", "girl", "يعني إنت نقطة من الأربع نقاط فوق الواحد.", p="girl:cheer"),
+    S("home", "mom", "شفتوا؟ صار للشخابيط معنى!", p="mom:cheer boy:cheer girl:cheer", cam="wide"),
+], practice=practice(drop=["g4ma2-dot-plots-explore-1"], add=[
+    say("أمثّلُ وأقرأ", "كلُّ نقطةٍ مشاهدةٌ واحدة، وأعلى عمودٍ هو الأكثرُ تكراراً.", "📊"),
+    q(type="dotset", prompt="أمثّلُ بالنقاط: كم حيواناً أليفاً في بيوتِ زملائي؟", xs=["0", "1", "2", "3"], n=[1, 3, 5, 2], title="الحيواناتُ الأليفة", label="عددُ الحيوانات", id="g4ma2-dot-try-1"),
+    q(type="number", prompt="كم طالباً يمشي 15 دقيقةً أو أقلّ؟", answer=12, dots=WALK, id="g4ma2-dot-try-2"),
+    q(type="truefalse", prompt="في التمثيلِ بالنقاط، تمثّلُ كلُّ نقطةٍ مشاهدةً واحدة", answer=True, id="g4ma2-dot-tf-1"),
+]))
+
+
+# ------------------------------------------------------------------ u10-02 bar graphs: «رحلة الصف»
+# The class voted for its trip (Aqaba, Ajloun, the Dead Sea, Wadi Rum) and the teacher wants the results on a board. In
+# class: the bar graph (title, categories, scale), the votes as growing bars, the class library as horizontal bars with a
+# scale of 5, reading the tallest, the shortest and a difference. At home: Aqaba wins with 9 votes.
+F("grade4-math-t2/u10-02-bar-graphs.json", "رحلة الصف", [
+    S("home", "girl", "اليوم صوّتنا وين بدنا نروح رحلة الصف: العقبة، وعجلون، والبحر الميت، ووادي رم.", p="girl:cheer", cam="wide", card=("🗳️", "أصواتُ الرحلة")),
+    S("home", "boy", "والمعلّمة بدها نعرض الأصوات على لوحة، بطريقة بتنقرا من بعيد. كيف؟", p="boy:think"),
+    S("home", "dad", "بالأعمدة! بكرة بتشوفوا.", p="dad:point"),
+    # class
+    B("teacher", "التمثيل بالأعمدة: كل صنف إله عمود، وطول العمود بيدلّ على العدد. وإله عنوان، ومحور للأصناف، ومحور فيه تدريج بالأعداد.",
+      ["التمثيلُ بالأعمدة: طولُ العمودِ يدلُّ على العدد", "العنوان، والأصناف، والتدريج"], e="📊", p="teacher:wave", cam="wide"),
+    I("teacher", "العقبة تسع أصوات: أطول عمود. عجلون أربعة، والبحر الميت ستّة، ووادي رم سبعة. التدريج كل خطّ اتنين، فالعمود اللي بيوقف بنصّ بين خطّين قيمته فردي.", "bars",
+      rows=[dict(e="🏖️", t="العقبة", n=9), dict(e="🌲", t="عجلون", n=4), dict(e="🌊", t="البحر الميت", n=6), dict(e="🏜️", t="وادي رم", n=7)], step=2, title="أصواتُ رحلةِ الصف", dur=26,
+      stop=dict(type="barset", prompt="أرسمُ أعمدةَ العصيرِ المفضّل", rows=[dict(e="🍊", t="برتقال", n=7), dict(e="🍋", t="ليمون", n=4), dict(e="🥭", t="مانجا", n=6)], title="العصيرُ المفضّل", step=1, id="g4ma2-bar-f1")),
+    S("class", "boy", "والأعمدة لازم تكون واقفة؟", p="boy:think"),
+    I("teacher", "لا، بتقدر تكون نايمة: أعمدة أفقيّة. كتب مكتبة الصف: القصص خمسة وتلاتين، والعلوم عشرين، والشعر عشرة، والتاريخ خمسطعش. والتدريج هون كل خطّ خمسة.", "bars",
+      dur=24, **BOOKS, stop=dict(type="number", prompt="كم تزيدُ كتبُ القصصِ على كتبِ العلوم؟", answer=15, bars=BOOKS, id="g4ma2-bar-f2")),
+    B("teacher", "ومن الأعمدة منقارن بسرعة: الأطول هو الأكتر، والأقصر هو الأقلّ، والفرق بين عمودين بالطرح.",
+      ["الأطولُ: الأكثر", "الأقصرُ: الأقلّ", "الفرقُ: 35 − 20 = 15"], e="🔍",
+      stop=dict(Q("ما الصنفُ الأقلُّ في مكتبةِ الصف؟", ["شعر", "تاريخ", "علوم"], 0, id="g4ma2-bar-f3"), bars=BOOKS)),
+    # home
+    S("home", "girl", "فازت العقبة بتسع أصوات! أطول عمود باللوحة.", p="girl:cheer", cam="wide"),
+    S("home", "boy", "ووادي رم التاني بسبعة… السنة الجاي إلنا!", p="boy:think"),
+    S("home", "dad", "وأنا بشوف العمود من آخر الصفّ. هاي فايدة الأعمدة!", p="dad:cheer girl:cheer boy:cheer", cam="wide"),
+], practice=practice(drop=["g4ma2-bar-graphs-explore-1"], add=[
+    say("أرسمُ الأعمدة", "طولُ العمودِ يدلُّ على العدد، والتدريجُ يساعدُني على قراءتِه.", "📊"),
+    q(type="barset", prompt="أمثّلُ بالأعمدةِ الأفقيّة: الطلبةُ في نوادي المدرسة", rows=[dict(e="🎨", t="رسم", n=6), dict(e="⚽", t="رياضة", n=9), dict(e="🎵", t="موسيقى", n=4)], title="نوادي المدرسة", horiz=True, step=1, id="g4ma2-bar-try-1"),
+    q(type="number", prompt="كم كتاباً في مكتبةِ الصفِّ كلِّها؟", answer=80, bars=BOOKS, id="g4ma2-bar-try-2"),
+    q(type="truefalse", prompt="في التمثيلِ بالأعمدة، العمودُ الأقصرُ يمثّلُ العددَ الأكبر", answer=False, id="g4ma2-bar-tf-1"),
+]))
+
+
+# ------------------------------------------------------------------ u10-03 Venn diagrams: «الطائر والخفّاش»
+# In the park Sami says a bat is a bird because it flies; Layan says birds lay eggs and bats do not. In class: Venn
+# diagrams (each circle a set, the overlap shared, outside neither), sorting animals into «flies» and «lays eggs»,
+# sorting numbers, reading a diagram, the twins' hobbies. Back in the park: the bat only shares flying with birds.
+F("grade4-math-t2/u10-03-venn.json", "الطائر والخفّاش", [
+    S("park", "boy", "شوفي! خفّاش طاير فوق الشجرة. الخفّاش طير، لأنّه بيطير!", p="boy:point", cam="wide"),
+    S("park", "girl", "بس الطيور بتبيض، والخفّاش ما بيبيض!", p="girl:think", card=[("🦇", "يطير"), ("🥚", "يبيض")]),
+    S("park", "dad", "في رسمة بدوائر بتحلّ هالخلاف. اسألوا المعلّمة عن أشكال فِن.", p="dad:point"),
+    # class
+    B("teacher", "أشكال فِن: دوائر متداخلة. كل دائرة مجموعة، والجزء المتداخل للأشياء المشتركة بين المجموعتين، واللي برّا الدوائر ما بينتمي لولا وحدة منهم.",
+      ["كلُّ دائرةٍ: مجموعة", "الجزءُ المتداخل: المشترك", "خارجَ الدائرتين: لا ينتمي إلى أيٍّ منهما"], e="⭕", p="teacher:wave", cam="wide"),
+    I("teacher", "الخفّاش بيطير بس ما بيبيض: بدائرة يطير لحاله. العصفور بيطير وبيبيض: بالجزء المتداخل. السلحفاة بتبيض بس. والفراشة بتطير وبتبيض. والسمكة بتبيض. والقطّة لا بتطير ولا بتبيض: برّا الدائرتين.", "venn",
+      a="يطير", b="يبيض", items=[dict(t="الخفّاش", r=0), dict(t="العصفور", r=1), dict(t="السلحفاة", r=2), dict(t="الفراشة", r=1), dict(t="السمكة", r=2), dict(t="القطّة", r=3)], dur=28,
+      stop=dict(type="vennsort", prompt="أضعُ كلَّ عددٍ في مكانِه", a="مضاعفاتُ العدد 5", b="الأعدادُ الزوجيّة",
+                items=[dict(t="5", r=0), dict(t="10", r=1), dict(t="15", r=0), dict(t="20", r=1), dict(t="4", r=2), dict(t="8", r=2), dict(t="25", r=0), dict(t="30", r=1)], id="g4ma2-venn-f1")),
+    S("class", "girl", "يعني الخفّاش مش طير، بس بيشارك الطيور بالطيران.", p="girl:cheer"),
+    B("teacher", "ومنقرأ الشكل: شو المشترك؟ وشو اللي بمجموعة وحدة بس؟ وكم شي بكل جزء؟",
+      ["يطيرُ ويبيض: العصفور، الفراشة", "يطيرُ فقط: الخفّاش", "يبيضُ فقط: السلحفاة، السمكة"], e="🔍",
+      stop=Q("أيُّ هذه الحيواناتِ مكانُه في الجزءِ المتداخلِ بينَ «يطير» و«يبيض»؟", ["الحمامة", "القطّة", "الخفّاش"], 0, id="g4ma2-venn-f2")),
+    I("teacher", "وهاي هوايات سامي وهوايات ليان. الشطرنج والرسم والدرّاجة: مشتركين بالنصّ. كرة القدم لسامي بس، والسباحة والقراءة لليان بس.", "venn",
+      a="سامي", b="ليان", items=[dict(t="كرةُ القدم", r=0), dict(t="الشطرنج", r=1), dict(t="الرسم", r=1), dict(t="السباحة", r=2), dict(t="الدرّاجة", r=1), dict(t="القراءة", r=2)], dur=22,
+      stop=dict(type="truefalse", prompt="في شكلِ فِن، الجزءُ المتداخلُ يضمُّ ما تشتركُ فيه المجموعتان", answer=True, id="g4ma2-venn-f3")),
+    # park
+    S("park", "boy", "طيّب، الخفّاش مش طير. بس بيطير أحسن منّي!", p="boy:cheer", cam="wide"),
+    S("park", "girl", "وإحنا التنين منحبّ الرسم: إحنا بالجزء المتداخل!", p="girl:cheer"),
+    S("park", "dad", "ودايماً في مكان لكل شي بالدوائر.", p="dad:cheer boy:cheer girl:cheer", cam="wide"),
+], practice=practice(drop=["g4ma2-venn-explore-1"], add=[
+    say("أفرزُ في الدوائر", "المشتركُ في الجزءِ المتداخل.", "⭕"),
+    q(type="vennsort", prompt="أضعُ كلَّ عددٍ في مكانِه", a="أكبرُ من 10", b="أعدادٌ فرديّة",
+      items=[dict(t="11", r=1), dict(t="12", r=0), dict(t="3", r=2), dict(t="15", r=1), dict(t="20", r=0), dict(t="7", r=2), dict(t="13", r=1), dict(t="14", r=0)], id="g4ma2-venn-try-1"),
+    q(type="bins", prompt="أين مكانُ كلِّ حيوان؟", bins=[dict(t="يطيرُ فقط", e="🦇"), dict(t="يطيرُ ويبيض", e="🐦"), dict(t="يبيضُ فقط", e="🥚")],
+      items=[dict(t="النسر", b=1), dict(t="التمساح", b=2), dict(t="البطّة", b=1), dict(t="الأفعى", b=2), dict(t="الخفّاش", b=0)], id="g4ma2-venn-sort-1"),
+]))
+
+
+# ------------------------------------------------------------------ u10-04 chance: «عجلة المهرجان»
+# At the school fair Sami wants the bike prize for gold, but the wheel has only red, blue and green. In class: the random
+# experiment and its outcomes, the spinner (outcomes; certain, possible and impossible events), a wheel all of one colour,
+# a coin and a die. At the fair: gold is impossible, green is possible, and green wins a balloon.
+F("grade4-math-t2/u10-04-chance.json", "عجلة المهرجان", [
+    S("park", "boy", "عجلة الحظّ! إذا وقفت على الدهبي بربح الدرّاجة!", p="boy:cheer", cam="wide", card=("🎡", "عجلةُ الحظّ")),
+    S("park", "girl", "بس شوف العجلة: أحمر وأزرق وأخضر… ما في دهبي أبداً!", p="girl:point"),
+    S("park", "dad", "يعني الدرّاجة… مستحيلة؟ اسألوا المعلّمة عن الحوادث.", p="dad:think"),
+    # class
+    B("teacher", "التجربة العشوائيّة: بنعرف كل النواتج الممكنة قبل ما نجرّب، بس ما بنعرف أيّها رح يطلع. زي رمي حجر النرد: من واحد لستّة.",
+      ["التجربةُ العشوائيّة: أعرفُ النواتجَ كلَّها، ولا أعرفُ أيُّها سيظهر", "حجرُ النرد: 1، 2، 3، 4، 5، 6"], e="🎲", p="teacher:wave", cam="wide"),
+    I("teacher", "العجلة لفّت ووقفت على الأخضر. النواتج الممكنة: أحمر، وأزرق، وأخضر. الحادث المؤكّد بيصير أكيد، زي إنها توقف على لون. الحادث الممكن ممكن يصير وممكن لأ، زي الأحمر. والمستحيل ما بيصير أبداً، زي الدهبي!", "chance",
+      parts=[dict(c="#ef4444", t="أحمر"), dict(c="#3b82f6", t="أزرق"), dict(c="#22c55e", t="أخضر"), dict(c="#ef4444", t="أحمر"), dict(c="#3b82f6", t="أزرق"), dict(c="#22c55e", t="أخضر")],
+      land=2, events=[["يقفُ على لون", 2], ["يقفُ على الأحمر", 1], ["يقفُ على الأخضر", 1], ["يقفُ على الذهبيّ", 0]], dur=30,
+      stop=dict(Q("في القرصِ المجاور: وقوفُ المؤشّرِ عندَ اللونِ الأصفر", SURE, 2, id="g4ma2-chance-f1"),
+                spin=dict(parts=[dict(c="#3d8bff", t="أزرق"), dict(c="#22c55e", t="أخضر"), dict(c="#3d8bff", t="أزرق"), dict(c="#22c55e", t="أخضر")]))),
+    S("class", "boy", "وإذا العجلة كلّها لون واحد؟", p="boy:think"),
+    I("teacher", "إذا كل القطع زرقا، فوقوفها على الأزرق مؤكّد، ووقوفها على الأحمر مستحيل.", "chance",
+      parts=[dict(c="#3b82f6", t="أزرق")] * 4, land=1, events=[["يقفُ على الأزرق", 2], ["يقفُ على الأحمر", 0]], dur=20,
+      stop=dict(type="bins", prompt="مؤكّدٌ أم ممكنٌ أم مستحيل؟", bins=[dict(t="مؤكّد", e="✅"), dict(t="ممكن", e="🤔"), dict(t="مستحيل", e="🚫")],
+                items=[dict(t="يأتي يومُ الجمعةِ بعدَ الخميس", b=0), dict(t="تمطرُ غداً", b=1), dict(t="يظهرُ 7 على حجرِ النرد", b=2),
+                       dict(t="تظهرُ صورةٌ عندَ رميِ قطعةِ النقد", b=1), dict(t="يصبحُ عمري أصغرَ غداً", b=2), dict(t="في الأسبوعِ القادمِ 7 أيّام", b=0)], id="g4ma2-chance-f2")),
+    B("teacher", "ورمي قطعة النقد إله ناتجين: صورة أو كتابة. فظهور الصورة: ممكن.",
+      ["قطعةُ النقد: صورة أو كتابة", "ظهورُ صورة: ممكن"], e="🪙",
+      stop=Q("رميُ حجرِ نردٍ وظهورُ عددٍ أصغرَ من 7:", SURE, 0, id="g4ma2-chance-f3")),
+    # park
+    S("park", "girl", "الدرّاجة مستحيلة، بس الأخضر ممكن… وهديّة الأخضر بالون!", p="girl:point", cam="wide"),
+    S("park", "boy", "لفّيت… ووقفت على الأخضر! ربحت بالون!", p="boy:cheer"),
+    S("park", "dad", "والمرّة الجاي منختار لعبة الحظّ فيها ممكن، مش مستحيل!", p="dad:cheer girl:cheer boy:cheer", cam="wide"),
+], practice=practice(drop=["g4ma2-chance-explore-1"], add=[
+    say("أتوقّعُ الحادث", "مؤكّدٌ يقعُ دائماً، وممكنٌ قد يقع، ومستحيلٌ لا يقعُ أبداً.", "🎡"),
+    dict(type="question", q=dict(Q("في القرصِ المجاور: وقوفُ المؤشّرِ عندَ الأزرق", SURE, 1, id="g4ma2-chance-try-1"),
+                                spin=dict(parts=[dict(c="#ef4444", t="أحمر"), dict(c="#3d8bff", t="أزرق"), dict(c="#ef4444", t="أحمر"), dict(c="#ef4444", t="أحمر")]))),
+    q(type="match", prompt="أصلُ كلَّ حادثٍ بنوعِه", pairs=[["سحبُ كرةٍ حمراءَ من كيسٍ كلُّ كراتِه حمراء", "مؤكّد"], ["سحبُ كرةٍ زرقاءَ من كيسٍ فيه كراتٌ حمراءُ وزرقاء", "ممكن"], ["سحبُ كرةٍ خضراءَ من كيسٍ كلُّ كراتِه حمراء", "مستحيل"]], id="g4ma2-chance-match-1"),
+    q(type="truefalse", prompt="عندَ رميِ قطعةِ نقد، ظهورُ صورةٍ حادثٌ مؤكّد", answer=False, id="g4ma2-chance-tf-1"),
+]))
+
+
+# ------------------------------------------------------------------ u10-05 Venn problems: «نادي الصيف»
+# Mum signs the twins up for the summer club: 14 chose drawing, 11 swimming, 6 both. Sami adds 14 + 11 = 25. In class:
+# the four steps (understand, plan with a Venn diagram, solve, check), the shared part first, each circle minus it, the
+# three parts added, a check; a second problem; why adding the two circles counts the shared part twice. At home: 19.
+F("grade4-math-t2/u10-05-venn-problems.json", "نادي الصيف", [
+    S("home", "mom", "سجّلتكم بنادي الصيف: أربعطعش ولد اختاروا الرسم، وأحدعش اختاروا السباحة، وستّة اختاروا التنين.", p="mom:hold", cam="wide", card=[("🎨", "14"), ("🏊", "11"), ("🎨🏊", "6")]),
+    S("home", "boy", "يعني بالنادي خمسة وعشرين ولد! أربعطعش زائد أحدعش.", p="boy:cheer"),
+    S("home", "girl", "لا، في ولاد انعدّوا مرّتين…", p="girl:think"),
+    S("home", "mom", "ارسموها بدوائر فِن، والمعلّمة بتساعدكم.", p="mom:point"),
+    # class
+    B("teacher", "خطّة حلّ المسألة أربع خطوات: أفهم المعطيات والمطلوب، وأخطّط: هون برسم شكل فِن، وأحلّ، وبالآخر أتحقّق.",
+      ["① أفهمُ", "② أخطّطُ: أرسمُ شكلَ فِن", "③ أحلُّ", "④ أتحقّق"], e="🧭", p="teacher:wave", cam="wide"),
+    I("teacher", "أوّل إشي بنحطّ المشترك بالنصّ: ستّة. بعدين بنطرح من كل دائرة: الرسم بس: أربعطعش ناقص ستّة: تمانية. السباحة بس: أحدعش ناقص ستّة: خمسة. والمجموع: تمانية وستّة وخمسة: تسعطعش. ومنتحقّق: تمانية وستّة أربعطعش، وخمسة وستّة أحدعش.", "vennq",
+      a="الرسم", b="السباحة", A=14, B=11, both=6, dur=32,
+      stop=dict(type="number", prompt="يحبُّ 9 أطفالٍ الحليب، و 12 طفلاً العصير، و 4 أطفالٍ يحبّونَ الاثنين. كم طفلاً يحبُّ العصيرَ فقط؟", answer=8, expr="12 − 4 = ?", id="g4ma2-vennq-f1")),
+    S("class", "boy", "يعني أنا عدّيت الستّة مرّتين!", p="boy:think"),
+    I("teacher", "مسألة تانية: خمسطعش ولد بيلعبوا كرة قدم، وعشرة كرة سلّة، وسبعة بيلعبوا الاتنين. المشترك سبعة. كرة القدم بس: تمانية. كرة السلّة بس: تلاتة. والمجموع تمنطعش.", "vennq",
+      a="كرة القدم", b="كرة السلّة", A=15, B=10, both=7, dur=26,
+      stop=dict(type="number", prompt="يحبُّ 9 أطفالٍ الحليب، و 12 طفلاً العصير، و 4 أطفالٍ يحبّونَ الاثنين. كم طفلاً في المجموع؟", answer=17, id="g4ma2-vennq-f2")),
+    B("teacher", "انتبهوا: ما بنجمع العددين على طول، لأنّ المشترك انعدّ بالدائرتين. بنجمع الأجزاء التلاتة.",
+      ["14 + 11 = 25 ✗", "8 + 6 + 5 = 19 ✓"], e="⚠️",
+      stop=dict(type="number", prompt="في رحلة، زارَ 16 طالباً المتحف، و 10 طلّابٍ الحديقة، و 6 طلّابٍ زاروا المكانين. كم طالباً في الرحلة؟", answer=20, id="g4ma2-vennq-f3")),
+    # home
+    S("home", "girl", "بالنادي تسعطعش ولد، مش خمسة وعشرين.", p="girl:point", cam="wide"),
+    S("home", "mom", "صح! هيك بطلب تسعطعش قبّعة بالزبط.", p="mom:cheer"),
+    S("home", "boy", "ومن اليوم، أوّل إشي بدوّر على المشترك!", p="boy:cheer mom:cheer girl:cheer", cam="wide"),
+], practice=practice(drop=["g4ma2-venn-problems-solve-1", "g4ma2-venn-problems-solve-2", "g4ma2-venn-problems-solve-3"],
+                     drop_titles=["أَفْهَمُ", "أُخَطِّطُ وَأَحُلُّ", "أَتَحَقَّقُ"], add=[
+    say("أحلُّ بشكلِ فِن", "أبدأُ بالمشترك، ثمّ أطرحُه من كلِّ مجموعة، ثمّ أجمعُ الأجزاءَ الثلاثة.", "⭕"),
+    q(type="number", prompt="في صفّ، 13 طالباً يحبّونَ الرياضيّات، و 9 يحبّونَ العلوم، و 5 يحبّونَ المادّتين. كم طالباً يحبُّ الرياضيّاتِ فقط؟", answer=8, expr="13 − 5 = ?", id="g4ma2-vennq-try-1"),
+    q(type="number", prompt="وكم طالباً في الصفِّ كلِّه؟", answer=17, id="g4ma2-vennq-try-2"),
+    q(type="truefalse", prompt="لأجدَ العددَ الكلّيّ، أجمعُ عدَدَي الدائرتينِ مباشرة", answer=False, id="g4ma2-vennq-tf-1"),
+]))

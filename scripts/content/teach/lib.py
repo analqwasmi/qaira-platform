@@ -98,14 +98,14 @@ def q(**k):
     return dict(type="question", q=k)
 
 
-def practice(add=(), drop=()):
+def practice(add=(), drop=(), drop_titles=()):
     """the usual practice after a lesson film: greeting, film, the life film, then `add` (new exercises: say cards that
     head them and question steps), then the book's exercises and activities without its explanation cards
     («أستكشف / أتعلّم / أتحدّث», «جاهز للاختبار؟», «أحسنت»), without the questions the film asks as stops, and without
-    the question ids in `drop`. Idempotent: what it adds is dropped and added again on every run."""
+    the question ids in `drop` (and the say cards titled `drop_titles`). Idempotent: what it adds is dropped and added again on every run."""
     add = list(add)
     own_ids = {s["q"]["id"] for s in add if s["type"] == "question"} | set(drop)
-    own_titles = {s["title"] for s in add if s["type"] == "say"}
+    own_titles = {s["title"] for s in add if s["type"] == "say"} | set(drop_titles)
 
     def fn(steps):
         film = next(s for s in steps if s["type"] == "film")

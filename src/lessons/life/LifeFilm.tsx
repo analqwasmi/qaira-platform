@@ -24,6 +24,7 @@ import { FracInsert, type FracProp } from "./FracInsert";
 import { DecInsert, type DecProp } from "./DecInsert";
 import { AlgInsert, type AlgProp } from "./AlgInsert";
 import { MeasInsert, type MeasProp } from "./MeasInsert";
+import { DataInsert, type DataProp } from "./DataInsert";
 import "./life.css";
 
 export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean; hl?: number; big?: boolean }
@@ -49,6 +50,8 @@ export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean
   | AlgProp
   /** measurement: unit ladder, comparing units, measuring jug, clock turns, perimeter walk, area tiles (life/MeasInsert.tsx) */
   | MeasProp
+  /** data and chance: dot plots, bar graphs, Venn diagrams and Venn problems, spinner events (life/DataInsert.tsx) */
+  | DataProp
   /** words written on the classroom's smart board while the teacher explains (class set only) */
   | { kind: "board"; lines: string[]; e?: string; hl?: string };
 export type LifeShot = {
@@ -159,6 +162,7 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
       {(p?.kind === "dten" || p?.kind === "dhund" || p?.kind === "dnum" || p?.kind === "dconv" || p?.kind === "dmoney" || p?.kind === "dcmp" || p?.kind === "dround") && <DecInsert p={p} t={t} dur={dur} />}
       {(p?.kind === "pat" || p?.kind === "iom" || p?.kind === "spat" || p?.kind === "expr" || p?.kind === "bal") && <AlgInsert p={p} t={t} dur={dur} />}
       {(p?.kind === "conv" || p?.kind === "ucmp" || p?.kind === "jug" || p?.kind === "tclock" || p?.kind === "perim" || p?.kind === "area") && <MeasInsert p={p} t={t} dur={dur} />}
+      {(p?.kind === "dotp" || p?.kind === "bars" || p?.kind === "venn" || p?.kind === "vennq" || p?.kind === "chance") && <DataInsert p={p} t={t} dur={dur} />}
       {p?.kind === "odo" && p.big && (
         <g>
           <rect width="1600" height="900" fill="#0b0d10" opacity=".72" />
