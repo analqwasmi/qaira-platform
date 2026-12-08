@@ -40,16 +40,16 @@ export type SciProp =
   | { kind: "change"; rows: { a: ET; how: string; b: ET; chem: boolean; sign?: string }[]; title?: string };
 export const SCI_KINDS = ["sort", "cards", "cycle", "key", "cells", "flower", "sprout", "cover", "veg", "relate", "decay", "senses", "scale", "cyl", "change"];
 
-const COLS = [ORANGE, BLUE, TEAL, PURPLE, PINK, "#65a30d"];
-const iso = (m: string) => `⁦${m}⁩`;
+export const COLS = [ORANGE, BLUE, TEAL, PURPLE, PINK, "#65a30d"];
+export const iso = (m: string) => `⁦${m}⁩`;
 /** a font size that fits text s into width w (at most max) */
-const fit = (s: string, w: number, max: number) => Math.min(max, w / (s.length * 0.5 + 0.6));
-const Lines = ({ x, y, s, c = INK, text, o = 1, w = 700 }: { x: number; y: number; s: number; c?: string; text: string; o?: number; w?: number }) => {
+export const fit = (s: string, w: number, max: number) => Math.min(max, w / (s.length * 0.5 + 0.6));
+export const Lines = ({ x, y, s, c = INK, text, o = 1, w = 700 }: { x: number; y: number; s: number; c?: string; text: string; o?: number; w?: number }) => {
   const ls = text.split("\n");
   return <>{ls.map((l, i) => <T key={i} x={x} y={y + (i - (ls.length - 1) / 2) * s * 1.3} s={s} c={c} w={w} ltr={false} o={o}>{l}</T>)}</>;
 };
-const longest = (s: string) => s.split("\n").reduce((a, b) => (b.length > a.length ? b : a), "");
-const Cap = ({ y = 132, text, fill = INK, o = 1 }: { y?: number; text: string; fill?: string; o?: number }) => <Pill x={800} y={y} w={Math.max(300, text.length * 15 + 60)} h={46} fill={fill} fs={24} o={o}>{text}</Pill>;
+export const longest = (s: string) => s.split("\n").reduce((a, b) => (b.length > a.length ? b : a), "");
+export const Cap = ({ y = 132, text, fill = INK, o = 1 }: { y?: number; text: string; fill?: string; o?: number }) => <Pill x={800} y={y} w={Math.max(300, text.length * 15 + 60)} h={46} fill={fill} fs={24} o={o}>{text}</Pill>;
 
 /* ---------------------------------------------------------------- sort */
 function Sort({ bins, items, title, u }: { bins: ET[]; items: (ET & { b: number })[]; title?: string; u: number }) {

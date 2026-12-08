@@ -26,6 +26,7 @@ import { AlgInsert, type AlgProp } from "./AlgInsert";
 import { MeasInsert, type MeasProp } from "./MeasInsert";
 import { DataInsert, type DataProp } from "./DataInsert";
 import { SciInsert, SCI_KINDS, type SciProp } from "./SciInsert";
+import { SciInsert2, SCI2_KINDS, type Sci2Prop } from "./SciInsert2";
 import "./life.css";
 
 export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean; hl?: number; big?: boolean }
@@ -54,7 +55,7 @@ export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean
   /** data and chance: dot plots, bar graphs, Venn diagrams and Venn problems, spinner events (life/DataInsert.tsx) */
   | DataProp
   /** science: sorting baskets, cards, life cycles, keys, microscopes, flowers, plants, relationships, senses, measuring, changes (life/SciInsert.tsx) */
-  | SciProp
+  | SciProp | Sci2Prop
   /** words written on the classroom's smart board while the teacher explains (class set only) */
   | { kind: "board"; lines: string[]; e?: string; hl?: string };
 export type LifeShot = {
@@ -68,6 +69,7 @@ export type LifeShot = {
   at?: number;                                                    // x the camera frames for two/close/push
   prop?: LifeProp;
   dur?: number; stop?: Question;
+  night?: "dark" | "candle" | "blue";                             // the lights are off: all dark, a candle's glow, or moonlight
   crew?: Crew;                                                    // filled in from the film: which cast plays it
 };
 export type LifeStep = { type: "life"; title: string; shots: LifeShot[]; lang?: "ar" | "en"; crew?: Crew };
@@ -139,6 +141,23 @@ function camStyle(s: LifeShot, dur: number): CSSProperties {
   return { "--lf-a": tr(s0, x0, y0), "--lf-b": tr(s1, x1, y1), "--lf-d": `${dur + 0.6}s` } as CSSProperties;
 }
 
+/** lights off: the set goes dark; a candle on the floor in front lights a warm circle, or moonlight tints it blue */
+function Night({ k, t, fy }: { k: "dark" | "candle" | "blue"; t: number; fy: number }) {
+  if (k === "blue") return <rect width="1600" height="900" fill="#0b1a3a" opacity=".55" style={{ mixBlendMode: "multiply" }} />;
+  if (k === "dark") return <rect width="1600" height="900" fill="#05070d" opacity=".86" />;
+  const fl = Math.sin(t * 8) * 0.03 + Math.sin(t * 13) * 0.02, cy = fy - 150;
+  return <g>
+    <defs><radialGradient id="nt-c" cx="800" cy={cy} r="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stopColor="#05070d" stopOpacity="0" /><stop offset={0.32 + fl} stopColor="#05070d" stopOpacity=".35" /><stop offset=".75" stopColor="#05070d" stopOpacity=".84" /><stop offset="1" stopColor="#05070d" stopOpacity=".9" /></radialGradient>
+      <radialGradient id="nt-w"><stop offset="0" stopColor="#ffd27a" stopOpacity=".55" /><stop offset="1" stopColor="#ffd27a" stopOpacity="0" /></radialGradient></defs>
+    <rect width="1600" height="900" fill="url(#nt-c)" />
+    <circle cx="800" cy={cy} r={260 + fl * 400} fill="url(#nt-w)" style={{ mixBlendMode: "screen" }} />
+    <path d={`M740 ${cy + 70} h120 l-10 12 h-100z`} fill="#5b3a24" /><rect x="792" y={cy + 82} width="16" height="68" fill="#4a2f1d" /><ellipse cx="800" cy={cy + 150} rx="46" ry="8" fill="#3b2516" />
+    <rect x="782" y={cy + 10} width="36" height="60" rx="5" fill="#f8fafc" /><line x1="800" y1={cy + 10} x2="800" y2={cy} stroke="#334155" strokeWidth="3" />
+    <path d={`M800 ${cy - 30 - Math.sin(t * 9) * 3} q12 16 9 26 q-3 9 -9 9 q-6 0 -9 -9 q-3 -10 9 -26z`} fill="#f59e0b" /><path d={`M800 ${cy - 16} q5 8 3 13 q-1 4 -3 4 q-2 0 -3 -4 q-2 -5 3 -13z`} fill="#fff7c2" />
+  </g>;
+}
+
 function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolean; dur: number }) {
   const fy = FLOOR[s.set];
   const p = s.prop;
@@ -154,6 +173,7 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
       {s.cast?.map((c, i) => (
         <Person key={i} who={c.who} x={c.x} y={fy} pose={c.pose} flip={c.flip} t={t} talking={talking && c.who === s.who} crew={s.crew} />
       ))}
+      {s.night && <Night k={s.night} t={t} fy={fy} />}
       {p?.kind === "card" && <Card p={p} />}
       {p?.kind === "pv" && <PvChart p={p} t={t} dur={dur} />}
       {p?.kind === "math" && <MathPanel p={p} />}
@@ -167,6 +187,7 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
       {(p?.kind === "conv" || p?.kind === "ucmp" || p?.kind === "jug" || p?.kind === "tclock" || p?.kind === "perim" || p?.kind === "area") && <MeasInsert p={p} t={t} dur={dur} />}
       {(p?.kind === "dotp" || p?.kind === "bars" || p?.kind === "venn" || p?.kind === "vennq" || p?.kind === "chance") && <DataInsert p={p} t={t} dur={dur} />}
       {p && SCI_KINDS.includes(p.kind) && <SciInsert p={p as SciProp} t={t} dur={dur} />}
+      {p && SCI2_KINDS.includes(p.kind) && <SciInsert2 p={p as Sci2Prop} t={t} dur={dur} />}
       {p?.kind === "odo" && p.big && (
         <g>
           <rect width="1600" height="900" fill="#0b0d10" opacity=".72" />
