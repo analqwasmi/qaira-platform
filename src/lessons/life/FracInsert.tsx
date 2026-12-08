@@ -13,10 +13,10 @@ import { GREEN, INK, Pill, RED } from "./GeoInsert";
 
 export type Frac = [number, number] | [number, number, number];   // [n, d] or a mixed number [w, n, d]
 export type FracProp =
-  | { kind: "feq"; n: number; d: number; m: number; rev?: boolean }
+  | { kind: "feq"; n: number; d: number; m: number; rev?: boolean; g3?: boolean }
   | { kind: "fadd"; a: number; b: number; d: number; op?: "+" | "-" }
   | { kind: "fmix"; w: number; n: number; d: number; dir?: "toImp" | "toMix" }
-  | { kind: "fcmp"; a: [number, number]; b: [number, number] }
+  | { kind: "fcmp"; a: [number, number]; b: [number, number]; g3?: boolean }
   | { kind: "forder"; items: Frac[]; dir?: "asc" | "desc"; tags?: string[] };
 
 export const gcd = (a: number, b: number): number => (b ? gcd(b, a % b) : a);
@@ -82,12 +82,12 @@ function Bar({ x, y, w, h, d, fills = [], cut = 1, m = 1, mP = 0, keep, cross, o
 }
 
 /* ---------------------------------------------------------------- feq */
-function FEq({ n, d, m, rev, u }: { n: number; d: number; m: number; rev?: boolean; u: number }) {
+function FEq({ n, d, m, rev, g3, u }: { n: number; d: number; m: number; rev?: boolean; g3?: boolean; u: number }) {
   const X = 290, W = 860, H = 96, Y1 = 140, Y2 = 300, LX = 1300;
   const N2 = rev ? n / m : n * m, D2 = rev ? d / m : d * m, op = rev ? "÷" : "×";
   const a1 = ease(u / 0.06), cut1 = clamp((u - 0.03) / 0.1), sh1 = clamp((u - 0.1) / 0.1), l1 = ease((u - 0.18) / 0.05);
   const a2 = ease((u - 0.26) / 0.06), cut2 = clamp((u - 0.33) / 0.16), cnt = clamp((u - 0.5) / 0.12);
-  const l2 = ease((u - 0.58) / 0.05) * (1 - ease((u - 0.7) / 0.05)), l2b = ease((u - 0.7) / 0.05), eq = ease((u - 0.78) / 0.06), rule = ease((u - 0.86) / 0.06);
+  const l2 = g3 ? 0 : ease((u - 0.58) / 0.05) * (1 - ease((u - 0.7) / 0.05)), l2b = ease((u - (g3 ? 0.6 : 0.7)) / 0.05), eq = ease((u - 0.78) / 0.06), rule = ease((u - 0.86) / 0.06);
   const small = W / D2, edge = X + (W * n) / d;
   return <g>
     <Bar x={X} y={Y1} w={W} h={H} d={d} cut={cut1} fills={[{ from: 0, k: n, c: ORANGE, p: sh1 }]} o={a1} />
@@ -104,9 +104,9 @@ function FEq({ n, d, m, rev, u }: { n: number; d: number; m: number; rev?: boole
     <line x1={edge} x2={edge} y1={Y1 - 16} y2={Y2 + H + 16} stroke={GREEN} strokeWidth="5" strokeDasharray="12 9" opacity={eq} />
     <g opacity={eq}>
       <rect x={480} y={440} width={640} height={112} rx="26" fill="#ecfdf3" stroke={GREEN} strokeWidth="4" />
-      <Row cx={800} y={496} s={46} items={[{ f: [n, d], c: ORANGE }, { t: "=" }, { f: [`${n} ${op} ${m}`, `${d} ${op} ${m}`] }, { t: "=" }, { f: [N2, D2], c: TEAL }]} />
+      <Row cx={800} y={496} s={46} items={g3 ? [{ f: [n, d], c: ORANGE }, { t: "=" }, { f: [N2, D2], c: TEAL }] : [{ f: [n, d], c: ORANGE }, { t: "=" }, { f: [`${n} ${op} ${m}`, `${d} ${op} ${m}`] }, { t: "=" }, { f: [N2, D2], c: TEAL }]} />
     </g>
-    <Pill x={800} y={600} w={700} h={56} fill={GREEN} fs={27} o={rule}>{`كسرانِ متكافئان: ${rev ? "قسمتُ" : "ضربتُ"} البسطَ والمقامَ ${rev ? "على" : "في"} ${m}`}</Pill>
+    <Pill x={800} y={600} w={700} h={56} fill={GREEN} fs={27} o={rule}>{g3 ? "كسرانِ متكافئان: الكمّيّةُ نفسُها" : `كسرانِ متكافئان: ${rev ? "قسمتُ" : "ضربتُ"} البسطَ والمقامَ ${rev ? "على" : "في"} ${m}`}</Pill>
   </g>;
 }
 
@@ -202,15 +202,16 @@ function Chips({ y, label, d, upto, hit, o }: { y: number; label: string; d: num
     })}
   </g>;
 }
-function FCmp({ a, b, u }: { a: [number, number]; b: [number, number]; u: number }) {
-  const [n1, d1] = a, [n2, d2] = b, sameD = d1 === d2, sameN = n1 === n2, L = lcm(d1, d2), viaL = !sameD && !sameN;
+function FCmp({ a, b, g3, u }: { a: [number, number]; b: [number, number]; g3?: boolean; u: number }) {
+  // g3: grade 3 compares on the models only (no common denominator): the two shaded lengths side by side
+  const [n1, d1] = a, [n2, d2] = b, sameD = d1 === d2, sameN = n1 === n2, viaL = !sameD && !sameN && !g3, L = viaL ? lcm(d1, d2) : 0;
   const v1 = n1 / d1, v2 = n2 / d2, sym = Math.abs(v1 - v2) < 1e-9 ? "=" : v1 > v2 ? ">" : "<";
   const X = 320, W = 800, H = 80, Y1 = 128, Y2 = 236, LX = 1290;
   const b1 = ease(u / 0.06), c1 = clamp((u - 0.02) / 0.08), s1 = clamp((u - 0.08) / 0.08), b2 = ease((u - 0.14) / 0.06), c2 = clamp((u - 0.16) / 0.08), s2 = clamp((u - 0.22) / 0.08);
   const look = ease((u - 0.32) / 0.06), mult = viaL ? clamp((u - 0.38) / 0.16) : 0, recut = viaL ? clamp((u - 0.56) / 0.1) : 0, relab = viaL ? ease((u - 0.64) / 0.05) : 0;
-  const res = ease((u - 0.76) / 0.06), m1 = L / d1, m2 = L / d2;
+  const res = ease((u - 0.76) / 0.06), m1 = viaL ? L / d1 : 1, m2 = viaL ? L / d2 : 1;
   const e1 = X + W * v1, e2 = X + W * v2, big = sym === "=" ? 0 : sym === ">" ? 1 : 2;
-  const rule = sameD ? "المقامُ نفسُه: أقارنُ البسطين" : sameN ? "البسطُ نفسُه: المقامُ الأصغرُ أجزاؤه أكبر" : "";
+  const rule = sameD ? "المقامُ نفسُه: أقارنُ البسطين" : sameN ? "البسطُ نفسُه: المقامُ الأصغرُ أجزاؤه أكبر" : "أقارنُ طولَي الجزأين الملوّنين";
   const res1: Tok[] = viaL ? [{ f: [n1, d1], c: ORANGE }, { t: "=" }, { f: [n1 * m1, L], c: ORANGE }, { t: sym, c: GREEN }, { f: [n2 * m2, L], c: BLUE }, { t: "=" }, { f: [n2, d2], c: BLUE }]
     : [{ f: [n1, d1], c: ORANGE }, { t: sym, c: GREEN }, { f: [n2, d2], c: BLUE }];
   return <g>
@@ -227,7 +228,7 @@ function FCmp({ a, b, u }: { a: [number, number]; b: [number, number]; u: number
     </g>
     {viaL
       ? <><Chips y={392} label={`مضاعفاتُ ${d1}`} d={d1} upto={L} hit={L} o={mult} /><Chips y={458} label={`مضاعفاتُ ${d2}`} d={d2} upto={L} hit={L} o={clamp(mult * 1.4 - 0.4)} /></>
-      : <Pill x={800} y={420} w={620} h={60} fill={sameD ? ORANGE : BLUE} fs={28} o={look}>{rule}</Pill>}
+      : <Pill x={800} y={420} w={620} h={60} fill={sameD ? ORANGE : sameN ? BLUE : TEAL} fs={28} o={look}>{rule}</Pill>}
     <g opacity={res}>
       <rect x={viaL ? 360 : 560} y={510} width={viaL ? 880 : 480} height={116} rx="26" fill="#ecfdf3" stroke={GREEN} strokeWidth="4" />
       <Row cx={800} y={568} s={42} items={res1} />
@@ -278,8 +279,8 @@ function FOrder({ items, dir = "asc", tags, u }: { items: Frac[]; dir?: "asc" | 
 export function FracInsert({ p, t, dur }: { p: FracProp; t: number; dur: number }) {
   const u = clamp(t / Math.max(1.5, dur * 0.88));
   return <g><Panel />{
-    p.kind === "feq" ? <FEq n={p.n} d={p.d} m={p.m} rev={p.rev} u={u} /> : p.kind === "fadd" ? <FAdd a={p.a} b={p.b} d={p.d} op={p.op} u={u} />
-      : p.kind === "fmix" ? <FMix w={p.w} n={p.n} d={p.d} dir={p.dir} u={u} /> : p.kind === "fcmp" ? <FCmp a={p.a} b={p.b} u={u} />
+    p.kind === "feq" ? <FEq n={p.n} d={p.d} m={p.m} rev={p.rev} g3={p.g3} u={u} /> : p.kind === "fadd" ? <FAdd a={p.a} b={p.b} d={p.d} op={p.op} u={u} />
+      : p.kind === "fmix" ? <FMix w={p.w} n={p.n} d={p.d} dir={p.dir} u={u} /> : p.kind === "fcmp" ? <FCmp a={p.a} b={p.b} g3={p.g3} u={u} />
         : <FOrder items={p.items} dir={p.dir} tags={p.tags} u={u} />
   }</g>;
 }

@@ -13,46 +13,167 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: الكسور المتكافئة",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: ألواح الشوكولاتة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "فطيرتا بيان ويوسف",
-     "say": "أكلتْ بيانُ أربعةَ أثمانٍ من فطيرتِها، وأكلَ يوسفُ ربعين من فطيرتِه. هل أكلَ كلٌّ منهما الكميّةَ نفسَها؟",
-     "emoji": "🍕",
-     "dialect": "jo"
-    },
-    {
-     "kind": "frac",
-     "frac": {
-      "shape": "rect",
-      "parts": 2,
-      "shaded": [
-       0
+     "set": "shop",
+     "who": "seller",
+     "say": "هاي لوحين شوكولاتة، نفس الحجم بالزبط.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🍫",
+        "t": "لوحٌ من قطعتين"
+       },
+       {
+        "e": "🍫",
+        "t": "لوحٌ من 4 قطع"
+       }
       ]
      },
-     "say": "الكسورُ المتكافئةُ هي كسورٌ تمثّلُ الكميّةَ نفسَها. هذا نصف.",
-     "dur": 4.5,
-     "text": "1/2"
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u9-05-equivalent-01"
     },
     {
-     "kind": "frac",
-     "frac": {
-      "shape": "rect",
-      "parts": 4,
-      "shaded": [
-       0,
-       1
-      ]
+     "set": "shop",
+     "who": "boy",
+     "say": "أنا بوكل قطعة من لوحي، يعني نصّه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u9-05-equivalent-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "وأنا بوكل قطعتين من لوحي. مين أكل أكتر؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u9-05-equivalent-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! اليوم الكسور المتكافئة: كسور مختلفة بالشكل، بس بتمثّل نفس الكمّية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الكسورُ المتكافئة",
+       "الكمّيّةُ نفسُها"
+      ],
+      "e": "🍫"
      },
-     "say": "وهذا ربعان: يوجدُ ربعان في النصف. إذن، نصفٌ وربعان متكافئان.",
-     "dur": 4.5,
-     "text": "1/2 = 2/4",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u9-05-equivalent-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "هاد شريط مقسوم لجزأين، ملوّن واحد: نص. وتحته نفس الشريط، قسمنا كل جزء لجزأين، فصار 4 أجزاء، والملوّن 2: ربعين. شوفوا الخط: نفس الطول!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 15,
      "stop": {
-      "id": "g3ma2-equivalent-v1",
       "type": "choice",
-      "prompt": "1/2 = ؟/4",
+      "prompt": "1/2 = …/4",
       "options": [
        {
         "text": "2"
@@ -64,44 +185,362 @@
         "text": "4"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g3ma2-equivalent-learn-1"
+     },
+     "prop": {
+      "kind": "feq",
+      "n": 1,
+      "d": 2,
+      "m": 2,
+      "g3": true
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u9-05-equivalent-05"
     },
     {
-     "kind": "fline",
-     "fline": {
-      "d": 4,
-      "mark": [
-       2
+     "set": "class",
+     "who": "girl",
+     "say": "يعني أنا وسامي أكلنا نفس الكمّية!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u9-05-equivalent-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ومنلاقي كسور متكافئة كتير بالنماذج: نص، وربعين، وأربع تمنات. الأشرطة نفس الطول، والملوّن نفس الطول.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "1/2 = …/8",
+      "options": [
+       {
+        "text": "4"
+       },
+       {
+        "text": "2"
+       },
+       {
+        "text": "8"
+       }
       ],
-      "labels": true
+      "answer": 0,
+      "id": "g3ma2-equivalent-learn-2"
      },
-     "say": "وعلى خطِّ الأعداد: ربعان يقعان في النقطةِ نفسِها التي يقعُ فيها النصف.",
-     "dur": 6,
-     "text": "2/4 = 1/2"
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "fbars",
+       "fbars": {
+        "rows": [
+         {
+          "d": 2,
+          "k": 1,
+          "t": "1/2"
+         },
+         {
+          "d": 4,
+          "k": 2,
+          "t": "2/4"
+         },
+         {
+          "d": 8,
+          "k": 4,
+          "t": "4/8"
+         }
+        ],
+        "label": false
+       }
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u9-05-equivalent-07"
     },
     {
-     "kind": "frac",
-     "frac": {
-      "shape": "rect",
-      "parts": 8,
-      "shaded": [
-       0,
-       1,
-       2,
-       3
-      ]
+     "set": "class",
+     "who": "teacher",
+     "say": "مثال تاني: تلتين. منقسم كل تلت لجزأين، فبتصير 6 أجزاء، والملوّن 4: أربع أسداس. يعني تلتين بيساووا أربع أسداس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "2/3 = …/6",
+      "options": [
+       {
+        "text": "4"
+       },
+       {
+        "text": "2"
+       },
+       {
+        "text": "3"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-equivalent-check-1"
      },
-     "say": "وأربعةُ أثمانٍ أيضاً تساوي نصفاً. إذن، أكلَ يوسفُ وبيانُ الكميّةَ نفسَها!",
-     "dur": 4.5,
-     "text": "4/8 = 2/4 = 1/2"
+     "prop": {
+      "kind": "feq",
+      "n": 2,
+      "d": 3,
+      "m": 2,
+      "g3": true
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u9-05-equivalent-08"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! كسور مختلفة بالشكل، بس نفس الكمية.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "مين المختلف: ستّ تمنات، تلات أرباع، نص؟ فكّروا بالنماذج…",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ الكسورِ مختلف؟",
+      "options": [
+       {
+        "text": "1/2"
+       },
+       {
+        "text": "6/8"
+       },
+       {
+        "text": "3/4"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-equivalent-problem-1"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "6/8 · 3/4 · 1/2"
+      ],
+      "e": "🔍"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u9-05-equivalent-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ستّ تمنات وتلات أرباع نفس الطول: متكافئان. والنص أقصر منهم. فالنص هو المختلف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 11,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "fbars",
+       "fbars": {
+        "rows": [
+         {
+          "d": 8,
+          "k": 6,
+          "t": "6/8"
+         },
+         {
+          "d": 4,
+          "k": 3,
+          "t": "3/4"
+         },
+         {
+          "d": 2,
+          "k": 1,
+          "t": "1/2"
+         }
+        ],
+        "label": false
+       }
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u9-05-equivalent-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: الكسور المتكافئة بتمثّل نفس الكمّية، ومنلاقيها بالنماذج أو بخطّ الأعداد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "1/2 = 2/4 = 4/8"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u9-05-equivalent-11"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "شو رأيكم بلوح من 8 قطع؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u9-05-equivalent-12"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "إذا بدّي نصّه، باخد 4 قطع: أربع تمنات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u9-05-equivalent-13"
     }
    ]
   },
@@ -296,10 +735,31 @@
   },
   {
    "type": "say",
-   "text": "أكلتْ بيانُ 4/8 من فطيرتِها، وأكلَ يوسفُ 2/4 من فطيرتِه. هل أكلَ كلٌّ منهما الكميّةَ نفسَها؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🍕",
-   "say": "أكلتْ بيانُ أربعةَ أثمانٍ من فطيرتِها، وأكلَ يوسفُ ربعين من فطيرتِه. هل أكلَ كلٌّ منهما الكميّةَ نفسَها؟"
+   "title": "كسورٌ متكافئة",
+   "text": "الكسورُ المتكافئةُ تمثّلُ الكمّيّةَ نفسَها.",
+   "emoji": "🍫"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أصلُ كلَّ كسرٍ بكسرٍ يكافئُه",
+    "pairs": [
+     [
+      "1/2",
+      "3/6"
+     ],
+     [
+      "1/3",
+      "2/6"
+     ],
+     [
+      "2/3",
+      "4/6"
+     ]
+    ],
+    "id": "g3ma2-eq-p1"
+   }
   },
   {
    "type": "question",
@@ -333,77 +793,9 @@
   },
   {
    "type": "say",
-   "text": "تُسمّى الكسورُ التي تمثّلُ الكميّةَ نفسَها كسوراً متكافئةً (equivalent fractions)، ويمكنُني إيجادُ الكسورِ المتكافئةِ باستعمالِ النماذجِ أو خطِّ الأعداد.\n1/2 = 2/4",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "تُسمّى الكسورُ التي تمثّلُ الكميّةَ نفسَها كسوراً متكافئة، ويمكنُني إيجادُ الكسورِ المتكافئةِ باستعمالِ النماذجِ أو خطِّ الأعداد. نصفٌ يساوي ربعين."
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "number",
-    "prompt": "أكمل",
-    "answer": 2,
-    "expr": "1/2 = ?/4",
-    "frac": {
-     "shape": "rect",
-     "parts": 4,
-     "shaded": [
-      0,
-      1
-     ]
-    },
-    "id": "g3ma2-equivalent-learn-1"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "number",
-    "prompt": "أكمل",
-    "answer": 4,
-    "expr": "1/2 = ?/8",
-    "fline": {
-     "d": 8,
-     "mark": [
-      4
-     ],
-     "labels": true
-    },
-    "id": "g3ma2-equivalent-learn-2"
-   }
-  },
-  {
-   "type": "say",
-   "text": "ماذا يعني أنّ الكسرين متكافئان؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️"
-  },
-  {
-   "type": "say",
    "text": "أضعُ الرقمَ المناسبَ لأحصلَ على كسرين متكافئين.",
    "title": "أَتَحَقَّقُ مِنْ فَهْمي",
    "emoji": "✅"
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "number",
-    "prompt": "أكمل",
-    "answer": 4,
-    "expr": "2/3 = ?/6",
-    "frac": {
-     "shape": "rect",
-     "parts": 6,
-     "shaded": [
-      0,
-      1,
-      2,
-      3
-     ]
-    },
-    "id": "g3ma2-equivalent-check-1"
-   }
   },
   {
    "type": "question",
@@ -421,7 +813,8 @@
       2
      ]
     },
-    "id": "g3ma2-equivalent-check-2"
+    "id": "g3ma2-equivalent-check-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -435,7 +828,8 @@
      "d": 8,
      "labels": true
     },
-    "id": "g3ma2-equivalent-check-3"
+    "id": "g3ma2-equivalent-check-3",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -445,32 +839,12 @@
    "emoji": "🔍"
   },
   {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "أيُّ الكسورِ مختلف؟",
-    "options": [
-     {
-      "text": "1/2"
-     },
-     {
-      "text": "6/8"
-     },
-     {
-      "text": "3/4"
-     }
-    ],
-    "answer": 0,
-    "explain": "6/8 = 3/4، أمّا 1/2 فلا يساويهما.",
-    "id": "g3ma2-equivalent-problem-1"
-   }
-  },
-  {
    "type": "say",
    "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
    "title": "تَمارينُ إضافِيَّةٌ",
    "emoji": "⭐",
-   "dialect": "jo"
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
   },
   {
    "type": "question",
@@ -489,7 +863,8 @@
       3
      ]
     },
-    "id": "g3ma2-equivalent-ex-1"
+    "id": "g3ma2-equivalent-ex-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -499,7 +874,8 @@
     "prompt": "أكمل",
     "answer": 8,
     "expr": "4/5 = ?/10",
-    "id": "g3ma2-equivalent-ex-2"
+    "id": "g3ma2-equivalent-ex-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -509,7 +885,8 @@
     "prompt": "أكمل",
     "answer": 2,
     "expr": "1/5 = ?/10",
-    "id": "g3ma2-equivalent-ex-3"
+    "id": "g3ma2-equivalent-ex-3",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -519,7 +896,8 @@
     "prompt": "أكمل",
     "answer": 2,
     "expr": "1/2 = ?/4",
-    "id": "g3ma2-equivalent-ex-4"
+    "id": "g3ma2-equivalent-ex-4",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -529,7 +907,8 @@
     "prompt": "أكمل",
     "answer": 4,
     "expr": "1/2 = ?/8",
-    "id": "g3ma2-equivalent-ex-5"
+    "id": "g3ma2-equivalent-ex-5",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -543,7 +922,8 @@
      "d": 6,
      "labels": true
     },
-    "id": "g3ma2-equivalent-ex-6"
+    "id": "g3ma2-equivalent-ex-6",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -557,7 +937,8 @@
      "d": 8,
      "labels": true
     },
-    "id": "g3ma2-equivalent-ex-7"
+    "id": "g3ma2-equivalent-ex-7",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -579,13 +960,6 @@
     "answer": 0,
     "id": "g3ma2-equivalent-ex-8"
    }
-  },
-  {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
   },
   {
    "type": "say",
@@ -660,14 +1034,16 @@
      "prompt": "أكمل",
      "answer": 2,
      "expr": "1/3 = ?/6",
-     "id": "g3ma2-equivalent-quiz-1"
+     "id": "g3ma2-equivalent-quiz-1",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "number",
      "prompt": "أكمل",
      "answer": 6,
      "expr": "3/4 = ?/8",
-     "id": "g3ma2-equivalent-quiz-2"
+     "id": "g3ma2-equivalent-quiz-2",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "choice",
@@ -700,13 +1076,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أضعُ أمامَ طفلي 6 ملاعق (3 كبيرة و 3 صغيرة)، وأطلبُ إليه ذكرَ كسرين متكافئين يمثّلانِ عددَ الملاعقِ الصغيرةِ في المجموعة."
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تكتشف الكسور التوائم.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

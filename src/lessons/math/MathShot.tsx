@@ -284,7 +284,8 @@ export default function MathShot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
               <div key={k} className="kv-pop grid place-items-center rounded-[3cqh] bg-white/75 p-[2cqh]" style={{ ...d(0.4 + k * 0.35), ...(it.e === "❓" ? { outline: ".7cqh dashed #ffd23f" } : {}) }}><ItemView it={it} scale={1.9} /></div>
             ))}
           </div>
-          {s.text && <span className="kv-pop kv-font rounded-[3cqh] px-[4cqh] text-[7.5cqh] font-extrabold text-white" style={{ background: p.hi, boxShadow: tileShadow, ...d(0.8 + (s.row?.length ?? 0) * 0.35) }}><MathText text={s.text} /></span>}
+          {s.text && (/^[^\u0600-\u06ff]*\d\/\d[^\u0600-\u06ff]*$/.test(s.text) ? <Big p={p} delay={0.8 + (s.row?.length ?? 0) * 0.35}><MathText text={s.text} /></Big>   /* a fraction of the set (no words): big */
+            : <span className="kv-pop kv-font rounded-[3cqh] px-[4cqh] text-[7.5cqh] font-extrabold text-white" style={{ background: p.hi, boxShadow: tileShadow, ...d(0.8 + (s.row?.length ?? 0) * 0.35) }}><MathText text={s.text} /></span>)}
         </div>
       );
     case "arr":
