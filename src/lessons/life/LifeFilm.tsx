@@ -33,6 +33,7 @@ import { SocInsert, SOC_KINDS, type SocProp } from "./SocInsert";
 import { IslInsert, ISL_KINDS, type IslProp } from "./IslInsert";
 import { IslInsert2, ISL2_KINDS, type Isl2Prop } from "./IslInsert2";
 import { EnInsert, EN_KINDS, type EnProp } from "./EnInsert";
+import { ArInsert, AR_KINDS, type ArProp } from "./ArInsert";
 import "./life.css";
 
 export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean; hl?: number; big?: boolean }
@@ -61,7 +62,7 @@ export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean
   /** data and chance: dot plots, bar graphs, Venn diagrams and Venn problems, spinner events (life/DataInsert.tsx) */
   | DataProp
   /** science: sorting baskets, cards, life cycles, keys, microscopes, flowers, plants, relationships, senses, measuring, changes (life/SciInsert.tsx) */
-  | SciProp | Sci2Prop | Sci3Prop | Sci4Prop | SocProp | IslProp | Isl2Prop | EnProp
+  | SciProp | Sci2Prop | Sci3Prop | Sci4Prop | SocProp | IslProp | Isl2Prop | EnProp | ArProp
   /** words written on the classroom's smart board while the teacher explains (class set only) */
   | { kind: "board"; lines: string[]; e?: string; hl?: string };
 export type LifeShot = {
@@ -70,7 +71,8 @@ export type LifeShot = {
   riders?: { who: Who; seat: 0 | 1 | 2 }[];                       // road set: who sits where in the car
   sign?: string;                                                  // road set: a road sign passes by
   who?: Who;                                                      // the speaker (none = narrator)
-  say: string; audio?: string; dialect?: "jo"; id?: string;
+  say: string; audio?: string; dialect?: "jo" | "fu"; id?: string;
+  nosub?: boolean;                                                // the words are on the screen already (a page being read): no subtitle
   cam?: "wide" | "two" | "close" | "push" | "pan" | "board";
   at?: number;                                                    // x the camera frames for two/close/push
   prop?: LifeProp;
@@ -199,7 +201,8 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
       {p && SOC_KINDS.includes(p.kind) && <SocInsert p={p as SocProp} t={t} dur={dur} />}
       {p && ISL_KINDS.includes(p.kind) && <IslInsert p={p as IslProp} t={t} dur={dur} />}
       {p && ISL2_KINDS.includes(p.kind) && <IslInsert2 p={p as Isl2Prop} t={t} dur={dur} />}
-          {p && EN_KINDS.includes(p.kind) && <EnInsert p={p as EnProp} t={t} dur={dur} />}
+      {p && EN_KINDS.includes(p.kind) && <EnInsert p={p as EnProp} t={t} dur={dur} />}
+      {p && AR_KINDS.includes(p.kind) && <ArInsert p={p as ArProp} t={t} dur={dur} />}
       {p?.kind === "odo" && p.big && (
         <g>
           <rect width="1600" height="900" fill="#0b0d10" opacity=".72" />
@@ -265,7 +268,7 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep 
         <div className="pointer-events-none absolute inset-x-0 top-0 z-[5] h-[7cqh] bg-black" />
         <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[5] h-[7cqh] bg-black" />
         <div className="pointer-events-none absolute inset-0 z-[4]" style={{ background: "radial-gradient(ellipse at center, transparent 58%, rgba(0,0,0,.38))" }} />
-        {(state === "play" || state === "pause") && (
+        {(state === "play" || state === "pause") && !sc.nosub && (
           <div key={`cc-${k}-${run}`} className="lf-sub pointer-events-none absolute inset-x-0 bottom-[9cqh] z-[6] flex justify-center px-[4cqh]">
             <p dir={/[\u0600-\u06FF]/.test(sc.say) ? "rtl" : "ltr"} className={`${main ? "max-w-[92%] text-[3.6cqh]" : "max-w-[88%] text-[4.1cqh]"} rounded-[1.6cqh] bg-black/70 px-[2.4cqh] py-[1.2cqh] text-center font-bold leading-snug text-white`}>
               {sc.who && <span className="me-[1.2cqh] rounded-full px-[1.4cqh] py-[0.2cqh] text-[3.2cqh] font-extrabold text-black" style={{ background: WHO_COLOR[sc.who] }}>{/[\u0600-\u06FF]/.test(sc.say) ? nameOf(sc.who, s.crew) : (s.crew === "b" ? EN_NAMES_B : EN_NAMES)[sc.who]}</span>}
@@ -350,12 +353,12 @@ export function ShotStill({ s, t, main }: { s: LifeShot; t: number; main?: boole
       </div>
       <div className="pointer-events-none absolute inset-x-0 top-0 z-[5] h-[7cqh] bg-black" />
       <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[5] h-[7cqh] bg-black" />
-      <div className="pointer-events-none absolute inset-x-0 bottom-[9cqh] z-[6] flex justify-center px-[4cqh]">
+      {!s.nosub && <div className="pointer-events-none absolute inset-x-0 bottom-[9cqh] z-[6] flex justify-center px-[4cqh]">
         <p dir="rtl" className={`${main ? "max-w-[92%] text-[3.6cqh]" : "max-w-[88%] text-[4.1cqh]"} rounded-[1.6cqh] bg-black/70 px-[2.4cqh] py-[1.2cqh] text-center font-bold leading-snug text-white`}>
           {s.who && <span className="me-[1.2cqh] rounded-full px-[1.4cqh] py-[0.2cqh] text-[3.2cqh] font-extrabold text-black" style={{ background: WHO_COLOR[s.who] }}>{nameOf(s.who, s.crew)}</span>}
           <Mixed text={s.say} />
         </p>
-      </div>
+      </div>}
     </div>
   );
 }
