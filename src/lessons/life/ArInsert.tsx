@@ -282,7 +282,7 @@ function Naskh({ p, u, t }: { p: Extract<ArProp, { kind: "naskh" }>; u: number; 
     <rect x={230} y={top - 30} width={1140} height={604 - top + 30} rx={18} fill="#fffdf6" stroke="#e7dcc4" strokeWidth="3" />
     {Array.from({ length: Math.min(3, Math.max(...rows.map((x) => (x.y - top - 70) / 150)) + 1) }, (_, k) => k).filter((k) => top + 70 + k * 150 + fs * 0.32 < 600).map((k) => <g key={k}><line x1={250} y1={top + 70 + k * 150 + fs * 0.32} x2={1350} y2={top + 70 + k * 150 + fs * 0.32} stroke={RED} strokeWidth="2" opacity=".45" />
       <line x1={250} y1={top + 70 + k * 150 - fs * 0.5} x2={1350} y2={top + 70 + k * 150 - fs * 0.5} stroke="#93c5fd" strokeWidth="1.5" strokeDasharray="8 6" opacity=".7" /></g>)}
-    {p.letter && <g><circle cx={400} cy={top + 140} r={110} fill="#fef3c7" stroke={GOLD} strokeWidth="4" /><T x={400} y={top + 130} s={150} c={ORANGE} w={400} font={NASKH}>{p.letter}</T></g>}
+    {p.letter && <g><circle cx={400} cy={top + 140} r={110} fill="#fef3c7" stroke={GOLD} strokeWidth="4" /><T x={400} y={top + 130} s={[150, 150, 78, 70][Math.min(3, p.letter.replace(/\s/g, "").length)]} c={ORANGE} w={400} font={NASKH}>{p.letter}</T></g>}
     {rows.map((r) => {
       const f = clamp((u - ap(r.i)) / (0.6 / n)), id = `ar-nk-${r.i}`, ex = r.x - r.wd * f;
       return <g key={r.i} opacity={f > 0 ? 1 : 0}>
