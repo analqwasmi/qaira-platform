@@ -14,6 +14,9 @@ const L = (lang: "ar" | "en", ar: string, en: string) => (lang === "ar" ? ar : e
 const AR_DIGITS = (n: number) => n.toLocaleString("ar-EG");
 export const ayahUrl = (s: number, a: number) => `/lessons/quran/${String(s).padStart(3, "0")}${String(a).padStart(3, "0")}.mp3`;
 export const QFONT = { fontFamily: '"Amiri Quran", "Noto Naskh Arabic", serif' } as const;
+/** The Mushaf text writes the open tanween as the King Fahd complex does (U+0657 fathatan, U+065E dammatan, U+0656
+ *  kasratan); Amiri Quran draws them at U+08F0–U+08F2, and has no glyph for U+065E at all (it showed as boxes). */
+export const qshow = (t: string) => t.replace(/\u0657/g, "\u08F0").replace(/\u065E/g, "\u08F1").replace(/\u0656/g, "\u08F2");
 
 /** A full recitation of every ayah (Al-Husary), used for ayahs the lesson has no recording of yet. */
 const fullUrl = (s: number, a: number) => `https://everyayah.com/data/Husary_128kbps/${String(s).padStart(3, "0")}${String(a).padStart(3, "0")}.mp3`;

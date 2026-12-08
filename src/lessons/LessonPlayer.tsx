@@ -7,7 +7,7 @@ import { allQuestions, reviewable } from "./schema";
 import QuestionView, { SpeakButton } from "./Question";
 import { speak, stopSpeaking } from "./speak";
 import AnimStep from "./AnimVideo";
-import { QuranStepView } from "./quran/Quran";
+import { QuranStepView, qshow } from "./quran/Quran";
 import { LabStepView } from "./science/Labs";
 import SongStep from "./SongVideo";
 import LifeFilm from "./life/LifeFilm";
@@ -62,7 +62,8 @@ function partsOf(steps: Step[]): { parts: MapPart[]; hello?: Extract<Step, { typ
 
 export default function LessonPlayer({ lesson, onComplete, lessonKey }: { lesson: Lesson; lessonKey?: string } & LabProps) {
   const lang = lesson.lang;
-  const steps = lesson.steps;
+  // the Mushaf's open tanween drawn with the glyphs the Quran font has (only these three marks change)
+  const steps = useMemo(() => { const js = JSON.stringify(lesson.steps); return /[\u0656\u0657\u065E]/.test(js) ? (JSON.parse(qshow(js)) as Step[]) : lesson.steps; }, [lesson.steps]);
   const { parts, hello, title } = useMemo(() => partsOf(steps), [steps]);
   const [mode, setMode] = useState<"map" | "play">("map");
   const [cur, setCur] = useState(0);
