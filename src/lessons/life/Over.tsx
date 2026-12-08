@@ -22,7 +22,9 @@ const VAR = "(?<![a-zA-Z])[a-zA-Z](?![a-zA-Z])[²³]?";   // a one-letter variab
 const UNIT = "(?:\\s*(?:km|dm|cm|mm|min|mL|m|kg|g|ton|L|h|s)[²³]?(?![a-zA-Z]))?";   // 3 kg = 3000 g stays one run
 // an unknown (? or ؟) starts a run only when an operation follows it (؟ + 4000 = 7352); a question mark ending an
 // Arabic sentence stays as it is
-const OPD = `(?:${N}${UNIT}|□|${VAR}|[?؟](?=\\s*[−+×÷=<>]))`;
+// a clock time (6:48, 10:15 a.m.) and a.m./p.m. on their own are one piece too (split at the colon, 6:48 showed as 48:6)
+const TIME = "[0-9]{1,2}:[0-9]{2}(?![0-9])(?:\\s*[ap]\\.m\\.)?", AMPM = "(?<![a-zA-Z])[ap]\\.m\\.";
+const OPD = `(?:${TIME}|${N}${UNIT}|${AMPM}|□|${VAR}|[?؟](?=\\s*[−+×÷=<>]))`;
 // a sign may lead a run only at the start of a line (a line that goes on from the one above: ≈ 600 + 800 = 1400,
 // × 4 = 12); after a word (العلبة = 10 أقلام, 9 مئات + 4 مئات, أيُّ عددٍ ÷ 1) it stays a sign of its own
 const RUN = new RegExp(`((?:(?<=^\\s*)[−+×÷≈=]\\s*)?${OPD}(?:\\s*[-−+×÷=<>≠≈○؟?/→]\\s*(?:${OPD}|\\?|؟|…))*|[<>=≠≈](?=\\s|$))`);
