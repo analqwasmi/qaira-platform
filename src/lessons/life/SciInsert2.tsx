@@ -5,7 +5,11 @@
  *           "reflect" (smooth mirror or rough surface), "see" (how we see a lamp and a book), "moon" (the moon
  *           shines with the sun's light), "scope" (a periscope's two mirrors);
  *   shade:  "mat" (transparent, translucent, opaque: a star and its shadow), "sun" (a tree's shadow from morning to
- *           evening, or a sundial), "torch" (a torch nearer the toy makes a bigger shadow). */
+ *           evening, or a sundial), "torch" (a torch nearer the toy makes a bigger shadow);
+ *   globe:  "spin" (the Earth seen from above its north pole turns once a day: the half facing the sun has day),
+ *           "sky" (the sun seems to cross the sky from east to west over Amman), "orbit" (a year round the sun with a
+ *           tilted axis; lab = name the seasons), "rays" (a torch upright or slanted on squared paper), "halves" (the
+ *           tilted Earth: a long day in Amman, a short one in Cape Town), "sling" (a ball on a string models the moon). */
 import { BLUE, clamp, ease, ORANGE, Panel, TEAL } from "./MulInsert";
 import { GREEN, INK, Pill, PURPLE, RED } from "./GeoInsert";
 import { Emo } from "./SciArt";
@@ -13,8 +17,9 @@ import { Emo } from "./SciArt";
 type ET = { e: string; t: string };
 export type Sci2Prop =
   | { kind: "beam"; phase: "holes" | "tube" | "reflect" | "see" | "moon" | "scope" }
-  | { kind: "shade"; phase: "mat" | "sun" | "torch"; obj?: "tree" | "dial"; d?: number[] };
-export const SCI2_KINDS = ["beam", "shade"];
+  | { kind: "shade"; phase: "mat" | "sun" | "torch"; obj?: "tree" | "dial"; d?: number[] }
+  | { kind: "globe"; phase: "spin" | "sky" | "orbit" | "rays" | "halves" | "sling"; lab?: boolean };
+export const SCI2_KINDS = ["beam", "shade", "globe"];
 
 const YEL = "#fde047", GLOW = "#fef08a";
 const at = (u: number, a: number, d = 0.06) => ease((u - a) / d);
@@ -265,12 +270,152 @@ function Shade({ phase, obj = "tree", d, u, t }: { phase: string; obj?: string; 
   </g>;
 }
 
+/* ---------------------------------------------------------------- globe */
+const LAND: [number, number, number][] = [[0.55, 0.3, 0.2], [0.35, -1.2, 0.26], [0.7, 2.2, 0.22], [0.25, 1.1, 0.16], [0.62, -2.4, 0.18], [0.8, -0.4, 0.12]];
+const Sun = ({ x, y, r = 80, t = 0 }: { x: number; y: number; r?: number; t?: number }) => <g>
+  <circle cx={x} cy={y} r={r * 1.9} fill="#fbbf24" opacity=".12" /><circle cx={x} cy={y} r={r * 1.35 + Math.sin(t * 3) * 3} fill="#fbbf24" opacity=".22" />
+  <circle cx={x} cy={y} r={r} fill="#f59e0b" /><circle cx={x - r * 0.15} cy={y - r * 0.15} r={r * 0.78} fill="#fbbf24" />
+</g>;
+const Stars = ({ t, o = 1 }: { t: number; o?: number }) => <g opacity={o}>{Array.from({ length: 46 }, (_, i) => <circle key={i} cx={190 + ((i * 263) % 1220)} cy={135 + ((i * 97) % 470)} r={1.4 + (i % 3) * 0.8} fill="#fff" opacity={0.35 + 0.3 * Math.sin(t * 2 + i)} />)}</g>;
+function Globe({ phase, lab, u, t }: { phase: string; lab?: boolean; u: number; t: number }) {
+  if (phase === "spin") {
+    const C: [number, number] = [700, 390], R = 180, rot = clamp((u - 0.1) / 0.78), ang = -360 * rot, th = ((80 + ang) * Math.PI) / 180;
+    const mx = C[0] + R * 0.8 * Math.cos(th), my = C[1] + R * 0.8 * Math.sin(th), day = Math.cos(th) > 0, hrs = Math.round(24 * rot);
+    return <g>
+      <Dark /><Stars t={t} o={0.6} />
+      <Sun x={1330} y={390} r={90} t={t} />
+      {[-120, -60, 0, 60, 120].map((dy) => <line key={dy} x1={1220} y1={390 + dy * 0.8} x2={C[0] + R + 30} y2={C[1] + dy} stroke={GLOW} strokeWidth="3" opacity=".35" strokeDasharray="10 10" />)}
+      <defs><clipPath id="gl-c"><circle cx={C[0]} cy={C[1]} r={R} /></clipPath></defs>
+      <circle cx={C[0]} cy={C[1]} r={R} fill="#1d6fb8" />
+      <g clipPath="url(#gl-c)"><g transform={`rotate(${ang} ${C[0]} ${C[1]})`}>
+        {LAND.map(([r, a, s], i) => <ellipse key={i} cx={C[0] + R * r * Math.cos(a)} cy={C[1] + R * r * Math.sin(a)} rx={R * s} ry={R * s * 0.7} fill="#4c9a4a" transform={`rotate(${a * 40} ${C[0] + R * r * Math.cos(a)} ${C[1] + R * r * Math.sin(a)})`} />)}
+        <circle cx={C[0]} cy={C[1]} r={R * 0.16} fill="#f8fafc" opacity=".9" />
+      </g>
+        <path d={`M${C[0]} ${C[1] - R} A${R} ${R} 0 0 0 ${C[0]} ${C[1] + R}z`} fill="#020617" opacity=".62" /></g>
+      <circle cx={C[0]} cy={C[1]} r={R} fill="none" stroke="#93c5fd" strokeWidth="3" />
+      <path d={`M${C[0] - 60} ${C[1] - R - 26} a90 40 0 0 1 120 0`} stroke="#e2e8f0" strokeWidth="4" fill="none" /><path d="M0 0 L-14 -8 L-12 8z" fill="#e2e8f0" transform={`translate(${C[0] - 62} ${C[1] - R - 26}) rotate(110)`} />
+      <g transform={`translate(${mx} ${my})`}><circle r="16" fill={day ? "#facc15" : "#64748b"} stroke="#fff" strokeWidth="4" /><text y="1" fontSize="16" textAnchor="middle" dominantBaseline="central">⭐</text></g>
+      <Lbl x={C[0]} y={C[1] + R + 40} text={day ? "☀️ الأردنّ يواجهُ الشمس: نهار" : "🌙 الأردنّ في الجهةِ الأخرى: ليل"} fill={day ? "#b45309" : "#1e3a8a"} fs={21} o={at(u, 0.12)} />
+      <g transform="translate(300 250)" opacity={at(u, 0.02)}>
+        <circle r="62" fill="#1d6fb8" stroke="#93c5fd" strokeWidth="3" /><ellipse rx="62" ry="14" fill="none" stroke="#93c5fd" strokeWidth="2" opacity=".6" transform="rotate(23)" />
+        <line x1={-Math.sin(0.41) * -92} y1={-Math.cos(0.41) * 92} x2={Math.sin(0.41) * -92} y2={Math.cos(0.41) * 92} stroke="#fde68a" strokeWidth="4" strokeDasharray="8 6" />
+        <text x={46} y={-96} fontSize="18" fill="#fde68a" textAnchor="middle" fontWeight="800">القطبُ الشماليّ</text><text x={-46} y={104} fontSize="18" fill="#fde68a" textAnchor="middle" fontWeight="800">القطبُ الجنوبيّ</text>
+        <text x={0} y={136} fontSize="19" fill="#e2e8f0" textAnchor="middle" fontWeight="800">محورٌ وهميٌّ مائل</text>
+      </g>
+      <g opacity={at(u, 0.14)}><rect x={1090} y={540} width={300} height={56} rx="16" fill="#fff" />
+        <text x={1240} y={568} fontSize="24" fontWeight="900" fill={INK} textAnchor="middle" dominantBaseline="central">{`⏱️ ⁦${hrs}⁩ ساعة${hrs === 24 ? " = يومٌ كامل" : ""}`}</text></g>
+    </g>;
+  }
+  if (phase === "sky") {
+    const f = clamp((u - 0.06) / 0.72), th = Math.PI * f, sx = 800 + 560 * Math.cos(th), sy = 540 - 390 * Math.sin(th), nt = at(u, 0.8, 0.08);
+    const k = f < 0.2 ? 0 : f < 0.75 ? 1 : 2, top = ["#fb923c", "#38bdf8", "#f97316"][k], names = ["🌅 تشرقُ الشمسُ من الشرق", "☀️ عاليةٌ وقتَ الظهيرة", "🌇 تغربُ في الغرب"];
+    return <g>
+      <defs><linearGradient id="sk-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={top} /><stop offset="1" stopColor="#fde68a" /></linearGradient></defs>
+      <rect x={170} y={118} width={1260} height={504} rx="26" fill="url(#sk-g)" />
+      <rect x={170} y={118} width={1260} height={504} rx="26" fill="#0b1120" opacity={nt * 0.88} /><Stars t={t} o={nt} />
+      <path d={`M230 540 A570 395 0 0 1 1370 540`} stroke="#fff" strokeWidth="3" strokeDasharray="8 12" fill="none" opacity=".6" />
+      {f < 1 && <Sun x={sx} y={sy} r={40} t={t} />}
+      {nt > 0 && <g opacity={nt}><circle cx={1160} cy={220} r={34} fill="#e5e7eb" /><circle cx={1176} cy={210} r={30} fill="#0b1120" /></g>}
+      <path d="M170 545 L250 545 L250 470 L300 470 L300 500 L360 500 L360 440 L420 440 L420 505 L470 505 L470 455 L500 430 L530 455 L530 520 L600 520 L600 480 L660 480 L660 545 L740 545 L740 465 L800 465 L800 530 L880 530 L880 450 L905 420 L930 450 L930 540 L1000 540 L1000 490 L1060 490 L1060 520 L1130 520 L1130 470 L1190 470 L1190 545 L1260 545 L1260 500 L1320 500 L1320 545 L1430 545 L1430 622 L170 622z" fill="#334155" />
+      {Array.from({ length: 18 }, (_, i) => <rect key={i} x={262 + i * 64} y={482 + (i % 3) * 14} width="12" height="14" fill="#fde68a" opacity={nt * 0.9} />)}
+      <text x={1390} y={590} fontSize="26" fontWeight="900" fill="#fff" textAnchor="middle">شرق</text><text x={210} y={590} fontSize="26" fontWeight="900" fill="#fff" textAnchor="middle">غرب</text>
+      {nt < 0.5 ? <Lbl x={800} y={156} text={names[k]} fill={k === 1 ? BLUE : ORANGE} fs={22} /> : <Lbl x={800} y={156} text="🌙 يحلُّ الليل" fill="#1e3a8a" fs={22} o={nt} />}
+      <Lbl x={800} y={596} text="الشمسُ لا تدورُ حولَ الأرض: الأرضُ تدورُ من الغربِ إلى الشرق" fill={INK} fs={20} o={at(u, 0.86)} />
+    </g>;
+  }
+  if (phase === "orbit") {
+    const pr = clamp((u - 0.06) / 0.84), al = Math.PI - 2 * Math.PI * pr, ex = 800 + 470 * Math.cos(al), ey = 372 + 158 * Math.sin(al), tau = 0.41;
+    const days = Math.round(365 * pr), toSun = Math.atan2(372 - ey, 800 - ex), behind = Math.sin(al) < 0;
+    const spots: [number, number, number, string, string, string][] = [[0, 335, 470, "☀️ الصيف", "مائلٌ نحوَ الشمس: أشعّةٌ عموديّة، نهارٌ طويل", "#b45309"], [0.25, 800, 596, "🍂 الخريف", "", "#9a3412"], [0.5, 1265, 470, "❄️ الشتاء", "مائلٌ بعيداً عنها: أشعّةٌ مائلة، نهارٌ قصير", "#1e40af"], [0.75, 800, 150, "🌸 الربيع", "", "#9d174d"]];
+    const earth = <g transform={`translate(${ex} ${ey})`}>
+      <circle r="44" fill="#1d6fb8" /><ellipse cx="-8" cy="-10" rx="18" ry="12" fill="#4c9a4a" /><ellipse cx="14" cy="14" rx="12" ry="8" fill="#4c9a4a" />
+      <path d={`M${44 * Math.cos(toSun + Math.PI / 2)} ${44 * Math.sin(toSun + Math.PI / 2)} A44 44 0 0 0 ${44 * Math.cos(toSun - Math.PI / 2)} ${44 * Math.sin(toSun - Math.PI / 2)}z`} fill="#020617" opacity=".6" />
+      <line x1={-Math.sin(tau) * 70} y1={Math.cos(tau) * 70} x2={Math.sin(tau) * 70} y2={-Math.cos(tau) * 70} stroke="#fde68a" strokeWidth="4" />
+      <text x={Math.sin(tau) * 84} y={-Math.cos(tau) * 84} fontSize="18" fontWeight="900" fill="#fde68a" textAnchor="middle" dominantBaseline="central">ش</text>
+    </g>;
+    return <g>
+      <Dark /><Stars t={t} o={0.5} />
+      <ellipse cx={800} cy={372} rx={470} ry={158} fill="none" stroke="#94a3b8" strokeWidth="3" strokeDasharray="10 10" />
+      {behind && earth}<Sun x={800} y={372} r={72} t={t} />{!behind && earth}
+      <Lbl x={800} y={252} text="المدار: مسارُ الأرضِ حولَ الشمس" fill="#334155" fs={19} o={at(u, 0.04) * (lab ? 1 - at(u, 0.7) : 1)} />
+      <g opacity={at(u, 0.1)}><rect x={1130} y={134} width={280} height={52} rx="16" fill="#fff" />
+        <text x={1270} y={160} fontSize="23" fontWeight="900" fill={INK} textAnchor="middle" dominantBaseline="central">{`📅 ⁦${days}⁩ يوماً${days >= 365 ? " = سنة" : ""}`}</text></g>
+      {lab && spots.map(([p0, x, y, n, d, c], i) => <g key={i} opacity={at(pr, p0 - 0.02, 0.05)}>
+        <Pill x={x} y={y} w={n.length * 14 + 60} h={40} fill={c} fs={21}>{n}</Pill>
+        {d && <text x={x} y={y + 38} fontSize="17" fontWeight="800" fill="#e2e8f0" textAnchor="middle" dominantBaseline="central">{d}</text>}
+      </g>)}
+    </g>;
+  }
+  if (phase === "rays") {
+    const a1 = at(u, 0.08, 0.1), a2 = at(u, 0.44, 0.1), sheet = (cx: number) => <g>
+      <path d={`M${cx - 250} 520 L${cx - 190} 400 L${cx + 190} 400 L${cx + 250} 520z`} fill="#fff" stroke="#cbd5e1" strokeWidth="3" />
+      {Array.from({ length: 11 }, (_, i) => <line key={`v${i}`} x1={cx - 250 + i * 50} y1={520} x2={cx - 190 + i * 38} y2={400} stroke="#93c5fd" strokeWidth="1.5" />)}
+      {Array.from({ length: 5 }, (_, i) => { const y = 400 + i * 30, w = 190 + (i * 60) / 4; return <line key={`h${i}`} x1={cx - w} y1={y} x2={cx + w} y2={y} stroke="#93c5fd" strokeWidth="1.5" />; })}
+    </g>;
+    return <g>
+      <rect x={170} y={118} width={1260} height={504} rx="26" fill="#1e293b" />
+      {sheet(1080)}{sheet(520)}
+      <g opacity={a1}><path d="M1040 196 L1000 455 L1160 455 L1120 196z" fill={YEL} opacity=".28" />
+        <ellipse cx={1080} cy={458} rx={82} ry={26} fill={YEL} opacity=".95" />
+        <g transform="translate(1080 170)"><rect x={-22} y={-70} width={44} height={70} rx="8" fill="#475569" /><rect x={-30} y={-6} width={60} height={22} rx="6" fill="#94a3b8" /></g>
+        <Lbl x={1080} y={570} text="A عموديّ: ضوءٌ مركّزٌ في مساحةٍ صغيرة، تسخينٌ أشدّ" fill="#b45309" fs={19} /></g>
+      <g opacity={a2}><path d="M745 240 L330 470 L700 470 L775 285z" fill={YEL} opacity=".2" />
+        <ellipse cx={520} cy={466} rx={190} ry={44} fill={YEL} opacity=".55" />
+        <g transform="translate(770 250) rotate(58)"><rect x={-22} y={-70} width={44} height={70} rx="8" fill="#475569" /><rect x={-30} y={-6} width={60} height={22} rx="6" fill="#94a3b8" /></g>
+        <Lbl x={520} y={570} text="B مائل: الضوءُ نفسُه ينتشرُ في مساحةٍ أكبر، تسخينٌ أقلّ" fill="#1e40af" fs={19} /></g>
+      <Lbl x={800} y={152} text="☀️ الصيف: أشعّةٌ عموديّة  ·  ❄️ الشتاء: أشعّةٌ مائلة" fill={INK} fs={21} o={at(u, 0.8)} />
+    </g>;
+  }
+  if (phase === "halves") {
+    const O: [number, number] = [640, 380], R = 200, tau = 0.41, a: [number, number] = [Math.sin(tau), -Math.cos(tau)], pp: [number, number] = [Math.cos(tau), Math.sin(tau)];
+    const lat = (ph: number) => { const c: [number, number] = [O[0] + R * Math.sin(ph) * a[0], O[1] + R * Math.sin(ph) * a[1]], hl = R * Math.cos(ph), s0 = clamp((-Math.tan(ph) * Math.tan(tau) + 1) / 2) * 2 - 1;
+      const P = (s: number): [number, number] => [c[0] + s * hl * pp[0], c[1] + s * hl * pp[1]], hrs = (24 * Math.acos(Math.max(-1, Math.min(1, -Math.tan(ph) * Math.tan(tau))))) / Math.PI;
+      return { P, s0, hrs }; };
+    const am = lat(0.56), ct = lat(-0.59), g = at(u, 0.3, 0.12), h = at(u, 0.56, 0.12);
+    const band = (L: ReturnType<typeof lat>, o: number) => <g opacity={o}>
+      <line x1={L.P(-1)[0]} y1={L.P(-1)[1]} x2={L.P(L.s0)[0]} y2={L.P(L.s0)[1]} stroke="#1e3a8a" strokeWidth="9" strokeLinecap="round" />
+      <line x1={L.P(L.s0)[0]} y1={L.P(L.s0)[1]} x2={L.P(1)[0]} y2={L.P(1)[1]} stroke="#facc15" strokeWidth="9" strokeLinecap="round" /></g>;
+    return <g>
+      <Dark /><Stars t={t} o={0.5} />
+      <Sun x={1360} y={380} r={80} t={t} />
+      <defs><clipPath id="hv-c"><circle cx={O[0]} cy={O[1]} r={R} /></clipPath></defs>
+      <circle cx={O[0]} cy={O[1]} r={R} fill="#1d6fb8" />
+      <g clipPath="url(#hv-c)" transform={`rotate(23.5 ${O[0]} ${O[1]})`}>{LAND.slice(0, 4).map(([r, an, s], i) => <ellipse key={i} cx={O[0] + R * r * Math.cos(an)} cy={O[1] + R * r * Math.sin(an) * 0.8} rx={R * s} ry={R * s * 0.6} fill="#4c9a4a" />)}</g>
+      <path d={`M${O[0]} ${O[1] - R} A${R} ${R} 0 0 0 ${O[0]} ${O[1] + R}z`} fill="#020617" opacity=".6" />
+      <line x1={O[0] - a[0] * (R + 50)} y1={O[1] - a[1] * (R + 50)} x2={O[0] + a[0] * (R + 50)} y2={O[1] + a[1] * (R + 50)} stroke="#fde68a" strokeWidth="4" strokeDasharray="8 6" />
+      <line x1={O[0] - R * pp[0]} y1={O[1] - R * pp[1]} x2={O[0] + R * pp[0]} y2={O[1] + R * pp[1]} stroke="#e2e8f0" strokeWidth="2" opacity=".5" />
+      {band(am, g)}{band(ct, h)}
+      <Lbl x={O[0] + a[0] * (R + 70)} y={O[1] + a[1] * (R + 70) + 6} text="نصفُ الكرةِ الشماليّ مائلٌ نحوَ الشمس" fill="#b45309" fs={18} o={at(u, 0.1)} />
+      <g opacity={g}><circle cx={am.P(0.55)[0]} cy={am.P(0.55)[1]} r={11} fill="#ef4444" stroke="#fff" strokeWidth="3" />
+        <Lbl x={1040} y={250} text={`عمّان: صيفٌ ونهارٌ طويل (نحو ⁦${Math.round(am.hrs)}⁩ ساعة)`} fill="#b45309" fs={20} /></g>
+      <g opacity={h}><circle cx={ct.P(0.55)[0]} cy={ct.P(0.55)[1]} r={11} fill="#ef4444" stroke="#fff" strokeWidth="3" />
+        <Lbl x={1040} y={520} text={`كيب تاون: شتاءٌ ونهارٌ قصير (نحو ⁦${Math.round(ct.hrs)}⁩ ساعات)`} fill="#1e40af" fs={20} /></g>
+    </g>;
+  }
+  /* sling: a ball on a string goes round the hand like the moon round the Earth; let go, it flies off */
+  const H: [number, number] = [760, 380], r = 190, rel = 0.7, w = 2.4, tr = Math.max(0, Math.min(u, rel)), an = tr * w * 2 * Math.PI * 1.6;
+  const bx0 = H[0] + r * Math.cos(an), by0 = H[1] + r * Math.sin(an), fl = Math.max(0, u - rel) * 1400, tx = -Math.sin(an), ty = Math.cos(an);
+  const bx = bx0 + tx * fl, by = by0 + ty * fl, gone = u > rel;
+  return <g>
+    <rect x={170} y={118} width={1260} height={504} rx="26" fill="#eef2ff" />
+    <circle cx={H[0]} cy={H[1]} r={r} fill="none" stroke="#a5b4fc" strokeWidth="3" strokeDasharray="10 10" />
+    {!gone && <line x1={H[0]} y1={H[1]} x2={bx} y2={by} stroke="#78716c" strokeWidth="3" />}
+    {gone && <path d={`M${H[0]} ${H[1]} q${30} ${60} ${10} ${110}`} stroke="#78716c" strokeWidth="3" fill="none" />}
+    <Emo x={H[0]} y={H[1]} s={84}>✊</Emo>
+    <g transform={`translate(${Math.max(200, Math.min(1400, bx))} ${Math.max(140, Math.min(600, by))})`}><circle r="26" fill="#f5deb3" stroke="#c8a96e" strokeWidth="3" /><circle cx="-8" cy="-8" r="6" fill="#fff" opacity=".6" /></g>
+    <Lbl x={H[0]} y={H[1] + 80} text="يدي: الأرض" fill={BLUE} fs={19} o={at(u, 0.06)} />
+    <Lbl x={1150} y={190} text="كرةُ الفلّين: القمر، تدورُ في مدارٍ حولَ يدي" fill={PURPLE} fs={20} o={at(u, 0.12)} />
+    <Lbl x={1100} y={560} text="أفلتُّ الخيط: انطلقتِ الكرةُ بعيداً عن مدارِها" fill={RED} fs={20} o={at(u, rel + 0.04)} />
+  </g>;
+}
+
 export function SciInsert2({ p, t, dur }: { p: Sci2Prop; t: number; dur: number }) {
   const u = clamp(t / Math.max(1.5, dur * 0.88));
   return <g><Panel />{(() => {
     switch (p.kind) {
       case "beam": return <Beam phase={p.phase} u={u} t={t} />;
       case "shade": return <Shade phase={p.phase} obj={p.obj} d={p.d} u={u} t={t} />;
+      case "globe": return <Globe phase={p.phase} lab={p.lab} u={u} t={t} />;
     }
   })()}</g>;
 }
