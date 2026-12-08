@@ -112,6 +112,8 @@ function Street({ t }: { t: number }) {
 function Road({ t, riders, sign }: { t: number; riders?: { who: Who; seat: 0 | 1 | 2; talking?: boolean; crew?: Crew }[]; sign?: string }) {
   const far = (t * 18) % 1600, mid = (t * 90) % 1600, near = (t * 900) % 400;
   const signX = sign ? 1900 - ((t * 260) % 2600) : -999;
+  // a sign may have two lines ("أم الدامي\n1854 m"); its board grows to fit the longest line
+  const signL = (sign ?? "").split("\n"), signW = Math.max(160, Math.max(...signL.map((l) => l.length)) * 21 + 44);
   return (
     <g>
       <rect width="1600" height="900" fill="url(#lf-desert-sky)" />
@@ -131,8 +133,11 @@ function Road({ t, riders, sign }: { t: number; riders?: { who: Who; seat: 0 | 1
       {sign && (
         <g transform={`translate(${signX} 600)`}>
           <rect x="-6" y="0" width="12" height="110" fill="#8a8f96" /><rect x="64" y="0" width="12" height="110" fill="#8a8f96" />
-          <rect x="-40" y="-90" width="160" height="96" rx="10" fill="#1f6b3a" stroke="#fff" strokeWidth="5" />
-          <text x="40" y="-28" fill="#fff" fontSize="40" fontWeight="800" textAnchor="middle" style={{ fontFamily: "inherit" }}>{sign}</text>
+          <rect x={40 - signW / 2} y={-30 - signL.length * 48} width={signW} height={signL.length * 48 + 36} rx="10" fill="#1f6b3a" stroke="#fff" strokeWidth="5" />
+          {signL.map((l, i) => (
+            <text key={i} x="40" y={-36 - (signL.length - 1 - i) * 48} fill="#fff" fontSize="38" fontWeight="800" textAnchor="middle"
+              style={{ fontFamily: "inherit", direction: /[\u0600-\u06FF]/.test(l) ? "rtl" : "ltr", unicodeBidi: "isolate" }}>{l}</text>
+          ))}
         </g>
       )}
       <rect y="690" width="1600" height="210" fill="#4e5257" />

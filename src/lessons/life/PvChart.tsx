@@ -14,14 +14,21 @@ export type PvProp = {
   drop?: number;                 // drop: the house whose digit is lifted out (the zero)
   words?: [string, string];      // read: the thousands part and the ones part, as said; forms: the word form in [0]
   note?: string;                 // a line written under the chart
+  four?: boolean;                // grade 3: four houses only (ones … thousands, «ألوف»), no periods
 };
 
 const PLACES = ["آحاد", "عشرات", "مئات", "آحاد الألوف", "عشرات الألوف", "مئات الألوف"];
+const PLACES4 = ["آحاد", "عشرات", "مئات", "ألوف"];
 const TONE = ["#ff6b9a", "#2fb35a", "#3d8bff", "#f39c12", "#16a085", "#8e44ad"];
 const X0 = 230, CW = 190;                              // house p sits at x = X0 + (5 - p) * CW (hundred thousands on the left)
 const TOP = 100;                                       // the panel's top
 const BAND = TOP + 14, HEAD = BAND + 74, BOX = HEAD + 70, BOXH = 150, BELOW = BOX + BOXH;   // rows of the chart
 const cx = (p: number) => X0 + (5 - p) * CW + CW / 2;
+/** the houses of a chart: six (grade 4) or four (grade 3), centred on the panel */
+const houses = (four?: boolean) => {
+  const N = four ? 4 : 6, x0 = 800 - (N * CW) / 2;
+  return { N, cell: (q: number) => x0 + (N - 1 - q) * CW, mid: (q: number) => x0 + (N - 1 - q) * CW + CW / 2, places: four ? PLACES4 : PLACES, fs: (q: number, big: number, small: number) => (!four && q >= 3 ? small : big) };
+};
 const clamp = (v: number) => Math.max(0, Math.min(1, v));
 const ease = (v: number) => 1 - Math.pow(1 - clamp(v), 3);
 const T = ({ x, y, s, c = "#1d2b5c", w = 800, children, o = 1, a = "middle", ltr }: { x: number; y: number; s: number; c?: string; w?: number; children: ReactNode; o?: number; a?: "middle" | "start" | "end"; ltr?: boolean }) => (
@@ -66,15 +73,15 @@ function Cmp({ p, u }: { p: PvProp; u: number }) {
   const steps = longer ? 1 : (at < 0 ? top + 1 : top - at + 1);   // houses the light visits
   const scan = clamp(u * 1.6) * steps;                               // 0 … steps
   const H0 = TOP + 30, RA = H0 + 74, RH = 116, RB = RA + RH + 40;
-  const cell = (q: number) => X0 + (5 - q) * CW;
+  const { N, cell, mid: cx, places, fs } = houses(p.four);
   const out: ReactNode[] = [];
-  for (let q = 0; q < 6; q++) {
+  for (let q = 0; q < N; q++) {
     const used = q <= top, k = top - q;                              // k = visiting order from the left
     const visited = !longer && scan > k, here = !longer && Math.floor(scan) === k && scan < steps, hit = visited && q === at;
     const extra = longer && q > Math.min(a.length, b.length) - 1 && q <= top;
     out.push(<g key={q} opacity={used ? 1 : 0.25}>
       <rect x={cell(q) + 8} y={H0} width={CW - 16} height={56} rx="12" fill={TONE[q]} />
-      <T x={cx(q)} y={H0 + 28} s={q >= 3 ? 24 : 30} c="#fff">{PLACES[q]}</T>
+      <T x={cx(q)} y={H0 + 28} s={fs(q, 30, 24)} c="#fff">{places[q]}</T>
       {(here || hit || (extra && u > 0.2)) && <rect x={cell(q) + 4} y={RA - 10} width={CW - 8} height={RB + RH - RA + 20} rx="20" fill={hit || extra ? "#ffb020" : "#7fb2ff"} opacity=".28" />}
       {[RA, RB].map((y, r) => <rect key={r} x={cell(q) + 8} y={y} width={CW - 16} height={RH} rx="16" fill="#fff" stroke={TONE[q]} strokeWidth={hit || (extra && u > 0.2) ? 9 : 4} />)}
       {q < a.length && <T x={cx(q)} y={RA + RH / 2} s={86} w={900} c="#14213d">{a[q]}</T>}
@@ -87,7 +94,7 @@ function Cmp({ p, u }: { p: PvProp; u: number }) {
   return (
     <g>
       {out}
-      <rect x={X0 + 3 * CW - 3} y={H0} width="6" height={RB + RH - H0} fill="#14213d" opacity=".5" />
+      {N === 6 && <rect x={X0 + 3 * CW - 3} y={H0} width="6" height={RB + RH - H0} fill="#14213d" opacity=".5" />}
       <g opacity={done}>
         <rect x={330} y={RB + RH + 30} width={940} height={96} rx="24" fill="#fff8e1" stroke="#f0c75e" strokeWidth="4" />
         <T x={800} y={RB + RH + 78} s={62} w={900} c="#14213d" ltr>{`${p.n}  ${sym}  ${p.m}`}</T>
@@ -104,14 +111,14 @@ function Rnd({ p, u }: { p: PvProp; u: number }) {
   const r = Math.round(p.n / to) * to, b = String(r).split("").reverse().map(Number);
   const up = a[at - 1] >= 5, top = Math.max(a.length, b.length) - 1, tone = up ? "#c2410c" : "#2563eb";
   const H0 = TOP + 30, RA = H0 + 74, RH = 104, RB = RA + RH + 92;
-  const cell = (q: number) => X0 + (5 - q) * CW;
+  const { N, cell, mid: cx, places, fs } = houses(p.four);
   const line = ease((u - 0.05) * 6), look = ease((u - 0.2) * 5), write = (q: number) => ease((u - 0.42 - (top - q) * 0.035) * 6);
   const out: ReactNode[] = [];
-  for (let q = 0; q < 6; q++) {
+  for (let q = 0; q < N; q++) {
     const used = q <= top, isAt = q === at, isLook = q === at - 1, right = q < at;
     out.push(<g key={q} opacity={used ? 1 : 0.25}>
       <rect x={cell(q) + 8} y={H0} width={CW - 16} height={56} rx="12" fill={TONE[q]} />
-      <T x={cx(q)} y={H0 + 28} s={q >= 3 ? 24 : 30} c="#fff">{PLACES[q]}</T>
+      <T x={cx(q)} y={H0 + 28} s={fs(q, 30, 24)} c="#fff">{places[q]}</T>
       {isLook && <rect x={cell(q) + 4} y={RA - 8} width={CW - 8} height={RH + 16} rx="20" fill={tone} opacity={0.3 * look} />}
       {[RA, RB].map((y, k) => <rect key={k} x={cell(q) + 8} y={y} width={CW - 16} height={RH} rx="16" fill="#fff" stroke={TONE[q]} strokeWidth={isAt ? 8 : 4} />)}
       {q < a.length && <T x={cx(q)} y={RA + RH / 2} s={80} w={900} c={isAt ? "#c2410c" : "#14213d"}>{a[q]}</T>}
@@ -124,7 +131,7 @@ function Rnd({ p, u }: { p: PvProp; u: number }) {
   return (
     <g>
       {out}
-      <rect x={X0 + 3 * CW - 3} y={H0} width="6" height={RB + RH - H0} fill="#14213d" opacity=".5" />
+      {N === 6 && <rect x={X0 + 3 * CW - 3} y={H0} width="6" height={RB + RH - H0} fill="#14213d" opacity=".5" />}
       <g opacity={look}>
         <path d={`M${lx} ${gy + 6} Q ${mid} ${gy + 40} ${ax} ${gy + 6}`} fill="none" stroke={tone} strokeWidth="6" strokeLinecap="round" />
         <path d={`M${ax} ${gy + 4} l-6 18 l18 -6 z`} fill={tone} />
@@ -164,14 +171,15 @@ export function PvChart({ p, t, dur }: { p: PvProp; t: number; dur: number }) {
   /* periods: the ones period lights first, then the thousands period; read: the thousands period first */
   const lit = (q: number) => p.phase === "periods" ? (period(q) === 0 ? u > 0.15 && u < 0.6 : u >= 0.6) : p.phase === "read" ? (period(q) === 1 ? u < 0.55 : u >= 0.55) : hl.has(q);
   const dropU = p.phase === "drop" ? clamp((u - 0.25) / 0.5) : 0;
+  const { N, cell, mid: cx, places, fs } = houses(p.four);
 
   const cells: ReactNode[] = [];
-  for (let q = 0; q < 6; q++) {
-    const b = built(q), x = X0 + (5 - q) * CW, on = lit(q), dim = anyHl && !on;
+  for (let q = 0; q < N; q++) {
+    const b = built(q), x = cell(q), on = lit(q), dim = anyHl && !on;
     cells.push(
       <g key={q} opacity={b * (dim ? 0.35 : 1)} transform={`translate(${cx(q)} ${BOX}) scale(${0.6 + 0.4 * b}) translate(${-cx(q)} ${-BOX})`}>
         <rect x={x + 8} y={HEAD} width={CW - 16} height={62} rx="14" fill={TONE[q]} />
-        <T x={cx(q)} y={HEAD + 31} s={q >= 3 ? 27 : 33} c="#fff">{PLACES[q]}</T>
+        <T x={cx(q)} y={HEAD + 31} s={fs(q, 33, 27)} c="#fff">{places[q]}</T>
         <rect x={x + 8} y={BOX} width={CW - 16} height={BOXH} rx="18" fill="#fff" stroke={TONE[q]} strokeWidth={on ? 10 : 5} />
         {on && <rect x={x + 8} y={BOX} width={CW - 16} height={BOXH} rx="18" fill={TONE[q]} opacity=".12" />}
       </g>,
@@ -251,9 +259,9 @@ export function PvChart({ p, t, dur }: { p: PvProp; t: number; dur: number }) {
   return (
     <g transform={short ? "translate(0 90)" : undefined}>
       {panel(short ? BELOW - TOP + 34 + (p.note ? 70 : 0) : 540)}
-      {band(3, "دورةُ الألوف", "#b45309", "#fff3df")}
-      {band(0, "دورةُ الآحاد", "#1d4ed8", "#e7f0ff")}
-      <rect x={X0 + 3 * CW - 3} y={BAND} width="6" height={BELOW - BAND} fill="#14213d" opacity={built(3)} />
+      {N === 6 && band(3, "دورةُ الألوف", "#b45309", "#fff3df")}
+      {N === 6 && band(0, "دورةُ الآحاد", "#1d4ed8", "#e7f0ff")}
+      {N === 6 && <rect x={X0 + 3 * CW - 3} y={BAND} width="6" height={BELOW - BAND} fill="#14213d" opacity={built(3)} />}
       {cells}
       {ds}
       {values}

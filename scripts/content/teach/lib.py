@@ -34,11 +34,12 @@ def B(who, say, lines, e=None, hl=None, p="", stop=None, dur=None, cam="board"):
     return s
 
 
-def PV(who, say, n, phase, hl=None, drop=None, words=None, note=None, stop=None, dur=None, m=None, set="class"):
-    """the place-value chart insert (filmed over the set; phase "cmp" compares n with m house by house)"""
+def PV(who, say, n, phase, hl=None, drop=None, words=None, note=None, stop=None, dur=None, m=None, set="class", four=False):
+    """the place-value chart insert (filmed over the set; phase "cmp" compares n with m house by house; four=True: the
+    grade-3 chart of four houses, ones … thousands)"""
     s = S(set, who, say, stop=stop, dur=dur)
     s["prop"] = dict(kind="pv", n=n, phase=phase, **({"m": m} if m is not None else {}), **({"hl": hl} if hl is not None else {}), **({"drop": drop} if drop is not None else {}),
-                     **({"words": list(words)} if words else {}), **({"note": note} if note else {}))
+                     **({"words": list(words)} if words else {}), **({"note": note} if note else {}), **({"four": True} if four else {}))
     return s
 
 
