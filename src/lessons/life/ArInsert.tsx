@@ -236,8 +236,9 @@ function Form({ p, u, t }: { p: Extract<ArProp, { kind: "form" }>; u: number; t:
   const fs0 = n > 6 ? 21 : 24;
   const blocks = P.map((x, i) => { const big = i === 0 && (look === "card" || look === "ad" || look === "sign" || look === "board" || look === "note"); const fs = big ? fs0 + 10 : fs0;
     return { ls: wrap(x.t, Math.floor((W - 70) / (fs * 0.5))), fs, big }; });
-  const H = blocks.reduce((s, b) => s + b.ls.length * b.fs * 1.5 + 16, 0), scale = Math.min(1, 400 / H);
-  let y = 330 - (H * scale) / 2 + 24;
+  const top = 110 + (p.title ? 70 : 20), bh = 430 - (p.title ? 50 : 0);
+  const H = blocks.reduce((s, b) => s + b.ls.length * b.fs * 1.5 + 16, 0), scale = Math.min(1, (bh - 56) / H);
+  let y = top + bh / 2 - (H * scale) / 2 + 8;
   const paper: Record<string, [string, string]> = { card: ["#fffaf0", GOLD], ad: ["#fff3c4", ORANGE], sign: ["#ffffff", BLUE], board: ["#14532d", "#7c5a3a"], letter: ["#ffffff", "#cbd5e1"], para: ["#ffffff", "#cbd5e1"], note: ["#fef9c3", "#eab308"] };
   const [bg, fr] = paper[look], ink = look === "board" ? "#f8fafc" : INK;
   return <g>
