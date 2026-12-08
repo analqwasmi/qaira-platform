@@ -25,6 +25,7 @@ import { DecInsert, type DecProp } from "./DecInsert";
 import { AlgInsert, type AlgProp } from "./AlgInsert";
 import { MeasInsert, type MeasProp } from "./MeasInsert";
 import { DataInsert, type DataProp } from "./DataInsert";
+import { SciInsert, SCI_KINDS, type SciProp } from "./SciInsert";
 import "./life.css";
 
 export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean; hl?: number; big?: boolean }
@@ -52,6 +53,8 @@ export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean
   | MeasProp
   /** data and chance: dot plots, bar graphs, Venn diagrams and Venn problems, spinner events (life/DataInsert.tsx) */
   | DataProp
+  /** science: sorting baskets, cards, life cycles, keys, microscopes, flowers, plants, relationships, senses, measuring, changes (life/SciInsert.tsx) */
+  | SciProp
   /** words written on the classroom's smart board while the teacher explains (class set only) */
   | { kind: "board"; lines: string[]; e?: string; hl?: string };
 export type LifeShot = {
@@ -163,6 +166,7 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
       {(p?.kind === "pat" || p?.kind === "iom" || p?.kind === "spat" || p?.kind === "expr" || p?.kind === "bal") && <AlgInsert p={p} t={t} dur={dur} />}
       {(p?.kind === "conv" || p?.kind === "ucmp" || p?.kind === "jug" || p?.kind === "tclock" || p?.kind === "perim" || p?.kind === "area") && <MeasInsert p={p} t={t} dur={dur} />}
       {(p?.kind === "dotp" || p?.kind === "bars" || p?.kind === "venn" || p?.kind === "vennq" || p?.kind === "chance") && <DataInsert p={p} t={t} dur={dur} />}
+      {p && SCI_KINDS.includes(p.kind) && <SciInsert p={p as SciProp} t={t} dur={dur} />}
       {p?.kind === "odo" && p.big && (
         <g>
           <rect width="1600" height="900" fill="#0b0d10" opacity=".72" />

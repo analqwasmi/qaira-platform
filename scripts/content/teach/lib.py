@@ -98,11 +98,12 @@ def q(**k):
     return dict(type="question", q=k)
 
 
-def practice(add=(), drop=(), drop_titles=()):
+def practice(add=(), drop=(), drop_titles=(), keep_says=None):
     """the usual practice after a lesson film: greeting, film, the life film, then `add` (new exercises: say cards that
     head them and question steps), then the book's exercises and activities without its explanation cards
     («أستكشف / أتعلّم / أتحدّث», «جاهز للاختبار؟», «أحسنت»), without the questions the film asks as stops, and without
-    the question ids in `drop` (and the say cards titled `drop_titles`). Idempotent: what it adds is dropped and added again on every run."""
+    the question ids in `drop` (and the say cards titled `drop_titles`). keep_says=("ألعبُ وأتعلّم",) drops every other book
+    say card (science: no text pages after the film). Idempotent: what it adds is dropped and added again on every run."""
     add = list(add)
     own_ids = {s["q"]["id"] for s in add if s["type"] == "question"} | set(drop)
     own_titles = {s["title"] for s in add if s["type"] == "say"} | set(drop_titles)
@@ -115,6 +116,7 @@ def practice(add=(), drop=(), drop_titles=()):
         for s in steps[1:]:
             if s["type"] in ("life", "film"): continue
             if s["type"] == "say" and (any(k in s.get("title", "") for k in EXPLAIN) or s.get("title") in own_titles): continue
+            if s["type"] == "say" and keep_says is not None and s.get("title") not in keep_says: continue
             if s["type"] == "question" and s["q"].get("id") in own_ids | stops: continue
             if s.get("id") in own_ids: continue            # a bare question added by mistake on an earlier run
             rest.append(s)

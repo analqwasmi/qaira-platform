@@ -113,6 +113,11 @@ export type Question =
   | (QBase & { type: "tally"; rows: { e: string; t: string; n: number }[] })     // count the pictures and draw each row's tally marks
   | (QBase & { type: "iotable"; rule: string; head: [string, string]; rows: [number, number][]; hide: number[] }) // complete the outputs of the machine
   | (QBase & { type: "barset"; title?: string; rows: { e?: string; t: string; n: number }[]; step?: number; max?: number; horiz?: boolean }) // draw the bars
+  /* ---- science (src/lessons/science/SciQ.tsx), on the film drawings ---- */
+  | (QBase & { type: "label"; fig: "flower" | "head"; tags: { k: string; t: string }[] })   // tap a name, then its place on the drawing
+  | (QBase & { type: "spot"; fig: "flower" | "head"; answer: string; choices?: string[] })   // tap the right part of the drawing
+  | (QBase & { type: "ring"; items: string[]; hub?: string })                                // a life cycle: tap the stages in order round the ring
+  | (QBase & { type: "cylq"; v0: number; v1: number; e: string; n?: number; max?: number; options: string[]; answer: number }) // sink it, read the cylinder, choose its volume
   /* ---- Islamic education (src/lessons/quran) ---- */
   /* ---- voice (src/lessons/voice) ---- */
   | (QBase & { type: "saynum"; n: number; readAudio?: string })                  // read the number aloud; the recogniser checks it place by place

@@ -14,6 +14,7 @@ import { BinsQ } from "./games/Bins";
 import { PopQ } from "./games/Pop";
 import { SpellQ } from "./games/Spell";
 import { SayItQ } from "./games/SayIt";
+import { SciQ } from "./science/SciQ";
 
 type Props = { q: Question; lang: "ar" | "en"; onDone: (firstTry: boolean) => void; autoSpeak?: boolean };
 
@@ -134,6 +135,8 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
     body = <SpellQ q={q} done={solved || reveal} onRight={right} />;
   } else if (q.type === "sayit") {
     body = <SayItQ q={q} done={solved || reveal} onRight={right} />;
+  } else if (q.type === "label" || q.type === "spot" || q.type === "ring" || q.type === "cylq") {
+    body = <SciQ q={q} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
   } else if (q.type === "trace") {
     body = <TraceQ letter={q.letter} lang={lang} onRight={right} onWrong={() => wrong()} />;
   } else {
@@ -146,7 +149,7 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
         <SpeakButton text={q.say ?? q.prompt} lang={lang} audio={q.audio} />
         <h3 className="pt-2 text-2xl leading-snug md:text-3xl"><MathText text={q.prompt} /></h3>
       </div>
-      {(q.image || (q.emoji && !["count", "tapcount", "number", "tenframe", "compare", "position", "share", "array", "drill", "colmul", "longdiv", "cells", "fracline", "barset", "vennsort", "bagfill", "fshade", "fracin", "dshade", "decin", "dotset", "seqfill", "iotable"].includes(q.type))) && (
+      {(q.image || (q.emoji && !["count", "tapcount", "number", "tenframe", "compare", "position", "share", "array", "drill", "colmul", "longdiv", "cells", "fracline", "barset", "vennsort", "bagfill", "fshade", "fracin", "dshade", "decin", "dotset", "seqfill", "iotable", "cylq"].includes(q.type))) && (
         <div className="mt-5 flex justify-center">{q.image ? <img src={q.image} alt="" className="max-h-56 rounded-2xl object-contain" /> : <span className={[...(q.emoji ?? "")].length > 6 ? "max-w-xl text-center text-4xl leading-snug tracking-widest" : "text-7xl"}>{q.emoji}</span>}</div>
       )}
       {q.model !== undefined && q.type !== "blocks" && <div className="mt-5"><Blocks tens={Math.floor(q.model / 10)} ones={q.model % 10} /></div>}
