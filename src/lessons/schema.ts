@@ -38,7 +38,7 @@ export type Measure = { kind: "len" | "mass" | "cap"; items: { e: string; v: num
 /** Data handling: a titled table of rows (picture, label, count). With sym it is drawn as a pictograph (one sym per unit). */
 export type DataChart = { title: string; sym?: string; rows: { e: string; t: string; n: number }[]; key?: string };
 /** Grade 3: a square grid with cells (index r*C+c) shaded and outlined. */
-export type G3Grid = { R: number; C: number; cells: number[]; color?: string };
+export type G3Grid = { R: number; C: number; cells: number[]; color?: string; cells2?: number[]; color2?: string }; // cells2: a second part in color2 (3 × 14 = 3 × 10 + 3 × 4)
 /** Grade 3: a bar graph (vertical, or horiz), one bar per row, the axis in steps. */
 export type G3Bars = { title?: string; rows: { e?: string; t: string; n: number }[]; step?: number; max?: number; horiz?: boolean };
 /** Grade 3: a Venn diagram: left only, both, right only, and outside. */

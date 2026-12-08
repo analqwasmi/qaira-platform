@@ -162,14 +162,14 @@ const perimOf = (set: Set<number>, R: number, C: number) => {
   return p;
 };
 export function GridView({ g, big, delay, onTap, on }: { g: G3Grid; big?: boolean; delay?: number; onTap?: (k: number) => void; on?: Set<number> }) {
-  const set = on ?? new Set(g.cells), { R, C } = g, u = big ? `${Math.min(8, 56 / R, 110 / C)}cqh` : `min(2.4rem, ${80 / C}vw)`;
-  const order = [...set].sort((x, y) => x - y);
+  const set = on ?? new Set(g.cells), set2 = new Set(on ? [] : g.cells2 ?? []), { R, C } = g, u = big ? `${Math.min(8, 56 / R, 110 / C)}cqh` : `min(2.4rem, ${80 / C}vw)`;
+  const order = [...set, ...set2].sort((x, y) => x - y), part = (n: number) => (set.has(n) ? 1 : set2.has(n) ? 2 : 0);
   return (
     <div className="mx-auto grid w-fit bg-[#c9d6e8] p-[1px]" dir="ltr" style={{ gridTemplateColumns: `repeat(${C}, ${u})`, gap: "1px" }}>
       {[...Array(R * C)].map((_, k) => {
-        const s = set.has(k), b = (n: number, edge: boolean) => (s && (edge || !set.has(n)) ? "3px solid #1d1b3a" : undefined);
+        const pk = part(k), s = pk > 0, b = (n: number, edge: boolean) => (s && (edge || part(n) !== pk) ? "3px solid #1d1b3a" : undefined);
         const i = Math.floor(k / C), j = k % C;
-        const st: React.CSSProperties = { height: u, background: s ? (g.color ?? "#ffc53d") : "#fff", borderTop: b(k - C, i === 0), borderBottom: b(k + C, i === R - 1), borderLeft: b(k - 1, j === 0), borderRight: b(k + 1, j === C - 1),
+        const st: React.CSSProperties = { height: u, background: pk === 2 ? (g.color2 ?? "#3ccf6e") : s ? (g.color ?? "#ffc53d") : "#fff", borderTop: b(k - C, i === 0), borderBottom: b(k + C, i === R - 1), borderLeft: b(k - 1, j === 0), borderRight: b(k + 1, j === C - 1),
           ...(s ? pop(delay, order.indexOf(k), 0.12) : {}) };
         return onTap ? <button key={k} type="button" aria-label={`${i + 1}, ${j + 1}`} onClick={() => onTap(k)} className="transition active:scale-90" style={st} /> : <span key={k} style={st} />;
       })}

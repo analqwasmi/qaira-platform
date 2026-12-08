@@ -13,63 +13,484 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: تقدير ناتج الضرب",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: حافلات الرحلة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "مقاعدُ المسرح",
-     "say": "في مسرحِ إحدى المدارسِ اثنانِ وأربعونَ صفّاً من المقاعد، في كلٍّ منها ثمانيةُ مقاعد. ما عددُ المقاعدِ تقريباً؟",
-     "emoji": "🎭",
-     "dialect": "jo"
-    },
-    {
-     "kind": "line",
-     "min": 30,
-     "max": 50,
-     "start": 36,
-     "jumps": [
-      4
+     "set": "road",
+     "who": "dad",
+     "say": "شايفين الحافلات قدّامنا؟ هدول 6 حافلات رايحين رحلة على العقبة.",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
      ],
-     "say": "لتقريبِ عددٍ إلى أقربِ عشرة، أنظرُ إلى منزلةِ الآحاد. ستّةٌ وثلاثون آحادُه ستّة، فأقرّبُه إلى الأكبر: أربعين.",
-     "dur": 2.9,
-     "text": "36 ← 40"
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🚌",
+      "t": "6 حافلات"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-02-estimate-products-01"
     },
     {
-     "kind": "title",
-     "text": "3 × 36 ≈ 3 × 40",
-     "say": "لتقديرِ ناتجِ ثلاثة ضرب ستّةٍ وثلاثين: أقرّبُ ستّةً وثلاثين إلى أربعين، ثمّ أضرب: ثلاثة ضرب أربعين يساوي مئةً وعشرين.",
+     "set": "road",
+     "who": "boy",
+     "say": "وبكل حافلة 38 كرسي. كم كرسي بالحافلات كلّها؟",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💺",
+      "t": "38 كرسيّاً في كلِّ حافلة"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-02-estimate-products-02"
+    },
+    {
+     "set": "road",
+     "who": "girl",
+     "say": "ما بدّي الجواب بالزبط هلّق، بدّي تقريباً وبسرعة!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-02-estimate-products-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! اليوم التقدير: جواب قريب من الصحيح، منلاقيه براسنا بسرعة. منقرّب العدد لأقرب عشرة، وبعدين منضرب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 12,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "التقدير",
+       "أقرّبُ ثمّ أضرب"
+      ],
+      "e": "🎯"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-02-estimate-products-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "38 بين 30 و40. آحاده 8، و8 أكبر من 5، فمنقرّبه للعشرة الأكبر: 40.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 11,
      "stop": {
-      "id": "g3ma2-estimate-v1",
       "type": "choice",
-      "prompt": "أقرّبُ 42 إلى أقربِ عشرة:",
+      "prompt": "أقرّبُ 36 إلى أقربِ عشرة:",
       "options": [
        {
         "text": "40"
        },
        {
-        "text": "50"
+        "text": "30"
        },
        {
-        "text": "45"
+        "text": "36"
        }
       ],
-      "answer": 0
+      "answer": 0,
+      "id": "g3ma2-estimate-learn-1"
      },
-     "emoji": "≈"
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "round",
+       "round": {
+        "n": 38,
+        "to": 10
+       }
+      },
+      "pal": 0,
+      "title": "38 لأقربِ عشرة"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-02-estimate-products-05"
     },
     {
-     "kind": "title",
-     "text": "40 × 8 = 320",
-     "say": "إذن، في المسرحِ ثلاثُمئةٍ وعشرونَ مقعداً تقريباً.",
-     "emoji": "🎭"
+     "set": "class",
+     "who": "teacher",
+     "say": "هلّق منضرب الأعداد السهلة: 6 × 38 تقريباً 6 × 40، و6 × 40 = 240. يعني بالحافلات حوالي 240 كرسي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 12,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "6 × 38 ≈ 6 × 40",
+       "6 × 40 = 240"
+      ],
+      "e": "🚌"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-02-estimate-products-06"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! التقدير بيعطينا جواب قريب بسرعة.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "class",
+     "who": "girl",
+     "say": "وهاي الإشارة ≈ يعني تقريباً!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-02-estimate-products-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وإذا الآحاد أقلّ من 5؟ متل 23: آحاده 3، فمنقرّبه للعشرة الأصغر: 20. فـ 4 × 23 تقريباً 4 × 20 = 80.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "أفضلُ تقديرٍ لـ 3 × 42:",
+      "options": [
+       {
+        "text": "3 × 40 = 120"
+       },
+       {
+        "text": "3 × 50 = 150"
+       },
+       {
+        "text": "3 × 42 = 342"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-est-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "round",
+       "round": {
+        "n": 23,
+        "to": 10
+       }
+      },
+      "pal": 0,
+      "title": "23 لأقربِ عشرة"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-02-estimate-products-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وإذا الآحاد 5 بالزبط؟ متل 45: منقرّبه للأكبر، 50. فـ 6 × 45 تقريباً 6 × 50 = 300.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "45 ≈ 50",
+       "6 × 45 ≈ 6 × 50 = 300"
+      ],
+      "e": "5️⃣"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-02-estimate-products-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مسألة: فندق فيه 85 غرفة، وكل غرفة بتساع شخصين. كم شخص تقريباً؟ 85 منقرّبها لـ 90، و90 × 2 = 180.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "فندقٌ فيه 85 غرفة، تتّسعُ كلٌّ منها لشخصين. أيُّ تقديرٍ هو الأنسب؟",
+      "options": [
+       {
+        "text": "90 × 2 = 180"
+       },
+       {
+        "text": "80 × 2 = 160"
+       },
+       {
+        "text": "85 × 2 = 85"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-estimate-problem-1"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "85 ≈ 90",
+       "90 × 2 = 180"
+      ],
+      "e": "🏨"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-02-estimate-products-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: آحاده 5 أو أكتر، منقرّب للأكبر. أقلّ من 5، منقرّب للأصغر. وبعدين منضرب الأعداد السهلة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "5 أو أكثر: إلى الأكبر",
+       "أقلُّ من 5: إلى الأصغر"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-02-estimate-products-11"
+    },
+    {
+     "set": "road",
+     "who": "girl",
+     "say": "بالحافلات حوالي 240 كرسي، وطلّاب الرحلة 200. الكراسي بتكفّي!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "two",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-02-estimate-products-12"
+    },
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "والعدد بالزبط 228 كرسي، قريب كتير من تقديرك.",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-02-estimate-products-13"
+    },
+    {
+     "set": "road",
+     "who": "boy",
+     "say": "والتقدير طلع براسنا بثانيتين!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "two",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-02-estimate-products-14"
     }
    ]
   },
@@ -239,9 +660,31 @@
   },
   {
    "type": "say",
-   "text": "في مسرحِ إحدى المدارسِ 42 صفّاً من المقاعد، في كلٍّ منها 8 مقاعد. ما عددُ المقاعدِ في المسرحِ تقريباً؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🎭"
+   "title": "أقدّرُ ناتجَ الضرب",
+   "text": "أقرّبُ العددَ إلى أقربِ عشرة، ثمّ أضربُ الأعدادَ السهلة.",
+   "emoji": "🎯"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أصلُ كلَّ مسألةٍ بأفضلِ تقديرٍ لها",
+    "pairs": [
+     [
+      "4 × 29",
+      "4 × 30 = 120"
+     ],
+     [
+      "3 × 52",
+      "3 × 50 = 150"
+     ],
+     [
+      "5 × 66",
+      "5 × 70 = 350"
+     ]
+    ],
+    "id": "g3ma2-est-p1"
+   }
   },
   {
    "type": "question",
@@ -260,25 +703,8 @@
     "prompt": "أكمل",
     "answer": 320,
     "expr": "40 × 8 = ?",
-    "id": "g3ma2-estimate-explore-2"
-   }
-  },
-  {
-   "type": "say",
-   "text": "يمكنُني استعمالُ التقريبِ لتقديرِ ناتجِ الضرب. لتقريبِ عددٍ إلى أقربِ 10: إذا كانتْ آحادُه 5 أو أكثر أقرّبُه إلى الأكبر، وإذا كانتْ أقلَّ من 5 أقرّبُه إلى الأصغر.\n3 × 36 ≈ 3 × 40 = 120",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "يمكنُني استعمالُ التقريبِ لتقديرِ ناتجِ الضرب. لتقريبِ عددٍ إلى أقربِ عشرة: إذا كانتْ آحادُه خمسةً أو أكثرَ أقرّبُه إلى الأكبر، وإذا كانتْ أقلَّ من خمسةٍ أقرّبُه إلى الأصغر. ثلاثة ضرب ستّةٍ وثلاثين يساوي تقريباً ثلاثة ضرب أربعين، أي مئةً وعشرين."
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "numberline",
-    "prompt": "أين يقعُ 36؟ أقرّبُه إلى أقربِ عشرة",
-    "min": 30,
-    "max": 40,
-    "answer": 40,
-    "id": "g3ma2-estimate-learn-1"
+    "id": "g3ma2-estimate-explore-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -288,15 +714,9 @@
     "prompt": "أكمل",
     "answer": 120,
     "expr": "3 × 40 = ?",
-    "id": "g3ma2-estimate-learn-2"
+    "id": "g3ma2-estimate-learn-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أقدّرُ ناتجَ 6 × 45؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "say": "كيف أقدّرُ ناتجَ ستّة ضرب خمسةٍ وأربعين؟"
   },
   {
    "type": "say",
@@ -312,7 +732,8 @@
     "answer": 200,
     "expr": "5 × 41 ≈ 5 × 40 = ?",
     "explain": "أقرّبُ 41 إلى 40، ثمّ 5 × 40 = 200",
-    "id": "g3ma2-estimate-check-1"
+    "id": "g3ma2-estimate-check-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -323,7 +744,8 @@
     "answer": 90,
     "expr": "3 × 25 ≈ 3 × 30 = ?",
     "explain": "أقرّبُ 25 إلى 30، ثمّ 3 × 30 = 90",
-    "id": "g3ma2-estimate-check-2"
+    "id": "g3ma2-estimate-check-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -334,7 +756,8 @@
     "answer": 280,
     "expr": "4 × 69 ≈ 4 × 70 = ?",
     "explain": "أقرّبُ 69 إلى 70، ثمّ 4 × 70 = 280",
-    "id": "g3ma2-estimate-check-3"
+    "id": "g3ma2-estimate-check-3",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -345,7 +768,8 @@
     "answer": 480,
     "expr": "6 × 83 ≈ 6 × 80 = ?",
     "explain": "أقرّبُ 83 إلى 80، ثمّ 6 × 80 = 480",
-    "id": "g3ma2-estimate-check-4"
+    "id": "g3ma2-estimate-check-4",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -356,7 +780,8 @@
     "answer": 420,
     "expr": "7 × 58 ≈ 7 × 60 = ?",
     "explain": "أقرّبُ 58 إلى 60، ثمّ 7 × 60 = 420",
-    "id": "g3ma2-estimate-check-5"
+    "id": "g3ma2-estimate-check-5",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -367,7 +792,8 @@
     "answer": 80,
     "expr": "4 × 18 ≈ 4 × 20 = ?",
     "explain": "أقرّبُ 18 إلى 20، ثمّ 4 × 20 = 80",
-    "id": "g3ma2-estimate-check-6"
+    "id": "g3ma2-estimate-check-6",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -377,32 +803,12 @@
    "emoji": "🏨"
   },
   {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "أيُّ تقديرٍ هو الأنسب؟",
-    "options": [
-     {
-      "text": "90 × 2 = 180"
-     },
-     {
-      "text": "80 × 2 = 160"
-     },
-     {
-      "text": "85 × 2 = 85"
-     }
-    ],
-    "answer": 0,
-    "explain": "85 آحادُه 5، فأقرّبُه إلى 90.",
-    "id": "g3ma2-estimate-problem-1"
-   }
-  },
-  {
    "type": "say",
    "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
    "title": "تَمارينُ إضافِيَّةٌ",
    "emoji": "⭐",
-   "dialect": "jo"
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
   },
   {
    "type": "question",
@@ -412,7 +818,8 @@
     "answer": 30,
     "expr": "3 × 13 ≈ ?",
     "explain": "3 × 10 = 30",
-    "id": "g3ma2-estimate-ex-1"
+    "id": "g3ma2-estimate-ex-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -423,7 +830,8 @@
     "answer": 240,
     "expr": "8 × 27 ≈ ?",
     "explain": "8 × 30 = 240",
-    "id": "g3ma2-estimate-ex-2"
+    "id": "g3ma2-estimate-ex-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -434,7 +842,8 @@
     "answer": 360,
     "expr": "6 × 55 ≈ ?",
     "explain": "6 × 60 = 360",
-    "id": "g3ma2-estimate-ex-3"
+    "id": "g3ma2-estimate-ex-3",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -445,7 +854,8 @@
     "answer": 150,
     "expr": "5 × 34 ≈ ?",
     "explain": "5 × 30 = 150",
-    "id": "g3ma2-estimate-ex-4"
+    "id": "g3ma2-estimate-ex-4",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -456,7 +866,8 @@
     "answer": 120,
     "expr": "6 × 19 ≈ ?",
     "explain": "6 × 20 = 120",
-    "id": "g3ma2-estimate-ex-5"
+    "id": "g3ma2-estimate-ex-5",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -467,7 +878,8 @@
     "answer": 280,
     "expr": "4 × 71 ≈ ?",
     "explain": "4 × 70 = 280",
-    "id": "g3ma2-estimate-ex-6"
+    "id": "g3ma2-estimate-ex-6",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -490,13 +902,6 @@
     "explain": "22 ≈ 20، و 6 × 20 = 120",
     "id": "g3ma2-estimate-ex-8"
    }
-  },
-  {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
   },
   {
    "type": "say",
@@ -581,14 +986,16 @@
      "prompt": "أكمل",
      "answer": 150,
      "expr": "5 × 32 ≈ ?",
-     "id": "g3ma2-estimate-quiz-2"
+     "id": "g3ma2-estimate-quiz-2",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "number",
      "prompt": "أكمل",
      "answer": 320,
      "expr": "4 × 78 ≈ ?",
-     "id": "g3ma2-estimate-quiz-3"
+     "id": "g3ma2-estimate-quiz-3",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "choice",
@@ -622,13 +1029,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أطلبُ إلى طفلي تقديرَ عددِ الأشياءِ المرتّبةِ في مجموعاتٍ في البيت (أقلام، ملاعق…) تحوي كلُّ مجموعةٍ منها أكثرَ من 10 أشياء، باستعمالِ الضرب."
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تقدّر مثل المهندسين.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

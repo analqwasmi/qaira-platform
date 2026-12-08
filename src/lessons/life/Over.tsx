@@ -23,9 +23,9 @@ const UNIT = "(?:\\s*(?:km|dm|cm|mm|min|mL|m|kg|g|ton|L|h|s)[²³]?(?![a-zA-Z]))
 // an unknown (? or ؟) starts a run only when an operation follows it (؟ + 4000 = 7352); a question mark ending an
 // Arabic sentence stays as it is
 const OPD = `(?:${N}${UNIT}|□|${VAR}|[?؟](?=\\s*[−+×÷=<>]))`;
-// ≈ or = may lead a run only at the start of a line (a line that goes on from the one above: ≈ 600 + 800 = 1400);
-// inside words (العلبة = 10 أقلام) it stays a sign of its own
-const RUN = new RegExp(`((?:[−+×÷]\\s*|(?<=^\\s*)[≈=]\\s*)?${OPD}(?:\\s*[-−+×÷=<>≠≈○؟?/→]\\s*(?:${OPD}|\\?|؟|…))*|[<>=≠≈](?=\\s|$))`);
+// a sign may lead a run only at the start of a line (a line that goes on from the one above: ≈ 600 + 800 = 1400,
+// × 4 = 12); after a word (العلبة = 10 أقلام, 9 مئات + 4 مئات, أيُّ عددٍ ÷ 1) it stays a sign of its own
+const RUN = new RegExp(`((?:(?<=^\\s*)[−+×÷≈=]\\s*)?${OPD}(?:\\s*[-−+×÷=<>≠≈○؟?/→]\\s*(?:${OPD}|\\?|؟|…))*|[<>=≠≈](?=\\s|$))`);
 /** English in an Arabic line (the English lessons): every run of English words, with its apostrophes, hyphens and
  *  end mark (I'm from Jordan. / on Tuesdays at 9 o'clock), is kept left to right as one piece. Used only when the line
  *  has real English (two words in a row), so a maths line (3 kg = 3000 g, x + 3) keeps the runs above. */
@@ -35,7 +35,15 @@ const ENTEST = /[A-Za-z]{2,}['’ ]+[A-Za-z]|[A-Za-z]['’ ]+[A-Za-z]{2,}/;
 const Ltr = ({ children }: { children: ReactNode }) => <span dir="ltr" style={{ unicodeBidi: "isolate", whiteSpace: typeof children === "string" && children.length <= 26 ? "nowrap" : undefined }}>{children}</span>;
 // inside a run the Arabic question mark becomes "?": ؟ is an Arabic letter to the bidi algorithm, and the numbers after
 // it would turn right to left (3215 + ؟ = 3815 showed as 3215 + 3815 = ؟)
-const nums = (text: string, k: string) => text.split(RUN).map((p, i) => (i % 2 ? <Ltr key={`${k}-${i}`}>{p.replace(/؟/g, "?")}</Ltr> : p));
+// a sum with a word right next to it (3 × 5 = 15 فرديّ, 30 = 3 عشرات, ضعفُ 14 = 28) has that word as part of it: it
+// keeps the right-to-left order of the line, so the word stays next to its own number (kept left to right, the word
+// sits next to the wrong number: 3 = 30 عشرات). A sum on its own, or after a colon, stays left to right as in the book.
+const OPS = /[−+×÷=<>≠≈]/, WORD_AFTER = /^\s*[\u0621-\u0652]/, WORD_BEFORE = /[\u0621-\u0652]\s*$/;
+const inWords = (ps: string[], i: number) => OPS.test(ps[i]) && /[0-9]/.test(ps[i]) && !ps[i].includes("→") && (WORD_AFTER.test(ps[i + 1] ?? "") || WORD_BEFORE.test(ps[i - 1] ?? ""));
+const nums = (text: string, k: string) => {
+  const ps = text.split(RUN);
+  return ps.map((p, i) => (i % 2 ? (inWords(ps, i) ? p : <Ltr key={`${k}-${i}`}>{p.replace(/؟/g, "?")}</Ltr>) : p));
+};
 export function Mixed({ text }: { text: string }) {
   if (ENTEST.test(text)) return <>{text.split(ENR).map((p, i) => (i % 2 ? <Ltr key={i}>{p}</Ltr> : nums(p, String(i))))}</>;
   return <>{nums(text, "n")}</>;
