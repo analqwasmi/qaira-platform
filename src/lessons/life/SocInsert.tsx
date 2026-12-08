@@ -30,9 +30,9 @@ type ET = { e: string; t: string };
 type P2 = [number, number];
 export type Pin = { lon: number; lat: number; e: string; t: string; s?: string; c?: string; dx?: number; dy?: number };
 export type SocProp =
-  | { kind: "jmap"; pins?: Pin[]; govs?: boolean; nat?: boolean; pol?: boolean; swap?: boolean; els?: boolean; title?: string; hl?: number; note?: string }
+  | { kind: "jmap"; pins?: Pin[]; govs?: boolean; nat?: boolean; pol?: boolean; swap?: boolean; els?: boolean; frame?: boolean; sq?: boolean; title?: string; hl?: number; note?: string }
   | { kind: "amap"; view: "levant" | "pen"; keys: string[]; rivers?: boolean; three?: boolean; title?: string; note?: string }
-  | { kind: "tline"; ev: { y: string; e: string; t: string }[]; title?: string }
+  | { kind: "tline"; ev: { y: string; e: string; t: string }[]; title?: string; ends?: [string, string] }
   | { kind: "dress" }
   | { kind: "powers"; phase: "build" | "pyramid" }
   | { kind: "rule" }
@@ -83,7 +83,12 @@ const GOV: [number, number, string, number][] = [
   [35.73, 32.04, "البلقاء", 1119], [35.79, 31.72, "مادبا", 940], [35.75, 32.33, "عجلون", 420], [35.9, 32.28, "جرش", 410],
 ];
 const CITIES: [number, number, string][] = [[35.85, 32.55, "إربد"], [36.09, 32.07, "الزرقاء"], [35.7, 31.18, "الكرك"], [35.73, 30.19, "معان"], [35.0, 29.53, "العقبة"]];
-const NEIGH: [string, number, number][] = [["سوريا", 36.3, 33.15], ["العراق", 39.05, 32.75], ["السعوديّة", 37.2, 29.55], ["فلسطين", 35.08, 31.25]];
+const NEIGH: [string, number, number][] = [["سوريا", 36.3, 32.98], ["العراق", 39.05, 32.75], ["السعوديّة", 37.2, 29.55], ["فلسطين", 35.08, 31.25]];
+/* main roads (red on the political map when the key shows roads) */
+const ROADS: P2[][] = [[[35.85, 32.55], [35.89, 32.27], [35.93, 31.95], [36.05, 31.25], [35.95, 30.75], [35.73, 30.19], [35.4, 29.85], [35.0, 29.53]],
+  [[35.93, 31.95], [36.09, 32.07], [36.2, 32.34], [37.1, 32.35], [38.2, 32.5], [38.95, 32.33]]];
+const EL4: [string, string, string][] = [["الإطار", "يحيطُ بالخريطةِ من جميعِ الجهات", "🖼️"], ["العنوان", "يبيّنُ مضمونَ الخريطةِ وموضوعَها", "🏷️"],
+  ["المفتاح", "يوضّحُ الرموزَ والألوانَ ومعانيَها", "🔑"], ["مؤشّرُ الاتّجاهات", "يبيّنُ الاتّجاهاتِ الأصليّةَ والفرعيّة", "🧭"]];
 const NATKEY: [string, string][] = [["#8b5a2b", "جبال"], ["#e9c46a", "هضاب"], ["#6aa84f", "سهول"], ["#3b8fd0", "مسطّحاتٌ مائيّة"]];
 
 function Star({ x, y, r = 11, c = RED }: { x: number; y: number; r?: number; c?: string }) {
@@ -108,7 +113,10 @@ function JMap({ p, u, t }: { p: Extract<SocProp, { kind: "jmap" }>; u: number; t
   /* side cards for the pins */
   const ch = Math.min(78, (470 - (n - 1) * 10) / Math.max(1, n)), cy0 = 140 + (470 - n * ch - (n - 1) * 10) / 2;
   const curPin = pins.reduce((k, _, i) => (u >= ap(i) ? i : k), -1);
-  const els = p.els ? [at(u, 0.08), at(u, 0.34), at(u, 0.6)] : [0, 0, 0];
+  const fr = !!(p.els && p.frame), sq = fr || !!p.sq;
+  /* els: title, key, arrow (frame adds the frame first; then the key uses the square capital, black-dot cities and red roads) */
+  const els = p.els ? (fr ? [at(u, 0.26), at(u, 0.46), at(u, 0.66)] : [at(u, 0.08), at(u, 0.34), at(u, 0.6)]) : [0, 0, 0];
+  const frO = fr ? at(u, 0.06) : 0, frHot = fr && frO > 0 && els[0] === 0;
   return <g>
     <defs>
       <linearGradient id="sj-land" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#c99a55" /><stop offset=".35" stopColor="#e9cd92" /><stop offset="1" stopColor="#f3e2b6" /></linearGradient>
@@ -134,9 +142,10 @@ function JMap({ p, u, t }: { p: Extract<SocProp, { kind: "jmap" }>; u: number; t
       </g>}
       {polO > 0 && <g opacity={polO}>
         {natO > 0 && <path d={jpath(JO)} fill="#f8e2bd" opacity={1 - natO} />}
-        {CITIES.map(([lo, la, nm]) => { const [x, y] = JX(lo, la); return <g key={nm}><circle cx={x} cy={y} r={7} fill="#fff" stroke={INK} strokeWidth="3" /><circle cx={x} cy={y} r={3} fill={INK} />
+        {sq && ROADS.map((r, i) => <path key={i} d={"M" + r.map(([lo, la]) => JX(lo, la).join(" ")).join(" L")} stroke="#dc2626" strokeWidth="4" fill="none" strokeLinejoin="round" strokeLinecap="round" opacity=".85" />)}
+        {CITIES.map(([lo, la, nm]) => { const [x, y] = JX(lo, la); return <g key={nm}>{sq ? <circle cx={x} cy={y} r={7} fill={INK} stroke="#fff" strokeWidth="2" /> : <><circle cx={x} cy={y} r={7} fill="#fff" stroke={INK} strokeWidth="3" /><circle cx={x} cy={y} r={3} fill={INK} /></>}
           {!p.govs && n === 0 && <Tx x={x + (lo < 35.2 ? 44 : 40)} y={y} s={17} halo>{nm}</Tx>}</g>; })}
-        <Star x={ax} y={ay} r={14} />
+        {sq ? <rect x={ax - 11} y={ay - 11} width={22} height={22} fill={RED} stroke="#fff" strokeWidth="2.5" /> : <Star x={ax} y={ay} r={14} />}
         {!p.govs && n === 0 && <Tx x={ax - 30} y={ay + 24} s={19} w={900} halo>عمّان</Tx>}
         {NEIGH.map(([nm, lo, la]) => <Tx key={nm} x={JX(lo, la)[0]} y={JX(lo, la)[1]} s={18} c="#7a6a4f" halo>{nm}</Tx>)}
       </g>}
@@ -167,12 +176,13 @@ function JMap({ p, u, t }: { p: Extract<SocProp, { kind: "jmap" }>; u: number; t
       {p.els && <g>
         <g opacity={els[0]}><rect x={985} y={128} width={340} height={44} rx={10} fill="#fffaf0" stroke="#6b5530" strokeWidth="2" /><Tx x={1155} y={150} s={22} w={900}>{p.title ?? "خريطةُ الأردنِّ السياسيّة"}</Tx></g>
         <g opacity={els[1]}><rect x={1262} y={462} width={150} height={146} rx={10} fill="#fffaf0" stroke="#6b5530" strokeWidth="2" /><Tx x={1337} y={480} s={16} w={900}>المفتاح</Tx>
-          <Star x={1392} y={508} r={10} /><Tx x={1376} y={508} s={15} a="start">العاصمة</Tx>
-          <circle cx={1392} cy={538} r={6} fill="#fff" stroke={INK} strokeWidth="3" /><Tx x={1376} y={538} s={15} a="start">مدينة</Tx>
-          <line x1={1380} y1={566} x2={1404} y2={566} stroke="#7c2d12" strokeWidth="4" strokeDasharray="7 3" /><Tx x={1372} y={566} s={15} a="start">حدود</Tx>
-          <rect x={1382} y={585} width={20} height={13} rx={3} fill="#5fa8d3" /><Tx x={1372} y={591} s={15} a="start">ماء</Tx></g>
+          {sq ? <rect x={1384} y={500} width={16} height={16} fill={RED} /> : <Star x={1392} y={508} r={10} />}<Tx x={1376} y={508} s={15} a="start">العاصمة</Tx>
+          {sq ? <circle cx={1392} cy={531} r={6} fill={INK} /> : <circle cx={1392} cy={538} r={6} fill="#fff" stroke={INK} strokeWidth="3" />}<Tx x={1376} y={sq ? 531 : 538} s={15} a="start">مدينة</Tx>
+          {sq && <><line x1={1380} y1={553} x2={1404} y2={553} stroke="#dc2626" strokeWidth="4" /><Tx x={1372} y={553} s={15} a="start">طريقٌ رئيس</Tx></>}
+          <line x1={1380} y1={sq ? 574 : 566} x2={1404} y2={sq ? 574 : 566} stroke="#7c2d12" strokeWidth="4" strokeDasharray="7 3" /><Tx x={1372} y={sq ? 574 : 566} s={15} a="start">حدود</Tx>
+          <rect x={1382} y={sq ? 589 : 585} width={20} height={13} rx={3} fill="#5fa8d3" /><Tx x={1372} y={sq ? 595 : 591} s={15} a="start">ماء</Tx></g>
         <NorthArrow x={935} y={200} o={els[2]} />
-        {[[996, 154], [1262, 462], [935, 150]].map(([x, y], i) => els[i] > 0 && <g key={i} opacity={els[i]}><circle cx={x} cy={y - 4} r={17} fill={PURPLE} stroke="#fff" strokeWidth="3" /><Tx x={x} y={y - 4} s={18} c="#fff">{AR(i + 1)}</Tx></g>)}
+        {[[996, 154], [1262, 462], [935, 150]].map(([x, y], i) => els[i] > 0 && <g key={i} opacity={els[i]}><circle cx={x} cy={y - 4} r={17} fill={PURPLE} stroke="#fff" strokeWidth="3" /><Tx x={x} y={y - 4} s={18} c="#fff">{AR(i + 1 + (fr ? 1 : 0))}</Tx></g>)}
       </g>}
       {natO > 0 && !p.els && <g opacity={natO}><rect x={1262} y={470} width={150} height={138} rx={10} fill="#fffaf0" stroke="#6b5530" strokeWidth="2" /><Tx x={1337} y={488} s={16} w={900}>المفتاح</Tx>
         {NATKEY.map(([c, nm], i) => <g key={nm}><rect x={1384} y={505 + i * 25} width={22} height={16} rx={3} fill={c} /><Tx x={1374} y={513 + i * 25} s={15} a="start">{nm}</Tx></g>)}</g>}
@@ -180,6 +190,9 @@ function JMap({ p, u, t }: { p: Extract<SocProp, { kind: "jmap" }>; u: number; t
       {p.title && !p.els && <g><rect x={1155 - p.title.length * 6.2 - 24} y={128} width={p.title.length * 12.4 + 48} height={40} rx={20} fill="#fffaf0" fillOpacity=".92" stroke="#6b5530" strokeWidth="1.5" /><Tx x={1155} y={148} s={20} w={900}>{p.title}</Tx></g>}
     </g>
     <rect x={880} y={122} width={540} height={496} rx={22} fill="none" stroke="#6b5530" strokeWidth="4" />
+    {fr && frO > 0 && <g opacity={frO}>
+      <rect x={880} y={122} width={540} height={496} rx={22} fill="none" stroke={PURPLE} strokeWidth={frHot ? 9 + Math.sin(t * 6) * 3 : 6} opacity={frHot ? 0.9 : 0.6} />
+      <circle cx={898} cy={600} r={17} fill={PURPLE} stroke="#fff" strokeWidth="3" /><Tx x={898} y={600} s={18} c="#fff">{AR(1)}</Tx></g>}
     {/* left column */}
     {p.govs && <g>
       <Tx x={520} y={146} s={24} w={900} o={at(u, 0.02)}>محافظاتُ الأردنّ الاثنتا عشرة: من الأكبرِ مساحةً</Tx>
@@ -190,7 +203,10 @@ function JMap({ p, u, t }: { p: Extract<SocProp, { kind: "jmap" }>; u: number; t
         </g>; })}
     </g>}
     {pins.map((q, i) => <Card key={i} x={190} y={cy0 + i * (ch + 10)} w={670} h={ch} e={q.e} t={q.t} s={q.s} c={q.c ?? "#1d6fa5"} o={at(u, ap(i) + 0.02, 0.05)} hot={i === curPin || i === p.hl} />)}
-    {p.els && [["اسمُ الخريطة", "يدلُّ على ما وُضعتِ الخريطةُ لأجلِه", "🏷️"], ["المفتاح", "يوضّحُ دلالةَ الرموزِ والألوان", "🔑"], ["مؤشّرُ الاتّجاهات", "يدلُّ على جهةِ الشمال", "🧭"]].map(([tt, s, e], i) =>
+    {fr && EL4.map(([tt, s, e], i) => { const o = i === 0 ? frO : els[i - 1], hot = o > 0 && (i === 3 || (i === 0 ? els[0] : els[i]) === 0);
+      return <g key={tt}><Card x={250} y={146 + i * 118} w={600} h={100} e={e} t={tt} s={s} c={PURPLE} o={o} hot={hot} />
+        {o > 0 && <g opacity={o}><circle cx={215} cy={196 + i * 118} r={22} fill={PURPLE} /><Tx x={215} y={196 + i * 118} s={22} c="#fff">{AR(i + 1)}</Tx></g>}</g>; })}
+    {p.els && !fr && [["اسمُ الخريطة", "يدلُّ على ما وُضعتِ الخريطةُ لأجلِه", "🏷️"], ["المفتاح", "يوضّحُ دلالةَ الرموزِ والألوان", "🔑"], ["مؤشّرُ الاتّجاهات", "يدلُّ على جهةِ الشمال", "🧭"]].map(([tt, s, e], i) =>
       <g key={tt}><Card x={250} y={170 + i * 140} w={600} h={110} e={e} t={tt} s={s} c={PURPLE} o={els[i]} hot={els[i] > 0 && (i === 2 || els[i + 1] === 0)} />
         {els[i] > 0 && <g opacity={els[i]}><circle cx={215} cy={225 + i * 140} r={22} fill={PURPLE} /><Tx x={215} y={225 + i * 140} s={22} c="#fff">{AR(i + 1)}</Tx></g>}</g>)}
     {p.note && <Lbl x={525} y={598} text={p.note} fill={GREEN} fs={20} o={at(u, 0.86)} />}
@@ -200,15 +216,15 @@ function JMap({ p, u, t }: { p: Extract<SocProp, { kind: "jmap" }>; u: number; t
 /* ================================================================ the Levant, Iraq and the Arabian Peninsula */
 const VIEW = { levant: { lo: 32.4, la: 37.6, s: 32, y: 212, h: 314 }, pen: { lo: 33.4, la: 33.4, s: 20, y: 150, h: 440 } } as const;
 const CAP: Record<string, [number, number, string, number, number]> = {
-  jordan: [35.93, 31.95, "عمّان", 1, 1], palestine: [35.23, 31.78, "القدس", -1, 1], syria: [36.29, 33.51, "دمشق", 1, 0], lebanon: [35.5, 33.89, "بيروت", -1, -1],
+  jordan: [35.93, 31.95, "عمّان", 1, 1], palestine: [35.23, 31.78, "القدس", -1, 1], syria: [36.29, 33.51, "دمشق", 1, 0], lebanon: [35.5, 33.89, "بيروت", 1, -1],
   iraq: [44.37, 33.31, "بغداد", 1, 0], saudi: [46.72, 24.71, "الرياض", 1, 0], yemen: [44.21, 15.35, "صنعاء", 1, 0], oman: [58.41, 23.59, "مسقط", -1, -1],
-  uae: [54.37, 24.45, "أبوظبي", 1, 1], qatar: [51.53, 25.29, "الدوحة", 1, 1], bahrain: [50.58, 26.23, "المنامة", -1, -1], kuwait: [47.98, 29.37, "الكويت", 1, -1],
+  uae: [54.37, 24.45, "أبوظبي", -1, 1], qatar: [51.53, 25.29, "الدوحة", 1, -1], bahrain: [50.58, 26.23, "المنامة", -1, -1], kuwait: [47.98, 29.37, "الكويت", 0, -1],
 };
 /* where each country's name sits (lon, lat), when not at its pin */
-const NAME_AT: Record<string, [number, number]> = { palestine: [33.9, 32.6], lebanon: [34.3, 34.6], bahrain: [49.6, 27.6], qatar: [52.0, 26.6], kuwait: [46.4, 30.1], uae: [54.6, 22.6] };
+const NAME_AT: Record<string, [number, number]> = { palestine: [33.8, 32.4], lebanon: [33.9, 34.2], bahrain: [56.5, 27.8], qatar: [56.5, 26.2], kuwait: [45.6, 28.6], uae: [53.6, 21.9] };
 const TIGRIS: P2[] = [[42.0, 37.3], [43.1, 36.3], [43.7, 34.6], [44.4, 33.3], [45.8, 32.5], [47.1, 31.8], [47.4, 31.0]];
 const EUPHR: P2[] = [[38.0, 36.8], [39.0, 35.95], [40.15, 35.33], [40.9, 34.45], [42.35, 34.1], [43.3, 33.42], [43.78, 33.35], [44.4, 32.48], [45.3, 31.3], [46.25, 31.05], [47.4, 31.0], [47.8, 30.5], [48.5, 29.95]];
-const PEN_SEAS: [string, number, number][] = [["البحرُ الأحمر", 38.2, 20.6], ["الخليجُ العربيّ", 51.2, 27.9], ["بحرُ العرب", 57.6, 16.2]];
+const PEN_SEAS: [string, number, number][] = [["البحرُ الأحمر", 38.2, 20.6], ["الخليجُ العربيّ", 53.0, 29.2], ["بحرُ العرب", 57.6, 16.2]];
 function AMap({ p, u, t }: { p: Extract<SocProp, { kind: "amap" }>; u: number; t: number }) {
   const V = VIEW[p.view], F = (lo: number, la: number): P2 => [880 + (lo - V.lo) * V.s, V.y + (V.la - la) * V.s];
   const W = 540, n = p.keys.length, span = p.three ? 0.5 : 0.72, ap = (i: number) => 0.08 + (i * span) / Math.max(1, n);
@@ -231,7 +247,7 @@ function AMap({ p, u, t }: { p: Extract<SocProp, { kind: "amap" }>; u: number; t
       {p.view === "levant" && <path d={`M${F(35.6, 33.1).join(" ")} L${F(35.57, 32.75).join(" ")} L${F(35.58, 32.2).join(" ")} L${F(35.55, 31.78).join(" ")}`} stroke="#3b8fd0" strokeWidth="3" fill="none" />}
       {p.rivers && <g><path d={line(TIGRIS)} stroke="#2f7fc1" strokeWidth="4" fill="none" strokeLinejoin="round" /><path d={line(EUPHR)} stroke="#2f7fc1" strokeWidth="4" fill="none" strokeLinejoin="round" />
         <Tx x={F(43.2, 35.6)[0] + 26} y={F(43.2, 35.6)[1]} s={17} c="#1d4f7a" halo>دجلة</Tx><Tx x={F(40.4, 34.6)[0] - 6} y={F(40.4, 34.6)[1] + 20} s={17} c="#1d4f7a" halo>الفرات</Tx></g>}
-      {p.view === "levant" && <><Tx x={F(33.7, 34.9)[0]} y={F(33.7, 34.9)[1]} s={15} c="#0c4a6e" halo>البحرُ</Tx><Tx x={F(33.7, 34.9)[0]} y={F(33.7, 34.9)[1] + 18} s={15} c="#0c4a6e" halo>المتوسّط</Tx></>}
+      {p.view === "levant" && <><Tx x={F(33.6, 35.7)[0]} y={F(33.6, 35.7)[1]} s={15} c="#0c4a6e" halo>البحرُ</Tx><Tx x={F(33.6, 35.7)[0]} y={F(33.6, 35.7)[1] + 18} s={15} c="#0c4a6e" halo>المتوسّط</Tx></>}
       {p.view === "pen" && PEN_SEAS.map(([nm, lo, la], i) => { const hot = th > 0; return <g key={nm}>
         {hot && <circle cx={F(lo, la)[0]} cy={F(lo, la)[1]} r={42 + Math.sin(t * 4 + i) * 5} fill="#38bdf8" opacity={0.3 * th} />}
         <Tx x={F(lo, la)[0]} y={F(lo, la)[1]} s={16} c="#0c4a6e" w={900} halo>{nm}</Tx></g>; })}
@@ -248,7 +264,7 @@ function AMap({ p, u, t }: { p: Extract<SocProp, { kind: "amap" }>; u: number; t
       {p.three && th > 0 && <g opacity={th}>
         <Arrow x1={F(36.6, 19.4)[0]} y1={F(36.6, 19.4)[1]} x2={F(40.2, 20.6)[0]} y2={F(40.2, 20.6)[1]} c="#0284c7" w={8} />
         <Arrow x1={F(54.0, 13.6)[0]} y1={F(54.0, 13.6)[1]} x2={F(51.8, 17.0)[0]} y2={F(51.8, 17.0)[1]} c="#0284c7" w={8} />
-        <Arrow x1={F(52.6, 29.0)[0]} y1={F(52.6, 29.0)[1]} x2={F(49.6, 26.4)[0]} y2={F(49.6, 26.4)[1]} c="#0284c7" w={8} />
+        <Arrow x1={F(52.4, 28.2)[0]} y1={F(52.4, 28.2)[1]} x2={F(50.4, 26.9)[0]} y2={F(50.4, 26.9)[1]} c="#0284c7" w={8} />
       </g>}
     </g>
     <rect x={880} y={V.y} width={W} height={V.h} rx={20} fill="none" stroke="#6b5530" strokeWidth="4" />
@@ -261,7 +277,7 @@ function AMap({ p, u, t }: { p: Extract<SocProp, { kind: "amap" }>; u: number; t
 }
 
 /* ================================================================ timeline, right to left */
-function Tline({ u, t, ev, title }: { u: number; t: number; ev: { y: string; e: string; t: string }[]; title?: string }) {
+function Tline({ u, t, ev, title, ends = ["الأقدم", "الأحدث"] }: { u: number; t: number; ev: { y: string; e: string; t: string }[]; title?: string; ends?: [string, string] }) {
   const n = ev.length, X0 = 1380, X1 = 220, Y = 382, step = (X0 - X1) / n, cw = Math.min(230, step * 2 - 16), draw = ease(clamp(u / 0.1));
   const ap = (i: number) => 0.1 + (i * 0.74) / n, cur = ev.reduce((k, _, i) => (u >= ap(i) ? i : k), -1);
   return <g>
@@ -270,7 +286,7 @@ function Tline({ u, t, ev, title }: { u: number; t: number; ev: { y: string; e: 
     {title && <Tx x={800} y={148} s={24} w={900} o={at(u, 0.02)}>{title}</Tx>}
     <line x1={1410} y1={Y} x2={lerp(1410, 196, draw)} y2={Y} stroke="#8a6238" strokeWidth="9" strokeLinecap="round" />
     {draw > 0.98 && <path d={`M182 ${Y} l26 -16 v32z`} fill="#8a6238" />}
-    <Tx x={1380} y={Y + 34} s={16} c="#8a6238" o={draw}>الأقدم</Tx><Tx x={230} y={Y + 34} s={16} c="#8a6238" o={draw}>الأحدث</Tx>
+    <Tx x={1380} y={Y + 34} s={16} c="#8a6238" o={draw}>{ends[0]}</Tx><Tx x={230} y={Y + 34} s={16} c="#8a6238" o={draw}>{ends[1]}</Tx>
     {ev.map((e, i) => { const o = at(u, ap(i), 0.05), x = X0 - (i + 0.5) * step, up = i % 2 === 0, hot = i === cur, ls = wrap(e.t, Math.floor(cw / 11.5)), ch = 62 + ls.length * 25, cy = up ? Y - 62 - ch : Y + 62, drop = (1 - o) * (up ? -26 : 26);
       if (o <= 0) return null;
       return <g key={i} opacity={o} transform={`translate(0 ${drop})`}>
@@ -528,8 +544,8 @@ function Rose({ u, t, compass }: { u: number; t: number; compass?: boolean }) {
       <path d={`M${x} ${y} L${a1} ${b1} L${cx} ${cy} L${a2} ${b2}Z`} fill={d === 90 ? RED : "#1e3a8a"} stroke="#fff" strokeWidth="2" />
       <rect x={lx - 58} y={ly - 21} width={116} height={42} rx={21} fill={d === 90 ? RED : "#1e3a8a"} /><Tx x={lx} y={ly} s={21} c="#fff" w={900}>{nm}</Tx></g>; })}
     <circle cx={cx} cy={cy} r={12} fill="#fde68a" stroke="#92400e" strokeWidth="3" />
-    <Lbl x={cx} y={146} text="الاتّجاهاتُ الأصليّة" fill="#1e3a8a" fs={19} o={at(u, 0.08) * (1 - at(u, 0.4))} />
-    <Lbl x={cx} y={146} text="الاتّجاهاتُ الفرعيّة: بينَ الأصليّة" fill="#475569" fs={19} o={at(u, 0.42)} />
+    <Lbl x={cx - 270} y={150} text="الاتّجاهاتُ الأصليّة" fill="#1e3a8a" fs={17} o={at(u, 0.08) * (1 - at(u, 0.4))} />
+    <Lbl x={cx - 270} y={150} text="الاتّجاهاتُ الفرعيّة: بينَ الأصليّة" fill="#475569" fs={17} o={at(u, 0.42)} />
     {compass && needle > 0 && <g opacity={needle}>
       <circle cx={1170} cy={cy} r={150} fill="#1f2937" /><circle cx={1170} cy={cy} r={136} fill="#f8fafc" stroke="#94a3b8" strokeWidth="3" />
       {Array.from({ length: 36 }, (_, i) => { const a = (i * 10 * Math.PI) / 180; return <line key={i} x1={1170 + 122 * Math.sin(a)} y1={cy - 122 * Math.cos(a)} x2={1170 + (i % 9 === 0 ? 104 : 114) * Math.sin(a)} y2={cy - (i % 9 === 0 ? 104 : 114) * Math.cos(a)} stroke="#475569" strokeWidth={i % 9 === 0 ? 4 : 2} />; })}
@@ -586,7 +602,7 @@ function Solar({ u, t, phase }: { u: number; t: number; phase: "order" | "star" 
     {my < 350 && <Planet kind="moon" x={mx} y={my} r={30} lx={1} ly={0} t={t} id="smo" />}
     <Planet kind="earth" x={800} y={350} r={90} lx={1} ly={0} t={t * 2} id="sme" />
     {my >= 350 && <Planet kind="moon" x={mx} y={my} r={30} lx={1} ly={0} t={t} id="smo2" />}
-    <Tx x={800} y={470} s={20} c="#e2e8f0">الأرض</Tx><Tx x={mx} y={my - 48} s={18} c="#e2e8f0">القمر</Tx>
+    <Tx x={668} y={350} s={20} c="#e2e8f0">الأرض</Tx><Tx x={mx} y={my < 350 ? my - 48 : my + 46} s={18} c="#e2e8f0">القمر</Tx>
     <g opacity={at(u, 0.2)}><rect x={300} y={524} width={1000} height={84} rx={20} fill="#0b1226" stroke="#334155" />
       <Tx x={1200} y={566} s={18} c="#cbd5e1" a="middle">شكلُ القمرِ كما نراه:</Tx>
       <Moon x={1000} y={566} r={30} f={lit} />
@@ -614,7 +630,7 @@ function Zones({ u, t }: { u: number; t: number }) {
     <Planet kind="earth" x={cx} y={cy} r={R} lx={-1} ly={0} t={t * 2} id="sze" />
     {Z.map(([, , c, a, bs]) => bs.map(([y1, y2], i) => <path key={`${a}${i}`} d={band(y1, y2)} fill={c} opacity={0.42 * at(u, a)} />))}
     <g opacity={eq}><line x1={cx - R - 20} y1={cy} x2={cx + R + 20} y2={cy} stroke={RED} strokeWidth="4" strokeDasharray="12 7" />
-      <Lbl x={cx + R + 120} y={cy + 34} text="خطُّ الاستواء" fill={RED} fs={19} /></g>
+      <Lbl x={cx + R + 120} y={cy + 54} text="خطُّ الاستواء" fill={RED} fs={19} /></g>
     {Z.map(([nm, e, c, a, , y]) => { const o = at(u, a + 0.03); return o > 0 && <g key={nm} opacity={o}>
       <line x1={cx + 40} y1={y} x2={cx + R + 50} y2={y} stroke={c} strokeWidth="3" /><rect x={cx + R + 50} y={y - 24} width={250} height={48} rx={24} fill={c} />
       <Tx x={cx + R + 175} y={y} s={20} c="#0b1226" w={900}>{`${e} ${nm}`}</Tx></g>; })}
@@ -656,7 +672,7 @@ export function SocInsert({ p, t, dur }: { p: SocProp; t: number; dur: number })
     switch (p.kind) {
       case "jmap": return <JMap p={p} u={u} t={t} />;
       case "amap": return <AMap p={p} u={u} t={t} />;
-      case "tline": return <Tline u={u} t={t} ev={p.ev} title={p.title} />;
+      case "tline": return <Tline u={u} t={t} ev={p.ev} title={p.title} ends={p.ends} />;
       case "dress": return <Dress u={u} t={t} />;
       case "powers": return <Powers u={u} t={t} phase={p.phase} />;
       case "rule": return <Rule u={u} t={t} />;
