@@ -13,59 +13,414 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: كم الباقي؟",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: بازار المدرسة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "كم الباقي؟",
-     "say": "لنلعبْ معاً! أرمي حجرَ النرد، وأتحرّكُ خطواتٍ بحسبِ الرقمِ الظاهر، ثمّ أحلُّ مسألةَ القسمةِ التي أصلُ إليها. إذا كانتْ إجابتي صحيحة، أحصلُ على نقاطٍ مساويةٍ لقيمةِ الباقي.",
-     "emoji": "🎲",
-     "dialect": "jo"
+     "set": "street",
+     "who": "mom",
+     "say": "بازار المدرسة بلّش! خلّونا نساعد بالبسطات، وكل شي بدّه قسمة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-07-review-01"
     },
     {
-     "kind": "ldiv",
-     "ldiv": {
-      "a": 47,
-      "b": 8
-     },
-     "say": "وصلتُ إلى سبعةٍ وأربعين قسمة ثمانية: الناتجُ خمسة، والباقي سبعة. أحصلُ على سبعِ نقاط!",
-     "dur": 9.8,
-     "text": "⭐ 7"
-    },
-    {
-     "kind": "ldiv",
-     "ldiv": {
-      "a": 65,
-      "b": 3
-     },
-     "say": "وزميلي وصلَ إلى خمسةٍ وستّين قسمة ثلاثة: الناتجُ واحدٌ وعشرون، والباقي اثنان. يحصلُ على نقطتين.",
-     "dur": 9.8,
-     "text": "⭐ 2",
+     "set": "street",
+     "who": "girl",
+     "say": "200 دفتر على 4 بسطات: 20 ÷ 4 = 5، ومنرجّع الصفر: 50 دفتر لكل بسطة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
      "stop": {
-      "id": "g3ma2-review-v1",
       "type": "choice",
-      "prompt": "كم نقطةً تعطي 59 ÷ 6؟",
+      "prompt": "720 ÷ 9 = …",
       "options": [
        {
-        "text": "5"
+        "text": "80"
        },
        {
-        "text": "9"
+        "text": "8"
+       },
+       {
+        "text": "70"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-review-t3"
+     },
+     "prop": {
+      "kind": "divz",
+      "a": 200,
+      "b": 4
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-07-review-02"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "58 ملصق على 7 ولاد تقريباً: بجدول السبعة الأقرب 56، و56 ÷ 7 = 8.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 13,
+     "stop": {
+      "type": "choice",
+      "prompt": "27 ÷ 4 ≈ 28 ÷ 4 = …",
+      "options": [
+       {
+        "text": "7"
        },
        {
         "text": "6"
+       },
+       {
+        "text": "8"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g3ma2-review-t5"
+     },
+     "prop": {
+      "kind": "cdiv",
+      "a": 58,
+      "b": 7
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-07-review-03"
     },
     {
-     "kind": "title",
-     "text": "يلّا نلعب!",
-     "say": "الفائز هو اللي بيجمع نقاط أكثر. يلّا!",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "street",
+     "who": "mom",
+     "say": "72 قلم على 3 علب: العشرات 7 ÷ 3 = 2 وبيضلّ 1. منزّل 2: 12. و12 ÷ 3 = 4. يعني 24 قلم بكل علبة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 17,
+     "stop": {
+      "type": "choice",
+      "prompt": "تُرتَّبُ 78 سيّارةً في 6 صفوفٍ متساوية. ما عددُ السيّاراتِ في كلِّ صفّ؟",
+      "options": [
+       {
+        "text": "13"
+       },
+       {
+        "text": "14"
+       },
+       {
+        "text": "12"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-review-t16"
+     },
+     "prop": {
+      "kind": "ldiv",
+      "a": 72,
+      "b": 3
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-07-review-04"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "40 كعكة بعلب، بكل علبة 3: 40 ÷ 3 = 13 والباقي 1.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 15,
+     "prop": {
+      "kind": "ldiv",
+      "a": 40,
+      "b": 3
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-07-review-05"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "والكعكة الباقية؟ بدها علبة رابعة عشر؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📦",
+      "t": "13 علبة والباقي 1"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-07-review-06"
+    },
+    {
+     "set": "street",
+     "who": "mom",
+     "say": "لأ، بنبيعها لحالها! الباقي مرّات بنزيد عليه علبة، ومرّات بنتركه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "قطعةُ قماشٍ طولُها 50 m، تُقصُّ قطعاً طولُ كلٍّ منها 3 m. كم قطعةً كاملةً نحصل؟",
+      "options": [
+       {
+        "text": "16"
+       },
+       {
+        "text": "17"
+       },
+       {
+        "text": "15"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-review-t15"
+     },
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-07-review-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو! بوحدة القسمة تعلّمنا: قسمة مضاعفات العشرة، وتقدير الناتج بالأعداد المتناغمة، والقسمة الطويلة مع الباقي وبدونه، ومعنى الباقي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dur": 14,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "مضاعفاتُ العشرة · التقدير",
+       "القسمةُ الطويلة",
+       "الباقي ومعناه"
+      ],
+      "e": "🏆"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-07-review-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والسرّ: أقسم، أضرب، أطرح، أقارن، أنزّل، وبالآخر أتحقّق بالضرب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أتحقّقُ بالضرب"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-07-review-09"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "البازار خلص، وكل البسطات انقسمت بالعدل!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-07-review-10"
+    },
+    {
+     "set": "street",
+     "who": "mom",
+     "say": "وأحسن بسطة كانت بسطة الحساب!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-07-review-11"
     }
    ]
   },
@@ -519,7 +874,8 @@
     "prompt": "أكمل",
     "answer": 90,
     "expr": "630 ÷ 7 = ?",
-    "id": "g3ma2-review-t1"
+    "id": "g3ma2-review-t1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -529,17 +885,8 @@
     "prompt": "أكمل",
     "answer": 50,
     "expr": "200 ÷ 4 = ?",
-    "id": "g3ma2-review-t2"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "number",
-    "prompt": "أكمل",
-    "answer": 80,
-    "expr": "720 ÷ 9 = ?",
-    "id": "g3ma2-review-t3"
+    "id": "g3ma2-review-t2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -549,17 +896,8 @@
     "prompt": "أكمل",
     "answer": 90,
     "expr": "540 ÷ 6 = ?",
-    "id": "g3ma2-review-t4"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "number",
-    "prompt": "أكمل",
-    "answer": 7,
-    "expr": "27 ÷ 4 ≈ 28 ÷ 4 = ?",
-    "id": "g3ma2-review-t5"
+    "id": "g3ma2-review-t4",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -569,7 +907,8 @@
     "prompt": "أكمل",
     "answer": 6,
     "expr": "37 ÷ 6 ≈ 36 ÷ 6 = ?",
-    "id": "g3ma2-review-t6"
+    "id": "g3ma2-review-t6",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -579,7 +918,8 @@
     "prompt": "أكمل",
     "answer": 8,
     "expr": "58 ÷ 7 ≈ 56 ÷ 7 = ?",
-    "id": "g3ma2-review-t7"
+    "id": "g3ma2-review-t7",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -664,39 +1004,6 @@
   {
    "type": "question",
    "q": {
-    "type": "number",
-    "prompt": "لدى الخيّاطِ قطعةُ قماشٍ طولُها 50 m، ويريدُ قصَّها إلى قطعٍ طولُ الواحدةِ منها 3 m. كم قطعةً سيحصلُ عليها؟ …",
-    "answer": 16,
-    "explain": "50 ÷ 3 = 16 والباقي 2: يبقى 2 m لا تكفي لقطعةٍ جديدة.",
-    "id": "g3ma2-review-t15"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "تُرتَّبُ 78 سيّارةً في موقفٍ للسيّارات في 6 صفوفٍ متساوية. ما عددُ السيّاراتِ في كلِّ صفّ؟",
-    "options": [
-     {
-      "text": "14"
-     },
-     {
-      "text": "13"
-     },
-     {
-      "text": "12"
-     },
-     {
-      "text": "15"
-     }
-    ],
-    "answer": 1,
-    "id": "g3ma2-review-t16"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
     "type": "choice",
     "prompt": "أحدّدُ حقيقةَ القسمةِ المختلفةَ عن الحقائقِ الأخرى:",
     "options": [
@@ -731,7 +1038,8 @@
     "prompt": "أكمل",
     "answer": 6800,
     "expr": "5621 + 1245 ≈ 5600 + 1200 = ?",
-    "id": "g3ma2-review-c1"
+    "id": "g3ma2-review-c1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -741,15 +1049,9 @@
     "prompt": "أكمل",
     "answer": 7100,
     "expr": "2541 + 4589 ≈ 2500 + 4600 = ?",
-    "id": "g3ma2-review-c2"
+    "id": "g3ma2-review-c2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
   },
   {
    "type": "say",
@@ -829,7 +1131,8 @@
      "prompt": "أكمل",
      "answer": 70,
      "expr": "350 ÷ 5 = ?",
-     "id": "g3ma2-review-quiz-1"
+     "id": "g3ma2-review-quiz-1",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "choice",
@@ -896,13 +1199,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: نلعبُ «كم الباقي؟» في البيت بحجرِ نردٍ وزرّ. ونعرضُ مشروعَ «بلاطات القسمة»: أكتبُ مسائلَ قسمةٍ يحلُّها زملائي بالبلاطات."
-  },
-  {
-   "type": "say",
-   "text": "مبروك! خلّصت وحدة القسمة كلها. إنت بطل!",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

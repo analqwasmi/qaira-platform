@@ -14,68 +14,526 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: القسمة مع باق",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: علب البسكويت",
+   "shots": [
     {
-     "kind": "title",
-     "text": "الكراتُ الزجاجيّة",
-     "say": "تشاركَ ثلاثةُ أصدقاءَ ستّاً وخمسينَ كرةً زجاجيّةً بالتساوي. هل تبقى بعضُ الكراتِ الزجاجيّةِ من دونِ توزيع؟",
-     "emoji": "🔮",
-     "dialect": "jo"
+     "set": "home",
+     "who": "dad",
+     "say": "خبزنا 47 بسكويتة! بدّي نوزّعهم على 3 علب بالتساوي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🍪",
+      "t": "47 بسكويتة · 3 علب"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-04-remainder-two-digit-01"
     },
     {
-     "kind": "title",
-     "text": "ما الباقي؟",
-     "say": "عندما أقسمُ عدداً على آخر، قد يتبقّى عددٌ لا يكفي لمجموعةٍ جديدة. هذا العددُ هو باقي القسمة، ويكونُ دائماً أصغرَ من المقسومِ عليه.",
-     "emoji": "🧺"
+     "set": "home",
+     "who": "girl",
+     "say": "47 ÷ 3. بتطلع بالزبط؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-04-remainder-two-digit-02"
     },
     {
-     "kind": "ldiv",
-     "ldiv": {
+     "set": "home",
+     "who": "boy",
+     "say": "ما بعرف… يمكن يضلّ شوي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-04-remainder-two-digit-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! اليوم القسمة الطويلة مع الباقي. أحياناً بيضلّ شي ما بيتوزّع، واسمه الباقي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "القسمةُ الطويلةُ مع الباقي"
+      ],
+      "e": "🍪"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-04-remainder-two-digit-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "العشرات: 4 ÷ 3 = 1، وبيضلّ 1. منزّل 7: 17. و17 ÷ 3 = 5، لأنّ 3 × 5 = 15. و17 − 15 = 2. الناتج 15 والباقي 2.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "56 ÷ 3 = 18، والباقي …",
+      "options": [
+       {
+        "text": "2"
+       },
+       {
+        "text": "1"
+       },
+       {
+        "text": "3"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-remainder-2-explore-1"
+     },
+     "prop": {
+      "kind": "ldiv",
+      "a": 47,
+      "b": 3
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-04-remainder-two-digit-05"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "يعني بكل علبة 15، وبيضلّ 2 بسكويتة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-04-remainder-two-digit-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الباقي 2 أصغر من المقسوم عليه 3. لو كان 3 أو أكتر، كنّا حطّينا واحدة كمان بكل علبة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الباقي أصغرُ من المقسومِ عليه"
+      ],
+      "e": "⚠️"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-04-remainder-two-digit-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ومنتحقّق: منضرب الناتج بالمقسوم عليه، ومنضيف الباقي: 3 × 15 = 45، و45 + 2 = 47. هو المقسوم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 12,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "3 × 15 + 2 = 47 ✓"
+      ],
+      "e": "✅"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-04-remainder-two-digit-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مثال تاني: 37 ÷ 2. العشرات 3 ÷ 2 = 1 وبيضلّ 1. منزّل 7: 17. و17 ÷ 2 = 8، والباقي 1. الناتج 18 والباقي 1.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 17,
+     "stop": {
+      "type": "choice",
+      "prompt": "أتحقّقُ: 2 × 18 + 1 = …",
+      "options": [
+       {
+        "text": "37"
+       },
+       {
+        "text": "36"
+       },
+       {
+        "text": "38"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-remainder-2-learn-4"
+     },
+     "prop": {
+      "kind": "ldiv",
       "a": 37,
       "b": 2
      },
-     "say": "أجدُ ناتجَ سبعةٍ وثلاثين قسمة اثنين. ثلاثة قسمة اثنين يساوي واحداً، والباقي واحد. أنزلُ سبعة: سبعةَ عشر. سبعةَ عشرَ قسمة اثنين يساوي ثمانية، والباقي واحد، وهو أصغرُ من اثنين.",
-     "dur": 13,
-     "text": "18 والباقي 1",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-04-remainder-two-digit-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مسألة: 4 كتب بنفس السعر، حقّهم 42 دينار. سعر الكتاب؟ 42 ÷ 4 = 10 والباقي 2. يعني أكتر من 10 دنانير بشوي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 12,
      "stop": {
-      "id": "g3ma2-remainder-2-v1",
       "type": "choice",
-      "prompt": "الباقي يجبُ أن يكونَ…",
+      "prompt": "دفعَ خالدٌ 42 JD ثمنَ 4 كتبٍ لها الثمنُ نفسُه، وقال: ثمنُ الكتابِ أكثرُ قليلاً من 10 JD. هل هو محقّ؟",
       "options": [
        {
-        "text": "أصغرَ من المقسومِ عليه"
+        "text": "نعم، 10 والباقي 2 يعني أكثرَ قليلاً من 10"
        },
        {
-        "text": "أكبرَ من المقسومِ عليه"
+        "text": "لا"
        }
       ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "title",
-     "text": "2 × 18 + 1 = 37",
-     "say": "أتحقّق: أضربُ الناتجَ في المقسومِ عليه، ثمّ أضيفُ الباقي: اثنان ضرب ثمانيةَ عشر يساوي ستّةً وثلاثين، زائد واحد يساوي سبعةً وثلاثين.",
-     "emoji": "✅"
-    },
-    {
-     "kind": "ldiv",
-     "ldiv": {
-      "a": 56,
-      "b": 3
+      "answer": 0,
+      "id": "g3ma2-remainder-2-problem-2"
      },
-     "say": "والكراتُ الزجاجيّة: ستّةٌ وخمسون قسمة ثلاثة يساوي ثمانيةَ عشر، والباقي اثنان. تبقى كرتان من دونِ توزيع.",
-     "dur": 9.8,
-     "text": "18 والباقي 2"
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "42 ÷ 4 = 10",
+       "والباقي 2"
+      ],
+      "e": "📚"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-04-remainder-two-digit-10"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! الباقي دايماً أصغر من المقسوم عليه.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: الباقي اللي ما بيتوزّع، وأصغر دايماً من المقسوم عليه. والتحقّق: الناتج × المقسوم عليه + الباقي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 12,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الباقي أصغرُ من المقسومِ عليه",
+       "أضربُ الناتجَ في المقسومِ عليه",
+       "ثمّ أضيفُ الباقي"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-04-remainder-two-digit-11"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "بابا! بكل علبة 15 بسكويتة، وضلّ 2.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-04-remainder-two-digit-12"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "والاتنين الباقيين؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-04-remainder-two-digit-13"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "إلي وإلك يا بابا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 520,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-04-remainder-two-digit-14"
     }
    ]
   },
@@ -270,20 +728,30 @@
   },
   {
    "type": "say",
-   "text": "تشاركَ 3 أصدقاءَ 56 كرةً زجاجيّةً بالتساوي. هل تبقى بعضُ الكراتِ الزجاجيّةِ من دونِ توزيع؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🔮"
+   "title": "أقسمُ وأجدُ الباقي",
+   "text": "الباقي أصغرُ من المقسومِ عليه، وأتحقّقُ بضربِ الناتجِ في المقسومِ عليه ثمّ إضافةِ الباقي.",
+   "emoji": "🍪"
   },
   {
    "type": "question",
    "q": {
-    "type": "longdiv",
-    "prompt": "أقسمُ، ثمّ أتحقّقُ من صحّةِ إجابتي",
-    "a": 56,
-    "b": 3,
-    "rem": true,
-    "say": "أقسمُ ستة وخمسون على ثلاثة بالقسمةِ الطويلة.",
-    "id": "g3ma2-remainder-2-explore-1"
+    "type": "match",
+    "prompt": "أصلُ كلَّ قسمةٍ بباقيها",
+    "pairs": [
+     [
+      "29 ÷ 2",
+      "1"
+     ],
+     [
+      "50 ÷ 3",
+      "2"
+     ],
+     [
+      "43 ÷ 4",
+      "3"
+     ]
+    ],
+    "id": "g3ma2-r2-p1"
    }
   },
   {
@@ -302,12 +770,6 @@
     "answer": 0,
     "id": "g3ma2-remainder-2-explore-2"
    }
-  },
-  {
-   "type": "say",
-   "text": "عندما أقسمُ عدداً مكوّناً من منزلتين على عددٍ مكوّنٍ من منزلةٍ واحدة، أبدأُ دائماً بقسمةِ العشرات، ثمّ الآحاد. قد يكونُ لعمليّةِ القسمةِ باقٍ، ويكونُ الباقي أصغرَ من المقسومِ عليه.\nأتحقّق: أضربُ الناتجَ في المقسومِ عليه، ثمّ أضيفُ الباقي.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️"
   },
   {
    "type": "question",
@@ -348,22 +810,6 @@
     "say": "أقسمُ سبعة وثلاثون على اثنان بالقسمةِ الطويلة.",
     "id": "g3ma2-remainder-2-learn-3"
    }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "number",
-    "prompt": "أتحقّق",
-    "answer": 37,
-    "expr": "2 × 18 + 1 = ?",
-    "id": "g3ma2-remainder-2-learn-4"
-   }
-  },
-  {
-   "type": "say",
-   "text": "ماذا يعني باقي القسمة؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️"
   },
   {
    "type": "say",
@@ -468,28 +914,12 @@
    }
   },
   {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "هل ما يقولُه خالدٌ صحيح؟",
-    "options": [
-     {
-      "text": "نعم، 10 والباقي 2 يعني أكثرَ قليلاً من 10"
-     },
-     {
-      "text": "لا"
-     }
-    ],
-    "answer": 0,
-    "id": "g3ma2-remainder-2-problem-2"
-   }
-  },
-  {
    "type": "say",
    "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
    "title": "تَمارينُ إضافِيَّةٌ",
    "emoji": "⭐",
-   "dialect": "jo"
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
   },
   {
    "type": "question",
@@ -632,13 +1062,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -763,13 +1186,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أعطي طفلي مسألةَ قسمةٍ معَ باقٍ ناتجُها من رقمين، مثل (31 ÷ 3)، وأطلبُ إليه إيجادَ ناتجِها بالقسمةِ الطويلة، ثمّ التحقّقَ من صحّةِ الإجابةِ باستعمالِ الأزرار."
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تعرف شو هو الباقي ووين بنكتبه.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }
