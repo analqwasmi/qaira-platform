@@ -37,7 +37,7 @@ export function SpellQ({ q, done, onRight }: { q: Q; done: boolean; onRight: () 
     if (s.every((x) => x !== null)) {
       const built = s.map((x) => letters[x!]).join("");
       if (built === letters.join("")) {
-        setOk(true); chime(true); speak(word.say ?? word.w, q.lang);
+        setOk(true); chime(true); speak(word.say ?? word.w, q.lang, word.audio);
         setTimeout(() => {
           if (r + 1 >= q.words.length) { setR(r + 1); onRight(); }
           else { const nl = [...bare(q.words[r + 1].w)].filter((c) => c !== " ").length; setR(r + 1); reset(nl); }
@@ -57,7 +57,7 @@ export function SpellQ({ q, done, onRight }: { q: Q; done: boolean; onRight: () 
       {!finished && <>
         <div className="mt-4 flex flex-col items-center gap-1">
           {word.e && <span className="text-6xl drop-shadow-[0_6px_10px_rgba(0,0,0,.3)] sm:text-7xl" style={{ animation: "game-in .4s ease both" }} key={r}>{word.e}</span>}
-          <button type="button" onClick={() => speak(word.say ?? word.w, q.lang)} className="mt-1 inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-sm font-bold ring-1 ring-white/20">🔊 {isAr ? "أسمعُ الكلمة" : "Listen"}</button>
+          <button type="button" onClick={() => speak(word.say ?? word.w, q.lang, word.audio)} className="mt-1 inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-sm font-bold ring-1 ring-white/20">🔊 {isAr ? "أسمعُ الكلمة" : "Listen"}</button>
           <p className={`mt-2 min-h-[3.2rem] text-center text-4xl font-black tracking-wide sm:text-5xl ${ok ? "text-[#6dffa8]" : "text-white"}`} dir={isAr ? "rtl" : "ltr"}>
             {ok ? word.w : built || <span className="text-white/30">{isAr ? "…" : "…"}</span>}
           </p>

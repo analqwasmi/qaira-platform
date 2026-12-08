@@ -22,16 +22,40 @@ def clip(text):
 
 
 def link_voice(steps):
+    """every spoken text of the lesson gets its clip when one exists: say pages, question prompts, the options read by
+    their small speaker, lab instructions and messages, read-aloud models and spelling words (grade audio files are
+    listed by scripts/content/grade_audio.py with the same naming)"""
     def q_(q):
         a = clip(q.get("say") or q["prompt"])
         if a and not q.get("audio"): q["audio"] = a
         if q["type"] == "saynum":
             from_words = clip(f"saynum:{q['n']}")
             if from_words: q["readAudio"] = from_words
+        if q["type"] == "choice":
+            for o in q["options"]:
+                a = o.get("text") and clip(o["text"])
+                if a and not o.get("audio"): o["audio"] = a
+        if q["type"] == "fill" and not q.get("optionsAudio") and not q.get("quran"):
+            got = [clip(t) for t in q["options"]]
+            if any(got): q["optionsAudio"] = got
+        if q["type"] == "sayit":
+            for it in q["items"]:
+                a = clip(it.get("say") or it["t"])
+                if a and not it.get("audio"): it["audio"] = a
+        if q["type"] == "spell":
+            for w in q["words"]:
+                a = clip(w.get("say") or w["w"])
+                if a and not w.get("audio"): w["audio"] = a
     for s in steps:
         if s["type"] == "say":
             a = clip(s.get("say") or s["text"])
             if a and not s.get("audio"): s["audio"] = a
+        elif s["type"] == "lab":
+            a = s.get("say") and clip(s["say"])
+            if a and not s.get("audio"): s["audio"] = a
+            got = {k: clip(v) for k, v in (s.get("msgs") or {}).items() if v}
+            got = {k: v for k, v in got.items() if v}
+            if got: s["msgsAudio"] = {**got, **(s.get("msgsAudio") or {})}
         elif s["type"] == "question": q_(s["q"])
         elif s["type"] == "quiz":
             for q in s["questions"]: q_(q)

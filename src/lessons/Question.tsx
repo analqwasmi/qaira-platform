@@ -86,7 +86,7 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
     const opts: Choice[] = q.type === "choice" ? q.options
       : q.type === "count" ? q.options.map((n) => ({ text: lang === "ar" && !q.latin ? n.toLocaleString("ar-EG") : String(n) }))
       : q.type === "fill" ? q.options.map((text, k) => ({ text, audio: q.optionsAudio?.[k] }))
-      : [{ text: L(lang, "صح ✓", "True ✓") }, { text: L(lang, "خطأ ✗", "False ✗") }];
+      : [{ text: L(lang, "صح ✓", "True ✓"), audio: `/lessons/_shared/true-${lang}.mp3` }, { text: L(lang, "خطأ ✗", "False ✗"), audio: `/lessons/_shared/false-${lang}.mp3` }];
     const answer0 = q.type === "choice" || q.type === "fill" ? q.answer : q.type === "count" ? q.options.indexOf(q.n) : q.answer ? 0 : 1;
     // Content lists the right option first: mix choice / fill options (seeded by the question id, so the order is stable),
     // except a fixed sequence such as > < = or certain / possible / impossible.

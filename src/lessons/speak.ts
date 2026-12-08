@@ -50,6 +50,7 @@ export function talk(text: string, base: "ar" | "en", o: { rate?: number; pitch?
 export function speak(text: string | undefined, lang: "ar" | "en", audio?: string) {
   if (typeof window === "undefined") return;
   stopSpeaking();
+  if (audio && text) return clipOr(audio, text, lang);   // a clip not recorded yet falls back to the device voice
   if (audio) { current = new Audio(audio); current.play().catch(() => {}); return; }
   if (!text) return;
   talk(text, lang);
@@ -73,8 +74,11 @@ const PRAISE_TTS = { ar: ["أحسنت!", "رائع!", "ممتاز!", "برافو
 const RETRY_TTS = { ar: ["حاول مرة أخرى", "قرّبت! جرّب مرة ثانية"], en: ["Try again", "Almost! Have another go"] };
 const pick = <T,>(a: T[]) => a[Math.floor(Math.random() * a.length)];
 export function feedback(ok: boolean, lang: "ar" | "en") {
+  if (lang !== "ar") {   // English lessons: en-praise-1..4 / en-retry-1..2, the same lines as PRAISE_TTS.en / RETRY_TTS.en
+    const k = Math.floor(Math.random() * (ok ? PRAISE_TTS.en.length : RETRY_TTS.en.length));
+    return clipOr(`/lessons/_shared/en-${ok ? "praise" : "retry"}-${k + 1}.mp3`, (ok ? PRAISE_TTS.en : RETRY_TTS.en)[k], lang);
+  }
   const text = pick(ok ? PRAISE_TTS[lang] : RETRY_TTS[lang]);
-  if (lang !== "ar") return speak(text, lang);
   const n = 1 + Math.floor(Math.random() * (ok ? PRAISE : RETRY));
   clipOr(`/lessons/_shared/${ok ? "praise" : "retry"}-${n}.mp3`, text, lang);
 }
