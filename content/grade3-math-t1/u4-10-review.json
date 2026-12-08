@@ -13,61 +13,447 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: مراجعة الوحدة: حقائق الضرب",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: لعبة السيّارة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "لِنَلْعَبْ مَعاً: سباقٌ إلى الغابة",
-     "say": "أرمي حجرَ النرد، وأبحثُ عن الحيوانِ المقابلِ للرقمِ الظاهر، ثمّ أجدُ ناتجَ الضربِ على الصخرةِ الأولى في طريقِه إلى الشجرة. إذا كانت إجابتي صحيحةً أغطّي الصخرة.",
-     "emoji": "🦁",
-     "dialect": "jo"
+     "set": "road",
+     "who": "dad",
+     "say": "الطريق طويل، يلّا نلعب لعبة الضرب! كل شي منشوفه بيصير سؤال.",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-10-review-01"
     },
     {
-     "kind": "arr",
-     "arr": {
-      "r": 7,
-      "c": 9,
-      "e": "🐘"
+     "set": "road",
+     "who": "girl",
+     "say": "شايفة 6 سيّارات قدّامنا، كل وحدة 4 عجلات: 6 × 2 = 12، وضعفها 24 عجلة!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚗",
+      "t": "6 سيّارات، لكلٍّ منها 4 عجلات"
      },
-     "say": "ظهرَ الرقمُ ثلاثة: الفيل! على صخرتِه سبعة ضرب تسعة: ثلاثةٌ وستّون.",
-     "dur": 6.7,
-     "text": "7 × 9 = 63"
-    },
-    {
-     "kind": "arr",
-     "arr": {
-      "r": 8,
-      "c": 6,
-      "e": "🐒"
-     },
-     "say": "ظهرَ الرقمُ أربعة: القرد! على صخرتِه ثمانية ضرب ستّة: ثمانيةٌ وأربعون.",
-     "dur": 7.3,
-     "text": "8 × 6 = 48",
      "stop": {
-      "id": "g3ma1-review4-v1",
       "type": "choice",
-      "prompt": "9 × 7 = ؟",
+      "prompt": "6 × 4 = …",
       "options": [
        {
-        "text": "63"
+        "text": "24"
        },
+       {
+        "text": "10"
+       },
+       {
+        "text": "12"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma1-rev4-f1"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-10-review-02"
+    },
+    {
+     "set": "road",
+     "who": "boy",
+     "say": "وأنا بشوف 9 شاحنات، بكل وحدة 5 صناديق: 5، 10، 15… 45 صندوق!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚚",
+      "t": "9 شاحنات، في كلٍّ منها 5 صناديق"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "9 × 5 = …",
+      "options": [
+       {
+        "text": "45"
+       },
+       {
+        "text": "40"
+       },
+       {
+        "text": "14"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma1-rev4-f2"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-10-review-03"
+    },
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "سؤالي: باص فيه 8 صفوف، بكل صفّ 9 ركّاب. كم راكب؟",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚌",
+      "t": "8 صفوف، في كلٍّ منها 9 ركّاب"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-10-review-04"
+    },
+    {
+     "set": "road",
+     "who": "girl",
+     "say": "8 × 10 = 80، ناقص 8: 72 راكب!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "8 × 9 = …",
+      "options": [
+       {
+        "text": "72"
+       },
+       {
+        "text": "81"
+       },
+       {
+        "text": "64"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma1-rev4-f3"
+     },
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-10-review-05"
+    },
+    {
+     "set": "road",
+     "who": "boy",
+     "say": "رحلتنا 3 أسابيع، بكل أسبوع 7 أيّام: 3 × 5 + 3 × 2 = 15 + 6 = 21 يوم.",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏕️",
+      "t": "3 أسابيع، في كلٍّ منها 7 أيّام"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "7 × 6 = …",
+      "options": [
+       {
+        "text": "42"
+       },
+       {
+        "text": "36"
+       },
+       {
+        "text": "48"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma1-rev4-f4"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-10-review-06"
+    },
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "وسؤال صعب: كم 8 × 8؟",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-10-review-07"
+    },
+    {
+     "set": "road",
+     "who": "girl",
+     "say": "8 × 4 = 32، وضعفها 64!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ضعفُ 28 = …",
+      "options": [
        {
         "text": "56"
        },
        {
-        "text": "72"
+        "text": "46"
+       },
+       {
+        "text": "58"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g3ma1-rev4-f5"
+     },
+     "cam": "two",
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-10-review-08"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! أنت جاهز لاختبار نهاية الوحدة.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "road",
+     "who": "boy",
+     "say": "وأسهل سؤال: 9 سيّارات فاضية، ما فيها ولا راكب. 9 × 0 = 0!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚙",
+      "t": "9 سيّارات فارغة"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "4 × ؟ = 4",
+      "options": [
+       {
+        "text": "1"
+       },
+       {
+        "text": "0"
+       },
+       {
+        "text": "4"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma1-rev4-f6"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-10-review-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو يا أبطال! بوحدة الضرب تعلّمنا الجداول من 2 لـ 10، والمضاعفة، وخواصّ الضرب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "حقائقُ الضرب: 2 إلى 10",
+       "المضاعفة",
+       "خواصُّ الضرب"
+      ],
+      "e": "🏆"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-10-review-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وتعلّمنا حيل: الأربعة ضعف الاتنين، والستّة ضعف التلاتة، والتمانية ضعف الأربعة، والتسعة عشرة ناقص مرّة، والسبعة خمسة واتنين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 14,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "× 4 = ضعفُ × 2",
+       "× 6 = ضعفُ × 3",
+       "× 8 = ضعفُ × 4",
+       "× 9 = × 10 − العدد",
+       "× 7 = × 5 + × 2"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-10-review-11"
+    },
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "وصلنا! ومين ربح اللعبة؟",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "two",
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-10-review-12"
+    },
+    {
+     "set": "road",
+     "who": "girl",
+     "say": "كلنا ربحنا، حفظنا جدول الضرب!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-10-review-13"
     }
    ]
   },
@@ -350,7 +736,8 @@
     "prompt": "أكمل",
     "answer": 35,
     "expr": "5 × 7 = ?",
-    "id": "g3ma1-review4-test-1"
+    "id": "g3ma1-review4-test-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -360,7 +747,8 @@
     "prompt": "أكمل",
     "answer": 60,
     "expr": "6 × 10 = ?",
-    "id": "g3ma1-review4-test-2"
+    "id": "g3ma1-review4-test-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -370,7 +758,8 @@
     "prompt": "أكمل",
     "answer": 72,
     "expr": "8 × 9 = ?",
-    "id": "g3ma1-review4-test-3"
+    "id": "g3ma1-review4-test-3",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -380,7 +769,8 @@
     "prompt": "أكمل",
     "answer": 0,
     "expr": "4 × 0 = ?",
-    "id": "g3ma1-review4-test-4"
+    "id": "g3ma1-review4-test-4",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -390,7 +780,8 @@
     "prompt": "أكمل",
     "answer": 0,
     "expr": "0 × 9 = ?",
-    "id": "g3ma1-review4-test-5"
+    "id": "g3ma1-review4-test-5",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -400,7 +791,8 @@
     "prompt": "أكمل",
     "answer": 10,
     "expr": "1 × 10 = ?",
-    "id": "g3ma1-review4-test-6"
+    "id": "g3ma1-review4-test-6",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -410,7 +802,8 @@
     "prompt": "أكمل",
     "answer": 42,
     "expr": "7 × 6 = ?",
-    "id": "g3ma1-review4-test-7"
+    "id": "g3ma1-review4-test-7",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -420,7 +813,8 @@
     "prompt": "أكمل",
     "answer": 64,
     "expr": "8 × 8 = ?",
-    "id": "g3ma1-review4-test-8"
+    "id": "g3ma1-review4-test-8",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -430,7 +824,8 @@
     "prompt": "أكمل",
     "answer": 36,
     "expr": "9 × 4 = ?",
-    "id": "g3ma1-review4-test-9"
+    "id": "g3ma1-review4-test-9",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -487,7 +882,8 @@
     "prompt": "أكمل",
     "answer": 1,
     "expr": "4 × ? = 4",
-    "id": "g3ma1-review4-test-14"
+    "id": "g3ma1-review4-test-14",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -497,7 +893,8 @@
     "prompt": "أكمل",
     "answer": 5,
     "expr": "? × 9 = 9 × 5",
-    "id": "g3ma1-review4-test-15"
+    "id": "g3ma1-review4-test-15",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -551,13 +948,6 @@
     "answer": 0,
     "id": "g3ma1-review4-test-18"
    }
-  },
-  {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
   },
   {
    "type": "say",
@@ -634,14 +1024,16 @@
      "prompt": "أكمل",
      "answer": 54,
      "expr": "9 × 6 = ?",
-     "id": "g3ma1-review4-quiz-1"
+     "id": "g3ma1-review4-quiz-1",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "number",
      "prompt": "أكمل",
      "answer": 49,
      "expr": "7 × 7 = ?",
-     "id": "g3ma1-review4-quiz-2"
+     "id": "g3ma1-review4-quiz-2",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "number",
@@ -680,13 +1072,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: ألعبُ مع طفلي «سباقٌ إلى الغابة»: نكتبُ جملَ ضربٍ على بطاقات، ونرمي النرد، ونتقدّمُ بالإجابةِ الصحيحة."
-  },
-  {
-   "type": "say",
-   "text": "مبروك! خلّصت حقائق الضرب.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

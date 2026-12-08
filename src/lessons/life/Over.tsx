@@ -23,7 +23,9 @@ const UNIT = "(?:\\s*(?:km|dm|cm|mm|min|mL|m|kg|g|ton|L|h|s)[²³]?(?![a-zA-Z]))
 // an unknown (? or ؟) starts a run only when an operation follows it (؟ + 4000 = 7352); a question mark ending an
 // Arabic sentence stays as it is
 const OPD = `(?:${N}${UNIT}|□|${VAR}|[?؟](?=\\s*[−+×÷=<>]))`;
-const RUN = new RegExp(`((?:[−+×÷≈=]\\s*)?${OPD}(?:\\s*[-−+×÷=<>≠≈○؟?/→]\\s*(?:${OPD}|\\?|؟|…))*|[<>=≠≈](?=\\s|$))`);
+// ≈ or = may lead a run only at the start of a line (a line that goes on from the one above: ≈ 600 + 800 = 1400);
+// inside words (العلبة = 10 أقلام) it stays a sign of its own
+const RUN = new RegExp(`((?:[−+×÷]\\s*|(?<=^\\s*)[≈=]\\s*)?${OPD}(?:\\s*[-−+×÷=<>≠≈○؟?/→]\\s*(?:${OPD}|\\?|؟|…))*|[<>=≠≈](?=\\s|$))`);
 /** English in an Arabic line (the English lessons): every run of English words, with its apostrophes, hyphens and
  *  end mark (I'm from Jordan. / on Tuesdays at 9 o'clock), is kept left to right as one piece. Used only when the line
  *  has real English (two words in a row), so a maths line (3 kg = 3000 g, x + 3) keeps the runs above. */

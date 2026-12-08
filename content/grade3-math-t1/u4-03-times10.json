@@ -13,65 +13,521 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: الضرب في 10",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: علب الأقلام",
+   "shots": [
     {
-     "kind": "title",
-     "text": "أستكشف",
-     "say": "اشترى عمرُ ثلاثةَ قمصان، ثمنُ الواحدِ منها عشرةُ دنانير. كم ديناراً دفعَ للبائع؟",
-     "emoji": "👕",
-     "dialect": "jo"
-    },
-    {
-     "kind": "line",
-     "min": 0,
-     "max": 50,
-     "start": 0,
-     "jumps": [
-      10,
-      10,
-      10,
-      10
+     "set": "shop",
+     "who": "seller",
+     "say": "الأقلام عنّا بعلب، بكل علبة 10 أقلام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
      ],
-     "say": "الطريقةُ الأولى: أعدُّ قفزيّاً. أقفزُ أربعة قفزاتٍ متساوية، طولُ كلٍّ منها عشرة، فأصلُ إلى أربعون.",
-     "dur": 5.6,
-     "text": "4 × 10 = 40"
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "✏️",
+      "t": "العلبة = 10 أقلام"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-03-times10-01"
     },
     {
-     "kind": "arr",
-     "arr": {
-      "r": 4,
-      "c": 10,
+     "set": "shop",
+     "who": "dad",
+     "say": "بدّي 6 علب لصفّ سامي. كم قلم رح يصير معنا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-03-times10-02"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "6 مجموعات بكل وحدة 10… هاي 6 × 10!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-03-times10-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أهلاً! اليوم الضرب بالعشرة، وهو من أسهل الجداول. خلّونا نشوف ليش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "6 × 10 = ؟"
+      ],
       "e": "✏️"
      },
-     "say": "الطريقةُ الثانية: أرسمُ صورة. أربعة مجموعات، في كلٍّ منها عشرة. المجموعُ أربعون.",
-     "dur": 4.9,
-     "text": "10 + 10 + 10 + 10 = 40",
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-03-times10-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منعدّ قفزيّاً بالعشرات: 10، 20، 30، 40، 50، 60. ست قفزات، والجواب 60.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 11,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "line",
+       "min": 0,
+       "max": 60,
+       "start": 0,
+       "jumps": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+       ]
+      },
+      "pal": 0,
+      "title": "6 قفزات، طولُ كلٍّ منها 10"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-03-times10-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وبالرسم: 6 علب، بكل علبة 10 أقلام. 6 عشرات يعني 60.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 11,
      "stop": {
-      "id": "g3ma1-times10-v1",
       "type": "choice",
-      "prompt": "3 × 10 = ؟",
+      "prompt": "اشترى عمرُ 3 قمصانٍ ثمنُ الواحدِ منها 10 JD. كم ديناراً دفع؟",
       "options": [
        {
         "text": "30"
        },
        {
-        "text": "40"
+        "text": "13"
        },
        {
-        "text": "29"
+        "text": "310"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g3ma1-times10-explore-1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "arr",
+       "arr": {
+        "r": 6,
+        "c": 10,
+        "e": "✏️"
+       }
+      },
+      "pal": 0,
+      "title": "6 × 10 = 60"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-03-times10-06"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! صرت تضرب في عشرة.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "جدول العشرة: 1 × 10 = 10، 2 × 10 = 20، 3 × 10 = 30… شو بتلاحظوا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "1 × 10 = 10",
+       "4 × 10 = 40",
+       "8 × 10 = 80"
+      ],
+      "e": "🔟"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-03-times10-07"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "الجواب هو نفس العدد، وجنبه صفر على اليمين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-03-times10-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صح! لأنّه 6 × 10 يعني 6 عشرات. الستّة بتروح على بيت العشرات، والصفر بيحجز بيت الآحاد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "pv",
+      "n": 60,
+      "phase": "value",
+      "hl": [
+       1
+      ],
+      "four": true
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-03-times10-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "انتبهوا: 7 × 10 غير 7 + 10. الضرب سبع عشرات: 70. والجمع بس 17.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 11,
+     "stop": {
+      "type": "choice",
+      "prompt": "ركضَ ولدٌ 7 مرّاتٍ على مضمارٍ طولُه 10 m. الجملةُ التي لا تعبّرُ عن ذلك:",
+      "options": [
+       {
+        "text": "7 + 10"
+       },
+       {
+        "text": "7 × 10"
+       },
+       {
+        "text": "10 + 10 + 10 + 10 + 10 + 10 + 10"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma1-t10-f1"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "7 × 10 = 70",
+       "7 + 10 = 17",
+       "10 + 10 + 10 + 10 + 10 + 10 + 10 = 70"
+      ],
+      "e": "⚠️"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-03-times10-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: الضرب بالعشرة: منكتب العدد ومنحطّ جنبه صفر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "9 × 10 = …",
+      "options": [
+       {
+        "text": "90"
+       },
+       {
+        "text": "19"
+       },
+       {
+        "text": "900"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma1-t10-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "9 × 10 = 90",
+       "العددُ وعلى يمينِه صفر"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-03-times10-11"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "عمّو! 6 علب يعني 60 قلم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-03-times10-12"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "صح! وكل قلم بعشرة قروش. كم ثمن العلبة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-03-times10-13"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "10 × 10 = 100 قرش، يعني دينار!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u4-03-times10-14"
     }
    ]
   },
@@ -241,27 +697,35 @@
   },
   {
    "type": "say",
-   "text": "اشترى عمرُ 3 قمصانٍ ثمنُ الواحدِ منها 10 JD. كم ديناراً دفعَ للبائع؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "👕",
-   "say": "اشترى عمرُ ثلاثةَ قمصان، ثمنُ الواحدِ منها عشرةُ دنانير. كم ديناراً دفعَ للبائع؟"
+   "title": "أضربُ في 10",
+   "text": "أكتبُ العددَ وأضعُ صفراً على يمينِه.",
+   "emoji": "🔟"
   },
   {
    "type": "question",
    "q": {
-    "type": "number",
-    "prompt": "أكمل",
-    "answer": 30,
-    "expr": "3 × 10 = ?",
-    "id": "g3ma1-times10-explore-1"
+    "type": "match",
+    "prompt": "أصلُ كلَّ جملةٍ بناتجِها",
+    "pairs": [
+     [
+      "4 × 10",
+      "40"
+     ],
+     [
+      "7 × 10",
+      "70"
+     ],
+     [
+      "7 + 10",
+      "17"
+     ],
+     [
+      "10 × 10",
+      "100"
+     ]
+    ],
+    "id": "g3ma1-t10-p1"
    }
-  },
-  {
-   "type": "say",
-   "text": "يمكنُني الضربُ في العدد 10 بطرائقَ عدّة، منها: العدُّ القفزيّ، ورسمُ صورة.\nالطريقةُ 1: أعدُّ 4 قفزاتٍ متساويةً طولُ كلٍّ منها 10.\nالطريقةُ 2: أرسمُ 4 مجموعاتٍ في كلٍّ منها 10.\n4 × 10 = 40",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "يمكنُني الضربُ في العددِ عشرة بطرائقَ عدّة، منها العدُّ القفزيّ: أقفزُ قفزاتٍ متساوية، ورسمُ صورة: أرسمُ مجموعاتٍ متساوية، ثمّ أكتبُ جملةَ الضرب: عددُ المجموعات، ضرب العددِ في كلِّ مجموعة، يساوي المجموع."
   },
   {
    "type": "question",
@@ -272,13 +736,6 @@
     "c": 10,
     "id": "g3ma1-times10-learn-1"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أجدُ ناتجَ ضربِ عددٍ في 10؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "say": "كيف أجدُ ناتجَ ضربِ عددٍ في عشرة؟"
   },
   {
    "type": "say",
@@ -298,7 +755,8 @@
      "c": 10,
      "e": "🔟"
     },
-    "id": "g3ma1-times10-pic-1"
+    "id": "g3ma1-times10-pic-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -313,7 +771,8 @@
      "c": 10,
      "e": "🔟"
     },
-    "id": "g3ma1-times10-pic-2"
+    "id": "g3ma1-times10-pic-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -323,7 +782,8 @@
     "prompt": "أكمل",
     "answer": 20,
     "expr": "2 × 10 = ?",
-    "id": "g3ma1-times10-check-1"
+    "id": "g3ma1-times10-check-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -333,7 +793,8 @@
     "prompt": "أكمل",
     "answer": 60,
     "expr": "6 × 10 = ?",
-    "id": "g3ma1-times10-check-2"
+    "id": "g3ma1-times10-check-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -343,7 +804,8 @@
     "prompt": "أكمل",
     "answer": 70,
     "expr": "7 × 10 = ?",
-    "id": "g3ma1-times10-check-3"
+    "id": "g3ma1-times10-check-3",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -353,7 +815,8 @@
     "prompt": "أكمل",
     "answer": 80,
     "expr": "8 × 10 = ?",
-    "id": "g3ma1-times10-check-4"
+    "id": "g3ma1-times10-check-4",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -363,7 +826,8 @@
     "prompt": "أكمل",
     "answer": 90,
     "expr": "9 × 10 = ?",
-    "id": "g3ma1-times10-check-5"
+    "id": "g3ma1-times10-check-5",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -373,7 +837,8 @@
     "prompt": "أكمل",
     "answer": 100,
     "expr": "10 × 10 = ?",
-    "id": "g3ma1-times10-check-6"
+    "id": "g3ma1-times10-check-6",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -424,7 +889,8 @@
    "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
    "title": "تَمارينُ إضافِيَّةٌ",
    "emoji": "⭐",
-   "dialect": "jo"
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
   },
   {
    "type": "question",
@@ -486,13 +952,6 @@
     "say": "حقائقُ الضربِ في 10",
     "id": "g3ma1-times10-drill"
    }
-  },
-  {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
   },
   {
    "type": "say",
@@ -571,21 +1030,24 @@
      "prompt": "أكمل",
      "answer": 20,
      "expr": "2 × 10 = ?",
-     "id": "g3ma1-times10-quiz-1"
+     "id": "g3ma1-times10-quiz-1",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "number",
      "prompt": "أكمل",
      "answer": 60,
      "expr": "6 × 10 = ?",
-     "id": "g3ma1-times10-quiz-2"
+     "id": "g3ma1-times10-quiz-2",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "number",
      "prompt": "أكمل",
      "answer": 70,
      "expr": "7 × 10 = ?",
-     "id": "g3ma1-times10-quiz-3"
+     "id": "g3ma1-times10-quiz-3",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "array",
@@ -608,13 +1070,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أعطي طفلي مجموعةً من المكعّبات، وأطلبُ إليه توزيعَها عشراتٍ عشرات، ثمّ كتابةَ جملةِ الضرب."
-  },
-  {
-   "type": "say",
-   "text": "برافو! جدول الـ 10 صار بجيبتك.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

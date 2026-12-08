@@ -51,9 +51,14 @@ function Fit({ children }: { children: React.ReactNode }) {
     const el = box.current, w = el?.firstElementChild as HTMLElement | null;
     if (!el || !w) return;
     let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
-    for (const c of Array.from(w.children) as HTMLElement[]) {
-      x0 = Math.min(x0, c.offsetLeft); y0 = Math.min(y0, c.offsetTop);
-      x1 = Math.max(x1, c.offsetLeft + c.offsetWidth); y1 = Math.max(y1, c.offsetTop + c.offsetHeight);
+    // an SVG child (the number line's hops) has no offset box: it is measured on screen and scaled back to layout units
+    const er = el.getBoundingClientRect(), sc = er.width / (el.offsetWidth || 1) || 1;
+    for (const c of Array.from(w.children)) {
+      let l: number, t: number, cw: number, ch: number;
+      if (c instanceof HTMLElement) { l = c.offsetLeft; t = c.offsetTop; cw = c.offsetWidth; ch = c.offsetHeight; }
+      else { const r = c.getBoundingClientRect(); l = (r.left - er.left) / sc; t = (r.top - er.top) / sc; cw = r.width / sc; ch = r.height / sc; }
+      x0 = Math.min(x0, l); y0 = Math.min(y0, t);
+      x1 = Math.max(x1, l + cw); y1 = Math.max(y1, t + ch);
     }
     const W = el.offsetWidth, H = el.offsetHeight;
     if (!(x1 > x0 && y1 > y0 && W && H)) return;

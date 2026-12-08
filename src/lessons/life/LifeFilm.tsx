@@ -431,6 +431,7 @@ function CardText({ p }: { p: Extract<LifeProp, { kind: "card" }> }) {
 }
 
 /** the classroom smart board (606, 126, 708 × 418 on the class set): each line is written in turn */
+// a board line with no Arabic is laid out left to right, except a numbered step (① 7 × 2 = 14), which reads with the board
 function BoardLines({ p }: { p: Extract<LifeProp, { kind: "board" }> }) {
   const n = p.lines.length, long = Math.max(...p.lines.map((l) => l.length));
   const fs = 418 * (n <= 2 && long < 18 ? 0.15 : n <= 3 && long < 26 ? 0.11 : n <= 4 && long < 34 ? 0.085 : 0.068);
@@ -439,7 +440,7 @@ function BoardLines({ p }: { p: Extract<LifeProp, { kind: "board" }> }) {
       <div className="flex h-full w-full flex-col items-center justify-center gap-[3%] px-[5%] text-center" style={{ color: "#1d2b5c" }}>
         {p.e && <span className="lf-pop" style={{ fontSize: u(418 * (n > 2 ? 0.16 : 0.24)), lineHeight: 1 }}>{p.e}</span>}
         {p.lines.map((l, i) => (
-          <span key={i} className="lf-write kv-font block font-extrabold leading-tight" dir={/[\u0600-\u06FF]/.test(l) ? undefined : "ltr"}
+          <span key={i} className="lf-write kv-font block font-extrabold leading-tight" dir={/[\u0600-\u06FF\u2460-\u2473]/.test(l) ? undefined : "ltr"}
             style={{ fontSize: u(fs), animationDelay: `${0.4 + i * 0.9}s`, color: p.hl && l.includes(p.hl) ? "#c2410c" : undefined }}><Mixed text={l} /></span>
         ))}
       </div>
