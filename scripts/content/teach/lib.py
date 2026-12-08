@@ -116,6 +116,7 @@ def practice(add=(), drop=(), drop_titles=()):
             if s["type"] in ("life", "film"): continue
             if s["type"] == "say" and (any(k in s.get("title", "") for k in EXPLAIN) or s.get("title") in own_titles): continue
             if s["type"] == "question" and s["q"].get("id") in own_ids | stops: continue
+            if s.get("id") in own_ids: continue            # a bare question added by mistake on an earlier run
             rest.append(s)
         return out + [dict(x) for x in add] + rest
     return fn

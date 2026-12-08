@@ -599,7 +599,7 @@ F("grade4-math-t2/u9-01-length.json", "سباق المدرسة", [
 ], practice=practice(drop=["g4ma2-length-units-explore-1"], add=[
     say("أتنقّلُ على سلّمِ الوحدات", "إلى وحدةٍ أصغر أضربُ، وإلى وحدةٍ أكبر أقسمُ.", "📏"),
     q(type="match", prompt="أصلُ كلَّ شيءٍ بطولِه المناسب", pairs=[["سماكةُ قطعةِ النقود", "2 mm"], ["طولُ القلم", "15 cm"], ["ارتفاعُ الباب", "2 m"], ["طولُ شارعٍ طويل", "3 km"]], id="g4ma2-len-match-1"),
-    cv("g4ma2-len-try-1", "8 m = ? cm", 800, ["km", "m", "cm", "mm"], [1000, 100, 10], 1, 2),
+    dict(type="question", q=cv("g4ma2-len-try-1", "8 m = ? cm", 800, ["km", "m", "cm", "mm"], [1000, 100, 10], 1, 2)),
     q(type="bins", prompt="أطولُ من 1 m أم أقصرُ منه؟", bins=[dict(t="أطولُ من 1 m", e="⬆️"), dict(t="أقصرُ من 1 m", e="⬇️")],
       items=[dict(t="150 cm", b=0), dict(t="80 cm", b=1), dict(t="1200 mm", b=0), dict(t="9 dm", b=1), dict(t="2000 mm", b=0), dict(t="95 cm", b=1)], id="g4ma2-len-sort-1"),
     q(type="order", prompt="أرتّبُ من الأقصرِ إلى الأطول", items=["50 mm", "8 cm", "1 m"], id="g4ma2-len-order-1"),
@@ -634,7 +634,7 @@ F("grade4-math-t2/u9-02-mass.json", "حقيبة السفر", [
     q(type="bins", prompt="أقيسُها بالكيلوغرام أم بالغرام؟", bins=[dict(t="kg", e="🧳"), dict(t="g", e="✏️")],
       items=[dict(t="بطّيخة", b=0), dict(t="ممحاة", b=1), dict(t="كيسُ طحين", b=0), dict(t="حبّةُ عنب", b=1), dict(t="حقيبةُ سفر", b=0), dict(t="ملعقة", b=1)], id="g4ma2-mass-sort-1"),
     q(type="order", prompt="أرتّبُ من الأخفِّ إلى الأثقل", items=["900 g", "2 kg", "2500 g"], id="g4ma2-mass-order-1"),
-    cv("g4ma2-mass-try-1", "4000 kg = ? ton", 4, ["ton", "kg", "g"], [1000, 1000], 1, 0),
+    dict(type="question", q=cv("g4ma2-mass-try-1", "4000 kg = ? ton", 4, ["ton", "kg", "g"], [1000, 1000], 1, 0)),
     q(type="truefalse", prompt="1 kg = 100 g", answer=False, id="g4ma2-mass-tf-1"),
 ]))
 
@@ -666,7 +666,7 @@ F("grade4-math-t2/u9-03-capacity.json", "عصير الحفلة", [
     say("أملأُ وأحوّل", "في اللترِ 1000 مليلتر.", "💧"),
     q(type="bins", prompt="أقيسُها باللترِ أم بالمليلتر؟", bins=[dict(t="L", e="🛢️"), dict(t="mL", e="🥄")],
       items=[dict(t="ملعقةُ دواء", b=1), dict(t="خزّانُ ماء", b=0), dict(t="كوبُ شاي", b=1), dict(t="حوضُ استحمام", b=0), dict(t="قطّارةُ عين", b=1), dict(t="برميلُ زيت", b=0)], id="g4ma2-cap-sort-1"),
-    cv("g4ma2-cap-try-1", "9 L = ? mL", 9000, ["L", "mL"], [1000], 0, 1),
+    dict(type="question", q=cv("g4ma2-cap-try-1", "9 L = ? mL", 9000, ["L", "mL"], [1000], 0, 1)),
     q(type="order", prompt="أرتّبُ من الأصغرِ إلى الأكبر", items=["750 mL", "1 L", "1500 mL"], id="g4ma2-cap-order-1"),
     q(type="truefalse", prompt="2 L = 2000 mL", answer=True, id="g4ma2-cap-tf-1"),
 ]))
@@ -701,7 +701,7 @@ F("grade4-math-t2/u9-04-time.json", "عيد ميلاد سامي", [
 ], practice=practice(drop=["g4ma2-time-units-explore-1"], add=[
     say("أحسبُ الوقت", "في الساعةِ 60 دقيقة، وفي الدقيقةِ 60 ثانية.", "⏰"),
     q(type="match", prompt="أصلُ كلَّ وحدةٍ بما تساويه", pairs=[["ساعة", "60 دقيقة"], ["دقيقة", "60 ثانية"], ["يوم", "24 ساعة"], ["سنة", "12 شهراً"]], id="g4ma2-time-match-1"),
-    cv("g4ma2-time-try-1", "3 days = ? h", 72, ["week", "day", "h"], [7, 24], 1, 2),
+    dict(type="question", q=cv("g4ma2-time-try-1", "3 days = ? h", 72, ["week", "day", "h"], [7, 24], 1, 2)),
     q(type="order", prompt="أرتّبُ من الأقصرِ إلى الأطول", items=["100 s", "2 min", "1 h"], id="g4ma2-time-order-1"),
     q(type="truefalse", prompt="2 h = 120 min", answer=True, id="g4ma2-time-tf-1"),
 ]))
