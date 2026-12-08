@@ -81,7 +81,8 @@ function Words({ p, u, t }: { p: Extract<EnProp, { kind: "words" }>; u: number; 
       const fs = Math.max(13, Math.min(21, (cw - 74) / (w.w.length * 0.56)));
       return <g key={i} opacity={on ? 1 : 0.28}>
         <rect x={x} y={y} width={cw} height={ch} rx={16} fill={now ? "#fffbeb" : "#fff"} stroke={now ? GOLD : on ? PAL[i % PAL.length] : "#cbd5e1"} strokeWidth={now ? 5 : 2.5} />
-        <Emo x={x + 34} y={y + ch / 2} s={Math.min(38, ch * 0.42)}>{w.e ?? "🔤"}</Emo>
+        {w.e && /^[ -~]+$/.test(w.e) ? <g><rect x={x + 8} y={y + ch / 2 - 17} width={52} height={34} rx={10} fill={PAL[i % PAL.length]} /><T x={x + 34} y={y + ch / 2} s={Math.min(19, 46 / (w.e.length * 0.56))} c="#fff">{w.e}</T></g>
+          : <Emo x={x + 34} y={y + ch / 2} s={Math.min(38, ch * 0.42)}>{w.e ?? "🔤"}</Emo>}
         <T x={x + 62} y={y + ch / 2 - (w.m && on ? 13 : 0)} s={fs} c={INK} a="start">{w.w}</T>
         {w.m && on && <T x={x + 62} y={y + ch / 2 + 17} s={15} c="#64748b" a="start">{w.m}</T>}
       </g>;
@@ -325,7 +326,8 @@ function Then({ p, u, t }: { p: Extract<EnProp, { kind: "then" }>; u: number; t:
       return <g key={i} opacity={f} transform={`translate(${(1 - ease(f)) * (past ? -30 : 30)} 0)`}>
         <rect x={x + 28} y={y - 32} width={544} height={64} rx={16} fill="#fff" opacity=".92" />
         <g style={past ? { filter: "sepia(1) saturate(.7)" } : undefined}><Emo x={x + 70} y={y} s={40}>{it.e}</Emo></g>
-        <T x={x + 110} y={y} s={it.t.length > 30 ? 19 : 22} c={INK} a="start">{it.t}</T>
+        {(() => { const ls = it.t.length > 34 ? wrapW(it.t, Math.ceil(it.t.length / 2) + 4) : [it.t], fs = Math.min(22, 440 / (Math.max(...ls.map((l) => l.length)) * 0.56));
+          return ls.map((l, j) => <T key={j} x={x + 110} y={y + (j - (ls.length - 1) / 2) * (fs + 4)} s={fs} c={INK} a="start">{l}</T>); })()}
       </g>; })}
   </g>;
   return <g>

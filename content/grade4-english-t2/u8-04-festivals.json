@@ -14,102 +14,493 @@
    "emoji": "🏮"
   },
   {
-   "type": "anim",
-   "title": "Video: Festivals",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: شنطةُ المهرجان",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Festivals",
-     "say": "يلّا نقرأ عن المهرجانات: Let's read about festivals!",
-     "emoji": "🏮",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "street",
+     "who": "dad",
+     "say": "اليوم 25 أيّار: عيد الاستقلال! البلد كلّها أعلام.",
+     "cast": [
       {
-       "emoji": "🏮",
-       "text": "Lantern Festival"
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🇯🇴",
-       "text": "Independence Day"
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🌙",
-       "text": "Eid al-Fitr"
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
       }
      ],
-     "say": "مهرجان الفوانيس، عيد الاستقلال، عيد الفطر: the Lantern Festival, Independence Day, Eid al-Fitr."
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🇯🇴",
+      "t": "Independence Day"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u8-04-festivals-01"
     },
     {
-     "kind": "title",
-     "text": "Independence Day",
-     "say": "عيد الاستقلال بخمسة وعشرين أيّار، وفي ألعاب ناريّة حلوة: There are beautiful fireworks!",
-     "emoji": "🎆",
-     "stop": {
-      "id": "g4en2-cb4-v1",
-      "type": "choice",
-      "prompt": "Independence Day in Jordan is on …",
-      "options": [
-       {
-        "text": "the 25th of May"
-       },
-       {
-        "text": "the 1st of May"
-       }
-      ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "title",
-     "text": "I can't find my bag!",
-     "say": "شو صاير؟ ضيّعت شنطتي. إمتى آخر مرّة شفتها؟ When did you last see it?",
-     "emoji": "🎒",
-     "stop": {
-      "id": "g4en2-cb4-v2",
-      "type": "choice",
-      "prompt": "I can't find my bag!",
-      "options": [
-       {
-        "text": "When did you last see it?"
-       },
-       {
-        "text": "Good idea!"
-       }
-      ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "street",
+     "who": "teacher",
+     "say": "عيد الاستقلال بالأردن 25 أيّار: منزيّن البيوت بالأعلام، وبتجتمع العيلة، ومناكل منسف، الأكلة الوطنيّة للأردن. عيد الفطر بعد رمضان: أواعي جديدة وكعك ومعمول. ومهرجان الفوانيس بالصين بشهر شباط: الناس بيكتبوا رسائل على فوانيس ورق، وبالليل بيضووها وبيطيّروها للسما.",
+     "cast": [
       {
-       "emoji": "🟤",
-       "text": "brown"
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🐄",
-       "text": "cow"
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "☁️",
-       "text": "cloud"
-      },
-      {
-       "emoji": "👄",
-       "text": "mouth"
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
       }
      ],
-     "say": "صوت «أو»: brown, cow, cloud, mouth."
+     "dur": 28,
+     "stop": {
+      "type": "choice",
+      "prompt": "When is the Lantern Festival?",
+      "options": [
+       {
+        "text": "in February"
+       },
+       {
+        "text": "on the 25th of May"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-cb4-s1"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🇯🇴",
+        "t": "Independence Day",
+        "s": "the 25th of May: flags, mansaf"
+       },
+       {
+        "e": "🍪",
+        "t": "Eid al-Fitr",
+        "s": "kaak and maamoul"
+       },
+       {
+        "e": "🏮",
+        "t": "the Lantern Festival",
+        "s": "China: lanterns in the sky"
+       }
+      ],
+      "cols": 3,
+      "title": "festivals"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u8-04-festivals-02"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! يلّا نحتفل: Let's celebrate!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "street",
+     "who": "boy",
+     "say": "شنطتي! وين شنطتي؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎒",
+      "t": "my bag?"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u8-04-festivals-03"
+    },
+    {
+     "set": "street",
+     "who": "teacher",
+     "say": "بابا ساعد سامي يدوّر عالشنطة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "What's it like?",
+      "options": [
+       {
+        "text": "It's green with a lion on it."
+       },
+       {
+        "text": "I'm fine, thank you."
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-cb4-s2"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👨",
+        "t": "What's the matter, Sami?"
+       },
+       {
+        "e": "👦",
+        "t": "I can't find my bag!",
+        "r": true
+       },
+       {
+        "e": "👨",
+        "t": "What's it like?"
+       },
+       {
+        "e": "👦",
+        "t": "It's green with a picture of a lion on it.",
+        "r": true
+       },
+       {
+        "e": "👨",
+        "t": "When did you last see it?"
+       },
+       {
+        "e": "👦",
+        "t": "I had it at the ice cream shop!",
+        "r": true
+       }
+      ],
+      "title": "I can't find my …"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u8-04-festivals-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "هاي الشنطة الخضرا إلك؟ There it is!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎒",
+      "t": "There it is!"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u8-04-festivals-05"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "Thanks for your help!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u8-04-festivals-06"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "You're welcome!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u8-04-festivals-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ليان كتبت دعوة لحفلة: لمين، وشو المناسبة، وإمتى، ووين. والساعة منكتبها مع am للصبح و pm للمسا. و RSVP يعني please reply، رجاءً ردّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "6 pm is in the …",
+      "options": [
+       {
+        "text": "evening"
+       },
+       {
+        "text": "morning"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-cb4-s3"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "To: Emily",
+        "hl": [
+         "Emily"
+        ],
+        "m": "إلى: إيميلي",
+        "e": "💌"
+       },
+       {
+        "t": "Come to our Independence Day party!",
+        "hl": [
+         "Come"
+        ],
+        "m": "تعالي إلى حفلتِنا!",
+        "e": "🎉"
+       },
+       {
+        "t": "When: Thursday 25th May, 6 pm – 9 pm",
+        "hl": [
+         "pm"
+        ],
+        "m": "متى: الخميس ٢٥ أيّار، ٦ – ٩ مساءً",
+        "e": "🕕"
+       },
+       {
+        "t": "RSVP by 20th May",
+        "hl": [
+         "RSVP"
+        ],
+        "m": "رجاءً الردّ قبل ٢٠ أيّار",
+        "e": "📩"
+       }
+      ],
+      "title": "an invitation"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u8-04-festivals-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وصوت آو: cow، و owl، و clown، و town. بس مش متل boat ولا snake.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "Which word has the /aʊ/ sound?",
+      "options": [
+       {
+        "text": "owl"
+       },
+       {
+        "text": "snake"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-cb4-s4"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🔊",
+        "t": "/aʊ/ (cow)"
+       },
+       {
+        "e": "🔇",
+        "t": "not /aʊ/"
+       }
+      ],
+      "items": [
+       {
+        "e": "🐄",
+        "t": "cow",
+        "b": 0
+       },
+       {
+        "e": "⛵",
+        "t": "boat",
+        "b": 1
+       },
+       {
+        "e": "🦉",
+        "t": "owl",
+        "b": 0
+       },
+       {
+        "e": "🤡",
+        "t": "clown",
+        "b": 0
+       },
+       {
+        "e": "🐍",
+        "t": "snake",
+        "b": 1
+       },
+       {
+        "e": "🏘️",
+        "t": "town",
+        "b": 0
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u8-04-festivals-09"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "Happy Independence Day, Jordan!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🇯🇴",
+      "t": "Happy Independence Day!"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u8-04-festivals-10"
     }
    ]
   },
@@ -278,11 +669,40 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "The Lantern Festival is in February in China. It's a special festival to celebrate the New Year. People write messages on paper lanterns. Then at night they light the lanterns and send them into the sky.\nIndependence Day in Jordan is on the 25th of May. People decorate their homes with flags. They have family gatherings and eat special food, such as mansaf, the national dish of Jordan. There are beautiful firework displays.\nEid al-Fitr is a celebration at the end of the holy month of Ramadan. People have a three day holiday. They have family gatherings and eat kaak and maamoul. They decorate their homes and hang lanterns.",
-   "title": "Culture: Festivals",
-   "emoji": "🎆",
-   "say": "مهرجانات: مهرجان الفوانيس بالصين، عيد الاستقلال بالأردن، وعيد الفطر. اسمع: The Lantern Festival is in February in China. It's a special festival to celebrate the New Year. People write messages on paper lanterns. Then at night they light the lanterns and send them into the sky. Independence Day in Jordan is on the 25th of May. People decorate their homes with flags. They have family gatherings and eat special food, such as mansaf, the national dish of Jordan. There are beautiful firework displays. Eid al-Fitr is a celebration at the end of the holy month of Ramadan. People have a three day holiday. They have family gatherings and eat kaak and maamoul. They decorate their homes and hang lanterns."
+   "type": "question",
+   "q": {
+    "type": "match",
+    "id": "g4en2-cb4-p1",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "🇯🇴 Independence Day",
+      "the 25th of May"
+     ],
+     [
+      "🏮 the Lantern Festival",
+      "February, in China"
+     ],
+     [
+      "🍪 Eid al-Fitr",
+      "kaak and maamoul"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g4en2-cb4-p2",
+    "prompt": "Choose the word.",
+    "sentence": "10 ___ = in the morning",
+    "options": [
+     "am",
+     "pm"
+    ],
+    "answer": 0
+   }
   },
   {
    "type": "question",
@@ -353,32 +773,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "What's the matter, Fawzi? I can't find my bag! What's it like? It's blue with a picture of a mouse on it.\nOK. When did you last see it? I don't know … Oh, yes, I had it when I went on the big wheel. OK, let's go and look there.\nThere it is! Thanks for your help! You're welcome!",
-   "title": "English in action: Explaining you've lost something",
-   "emoji": "💬",
-   "say": "لما حدا يضيّع إشي بنسأله: What's the matter? و When did you last see it? اسمع: What's the matter, Fawzi? I can't find my bag! What's it like? It's blue with a picture of a mouse on it. OK. When did you last see it? I don't know … Oh, yes, I had it when I went on the big wheel. OK, let's go and look there. There it is! Thanks for your help! You're welcome!"
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "What can't Fawzi find?",
-    "options": [
-     {
-      "emoji": "🎒",
-      "text": "his bag"
-     },
-     {
-      "emoji": "🧢",
-      "text": "his hat"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en2-cb4-fawzi"
-   }
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -393,71 +787,6 @@
     ],
     "answer": 0,
     "id": "g4en2-cb4-matter"
-   }
-  },
-  {
-   "type": "say",
-   "text": "An unusual family gathering! We planned a big gathering in the park to celebrate my sister's exam results. My mum made a lot of delicious food. We sent out 50 invitations. But we forgot to put the place on. People didn't know where we were!\nMy mum phoned my grandma. She was at my house with all of our family and friends! My mum told them that the celebration was in the park! Everyone came to the park. We all laughed about the mistake. We played games and ate all the food. It was great!",
-   "title": "Read: An unusual family gathering",
-   "emoji": "📰",
-   "say": "قصّة لمّة عيلة غريبة: نسيوا يكتبوا المكان بالعزيمة! اسمع: An unusual family gathering! We planned a big gathering in the park to celebrate my sister's exam results. My mum made a lot of delicious food. We sent out 50 invitations. But we forgot to put the place on. People didn't know where we were! My mum phoned my grandma. She was at my house with all of our family and friends! My mum told them that the celebration was in the park! Everyone came to the park. We all laughed about the mistake. We played games and ate all the food. It was great!"
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "What did they forget to put on the invitations?",
-    "options": [
-     {
-      "text": "the place"
-     },
-     {
-      "text": "the food"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en2-cb4-forgot"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "Where was Grandma?",
-    "options": [
-     {
-      "text": "at Samia's house"
-     },
-     {
-      "text": "in the park"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en2-cb4-grandma"
-   }
-  },
-  {
-   "type": "say",
-   "text": "To: Omar. Come to Imad's graduation celebration! When: Saturday 15th April, 10 am – 1 pm. Where: Ahl Al Bait Street, Amman. RSVP by 10th April.\nWriting tip: When you write the time, use am/pm. 10 am = in the morning. 10 pm = in the evening. RSVP means please reply.",
-   "title": "Writing: An invitation",
-   "emoji": "💌",
-   "say": "كيف نكتب بطاقة عزيمة، و am للصبح و pm للمسا، و RSVP يعني الرجاء الردّ. اسمع: To: Omar. Come to Imad's graduation celebration! When: Saturday 15th April, 10 am – 1 pm. Where: Ahl Al Bait Street, Amman. RSVP by 10th April. Writing tip: When you write the time, use am/pm. 10 am = in the morning. 10 pm = in the evening. RSVP means please reply."
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "When is Imad's graduation celebration?",
-    "options": [
-     {
-      "text": "Saturday 15th April"
-     },
-     {
-      "text": "Saturday 10th April"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en2-cb4-imad"
    }
   },
   {
@@ -476,13 +805,6 @@
     "answer": 0,
     "id": "g4en2-cb4-rsvp"
    }
-  },
-  {
-   "type": "say",
-   "text": "There's a clown on my T-shirt, there's an owl on my hat. There's a brown cow in the town. We didn't expect that!\nMy dad shouts out loud, then counts to ten. The cow moves away, and we drive south again.",
-   "title": "Pronunciation: /aʊ/",
-   "emoji": "👄",
-   "say": "قصيدة فيها صوت ow و ou، جرّب: There's a clown on my T-shirt, there's an owl on my hat. There's a brown cow in the town. We didn't expect that! My dad shouts out loud, then counts to ten. The cow moves away, and we drive south again."
   },
   {
    "type": "lab",
@@ -577,12 +899,6 @@
   },
   {
    "type": "say",
-   "text": "برافو! اعمل نشرة عن مهرجان مع مجموعتك.",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -628,10 +944,10 @@
       "answer": 0
      },
      {
-      "q": "What can't Fawzi find?",
+      "q": "What's the matter?",
       "options": [
-       "🎒 his bag",
-       "🧢 his hat"
+       "I can't find my book.",
+       "You're welcome."
       ],
       "answer": 0
      }
@@ -642,9 +958,32 @@
   {
    "type": "question",
    "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g4-english-t2-u8-04-festivals-memory1",
+    "pairs": [
+     [
+      "🇯🇴 Independence Day",
+      "the 25th of May"
+     ],
+     [
+      "🏮 the Lantern Festival",
+      "February, in China"
+     ],
+     [
+      "🍪 Eid al-Fitr",
+      "kaak and maamoul"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
     "type": "spell",
     "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g4-english-t2-u8-04-festivals-spell1",
+    "id": "gm-g4-english-t2-u8-04-festivals-spell2",
     "lang": "en",
     "words": [
      {
@@ -664,7 +1003,7 @@
    "q": {
     "type": "sayit",
     "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g4-english-t2-u8-04-festivals-sayit2",
+    "id": "gm-g4-english-t2-u8-04-festivals-sayit3",
     "lang": "en",
     "items": [
      {
@@ -674,14 +1013,6 @@
      {
       "t": "snake",
       "e": "🐍"
-     },
-     {
-      "t": "his bag",
-      "e": "🎒"
-     },
-     {
-      "t": "his hat",
-      "e": "🧢"
      }
     ],
     "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
@@ -758,5 +1089,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

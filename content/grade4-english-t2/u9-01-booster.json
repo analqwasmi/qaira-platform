@@ -9,86 +9,246 @@
  "steps": [
   {
    "type": "say",
-   "text": "أهلاً بنادي Bo! كم فعل يومي بتعرف تقوله بالإنجليزي؟",
+   "text": "أهلاً! كم فعل يومي بتعرف تقوله بالإنجليزي؟ اليوم يوم ثلج!",
    "title": "Language booster",
    "emoji": "🦉"
   },
   {
-   "type": "anim",
-   "title": "Video: When I got home",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: يومُ الثلج",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Bo's Learning Club",
-     "say": "أهلاً بنادي Bo: Welcome to Bo's Learning Club!",
-     "emoji": "🦉",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "mom",
+     "say": "ثلج! المدارس عطلة اليوم!",
+     "cast": [
       {
-       "emoji": "👕",
-       "text": "get dressed"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🧥",
-       "text": "put on"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "👟",
-       "text": "take off"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
       },
       {
-       "emoji": "💌",
-       "text": "invite"
-      },
-      {
-       "emoji": "❓",
-       "text": "lose"
+       "who": "mom",
+       "x": 1160,
+       "pose": "cheer"
       }
      ],
-     "say": "نلبس، نلبس إشي، نشلح، نعزم، نضيّع: get dressed, put on, take off, invite, lose.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "❄️",
+      "t": "a snow day"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u9-01-booster-01"
+    },
+    {
+     "set": "home",
+     "who": "teacher",
+     "say": "أفعال كل يوم: get dressed نلبس أواعينا، put on نلبس شي، take off نشلح، invite نعزم، و lose نضيّع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 18,
      "stop": {
-      "id": "g4en2-lb-v1",
       "type": "choice",
-      "prompt": "🧥 I ___ my coat.",
+      "prompt": "🧥 It's cold! ___ your coat.",
       "options": [
        {
-        "text": "put on"
+        "text": "Put on"
        },
        {
-        "text": "take off"
+        "text": "Take off"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g4en2-lb-s1"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "👕",
+        "w": "get dressed",
+        "m": "يرتدي ملابسَه"
+       },
+       {
+        "e": "🧥",
+        "w": "put on",
+        "m": "يلبس"
+       },
+       {
+        "e": "👟",
+        "w": "take off",
+        "m": "يخلع"
+       },
+       {
+        "e": "💌",
+        "w": "invite",
+        "m": "يدعو"
+       },
+       {
+        "e": "❓",
+        "w": "lose",
+        "m": "يُضيّع"
+       }
+      ],
+      "title": "everyday verbs"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u9-01-booster-02"
     },
     {
-     "kind": "title",
-     "text": "When I got home …",
-     "say": "لما وصلت عالبيت حلّيت واجبي: When I got home, I did my homework.",
-     "emoji": "🏠"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "boy",
+     "say": "Get dressed quickly, Layan! بدّي أعمل رجل ثلج!",
+     "cast": [
       {
-       "emoji": "❓",
-       "text": "lose → lost"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "✋",
-       "text": "take → took"
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
       },
       {
-       "emoji": "📥",
-       "text": "put → put"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
-     "say": "ضيّع، أخذ، حطّ: lose, lost. take, took. put, put.",
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u9-01-booster-03"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "إيدي بردانة! وين كفّي؟ I lost my glove!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🧤",
+      "t": "my glove?"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u9-01-booster-04"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "هي هون بالثلج! I found it!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u9-01-booster-05"
+    },
+    {
+     "set": "park",
+     "who": "teacher",
+     "say": "الماضي: lose بتصير lost، take بتصير took، put بتضلّ put، get بتصير got، do بتصير did، و invite بتصير invited.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
      "stop": {
-      "id": "g4en2-lb-v2",
       "type": "choice",
       "prompt": "take → ?",
       "options": [
@@ -99,21 +259,243 @@
         "text": "taked"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g4en2-lb-s2"
+     },
+     "prop": {
+      "kind": "vform",
+      "items": [
+       {
+        "a": "lose",
+        "b": "lost",
+        "e": "🧤"
+       },
+       {
+        "a": "take",
+        "b": "took",
+        "e": "👟"
+       },
+       {
+        "a": "put",
+        "b": "put",
+        "e": "🧥"
+       },
+       {
+        "a": "get",
+        "b": "got",
+        "e": "🏠"
+       },
+       {
+        "a": "do",
+        "b": "did",
+        "e": "✅"
+       },
+       {
+        "a": "invite",
+        "b": "invited",
+        "e": "💌"
+       }
+      ],
+      "title": "the past"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u9-01-booster-06"
     },
     {
-     "kind": "title",
-     "text": "Then …",
-     "say": "لما خلّصت واجبي رحت عالحديقة: When I finished my homework, I went to the park.",
-     "emoji": "🌳"
+     "set": "home",
+     "who": "dad",
+     "say": "شو رأيكم نعزم ولاد الجيران على شوربة سخنة؟ Let's invite them!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u9-01-booster-07"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! ورّينا شو بتعرف.",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "home",
+     "who": "teacher",
+     "say": "When I got home يعني لمّا وصلت البيت، وبعدها شو عملت بالماضي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "When I ___ home, I took off my coat.",
+      "options": [
+       {
+        "text": "got"
+       },
+       {
+        "text": "get"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-lb-s3"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "When I got home, I took off my boots.",
+        "hl": [
+         "When",
+         "got",
+         "home,",
+         "took"
+        ],
+        "m": "عندما وصلتُ البيت، خلعتُ حذائي.",
+        "e": "🥾"
+       },
+       {
+        "t": "When I finished my soup, I watched TV.",
+        "hl": [
+         "When",
+         "finished",
+         "watched"
+        ],
+        "m": "عندما أنهيتُ حسائي، شاهدتُ التلفاز.",
+        "e": "🍲"
+       },
+       {
+        "t": "When we got cold, we went inside.",
+        "hl": [
+         "When",
+         "got",
+         "went"
+        ],
+        "m": "عندما بردنا، دخلنا.",
+        "e": "🥶"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u9-01-booster-08"
+    },
+    {
+     "set": "home",
+     "who": "teacher",
+     "say": "ماما سألت ليان عن يومها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👩",
+        "t": "What did you do when you got home?"
+       },
+       {
+        "e": "👧",
+        "t": "When I got home, I took off my wet gloves and put on warm socks.",
+        "r": true
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u9-01-booster-09"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "أحلى يوم ثلج!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "☃️",
+      "t": "the best snow day!"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u9-01-booster-10"
     }
    ]
   },
@@ -307,11 +689,48 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "get dressed 👕   put on 🧥   take off 👟   invite 💌   lose ❓",
-   "title": "New words",
-   "emoji": "📖",
-   "say": "أفعال يوميّة: get dressed نلبس، put on نلبس إشي، take off نشلح، invite نعزم، lose نضيّع."
+   "type": "question",
+   "q": {
+    "type": "order",
+    "id": "g4en2-lb-p1",
+    "prompt": "Make a sentence.",
+    "items": [
+     "When",
+     "I",
+     "got",
+     "home,",
+     "I",
+     "did",
+     "my",
+     "homework."
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "id": "g4en2-lb-p2",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "🧥",
+      "put on"
+     ],
+     [
+      "👟",
+      "take off"
+     ],
+     [
+      "💌",
+      "invite"
+     ],
+     [
+      "👕",
+      "get dressed"
+     ]
+    ]
+   }
   },
   {
    "type": "lab",
@@ -433,13 +852,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "When I got home, I did my homework. When I finished my homework, I went to the park.\nlose → lost   take → took   put → put",
-   "title": "Grammar: When I got home …",
-   "emoji": "🏠",
-   "say": "بنقول When يعني لما، لنحكي شو صار بالترتيب. اسمع: When I got home, I did my homework. When I finished my homework, I went to the park. lose → lost, take → took, put → put"
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -509,18 +921,6 @@
   },
   {
    "type": "say",
-   "text": "هل بتقدر تقول أفعال يوميّة؟ وتحطّها بالماضي؟ وتحكي شو عملت لما رجعت من المدرسة مبارح؟",
-   "title": "Show what you know",
-   "emoji": "⭐"
-  },
-  {
-   "type": "say",
-   "text": "شاطر! احكي لصاحبك شو عملت لما رجعت عالبيت مبارح.",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -585,72 +985,28 @@
     "id": "gm-g4-english-t2-u9-01-booster-memory1",
     "pairs": [
      [
-      "I put on my coat",
-      "before I go out."
+      "🧥",
+      "put on"
      ],
      [
-      "I take off my shoes",
-      "when I get home."
+      "👟",
+      "take off"
      ],
      [
-      "My cousin invited me",
-      "to a family gathering."
+      "💌",
+      "invite"
+     ],
+     [
+      "👕",
+      "get dressed"
      ]
     ],
     "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
    }
   },
   {
-   "type": "question",
-   "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g4-english-t2-u9-01-booster-spell2",
-    "lang": "en",
-    "words": [
-     {
-      "w": "invite",
-      "e": "💌"
-     },
-     {
-      "w": "lose",
-      "e": "❓"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g4-english-t2-u9-01-booster-sayit3",
-    "lang": "en",
-    "items": [
-     {
-      "t": "invite",
-      "e": "💌"
-     },
-     {
-      "t": "lose",
-      "e": "❓"
-     },
-     {
-      "t": "get dressed",
-      "e": "👕"
-     },
-     {
-      "t": "put on",
-      "e": "🧥"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
-   }
-  },
-  {
    "type": "quiz",
-   "title": "Quiz: Bo's Learning Club",
+   "title": "Quiz: Language booster",
    "pass": 60,
    "questions": [
     {
@@ -717,5 +1073,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

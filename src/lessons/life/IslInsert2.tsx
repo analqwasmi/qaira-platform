@@ -70,6 +70,13 @@ function Fork({ p, u, t }: { p: Extract<Isl2Prop, { kind: "fork" }>; u: number; 
   const go = clamp((u - 0.84) / 0.12), walk = clamp(u / 0.08);
   const [ox, oy] = go > 0 ? bez(F, CA, EA, ease(go)) : walk < 1 ? [lerp(S0[0], F[0], ease(walk)), lerp(S0[1], F[1], ease(walk))] : F;
   const sPos = (i: number, n: number) => (n === 1 ? 0.5 : 0.22 + (i * 0.56) / (n - 1));
+  // three cards on a branch: narrower cards with the label on two lines, so they never overlap
+  const many = Math.max(A.length, B.length) >= 3, cw = many ? 214 : 280, chh = many ? 66 : 58;
+  const brk = (s: string) => {
+    if (!many || s.length <= 14) return s;
+    let k = -1; for (let i = 0; i < s.length; i++) if (s[i] === " " && (k < 0 || Math.abs(i - s.length / 2) < Math.abs(k - s.length / 2))) k = i;
+    return k < 0 ? s : `${s.slice(0, k)}\n${s.slice(k + 1)}`;
+  };
   const lit = at(u, 0.9, 0.06);
   return <g>
     <Clip id="il2-fork" />
@@ -103,7 +110,7 @@ function Fork({ p, u, t }: { p: Extract<Isl2Prop, { kind: "fork" }>; u: number; 
         return o > 0 && <g key={`${side}-${i}`}>
           <line x1={x} y1={y} x2={x} y2={cy} stroke={side === 0 ? GREEN : "#7f1d1d"} strokeWidth="3" opacity={o} />
           <circle cx={x} cy={y} r={8} fill={side === 0 ? GREEN : "#7f1d1d"} opacity={o} />
-          <Card x={x - 140} y={cy - 29} w={280} h={58} e={it.e} t={it.t} c={side === 0 ? GREEN : "#991b1b"} o={o} />
+          <Card x={x - cw / 2} y={cy - chh / 2} w={cw} h={chh} e={it.e} t={brk(it.t)} c={side === 0 ? GREEN : "#991b1b"} o={o} />
         </g>;
       }))}
       {u > 0.06 && u < 0.84 && <g opacity={at(u, 0.08)}><circle cx={F[0]} cy={F[1] - 2} r={24} fill="#fff" stroke="#f59e0b" strokeWidth="4" /><Tx x={F[0]} y={F[1]} s={28} c="#b45309">؟</Tx></g>}

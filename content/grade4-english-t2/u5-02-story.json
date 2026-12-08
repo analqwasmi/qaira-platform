@@ -9,97 +9,519 @@
  "steps": [
   {
    "type": "say",
-   "text": "أهلاً! فريق الاستكشاف بيخطّطوا ليوم أنشطة. يلّا نسمع القصّة.",
+   "text": "أهلاً! العيلة رايحة على غابة دبّين بيوم أنشطة. يلّا نشوف القصّة.",
    "title": "Story time",
    "emoji": "🐦"
   },
   {
-   "type": "anim",
-   "title": "Video: Bo and the baby bird",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: سلحفاةُ دبّين",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Bo and the baby bird",
-     "say": "يلّا نسمع القصّة: Let's listen to the story!",
-     "emoji": "🐦",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "park",
+     "who": "dad",
+     "say": "وصلنا غابة دبّين! اليوم يوم أنشطة.",
+     "cast": [
       {
-       "emoji": "♟️",
-       "text": "play chess"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🪢",
-       "text": "skip"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🧶",
-       "text": "knit"
-      },
-      {
-       "emoji": "🧗",
-       "text": "go climbing"
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
       }
      ],
-     "say": "شو نعمل أوّل؟ شطرنج، نطّ حبل، حياكة، ولّا تسلّق؟ What shall we do first?"
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🌲",
+      "t": "activity day"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u5-02-story-01"
     },
     {
-     "kind": "title",
-     "text": "Breathing",
-     "say": "لما بلعب رياضة قلبي بيدقّ أسرع، وبحتاج هوا أكثر فبتنفّس أسرع: When I exercise, my heart goes faster. I need more air.",
-     "emoji": "💓",
+     "set": "class",
+     "who": "dad",
+     "say": "بابا سأل: شو بدنا نعمل أوّل؟ وكل واحد قال شو بدّه، وشو بفضّل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "dur": 18,
      "stop": {
-      "id": "g4en2-hb2-v1",
       "type": "choice",
-      "prompt": "When we exercise, we breathe …",
+      "prompt": "«I'd rather skip» means:",
       "options": [
        {
-        "text": "more quickly"
+        "text": "I like skipping more."
        },
        {
-        "text": "more slowly"
+        "text": "I can't skip."
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g4en2-hb2-s1"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👨",
+        "t": "What shall we do first?"
+       },
+       {
+        "e": "👦",
+        "t": "I want to go climbing!",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "I'd rather skip. But I can go climbing, too.",
+        "r": true
+       },
+       {
+        "e": "👨",
+        "t": "OK, let's go climbing first!"
+       }
+      ],
+      "title": "What shall we do first?"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u5-02-story-02"
     },
     {
-     "kind": "title",
-     "text": "The nest",
-     "say": "يا ويلي! عصفور صغير ما بيقدر يرجع لعشّه، و Bo رجّعه: Bo brings it up to the nest.",
-     "emoji": "🪺",
+     "set": "park",
+     "who": "boy",
+     "say": "يلّا! أنا أسرع واحد بيطلع التلّة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u5-02-story-03"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "هه… هه… ليش نفسي صار سريع وعالي هيك؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💨",
+      "t": "breathing"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u5-02-story-04"
+    },
+    {
+     "set": "park",
+     "who": "teacher",
+     "say": "لمّا نتمرّن، قلبنا بيدقّ أسرع، وجسمنا بيحتاج هوا أكثر، فمنتنفّس أسرع وبصوت أعلى.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 18,
      "stop": {
-      "id": "g4en2-hb2-v2",
       "type": "choice",
-      "prompt": "A nest is a house for …",
+      "prompt": "Why do we breathe quickly when we exercise?",
       "options": [
        {
-        "emoji": "🐦",
-        "text": "birds"
+        "text": "We need more air."
        },
        {
-        "emoji": "🐟",
-        "text": "fish"
+        "text": "We are sleeping."
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g4en2-hb2-s2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "When I exercise, my heart goes faster.",
+        "hl": [
+         "faster."
+        ],
+        "m": "عندما أتمرّن، يدقُّ قلبي أسرع.",
+        "e": "❤️"
+       },
+       {
+        "t": "I need more air.",
+        "hl": [
+         "more",
+         "air."
+        ],
+        "m": "أحتاجُ هواءً أكثر.",
+        "e": "🌬️"
+       },
+       {
+        "t": "So I breathe more quickly and more loudly.",
+        "hl": [
+         "quickly",
+         "loudly."
+        ],
+        "m": "لذلك أتنفّسُ أسرعَ وبصوتٍ أعلى.",
+        "e": "💨"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u5-02-story-05"
     },
     {
-     "kind": "title",
-     "text": "A monster?",
-     "say": "ساعدوني! في وحش! شو الحيوان اللي عايش هناك؟ Help! There's a monster!",
-     "emoji": "🕳️"
+     "set": "park",
+     "who": "girl",
+     "say": "سامي! وقّف! في سلحفاة عالطريق!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐢",
+      "t": "a tortoise"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u5-02-story-06"
     },
     {
-     "kind": "title",
-     "text": "Protect animals",
-     "say": "شاطر! احمِ الحيوانات: Protect animals!",
-     "emoji": "🐾",
-     "dialect": "jo"
+     "set": "park",
+     "who": "boy",
+     "say": "بدّي آخدها عالبيت! بتصير إلي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u5-02-story-07"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "لا يا سامي. الغابة بيتها. Protect animals! منساعدها تقطع الطريق بس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u5-02-story-08"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "وشوف فوق الشجرة: عصفورة رجعت لعشّها. A nest is a house for birds.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🪺",
+      "t": "a nest"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u5-02-story-09"
+    },
+    {
+     "set": "park",
+     "who": "teacher",
+     "say": "كيف نحمي الحيوانات؟ منساعدها، ومنتفرّج على الأعشاش من بعيد، ومنرجّع زبالتنا معنا. وما منوخذ الحيوانات عالبيت، وما منلمس البيض، وما منولّع نار بالغابة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "You see a bird's nest. You …",
+      "options": [
+       {
+        "text": "look at it from far away"
+       },
+       {
+        "text": "take the eggs"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-hb2-s3"
+     },
+     "prop": {
+      "kind": "fork",
+      "a": "✅ Do",
+      "b": "❌ Don't",
+      "items": [
+       {
+        "e": "🐢",
+        "t": "help it cross the path",
+        "k": 0
+       },
+       {
+        "e": "🏠",
+        "t": "take animals home",
+        "k": 1
+       },
+       {
+        "e": "🪺",
+        "t": "look at nests from far away",
+        "k": 0
+       },
+       {
+        "e": "🥚",
+        "t": "touch birds' eggs",
+        "k": 1
+       },
+       {
+        "e": "🗑️",
+        "t": "take your rubbish home",
+        "k": 0
+       },
+       {
+        "e": "🔥",
+        "t": "make fires in the forest",
+        "k": 1
+       }
+      ],
+      "title": "Protect animals"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u5-02-story-10"
+    },
+    {
+     "set": "park",
+     "who": "teacher",
+     "say": "وهيك صارت قصّتنا بالترتيب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "path",
+      "items": [
+       {
+        "e": "🗺️",
+        "t": "We plan our activities."
+       },
+       {
+        "e": "🧗",
+        "t": "Sami goes climbing."
+       },
+       {
+        "e": "🐢",
+        "t": "Layan finds a tortoise."
+       },
+       {
+        "e": "🤝",
+        "t": "We help it cross the path."
+       }
+      ],
+      "title": "the story in order"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u5-02-story-11"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "شاطرين! اليوم حمينا الحيوانات. We protect animals.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "💚",
+      "t": "Protect animals"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u5-02-story-12"
     }
    ]
   },
@@ -268,51 +690,26 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "1. OK, what shall we do first? I want to play chess and skip. I want to knit, too. I'd rather dress up. But I can play chess, too. I want to go climbing. OK, let's play chess first!\n2. This is hard work! You can climb very well, Hamed! But why are you breathing loudly and quickly?\n3. Well, when I exercise, my heart goes faster. I need more air, so I breathe more loudly and more quickly. I can exercise, too! I can fly! I can breathe loudly, too!\n4. Oh no! It's a baby bird! It can't get back to its nest! What's a nest? It's a house for birds! Jamal, can you see a nest up there?",
-   "title": "Bo and the baby bird (1)",
-   "emoji": "🧗",
-   "say": "اسمع القصّة بالإنجليزي، والصور بتساعدك تفهم: 1. OK, what shall we do first? I want to play chess and skip. I want to knit, too. I'd rather dress up. But I can play chess, too. I want to go climbing. OK, let's play chess first! 2. This is hard work! You can climb very well, Hamed! But why are you breathing loudly and quickly? 3. Well, when I exercise, my heart goes faster. I need more air, so I breathe more loudly and more quickly. I can exercise, too! I can fly! I can breathe loudly, too! 4. Oh no! It's a baby bird! It can't get back to its nest! What's a nest? It's a house for birds! Jamal, can you see a nest up there?"
-  },
-  {
-   "type": "say",
-   "text": "5. Bo, can you bring the baby bird up to the nest? Look! Here's the nest! Here you are, little bird!\n6. A few minutes later … What's this? Is this a house for birds, too? Ah! Help! A monster! There's a monster! HELP!\n7. What's Bo talking about? A monster? What animal lives there? Help! I can't get out!",
-   "title": "Bo and the baby bird (2)",
-   "emoji": "🪺",
-   "say": "وكمّلت القصّة: 5. Bo, can you bring the baby bird up to the nest? Look! Here's the nest! Here you are, little bird! 6. A few minutes later … What's this? Is this a house for birds, too? Ah! Help! A monster! There's a monster! HELP! 7. What's Bo talking about? A monster? What animal lives there? Help! I can't get out!"
-  },
-  {
    "type": "question",
    "q": {
-    "type": "choice",
-    "prompt": "Who can climb very well?",
-    "options": [
-     {
-      "text": "Hamed"
-     },
-     {
-      "text": "Bo"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en2-hb2-climb"
+    "type": "order",
+    "id": "g4en2-hb2-p1",
+    "prompt": "Put the story in order.",
+    "items": [
+     "We plan our activities.",
+     "Sami goes climbing.",
+     "Layan finds a tortoise.",
+     "We help it cross the path."
+    ]
    }
   },
   {
    "type": "question",
    "q": {
-    "type": "choice",
-    "prompt": "Why does Hamed breathe loudly and quickly?",
-    "options": [
-     {
-      "text": "He needs more air when he exercises."
-     },
-     {
-      "text": "He's sleeping."
-     }
-    ],
-    "answer": 0,
-    "id": "g4en2-hb2-breathe"
+    "type": "truefalse",
+    "id": "g4en2-hb2-p2",
+    "prompt": "We can take animals home from the forest.",
+    "answer": false
    }
   },
   {
@@ -333,75 +730,6 @@
     "answer": 0,
     "id": "g4en2-hb2-nest"
    }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "Who brings the baby bird up to the nest?",
-    "options": [
-     {
-      "text": "Bo"
-     },
-     {
-      "text": "Katy"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en2-hb2-bring"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "Bo thinks there's a … in the hole.",
-    "options": [
-     {
-      "text": "monster"
-     },
-     {
-      "text": "bird"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en2-hb2-monster"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "order",
-    "prompt": "Put the story in order.",
-    "items": [
-     "🗺️ The children look at the map.",
-     "🧗 Hamed and Jamal go climbing.",
-     "🐦 Jamal finds a baby bird.",
-     "🪺 Bo brings the baby bird to the nest.",
-     "🕳️ Bo finds another animal house."
-    ],
-    "id": "g4en2-hb2-order"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "fill",
-    "prompt": "Complete.",
-    "sentence": "A baby ___ can't get back to its nest in the tree.",
-    "options": [
-     "bird",
-     "robot"
-    ],
-    "answer": 0,
-    "id": "g4en2-hb2-word"
-   }
-  },
-  {
-   "type": "say",
-   "text": "العبرة: احمِ الحيوانات. بالإنجليزي: Protect animals.",
-   "title": "Protect animals",
-   "emoji": "🐾"
   },
   {
    "type": "lab",
@@ -475,18 +803,6 @@
   },
   {
    "type": "say",
-   "text": "بمجموعات صغيرة، صمّموا خريطة ليوم أنشطة فيها خمس أنشطة مختلفة على الأقل.",
-   "title": "Viewing and presenting",
-   "emoji": "🗺️"
-  },
-  {
-   "type": "say",
-   "text": "ممتاز! مثّلوا القصّة مع أصحابك. مين رح يكون Bo؟",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -500,14 +816,6 @@
     "id": "gm-g4-english-t2-u5-02-story-pop0",
     "rounds": [
      {
-      "q": "Who can climb very well?",
-      "options": [
-       "Hamed",
-       "Bo"
-      ],
-      "answer": 0
-     },
-     {
       "q": "What's a nest?",
       "options": [
        "🪺 a house for birds",
@@ -516,26 +824,18 @@
       "answer": 0
      },
      {
-      "q": "Who brings the baby bird up to the nest?",
+      "q": "When I exercise, my heart goes …",
       "options": [
-       "Bo",
-       "Katy"
+       "faster",
+       "slower"
       ],
       "answer": 0
      },
      {
-      "q": "Bo thinks there's a … in the hole.",
+      "q": "What does Layan find on the path?",
       "options": [
-       "monster",
-       "bird"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "What does Hamed want to do?",
-      "options": [
-       "go climbing",
-       "go sailing"
+       "a tortoise",
+       "a robot"
       ],
       "answer": 0
      }
@@ -546,9 +846,42 @@
   {
    "type": "question",
    "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g4-english-t2-u5-02-story-bins1",
+    "bins": [
+     {
+      "t": "صح · True",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ · False",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "We protect animals.",
+      "b": 0
+     },
+     {
+      "t": "Dad says: take the tortoise home.",
+      "b": 1
+     },
+     {
+      "t": "We can take animals home from the forest.",
+      "b": 1
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
     "type": "sayit",
     "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g4-english-t2-u5-02-story-sayit1",
+    "id": "gm-g4-english-t2-u5-02-story-sayit2",
     "lang": "en",
     "items": [
      {
@@ -570,34 +903,6 @@
    "questions": [
     {
      "type": "choice",
-     "prompt": "What does Hamed want to do?",
-     "options": [
-      {
-       "text": "go climbing"
-      },
-      {
-       "text": "go sailing"
-      }
-     ],
-     "answer": 0,
-     "id": "g4en2-hb2-quiz-1"
-    },
-    {
-     "type": "choice",
-     "prompt": "The baby bird can't get back to its …",
-     "options": [
-      {
-       "text": "nest"
-      },
-      {
-       "text": "house"
-      }
-     ],
-     "answer": 0,
-     "id": "g4en2-hb2-quiz-2"
-    },
-    {
-     "type": "choice",
      "prompt": "When I exercise, my heart goes …",
      "options": [
       {
@@ -611,26 +916,33 @@
      "id": "g4en2-hb2-quiz-3"
     },
     {
-     "type": "choice",
-     "prompt": "Is Bo scared?",
-     "options": [
-      {
-       "text": "Yes, he is."
-      },
-      {
-       "text": "No, he isn't."
-      }
-     ],
-     "answer": 0,
-     "id": "g4en2-hb2-quiz-4"
-    },
-    {
      "type": "truefalse",
      "prompt": "We protect animals.",
      "answer": true,
      "id": "g4en2-hb2-quiz-5"
+    },
+    {
+     "type": "choice",
+     "prompt": "What does Layan find on the path?",
+     "options": [
+      {
+       "text": "a tortoise"
+      },
+      {
+       "text": "a robot"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-hb2-qz6"
+    },
+    {
+     "type": "truefalse",
+     "id": "g4en2-hb2-qz7",
+     "prompt": "Dad says: take the tortoise home.",
+     "answer": false
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

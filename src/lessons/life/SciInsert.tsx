@@ -62,11 +62,11 @@ function Sort({ bins, items, title, u }: { bins: ET[]; items: (ET & { b: number 
   });
   const box = ease(u / 0.05);
   return <g>
-    {title && <T x={800} y={136} s={30} c={INK} ltr={false} o={box}>{title}</T>}
+    {title && <T x={800} y={136} s={30} c={INK} ltr={!/[\u0600-\u06FF]/.test(title)} o={box}>{title}</T>}
     {bins.map((b, i) => { const c = COLS[i % COLS.length], lab = `${b.e} ${b.t}`; return <g key={i} opacity={box}>
       <rect x={bx(i) - bw / 2} y={TOP} width={bw} height={322} rx="24" fill={c} fillOpacity=".09" stroke={c} strokeWidth="4" />
       <path d={`M${bx(i) - bw / 2} ${TOP + 24} a24 24 0 0 1 24 -24 h${bw - 48} a24 24 0 0 1 24 24 v40 h${-bw} z`} fill={c} />
-      <T x={bx(i)} y={TOP + 33} s={fit(lab, bw - 30, 28)} c="#fff" ltr={false}>{lab}</T>
+      <T x={bx(i)} y={TOP + 33} s={fit(lab, bw - 30, 28)} c="#fff" ltr={!/[\u0600-\u06FF]/.test(lab)}>{lab}</T>
     </g>; })}
     {items.map((it, j) => {
       const s0 = 0.05 + j * span, a = ease((u - s0) / (span * 0.3)), f = ease((u - s0 - span * 0.42) / (span * 0.5));
@@ -74,7 +74,7 @@ function Sort({ bins, items, title, u }: { bins: ET[]; items: (ET & { b: number 
       const sl = slots[j], x = 800 + (sl.x - 800) * f, y = 212 + (sl.y - 212) * f, k = 1.5 - 0.5 * f, lab = `${it.e} ${it.t}`, c = COLS[it.b % COLS.length];
       return <g key={j} opacity={Math.min(1, a * 2)} transform={`translate(${x} ${y}) scale(${k})`}>
         <rect x={-sl.w / 2} y={-21} width={sl.w} height={42} rx="21" fill="#fff" stroke={f > 0.98 ? c : "#cbd5e1"} strokeWidth="3" />
-        <T x={0} y={1} s={fit(lab, sl.w - 22, 22)} c={INK} ltr={false} w={700}>{lab}</T>
+        <T x={0} y={1} s={fit(lab, sl.w - 22, 22)} c={INK} ltr={!/[\u0600-\u06FF]/.test(lab)} w={700}>{lab}</T>
       </g>;
     })}
   </g>;

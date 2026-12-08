@@ -9,79 +9,429 @@
  "steps": [
   {
    "type": "say",
-   "text": "أهلاً! فريق الاستكشاف كانوا بمتحف بعمّان. يلّا نسمع القصّة.",
+   "text": "أهلاً! العيلة رايحة على جبل القلعة بعمّان. يلّا نشوف القصّة.",
    "title": "Story time",
    "emoji": "🏺"
   },
   {
-   "type": "anim",
-   "title": "Video: A jug of coins",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: سراجُ القلعة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "A jug of coins",
-     "say": "يلّا نسمع القصّة: Let's listen to the story!",
-     "emoji": "🏺",
-     "dialect": "jo"
+     "set": "road",
+     "who": "dad",
+     "say": "رايحين على جبل القلعة بعمّان. هون عاشوا ناس من آلاف السنين!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏰",
+      "t": "the Amman Citadel"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u7-02-story-01"
     },
     {
-     "kind": "title",
-     "text": "Philadelphia",
-     "say": "عمّان كان اسمها فيلادلفيا زمان، والناس كانوا يبنوا بالحجر: Amman was called Philadelphia in the past.",
-     "emoji": "🏛️",
+     "set": "road",
+     "who": "teacher",
+     "say": "زمان كان اسم عمّان فيلادلفيا Philadelphia. والناس استعملوا الحجر ليبنوا البيوت والطرق، واستعملوا الطين ليعملوا أباريق وسُرُج.",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "dur": 20,
      "stop": {
-      "id": "g4en2-hs2-v1",
       "type": "choice",
-      "prompt": "Amman was called … in the past.",
+      "prompt": "People in the past used ___ to build houses.",
       "options": [
        {
-        "text": "Philadelphia"
+        "text": "stone"
        },
        {
-        "text": "Aqaba"
+        "text": "plastic"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g4en2-hs2-s1"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🏙️",
+        "t": "Philadelphia",
+        "s": "Amman's name in the past"
+       },
+       {
+        "e": "🪨",
+        "t": "stone",
+        "s": "to build houses and roads"
+       },
+       {
+        "e": "🟤",
+        "t": "clay",
+        "s": "to make jugs and lamps"
+       }
+      ],
+      "cols": 3,
+      "title": "people in the past"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u7-02-story-02"
     },
     {
-     "kind": "title",
-     "text": "Bo can fly",
-     "say": "Bo بيطير وبيشوف، شوف حيط حجر! شو هاد؟ Look, a stone wall! What's that?",
-     "emoji": "🐦"
+     "set": "street",
+     "who": "boy",
+     "say": "بدّي أطلع عالسور العالي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u7-02-story-03"
     },
     {
-     "kind": "title",
-     "text": "The coins",
-     "say": "إبريق مليان عملات عمرها أكثر من ألفين سنة، وعليها عصافير: They're more than 2,000 years old.",
-     "emoji": "🪙",
+     "set": "street",
+     "who": "dad",
+     "say": "سامي! انزل! Be careful! السور قديم كثير وممكن يوقع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u7-02-story-04"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "بابا شوف! في شي طالع من التراب… قطعة طين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🟤",
+      "t": "a piece of clay"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u7-02-story-05"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "خلّيني أشدّها!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u7-02-story-06"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "لأ! Stop! We must be careful! منحكي للحارس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u7-02-story-07"
+    },
+    {
+     "set": "street",
+     "who": "teacher",
+     "say": "بالأماكن الأثريّة منتفرّج بانتباه، ومنحكي للحارس إذا لقينا إشي، ومنمشي على مهل. وما منتسلّق الأسوار القديمة، وما منشدّ الأشياء من الأرض، وما منركض جنب الحافّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 22,
      "stop": {
-      "id": "g4en2-hs2-v2",
       "type": "choice",
-      "prompt": "The coins are more than … years old.",
+      "prompt": "You find an old thing in the ground. You …",
       "options": [
        {
-        "text": "2,000"
+        "text": "tell a guard"
        },
        {
-        "text": "200"
+        "text": "pull it out"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g4en2-hs2-s2"
+     },
+     "prop": {
+      "kind": "fork",
+      "a": "✅ careful",
+      "b": "❌ not careful",
+      "items": [
+       {
+        "e": "👀",
+        "t": "look carefully",
+        "k": 0
+       },
+       {
+        "e": "🧗",
+        "t": "climb old walls",
+        "k": 1
+       },
+       {
+        "e": "🗣️",
+        "t": "tell a guard",
+        "k": 0
+       },
+       {
+        "e": "✋",
+        "t": "pull things out of the ground",
+        "k": 1
+       },
+       {
+        "e": "🚶",
+        "t": "walk slowly",
+        "k": 0
+       },
+       {
+        "e": "🏃",
+        "t": "run near the edge",
+        "k": 1
+       }
+      ],
+      "title": "Be careful"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u7-02-story-08"
     },
     {
-     "kind": "title",
-     "text": "Be careful",
-     "say": "وقّف يا Bo! لازم ننتبه: Stop, Bo! We must be careful!",
-     "emoji": "🧐"
+     "set": "street",
+     "who": "dad",
+     "say": "الحارس قال: هاد سراج من الطين، عمره أكثر من ألفين سنة! It's a very exciting discovery!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🪔",
+      "t": "an ancient clay lamp"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u7-02-story-09"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "أحسنتوا يا فريق الاستكشاف: Well done, Discovery Team!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "street",
+     "who": "teacher",
+     "say": "قصّتنا بالترتيب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 16,
+     "prop": {
+      "kind": "path",
+      "items": [
+       {
+        "e": "🏰",
+        "t": "We visit the Citadel."
+       },
+       {
+        "e": "🧗",
+        "t": "Sami climbs the wall."
+       },
+       {
+        "e": "🟤",
+        "t": "Layan finds a piece of clay."
+       },
+       {
+        "e": "🗣️",
+        "t": "They tell the guard."
+       },
+       {
+        "e": "🪔",
+        "t": "It's an ancient lamp!"
+       }
+      ],
+      "title": "the story in order"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u7-02-story-10"
+    },
+    {
+     "set": "road",
+     "who": "girl",
+     "say": "تعلّمنا اليوم: Be careful!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⚠️",
+      "t": "Be careful"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u7-02-story-11"
     }
    ]
   },
@@ -275,18 +625,28 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "1. I liked that museum! Just imagine, people in the past lived and worked here! Amman was called Philadelphia in the past!\n2. There were old houses all round here. People in the past used stone to build houses and roads. And they used clay from the ground to make jugs! Wow! We learned a lot today, didn't we?\n3. Millie, what are you and Bo doing? Bo can fly and look at things. I can see what he sees! Look, there's the wadi … and that's a stone wall … Hey, what's that?\n4. I think they're the walls of a building! Let's go and see! I'll get Mr Omar from the museum!",
-   "title": "A jug of coins (1)",
-   "emoji": "🏛️",
-   "say": "اسمع القصّة بالإنجليزي، والصور بتساعدك تفهم: 1. I liked that museum! Just imagine, people in the past lived and worked here! Amman was called Philadelphia in the past! 2. There were old houses all round here. People in the past used stone to build houses and roads. And they used clay from the ground to make jugs! Wow! We learned a lot today, didn't we? 3. Millie, what are you and Bo doing? Bo can fly and look at things. I can see what he sees! Look, there's the wadi … and that's a stone wall … Hey, what's that? 4. I think they're the walls of a building! Let's go and see! I'll get Mr Omar from the museum!"
+   "type": "question",
+   "q": {
+    "type": "order",
+    "id": "g4en2-hs2-p1",
+    "prompt": "Put the story in order.",
+    "items": [
+     "We visit the Citadel.",
+     "Sami climbs the wall.",
+     "Layan finds a piece of clay.",
+     "They tell the guard.",
+     "It's an ancient lamp!"
+    ]
+   }
   },
   {
-   "type": "say",
-   "text": "5. A few minutes later … Look! People in the past used clay to make things! This is a piece of clay! Is it a jug? Stop, Bo! We must be careful!\n6. Look! It's a jug of coins! Here's Hamed with Mr Omar.\n7. Wow! These are ancient coins. I think they're more than 2,000 years old. This is a very exciting discovery! They're very dirty, but I think they're silver. They've got birds on!",
-   "title": "A jug of coins (2)",
-   "emoji": "🪙",
-   "say": "وكمّلت القصّة: 5. A few minutes later … Look! People in the past used clay to make things! This is a piece of clay! Is it a jug? Stop, Bo! We must be careful! 6. Look! It's a jug of coins! Here's Hamed with Mr Omar. 7. Wow! These are ancient coins. I think they're more than 2,000 years old. This is a very exciting discovery! They're very dirty, but I think they're silver. They've got birds on!"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g4en2-hs2-p2",
+    "prompt": "Sami pulls the lamp out of the ground.",
+    "answer": false
+   }
   },
   {
    "type": "question",
@@ -321,92 +681,6 @@
     "answer": 0,
     "id": "g4en2-hs2-stone"
    }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "Who gets Mr Omar from the museum?",
-    "options": [
-     {
-      "text": "Katy"
-     },
-     {
-      "text": "Bo"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en2-hs2-who"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "The coins are more than … years old.",
-    "options": [
-     {
-      "text": "2,000"
-     },
-     {
-      "text": "20"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en2-hs2-old"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "What have the coins got on them?",
-    "options": [
-     {
-      "emoji": "🐦",
-      "text": "birds"
-     },
-     {
-      "emoji": "🐟",
-      "text": "fish"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en2-hs2-on"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "truefalse",
-    "prompt": "The children are at school.",
-    "answer": false,
-    "id": "g4en2-hs2-tf-1"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "truefalse",
-    "prompt": "They see the walls of a building.",
-    "answer": true,
-    "id": "g4en2-hs2-tf-2"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "truefalse",
-    "prompt": "Bo finds a helmet.",
-    "answer": false,
-    "id": "g4en2-hs2-tf-3"
-   }
-  },
-  {
-   "type": "say",
-   "text": "العبرة: خلّيك حذر وانتبه. بالإنجليزي: Be careful.",
-   "title": "Be careful",
-   "emoji": "🧐"
   },
   {
    "type": "lab",
@@ -480,18 +754,6 @@
   },
   {
    "type": "say",
-   "text": "صمّم عملتك الخاصّة. شو رح يكون عليها؟",
-   "title": "Viewing and presenting",
-   "emoji": "🪙"
-  },
-  {
-   "type": "say",
-   "text": "ممتاز! مثّلوا القصّة مع أصحابك.",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -521,26 +783,26 @@
       "answer": 0
      },
      {
-      "q": "Who gets Mr Omar from the museum?",
+      "q": "People in the past used clay to make …",
       "options": [
-       "Katy",
-       "Bo"
+       "jugs",
+       "cars"
       ],
       "answer": 0
      },
      {
-      "q": "The coins are more than … years old.",
+      "q": "What does Layan find?",
       "options": [
-       "2,000",
-       "20"
+       "a piece of clay",
+       "a coin"
       ],
       "answer": 0
      },
      {
-      "q": "What have the coins got on them?",
+      "q": "Stop, Sami! You must be …",
       "options": [
-       "🐦 birds",
-       "🐟 fish"
+       "careful",
+       "noisy"
       ],
       "answer": 0
      }
@@ -566,63 +828,19 @@
     ],
     "items": [
      {
-      "t": "They see the walls of a building.",
-      "b": 0
-     },
-     {
-      "t": "The children are at school.",
-      "b": 1
-     },
-     {
       "t": "It's a very exciting discovery.",
       "b": 0
      },
      {
-      "t": "Bo finds a helmet.",
+      "t": "Sami pulls the lamp out of the ground.",
       "b": 1
+     },
+     {
+      "t": "The lamp is more than 2,000 years old.",
+      "b": 0
      }
     ],
     "audio": "/lessons/voice/81dba56165b57c.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g4-english-t2-u7-02-story-spell2",
-    "lang": "en",
-    "words": [
-     {
-      "w": "birds",
-      "e": "🐦"
-     },
-     {
-      "w": "fish",
-      "e": "🐟"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g4-english-t2-u7-02-story-sayit3",
-    "lang": "en",
-    "items": [
-     {
-      "t": "birds",
-      "e": "🐦"
-     },
-     {
-      "t": "fish",
-      "e": "🐟"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {
@@ -645,22 +863,28 @@
      "id": "g4en2-hs2-quiz-1"
     },
     {
-     "type": "choice",
-     "prompt": "The coins are …",
-     "options": [
-      {
-       "text": "silver"
-      },
-      {
-       "text": "plastic"
-      }
-     ],
-     "answer": 0,
-     "id": "g4en2-hs2-quiz-2"
+     "type": "truefalse",
+     "prompt": "It's a very exciting discovery.",
+     "answer": true,
+     "id": "g4en2-hs2-quiz-5"
     },
     {
      "type": "choice",
-     "prompt": "Stop, Bo! We must be …",
+     "prompt": "What does Layan find?",
+     "options": [
+      {
+       "text": "a piece of clay"
+      },
+      {
+       "text": "a coin"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-hs2-qz6"
+    },
+    {
+     "type": "choice",
+     "prompt": "Stop, Sami! You must be …",
      "options": [
       {
        "text": "careful"
@@ -670,29 +894,16 @@
       }
      ],
      "answer": 0,
-     "id": "g4en2-hs2-quiz-3"
-    },
-    {
-     "type": "choice",
-     "prompt": "Mr Omar works at the …",
-     "options": [
-      {
-       "text": "museum"
-      },
-      {
-       "text": "zoo"
-      }
-     ],
-     "answer": 0,
-     "id": "g4en2-hs2-quiz-4"
+     "id": "g4en2-hs2-qz7"
     },
     {
      "type": "truefalse",
-     "prompt": "It's a very exciting discovery.",
-     "answer": true,
-     "id": "g4en2-hs2-quiz-5"
+     "id": "g4en2-hs2-qz8",
+     "prompt": "The lamp is more than 2,000 years old.",
+     "answer": true
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

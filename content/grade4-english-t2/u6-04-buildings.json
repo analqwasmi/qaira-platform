@@ -14,102 +14,472 @@
    "emoji": "🏛️"
   },
   {
-   "type": "anim",
-   "title": "Video: Historic buildings",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: عرضُ البنايات",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Historic buildings",
-     "say": "البنايات التاريخيّة ممكن تكون قديمة أو حديثة: Historic buildings can be ancient or modern!",
-     "emoji": "🏛️",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "اليوم كل واحد بيعرض بناية تاريخيّة. والبناية التاريخيّة مش دايماً قديمة!",
+     "cast": [
       {
-       "emoji": "🏟️",
-       "text": "the Colosseum"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🏤",
-       "text": "the Duke's Diwan"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "✈️",
-       "text": "Queen Alia Airport"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
-     "say": "الكولوسيوم، ديوان الدوق، مطار الملكة علياء: the Colosseum, the Duke's Diwan, Queen Alia International Airport.",
-     "stop": {
-      "id": "g4en2-tw4-v1",
-      "type": "choice",
-      "prompt": "The Colosseum is in …",
-      "options": [
-       {
-        "text": "Rome"
-       },
-       {
-        "text": "Amman"
-       }
-      ],
-      "answer": 0
-     }
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏛️",
+      "t": "historic buildings"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u6-04-buildings-01"
     },
     {
-     "kind": "title",
-     "text": "You should see it!",
-     "say": "كيف كان؟ كان ممتع كثير، لازم تروح: It was really interesting. You should go and visit!",
-     "emoji": "💬"
-    },
-    {
-     "kind": "title",
-     "text": "Amman then",
-     "say": "قبل 400 سنة كان في جمال حوالين عمّان، وما كان في سيّارات: There weren't any cars.",
-     "emoji": "🐪",
-     "stop": {
-      "id": "g4en2-tw4-v2",
-      "type": "choice",
-      "prompt": "400 years ago, were there any cars in Amman?",
-      "options": [
-       {
-        "text": "No, there weren't."
-       },
-       {
-        "text": "Yes, there were."
-       }
-      ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "girl",
+     "say": "الكولوسيوم بروما: مسرح قديم، مدوّر وكبير، عمره أكثر من ألفين سنة، وكان زمان فيه إزعاج كثير. ديوان الدوق بعمّان سنة 1924: مبني من حجر، كان أوّل مكتب بريد، بعدين صار فندق، وهلّق متحف. ومطار الملكة علياء: بناية حديثة كثير ومشغولة.",
+     "cast": [
       {
-       "emoji": "👦",
-       "text": "boy"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🧸",
-       "text": "toy"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🪙",
-       "text": "coin"
-      },
-      {
-       "emoji": "🫒",
-       "text": "oil"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
       }
      ],
-     "say": "صوت «أوي»: boy, toy, coin, oil."
+     "dur": 28,
+     "stop": {
+      "type": "choice",
+      "prompt": "Which building is modern?",
+      "options": [
+       {
+        "text": "Queen Alia Airport"
+       },
+       {
+        "text": "the Colosseum"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-tw4-s1"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🏟️",
+        "t": "the Colosseum",
+        "s": "Rome: more than 2,000 years old"
+       },
+       {
+        "e": "🏛️",
+        "t": "the Duke's Diwan",
+        "s": "1924: post office, hotel, museum"
+       },
+       {
+        "e": "✈️",
+        "t": "Queen Alia Airport",
+        "s": "Amman: very modern and busy"
+       }
+      ],
+      "cols": 3,
+      "title": "historic buildings"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u6-04-buildings-02"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! لازم تزور متحف: You should visit a museum!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "class",
+     "who": "boy",
+     "say": "عن جد ديوان الدوق كان فندق؟ أنا زرته يوم الجمعة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u6-04-buildings-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ليان سألت سامي عن زيارته: What was it like? وسامي نصحها تروح.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "The park was beautiful. You say:",
+      "options": [
+       {
+        "text": "You should go and see it!"
+       },
+       {
+        "text": "You shouldn't go."
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-tw4-s2"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "I was at the Duke's Diwan on Friday."
+       },
+       {
+        "e": "👧",
+        "t": "Really? What was it like?",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "It was quiet and very interesting. The tickets were cheap. You should go and see it!"
+       },
+       {
+        "e": "👧",
+        "t": "Good idea!",
+        "r": true
+       }
+      ],
+      "title": "What was it like?"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u6-04-buildings-04"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وأنا كنت بالمول الجديد، بس كان busy كثير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u6-04-buildings-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ليان كتبت عن مدينتها: قبل مية سنة كان في خيل وعرباي، وبيوت حجر صغيرة، وما كان في ضو بالشوارع. واليوم في باصات وسيّارات، وعمارات حديثة عالية، وضو بكل شارع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "prop": {
+      "kind": "then",
+      "a": "100 years ago",
+      "b": "today",
+      "items": [
+       {
+        "e": "🐎",
+        "t": "There were horses and carts.",
+        "k": 0
+       },
+       {
+        "e": "🚌",
+        "t": "There are buses and cars.",
+        "k": 1
+       },
+       {
+        "e": "🏠",
+        "t": "There were small, stone houses.",
+        "k": 0
+       },
+       {
+        "e": "🏢",
+        "t": "There are tall, modern buildings.",
+        "k": 1
+       },
+       {
+        "e": "🕯️",
+        "t": "There weren't any street lights.",
+        "k": 0
+       },
+       {
+        "e": "💡",
+        "t": "There are lights in every street.",
+        "k": 1
+       }
+      ],
+      "title": "my town then and now"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u6-04-buildings-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "نصيحة بالكتابة: لمّا نحطّ صفتين ورا بعض، منحطّ بيناتهم فاصلة: a big, busy city.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "Choose the correct one.",
+      "options": [
+       {
+        "text": "a big, busy city"
+       },
+       {
+        "text": "a big busy, city"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-tw4-s3"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Amman is a big, busy city.",
+        "hl": [
+         "big,",
+         "busy"
+        ],
+        "m": "عمّانُ مدينةٌ كبيرةٌ مزدحمة.",
+        "e": "🏙️"
+       },
+       {
+        "t": "Our school is a new, modern building.",
+        "hl": [
+         "new,",
+         "modern"
+        ],
+        "m": "مدرستُنا بنايةٌ جديدةٌ حديثة.",
+        "e": "🏫"
+       }
+      ],
+      "title": "a comma between two adjectives"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u6-04-buildings-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وصوت أوي: boy، و toy، و coin، و oil. بس مش متل cow ولا boat.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "Which word has the /ɔɪ/ sound?",
+      "options": [
+       {
+        "text": "toy"
+       },
+       {
+        "text": "cow"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-tw4-s4"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🔊",
+        "t": "/ɔɪ/ (boy)"
+       },
+       {
+        "e": "🔇",
+        "t": "not /ɔɪ/"
+       }
+      ],
+      "items": [
+       {
+        "e": "👦",
+        "t": "boy",
+        "b": 0
+       },
+       {
+        "e": "🐄",
+        "t": "cow",
+        "b": 1
+       },
+       {
+        "e": "🪙",
+        "t": "coin",
+        "b": 0
+       },
+       {
+        "e": "🛢️",
+        "t": "oil",
+        "b": 0
+       },
+       {
+        "e": "⛵",
+        "t": "boat",
+        "b": 1
+       },
+       {
+        "e": "🧸",
+        "t": "toy",
+        "b": 0
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u6-04-buildings-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "عروض رائعة! البنايات بتحكيلنا تاريخنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏛️",
+      "t": "Our buildings tell our history."
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u6-04-buildings-09"
     }
    ]
   },
@@ -278,11 +648,40 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "The Colosseum, Rome, Italy: The Colosseum is an ancient theatre in Rome. It's more than 2,000 years old! It's round and it's very big. Today it's quiet inside, but many years ago it was very noisy.\nThe Duke's Diwan, Amman, Jordan (1924): It's more than 100 years old. It's made of stone. It was the first post office in Amman. Later, it was a hotel. Now it's a museum.\nQueen Alia International Airport, Zizya, Jordan (2013): This building is the biggest airport in Jordan. It's very modern! It's very busy and very noisy. It's got restaurants and shops in it.",
-   "title": "Culture: Historic buildings",
-   "emoji": "🌍",
-   "say": "بنايات مشهورة: الكولوسيوم بروما، ديوان الدوق بعمّان، ومطار الملكة علياء الدولي. اسمع: The Colosseum, Rome, Italy: The Colosseum is an ancient theatre in Rome. It's more than 2,000 years old! It's round and it's very big. Today it's quiet inside, but many years ago it was very noisy. The Duke's Diwan, Amman, Jordan (1924): It's more than 100 years old. It's made of stone. It was the first post office in Amman. Later, it was a hotel. Now it's a museum. Queen Alia International Airport, Zizya, Jordan (2013): This building is the biggest airport in Jordan. It's very modern! It's very busy and very noisy. It's got restaurants and shops in it."
+   "type": "question",
+   "q": {
+    "type": "match",
+    "id": "g4en2-tw4-p1",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "🏟️ the Colosseum",
+      "an ancient theatre in Rome"
+     ],
+     [
+      "🏛️ the Duke's Diwan",
+      "a museum in Amman"
+     ],
+     [
+      "✈️ Queen Alia Airport",
+      "a modern, busy airport"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g4en2-tw4-p2",
+    "prompt": "Choose the words.",
+    "sentence": "It's a ___ city.",
+    "options": [
+     "small, quiet",
+     "small quiet,"
+    ],
+    "answer": 0
+   }
   },
   {
    "type": "question",
@@ -336,30 +735,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "Hey, Randa, I was at the new shopping centre yesterday. Really? What was it like?\nIt was very new and modern. There were a lot of shops. But it was very busy. Where were you yesterday?\nI was at the museum. How was it? The tickets were cheap, and it was really interesting. You should go and visit! Good idea!",
-   "title": "English in action: Making recommendations",
-   "emoji": "💬",
-   "say": "محادثة: كيف كان المول؟ وكيف كان المتحف؟ اسمع: Hey, Randa, I was at the new shopping centre yesterday. Really? What was it like? It was very new and modern. There were a lot of shops. But it was very busy. Where were you yesterday? I was at the museum. How was it? The tickets were cheap, and it was really interesting. You should go and visit! Good idea!"
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "Where was Randa yesterday?",
-    "options": [
-     {
-      "text": "at the museum"
-     },
-     {
-      "text": "at the shopping centre"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en2-tw4-randa"
-   }
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -377,56 +752,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "400 years ago, Amman was very different! The city was smaller than today. There weren't any cars or car parks, but there were camels in the desert around the city! There weren't any trains. There were markets, but there weren't any hotels.\nToday, the city is much bigger and it's very busy. There's a famous market called Souk Jara in Jabal Amman. The first Souk Jara was in 2005. There are a lot of modern hotels in Amman now. The tallest hotel has got 50 floors!",
-   "title": "Read: Amman then and now",
-   "emoji": "📰",
-   "say": "عمّان قبل 400 سنة وهلأ. اسمع: 400 years ago, Amman was very different! The city was smaller than today. There weren't any cars or car parks, but there were camels in the desert around the city! There weren't any trains. There were markets, but there weren't any hotels. Today, the city is much bigger and it's very busy. There's a famous market called Souk Jara in Jabal Amman. The first Souk Jara was in 2005. There are a lot of modern hotels in Amman now. The tallest hotel has got 50 floors!"
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "400 years ago, there were … around Amman.",
-    "options": [
-     {
-      "emoji": "🐪",
-      "text": "camels"
-     },
-     {
-      "emoji": "🚗",
-      "text": "cars"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en2-tw4-camels"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "The first Souk Jara was in …",
-    "options": [
-     {
-      "text": "2005"
-     },
-     {
-      "text": "1924"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en2-tw4-souk"
-   }
-  },
-  {
-   "type": "say",
-   "text": "My town then and now. Hi, my name's Mustafa. I live in Aqaba. 400 years ago, there were a lot of boats in the port on the Red Sea. There weren't any cars or buses.\nToday, Aqaba is a big, modern port city. There are a lot of cars and buses and a busy airport.\nWriting tip: When you have two adjectives, use a comma between the adjectives: a big, modern port city.",
-   "title": "Writing: My town then and now",
-   "emoji": "✍️",
-   "say": "مصطفى بيكتب عن العقبة زمان وهلأ، وتذكّر: بين صفتين منحطّ فاصلة. اسمع: My town then and now. Hi, my name's Mustafa. I live in Aqaba. 400 years ago, there were a lot of boats in the port on the Red Sea. There weren't any cars or buses. Today, Aqaba is a big, modern port city. There are a lot of cars and buses and a busy airport. Writing tip: When you have two adjectives, use a comma between the adjectives: a big, modern port city."
-  },
-  {
    "type": "question",
    "q": {
     "type": "fill",
@@ -439,13 +764,6 @@
     "answer": 0,
     "id": "g4en2-tw4-comma"
    }
-  },
-  {
-   "type": "say",
-   "text": "Look at the boy at the market, with his mum as she buys some oil.\nHe's holding on to his favourite toy. What's that? There's a coin in the soil!",
-   "title": "Pronunciation: /ɔɪ/",
-   "emoji": "👄",
-   "say": "قصيدة فيها صوت oy و oi، جرّب: Look at the boy at the market, with his mum as she buys some oil. He's holding on to his favourite toy. What's that? There's a coin in the soil!"
   },
   {
    "type": "lab",
@@ -533,12 +851,6 @@
   },
   {
    "type": "say",
-   "text": "برافو! اعمل بوستر خطّ زمني للبنايات التاريخيّة ببلدك.",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -568,26 +880,26 @@
       "answer": 0
      },
      {
-      "q": "Where was Randa yesterday?",
+      "q": "The Colosseum is more than ___ years old.",
       "options": [
-       "at the museum",
-       "at the shopping centre"
+       "2,000",
+       "20"
       ],
       "answer": 0
      },
      {
-      "q": "400 years ago, there were … around Amman.",
+      "q": "Now the Duke's Diwan is a …",
       "options": [
-       "🐪 camels",
-       "🚗 cars"
+       "museum",
+       "hotel"
       ],
       "answer": 0
      },
      {
-      "q": "The first Souk Jara was in …",
+      "q": "What was it like?",
       "options": [
-       "2005",
-       "1924"
+       "It was very busy.",
+       "I was at the museum."
       ],
       "answer": 0
      }
@@ -603,14 +915,6 @@
     "id": "gm-g4-english-t2-u6-04-buildings-spell1",
     "lang": "en",
     "words": [
-     {
-      "w": "camels",
-      "e": "🐪"
-     },
-     {
-      "w": "cars",
-      "e": "🚗"
-     },
      {
       "w": "coin",
       "e": "🪙"
@@ -631,14 +935,6 @@
     "id": "gm-g4-english-t2-u6-04-buildings-sayit2",
     "lang": "en",
     "items": [
-     {
-      "t": "camels",
-      "e": "🐪"
-     },
-     {
-      "t": "cars",
-      "e": "🚗"
-     },
      {
       "t": "coin",
       "e": "🪙"
@@ -722,5 +1018,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

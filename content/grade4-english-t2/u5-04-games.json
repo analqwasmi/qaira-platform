@@ -14,104 +14,563 @@
    "emoji": "⚽"
   },
   {
-   "type": "anim",
-   "title": "Video: Ball games",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: يومُ التجربة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Ball games",
-     "say": "يلّا نتعرّف على ألعاب الطابة بالعالم: Let's learn about ball games around the world!",
-     "emoji": "⚽",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "street",
+     "who": "dad",
+     "say": "وصلنا النادي! اليوم يوم تجربة: بتجرّبوا رياضات وهوايات جديدة.",
+     "cast": [
       {
-       "emoji": "⚽",
-       "text": "football"
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🤾",
-       "text": "handball"
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "⚾",
-       "text": "baseball"
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
       }
      ],
-     "say": "كرة القدم، كرة اليد، البيسبول: football, handball, baseball."
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏟️",
+      "t": "Open Day"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u5-04-games-01"
     },
     {
-     "kind": "title",
-     "text": "Rules",
-     "say": "بكرة القدم لازم تشوط، وبكرة اليد بتمسك الطابة بإيدك: In handball, you can catch the ball with your hands.",
-     "emoji": "🥅",
+     "set": "street",
+     "who": "teacher",
+     "say": "ألعاب الطابة: بكرة القدم بكل فريق 11 لاعب، بيشوطوا الطابة وبيسجّلوا أهداف، وبس حارس المرمى the goalkeeper بيقدر يمسكها بإيده. بكرة اليد منمسك الطابة ومنمرّرها بإيدينا ومنرميها بالهدف. وبالبيسبول منضرب الطابة بمضرب اسمه bat وبعدين منركض.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 26,
      "stop": {
-      "id": "g4en2-hb4-v1",
       "type": "choice",
-      "prompt": "In handball, you can catch the ball with your …",
+      "prompt": "You hit the ball with a bat in …",
       "options": [
        {
-        "emoji": "✋",
-        "text": "hands"
+        "text": "baseball"
        },
        {
-        "emoji": "🦶",
-        "text": "feet"
+        "text": "handball"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g4en2-hb4-s1"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "⚽",
+        "t": "football",
+        "s": "Kick the ball. Score goals!"
+       },
+       {
+        "e": "🤾",
+        "t": "handball",
+        "s": "Catch and pass with your hands."
+       },
+       {
+        "e": "⚾",
+        "t": "baseball",
+        "s": "Hit the ball with a bat. Then run!"
+       }
+      ],
+      "cols": 3,
+      "title": "ball games"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u5-04-games-02"
     },
     {
-     "kind": "title",
-     "text": "I'd rather …",
-     "say": "بدّك تلعب كمبيوتر؟ مش كثير، بفضّل الشطرنج: Not really. I'd rather play chess.",
-     "emoji": "💬",
+     "set": "street",
+     "who": "teacher",
+     "say": "لوحة قوانين الكرة الطائرة: can يعني مسموح، must يعني لازم، و mustn't يعني ممنوع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
      "stop": {
-      "id": "g4en2-hb4-v2",
       "type": "choice",
-      "prompt": "Do you want to play a computer game?",
+      "prompt": "In football, players must …",
       "options": [
        {
-        "text": "Not really. I'd rather play chess."
+        "text": "kick the ball"
+       },
+       {
+        "text": "catch the ball"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-hb4-s2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "You can play it on the beach or in a sports hall.",
+        "hl": [
+         "can"
+        ],
+        "m": "يمكنُك أن تلعبَها على الشاطئِ أو في صالة.",
+        "e": "🏐"
+       },
+       {
+        "t": "You must hit the ball over the net.",
+        "hl": [
+         "must"
+        ],
+        "m": "يجبُ أن تضربَ الكرةَ فوقَ الشبكة.",
+        "e": "✋"
+       },
+       {
+        "t": "You mustn't catch the ball.",
+        "hl": [
+         "mustn't"
+        ],
+        "m": "يُمنعُ أن تُمسكَ الكرة.",
+        "e": "🚫"
+       }
+      ],
+      "title": "volleyball rules"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u5-04-games-03"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "ليان، يلّا نلعب فوتبول!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u5-04-games-04"
+    },
+    {
+     "set": "street",
+     "who": "teacher",
+     "say": "سامي سأل ليان إذا بدها تلعب، وكل واحد قال شو بيفضّل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "Do you want to play chess?",
+      "options": [
+       {
+        "text": "Not really. I'd rather play football."
        },
        {
         "text": "Yes, I'm chess."
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g4en2-hb4-s3"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "Do you want to play football, Layan?"
+       },
+       {
+        "e": "👧",
+        "t": "Not really. I'd rather go on the trampoline.",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "I can't jump very well. I'd rather go climbing!"
+       },
+       {
+        "e": "👧",
+        "t": "Good idea! Let's go climbing first!",
+        "r": true
+       }
+      ],
+      "title": "Do you want to …?"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u5-04-games-05"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "street",
+     "who": "teacher",
+     "say": "أنشطة يوم التجربة: الترامبولين بتنطّ عالي كثير، وحيط التسلّق لازم تلبس خوذة، والفنون اليدويّة بترسم أو بتحيك أو بتخيط، والسباقات بتركض بسرعة.",
+     "cast": [
       {
-       "emoji": "⛵",
-       "text": "boat"
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🧥",
-       "text": "coat"
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🌹",
-       "text": "rose"
-      },
-      {
-       "emoji": "👋",
-       "text": "hello"
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
       }
      ],
-     "say": "صوت «أو» الطويل: boat, coat, rose, hello."
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "Where can you jump very high?",
+      "options": [
+       {
+        "text": "on the trampoline"
+       },
+       {
+        "text": "in arts and crafts"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-hb4-s4"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🤸",
+        "t": "trampolining",
+        "s": "Jump very high!"
+       },
+       {
+        "e": "🧗",
+        "t": "climbing wall",
+        "s": "You must wear a helmet."
+       },
+       {
+        "e": "🎨",
+        "t": "arts and crafts",
+        "s": "paint, knit or sew"
+       },
+       {
+        "e": "🏃",
+        "t": "races",
+        "s": "Run quickly!"
+       }
+      ],
+      "cols": 4,
+      "title": "Open Day activities"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u5-04-games-06"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! يلّا نروح: Let's go!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "street",
+     "who": "girl",
+     "say": "لازم نعبّي استمارة، والمدرّب قال: اكتبوها بالأحرف الكبيرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📝",
+      "t": "FORM"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u5-04-games-07"
+    },
+    {
+     "set": "street",
+     "who": "teacher",
+     "say": "بالاستمارة منكتب بالأحرف الكبيرة capital letters: الاسم الأوّل first name، واسم العيلة surname، ومين نتّصل فيه إذا صار شي emergency contact، والأنشطة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "We fill in a form with …",
+      "options": [
+       {
+        "text": "capital letters"
+       },
+       {
+        "text": "small letters"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-hb4-s5"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "FIRST NAME: LAYAN",
+        "hl": [
+         "LAYAN"
+        ],
+        "m": "الاسمُ الأوّل",
+        "e": "📝"
+       },
+       {
+        "t": "SURNAME: HADDAD",
+        "hl": [
+         "HADDAD"
+        ],
+        "m": "اسمُ العائلة",
+        "e": "👪"
+       },
+       {
+        "t": "EMERGENCY CONTACT: MY DAD",
+        "hl": [
+         "CONTACT:"
+        ],
+        "m": "مَن نتّصلُ به عند الطوارئ",
+        "e": "📞"
+       },
+       {
+        "t": "TAKING PART IN: CLIMBING, ARTS AND CRAFTS",
+        "hl": [
+         "CLIMBING,"
+        ],
+        "m": "الأنشطة",
+        "e": "🧗"
+       }
+      ],
+      "title": "a form"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u5-04-games-08"
+    },
+    {
+     "set": "street",
+     "who": "teacher",
+     "say": "وصوت أو الطويل: متل go، و boat، و coat، و rope، و phone. بس مش متل clock ولا dog.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "Which word has the /əʊ/ sound?",
+      "options": [
+       {
+        "text": "phone"
+       },
+       {
+        "text": "dog"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-hb4-s6"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🔊",
+        "t": "/əʊ/ (go)"
+       },
+       {
+        "e": "🔇",
+        "t": "not /əʊ/"
+       }
+      ],
+      "items": [
+       {
+        "e": "⛵",
+        "t": "boat",
+        "b": 0
+       },
+       {
+        "e": "⏰",
+        "t": "clock",
+        "b": 1
+       },
+       {
+        "e": "🧥",
+        "t": "coat",
+        "b": 0
+       },
+       {
+        "e": "🐶",
+        "t": "dog",
+        "b": 1
+       },
+       {
+        "e": "🪢",
+        "t": "rope",
+        "b": 0
+       },
+       {
+        "e": "📱",
+        "t": "phone",
+        "b": 0
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u5-04-games-09"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "طلعت لآخر الحيط! I can climb very well now!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🧗",
+      "t": "climbing"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u5-04-games-10"
     }
    ]
   },
@@ -280,11 +739,35 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "Football is very popular in Jordan. Each football team has eleven players. Players must kick the ball and run. Teams must score goals to win. The goalkeeper can catch the ball to stop it going in the goal.\nA lot of people in Jordan play handball. You can catch the ball with your hands and you can pass it. You can jump high. You must throw the ball in the goal to win.\nBaseball is a very popular game in the USA and in Japan. You play baseball with a bat and a ball. You must hit the ball, then you run quickly around the diamond.",
-   "title": "Culture: Ball games around the world",
-   "emoji": "🌍",
-   "say": "ألعاب الطابة: كرة القدم وكرة اليد مشهورين بالأردن، والبيسبول بأمريكا واليابان. اسمع: Football is very popular in Jordan. Each football team has eleven players. Players must kick the ball and run. Teams must score goals to win. The goalkeeper can catch the ball to stop it going in the goal. A lot of people in Jordan play handball. You can catch the ball with your hands and you can pass it. You can jump high. You must throw the ball in the goal to win. Baseball is a very popular game in the USA and in Japan. You play baseball with a bat and a ball. You must hit the ball, then you run quickly around the diamond."
+   "type": "question",
+   "q": {
+    "type": "match",
+    "id": "g4en2-hb4-p1",
+    "prompt": "Match the game.",
+    "pairs": [
+     [
+      "⚽ football",
+      "kick the ball and score goals"
+     ],
+     [
+      "🤾 handball",
+      "catch and pass with your hands"
+     ],
+     [
+      "⚾ baseball",
+      "hit the ball with a bat"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g4en2-hb4-p2",
+    "prompt": "In football, every player can catch the ball.",
+    "answer": false
+   }
   },
   {
    "type": "lab",
@@ -390,13 +873,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "Project: Make a rules poster for a ball game. You can … You must … You mustn't …\nThe rules of volleyball: You can play it indoors or outdoors. You must hit the ball with your hands. You mustn't catch the ball.",
-   "title": "Project",
-   "emoji": "📋",
-   "say": "مشروع: بوستر قوانين لعبة، بنستعمل You can و You must و You mustn't. اسمع: Project: Make a rules poster for a ball game. You can … You must … You mustn't …. The rules of volleyball: You can play it indoors or outdoors. You must hit the ball with your hands. You mustn't catch the ball."
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -411,30 +887,6 @@
     ],
     "answer": 0,
     "id": "g4en2-hb4-volley"
-   }
-  },
-  {
-   "type": "say",
-   "text": "What shall we do, Talal? Do you want to play a computer game?\nNot really. I'd rather play chess.\nI can't play chess very well. I'd rather go fishing! Good idea! OK, let's go fishing on the lake!",
-   "title": "English in action: Talking about preferences",
-   "emoji": "💬",
-   "say": "بنقول I'd rather يعني بفضّل. اسمع المحادثة: What shall we do, Talal? Do you want to play a computer game? Not really. I'd rather play chess. I can't play chess very well. I'd rather go fishing! Good idea! OK, let's go fishing on the lake!"
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "What would Talal rather do?",
-    "options": [
-     {
-      "text": "play chess"
-     },
-     {
-      "text": "play a computer game"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en2-hb4-talal"
    }
   },
   {
@@ -453,13 +905,6 @@
     "answer": 0,
     "id": "g4en2-hb4-rather"
    }
-  },
-  {
-   "type": "say",
-   "text": "Amman Leisure Centre: Give-it-a-go Day! Do you want to find a new hobby or try a new sport? Come to our Give-it-a-go Day!\nTrampolining: Jump high on our amazing trampolines! With the safety harness on, you can jump very high.\nClimbing: Come and try our climbing wall! You can learn to climb safely. You must wear a helmet.\nArts and crafts: Would you rather learn knitting or sewing? Or painting or drawing?\nRaces: There are running races in the morning and afternoon.",
-   "title": "Read: Give-it-a-go Day",
-   "emoji": "🤸",
-   "say": "إعلان يوم «جرّبها» بمركز عمّان الترفيهي. اسمع: Amman Leisure Centre: Give-it-a-go Day! Do you want to find a new hobby or try a new sport? Come to our Give-it-a-go Day! Trampolining: Jump high on our amazing trampolines! With the safety harness on, you can jump very high. Climbing: Come and try our climbing wall! You can learn to climb safely. You must wear a helmet. Arts and crafts: Would you rather learn knitting or sewing? Or painting or drawing? Races: There are running races in the morning and afternoon."
   },
   {
    "type": "question",
@@ -511,37 +956,6 @@
     "answer": 0,
     "id": "g4en2-hb4-high"
    }
-  },
-  {
-   "type": "say",
-   "text": "Writing tip: Use capital letters when you fill in a form.\nFIRST NAME: ADEL   SURNAME: ALJABI   EMERGENCY CONTACT: RAMZI ALJABI   RELATIONSHIP: FATHER\nANY ALLERGIES? YES – ALLERGIC TO BEE STINGS   TAKING PART IN: TRAMPOLINING, CRAFTS, CLIMBING",
-   "title": "Writing: A form",
-   "emoji": "📝",
-   "say": "لما نعبّي استمارة بنكتب بحروف كبيرة. اسمع: Writing tip: Use capital letters when you fill in a form. FIRST NAME: ADEL, SURNAME: ALJABI, EMERGENCY CONTACT: RAMZI ALJABI, RELATIONSHIP: FATHER. ANY ALLERGIES? YES – ALLERGIC TO BEE STINGS, TAKING PART IN: TRAMPOLINING, CRAFTS, CLIMBING"
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "Who is Adel's emergency contact?",
-    "options": [
-     {
-      "text": "his father, Ramzi"
-     },
-     {
-      "text": "his teacher"
-     }
-    ],
-    "answer": 0,
-    "id": "g4en2-hb4-contact"
-   }
-  },
-  {
-   "type": "say",
-   "text": "Hello Omar, let's go fishing on my boat! No, thank you! I haven't got my coat.\nI'd rather go climbing with a rope. The climbing wall is open now, so let's go!",
-   "title": "Pronunciation: /əʊ/",
-   "emoji": "👄",
-   "say": "قصيدة فيها صوت oa و o، جرّب: Hello Omar, let's go fishing on my boat! No, thank you! I haven't got my coat. I'd rather go climbing with a rope. The climbing wall is open now, so let's go!"
   },
   {
    "type": "lab",
@@ -654,12 +1068,6 @@
   },
   {
    "type": "say",
-   "text": "برافو! قول الجملة السريعة مع صاحبك بسرعة!",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -689,14 +1097,6 @@
       "answer": 0
      },
      {
-      "q": "What would Talal rather do?",
-      "options": [
-       "play chess",
-       "play a computer game"
-      ],
-      "answer": 0
-     },
-     {
       "q": "In which activity can you use paint?",
       "options": [
        "arts and crafts",
@@ -709,6 +1109,14 @@
       "options": [
        "climbing",
        "trampolining"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "In which activity can you jump very high?",
+      "options": [
+       "trampolining",
+       "races"
       ],
       "answer": 0
      }
@@ -827,5 +1235,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

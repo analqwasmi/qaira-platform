@@ -74,12 +74,15 @@ function qwrap(s: string, n: number): string[] {
 /** a card: coloured edge and emoji on the right, title and subtitle running leftwards */
 function Card({ x, y, w, h, e, t, s, c = "#0f766e", o = 1, hot = false }: { x: number; y: number; w: number; h: number; e: string; t: string; s?: string; c?: string; o?: number; hot?: boolean }) {
   if (o <= 0) return null;
-  const fs = Math.min(23, h * 0.34);
+  // the text fits the card (a long line gets smaller); "a\nb" is two lines
+  const lines = t.split("\n"), long = Math.max(...lines.map((l) => l.replace(/[\u064B-\u065F\u0670\u06D6-\u06ED]/g, "").length)) * (/[\u0600-\u06FF]/.test(t) ? 0.46 : 0.56);
+  const fs = Math.min(23, h * (lines.length > 1 ? 0.3 : 0.34), (w - 88) / Math.max(1, long));
   return <g opacity={o} transform={`translate(${(1 - o) * 30} 0)`}>
     <rect x={x} y={y} width={w} height={h} rx={16} fill="#fff" stroke={hot ? c : "#e4dcc8"} strokeWidth={hot ? 4 : 2} />
     <rect x={x + w - 12} y={y + 6} width={8} height={h - 12} rx={4} fill={c} />
     <Emo x={x + w - 46} y={y + h / 2} s={Math.min(38, h * 0.5)}>{e}</Emo>
-    <Tx x={x + w - 80} y={s ? y + h * 0.34 : y + h / 2} s={fs} a="start">{t}</Tx>
+    {lines.length > 1 ? lines.map((l, i) => <Tx key={i} x={x + w - 80} y={y + h * (i ? 0.7 : 0.31)} s={fs} a="start">{l}</Tx>)
+      : <Tx x={x + w - 80} y={s ? y + h * 0.34 : y + h / 2} s={fs} a="start">{t}</Tx>}
     {s && <Tx x={x + w - 80} y={y + h * 0.7} s={fs * 0.78} w={600} c="#475569" a="start">{s}</Tx>}
   </g>;
 }

@@ -3,6 +3,7 @@ spoken in Arabic (Jordanian), and only the English being taught is said in Engli
 shown on the English inserts (life/EnInsert.tsx: words, sentences, chats, a week of ticks, a timetable, comparing,
 plates and glasses, a town map, then and now, word forms, counting in tens) and the science/social/Islamic ones
 (cards, sort, path, fork). After the film: the labs, exercises, games and the quiz; no text pages."""
+import json
 from lib import F, I, Q, S, practice, q
 from f_g4sc1 import bins, choice, fill, match, order, tf
 from f_g4ss1 import cards, sort_
@@ -83,9 +84,11 @@ def QT(id, prompt, answer):
     return dict(type="truefalse", id=id, prompt=prompt, answer=answer)
 
 
-def ep(add=(), drop=(), qdrop=(), qadd=()):
+def ep(add=(), drop=(), qdrop=(), qadd=(), fix=()):
     """English practice: labs, the book's exercises, games and the quiz, plus `add`; no text pages. `qdrop` takes
-    questions out of the quiz (those about the book's own story) and `qadd` puts ours in."""
+    questions out of the quiz (those about the book's own story) and `qadd` puts ours in. `fix` = [(old, new)] rewrites
+    text outside the film (the greeting, a lab) that still tells the book's story or names its characters; a say card
+    whose text changes loses its old voice clip."""
     base = practice(add=add, drop=drop, keep_says=GAMES)
     gone = set(qdrop) | {x["id"] for x in qadd}
 
@@ -94,6 +97,15 @@ def ep(add=(), drop=(), qdrop=(), qadd=()):
         for s in out:
             if s["type"] == "quiz":
                 s["questions"] = [x for x in s["questions"] if x.get("id") not in gone] + [dict(x) for x in qadd]
+        if fix:
+            for i, s in enumerate(out):
+                if s["type"] == "film": continue
+                js = json.dumps(s, ensure_ascii=False)
+                for a, b in fix: js = js.replace(a, b)
+                new = json.loads(js)
+                if new != s:
+                    if new["type"] == "say" and new.get("text") != s.get("text"): new.pop("audio", None)
+                    out[i] = new
         return out
     return fn
 
@@ -195,7 +207,8 @@ F(T + "u1-01-subjects.json", "استبيانُ ليان", [
         ("His favourite subject is PE.", ["His"], "مادّتُه المفضّلةُ هي الرياضة.")], dur=20,
        stop=Q("Sami likes PE. ___ favourite subject is PE.", ["His", "Her"], 0, id="g4en1-subj-f1")),
     S("class", "boy", "ومع إنّي وقعت، لسّا الرياضة مادّتي المفضّلة! PE is my favourite subject!", p="boy:cheer", cam="wide"),
-], practice=ep(add=[
+], practice=ep(fix=[('حامد بلّش اليوم بمدرسة جديدة!', 'ليان عاملة استبيان عن المواد!')],
+    add=[
     bins("g4en1-subj-p1", "Subject, person or place?", [("📚", "subject"), ("🧑", "person"), ("🏫", "place")],
          [("🔬", "Science", 0), ("👩‍⚕️", "school nurse", 1), ("🧪", "science lab", 2), ("🎨", "Art", 0), ("👨‍💼", "headteacher", 1)]),
     fill("g4en1-subj-p2", "Layan likes Art. ___ favourite subject is Art.", ["Her", "His"], prompt="Choose the word."),
@@ -230,7 +243,8 @@ F(T + "u1-02-story.json", "حقيبةُ الرياضة", [
     S("class", "teacher", "When do you have English, Sami?", p="teacher:point", cam="wide",
       stop=Q("When do you have English?", ["I have English on Sundays at 10 o'clock.", "I like English."], 0, id="g4en1-story-when")),
     S("class", "boy", "I have English on Sundays at 10 o'clock! وبلبس أواعي المدرسة، مش الرياضة!", p="boy:cheer"),
-], practice=ep(add=[
+], practice=ep(fix=[('أوّل يوم لحامد، وهو متوتّر شوي. يلّا نقرأ القصّة.', 'سامي لابس أواعي الرياضة يوم الأحد! يلّا نشوف القصّة.'), ('"title": "First day"', '"title": "Sami\'s PE kit"'), ("Hamed's timetable", "Sami's timetable")],
+    add=[
     order("g4en1-story-p1", "Put our story in order.", ["Sami wears his PE kit on Sunday.", "Mum asks: When do you have PE?", "They look at the timetable.", "Sami changes his clothes."]),
     fill("g4en1-story-p2", "We have Maths ___ 8 o'clock.", ["at", "on"], prompt="Choose the word."),
 ], drop=["g4en1-story-nervous", "g4en1-story-sci", "g4en1-story-order"],
@@ -358,7 +372,8 @@ F(T + "u2-02-story.json", "فطورُ عيدِ الأمّ", [
     S("home", "boy", "وأنا عملت عجّة بالبيض، وحطّيت a few tomatoes.", p="boy:cheer"),
     S("home", "girl", "وأنا عملت شاي بـ a little milk، متل ما بتحبّ ماما.", p="girl:hold", stop=Q("🥚🥚🥚🥚🥚🥚 There are ___ eggs.", ["a lot of", "a little"], 0, id="g4en1-story-alot")),
     S("home", "mom", "يا حبايبي! أحلى فطور بحياتي. Thank you!", p="mom:cheer", cam="wide", card=("💐", "Happy Mother's Day!")),
-], practice=ep(add=[
+], practice=ep(fix=[('الولاد بدّهم يعملوا رحلة كمان، و Bo عنده أسئلة كثير!', 'سامي وليان بدّهم يفاجئوا ماما بفطور عيد الأم!'), ('"title": "A picnic with Bo"', '"title": "A Mother\'s Day breakfast"')],
+    add=[
     bins("g4en1-story-p1", "a few or a little?", [("🔢", "a few (we count)"), ("🥛", "a little (we don't count)")],
          [("🍎", "apples", 0), ("🥛", "milk", 1), ("🥪", "sandwiches", 0), ("🥗", "salad", 1), ("🫒", "olives", 0), ("☕", "coffee", 1)]),
     tf("g4en1-story-p2", "Read: «There isn't any bread in the fridge.» There's a lot of bread.", False),
@@ -481,7 +496,8 @@ F(T + "u3-02-story.json", "يومُ التنظيف", [
       stop=Q("Who is the tallest?", ["Dad (180 cm)", "Sami (130 cm)"], 0, id="g4en1-story-tallest")),
     S("park", "dad", "شوفوا الضفّة! صارت أنضف بكثير. It's cleaner than this morning!", p="dad:cheer", cam="wide", card=("✨", "cleaner!")),
     S("park", "girl", "وأحلى شي: إحنا ساعدنا! This is the cleanest picnic area!", p="girl:cheer"),
-], practice=ep(add=[
+], practice=ep(fix=[('يا ويلي! النهر وسخ. يلّا نساعد فريق الاستكشاف ينظّفوه.', 'اليوم يوم تنظيف ضفّة السدّ! يلّا نساعد العيلة.')],
+    add=[
     bins("g4en1-story-p1", "-er or -est?", [("⚖️", "two things: -er than"), ("👑", "all: the -est")],
          [("🏙️", "A city is bigger than a town.", 0), ("🏔️", "Everest is the highest mountain.", 1), ("🌊", "A river is wider than a road.", 0), ("🧒", "Dad is the tallest in my family.", 1)]),
     tf("g4en1-story-p2", "Read: «Layan is taller than Sami.» Sami is the tallest.", False),
@@ -607,7 +623,8 @@ F(T + "u4-02-story.json", "مكالمةُ الحرارة", [
       stop=Q("🧑‍🌾🌱 What's the farmer doing?", ["He's growing vegetables.", "He's serving coffee."], 0, id="g4en1-story-doing")),
     S("home", "mom", "شو بتعمل يا سامي؟ What are you doing?", p="mom:point"),
     S("home", "boy", "I'm watching the fair with Layan! وحاسس حالي أحسن!", p="boy:cheer", cam="wide", card=("😊", "I'm feeling better!")),
-], practice=ep(add=[
+], practice=ep(fix=[('مين ببيت حامد؟ يلّا نقرأ القصّة.', 'سامي مريض، واليوم معرض المهن! يلّا نشوف القصّة.'), ('"title": "Who is it?"', '"title": "A video call"')],
+    add=[
     fill("g4en1-story-p1", "They ___ playing football. They're reading.", ["aren't", "isn't"], prompt="Choose the word."),
     choice("g4en1-story-p2", "👦📱 What's Sami doing?", ["He's watching the fair on the phone.", "He's cooking dinner."]),
 ], drop=["g4en1-story-wear", "g4en1-story-amer", "g4en1-story-arent"],
@@ -703,7 +720,8 @@ F(T + "u9-01-club.json", "حوضُ السمك", [
          [("☀️", "the Sun"), ("🌿", "water plant"), ("🦟", "insect"), ("🐟", "fish"), ("🐦", "bird")], title="a water food chain", dur=18,
          stop=Q("Food chains start with …", ["the Sun", "the fish"], 0, id="g4en1-club-f3")),
     S("home", "boy", "جبنا سمكتين ونبتة! السمك فوق، والنبتة تحت بالـ bottom.", p="boy:cheer", cam="wide", card=("🐠", "two fish and a plant")),
-], practice=ep(add=[
+], practice=ep(fix=[('أهلاً بنادي Bo! اليوم: كلمات المكان، والأسئلة، ومفاجأة علميّة.', 'أهلاً! اليوم: كلمات المكان، والأسئلة، وحوض سمك جديد بالصف.'), ("Bo's Learning Club", 'Language booster')],
+    add=[
     match("g4en1-club-p1", "Match the question and the answer.", [("Where will you go?", "To the pet shop."), ("When will you go?", "Tomorrow."), ("Who will you go with?", "With my dad."), ("Why will you buy plants?", "For the fish.")]),
 ], drop=["g4en1-club-qwords"]))
 
