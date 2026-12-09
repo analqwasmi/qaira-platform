@@ -39,6 +39,8 @@ import { Meas3Insert, MEAS3_KINDS, type Meas3Prop } from "./Meas3Insert";
 import { Data3Insert, DATA3_KINDS, type Data3Prop } from "./Data3Insert";
 import { SciG3Insert, SCIG3_KINDS, type SciG3Prop } from "./SciG3Insert";
 import { SciG3Insert2, SCIG3B_KINDS, type SciG3Prop2 } from "./SciG3Insert2";
+import { SocG3Insert, SOCG3_KINDS, type SocG3Prop } from "./SocG3Insert";
+import { SocG3Insert2, SOCG3B_KINDS, type SocG3Prop2 } from "./SocG3Insert2";
 import "./life.css";
 
 export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean; hl?: number; big?: boolean }
@@ -67,7 +69,7 @@ export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean
   /** data and chance: dot plots, bar graphs, Venn diagrams and Venn problems, spinner events (life/DataInsert.tsx) */
   | DataProp
   /** science: sorting baskets, cards, life cycles, keys, microscopes, flowers, plants, relationships, senses, measuring, changes (life/SciInsert.tsx) */
-  | SciProp | Sci2Prop | Sci3Prop | Sci4Prop | SocProp | IslProp | Isl2Prop | EnProp | ArProp | TimeProp | Meas3Prop | Data3Prop | SciG3Prop | SciG3Prop2
+  | SciProp | Sci2Prop | Sci3Prop | Sci4Prop | SocProp | IslProp | Isl2Prop | EnProp | ArProp | TimeProp | Meas3Prop | Data3Prop | SciG3Prop | SciG3Prop2 | SocG3Prop | SocG3Prop2
   /** words written on the classroom's smart board while the teacher explains (class set only) */
   | { kind: "board"; lines: string[]; e?: string; hl?: string };
 export type LifeShot = {
@@ -213,6 +215,8 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
       {p && DATA3_KINDS.includes(p.kind) && <Data3Insert p={p as Data3Prop} t={t} dur={dur} />}
       {p && SCIG3_KINDS.includes(p.kind) && <SciG3Insert p={p as SciG3Prop} t={t} dur={dur} />}
       {p && SCIG3B_KINDS.includes(p.kind) && <SciG3Insert2 p={p as SciG3Prop2} t={t} dur={dur} />}
+      {p && SOCG3_KINDS.includes(p.kind) && <SocG3Insert p={p as SocG3Prop} t={t} dur={dur} />}
+      {p && SOCG3B_KINDS.includes(p.kind) && <SocG3Insert2 p={p as SocG3Prop2} t={t} dur={dur} />}
       {p?.kind === "odo" && p.big && (
         <g>
           <rect width="1600" height="900" fill="#0b0d10" opacity=".72" />
