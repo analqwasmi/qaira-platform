@@ -136,6 +136,165 @@
    ]
   },
   {
+   "type": "life",
+   "title": "رسالة لجدّو",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "يلّا نكتب رسالة صغيرة لجدّو بالحروف اللي تعلّمناها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-10-review-01"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "بكتب: بابا. فيها باء وألف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✉️",
+      "t": "بابا"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-10-review-02"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وأنا بكتب: ماما. فيها ميم وألف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✉️",
+      "t": "ماما"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "في كلمةِ «ماما» حرفُ:",
+      "options": [
+       {
+        "text": "الميم"
+       },
+       {
+        "text": "الباء"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u1-10-review-1"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-10-review-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "جدّو رح يفرح كتير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-10-review-04"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -443,6 +602,86 @@
    "emoji": "📝",
    "say": "أنا أستطيع: أن أعرفَ حروفَ المدّ الطويل والقصير، وأن أجرّدَ الحروف من الكلمات، وأن أحلّلَ الكلمات إلى مقاطع، وأن أرسمَ الحروف، وأن أتحدّثَ بوضوح. إذا في شي مش متأكّد منه، ارجع للدرس وراجعه.",
    "audio": "/lessons/1-arabic/g1t1/a0631.mp3"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t1-u1-10-review-pop0",
+    "rounds": [
+     {
+      "q": "المس الحرف الذي تسمعه",
+      "options": [
+       "و",
+       "ي",
+       "ب",
+       "م"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "أيّ كلمة فيها حرف مدّ؟",
+      "options": [
+       "بَاب",
+       "حَبْل"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "أيّ كلمة فيها مدّ الواو؟",
+      "options": [
+       "بُوم",
+       "بَاب"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ركّب:  مَا + مَا =",
+      "options": [
+       "مَامَا",
+       "بَابَا",
+       "مَامِي"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-arabic-t1-u1-10-review-memory1",
+    "pairs": [
+     [
+      "ب",
+      "بـ"
+     ],
+     [
+      "م",
+      "مـ"
+     ],
+     [
+      "ي",
+      "يـ"
+     ],
+     [
+      "ا",
+      "ى"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
   },
   {
    "type": "say",

@@ -104,6 +104,170 @@
    ]
   },
   {
+   "type": "life",
+   "title": "النحل بالحديقة",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "شوفوا النحل على الزهور! ما بنضايقه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u4-02-speak-01"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "النحل بيعمل العسل الطيّب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐝",
+      "t": "عسل"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u4-02-speak-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "إذا قرّبنا كتير بيخاف وبيدافع عن خليّته.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u4-02-speak-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "بنحترم بيوت الكائنات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كيف نتعاملُ معَ النحل؟",
+      "options": [
+       {
+        "text": "نبتعدُ عنه بهدوء"
+       },
+       {
+        "text": "نضربُه"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u4-02-speak-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u4-02-speak-04"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "وبنشتري عسل من النحّال!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u4-02-speak-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "لمّا بدّك تشارك بالنقاش، ارفع إيدك واستنّى دورك.",
    "title": "أَلْتَزِمُ النِّظَامَ",
@@ -263,6 +427,120 @@
    "emoji": "📺",
    "dialect": "jo",
    "audio": "/lessons/1-arabic/g1t1/a2079.mp3"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t1-u4-02-speak-pop0",
+    "rounds": [
+     {
+      "q": "ماذا رأى الدبّ؟",
+      "options": [
+       "🍯 خَلِيَّةَ نَحْلٍ",
+       "🐟 سَمَكَةً"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "إلى مَن ذهبتِ النحلات؟",
+      "options": [
+       "👑 إِلَى الْمَلِكَةِ",
+       "🐻 إِلَى الدُّبِّ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "كيف كان وجهُ الدبّ عندما طارَ النحلُ حوله؟",
+      "options": [
+       "😨 خَائِفاً",
+       "😀 فَرِحاً"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ماذا أرادَ الدبّ؟",
+      "options": [
+       "🍯 الْعَسَلَ",
+       "🥕 الْجَزَرَ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "تعبيرُ الوجهِ الفرحان:",
+      "options": [
+       "😀",
+       "😢"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-arabic-t1-u4-02-speak-spell1",
+    "lang": "ar",
+    "words": [
+     {
+      "w": "سَمَكَةً",
+      "e": "🐟"
+     },
+     {
+      "w": "خَائِفاً",
+      "e": "😨"
+     },
+     {
+      "w": "فَرِحاً",
+      "e": "😀"
+     },
+     {
+      "w": "الْعَسَلَ",
+      "e": "🍯"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t1-u4-02-speak-sayit2",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "سَمَكَةً",
+      "e": "🐟"
+     },
+     {
+      "t": "خَائِفاً",
+      "e": "😨"
+     },
+     {
+      "t": "فَرِحاً",
+      "e": "😀"
+     },
+     {
+      "t": "الْعَسَلَ",
+      "e": "🍯"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+   }
   },
   {
    "type": "quiz",

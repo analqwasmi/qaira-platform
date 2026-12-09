@@ -1,0 +1,434 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يراجع جمع الأعداد ضمن منزلتين"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يلّا نلعب «سباق إلى الخيمة»! ارمي النرد، وحلّ مسألة الجمع على الصخرة. كل جواب صحّ بقرّبك من الخيمة!",
+   "title": "لِنَلْعَبْ مَعاً: سِبَاقٌ إِلَى الْخَيْمَةِ",
+   "emoji": "⛺",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n0165.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: سباق إلى الخيمة",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "سباق إلى الخيمة",
+     "say": "أرمي حجرَ النرد، ثمّ أحلُّ المسألةَ على الصخرةِ الأولى في الصفِّ الذي يُشيرُ إليه النرد.",
+     "emoji": "🎲",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t2/n0166.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "أوّل من يصل يفوز",
+     "say": "إذا كانت إجابتي صحيحةً أضعُ زرّاً على الصخرة. يفوزُ مَن يصلُ أوّلاً إلى إحدى الخيمات.",
+     "emoji": "⛺",
+     "audio": "/lessons/1-math/g1t2/n0167.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "يلّا نلعب!",
+     "say": "يلّا نلعب!",
+     "emoji": "🏁",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t2/n0168.mp3"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "سباق للخيمة",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "عملنا خيمة بالحديقة! اللي بيوصلها أول بيفوز.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u6-05-game-tent-01"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "رميت النرد، والمسألة: عشرين زائد تلاتين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⛺",
+      "t": "20 + 30"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "20 + 30 = ؟",
+      "options": [
+       {
+        "text": "50"
+       },
+       {
+        "text": "23"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-matht2-u6-05-game-tent-1"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u6-05-game-tent-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "خمسين! حطّي زرّك على الصخرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u6-05-game-tent-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "جنى وصلت الخيمة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u6-05-game-tent-04"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🪨 الصخرة 1: أجد ناتج الجمع",
+    "answer": 91,
+    "expr": "10 + 81 = ?",
+    "id": "g1ma2-tentrace-step-1",
+    "audio": "/lessons/1-math/g1t2/n0169.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🪨 الصخرة 2: أجد ناتج الجمع",
+    "answer": 43,
+    "expr": "32 + 11 = ?",
+    "id": "g1ma2-tentrace-step-2",
+    "audio": "/lessons/1-math/g1t2/n0170.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🪨 الصخرة 3: أجد ناتج الجمع",
+    "answer": 73,
+    "expr": "63 + 10 = ?",
+    "id": "g1ma2-tentrace-step-3",
+    "audio": "/lessons/1-math/g1t2/n0171.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🪨 الصخرة 4: أجد ناتج الجمع",
+    "answer": 95,
+    "expr": "62 + 33 = ?",
+    "id": "g1ma2-tentrace-step-4",
+    "audio": "/lessons/1-math/g1t2/n0172.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🪨 الصخرة 5: أجد ناتج الجمع",
+    "answer": 89,
+    "expr": "56 + 33 = ?",
+    "id": "g1ma2-tentrace-step-5",
+    "audio": "/lessons/1-math/g1t2/n0173.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🪨 الصخرة 6: أجد ناتج الجمع",
+    "answer": 88,
+    "expr": "23 + 65 = ?",
+    "id": "g1ma2-tentrace-step-6",
+    "audio": "/lessons/1-math/g1t2/n0174.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🪨 الصخرة 7: أجد ناتج الجمع",
+    "answer": 99,
+    "expr": "59 + 40 = ?",
+    "id": "g1ma2-tentrace-step-7",
+    "audio": "/lessons/1-math/g1t2/n0175.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🪨 الصخرة 8: أجد ناتج الجمع",
+    "answer": 79,
+    "expr": "41 + 38 = ?",
+    "id": "g1ma2-tentrace-step-8",
+    "audio": "/lessons/1-math/g1t2/n0176.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🪨 الصخرة 9: أجد ناتج الجمع",
+    "answer": 52,
+    "expr": "30 + 22 = ?",
+    "id": "g1ma2-tentrace-step-9",
+    "audio": "/lessons/1-math/g1t2/n0177.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🪨 الصخرة 10: أجد ناتج الجمع",
+    "answer": 82,
+    "expr": "62 + 20 = ?",
+    "id": "g1ma2-tentrace-step-10",
+    "audio": "/lessons/1-math/g1t2/n0178.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🪨 الصخرة 11: أجد ناتج الجمع",
+    "answer": 88,
+    "expr": "10 + 78 = ?",
+    "id": "g1ma2-tentrace-step-11",
+    "audio": "/lessons/1-math/g1t2/n0179.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🪨 الصخرة 12: أجد ناتج الجمع",
+    "answer": 34,
+    "expr": "23 + 11 = ?",
+    "id": "g1ma2-tentrace-step-12",
+    "audio": "/lessons/1-math/g1t2/n0180.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🪨 الصخرة 13: أجد ناتج الجمع",
+    "answer": 68,
+    "expr": "45 + 23 = ?",
+    "id": "g1ma2-tentrace-step-13",
+    "audio": "/lessons/1-math/g1t2/n0181.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🪨 الصخرة 14: أجد ناتج الجمع",
+    "answer": 84,
+    "expr": "40 + 44 = ?",
+    "id": "g1ma2-tentrace-step-14",
+    "audio": "/lessons/1-math/g1t2/n0182.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🪨 الصخرة 15: أجد ناتج الجمع",
+    "answer": 75,
+    "expr": "44 + 31 = ?",
+    "id": "g1ma2-tentrace-step-15",
+    "audio": "/lessons/1-math/g1t2/n0183.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🪨 الصخرة 16: أجد ناتج الجمع",
+    "answer": 25,
+    "expr": "15 + 10 = ?",
+    "id": "g1ma2-tentrace-step-16",
+    "audio": "/lessons/1-math/g1t2/n0184.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-math-t2-u6-05-game-tent-pop0",
+    "rounds": [
+     {
+      "q": "🪨 الصخرة 1: أجد ناتج الجمع  10 + 81 = ?",
+      "options": [
+       "91",
+       "92",
+       "90",
+       "101"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🪨 الصخرة 2: أجد ناتج الجمع  32 + 11 = ?",
+      "options": [
+       "42",
+       "53",
+       "43",
+       "44"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "🪨 الصخرة 3: أجد ناتج الجمع  63 + 10 = ?",
+      "options": [
+       "73",
+       "74",
+       "72",
+       "83"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🪨 الصخرة 4: أجد ناتج الجمع  62 + 33 = ?",
+      "options": [
+       "94",
+       "105",
+       "95",
+       "96"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "🪨 الصخرة 5: أجد ناتج الجمع  56 + 33 = ?",
+      "options": [
+       "89",
+       "90",
+       "88",
+       "99"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "وصلتَ إلى الخيمة! برافو عليك.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🏆",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n0185.mp3"
+  }
+ ]
+}

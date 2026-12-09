@@ -1,0 +1,743 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Talk about daily activities and favourite days.",
+  "Use he/she plays and Does he/she …? Yes, he/she does.",
+  "Name clothes and jobs."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلاً من جديد! رجعنا للإنجليزي. شو يومك المفضّل؟ يلّا نتذكّر اللي تعلّمناه.",
+   "title": "My favourite day!",
+   "emoji": "👋"
+  },
+  {
+   "type": "anim",
+   "title": "Video: My favourite day!",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "My favourite day!",
+     "say": "أهلاً! شو يومك المفضّل؟ What's your favourite day?",
+     "emoji": "👋",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "⏰",
+       "text": "get up"
+      },
+      {
+       "emoji": "🥣",
+       "text": "have breakfast"
+      },
+      {
+       "emoji": "🏫",
+       "text": "go to school"
+      }
+     ],
+     "say": "بصحى، وبفطر، وبروح عالمدرسة: I get up. I have breakfast. I go to school.",
+     "stop": {
+      "id": "g3en2-day-v1",
+      "type": "choice",
+      "prompt": "What do you do first?",
+      "options": [
+       {
+        "emoji": "⏰",
+        "text": "I get up."
+       },
+       {
+        "emoji": "🛏️",
+        "text": "I go to bed."
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🎾",
+       "text": "play tennis"
+      },
+      {
+       "emoji": "🛼",
+       "text": "roller skate"
+      },
+      {
+       "emoji": "🛹",
+       "text": "skateboard"
+      }
+     ],
+     "say": "Polly وأنا بنلعب تنس، و Sami بيتزلّج، و Tom بيتزلّج عاللوح: Polly and I play tennis. Sami roller skates. Tom skateboards."
+    },
+    {
+     "kind": "title",
+     "text": "Does he …?",
+     "say": "بيلعب كرة يوم السبت؟ Does he play football on Saturday? Yes, he does. أو No, he doesn't.",
+     "emoji": "❓",
+     "stop": {
+      "id": "g3en2-day-v2",
+      "type": "choice",
+      "prompt": "Does she play tennis? ✅",
+      "options": [
+       {
+        "text": "Yes, she does."
+       },
+       {
+        "text": "No, she doesn't."
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "👩‍🏫",
+       "text": "teacher"
+      },
+      {
+       "emoji": "🧑‍⚕️",
+       "text": "doctor"
+      },
+      {
+       "emoji": "🧑‍🚀",
+       "text": "astronaut"
+      }
+     ],
+     "say": "بدّي أصير معلّم، دكتور، رائد فضاء: I want to be a teacher, a doctor, an astronaut."
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "شاطر! يومك سعيد: Have a great day!",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "يومي المفضّل",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "What's your favourite day?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u0-01-day-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "My favourite day is Friday!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🗓️",
+      "t": "favourite day"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u0-01-day-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "My favourite day is Saturday!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u0-01-day-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "كيف منسأل عن اليوم المفضّل؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "How do we ask about a favourite day?",
+      "options": [
+       {
+        "text": "What's your favourite day?"
+       },
+       {
+        "text": "How old are you?"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-englisht2-u0-01-day-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u0-01-day-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "كل يوم حلو!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u0-01-day-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "My favourite day is Friday. I get up at 7 o'clock in the morning. Then I have a big breakfast.\nI meet my friends at the park. Polly and I play tennis. Sami roller skates. Tom skateboards. It's fun!\nIn the afternoon, we have lunch and we play in the garden. We watch TV in the evening. We're tired.\nAnd where's Atomic? Atomic doesn't get up on Fridays! It's Atomic's favourite day.",
+   "title": "Listen and read",
+   "emoji": "📅",
+   "say": "اسمع كيف بيحكوا عن يومهم المفضّل: My favourite day is Friday. I get up at 7 o'clock in the morning. Then I have a big breakfast. I meet my friends at the park. Polly and I play tennis. Sami roller skates. Tom skateboards. It's fun! In the afternoon, we have lunch and we play in the garden. We watch TV in the evening. We're tired. And where's Atomic? Atomic doesn't get up on Fridays! It's Atomic's favourite day."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What's her favourite day?",
+    "options": [
+     {
+      "text": "Friday"
+     },
+     {
+      "text": "Monday"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-day-fav"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "⏰ She gets up at …",
+    "options": [
+     {
+      "text": "7 o'clock"
+     },
+     {
+      "text": "10 o'clock"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-day-up"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🛹 Tom …",
+    "options": [
+     {
+      "text": "skateboards"
+     },
+     {
+      "text": "plays tennis"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-day-tom"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Does Atomic get up on Fridays?",
+    "options": [
+     {
+      "emoji": "❌",
+      "text": "No, it doesn't."
+     },
+     {
+      "emoji": "✅",
+      "text": "Yes, it does."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-day-atomic"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the day in order.",
+    "items": [
+     "☀️ I get up.",
+     "🥣 I have breakfast.",
+     "🏫 I go to school.",
+     "📚 I do my homework.",
+     "🛏️ I go to bed."
+    ],
+    "id": "g3en2-day-day"
+   }
+  },
+  {
+   "type": "say",
+   "text": "♪ I get up in the morning. I have breakfast, too. Then I go to school. What do you do?\nI have lunch in the afternoon. I have art lessons, too. Then I go home. What do you do?\nI do my homework in the evening. I have dinner, too. Then I watch TV. What do you do? It's another day. Hip, hip, hooray! ♪",
+   "title": "Listen and chant",
+   "emoji": "🎵",
+   "say": "يلّا نغنّي عن اليوم: I get up in the morning. I have breakfast, too. Then I go to school. What do you do? I have lunch in the afternoon. I have art lessons, too. Then I go home. What do you do? I do my homework in the evening. I have dinner, too. Then I watch TV. What do you do? It's another day. Hip, hip, hooray!"
+  },
+  {
+   "type": "say",
+   "text": "I play football. She plays football. We play football.\nDoes he play football on Saturday? Yes, he does. / No, he doesn't.",
+   "title": "Grammar",
+   "emoji": "⚽",
+   "say": "نتذكّر: مع he و she بنزيد s، وبنسأل بـ Does. اسمع: I play football. She plays football. We play football. Does he play football on Saturday? Yes, he does. / No, he doesn't."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Lubna ___ books.",
+    "options": [
+     {
+      "text": "reads"
+     },
+     {
+      "text": "read"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-day-plays"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Laith and Omar ___ basketball.",
+    "options": [
+     {
+      "text": "play"
+     },
+     {
+      "text": "plays"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-day-we"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🏀 Does Salwa play basketball on Saturday? ❌",
+    "options": [
+     {
+      "text": "No, she doesn't."
+     },
+     {
+      "text": "Yes, she does."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-day-does"
+   }
+  },
+  {
+   "type": "say",
+   "text": "What do you like doing? I like playing football.\nI don't like playing football, but I love playing badminton. Me, too! Let's play now.\nI can't. How about Saturday? OK!",
+   "title": "English in action: favourite activities",
+   "emoji": "🏸",
+   "say": "نتذكّر الحكي عن الهوايات بـ I like و I don't like. اسمع: What do you like doing? I like playing football. I don't like playing football, but I love playing badminton. Me, too! Let's play now. I can't. How about Saturday? OK!"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What do you like doing?",
+    "options": [
+     {
+      "text": "I like playing football."
+     },
+     {
+      "text": "It's on Saturday."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-day-like"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "build",
+   "title": "My activity: What are you wearing?",
+   "say": "It's the weekend! Dress the doll. Tap the clothes and say: I'm wearing …",
+   "msgs": {
+    "t-shirt": "I'm wearing a T-shirt.",
+    "jeans": "I'm wearing jeans.",
+    "jumper": "I'm wearing a jumper.",
+    "skirt": "I'm wearing a skirt.",
+    "socks": "I'm wearing socks.",
+    "shoes": "I'm wearing shoes.",
+    "hat": "I'm wearing a hat.",
+    "jacket": "I'm wearing a jacket."
+   },
+   "tasks": [
+    {
+     "id": "t-shirt",
+     "t": "t-shirt"
+    },
+    {
+     "id": "jeans",
+     "t": "jeans"
+    },
+    {
+     "id": "jumper",
+     "t": "jumper"
+    },
+    {
+     "id": "skirt",
+     "t": "skirt"
+    },
+    {
+     "id": "socks",
+     "t": "socks"
+    },
+    {
+     "id": "shoes",
+     "t": "shoes"
+    },
+    {
+     "id": "hat",
+     "t": "hat"
+    },
+    {
+     "id": "jacket",
+     "t": "jacket"
+    }
+   ],
+   "mode": "dress",
+   "caption": true
+  },
+  {
+   "type": "say",
+   "text": "I want to be a teacher 👩‍🏫, a doctor 🧑‍⚕️, a builder 👷, a chef 🧑‍🍳, an astronaut 🧑‍🚀.",
+   "title": "Jobs",
+   "emoji": "💼",
+   "say": "ونتذكّر المهن: I want to be a teacher , a doctor , a builder , a chef , an astronaut ."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧑‍🍳 I want to be a …",
+    "options": [
+     {
+      "text": "chef"
+     },
+     {
+      "text": "doctor"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-day-w-chef"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧑‍🚀 I want to be an …",
+    "options": [
+     {
+      "text": "astronaut"
+     },
+     {
+      "text": "builder"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-day-w-astro"
+   }
+  },
+  {
+   "type": "say",
+   "text": "برافو! اعمل بوستر عن يومك المفضّل وفرجيه لصفّك.",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g3-english-t2-u0-01-day-pop0",
+    "rounds": [
+     {
+      "q": "What's her favourite day?",
+      "options": [
+       "Friday",
+       "Monday"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "⏰ She gets up at …",
+      "options": [
+       "7 o'clock",
+       "10 o'clock"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🛹 Tom …",
+      "options": [
+       "skateboards",
+       "plays tennis"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Does Atomic get up on Fridays?",
+      "options": [
+       "❌ No, it doesn't.",
+       "✅ Yes, it does."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Lubna ___ books.",
+      "options": [
+       "reads",
+       "read"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g3-english-t2-u0-01-day-sayit1",
+    "lang": "en",
+    "items": [
+     {
+      "t": "No, it doesn't.",
+      "e": "❌"
+     },
+     {
+      "t": "Yes, it does.",
+      "e": "✅"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Welcome",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🛼 Sami ___.",
+     "options": [
+      {
+       "text": "roller skates"
+      },
+      {
+       "text": "roller skate"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-day-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "Does he watch TV on Saturday? ✅",
+     "options": [
+      {
+       "text": "Yes, he does."
+      },
+      {
+       "text": "No, he doesn't."
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-day-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "👷 I want to be a …",
+     "options": [
+      {
+       "text": "builder"
+      },
+      {
+       "text": "chef"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-day-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "I don't like football, but I ___ badminton.",
+     "options": [
+      {
+       "text": "love"
+      },
+      {
+       "text": "loves"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-day-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "We play football. ✅",
+     "answer": true,
+     "id": "g3en2-day-quiz-5"
+    }
+   ]
+  }
+ ]
+}

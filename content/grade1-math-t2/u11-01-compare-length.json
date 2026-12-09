@@ -1,0 +1,759 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يقارن بين أطوال الأشياء ويرتّبها تصاعدياً أو تنازلياً"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! ديمة وعمر بنوا قصرين من المكعّبات. مين قصره أطول؟ اليوم رح نقارن الأطوال ونرتّبها!",
+   "title": "مُقَارَنَةُ الْأَطْوَالِ وَتَرْتِيبُهَا",
+   "emoji": "📏",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n1066.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: مقارنة الأطوال",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "أيّهما أطول؟",
+     "say": "بنى كلٌّ من ديمةَ وعمرَ قصراً من المكعّبات. أيُّهما بنى قصراً أطول؟ كيف أحدّدُ ذلك؟",
+     "emoji": "🏰",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t2/n1067.mp3"
+    },
+    {
+     "kind": "measure",
+     "measure": {
+      "kind": "len",
+      "items": [
+       {
+        "e": "🖌️",
+        "v": 7,
+        "t": "الفرشاة"
+       },
+       {
+        "e": "✏️",
+        "v": 5,
+        "t": "القلم"
+       },
+       {
+        "e": "🧽",
+        "v": 2,
+        "t": "الممحاة"
+       }
+      ]
+     },
+     "say": "أضعُ الأشياءَ بدايتُها عندَ خطٍّ واحد، ثمّ أقارن: قلمُ الرصاصِ أطولُ من الممحاة، وأقصرُ من الفرشاة.",
+     "dur": 7,
+     "audio": "/lessons/1-math/g1t2/n1068.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "الأطول: الفرشاة\nالأقصر: الممحاة",
+     "say": "إذن: الأطولُ هو الفرشاة، والأقصرُ هو الممحاة.",
+     "stop": {
+      "id": "g1ma2-length-v1",
+      "type": "choice",
+      "prompt": "ما الأقصر؟",
+      "options": [
+       {
+        "text": "الممحاة",
+        "audio": "/lessons/1-math/g1t2/n1072.mp3"
+       },
+       {
+        "text": "الفرشاة",
+        "audio": "/lessons/1-math/g1t2/n1073.mp3"
+       },
+       {
+        "text": "القلم",
+        "audio": "/lessons/1-math/g1t2/n1074.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-math/g1t2/n1071.mp3"
+     },
+     "emoji": "💡",
+     "audio": "/lessons/1-math/g1t2/n1069.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "أحسنت!",
+     "say": "برافو! صرت تقارن الأطوال وترتّبها.",
+     "emoji": "🌟",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t2/n1070.mp3"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "مين أطول؟",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "تعالوا نقيس طولكم على الحيط!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-01-compare-length-01"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "لازم نوقف على نفس الخط من تحت.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-01-compare-length-02"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "أنا أطول من جنى شوي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📏",
+      "t": "يزن أطول"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-01-compare-length-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "وبابا الأطول بالعيلة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "عند مقارنةِ الأطوال نبدأُ من:",
+      "options": [
+       {
+        "text": "خطٍّ واحد"
+       },
+       {
+        "text": "أماكنَ مختلفة"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-matht2-u11-01-compare-length-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-01-compare-length-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "بكرا بتصيروا أطول منّي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-01-compare-length-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "بنى كلٌّ من ديمةَ وعمرَ قصراً من المكعّبات. أيُّهما بنى قصراً أطول؟ كيف أحدّدُ ذلك؟",
+   "title": "أَسْتَكْشِفُ",
+   "emoji": "🏰",
+   "audio": "/lessons/1-math/g1t2/n1075.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ القصرين أطول؟",
+    "options": [
+     {
+      "text": "قصر عمر (6 مكعّبات)",
+      "audio": "/lessons/1-math/g1t2/n1077.mp3"
+     },
+     {
+      "text": "قصر ديمة (4 مكعّبات)",
+      "audio": "/lessons/1-math/g1t2/n1078.mp3"
+     }
+    ],
+    "answer": 0,
+    "measure": {
+     "kind": "len",
+     "items": [
+      {
+       "e": "👦",
+       "v": 6,
+       "t": "عمر"
+      },
+      {
+       "e": "👧",
+       "v": 4,
+       "t": "ديمة"
+      }
+     ]
+    },
+    "id": "g1ma2-length-explore-1",
+    "audio": "/lessons/1-math/g1t2/n1076.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يمكنُني المقارنةُ بينَ أطوالِ الأشياءِ وترتيبُها: قلمُ الرصاصِ أطولُ من الممحاة، وأقصرُ من الفرشاة. إذن، الأطولُ هو الفرشاة، والأقصرُ هو الممحاة.",
+   "title": "أَتَعَلَّمُ",
+   "emoji": "✏️",
+   "audio": "/lessons/1-math/g1t2/n1079.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما الأطول؟",
+    "options": [
+     {
+      "text": "الفرشاة",
+      "audio": "/lessons/1-math/g1t2/n1073.mp3"
+     },
+     {
+      "text": "القلم",
+      "audio": "/lessons/1-math/g1t2/n1074.mp3"
+     },
+     {
+      "text": "الممحاة",
+      "audio": "/lessons/1-math/g1t2/n1072.mp3"
+     }
+    ],
+    "answer": 0,
+    "measure": {
+     "kind": "len",
+     "items": [
+      {
+       "e": "🖌️",
+       "v": 7,
+       "t": "الفرشاة"
+      },
+      {
+       "e": "✏️",
+       "v": 5,
+       "t": "القلم"
+      },
+      {
+       "e": "🧽",
+       "v": 2,
+       "t": "الممحاة"
+      }
+     ]
+    },
+    "id": "g1ma2-length-learn-1",
+    "audio": "/lessons/1-math/g1t2/n1080.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّب من الأطول إلى الأقصر",
+    "items": [
+     "🖌️ الفرشاة",
+     "✏️ القلم",
+     "🧽 الممحاة"
+    ],
+    "id": "g1ma2-length-learn-2",
+    "audio": "/lessons/1-math/g1t2/n1081.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "كيف أرتّبُ الأشياءَ بحسبِ أطوالِها؟",
+   "title": "أَتَحَدَّثُ",
+   "emoji": "🗣️",
+   "audio": "/lessons/1-math/g1t2/n1082.mp3"
+  },
+  {
+   "type": "say",
+   "text": "أحوّطُ الأقصرَ والأطول.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅",
+   "audio": "/lessons/1-math/g1t2/n1083.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما الأقصر؟",
+    "options": [
+     {
+      "text": "قلم التمييز",
+      "audio": "/lessons/1-math/g1t2/n1084.mp3"
+     },
+     {
+      "text": "قلم الحبر",
+      "audio": "/lessons/1-math/g1t2/n1085.mp3"
+     }
+    ],
+    "answer": 0,
+    "measure": {
+     "kind": "len",
+     "items": [
+      {
+       "e": "🖊️",
+       "v": 6,
+       "t": "قلم الحبر"
+      },
+      {
+       "e": "🖍️",
+       "v": 3,
+       "t": "قلم التمييز"
+      }
+     ]
+    },
+    "id": "g1ma2-length-check-1",
+    "audio": "/lessons/1-math/g1t2/n1071.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما الأقصر؟",
+    "options": [
+     {
+      "text": "الممحاة",
+      "audio": "/lessons/1-math/g1t2/n1072.mp3"
+     },
+     {
+      "text": "المِبراة الطويلة",
+      "audio": "/lessons/1-math/g1t2/n1086.mp3"
+     }
+    ],
+    "answer": 0,
+    "measure": {
+     "kind": "len",
+     "items": [
+      {
+       "e": "📏",
+       "v": 5,
+       "t": "المسطرة"
+      },
+      {
+       "e": "🧽",
+       "v": 2,
+       "t": "الممحاة"
+      }
+     ]
+    },
+    "id": "g1ma2-length-check-2",
+    "audio": "/lessons/1-math/g1t2/n1071.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما الأطول؟",
+    "options": [
+     {
+      "text": "القلم",
+      "audio": "/lessons/1-math/g1t2/n1074.mp3"
+     },
+     {
+      "text": "المقصّ",
+      "audio": "/lessons/1-math/g1t2/n1087.mp3"
+     }
+    ],
+    "answer": 0,
+    "measure": {
+     "kind": "len",
+     "items": [
+      {
+       "e": "🖊️",
+       "v": 6,
+       "t": "القلم"
+      },
+      {
+       "e": "✂️",
+       "v": 4,
+       "t": "المقصّ"
+      }
+     ]
+    },
+    "id": "g1ma2-length-check-3",
+    "audio": "/lessons/1-math/g1t2/n1080.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما الأطول؟",
+    "options": [
+     {
+      "text": "اللاصق",
+      "audio": "/lessons/1-math/g1t2/n1088.mp3"
+     },
+     {
+      "text": "الممحاة",
+      "audio": "/lessons/1-math/g1t2/n1072.mp3"
+     }
+    ],
+    "answer": 0,
+    "measure": {
+     "kind": "len",
+     "items": [
+      {
+       "e": "🧻",
+       "v": 4,
+       "t": "اللاصق"
+      },
+      {
+       "e": "🧽",
+       "v": 2,
+       "t": "الممحاة"
+      }
+     ]
+    },
+    "id": "g1ma2-length-check-4",
+    "audio": "/lessons/1-math/g1t2/n1080.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّب المطارق من الأقصر إلى الأطول",
+    "items": [
+     "🔨 صغيرة",
+     "🔨 متوسّطة",
+     "🔨 كبيرة"
+    ],
+    "id": "g1ma2-length-check-5",
+    "audio": "/lessons/1-math/g1t2/n1089.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أكتشفُ الخطأ: قالَ زياد: «إنّ للحبلين المجاورين الطولَ نفسَه»، والحبلُ الثاني ملفوف. أكتشفُ الخطأَ في قولِ زياد.",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🕵️",
+   "say": "أكتشفُ الخطأ: قالَ زياد إنّ للحبلين الطولَ نفسَه، مع أنّ الحبلَ الثاني ملفوف. ما خطؤه؟",
+   "audio": "/lessons/1-math/g1t2/n1090.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "الحبلُ الملفوف إذا فردناه يصبح…",
+    "options": [
+     {
+      "text": "أطول",
+      "audio": "/lessons/1-math/g1t2/n1092.mp3"
+     },
+     {
+      "text": "أقصر",
+      "audio": "/lessons/1-math/g1t2/n1093.mp3"
+     },
+     {
+      "text": "مساوياً",
+      "audio": "/lessons/1-math/g1t2/n1094.mp3"
+     }
+    ],
+    "answer": 0,
+    "say": "الحبلُ الملفوفُ إذا فردناه يصبحُ أطولَ من الحبلِ المستقيم، فقولُ زيادٍ خطأ.",
+    "id": "g1ma2-length-problem-1",
+    "audio": "/lessons/1-math/g1t2/n1091.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n0022.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما الأطول؟",
+    "options": [
+     {
+      "text": "الثعبان",
+      "audio": "/lessons/1-math/g1t2/n1095.mp3"
+     },
+     {
+      "text": "الدودة",
+      "audio": "/lessons/1-math/g1t2/n1096.mp3"
+     }
+    ],
+    "answer": 0,
+    "measure": {
+     "kind": "len",
+     "items": [
+      {
+       "e": "🐍",
+       "v": 8,
+       "t": "الثعبان"
+      },
+      {
+       "e": "🐛",
+       "v": 2,
+       "t": "الدودة"
+      }
+     ]
+    },
+    "id": "g1ma2-length-ex-1",
+    "audio": "/lessons/1-math/g1t2/n1080.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّب من الأقصر إلى الأطول",
+    "items": [
+     "🐜 النملة",
+     "🐈 القطّة",
+     "🦒 الزرافة"
+    ],
+    "id": "g1ma2-length-ex-2",
+    "audio": "/lessons/1-math/g1t2/n1097.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
+   "title": "جاهز للاختبار؟",
+   "emoji": "📝",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n0030.mp3"
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار مقارنة الأطوال",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "ما الأطول؟",
+     "options": [
+      {
+       "text": "القطار",
+       "audio": "/lessons/1-math/g1t2/n1098.mp3"
+      },
+      {
+       "text": "السيّارة",
+       "audio": "/lessons/1-math/g1t2/n1099.mp3"
+      }
+     ],
+     "answer": 0,
+     "measure": {
+      "kind": "len",
+      "items": [
+       {
+        "e": "🚆",
+        "v": 8,
+        "t": "القطار"
+       },
+       {
+        "e": "🚗",
+        "v": 3,
+        "t": "السيّارة"
+       }
+      ]
+     },
+     "id": "g1ma2-length-quiz-1",
+     "audio": "/lessons/1-math/g1t2/n1080.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "ما الأقصر؟",
+     "options": [
+      {
+       "text": "القلم",
+       "audio": "/lessons/1-math/g1t2/n1074.mp3"
+      },
+      {
+       "text": "العصا",
+       "audio": "/lessons/1-math/g1t2/n1100.mp3"
+      }
+     ],
+     "answer": 0,
+     "measure": {
+      "kind": "len",
+      "items": [
+       {
+        "e": "🦯",
+        "v": 7,
+        "t": "العصا"
+       },
+       {
+        "e": "🖊️",
+        "v": 3,
+        "t": "القلم"
+       }
+      ]
+     },
+     "id": "g1ma2-length-quiz-2",
+     "audio": "/lessons/1-math/g1t2/n1071.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "عند مقارنة الأطوال أضع البدايات…",
+     "options": [
+      {
+       "text": "عند خطٍّ واحد",
+       "audio": "/lessons/1-math/g1t2/n1102.mp3"
+      },
+      {
+       "text": "في أماكن مختلفة",
+       "audio": "/lessons/1-math/g1t2/n1103.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ma2-length-quiz-3",
+     "audio": "/lessons/1-math/g1t2/n1101.mp3"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "ضع أمام طفلك ملاعق مختلفة الأطوال، واطلب إليه ترتيبها من الأقصر إلى الأطول. مشروع الوحدة: اصنعا ميزاناً من علّاقة ملابس ووعاءين، وقيسا به كتل الأشياء.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: ضع أمام طفلك ملاعق مختلفة الأطوال، واطلب إليه ترتيبها من الأقصر إلى الأطول. مشروع الوحدة: اصنعا ميزاناً من علّاقة ملابس ووعاءين، وقيسا به كتل الأشياء.",
+   "audio": "/lessons/1-math/g1t2/n1104.mp3"
+  },
+  {
+   "type": "say",
+   "text": "برافو! صرت تقارن الأطوال.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n1105.mp3"
+  }
+ ]
+}

@@ -102,6 +102,170 @@
    ]
   },
   {
+   "type": "life",
+   "title": "زيارة لمحميّة",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "إحنا بمحميّة طبيعيّة، الحيوانات بتعيش ببيوتها بأمان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u2-02-speak-01"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "الغزال برجع عالعشب جنب أمّه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🦌",
+      "t": "في بيتِه"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u2-02-speak-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "والحيوان بيكون مبسوط ببيته متل ما إحنا مبسوطين بوطنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u2-02-speak-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "صح!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أين يكونُ الحيوانُ سعيداً؟",
+      "options": [
+       {
+        "text": "في موطنِه"
+       },
+       {
+        "text": "في قفص"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u2-02-speak-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u2-02-speak-04"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "بنحافظ على المحميّة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u2-02-speak-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "قبل ما نحكي بنرفع إيدنا وبنستأذن.",
    "title": "آدَابُ الْحِوَارِ",
@@ -280,6 +444,138 @@
     "answer": 0,
     "id": "g1ar1-speak2-conf",
     "audio": "/lessons/1-arabic/g1t1/a0719.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t1-u2-02-speak-pop0",
+    "rounds": [
+     {
+      "q": "ماذا تحبُّ في وطنِك الأردنّ؟",
+      "options": [
+       "⛰️ جِبَالُهُ",
+       "🌊 بَحْرُهُ",
+       "🏛️ آثَارُهُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "أين وطنُ الأسد؟",
+      "options": [
+       "🌳 الْغَابَة",
+       "🚚 الشَّاحِنَة"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ما اسمُ وطني؟",
+      "options": [
+       "🇯🇴 الْأُرْدُنّ",
+       "🌍 الْقَمَر"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-arabic-t1-u2-02-speak-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "أستأذنُ قبلَ أن أتحدّث",
+      "b": 0
+     },
+     {
+      "t": "أتحدّثُ من غير استئذان وأقاطعُ زملائي",
+      "b": 1
+     },
+     {
+      "t": "أستأذنُ قبلَ التحدّث",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-arabic-t1-u2-02-speak-spell2",
+    "lang": "ar",
+    "words": [
+     {
+      "w": "بِالطَّعَام",
+      "e": "🍖"
+     },
+     {
+      "w": "جِبَالُهُ",
+      "e": "⛰️"
+     },
+     {
+      "w": "بَحْرُهُ",
+      "e": "🌊"
+     },
+     {
+      "w": "آثَارُهُ",
+      "e": "🏛️"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t1-u2-02-speak-sayit3",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "بِالطَّعَام",
+      "e": "🍖"
+     },
+     {
+      "t": "جِبَالُهُ",
+      "e": "⛰️"
+     },
+     {
+      "t": "بَحْرُهُ",
+      "e": "🌊"
+     },
+     {
+      "t": "آثَارُهُ",
+      "e": "🏛️"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {

@@ -13,7 +13,7 @@ export default function ReviewClient({ queue }: { queue: { id: string; title: st
     <div className="mx-auto max-w-xl rounded-3xl border border-line bg-white p-10 text-center">
       <p className="text-6xl">✅</p>
       <h3 className="display mt-4 text-4xl">{t("أنهيت مراجعة اليوم", "Today’s review is done")}</h3>
-      <p className="num mt-3 text-2xl text-gold">{right}/{queue.length}</p>
+      <p className="num mt-3 text-2xl text-green">{right}/{queue.length}</p>
       <p className="mt-3 text-slate">{t("ما أجبته صحيحاً سيعود بعد مدة أطول، وما أخطأت فيه يعود غداً.", "What you got right comes back later; what you missed returns tomorrow.")}</p>
     </div>
   );
@@ -21,7 +21,7 @@ export default function ReviewClient({ queue }: { queue: { id: string; title: st
   return (
     <div>
       <div className="mb-6 flex items-center gap-3">
-        <div className="h-3 flex-1 overflow-hidden rounded-full bg-bone"><div className="h-full rounded-full bg-gold transition-all" style={{ width: `${(k / queue.length) * 100}%` }} /></div>
+        <div className="h-3 flex-1 overflow-hidden rounded-full bg-sage"><div className="h-full rounded-full bg-orange transition-all" style={{ width: `${(k / queue.length) * 100}%` }} /></div>
         <span className="num text-sm text-slate">{k + 1}/{queue.length}</span>
       </div>
       <p className="mb-4 text-center text-sm text-slate">{it.title}</p>

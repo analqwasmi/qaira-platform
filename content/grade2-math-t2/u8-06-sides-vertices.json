@@ -1,0 +1,692 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يحدّد عدد أضلاع الأشكال المستوية ورؤوسها"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلين! شفت إشارات المرور؟ وحدة إلها زوايا ووحدة مدوّرة. شو الفرق؟ يلّا نعدّ الأضلاع والرؤوس!",
+   "title": "الْأَضْلاعُ وَالرُّؤوسُ",
+   "emoji": "🛑",
+   "dialect": "jo"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: الأضلاع والرؤوس",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "إشارتا المرور",
+     "say": "ما الاختلافُ بين شكلَي إشارتَي المرور: إشارةِ قف، والإشارةِ الدائريّة؟",
+     "emoji": "🛑",
+     "dialect": "jo"
+    },
+    {
+     "kind": "shapes",
+     "row": [
+      {
+       "shape": "pentagon",
+       "color": "#ff8c1a",
+       "size": "l"
+      }
+     ],
+     "say": "بعضُ الأشكالِ المستويةِ لها أضلاع، وتُسمّى نقطةُ التقاءِ أيِّ ضلعين رأساً. للخماسيّ خمسةُ أضلاعٍ وخمسةُ رؤوس.",
+     "dur": 2.4,
+     "text": "5 أضلاع، 5 رؤوس"
+    },
+    {
+     "kind": "shapes",
+     "row": [
+      {
+       "shape": "circle",
+       "color": "#38b6ff",
+       "size": "l"
+      }
+     ],
+     "say": "وللدائرة: صفرُ أضلاع، وصفرُ رؤوس.",
+     "dur": 2.4,
+     "text": "0 أضلاع، 0 رؤوس"
+    },
+    {
+     "kind": "shapes",
+     "row": [
+      {
+       "shape": "hexagon",
+       "color": "#1d3b8f",
+       "size": "l"
+      }
+     ],
+     "say": "وللسداسيّ ستّةُ أضلاعٍ وستّةُ رؤوس.",
+     "dur": 2.4,
+     "text": "6 أضلاع، 6 رؤوس",
+     "stop": {
+      "id": "g2ma2-sides-v1",
+      "type": "number",
+      "prompt": "كم ضلعاً للمثلّث؟",
+      "expr": "?",
+      "answer": 3,
+      "row": [
+       {
+        "shape": "triangle",
+        "color": "#2fbf5b",
+        "size": "l"
+       }
+      ]
+     }
+    },
+    {
+     "kind": "title",
+     "text": "أحسنت!",
+     "say": "برافو! عدد الأضلاع بيساوي عدد الرؤوس بالأشكال المستوية.",
+     "emoji": "🌟",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "إشارات الطريق",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "شوفوا إشارة قف!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u8-06-sides-vertices-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "إلها 8 أضلاع!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🛑",
+      "t": "8 أضلاع"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u8-06-sides-vertices-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "وإشارة انتبه مثلّث: 3 أضلاع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u8-06-sides-vertices-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "كم ضلع لإشارة قف؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "عددُ أضلاعِ إشارة قف",
+      "options": [
+       {
+        "text": "8"
+       },
+       {
+        "text": "6"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-matht2-u8-06-sides-vertices-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u8-06-sides-vertices-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "انتبهوا للإشارات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u8-06-sides-vertices-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "ما الاختلافُ بين شكلَي إشارتَي المرور؟",
+   "title": "أَسْتَكْشِفُ",
+   "emoji": "🛑"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "إشارةُ «قف» لها أضلاعٌ ورؤوس، والإشارةُ الدائريّة…",
+    "options": [
+     {
+      "text": "ليسَ لها أضلاعٌ ولا رؤوس"
+     },
+     {
+      "text": "لها 4 أضلاع"
+     }
+    ],
+    "answer": 0,
+    "id": "g2ma2-sides-explore-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "بعضُ الأشكالِ المستويةِ لها أضلاعٌ (sides)، وتُسمّى نقطةُ التقاءِ أيِّ ضلعين رأساً (vertex).",
+   "title": "أَتَعَلَّمُ",
+   "emoji": "✏️",
+   "say": "بعضُ الأشكالِ المستويةِ لها أضلاع، وتُسمّى نقطةُ التقاءِ أيِّ ضلعين رأساً."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عددُ أضلاعِ الخماسيّ",
+    "answer": 5,
+    "expr": "?",
+    "row": [
+     {
+      "shape": "pentagon",
+      "color": "#ff8c1a",
+      "size": "l"
+     }
+    ],
+    "id": "g2ma2-sides-learn-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عددُ رؤوسِ الخماسيّ",
+    "answer": 5,
+    "expr": "?",
+    "row": [
+     {
+      "shape": "pentagon",
+      "color": "#ff8c1a",
+      "size": "l"
+     }
+    ],
+    "id": "g2ma2-sides-learn-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "كيف أحدّدُ عددَ أضلاعِ ورؤوسِ شكلٍ مستوٍ؟",
+   "title": "أَتَحَدَّثُ",
+   "emoji": "🗣️"
+  },
+  {
+   "type": "say",
+   "text": "أحدّدُ عددَ الأضلاعِ والرؤوس.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عددُ الأضلاع",
+    "answer": 6,
+    "expr": "?",
+    "row": [
+     {
+      "shape": "hexagon",
+      "color": "#ff8c1a",
+      "size": "l"
+     }
+    ],
+    "id": "g2ma2-sides-check-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عددُ الأضلاع",
+    "answer": 3,
+    "expr": "?",
+    "row": [
+     {
+      "shape": "triangle",
+      "color": "#2fbf5b",
+      "size": "l"
+     }
+    ],
+    "id": "g2ma2-sides-check-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عددُ الأضلاع",
+    "answer": 5,
+    "expr": "?",
+    "row": [
+     {
+      "shape": "pentagon",
+      "color": "#38b6ff",
+      "size": "l"
+     }
+    ],
+    "id": "g2ma2-sides-check-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عددُ الأضلاع",
+    "answer": 0,
+    "expr": "?",
+    "row": [
+     {
+      "shape": "circle",
+      "color": "#8e44ad",
+      "size": "l"
+     }
+    ],
+    "id": "g2ma2-sides-check-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عددُ الأضلاع",
+    "answer": 4,
+    "expr": "?",
+    "row": [
+     {
+      "shape": "square",
+      "color": "#ffc61a",
+      "size": "l"
+     }
+    ],
+    "id": "g2ma2-sides-check-5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عددُ الأضلاع",
+    "answer": 4,
+    "expr": "?",
+    "row": [
+     {
+      "shape": "rect",
+      "color": "#e63946",
+      "size": "l"
+     }
+    ],
+    "id": "g2ma2-sides-check-6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ شكلٍ له 3 أضلاعٍ و 3 رؤوس؟",
+    "options": [
+     {
+      "text": "المثلّث"
+     },
+     {
+      "text": "المربّع"
+     },
+     {
+      "text": "الخماسيّ"
+     }
+    ],
+    "answer": 0,
+    "row": [
+     {
+      "shape": "square",
+      "color": "#ff8c1a",
+      "size": "m"
+     },
+     {
+      "shape": "pentagon",
+      "color": "#38b6ff",
+      "size": "m"
+     },
+     {
+      "shape": "triangle",
+      "color": "#2fbf5b",
+      "size": "m"
+     }
+    ],
+    "id": "g2ma2-sides-desc-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ شكلٍ له 6 أضلاعٍ و 6 رؤوس؟",
+    "options": [
+     {
+      "text": "السداسيّ"
+     },
+     {
+      "text": "المثلّث"
+     },
+     {
+      "text": "المستطيل"
+     }
+    ],
+    "answer": 0,
+    "row": [
+     {
+      "shape": "hexagon",
+      "color": "#ff8c1a",
+      "size": "m"
+     },
+     {
+      "shape": "triangle",
+      "color": "#2fbf5b",
+      "size": "m"
+     },
+     {
+      "shape": "rect",
+      "color": "#e63946",
+      "size": "m"
+     }
+    ],
+    "id": "g2ma2-sides-desc-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "التفكيرُ المنطقيّ: رسمتْ فاطمةُ شكلاً له 4 أضلاعٍ و 3 رؤوس. هل رسمتْ شكلاً مستوياً؟",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🧠"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "هل رسمتْ شكلاً مستوياً؟",
+    "options": [
+     {
+      "text": "لا، في الشكلِ المستوي عددُ الأضلاعِ يساوي عددَ الرؤوس"
+     },
+     {
+      "text": "نعم"
+     }
+    ],
+    "answer": 0,
+    "id": "g2ma2-sides-problem-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "مجموعُ أضلاعِ مثلّثٍ ومربّع",
+    "answer": 7,
+    "expr": "?",
+    "row": [
+     {
+      "shape": "triangle",
+      "color": "#2f6fde",
+      "size": "m"
+     },
+     {
+      "shape": "square",
+      "color": "#e63946",
+      "size": "m"
+     }
+    ],
+    "id": "g2ma2-sides-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "أيُّهما أضلاعُه أكثر: السداسيّ أم الخماسيّ؟",
+    "a": 6,
+    "b": 5,
+    "symbols": false,
+    "id": "g2ma2-sides-ex-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
+   "title": "جاهز للاختبار؟",
+   "emoji": "📝",
+   "dialect": "jo"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g2-math-t2-u8-06-sides-vertices-pop0",
+    "rounds": [
+     {
+      "q": "إشارةُ «قف» لها أضلاعٌ ورؤوس، والإشارةُ الدائريّة…",
+      "options": [
+       "ليسَ لها أضلاعٌ ولا رؤوس",
+       "لها 4 أضلاع"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "نقطةُ التقاءِ ضلعين تُسمّى…",
+      "options": [
+       "رأساً",
+       "وجهاً"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "عددُ رؤوسِ المربّع  ?",
+      "options": [
+       "5",
+       "3",
+       "4"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "عددُ أضلاعِ السداسيّ  ?",
+      "options": [
+       "6",
+       "7",
+       "5"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "عددُ أضلاعِ الدائرة  ?",
+      "options": [
+       "10",
+       "0",
+       "1"
+      ],
+      "answer": 1
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار الأضلاع والرؤوس",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "number",
+     "prompt": "عددُ رؤوسِ المربّع",
+     "answer": 4,
+     "expr": "?",
+     "id": "g2ma2-sides-quiz-1"
+    },
+    {
+     "type": "number",
+     "prompt": "عددُ أضلاعِ السداسيّ",
+     "answer": 6,
+     "expr": "?",
+     "id": "g2ma2-sides-quiz-2"
+    },
+    {
+     "type": "number",
+     "prompt": "عددُ أضلاعِ الدائرة",
+     "answer": 0,
+     "expr": "?",
+     "id": "g2ma2-sides-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "نقطةُ التقاءِ ضلعين تُسمّى…",
+     "options": [
+      {
+       "text": "رأساً"
+      },
+      {
+       "text": "وجهاً"
+      }
+     ],
+     "answer": 0,
+     "id": "g2ma2-sides-quiz-4"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "أطلبُ إلى طفلي تسميةَ أشكالِ إشاراتِ المرورِ في أثناءِ السيرِ بالسيّارة، وعدَّ أضلاعِها ورؤوسِها.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: أطلبُ إلى طفلي تسميةَ أشكالِ إشاراتِ المرورِ في أثناءِ السيرِ بالسيّارة، وعدَّ أضلاعِها ورؤوسِها."
+  },
+  {
+   "type": "say",
+   "text": "برافو! صرت تعدّ الأضلاع والرؤوس بسرعة.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo"
+  }
+ ]
+}

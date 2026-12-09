@@ -1,0 +1,803 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Introduce yourself: Hi! My name's … I'm …",
+  "Name classroom objects and toys.",
+  "Say what you've got: I've got …"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلاً من جديد! رجعنا للإنجليزي، يلّا نسلّم على Our Team مرّة ثانية.",
+   "title": "Welcome!",
+   "emoji": "👋"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Who's this?",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Welcome!",
+     "say": "يلّا نسلّم على Our Team: Hello!",
+     "emoji": "👋",
+     "dialect": "jo"
+    },
+    {
+     "kind": "title",
+     "text": "Malek",
+     "say": "Malek بيقول: Hi! My name's Malek. This is my sister. يعني هاي أختي.",
+     "emoji": "👦"
+    },
+    {
+     "kind": "title",
+     "text": "Hala",
+     "say": "و Hala بتقول: Hello! My name's Hala. I'm five. يعني عمري خمس سنين.",
+     "emoji": "👧",
+     "stop": {
+      "id": "g1en2-welcome-v1",
+      "type": "choice",
+      "prompt": "Who is five?",
+      "options": [
+       {
+        "emoji": "👧",
+        "text": "Hala",
+        "audio": "/lessons/1-english/g1t2/e0006.mp3"
+       },
+       {
+        "emoji": "👦",
+        "text": "Malek",
+        "audio": "/lessons/1-english/g1t2/e0007.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-english/g1t2/e0005.mp3"
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🎒",
+       "text": "bag"
+      },
+      {
+       "emoji": "📕",
+       "text": "book"
+      },
+      {
+       "emoji": "✏️",
+       "text": "pencil"
+      }
+     ],
+     "say": "نتذكّر أغراض الصفّ: Classroom objects: bag, book, pencil."
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "⚽",
+       "text": "ball"
+      },
+      {
+       "emoji": "🚗",
+       "text": "car"
+      },
+      {
+       "emoji": "🤖",
+       "text": "robot"
+      }
+     ],
+     "say": "ونتذكّر الألعاب: Toys: ball, car, robot.",
+     "stop": {
+      "id": "g1en2-welcome-v2",
+      "type": "choice",
+      "prompt": "🤖 What's this?",
+      "options": [
+       {
+        "text": "robot",
+        "audio": "/lessons/1-english/g1t2/e0011.mp3"
+       },
+       {
+        "text": "car",
+        "audio": "/lessons/1-english/g1t2/e0012.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-english/g1t2/e0010.mp3"
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "شاطر! Well done! يلّا نلعب.",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "عرّفنا على أختك",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "صاحبك أجا. عرّفه على أختك!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-english-t2-u0-01-welcome-01"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "This is my sister. Her name's Jana.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👧",
+      "t": "This is my sister."
+     },
+     "dialect": "jo",
+     "id": "lf-g1-english-t2-u0-01-welcome-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "Hello! وهاد أخوي: This is my brother.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-english-t2-u0-01-welcome-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "كيف منقول هاي أختي؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "How do we say هاي أختي؟",
+      "options": [
+       {
+        "text": "This is my sister."
+       },
+       {
+        "text": "This is my dad."
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-englisht2-u0-01-welcome-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-english-t2-u0-01-welcome-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "صاروا كلهم أصحاب!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-english-t2-u0-01-welcome-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "Hi! My name's Malek. This is my sister.\nHello! My name's Hala. I'm five.\nHello! My name's Ann. This is my brother.\nHi! My name's Bill. I'm six.",
+   "title": "Who's this?",
+   "emoji": "🧒",
+   "say": "كل واحد بيعرّف عن حاله بالإنجليزي. اسمع: Hi! My name's Malek. This is my sister. Hello! My name's Hala. I'm five. Hello! My name's Ann. This is my brother. Hi! My name's Bill. I'm six."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Who is five?",
+    "options": [
+     {
+      "emoji": "👧",
+      "text": "Hala",
+      "audio": "/lessons/1-english/g1t2/e0006.mp3"
+     },
+     {
+      "emoji": "👦",
+      "text": "Bill",
+      "audio": "/lessons/1-english/g1t2/e0015.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-welcome-hala",
+    "audio": "/lessons/1-english/g1t2/e0005.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Who is six?",
+    "options": [
+     {
+      "emoji": "👦",
+      "text": "Bill",
+      "audio": "/lessons/1-english/g1t2/e0015.mp3"
+     },
+     {
+      "emoji": "👧",
+      "text": "Hala",
+      "audio": "/lessons/1-english/g1t2/e0006.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-welcome-bill",
+    "audio": "/lessons/1-english/g1t2/e0016.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "Hi! My name's …",
+      "👋 Hello"
+     ],
+     [
+      "I'm six.",
+      "6️⃣ age"
+     ],
+     [
+      "This is my sister.",
+      "👧 sister"
+     ]
+    ],
+    "id": "g1en2-welcome-intro",
+    "audio": "/lessons/1-english/g1t2/e0017.mp3",
+    "pairsAudio": [
+     [
+      "/lessons/1-english/g1t2/e0018.mp3",
+      "/lessons/1-english/g1t2/e0019.mp3"
+     ],
+     [
+      "/lessons/1-english/g1t2/e0020.mp3",
+      "/lessons/1-english/g1t2/e0021.mp3"
+     ],
+     [
+      "/lessons/1-english/g1t2/e0022.mp3",
+      "/lessons/1-english/g1t2/e0023.mp3"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "text": "Classroom objects: bag, book, crayon, eraser, pen, pencil, pencil case, ruler.\nToys: ball, car, doll, plane, robot, teddy, train, yoyo.",
+   "title": "Classroom objects and toys",
+   "emoji": "🎒",
+   "say": "نتذكّر أغراض الصفّ: bag, book, crayon, eraser, pen, pencil, pencil case, ruler. والألعاب: ball, car, doll, plane, robot, teddy, train, yoyo."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🎒 What's this?",
+    "options": [
+     {
+      "text": "bag",
+      "audio": "/lessons/1-english/g1t2/e0026.mp3"
+     },
+     {
+      "text": "book",
+      "audio": "/lessons/1-english/g1t2/e0027.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-welcome-bag",
+    "audio": "/lessons/1-english/g1t2/e0025.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "📏 What's this?",
+    "options": [
+     {
+      "text": "ruler",
+      "audio": "/lessons/1-english/g1t2/e0029.mp3"
+     },
+     {
+      "text": "pen",
+      "audio": "/lessons/1-english/g1t2/e0030.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-welcome-ruler",
+    "audio": "/lessons/1-english/g1t2/e0028.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧸 What's this?",
+    "options": [
+     {
+      "text": "teddy",
+      "audio": "/lessons/1-english/g1t2/e0032.mp3"
+     },
+     {
+      "text": "robot",
+      "audio": "/lessons/1-english/g1t2/e0011.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-welcome-teddy",
+    "audio": "/lessons/1-english/g1t2/e0031.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "✈️ What's this?",
+    "options": [
+     {
+      "text": "plane",
+      "audio": "/lessons/1-english/g1t2/e0034.mp3"
+     },
+     {
+      "text": "train",
+      "audio": "/lessons/1-english/g1t2/e0035.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-welcome-plane",
+    "audio": "/lessons/1-english/g1t2/e0033.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🖍️ What's this?",
+    "options": [
+     {
+      "text": "crayon",
+      "audio": "/lessons/1-english/g1t2/e0037.mp3"
+     },
+     {
+      "text": "eraser",
+      "audio": "/lessons/1-english/g1t2/e0038.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-welcome-crayon",
+    "audio": "/lessons/1-english/g1t2/e0036.mp3"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: School or toys?",
+   "say": "Is it a classroom object or a toy? Sort the cards.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Oops! Try again.",
+    "book": "A book. It's a classroom object.",
+    "pencil": "A pencil. It's a classroom object.",
+    "ruler": "A ruler. It's a classroom object.",
+    "ball": "A ball. It's a toy.",
+    "robot": "A robot. It's a toy.",
+    "yoyo": "A yoyo. It's a toy.",
+    "doll": "A doll. It's a toy."
+   },
+   "tasks": [
+    {
+     "id": "school",
+     "t": "Classroom objects"
+    },
+    {
+     "id": "toys",
+     "t": "Toys"
+    }
+   ],
+   "bins": [
+    {
+     "id": "school",
+     "e": "🎒",
+     "t": "Classroom objects"
+    },
+    {
+     "id": "toys",
+     "e": "🧸",
+     "t": "Toys"
+    }
+   ],
+   "items": [
+    {
+     "id": "book",
+     "e": "📕",
+     "t": "book",
+     "bin": "school"
+    },
+    {
+     "id": "pencil",
+     "e": "✏️",
+     "t": "pencil",
+     "bin": "school"
+    },
+    {
+     "id": "ruler",
+     "e": "📏",
+     "t": "ruler",
+     "bin": "school"
+    },
+    {
+     "id": "ball",
+     "e": "⚽",
+     "t": "ball",
+     "bin": "toys"
+    },
+    {
+     "id": "robot",
+     "e": "🤖",
+     "t": "robot",
+     "bin": "toys"
+    },
+    {
+     "id": "yoyo",
+     "e": "🪀",
+     "t": "yoyo",
+     "bin": "toys"
+    },
+    {
+     "id": "doll",
+     "e": "🪆",
+     "t": "doll",
+     "bin": "toys"
+    }
+   ],
+   "audio": "/lessons/1-english/g1t2/e0039.mp3",
+   "msgsAudio": {
+    "ok": "/lessons/1-english/g1t2/e0040.mp3",
+    "no": "/lessons/1-english/g1t2/e0041.mp3",
+    "book": "/lessons/1-english/g1t2/e0042.mp3",
+    "pencil": "/lessons/1-english/g1t2/e0043.mp3",
+    "ruler": "/lessons/1-english/g1t2/e0044.mp3",
+    "ball": "/lessons/1-english/g1t2/e0045.mp3",
+    "robot": "/lessons/1-english/g1t2/e0046.mp3",
+    "yoyo": "/lessons/1-english/g1t2/e0047.mp3",
+    "doll": "/lessons/1-english/g1t2/e0048.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete.",
+    "sentence": "I've ___ a ball.",
+    "options": [
+     "got",
+     "name"
+    ],
+    "answer": 0,
+    "id": "g1en2-welcome-got",
+    "audio": "/lessons/1-english/g1t2/e0049.mp3",
+    "optionsAudio": [
+     "/lessons/1-english/g1t2/e0050.mp3",
+     "/lessons/1-english/g1t2/e0051.mp3"
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "text": "برافو! هلأ عرّف عن حالك لصاحبك: Hi! My name's … I'm six.",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-english-t2-u0-01-welcome-pop0",
+    "rounds": [
+     {
+      "q": "Who is five?",
+      "options": [
+       "👧 Hala",
+       "👦 Bill"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Who is six?",
+      "options": [
+       "👦 Bill",
+       "👧 Hala"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🎒 What's this?",
+      "options": [
+       "bag",
+       "book"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "📏 What's this?",
+      "options": [
+       "ruler",
+       "pen"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🧸 What's this?",
+      "options": [
+       "teddy",
+       "robot"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-english-t2-u0-01-welcome-memory1",
+    "pairs": [
+     [
+      "Hi! My name's …",
+      "👋 Hello"
+     ],
+     [
+      "I'm six.",
+      "6️⃣ age"
+     ],
+     [
+      "This is my sister.",
+      "👧 sister"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-english-t2-u0-01-welcome-spell2",
+    "lang": "en",
+    "words": [
+     {
+      "w": "Hala",
+      "e": "👧"
+     },
+     {
+      "w": "Bill",
+      "e": "👦"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-english-t2-u0-01-welcome-sayit3",
+    "lang": "en",
+    "items": [
+     {
+      "t": "Hala",
+      "e": "👧"
+     },
+     {
+      "t": "Bill",
+      "e": "👦"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: Welcome",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🎒 What's this?",
+     "options": [
+      {
+       "text": "bag",
+       "audio": "/lessons/1-english/g1t2/e0026.mp3"
+      },
+      {
+       "text": "car",
+       "audio": "/lessons/1-english/g1t2/e0012.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-welcome-quiz-1",
+     "audio": "/lessons/1-english/g1t2/e0025.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "🧸 What's this?",
+     "options": [
+      {
+       "text": "teddy",
+       "audio": "/lessons/1-english/g1t2/e0032.mp3"
+      },
+      {
+       "text": "pen",
+       "audio": "/lessons/1-english/g1t2/e0030.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-welcome-quiz-2",
+     "audio": "/lessons/1-english/g1t2/e0031.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "Hi! My ___ Malek.",
+     "options": [
+      {
+       "text": "name's",
+       "audio": "/lessons/1-english/g1t2/e0054.mp3"
+      },
+      {
+       "text": "got",
+       "audio": "/lessons/1-english/g1t2/e0050.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-welcome-quiz-3",
+     "audio": "/lessons/1-english/g1t2/e0053.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "🚂 What's this?",
+     "options": [
+      {
+       "text": "train",
+       "audio": "/lessons/1-english/g1t2/e0035.mp3"
+      },
+      {
+       "text": "plane",
+       "audio": "/lessons/1-english/g1t2/e0034.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-welcome-quiz-4",
+     "audio": "/lessons/1-english/g1t2/e0055.mp3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "A ruler is a toy.",
+     "answer": false,
+     "id": "g1en2-welcome-quiz-5",
+     "audio": "/lessons/1-english/g1t2/e0056.mp3"
+    }
+   ]
+  }
+ ]
+}

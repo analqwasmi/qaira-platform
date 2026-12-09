@@ -173,6 +173,181 @@
    ]
   },
   {
+   "type": "life",
+   "title": "صيد الواو",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "يلّا نلعب لعبة صيد الحروف! مين بيلاقي حرف الواو حوالينا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u5-07-waw-01"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "لقيته! بكلمة وردة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌹",
+      "t": "وردة"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u5-07-waw-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "وأنا لقيته بكلمة ورق، وبكلمة أسد وحيد كمان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🍃",
+        "t": "ورق"
+       },
+       {
+        "e": "🦁",
+        "t": "أسد وحيد"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u5-07-waw-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "شاطرين! أي كلمة فيها حرف الواو؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ كلمةٍ فيها حرفُ الواو؟",
+      "options": [
+       {
+        "text": "وردة"
+       },
+       {
+        "text": "شمس"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u5-07-waw-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u5-07-waw-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "الواو ما بتتّصل باللي بعدها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u5-07-waw-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "تعرّفنا الواوَ حرفَ مدّ. واليوم نتعرّفُ الواوَ الذي يقبلُ الحركاتِ والسكون:  وَ  وُ  وِ  وْ  — له شكلٌ واحد ولا يتّصلُ بما بعده.",
    "title": "لَهُ شَكْلٌ وَاحِدٌ",
@@ -1067,6 +1242,157 @@
     "emoji": "🌸",
     "id": "g1ar1-waw-ex-6",
     "audio": "/lessons/1-arabic/g1t1/a3150.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t1-u5-07-waw-pop0",
+    "rounds": [
+     {
+      "q": "أيّ شيءٍ فيه صوتُ حرف الواو؟",
+      "options": [
+       "🌹 وُرُودٌ",
+       "🌵 صَبَّارٌ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "استمع: أيّ مقطعٍ سمعت؟",
+      "options": [
+       "وَ",
+       "وُ",
+       "وِ"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "أيّ مقطعٍ طويل؟",
+      "options": [
+       "وَ",
+       "وَا"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "المس حرف الواو",
+      "options": [
+       "ر",
+       "و",
+       "ز",
+       "د"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "استمع إلى «وَجْهٌ». ما حركة حرف الواو فيها؟",
+      "options": [
+       "ـَ",
+       "ـُ",
+       "ـِ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-arabic-t1-u5-07-waw-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "في كلمة «لَوْزٌ» حرف الواو ساكن",
+      "b": 0
+     },
+     {
+      "t": "في كلمة «وَلَدٌ» حرف الواو ساكن",
+      "b": 1
+     },
+     {
+      "t": "في كلمة «صَوْتٌ» حرف الواو ساكن",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-arabic-t1-u5-07-waw-spell2",
+    "lang": "ar",
+    "words": [
+     {
+      "w": "وَجْهٌ",
+      "e": "🙂"
+     },
+     {
+      "w": "لَوْزٌ",
+      "e": "🌰"
+     },
+     {
+      "w": "دَلْوٌ",
+      "e": "🪣"
+     },
+     {
+      "w": "وُرُودٌ",
+      "e": "🌹"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t1-u5-07-waw-sayit3",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "وَجْهٌ",
+      "e": "🙂"
+     },
+     {
+      "t": "لَوْزٌ",
+      "e": "🌰"
+     },
+     {
+      "t": "دَلْوٌ",
+      "e": "🪣"
+     },
+     {
+      "t": "وُرُودٌ",
+      "e": "🌹"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {

@@ -1,0 +1,814 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Read about World Environment Day, World Friendship Day and Flag Day.",
+  "Talk about a favourite celebration."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يلّا نحتفل! في أيّام مميّزة طول السنة.",
+   "title": "Special days",
+   "emoji": "🎉"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: تقويمُ الصفّ",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "اليوم منعلّق تقويم الأيّام المميّزة على حيط الصف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📅",
+      "t": "special days"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-02-festivals-01"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "عنّا ثلاث أيّام مميّزة: Flag Day يوم العلم بالأردن بـ 16 نيسان، World Environment Day يوم البيئة العالمي بـ 5 حزيران، و World Friendship Day يوم الصداقة العالمي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "prop": {
+      "kind": "tline",
+      "ev": [
+       {
+        "y": "16th April",
+        "e": "🇯🇴",
+        "t": "Flag Day"
+       },
+       {
+        "y": "5th June",
+        "e": "🌍",
+        "t": "World Environment Day"
+       },
+       {
+        "y": "30th July",
+        "e": "🤝",
+        "t": "World Friendship Day"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-02-festivals-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يوم البيئة: منفكّر كيف نساعد عالمنا: نروح عالمدرسة بالبسكليت، ونعيد التدوير، وناخد أكياس معنا عالسوق، ونستعمل قنّينة معدن، ونقلّل البلاستيك.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "How can you help the environment?",
+      "options": [
+       {
+        "text": "use less plastic"
+       },
+       {
+        "text": "drop litter"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-fest-plastic"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🚲",
+        "t": "ride a bike to school"
+       },
+       {
+        "e": "♻️",
+        "t": "recycle more"
+       },
+       {
+        "e": "🛍️",
+        "t": "take bags to the market"
+       },
+       {
+        "e": "🧴",
+        "t": "use a metal water bottle"
+       },
+       {
+        "e": "🚫",
+        "t": "use less plastic"
+       }
+      ],
+      "cols": 5,
+      "title": "World Environment Day: 5th June"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-02-festivals-03"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "أنا رح آخذ قنّينة معدن بدل البلاستيك!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-02-festivals-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يوم الصداقة: منقول thank you لأصحابنا، ومنفكّر كيف نكون صديق منيح، ومنعمل بطاقات ورسائل، أو منعطي friendship bracelet إسوارة صداقة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 17,
+     "stop": {
+      "type": "choice",
+      "prompt": "On Friendship Day we say «thank you» to our friends.",
+      "options": [
+       {
+        "text": "True"
+       },
+       {
+        "text": "False"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-fest-friend"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "💌",
+        "t": "make a card"
+       },
+       {
+        "e": "✍️",
+        "t": "write a message"
+       },
+       {
+        "e": "📿",
+        "t": "give a friendship bracelet"
+       },
+       {
+        "e": "🙏",
+        "t": "say thank you"
+       }
+      ],
+      "cols": 4,
+      "title": "World Friendship Day"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-02-festivals-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يوم العلم بالأردن 16 نيسان: منحتفل بعلمنا ومنغنّي النشيد الوطني، ومنحكي عن الولاء والانتماء. وبالمدرسة في مسيرة وطابور مميّز، والأهالي بيجوا يحضروا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 19,
+     "stop": {
+      "type": "choice",
+      "prompt": "What happens at school on Flag Day?",
+      "options": [
+       {
+        "text": "a parade and an assembly"
+       },
+       {
+        "text": "a swimming race"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-fest-parade"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🇯🇴",
+        "t": "celebrate our flag"
+       },
+       {
+        "e": "🎶",
+        "t": "sing the national anthem"
+       },
+       {
+        "e": "🚶",
+        "t": "a parade around the school"
+       },
+       {
+        "e": "🏫",
+        "t": "a special assembly"
+       }
+      ],
+      "cols": 4,
+      "title": "Flag Day: 16th April"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-02-festivals-06"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "My favourite day is Flag Day! بحبّ لمّا نغنّي النشيد كلّنا سوا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🇯🇴",
+      "t": "Flag Day"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-02-festivals-07"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "وأنا بحبّ World Environment Day. رح أروح عالمدرسة بالبسكليت!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "When is World Environment Day?",
+      "options": [
+       {
+        "text": "the 5th of June"
+       },
+       {
+        "text": "the 16th of April"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en1-fest-env"
+     },
+     "cam": "close",
+     "at": 410,
+     "dialect": "jo",
+     "id": "fm-g4-english-t1-u9-02-festivals-08"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "الأيّام المميّزة",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "Let's celebrate special days!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-english-t1-u9-02-festivals-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "Happy Teachers' Day!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎉",
+      "t": "special days"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-english-t1-u9-02-festivals-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "And Happy Mother's Day!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g4-english-t1-u9-02-festivals-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شو يعني celebrate؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What does celebrate mean?",
+      "options": [
+       {
+        "text": "نحتفل"
+       },
+       {
+        "text": "ننام"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-englisht1-u9-02-festivals-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-english-t1-u9-02-festivals-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أيّام حلوة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-english-t1-u9-02-festivals-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "id": "g4en1-fest-p1",
+    "prompt": "Match the day and what we do.",
+    "pairs": [
+     [
+      "Flag Day",
+      "sing the national anthem"
+     ],
+     [
+      "World Environment Day",
+      "use less plastic"
+     ],
+     [
+      "World Friendship Day",
+      "make a card for a friend"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Special days",
+   "say": "Read each card. Which special day is it?",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Read the card again. Which day is it?",
+    "june": "World Environment Day is on the 5th of June.",
+    "plastic": "We use less plastic to help the environment.",
+    "card": "We make cards for our friends.",
+    "bracelet": "We give our friends a friendship bracelet.",
+    "april": "We celebrate Flag Day on the 16th of April.",
+    "anthem": "We sing the national anthem on Flag Day."
+   },
+   "tasks": [
+    {
+     "id": "env",
+     "t": "World Environment Day"
+    },
+    {
+     "id": "friend",
+     "t": "World Friendship Day"
+    },
+    {
+     "id": "flag",
+     "t": "Flag Day"
+    }
+   ],
+   "bins": [
+    {
+     "id": "env",
+     "e": "🌍",
+     "t": "World Environment Day"
+    },
+    {
+     "id": "friend",
+     "e": "🤝",
+     "t": "World Friendship Day"
+    },
+    {
+     "id": "flag",
+     "e": "🇯🇴",
+     "t": "Flag Day"
+    }
+   ],
+   "items": [
+    {
+     "id": "june",
+     "e": "📅",
+     "t": "the 5th of June",
+     "bin": "env"
+    },
+    {
+     "id": "plastic",
+     "e": "♻️",
+     "t": "use less plastic",
+     "bin": "env"
+    },
+    {
+     "id": "card",
+     "e": "💌",
+     "t": "make a card for a friend",
+     "bin": "friend"
+    },
+    {
+     "id": "bracelet",
+     "e": "📿",
+     "t": "a friendship bracelet",
+     "bin": "friend"
+    },
+    {
+     "id": "april",
+     "e": "📅",
+     "t": "the 16th of April",
+     "bin": "flag"
+    },
+    {
+     "id": "anthem",
+     "e": "🎶",
+     "t": "sing the national anthem",
+     "bin": "flag"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g4-english-t1-u9-02-festivals-pop0",
+    "rounds": [
+     {
+      "q": "We celebrate Flag Day in …",
+      "options": [
+       "April",
+       "June"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "On Friendship Day, children sometimes make …",
+      "options": [
+       "cards",
+       "rockets"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Which helps the environment?",
+      "options": [
+       "a metal water bottle",
+       "a lot of plastic bags"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "On Flag Day we sing …",
+      "options": [
+       "the national anthem",
+       "a birthday song"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g4-english-t1-u9-02-festivals-memory1",
+    "pairs": [
+     [
+      "Flag Day",
+      "sing the national anthem"
+     ],
+     [
+      "World Environment Day",
+      "use less plastic"
+     ],
+     [
+      "World Friendship Day",
+      "make a card for a friend"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Festivals",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "We celebrate Flag Day in …",
+     "options": [
+      {
+       "text": "April"
+      },
+      {
+       "text": "June"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en1-fest-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "On Friendship Day, children sometimes make …",
+     "options": [
+      {
+       "text": "cards"
+      },
+      {
+       "text": "rockets"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en1-fest-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "Which helps the environment?",
+     "options": [
+      {
+       "text": "a metal water bottle"
+      },
+      {
+       "text": "a lot of plastic bags"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en1-fest-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "On Flag Day we sing …",
+     "options": [
+      {
+       "text": "the national anthem"
+      },
+      {
+       "text": "a birthday song"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en1-fest-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "World Environment Day is in winter.",
+     "answer": false,
+     "id": "g4en1-fest-quiz-5"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

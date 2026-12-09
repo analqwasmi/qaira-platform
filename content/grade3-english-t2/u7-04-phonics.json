@@ -1,0 +1,658 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Read about log cabins in Jordan and the world.",
+  "Ask and answer about where things are.",
+  "Hear and say ck."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلاً! بتعرف الأكواخ الخشبيّة؟ في واحد بعجلون!",
+   "title": "Log cabins",
+   "emoji": "🪵"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Log cabins",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Log cabins",
+     "say": "يلّا نزور كوخ خشب: Let's visit a log cabin!",
+     "emoji": "🪵",
+     "dialect": "jo"
+    },
+    {
+     "kind": "title",
+     "text": "Logs",
+     "say": "جذوع الخشب من الشجر، والناس بيعملوا منها بيوت: Logs come from trees. People make houses called log cabins.",
+     "emoji": "🌳"
+    },
+    {
+     "kind": "title",
+     "text": "In Ajloun",
+     "say": "في أكواخ خشب بالأردن كمان، هاد بعجلون: This log cabin is in Ajloun.",
+     "emoji": "🏡",
+     "stop": {
+      "id": "g3en2-st4-v1",
+      "type": "choice",
+      "prompt": "Where's the log cabin?",
+      "options": [
+       {
+        "text": "in Ajloun"
+       },
+       {
+        "text": "in the sea"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Where is it?",
+     "say": "ما لاقي لعبتي. دوّر ورا الكرسي. لقيتها: Look behind the armchair. Oh, here it is.",
+     "emoji": "🦸"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🕰️",
+       "text": "clock"
+      },
+      {
+       "emoji": "⬛",
+       "text": "black"
+      },
+      {
+       "emoji": "🎒",
+       "text": "backpack"
+      },
+      {
+       "emoji": "🚚",
+       "text": "truck"
+      }
+     ],
+     "say": "صوت ck: clock, black, backpack, truck.",
+     "stop": {
+      "id": "g3en2-st4-v2",
+      "type": "choice",
+      "prompt": "🎒 backpack has got …",
+      "options": [
+       {
+        "text": "ck"
+       },
+       {
+        "text": "sh"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "شاطر! Malek has got a black backpack!",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "كوخ الخشب",
+   "shots": [
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "Let's visit a log cabin!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u7-04-phonics-01"
+    },
+    {
+     "set": "road",
+     "who": "boy",
+     "say": "It's made of logs!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🪵",
+      "t": "log cabin"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u7-04-phonics-02"
+    },
+    {
+     "set": "road",
+     "who": "girl",
+     "say": "It's warm inside!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u7-04-phonics-03"
+    },
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "شو يعني log؟",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What is a log?",
+      "options": [
+       {
+        "text": "جذع خشب"
+       },
+       {
+        "text": "حجر"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-englisht2-u7-04-phonics-1"
+     },
+     "cam": "two",
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u7-04-phonics-04"
+    },
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "كوخ دافي!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u7-04-phonics-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "Logs come from trees. People use logs for many things. People make houses called log cabins. There are log cabins in the mountains and forests in the USA. There are log cabins in some parts of Jordan, too. This log cabin is in Ajloun.\nThere are kitchens, living rooms and bedrooms in log cabins. Look at this living room. There's a big window and a fireplace in it.\nThere are log ceilings and walls in a log cabin. There's a log bed in this bedroom, too! Log cabins are unusual and beautiful. Do you like log cabins?",
+   "title": "Culture: Log cabins",
+   "emoji": "🏡",
+   "say": "الأكواخ الخشب مبنيّة من جذوع الشجر، وفي منها بأمريكا وبعجلون بالأردن. اسمع: Logs come from trees. People use logs for many things. People make houses called log cabins. There are log cabins in the mountains and forests in the USA. There are log cabins in some parts of Jordan, too. This log cabin is in Ajloun. There are kitchens, living rooms and bedrooms in log cabins. Look at this living room. There's a big window and a fireplace in it. There are log ceilings and walls in a log cabin. There's a log bed in this bedroom, too! Log cabins are unusual and beautiful. Do you like log cabins?"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Logs come from …",
+    "options": [
+     {
+      "emoji": "🌳",
+      "text": "trees"
+     },
+     {
+      "emoji": "🪨",
+      "text": "rocks"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-st4-logs"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Where's the log cabin in Jordan?",
+    "options": [
+     {
+      "text": "in Ajloun"
+     },
+     {
+      "text": "in Aqaba"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-st4-ajloun"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "There aren't any bedrooms in log cabins.",
+    "answer": false,
+    "id": "g3en2-st4-tf-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "People can make beds from logs.",
+    "answer": true,
+    "id": "g3en2-st4-tf-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Oh, no! I can't find my action figure.\nIs it behind the sofa? No, it isn't.\nLook behind the armchair. Good idea.\nOh, here it is.",
+   "title": "English in action: talking about location",
+   "emoji": "🦸",
+   "say": "محادثة: ضاعت لعبتي، وين ممكن تكون؟ اسمع: Oh, no! I can't find my action figure. Is it behind the sofa? No, it isn't. Look behind the armchair. Good idea. Oh, here it is."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the dialogue in order.",
+    "items": [
+     "Oh, no! I can't find my phone.",
+     "Is it between the bookcases?",
+     "No, it isn't.",
+     "Look between the beds.",
+     "Good idea. Oh, here it is."
+    ],
+    "id": "g3en2-st4-dialog"
+   }
+  },
+  {
+   "type": "say",
+   "text": "ck: clock, black, backpack, truck",
+   "title": "Phonics: ck",
+   "emoji": "🔤",
+   "say": "صوت ck بآخر الكلمة زي «ك»: clock, black, backpack, truck."
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: ck, ch, sh or th?",
+   "say": "Listen to each word. Which sound has it got? Put it with its letters.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Listen again. Which sound can you hear?",
+    "clock": "clock: ck.",
+    "truck": "truck: ck.",
+    "backpack": "backpack: ck.",
+    "chicken": "chicken: ch.",
+    "cheese": "cheese: ch.",
+    "sheep": "sheep: sh.",
+    "fish": "fish: sh."
+   },
+   "tasks": [
+    {
+     "id": "ck",
+     "t": "ck"
+    },
+    {
+     "id": "ch",
+     "t": "ch"
+    },
+    {
+     "id": "sh",
+     "t": "sh"
+    }
+   ],
+   "bins": [
+    {
+     "id": "ck",
+     "e": "ck",
+     "t": ""
+    },
+    {
+     "id": "ch",
+     "e": "ch",
+     "t": ""
+    },
+    {
+     "id": "sh",
+     "e": "sh",
+     "t": ""
+    }
+   ],
+   "items": [
+    {
+     "id": "clock",
+     "e": "🕰️",
+     "t": "clock",
+     "bin": "ck"
+    },
+    {
+     "id": "truck",
+     "e": "🚚",
+     "t": "truck",
+     "bin": "ck"
+    },
+    {
+     "id": "backpack",
+     "e": "🎒",
+     "t": "backpack",
+     "bin": "ck"
+    },
+    {
+     "id": "chicken",
+     "e": "🐔",
+     "t": "chicken",
+     "bin": "ch"
+    },
+    {
+     "id": "cheese",
+     "e": "🧀",
+     "t": "cheese",
+     "bin": "ch"
+    },
+    {
+     "id": "sheep",
+     "e": "🐑",
+     "t": "sheep",
+     "bin": "sh"
+    },
+    {
+     "id": "fish",
+     "e": "🐟",
+     "t": "fish",
+     "bin": "sh"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "say",
+   "text": "Malek has got a clock and a black backpack in his truck.",
+   "title": "Tongue twister",
+   "emoji": "😜",
+   "say": "جملة سريعة، جرّب: Malek has got a clock and a black backpack in his truck."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete the word.",
+    "sentence": "⬛ bla___",
+    "options": [
+     "ck",
+     "ch"
+    ],
+    "answer": 0,
+    "id": "g3en2-st4-black"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Project: make a poster about your dream house. Write: I want to live in a big tree house. There's a big television and there are sofas and armchairs in the living room.",
+   "title": "Project",
+   "emoji": "🖼️",
+   "say": "مشروع: بوستر بيت أحلامي. اسمع: Project: make a poster about your dream house. Write: I want to live in a big tree house. There's a big television and there are sofas and armchairs in the living room."
+  },
+  {
+   "type": "say",
+   "text": "برافو! فرجي صفّك بيت أحلامك.",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g3-english-t2-u7-04-phonics-pop0",
+    "rounds": [
+     {
+      "q": "Logs come from …",
+      "options": [
+       "🌳 trees",
+       "🪨 rocks"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Where's the log cabin in Jordan?",
+      "options": [
+       "in Ajloun",
+       "in Aqaba"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🕰️ clock ends with …",
+      "options": [
+       "ck",
+       "sh"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🚚 truck ends with …",
+      "options": [
+       "ck",
+       "ch"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Is it behind the sofa? ❌",
+      "options": [
+       "No, it isn't.",
+       "Here it is."
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g3-english-t2-u7-04-phonics-bins1",
+    "bins": [
+     {
+      "t": "صح · True",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ · False",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "People can make beds from logs.",
+      "b": 0
+     },
+     {
+      "t": "There aren't any bedrooms in log cabins.",
+      "b": 1
+     },
+     {
+      "t": "There are log cabins in Jordan.",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g3-english-t2-u7-04-phonics-spell2",
+    "lang": "en",
+    "words": [
+     {
+      "w": "trees",
+      "e": "🌳"
+     },
+     {
+      "w": "rocks",
+      "e": "🪨"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g3-english-t2-u7-04-phonics-sayit3",
+    "lang": "en",
+    "items": [
+     {
+      "t": "trees",
+      "e": "🌳"
+     },
+     {
+      "t": "rocks",
+      "e": "🪨"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Phonics",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🕰️ clock ends with …",
+     "options": [
+      {
+       "text": "ck"
+      },
+      {
+       "text": "sh"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-st4-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "🚚 truck ends with …",
+     "options": [
+      {
+       "text": "ck"
+      },
+      {
+       "text": "ch"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-st4-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "Is it behind the sofa? ❌",
+     "options": [
+      {
+       "text": "No, it isn't."
+      },
+      {
+       "text": "Here it is."
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-st4-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "There's a big window and a ___ in the living room.",
+     "options": [
+      {
+       "text": "fireplace"
+      },
+      {
+       "text": "car"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-st4-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "There are log cabins in Jordan.",
+     "answer": true,
+     "id": "g3en2-st4-quiz-5"
+    }
+   ]
+  }
+ ]
+}

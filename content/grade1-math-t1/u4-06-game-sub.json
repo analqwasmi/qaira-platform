@@ -1,0 +1,466 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يراجع حقائق الطرح"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يلّا نلعب لعبة الطرح! بنرمي حجر النرد، بنتحرّك، وبنحلّ جملة الطرح. مين بيوصل النهاية أوّل؟",
+   "title": "لِنَلْعَبْ مَعاً: لُعْبَةُ الطَّرْحِ",
+   "emoji": "🎲",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t1/m1360.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: لعبة الطرح",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "لعبة الطرح",
+     "say": "نضعُ القرصين عند البداية، ونرمي حجرَ النرد، ونتحرّكُ بحسبِ العددِ الظاهرِ عليه.",
+     "emoji": "🎲",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t1/m1106.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "أجد ناتج الطرح",
+     "say": "أجدُ ناتجَ الطرحِ في المربّعِ الذي وصلتُ إليه. إذا كانت إجابتي صحيحة أبقى، وإلّا أعودُ إلى مكاني.",
+     "emoji": "➖",
+     "audio": "/lessons/1-math/g1t1/m1361.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "يلّا نلعب!",
+     "say": "يلّا نلعب!",
+     "emoji": "🏁",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t1/m0257.mp3"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "سباق الطرح",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "يلّا نلعب لعبة الطرح بالحديقة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u4-06-game-sub-01"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "وصلت خانة: عشرة ناقص أربعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎲",
+      "t": "10 − 4"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "10 − 4 = ؟",
+      "options": [
+       {
+        "text": "6"
+       },
+       {
+        "text": "5"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-matht1-u4-06-game-sub-1"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u4-06-game-sub-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "ستّة! وأنا عندي خمسطعش ناقص سبعة: تمانية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎲",
+      "t": "15 − 7 = 8"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u4-06-game-sub-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "مين فاز؟ كلكم فايزين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u4-06-game-sub-04"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 أجد ناتج الطرح",
+    "answer": 5,
+    "expr": "10 - 5 = ?",
+    "id": "g1ma1-subgame-step-1",
+    "audio": "/lessons/1-math/g1t1/m1362.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 أجد ناتج الطرح",
+    "answer": 6,
+    "expr": "18 - 12 = ?",
+    "id": "g1ma1-subgame-step-2",
+    "audio": "/lessons/1-math/g1t1/m1363.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 أجد ناتج الطرح",
+    "answer": 14,
+    "expr": "19 - 5 = ?",
+    "id": "g1ma1-subgame-step-3",
+    "audio": "/lessons/1-math/g1t1/m1364.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 أجد ناتج الطرح",
+    "answer": 8,
+    "expr": "15 - 7 = ?",
+    "id": "g1ma1-subgame-step-4",
+    "audio": "/lessons/1-math/g1t1/m1365.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 أجد ناتج الطرح",
+    "answer": 2,
+    "expr": "12 - 10 = ?",
+    "id": "g1ma1-subgame-step-5",
+    "audio": "/lessons/1-math/g1t1/m1366.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 أجد ناتج الطرح",
+    "answer": 7,
+    "expr": "14 - 7 = ?",
+    "id": "g1ma1-subgame-step-6",
+    "audio": "/lessons/1-math/g1t1/m1217.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 أجد ناتج الطرح",
+    "answer": 12,
+    "expr": "20 - 8 = ?",
+    "id": "g1ma1-subgame-step-7",
+    "audio": "/lessons/1-math/g1t1/m1367.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 أجد ناتج الطرح",
+    "answer": 8,
+    "expr": "14 - 6 = ?",
+    "id": "g1ma1-subgame-step-8",
+    "audio": "/lessons/1-math/g1t1/m1368.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 أجد ناتج الطرح",
+    "answer": 7,
+    "expr": "12 - 5 = ?",
+    "id": "g1ma1-subgame-step-9",
+    "audio": "/lessons/1-math/g1t1/m1369.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 أجد ناتج الطرح",
+    "answer": 6,
+    "expr": "15 - 9 = ?",
+    "id": "g1ma1-subgame-step-10",
+    "audio": "/lessons/1-math/g1t1/m1370.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 أجد ناتج الطرح",
+    "answer": 13,
+    "expr": "19 - 6 = ?",
+    "id": "g1ma1-subgame-step-11",
+    "audio": "/lessons/1-math/g1t1/m1371.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 أجد ناتج الطرح",
+    "answer": 7,
+    "expr": "14 - 7 = ?",
+    "id": "g1ma1-subgame-step-12",
+    "audio": "/lessons/1-math/g1t1/m1217.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 أجد ناتج الطرح",
+    "answer": 7,
+    "expr": "13 - 6 = ?",
+    "id": "g1ma1-subgame-step-13",
+    "audio": "/lessons/1-math/g1t1/m1262.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 أجد ناتج الطرح",
+    "answer": 11,
+    "expr": "16 - 5 = ?",
+    "id": "g1ma1-subgame-step-14",
+    "audio": "/lessons/1-math/g1t1/m1372.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 أجد ناتج الطرح",
+    "answer": 9,
+    "expr": "18 - 9 = ?",
+    "id": "g1ma1-subgame-step-15",
+    "audio": "/lessons/1-math/g1t1/m1373.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 أجد ناتج الطرح",
+    "answer": 7,
+    "expr": "18 - 11 = ?",
+    "id": "g1ma1-subgame-step-16",
+    "audio": "/lessons/1-math/g1t1/m1374.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 أجد ناتج الطرح",
+    "answer": 8,
+    "expr": "18 - 10 = ?",
+    "id": "g1ma1-subgame-step-17",
+    "audio": "/lessons/1-math/g1t1/m1375.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 أجد ناتج الطرح",
+    "answer": 8,
+    "expr": "19 - 11 = ?",
+    "id": "g1ma1-subgame-step-18",
+    "audio": "/lessons/1-math/g1t1/m1376.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 أجد ناتج الطرح",
+    "answer": 8,
+    "expr": "15 - 7 = ?",
+    "id": "g1ma1-subgame-step-19",
+    "audio": "/lessons/1-math/g1t1/m1365.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-math-t1-u4-06-game-sub-pop0",
+    "rounds": [
+     {
+      "q": "🎲 أجد ناتج الطرح  10 - 5 = ?",
+      "options": [
+       "5",
+       "6",
+       "4"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🎲 أجد ناتج الطرح  18 - 12 = ?",
+      "options": [
+       "5",
+       "6",
+       "7"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "🎲 أجد ناتج الطرح  19 - 5 = ?",
+      "options": [
+       "14",
+       "15",
+       "13",
+       "24"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🎲 أجد ناتج الطرح  15 - 7 = ?",
+      "options": [
+       "8",
+       "9",
+       "7"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🎲 أجد ناتج الطرح  12 - 10 = ?",
+      "options": [
+       "1",
+       "2",
+       "3"
+      ],
+      "answer": 1
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "وصلتَ إلى النهاية! برافو عليك.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🏆",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t1/m0814.mp3"
+  }
+ ]
+}

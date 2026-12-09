@@ -1,0 +1,754 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يراجع المجسّمات والأشكال المستوية وأضلاعها ورؤوسها والأنماط"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "اختبار نهاية الوحدة الثامنة. ركّز، وخذ وقتك!",
+   "title": "اخْتِبارُ نِهايَةِ الْوَحْدَةِ",
+   "emoji": "📝",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n0590.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: مراجعة الأشكال الهندسيّة",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "مراجعة الوحدة 8",
+     "say": "يلّا نراجع الوحدة الثامنة!",
+     "emoji": "🎬",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t2/n0591.mp3"
+    },
+    {
+     "kind": "shapes",
+     "row": [
+      {
+       "shape": "cube",
+       "color": "#8e44ad",
+       "size": "m"
+      },
+      {
+       "shape": "sphere",
+       "color": "#2fbf5b",
+       "size": "m"
+      },
+      {
+       "shape": "cone",
+       "color": "#38b6ff",
+       "size": "m"
+      },
+      {
+       "shape": "cylinder",
+       "color": "#ffc61a",
+       "size": "m"
+      }
+     ],
+     "say": "مكعّب، كرة، مخروط، أسطوانة: مجسّمات.",
+     "dur": 3.6,
+     "audio": "/lessons/1-math/g1t2/n0592.mp3"
+    },
+    {
+     "kind": "shapes",
+     "row": [
+      {
+       "shape": "circle",
+       "color": "#e63946",
+       "size": "m"
+      },
+      {
+       "shape": "triangle",
+       "color": "#38b6ff",
+       "size": "m"
+      },
+      {
+       "shape": "rect",
+       "color": "#e63946",
+       "size": "m"
+      },
+      {
+       "shape": "square",
+       "color": "#ff8c1a",
+       "size": "m"
+      }
+     ],
+     "say": "دائرة، مثلّث، مستطيل، مربّع: أشكالٌ مستوية.",
+     "dur": 3.6,
+     "audio": "/lessons/1-math/g1t2/n0593.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "جاهز؟",
+     "say": "يلّا على الاختبار!",
+     "emoji": "💪",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t2/n0191.mp3"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "مراجعة بالحارة",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "شوفوا الحارة: كل إشي إله شكل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u8-06-unit-test-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "خزّان الميّ أسطوانة، والصحن الفضائي دائرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🛢️",
+        "t": "أسطوانة"
+       },
+       {
+        "e": "📡",
+        "t": "دائرة"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u8-06-unit-test-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "والشبابيك مستطيلات، وسقف البيت مثلّث.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🪟",
+        "t": "مستطيل"
+       },
+       {
+        "e": "🔺",
+        "t": "مثلّث"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "خزّانُ الماءِ على السطح شكلُه:",
+      "options": [
+       {
+        "text": "أسطوانة"
+       },
+       {
+        "text": "مكعّب"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-matht2-u8-06-unit-test-1"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u8-06-unit-test-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "جاهزين للامتحان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u8-06-unit-test-04"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أَصِلُ المجسّمَ بالشيءِ الذي يشبهُه",
+    "pairs": [
+     [
+      "مكعّب",
+      "🎲"
+     ],
+     [
+      "كرة",
+      "⚽"
+     ],
+     [
+      "مخروط",
+      "🍦"
+     ],
+     [
+      "أسطوانة",
+      "🥫"
+     ]
+    ],
+    "id": "g1ma2-test-q-1",
+    "audio": "/lessons/1-math/g1t2/n0594.mp3",
+    "pairsAudio": [
+     [
+      "/lessons/1-math/g1t2/n0425.mp3",
+      null
+     ],
+     [
+      "/lessons/1-math/g1t2/n0424.mp3",
+      null
+     ],
+     [
+      "/lessons/1-math/g1t2/n0426.mp3",
+      null
+     ],
+     [
+      "/lessons/1-math/g1t2/n0431.mp3",
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "text": "القطار 🚂 مكوّنٌ من أشكالٍ مستوية: 4 دوائر، 2 مثلّث، 3 مستطيلات، 1 مربّع.",
+   "title": "الْأَشْكالُ في الْقِطارِ",
+   "emoji": "🚂",
+   "say": "رسمنا قطاراً من الأشكالِ المستوية: فيه أربعُ دوائر، ومثلّثان، وثلاثةُ مستطيلات، ومربّعٌ واحد.",
+   "audio": "/lessons/1-math/g1t2/n0595.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم دائرةً في القطار؟",
+    "answer": 4,
+    "emoji": "🚂",
+    "id": "g1ma2-test-q-2",
+    "audio": "/lessons/1-math/g1t2/n0596.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم مثلّثاً في القطار؟",
+    "answer": 2,
+    "emoji": "🚂",
+    "id": "g1ma2-test-q-3",
+    "audio": "/lessons/1-math/g1t2/n0597.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم ضلعاً للمثلّث؟",
+    "answer": 3,
+    "row": [
+     {
+      "shape": "triangle",
+      "color": "#2fbf5b",
+      "size": "m"
+     }
+    ],
+    "id": "g1ma2-test-s-1",
+    "audio": "/lessons/1-math/g1t2/n0517.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم رأساً للمربّع؟",
+    "answer": 4,
+    "row": [
+     {
+      "shape": "square",
+      "color": "#e63946",
+      "size": "m"
+     }
+    ],
+    "id": "g1ma2-test-s-2",
+    "audio": "/lessons/1-math/g1t2/n0598.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم ضلعاً للدائرة؟",
+    "answer": 0,
+    "row": [
+     {
+      "shape": "circle",
+      "color": "#2f6fde",
+      "size": "m"
+     }
+    ],
+    "id": "g1ma2-test-s-3",
+    "audio": "/lessons/1-math/g1t2/n0523.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "تدريبٌ على الاختباراتِ الدوليّة.",
+   "title": "تَدْريبٌ عَلى الِاخْتِباراتِ الدَّوْلِيَّةِ",
+   "emoji": "🌍",
+   "audio": "/lessons/1-math/g1t2/n0203.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ المجسّماتِ الآتيةِ مخروط؟",
+    "options": [
+     {
+      "text": "أسطوانة صفراء",
+      "audio": "/lessons/1-math/g1t2/n0600.mp3"
+     },
+     {
+      "text": "هرم برتقاليّ",
+      "audio": "/lessons/1-math/g1t2/n0601.mp3"
+     },
+     {
+      "text": "مخروط أزرق",
+      "audio": "/lessons/1-math/g1t2/n0602.mp3"
+     },
+     {
+      "text": "كرة خضراء",
+      "audio": "/lessons/1-math/g1t2/n0603.mp3"
+     }
+    ],
+    "answer": 2,
+    "row": [
+     {
+      "shape": "cylinder",
+      "color": "#ffc61a",
+      "size": "m"
+     },
+     {
+      "shape": "pyramid",
+      "color": "#ff8c1a",
+      "size": "m"
+     },
+     {
+      "shape": "cone",
+      "color": "#38b6ff",
+      "size": "m"
+     },
+     {
+      "shape": "sphere",
+      "color": "#2fbf5b",
+      "size": "m"
+     }
+    ],
+    "id": "g1ma2-test-intl-1",
+    "audio": "/lessons/1-math/g1t2/n0599.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "الشكلُ التالي في النمط هو:",
+    "options": [
+     {
+      "text": "مثلّث",
+      "audio": "/lessons/1-math/g1t2/n0472.mp3"
+     },
+     {
+      "text": "مكعّب",
+      "audio": "/lessons/1-math/g1t2/n0425.mp3"
+     },
+     {
+      "text": "دائرة",
+      "audio": "/lessons/1-math/g1t2/n0471.mp3"
+     },
+     {
+      "text": "مربّع",
+      "audio": "/lessons/1-math/g1t2/n0473.mp3"
+     }
+    ],
+    "answer": 1,
+    "row": [
+     {
+      "shape": "cube",
+      "color": "#38b6ff",
+      "size": "m"
+     },
+     {
+      "shape": "circle",
+      "color": "#38b6ff",
+      "size": "m"
+     },
+     {
+      "shape": "triangle",
+      "color": "#38b6ff",
+      "size": "m"
+     },
+     {
+      "shape": "cube",
+      "color": "#38b6ff",
+      "size": "m"
+     },
+     {
+      "shape": "circle",
+      "color": "#38b6ff",
+      "size": "m"
+     },
+     {
+      "shape": "triangle",
+      "color": "#38b6ff",
+      "size": "m"
+     },
+     {
+      "e": "❓",
+      "size": "m"
+     }
+    ],
+    "id": "g1ma2-test-intl-2",
+    "audio": "/lessons/1-math/g1t2/n0604.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أسئلةٌ تراكميّة.",
+   "title": "أَسْئِلَةٌ تَراكُمِيَّةٌ",
+   "emoji": "🔁",
+   "audio": "/lessons/1-math/g1t2/n0212.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 59,
+    "expr": "23 + 36 = ?",
+    "id": "g1ma2-test-cum-1",
+    "audio": "/lessons/1-math/g1t2/n0605.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 85,
+    "expr": "52 + 33 = ?",
+    "id": "g1ma2-test-cum-2",
+    "audio": "/lessons/1-math/g1t2/n0606.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 36,
+    "expr": "56 - 20 = ?",
+    "id": "g1ma2-test-cum-3",
+    "audio": "/lessons/1-math/g1t2/n0607.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 23,
+    "expr": "74 - 51 = ?",
+    "id": "g1ma2-test-cum-4",
+    "audio": "/lessons/1-math/g1t2/n0608.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-math-t2-u8-06-unit-test-pop0",
+    "rounds": [
+     {
+      "q": "أيّها شكلٌ مستوٍ؟",
+      "options": [
+       "مربّع",
+       "مكعّب",
+       "كرة"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ما التالي؟ 🟢🔺🟢🔺🟢…",
+      "options": [
+       "🔺",
+       "🟢"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "للمكعّب وجهٌ على شكل…",
+      "options": [
+       "مربّع",
+       "دائرة",
+       "مثلّث"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "23 + 36 = ?",
+      "options": [
+       "58",
+       "69",
+       "59",
+       "60"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "52 + 33 = ?",
+      "options": [
+       "85",
+       "86",
+       "84",
+       "95"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-math-t2-u8-06-unit-test-memory1",
+    "pairs": [
+     [
+      "مكعّب",
+      "🎲"
+     ],
+     [
+      "كرة",
+      "⚽"
+     ],
+     [
+      "مخروط",
+      "🍦"
+     ],
+     [
+      "أسطوانة",
+      "🥫"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار نهاية الوحدة 8",
+   "pass": 70,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "ما اسم هذا المجسّم؟",
+     "options": [
+      {
+       "text": "أسطوانة",
+       "audio": "/lessons/1-math/g1t2/n0431.mp3"
+      },
+      {
+       "text": "مخروط",
+       "audio": "/lessons/1-math/g1t2/n0426.mp3"
+      },
+      {
+       "text": "مكعّب",
+       "audio": "/lessons/1-math/g1t2/n0425.mp3"
+      }
+     ],
+     "answer": 0,
+     "row": [
+      {
+       "shape": "cylinder",
+       "color": "#e63946",
+       "size": "m"
+      }
+     ],
+     "id": "g1ma2-test-quiz-1",
+     "audio": "/lessons/1-math/g1t2/n0457.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "أيّها شكلٌ مستوٍ؟",
+     "options": [
+      {
+       "text": "مربّع",
+       "audio": "/lessons/1-math/g1t2/n0473.mp3"
+      },
+      {
+       "text": "مكعّب",
+       "audio": "/lessons/1-math/g1t2/n0425.mp3"
+      },
+      {
+       "text": "كرة",
+       "audio": "/lessons/1-math/g1t2/n0424.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ma2-test-quiz-2",
+     "audio": "/lessons/1-math/g1t2/n0609.mp3"
+    },
+    {
+     "type": "number",
+     "prompt": "كم رأساً للمستطيل؟",
+     "answer": 4,
+     "id": "g1ma2-test-quiz-3",
+     "audio": "/lessons/1-math/g1t2/n0518.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "ما التالي؟ 🟢🔺🟢🔺🟢…",
+     "options": [
+      {
+       "text": "🔺"
+      },
+      {
+       "text": "🟢"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ma2-test-quiz-4",
+     "audio": "/lessons/1-math/g1t2/n0566.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "للمكعّب وجهٌ على شكل…",
+     "options": [
+      {
+       "text": "مربّع",
+       "audio": "/lessons/1-math/g1t2/n0473.mp3"
+      },
+      {
+       "text": "دائرة",
+       "audio": "/lessons/1-math/g1t2/n0471.mp3"
+      },
+      {
+       "text": "مثلّث",
+       "audio": "/lessons/1-math/g1t2/n0472.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ma2-test-quiz-5",
+     "audio": "/lessons/1-math/g1t2/n0610.mp3"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "اخرجا في جولة في الحيّ، واطلب إلى طفلك أن يذكر أشياء على شكل مجسّمات وأشكال مستوية.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: اخرجا في جولة في الحيّ، واطلب إلى طفلك أن يذكر أشياء على شكل مجسّمات وأشكال مستوية.",
+   "audio": "/lessons/1-math/g1t2/n0611.mp3"
+  },
+  {
+   "type": "say",
+   "text": "مبروك! أنهيت وحدة الأشكال الهندسيّة. الوحدة الجاية: الكسور! 🍕",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n0612.mp3"
+  }
+ ]
+}

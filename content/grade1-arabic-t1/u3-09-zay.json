@@ -174,6 +174,181 @@
    ]
   },
   {
+   "type": "life",
+   "title": "صيد الزاي",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "يلّا نلعب لعبة صيد الحروف! مين بيلاقي حرف الزاي حوالينا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-09-zay-01"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "لقيته! بكلمة زيتون.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🫒",
+      "t": "زيتون"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-09-zay-02"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "وأنا لقيته بكلمة زهرة، وبكلمة زبدة كمان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🌼",
+        "t": "زهرة"
+       },
+       {
+        "e": "🧈",
+        "t": "زبدة"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-09-zay-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "شاطرين! أي كلمة فيها حرف الزاي؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ كلمةٍ فيها حرفُ الزاي؟",
+      "options": [
+       {
+        "text": "زيتون"
+       },
+       {
+        "text": "حليب"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u3-09-zay-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-09-zay-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "الزاي متل الراء بس فوقها نقطة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-09-zay-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "حرفُ الزاي له شكلٌ واحد:  ز  ولا يتّصلُ بالحرفِ الذي يليه.",
    "title": "لَهُ شَكْلٌ وَاحِدٌ",
@@ -1128,6 +1303,157 @@
     "explain": "الزاي مثل الراء لكن فوقه نقطة: ر ← ز",
     "id": "g1ar1-zay-ex-7",
     "audio": "/lessons/1-arabic/g1t1/a1966.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t1-u3-09-zay-pop0",
+    "rounds": [
+     {
+      "q": "أيّ شيءٍ فيه صوتُ حرف الزاي؟",
+      "options": [
+       "🦒 زَرَافَةٌ",
+       "🐘 فِيلٌ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "استمع: أيّ مقطعٍ سمعت؟",
+      "options": [
+       "زَ",
+       "زُ",
+       "زِ"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "أيّ مقطعٍ طويل؟",
+      "options": [
+       "زَ",
+       "زَا"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "المس حرف الزاي",
+      "options": [
+       "ر",
+       "ز",
+       "د",
+       "ذ"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "استمع إلى «زَيْتٌ». ما حركة حرف الزاي فيها؟",
+      "options": [
+       "ـَ",
+       "ـُ",
+       "ـِ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-arabic-t1-u3-09-zay-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "في كلمة «مَزْرَعَةٌ» حرف الزاي ساكن",
+      "b": 0
+     },
+     {
+      "t": "في كلمة «زَرَافَةٌ» حرف الزاي ساكن",
+      "b": 1
+     },
+     {
+      "t": "في كلمة «حُزْنٌ» حرف الزاي ساكن",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-arabic-t1-u3-09-zay-spell2",
+    "lang": "ar",
+    "words": [
+     {
+      "w": "زَيْتٌ",
+      "e": "🫒"
+     },
+     {
+      "w": "غِزْلَانٌ",
+      "e": "🦌"
+     },
+     {
+      "w": "مَوْزٌ",
+      "e": "🍌"
+     },
+     {
+      "w": "زَرَافَةٌ",
+      "e": "🦒"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t1-u3-09-zay-sayit3",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "زَيْتٌ",
+      "e": "🫒"
+     },
+     {
+      "t": "غِزْلَانٌ",
+      "e": "🦌"
+     },
+     {
+      "t": "مَوْزٌ",
+      "e": "🍌"
+     },
+     {
+      "t": "زَرَافَةٌ",
+      "e": "🦒"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {

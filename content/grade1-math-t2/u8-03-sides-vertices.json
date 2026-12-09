@@ -1,0 +1,708 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يحدّد عدد أضلاع الأشكال المستوية ورؤوسها"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! اليوم رح نعدّ أضلاع ورؤوس الأشكال. المثلّث إله كم ضلع؟ يلّا نكتشف!",
+   "title": "أَضْلاعُ الْأَشْكَالِ الْمُسْتَوِيَةِ وَرُؤُوسُهَا",
+   "emoji": "📐",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n0506.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: الأضلاع والرؤوس",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "الضلع والرأس",
+     "say": "لبعضِ الأشكالِ المستويةِ أضلاع، وتُسمّى نقطةُ التقاءِ أيِّ ضلعين الرأس.",
+     "emoji": "📐",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t2/n0507.mp3"
+    },
+    {
+     "kind": "shapes",
+     "row": [
+      {
+       "shape": "triangle",
+       "color": "#38b6ff",
+       "size": "l"
+      }
+     ],
+     "say": "للمثلّثِ ثلاثةُ أضلاع، وثلاثةُ رؤوس.",
+     "dur": 2.4,
+     "text": "3 أضلاع · 3 رؤوس",
+     "audio": "/lessons/1-math/g1t2/n0508.mp3"
+    },
+    {
+     "kind": "shapes",
+     "row": [
+      {
+       "shape": "rect",
+       "color": "#e63946",
+       "size": "l"
+      },
+      {
+       "shape": "square",
+       "color": "#ff8c1a",
+       "size": "l"
+      }
+     ],
+     "say": "للمستطيلِ أربعةُ أضلاعٍ وأربعةُ رؤوس، وكذلك المربّع.",
+     "dur": 2.8,
+     "text": "4 أضلاع · 4 رؤوس",
+     "stop": {
+      "id": "g1ma2-sides-v1",
+      "type": "number",
+      "prompt": "كم ضلعاً للمربّع؟",
+      "answer": 4,
+      "audio": "/lessons/1-math/g1t2/n0512.mp3"
+     },
+     "audio": "/lessons/1-math/g1t2/n0509.mp3"
+    },
+    {
+     "kind": "shapes",
+     "row": [
+      {
+       "shape": "circle",
+       "color": "#ff4fa3",
+       "size": "l"
+      }
+     ],
+     "say": "أمّا الدائرة، فليسَ لها أضلاعٌ ولا رؤوس: صفر.",
+     "dur": 2.4,
+     "text": "0 أضلاع · 0 رؤوس",
+     "audio": "/lessons/1-math/g1t2/n0510.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "أحسنت!",
+     "say": "برافو! صرت تعدّ الأضلاع والرؤوس.",
+     "emoji": "🌟",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t2/n0511.mp3"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "طائرة ورقيّة",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "عملنا طيّارة ورق! شكلها إله أضلاع ورؤوس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u8-03-sides-vertices-01"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "المثلّث بذيلها إله تلات أضلاع وتلات رؤوس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔺",
+      "t": "3 أضلاع، 3 رؤوس"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u8-03-sides-vertices-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "والمستطيل بالعلم أربع أضلاع وأربع رؤوس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "▭",
+      "t": "4 أضلاع، 4 رؤوس"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u8-03-sides-vertices-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "يلّا نطيّرها!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كم رأساً للمربّع؟",
+      "options": [
+       {
+        "text": "3"
+       },
+       {
+        "text": "4"
+       }
+      ],
+      "answer": 1,
+      "id": "life-g1-matht2-u8-03-sides-vertices-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u8-03-sides-vertices-04"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "أيُّ الأشكالِ مختلف: المستطيل، المثلّث، الدائرة؟",
+   "title": "أَسْتَكْشِفُ",
+   "emoji": "🔎",
+   "audio": "/lessons/1-math/g1t2/n0513.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ الأشكالِ مختلف؟",
+    "options": [
+     {
+      "text": "الدائرة",
+      "audio": "/lessons/1-math/g1t2/n0498.mp3"
+     },
+     {
+      "text": "المثلّث",
+      "audio": "/lessons/1-math/g1t2/n0497.mp3"
+     },
+     {
+      "text": "المستطيل",
+      "audio": "/lessons/1-math/g1t2/n0515.mp3"
+     }
+    ],
+    "answer": 0,
+    "row": [
+     {
+      "shape": "rect",
+      "color": "#2fbf5b",
+      "size": "m"
+     },
+     {
+      "shape": "triangle",
+      "color": "#2f6fde",
+      "size": "m"
+     },
+     {
+      "shape": "circle",
+      "color": "#e63946",
+      "size": "m"
+     }
+    ],
+    "say": "الدائرةُ مختلفة: ليسَ لها أضلاعٌ مستقيمةٌ ولا رؤوس.",
+    "id": "g1ma2-sides-explore-1",
+    "audio": "/lessons/1-math/g1t2/n0514.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "لبعضِ الأشكالِ المستويةِ أضلاع، وتُسمّى نقطةُ التقاءِ أيِّ ضلعين الرأس. المثلّث: 3 أضلاع و3 رؤوس. المستطيل والمربّع: 4 أضلاع و4 رؤوس. الدائرة: 0 ضلع و0 رأس.",
+   "title": "أَتَعَلَّمُ",
+   "emoji": "✏️",
+   "say": "لبعضِ الأشكالِ المستويةِ أضلاع، وتُسمّى نقطةُ التقاءِ أيِّ ضلعين الرأس. للمثلّثِ ثلاثةُ أضلاعٍ وثلاثةُ رؤوس، وللمستطيلِ والمربّعِ أربعةُ أضلاعٍ وأربعةُ رؤوس، أمّا الدائرةُ فليسَ لها أضلاعٌ ولا رؤوس.",
+   "audio": "/lessons/1-math/g1t2/n0516.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم ضلعاً للمثلّث؟",
+    "answer": 3,
+    "row": [
+     {
+      "shape": "triangle",
+      "color": "#38b6ff",
+      "size": "l"
+     }
+    ],
+    "id": "g1ma2-sides-learn-1",
+    "audio": "/lessons/1-math/g1t2/n0517.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم رأساً للمستطيل؟",
+    "answer": 4,
+    "row": [
+     {
+      "shape": "rect",
+      "color": "#e63946",
+      "size": "l"
+     }
+    ],
+    "id": "g1ma2-sides-learn-2",
+    "audio": "/lessons/1-math/g1t2/n0518.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم رأساً للدائرة؟",
+    "answer": 0,
+    "row": [
+     {
+      "shape": "circle",
+      "color": "#ff4fa3",
+      "size": "l"
+     }
+    ],
+    "id": "g1ma2-sides-learn-3",
+    "audio": "/lessons/1-math/g1t2/n0519.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "كم ضلعاً ورأساً للمثلّث؟",
+   "title": "أَتَحَدَّثُ",
+   "emoji": "🗣️",
+   "audio": "/lessons/1-math/g1t2/n0520.mp3"
+  },
+  {
+   "type": "say",
+   "text": "أعدُّ الأضلاعَ والرؤوسَ لكلِّ شكل.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅",
+   "audio": "/lessons/1-math/g1t2/n0521.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم ضلعاً للمثلّث؟",
+    "answer": 3,
+    "row": [
+     {
+      "shape": "triangle",
+      "color": "#2f6fde",
+      "size": "m"
+     }
+    ],
+    "id": "g1ma2-sides-check-1",
+    "audio": "/lessons/1-math/g1t2/n0517.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم رأساً للمثلّث؟",
+    "answer": 3,
+    "row": [
+     {
+      "shape": "triangle",
+      "color": "#2f6fde",
+      "size": "m"
+     }
+    ],
+    "id": "g1ma2-sides-check-2",
+    "audio": "/lessons/1-math/g1t2/n0522.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم ضلعاً للدائرة؟",
+    "answer": 0,
+    "row": [
+     {
+      "shape": "circle",
+      "color": "#8e44ad",
+      "size": "m"
+     }
+    ],
+    "id": "g1ma2-sides-check-3",
+    "audio": "/lessons/1-math/g1t2/n0523.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم ضلعاً للمستطيل؟",
+    "answer": 4,
+    "row": [
+     {
+      "shape": "rect",
+      "color": "#2fbf5b",
+      "size": "m"
+     }
+    ],
+    "id": "g1ma2-sides-check-4",
+    "audio": "/lessons/1-math/g1t2/n0524.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "شكلٌ له 4 أضلاعٍ متساوية، ما هو؟",
+    "options": [
+     {
+      "text": "مربّع",
+      "audio": "/lessons/1-math/g1t2/n0473.mp3"
+     },
+     {
+      "text": "مثلّث",
+      "audio": "/lessons/1-math/g1t2/n0472.mp3"
+     },
+     {
+      "text": "دائرة",
+      "audio": "/lessons/1-math/g1t2/n0471.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ma2-sides-check-5",
+    "audio": "/lessons/1-math/g1t2/n0525.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "شكلٌ له 3 رؤوس، ما هو؟",
+    "options": [
+     {
+      "text": "مثلّث",
+      "audio": "/lessons/1-math/g1t2/n0472.mp3"
+     },
+     {
+      "text": "مستطيل",
+      "audio": "/lessons/1-math/g1t2/n0478.mp3"
+     },
+     {
+      "text": "دائرة",
+      "audio": "/lessons/1-math/g1t2/n0471.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ma2-sides-check-6",
+    "audio": "/lessons/1-math/g1t2/n0526.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "التفكيرُ المنطقيّ: أرسمُ مستطيلاتٍ مختلفة لها الضلعُ نفسُه. هل كلُّ المستطيلاتِ متشابهة؟",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🧩",
+   "audio": "/lessons/1-math/g1t2/n0527.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "كلُّ مستطيلٍ له 4 رؤوس، مهما كانَ طولُه.",
+    "answer": true,
+    "id": "g1ma2-sides-problem-1",
+    "audio": "/lessons/1-math/g1t2/n0528.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n0022.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "مثلّثان معاً: كم ضلعاً؟",
+    "answer": 6,
+    "row": [
+     {
+      "shape": "triangle",
+      "color": "#e63946",
+      "size": "m"
+     },
+     {
+      "shape": "triangle",
+      "color": "#2fbf5b",
+      "size": "m"
+     }
+    ],
+    "id": "g1ma2-sides-ex-1",
+    "audio": "/lessons/1-math/g1t2/n0529.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "مربّعٌ ومثلّث: كم رأساً معاً؟",
+    "answer": 7,
+    "row": [
+     {
+      "shape": "square",
+      "color": "#2f6fde",
+      "size": "m"
+     },
+     {
+      "shape": "triangle",
+      "color": "#ff8c1a",
+      "size": "m"
+     }
+    ],
+    "id": "g1ma2-sides-ex-2",
+    "audio": "/lessons/1-math/g1t2/n0530.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
+   "title": "جاهز للاختبار؟",
+   "emoji": "📝",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n0030.mp3"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-math-t2-u8-03-sides-vertices-pop0",
+    "rounds": [
+     {
+      "q": "شكلٌ له 4 أضلاعٍ متساوية، ما هو؟",
+      "options": [
+       "مربّع",
+       "مثلّث",
+       "دائرة"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "شكلٌ له 3 رؤوس، ما هو؟",
+      "options": [
+       "مثلّث",
+       "مستطيل",
+       "دائرة"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "نقطة التقاء ضلعين تُسمّى…",
+      "options": [
+       "رأساً",
+       "ضلعاً",
+       "دائرة"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "شكلٌ له 4 أضلاع: ضلعان طويلان وضلعان قصيران، ما هو؟",
+      "options": [
+       "مستطيل",
+       "مربّع",
+       "مثلّث"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار الأضلاع والرؤوس",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "number",
+     "prompt": "كم ضلعاً للمربّع؟",
+     "answer": 4,
+     "row": [
+      {
+       "shape": "square",
+       "color": "#e63946",
+       "size": "m"
+      }
+     ],
+     "id": "g1ma2-sides-quiz-1",
+     "audio": "/lessons/1-math/g1t2/n0512.mp3"
+    },
+    {
+     "type": "number",
+     "prompt": "كم رأساً للدائرة؟",
+     "answer": 0,
+     "row": [
+      {
+       "shape": "circle",
+       "color": "#2fbf5b",
+       "size": "m"
+      }
+     ],
+     "id": "g1ma2-sides-quiz-2",
+     "audio": "/lessons/1-math/g1t2/n0519.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "نقطة التقاء ضلعين تُسمّى…",
+     "options": [
+      {
+       "text": "رأساً",
+       "audio": "/lessons/1-math/g1t2/n0532.mp3"
+      },
+      {
+       "text": "ضلعاً",
+       "audio": "/lessons/1-math/g1t2/n0533.mp3"
+      },
+      {
+       "text": "دائرة",
+       "audio": "/lessons/1-math/g1t2/n0471.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ma2-sides-quiz-3",
+     "audio": "/lessons/1-math/g1t2/n0531.mp3"
+    },
+    {
+     "type": "number",
+     "prompt": "كم ضلعاً للمثلّث؟",
+     "answer": 3,
+     "row": [
+      {
+       "shape": "triangle",
+       "color": "#8e44ad",
+       "size": "m"
+      }
+     ],
+     "id": "g1ma2-sides-quiz-4",
+     "audio": "/lessons/1-math/g1t2/n0517.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "شكلٌ له 4 أضلاع: ضلعان طويلان وضلعان قصيران، ما هو؟",
+     "options": [
+      {
+       "text": "مستطيل",
+       "audio": "/lessons/1-math/g1t2/n0478.mp3"
+      },
+      {
+       "text": "مربّع",
+       "audio": "/lessons/1-math/g1t2/n0473.mp3"
+      },
+      {
+       "text": "مثلّث",
+       "audio": "/lessons/1-math/g1t2/n0472.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ma2-sides-quiz-5",
+     "audio": "/lessons/1-math/g1t2/n0534.mp3"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "أعطِ طفلك أعواد ثقاب (أو أعواد قطن)، واطلب إليه عمل مثلّث ومربّع ومستطيل منها، ثمّ عدّ الأعواد (الأضلاع) والزوايا (الرؤوس).",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: أعطِ طفلك أعواد ثقاب (أو أعواد قطن)، واطلب إليه عمل مثلّث ومربّع ومستطيل منها، ثمّ عدّ الأعواد (الأضلاع) والزوايا (الرؤوس).",
+   "audio": "/lessons/1-math/g1t2/n0535.mp3"
+  },
+  {
+   "type": "say",
+   "text": "برافو! صرت تعدّ الأضلاع والرؤوس.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n0511.mp3"
+  }
+ ]
+}

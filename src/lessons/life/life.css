@@ -1,0 +1,26 @@
+/* «من حياتنا العملية» film: camera drift inside a shot and film cuts between shots */
+@keyframes lf-cam { from { transform: var(--lf-a); } to { transform: var(--lf-b); } }
+.lf-cam { animation: lf-cam var(--lf-d, 6s) cubic-bezier(.45,.05,.35,1) both; will-change: transform; transform-origin: 50% 50%; }
+.lf-paused .lf-cam { animation-play-state: paused; }
+@keyframes lf-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes lf-whip { from { opacity: .2; transform: translateX(-14%); filter: blur(10px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes lf-zoom { from { opacity: 0; transform: scale(1.18); } to { opacity: 1; transform: none; } }
+.lf-cut-0 { animation: lf-fade .55s ease-out both; }
+.lf-cut-1 { animation: lf-whip .5s cubic-bezier(.3,.7,.2,1) both; }
+.lf-cut-2 { animation: lf-zoom .6s cubic-bezier(.3,.8,.3,1) both; }
+@keyframes lf-sub { from { opacity: 0; transform: translateY(1.5cqh); } to { opacity: 1; transform: none; } }
+.lf-sub { animation: lf-sub .35s .3s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .lf-cam, .lf-cut-1, .lf-cut-2 { animation-duration: .01s !important; } }
+/* the board in filmed lesson shots */
+@keyframes lf-pop { 0% { opacity: 0; transform: scale(.3) translateY(10%); } 70% { opacity: 1; transform: scale(1.08); } 100% { transform: none; } }
+.lf-pop { display: inline-block; animation: lf-pop .7s cubic-bezier(.3,1.4,.5,1) .25s both; }
+@keyframes lf-write { from { clip-path: inset(0 0 0 100%); } to { clip-path: inset(0 0 0 0); } }
+.lf-write { animation: lf-write 1.1s ease-out both; }
+[dir="ltr"] .lf-write { animation-name: lf-write-l; }
+@keyframes lf-write-l { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes lf-glow { 0%, 100% { stroke-opacity: .15; } 50% { stroke-opacity: .9; } }
+.lf-glow { animation: lf-glow 1.6s ease-in-out 3; }
+/* maths inserts of lesson films: the lesson-video shots leave room for a narrator on the left; the panel needs none */
+.lf-math .pl-\[22cqh\], .lf-math .pl-\[24cqh\] { padding-left: 3cqh; }
+@keyframes lf-sub-in { from { opacity: 0; } to { opacity: 1; } }
+.lf-sub-in { animation: lf-sub-in .3s ease-out both; }

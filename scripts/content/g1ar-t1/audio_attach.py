@@ -52,6 +52,10 @@ def attach():
         for s in lesson["steps"]:
             reg = "jo" if s.get("dialect") == "jo" else "fusha"
             if s["type"] == "say": put(s, "audio", url(s.get("say") or s["text"], reg))
+            if s["type"] == "lab":   # virtual lab: its intro and every line it says
+                put(s, "audio", url(s["say"], "fusha"))
+                ma = {k: u for k, t in s["msgs"].items() if (u := url(t, "fusha"))}
+                if ma and s.get("msgsAudio") != ma: s["msgsAudio"] = ma; changed = True
             if s["type"] == "anim":
                 for sc in s["scenes"]:
                     if sc.get("say"): put(sc, "audio", url(sc["say"], "jo" if sc.get("dialect") == "jo" else "fusha"))

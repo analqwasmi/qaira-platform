@@ -4,11 +4,19 @@
  * Look: rotating kid palettes, drifting clouds and sparkles, a talking mascot (قيرا), playful transitions, confetti. */
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import type { Question, Scene, Step } from "./schema";
+import { World, isWorld, pickWorld, textSeed } from "./worlds";
 import QuestionView from "./Question";
-import { stopSpeaking } from "./speak";
+import { stopSpeaking, talk } from "./speak";
 import { Art } from "./art";
+import { CineShot } from "./cine/Cine";
+import { Kid, camera, cut, poseFor } from "./film";
+import { autoCine, pickSet } from "./cine/auto";
+import { StageShot, pickStage } from "./life/Stage";
 import { Hl } from "./Hl";
+import MathShot from "./math/MathShot";
 import "./kids-video.css";
+
+const MATH_KINDS = new Set(["digit", "count", "frame", "line", "eq", "cmp", "blocks", "pos", "chart", "train", "pict", "sort", "col", "clock", "frac", "coins", "measure", "shapes", "arr", "share", "ruler", "vmul", "ldiv", "grid", "bars", "venn", "fline", "cal", "tbl", "bag", "fbars", "dgrid", "dots", "spin", "conv", "seq", "io", "pv", "col3", "round", "tally", "pl", "geo", "ang"]);
 
 const L = (lang: "ar" | "en", ar: string, en: string) => (lang === "ar" ? ar : en);
 const words = (t?: string) => (t ?? "").split(/\s+/).filter(Boolean);
@@ -64,15 +72,8 @@ function narrate(s: Scene, lang: "ar" | "en", onEnd: () => void, onWord: (i: num
     return () => { done = true; clearTimeout(safety); a.pause(); };
   }
   if (!s.say || typeof window === "undefined" || !window.speechSynthesis) { end(); return () => clearTimeout(safety); }
-  window.speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(s.say);
-  u.lang = lang === "ar" ? "ar-SA" : "en-US"; u.rate = 0.88;
-  const v = window.speechSynthesis.getVoices().find((x) => x.lang.toLowerCase().startsWith(lang));
-  if (v) u.voice = v;
-  u.onboundary = (e) => { if (e.name === "word" || e.name === undefined) onWord(words(s.say!.slice(0, e.charIndex)).length); };
-  u.onend = end; u.onerror = end;
-  window.speechSynthesis.speak(u);
-  return () => { done = true; clearTimeout(safety); window.speechSynthesis.cancel(); };
+  const stop = talk(s.say, lang, { onEnd: end, onWord: (c) => onWord(words(s.say!.slice(0, c)).length) });
+  return () => { done = true; clearTimeout(safety); stop(); };
 }
 
 /* ---------- pieces ---------- */
@@ -164,6 +165,8 @@ export const Sticker = ({ e, ring, size, className = "", style }: { e: string; r
 );
 
 function Shot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
+  if (s.kind === "cine" && s.cine) return <CineShot c={s.cine} dur={minTime(s)} />;
+  if (MATH_KINDS.has(s.kind)) return <MathShot s={s} p={p} i={i} />;
   if (s.art) return (
     <div className="absolute inset-0 overflow-clip">
       <div className={`absolute inset-0 ${s.focus ? "kv-kb-in" : i % 2 ? "kv-kb-b" : "kv-kb-a"}`} style={s.focus ? { transformOrigin: s.focus } : undefined}><Art name={s.art} className="absolute inset-0" /></div>
@@ -192,7 +195,7 @@ function Shot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
   );
   if (s.kind === "word") return (
     <div className="flex h-full flex-col items-center justify-center gap-[3cqh]">
-      {s.emoji && <div className="kv-bob"><Sticker e={s.emoji} ring={p.tiles[i % 4]} size={36} className="kv-pop" /></div>}
+      {s.emoji && <div className="kv-float"><span className="kv-pop block leading-none" style={{ fontSize: "30cqh", filter: "drop-shadow(0 2.4cqh 1.6cqh rgba(0,0,0,.28))" }}>{s.emoji}</span></div>}
       <span className="kv-rise kv-txt text-[15cqh] leading-tight" style={{ animationDelay: ".5s" }}><Hl text={s.text ?? ""} hl={s.hl} outlined /></span>
     </div>
   );
@@ -200,7 +203,7 @@ function Shot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
     const parts = s.parts ?? [], n = parts.length, joinAt = n * 0.7 + 0.4, revealAt = joinAt + 1.1;
     return (
       <div className="relative flex h-full flex-col items-center justify-center">
-        <div className="kv-fadeout" style={{ animationDelay: `${revealAt}s` }}><div className="kv-snap flex" dir="rtl" style={{ gap: "4cqh", animationDelay: `${joinAt}s` }}>
+        <div className="kv-fadeout" style={{ animationDelay: `${revealAt}s` }}><div className="kv-snap flex" style={{ gap: "4cqh", animationDelay: `${joinAt}s` }}>
           {parts.map((x, j) => (
             <span key={j} className={`${j % 2 ? "kv-fly-l" : "kv-fly-r"} kv-font rounded-[3cqh] px-[3cqh] text-[16cqh] font-extrabold leading-snug text-white`}
               style={{ background: p.tiles[j % 4], boxShadow: "inset 0 -1.4cqh 0 rgba(0,0,0,.16), 0 1.2cqh 0 rgba(0,0,0,.12)", animationDelay: `${j * 0.7}s` }}>{x}</span>
@@ -215,7 +218,7 @@ function Shot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
     );
   }
   if (s.kind === "row") return (
-    <div className="flex h-full flex-wrap items-center justify-center gap-[3.5cqh] px-[4cqh]" dir="rtl">
+    <div className="flex h-full flex-wrap items-center justify-center gap-[3.5cqh] px-[4cqh]">
       {(s.items ?? []).map((it, j) => (
         <div key={j} className="kv-pop flex min-w-[19%] flex-col items-center rounded-[5cqh] bg-white px-[3.5cqh] py-[2.5cqh]"
           style={{ rotate: `${(j % 2 ? 1 : -1) * (2 + (j % 3))}deg`, boxShadow: `0 0 0 1cqh ${p.tiles[j % 4]}, 0 2cqh 0 1cqh rgba(0,0,0,.12)`, animationDelay: `${0.3 + j * 0.7}s` }}>
@@ -227,19 +230,27 @@ function Shot({ s, p, i }: { s: Scene; p: Pal; i: number }) {
   );
   const praise = i > 0 && s.emoji && PRAISE.includes(s.emoji);
   return (
-    <div className="flex h-full flex-col items-center justify-center gap-[3cqh] px-6 text-center">
-      {s.emoji && <div className="kv-bob"><Sticker e={s.emoji} ring={p.tiles[i % 4]} size={i === 0 ? 34 : 32} className={`kv-pop ${praise ? "kv-wiggle" : ""}`} /></div>}
-      {s.text && <span className="kv-rise kv-txt text-[13cqh] leading-tight" style={{ animationDelay: ".4s" }}><Hl text={s.text} hl={s.hl ?? ""} outlined /></span>}
+    <div className="flex h-full flex-col items-center justify-center gap-[2.5cqh] px-[24cqh] text-center">
+      {s.emoji && <div className="kv-float relative">
+        <span className="kv-pop block leading-none" style={{ fontSize: i === 0 ? "30cqh" : "34cqh", filter: "drop-shadow(0 2.4cqh 1.6cqh rgba(0,0,0,.28))" }}>{s.emoji}</span>
+      </div>}
+      {s.text && (i === 0
+        ? <span className="kv-rise kv-txt text-[10cqh] leading-tight" style={{ animationDelay: ".5s" }}><Hl text={s.text} hl={s.hl ?? ""} outlined /></span>
+        : <span className="kv-rise kv-font rounded-full bg-black/45 px-[3cqh] py-[0.6cqh] text-[6cqh] font-bold leading-tight text-white backdrop-blur-sm" style={{ animationDelay: ".6s" }}><Hl text={s.text} hl={s.hl ?? ""} /></span>)}
       {(i === 0 || praise) && <Confetti n={praise ? 40 : 26} delay={0.3} />}
     </div>
   );
 }
 
 /** Caption pill: the spoken word lights up as it is said. */
-function Caption({ text, at, p }: { text: string; at: number; p: Pal }) {
+function Caption({ text, at, p, film }: { text: string; at: number; p: Pal; film?: boolean }) {
   const w = words(text);
+  if (film) return (
+    <p dir="auto" className="kv-font absolute inset-x-[4cqh] bottom-[3cqh] z-10 mx-auto w-fit max-w-[86%] rounded-[1.5cqh] bg-black/55 px-[2.5cqh] py-[0.8cqh] text-center text-[4.2cqh] font-semibold leading-relaxed text-white/95 backdrop-blur-sm">
+      {w.map((x, j) => <span key={j} style={{ color: j === at ? "#ffd54a" : undefined }}>{x}{j < w.length - 1 ? " " : ""}</span>)}
+    </p>);
   return (
-    <p className="kv-rise kv-font absolute inset-x-[4cqh] bottom-[3cqh] z-10 mx-auto w-fit max-w-[88%] rounded-[4cqh] bg-white/95 px-[3.5cqh] py-[1.2cqh] text-center text-[4.8cqh] font-semibold leading-relaxed"
+    <p dir="auto" className="kv-rise kv-font absolute inset-x-[4cqh] bottom-[3cqh] z-10 mx-auto w-fit max-w-[88%] rounded-[4cqh] bg-white/95 px-[3.5cqh] py-[1.2cqh] text-center text-[4.8cqh] font-semibold leading-relaxed"
       style={{ color: p.ink, boxShadow: `0 0 0 .6cqh ${p.tiles[2]}, 0 1cqh 0 .6cqh rgba(0,0,0,.12)` }}>
       {w.map((x, j) => <span key={j} className={`kv-word ${j === at ? "kv-word-on" : ""}`}>{x}{j < w.length - 1 ? " " : ""}</span>)}
     </p>
@@ -289,26 +300,48 @@ export default function AnimStep({ s, lang, onNext, record, start, unlocked }: {
 
   const sc = scenes[k];
   const p = PALS[k % PALS.length];
+  const wtext = useMemo(() => `${s.title ?? ""} ${scenes.map((x) => x.say ?? "").join(" ")}`, [s]); // eslint-disable-line react-hooks/exhaustive-deps
+  const world = useMemo(() => (isWorld(s.world) ? s.world : pickWorld(wtext, scenes.length)), [s, scenes, wtext]);
+  const wv = useMemo(() => textSeed(wtext), [wtext]);
+  /* film the story shots on a big set when the video's words fit one */
+  const filmed = useMemo(() => { if (scenes.some((x) => x.kind === "cine")) return scenes.map(() => null); const set = pickSet(wtext); return set ? autoCine(scenes, set) : scenes.map(() => null); }, [scenes, wtext]);
   const go = (n: number) => { if (n <= furthest) { setK(n); setRun((r) => r + 1); setState("play"); } };
+  /* jump back or forward to any shot; going forward still stops at a question the child has not answered yet */
+  const seek = (n: number) => {
+    if (n < 0) return;
+    if (n <= furthest) return go(n);
+    for (let j = k; j < Math.min(n, scenes.length); j++) if (scenes[j].stop && !answered.current.has(j)) { stopSpeaking(); setK(j); setFurthest((f) => Math.max(f, j)); setState("stop"); return; }
+    if (n >= scenes.length) { stopSpeaking(); setState("end"); return; }
+    setFurthest((f) => Math.max(f, n)); setK(n); setRun((r) => r + 1); setState("play");
+  };
   const cheer = state === "end" || (state === "play" && (k === 0 || (!!sc.emoji && PRAISE.includes(sc.emoji))));
-  const showMascot = state !== "stop" && !(state === "play" && sc.art);
+  const shot: Scene = filmed[k] ? { ...sc, kind: "cine", cine: filmed[k]! } : sc;
+  /* story shots (a picture and words) are filmed in a real place with people instead of a big emoji */
+  const stage = useMemo(() => pickStage(wtext, world, wv), [wtext, world, wv]);
+  const staged = !shot.art && shot.kind !== "cine" && (sc.kind === "title" || sc.kind === "row");
+  const full = !!shot.art || shot.kind === "cine" || staged;
 
   return (
     <div className="mx-auto max-w-4xl">
       {s.title && <h3 className="display mb-4 text-center text-3xl">{s.title}</h3>}
       <div className="kv relative aspect-video overflow-clip rounded-[28px] shadow-[0_10px_0_rgba(0,0,0,.08),0_20px_40px_rgba(30,60,120,.18)] ring-[6px] ring-white"
-        dir="rtl" style={{ containerType: "size", ...palVars(p) }}>
-        <Backdrop p={state === "idle" ? PALS[0] : p} seed={state === "idle" ? 0 : k % PALS.length} />
-        {state !== "idle" && (
-          <div key={`${k}-${run}`} className={`absolute inset-0 ${sc.art ? "" : "pb-[13cqh]"} kv-in-${k % 3}`}>
-            {!sc.art && <Backdrop p={p} seed={k % PALS.length} />}
-            <div className="relative h-full"><Shot s={sc} p={p} i={k} /></div>
+        dir={lang === "en" ? "ltr" : "rtl"} style={{ containerType: "size", ...palVars(p) }}>
+        <World name={world} shot={state === "idle" ? 0 : k} v={wv} />
+        {state !== "idle" && (full ? (
+          <div key={`${k}-${run}`} className={`absolute inset-0 ${cut(k)}`}><div className="relative h-full">{staged ? <StageShot s={sc} i={k} set={stage} v={wv} talking={talking && state === "play"} dur={minTime(sc)} /> : <Shot s={shot} p={p} i={k} />}</div></div>
+        ) : (
+          <div key={`${k}-${run}`} className={`absolute inset-0 overflow-clip ${cut(k)}`}>
+            <div className="kv-cam absolute inset-0" style={camera(sc, k, minTime(sc), MATH_KINDS.has(sc.kind))}>
+              <World name={world} shot={k} v={wv} />
+              {world !== "space" && world !== "night" && <div className="kv-scrim pointer-events-none absolute inset-0" />}
+              <Kid pose={poseFor(sc, k, cheer)} className="absolute bottom-[12cqh] left-[9cqh] z-[3] h-[42cqh] w-[21cqh]" />
+              <Mascot talking={talking && state === "play"} cheer={cheer} className="absolute bottom-[12cqh] right-[9cqh] z-[3] h-[25cqh] w-[23cqh]" />
+              <div className="relative z-[4] h-full pb-[13cqh]"><Shot s={sc} p={p} i={k} /></div>
+            </div>
+            <div className="kv-film-vig pointer-events-none absolute inset-0 z-[5]" />
           </div>
-        )}
-        {showMascot && state !== "idle" && (
-          <Mascot talking={talking && state === "play"} cheer={cheer} className="absolute bottom-[11cqh] left-[2.5cqh] z-[5] h-[28cqh] w-[26cqh]" />
-        )}
-        {cc && (state === "play" || state === "pause") && sc.say && <Caption key={`cc-${k}-${run}`} text={sc.say} at={wordAt} p={p} />}
+        ))}
+        {cc && (state === "play" || state === "pause") && sc.say && <Caption key={`cc-${k}-${run}`} text={sc.say} at={wordAt} p={p} film />}
 
         {state === "idle" && (
           <button type="button" onClick={() => setState("play")} className="absolute inset-0 flex flex-col items-center justify-center gap-[3cqh]">
@@ -355,12 +388,14 @@ export default function AnimStep({ s, lang, onNext, record, start, unlocked }: {
 
       <div className="mt-4 flex items-center gap-2.5 rounded-full bg-white px-3 py-2 shadow-[0_3px_0_rgba(0,0,0,.06)] ring-1 ring-black/5" dir="rtl">
         <RoundBtn aria-label="play/pause" color="#ff4f8b" disabled={state === "idle" || state === "stop" || state === "end"} onClick={() => setState(state === "play" ? "pause" : "play")}>{state === "play" ? "❚❚" : "▶"}</RoundBtn>
+        <RoundBtn aria-label={L(lang, "المشهد السابق", "Previous shot")} title={L(lang, "رجوع", "Back")} color="#8a7bff" disabled={state === "idle" || k === 0} onClick={() => seek(k - 1)}><span className="text-base">▶▶</span></RoundBtn>
         <RoundBtn aria-label="replay shot" color="#2f9bff" disabled={state === "idle"} onClick={() => go(k)}>↺</RoundBtn>
+        <RoundBtn aria-label={L(lang, "المشهد التالي", "Next shot")} title={L(lang, "تقديم", "Forward")} color="#8a7bff" disabled={state === "idle" || state === "end"} onClick={() => seek(k + 1)}><span className="text-base">◀◀</span></RoundBtn>
         <div className="flex flex-1 items-center gap-1">
           {scenes.map((x, n) => {
             const done = n < k || state === "end", cur = n === k && state !== "idle";
             return (
-              <button key={n} type="button" aria-label={`shot ${n + 1}`} onClick={() => go(n)} disabled={n > furthest}
+              <button key={n} type="button" aria-label={`shot ${n + 1}`} onClick={() => (state === "idle" ? undefined : seek(n))} disabled={state === "idle"}
                 className={`relative flex h-6 flex-1 items-center justify-center rounded-full text-[11px] font-bold transition ${cur ? "bg-gold-soft scale-y-110" : ""}`}
                 style={{ background: done ? PALS[n % PALS.length].tiles[0] : cur ? "#ffd23f" : "#eef0f6" }}>
                 {x.stop ? <span className={done ? "text-white" : "text-[#7a3cff]"}>?</span> : done ? <span className="text-white">★</span> : null}

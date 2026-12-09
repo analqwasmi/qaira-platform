@@ -175,6 +175,206 @@
    ]
   },
   {
+   "type": "life",
+   "title": "صيد الصاد",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "يلّا نلعب لعبة صيد الحروف! مين بيلاقي حرف الصاد حوالينا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-04-sad-01"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "لقيته! بكلمة صابون.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧼",
+      "t": "صابون"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-04-sad-02"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وأنا لقيته بكلمة صحن، وبكلمة صندوق كمان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🍽️",
+        "t": "صحن"
+       },
+       {
+        "e": "📦",
+        "t": "صندوق"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-04-sad-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "شاطرين! أي كلمة فيها حرف الصاد؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ كلمةٍ فيها حرفُ الصاد؟",
+      "options": [
+       {
+        "text": "صابون"
+       },
+       {
+        "text": "ليمون"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u3-04-sad-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-04-sad-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "الصاد صوتها قوي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-04-sad-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "حرفُ الصاد له شكلان اثنان:  ص   صـ",
    "title": "لَهُ شَكْلانِ",
@@ -1157,6 +1357,157 @@
     "emoji": "🐴",
     "id": "g1ar1-sad-ex-8",
     "audio": "/lessons/1-arabic/g1t1/a1562.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t1-u3-04-sad-pop0",
+    "rounds": [
+     {
+      "q": "أيّ شيءٍ فيه صوتُ حرف الصاد؟",
+      "options": [
+       "🏜️ صَحْرَاءُ",
+       "🌊 بَحْرٌ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "استمع: أيّ مقطعٍ سمعت؟",
+      "options": [
+       "صَ",
+       "صُ",
+       "صِ"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "أيّ مقطعٍ طويل؟",
+      "options": [
+       "صَ",
+       "صَا"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "المس حرف الصاد",
+      "options": [
+       "س",
+       "ص",
+       "ض",
+       "ش"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "استمع إلى «صَحْرَاءُ». ما حركة حرف الصاد فيها؟",
+      "options": [
+       "ـَ",
+       "ـُ",
+       "ـِ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-arabic-t1-u3-04-sad-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "في كلمة «مَصْرُوفٌ» حرف الصاد ساكن",
+      "b": 0
+     },
+     {
+      "t": "في كلمة «صَابِرٌ» حرف الصاد ساكن",
+      "b": 1
+     },
+     {
+      "t": "في كلمة «عُصْفُورٌ» حرف الصاد ساكن",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-arabic-t1-u3-04-sad-spell2",
+    "lang": "ar",
+    "words": [
+     {
+      "w": "صَحْرَاءُ",
+      "e": "🏜️"
+     },
+     {
+      "w": "مُصْحَفٌ",
+      "e": "📖"
+     },
+     {
+      "w": "قَمِيصٌ",
+      "e": "👕"
+     },
+     {
+      "w": "بَحْرٌ",
+      "e": "🌊"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t1-u3-04-sad-sayit3",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "صَحْرَاءُ",
+      "e": "🏜️"
+     },
+     {
+      "t": "مُصْحَفٌ",
+      "e": "📖"
+     },
+     {
+      "t": "قَمِيصٌ",
+      "e": "👕"
+     },
+     {
+      "t": "بَحْرٌ",
+      "e": "🌊"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {

@@ -1,0 +1,716 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Name six camping objects.",
+  "Ask and answer: Have you got …? / Has he/she got …?",
+  "Read a short text about a camping weekend."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلاً! يلّا نروح تخييم! شو بشنطتك؟",
+   "title": "Camping",
+   "emoji": "⛺"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Camping",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Camping",
+     "say": "يلّا نخيّم: Let's go camping!",
+     "emoji": "⛺",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "⛺",
+       "text": "tent"
+      },
+      {
+       "emoji": "🛌",
+       "text": "sleeping bag"
+      },
+      {
+       "emoji": "🧴",
+       "text": "shampoo"
+      }
+     ],
+     "say": "خيمة، كيس نوم، شامبو: a tent, a sleeping bag, shampoo.",
+     "stop": {
+      "id": "g3en2-fr3-v1",
+      "type": "choice",
+      "prompt": "🔦 What's this?",
+      "options": [
+       {
+        "text": "torch"
+       },
+       {
+        "text": "tent"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🪥",
+       "text": "toothpaste"
+      },
+      {
+       "emoji": "☀️",
+       "text": "sunscreen"
+      },
+      {
+       "emoji": "🔦",
+       "text": "torch"
+      }
+     ],
+     "say": "معجون أسنان، واقي شمس، بيل: toothpaste, sunscreen, a torch."
+    },
+    {
+     "kind": "title",
+     "text": "Have you got …?",
+     "say": "معك بيل؟ آه. معها شامبو؟ لا: Have you got a torch? Yes, I have. Has she got shampoo? No, she hasn't.",
+     "emoji": "❓",
+     "stop": {
+      "id": "g3en2-fr3-v2",
+      "type": "choice",
+      "prompt": "Has she got shampoo? ❌",
+      "options": [
+       {
+        "text": "No, she hasn't."
+       },
+       {
+        "text": "Yes, she has."
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "A camping weekend",
+     "say": "ماما جمال معها البيل، وبابا معه الأكل، بس يا ويلي، ما معهم خيمة: They haven't got a tent!",
+     "emoji": "🏕️"
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "شاطر يا مخيّم: Well done, happy camper!",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "التخييم",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "Let's go camping!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u6-03-camping-01"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "A tent and a sleeping bag!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⛺",
+      "t": "a tent"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u6-03-camping-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "And a torch!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u6-03-camping-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "شو يعني tent؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What is a tent?",
+      "options": [
+       {
+        "text": "خيمة"
+       },
+       {
+        "text": "كيس نوم"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-englisht2-u6-03-camping-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u6-03-camping-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "ليلة حلوة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u6-03-camping-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "tent ⛺   sleeping bag 🛌   shampoo 🧴\ntoothpaste 🪥   sunscreen ☀️   torch 🔦",
+   "title": "New words",
+   "emoji": "📖",
+   "say": "أغراض التخييم: tent خيمة، sleeping bag كيس نوم، shampoo شامبو، toothpaste معجون أسنان، sunscreen واقي شمس، torch بيل."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "⛺ What's this?",
+    "options": [
+     {
+      "text": "tent"
+     },
+     {
+      "text": "torch"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fr3-w-tent"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🔦 What's this?",
+    "options": [
+     {
+      "text": "torch"
+     },
+     {
+      "text": "shampoo"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fr3-w-torch"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🛌 What's this?",
+    "options": [
+     {
+      "text": "sleeping bag"
+     },
+     {
+      "text": "sunscreen"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fr3-w-bag"
+   }
+  },
+  {
+   "type": "say",
+   "text": "♪ Sunscreen, a torch. A tent, shampoo. A sleeping bag and toothpaste, too.\nHave you got a torch? Yes, I have. Have you got a tent? No, I haven't. I've got a sleeping bag.\nHas she got toothpaste? Yes, she has. Has she got shampoo? No, she hasn't. She's got sunscreen. ♪",
+   "title": "Listen and sing",
+   "emoji": "🎵",
+   "say": "بنسأل Have you got? لإلك، و Has she got? لإلها. اسمع الأغنية: Sunscreen, a torch. A tent, shampoo. A sleeping bag and toothpaste, too. Have you got a torch? Yes, I have. Have you got a tent? No, I haven't. I've got a sleeping bag. Has she got toothpaste? Yes, she has. Has she got shampoo? No, she hasn't. She's got sunscreen."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🔦 Have you got a torch? ✅",
+    "options": [
+     {
+      "text": "Yes, I have."
+     },
+     {
+      "text": "No, I haven't."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fr3-torch"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Has she got shampoo? ❌",
+    "options": [
+     {
+      "text": "No, she hasn't."
+     },
+     {
+      "text": "No, I haven't."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fr3-shampoo"
+   }
+  },
+  {
+   "type": "say",
+   "text": "I'm Jamal. My family and I are camping. My brother's got toothpaste and shampoo.\nLook at my sister. She's got a new sleeping bag. My mum has got the torch. My dad has got the food.\nOh, no! We haven't got a tent!",
+   "title": "Read: A camping weekend",
+   "emoji": "🏕️",
+   "say": "جمال بيحكي عن رحلة التخييم مع عيلته. اسمع: I'm Jamal. My family and I are camping. My brother's got toothpaste and shampoo. Look at my sister. She's got a new sleeping bag. My mum has got the torch. My dad has got the food. Oh, no! We haven't got a tent!"
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Pack your bag for camping",
+   "say": "We're going camping! Has Jamal's family got everything? Put each thing with the right person.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Read again. Who has got it?",
+    "toothpaste": "His brother has got toothpaste.",
+    "shampoo": "His brother has got shampoo, too.",
+    "bag": "His sister has got a new sleeping bag.",
+    "sun": "His sister has got sunscreen.",
+    "torch": "His mum has got the torch."
+   },
+   "tasks": [
+    {
+     "id": "brother",
+     "t": "His brother has got …"
+    },
+    {
+     "id": "sister",
+     "t": "His sister has got …"
+    },
+    {
+     "id": "mum",
+     "t": "His mum has got …"
+    }
+   ],
+   "bins": [
+    {
+     "id": "brother",
+     "e": "👦",
+     "t": "His brother has got …"
+    },
+    {
+     "id": "sister",
+     "e": "👧",
+     "t": "His sister has got …"
+    },
+    {
+     "id": "mum",
+     "e": "👩",
+     "t": "His mum has got …"
+    }
+   ],
+   "items": [
+    {
+     "id": "toothpaste",
+     "e": "🪥",
+     "t": "toothpaste",
+     "bin": "brother"
+    },
+    {
+     "id": "shampoo",
+     "e": "🧴",
+     "t": "shampoo",
+     "bin": "brother"
+    },
+    {
+     "id": "bag",
+     "e": "🛌",
+     "t": "a new sleeping bag",
+     "bin": "sister"
+    },
+    {
+     "id": "sun",
+     "e": "🧴",
+     "t": "sunscreen",
+     "bin": "sister"
+    },
+    {
+     "id": "torch",
+     "e": "🔦",
+     "t": "the torch",
+     "bin": "mum"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Has his dad got the food?",
+    "options": [
+     {
+      "emoji": "✅",
+      "text": "Yes, he has."
+     },
+     {
+      "emoji": "❌",
+      "text": "No, he hasn't."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fr3-dad"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Have they got a tent?",
+    "options": [
+     {
+      "text": "No, they haven't."
+     },
+     {
+      "text": "Yes, they have."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fr3-tent"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete.",
+    "sentence": "___ he got a torch? No, he hasn't.",
+    "options": [
+     "Has",
+     "Have"
+    ],
+    "answer": 0,
+    "id": "g3en2-fr3-has"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make the word: torch",
+    "items": [
+     "t",
+     "o",
+     "r",
+     "c",
+     "h"
+    ],
+    "id": "g3en2-fr3-spell"
+   }
+  },
+  {
+   "type": "say",
+   "text": "ممتاز! اسأل صاحبك: Have you got a …?",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g3-english-t2-u6-03-camping-pop0",
+    "rounds": [
+     {
+      "q": "⛺ What's this?",
+      "options": [
+       "tent",
+       "torch"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🔦 What's this?",
+      "options": [
+       "torch",
+       "shampoo"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🛌 What's this?",
+      "options": [
+       "sleeping bag",
+       "sunscreen"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🔦 Have you got a torch? ✅",
+      "options": [
+       "Yes, I have.",
+       "No, I haven't."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Has she got shampoo? ❌",
+      "options": [
+       "No, she hasn't.",
+       "No, I haven't."
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g3-english-t2-u6-03-camping-spell1",
+    "lang": "en",
+    "words": [
+     {
+      "w": "tent",
+      "e": "⛺"
+     },
+     {
+      "w": "shampoo",
+      "e": "🧴"
+     },
+     {
+      "w": "sunscreen",
+      "e": "☀️"
+     },
+     {
+      "w": "torch",
+      "e": "🔦"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g3-english-t2-u6-03-camping-sayit2",
+    "lang": "en",
+    "items": [
+     {
+      "t": "tent",
+      "e": "⛺"
+     },
+     {
+      "t": "shampoo",
+      "e": "🧴"
+     },
+     {
+      "t": "sunscreen",
+      "e": "☀️"
+     },
+     {
+      "t": "torch",
+      "e": "🔦"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Camping",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🪥 What's this?",
+     "options": [
+      {
+       "text": "toothpaste"
+      },
+      {
+       "text": "shampoo"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fr3-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "Have you got a tent? ✅",
+     "options": [
+      {
+       "text": "Yes, I have."
+      },
+      {
+       "text": "Yes, he has."
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fr3-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "Has he got sunscreen? ❌",
+     "options": [
+      {
+       "text": "No, he hasn't."
+      },
+      {
+       "text": "No, I haven't."
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fr3-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "___ you got a sleeping bag?",
+     "options": [
+      {
+       "text": "Have"
+      },
+      {
+       "text": "Has"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fr3-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "Jamal's family haven't got a tent.",
+     "answer": true,
+     "id": "g3en2-fr3-quiz-5"
+    }
+   ]
+  }
+ ]
+}

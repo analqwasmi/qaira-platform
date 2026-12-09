@@ -1,0 +1,573 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Make a school bag and talk about it.",
+  "Review all classroom-object words.",
+  "Use I've got … / I haven't got …"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلاً! اليوم رح نعمل شنطة مدرسة من ورق ونعبّيها بالأغراض.",
+   "title": "Project",
+   "emoji": "🎒"
+  },
+  {
+   "type": "anim",
+   "title": "Video: School bag review",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "A school bag",
+     "say": "يلّا نعبّي شنطة المدرسة!",
+     "emoji": "🎒",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🎒",
+       "text": "bag"
+      },
+      {
+       "emoji": "📕",
+       "text": "book"
+      },
+      {
+       "emoji": "🖍️",
+       "text": "crayon"
+      },
+      {
+       "emoji": "🧽",
+       "text": "eraser"
+      }
+     ],
+     "say": "نتذكّر الكلمات: Bag, book, crayon, eraser.",
+     "stop": {
+      "id": "g1en1-proj2-v1",
+      "type": "choice",
+      "prompt": "📕 What's this?",
+      "options": [
+       {
+        "text": "book"
+       },
+       {
+        "text": "bag"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🖊️",
+       "text": "pen"
+      },
+      {
+       "emoji": "✏️",
+       "text": "pencil"
+      },
+      {
+       "emoji": "👝",
+       "text": "pencil case"
+      },
+      {
+       "emoji": "📏",
+       "text": "ruler"
+      }
+     ],
+     "say": "وكمان: Pen, pencil, pencil case, ruler.",
+     "stop": {
+      "id": "g1en1-proj2-v2",
+      "type": "choice",
+      "prompt": "👝 What's this?",
+      "options": [
+       {
+        "text": "pencil case"
+       },
+       {
+        "text": "pen"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "I haven't got …",
+     "say": "بنقول شو عنّا وشو ما عنّا: I've got a book. I haven't got a ball! يعني ما في طابة بالشنطة.",
+     "emoji": "🙅"
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "برافو! رتّب شنطتك.",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "دكّانة القرطاسية",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "أهلاً! شو بدكم من القرطاسية؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-english-t1-u2-04-project-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "A pencil case, please!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✏️",
+      "t": "pencil case"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-english-t1-u2-04-project-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "And a crayon and an eraser, please!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-english-t1-u2-04-project-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "شو يعني crayon؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What is a crayon?",
+      "options": [
+       {
+        "text": "ألوان شمع"
+       },
+       {
+        "text": "مسطرة"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-englisht1-u2-04-project-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g1-english-t1-u2-04-project-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "تفضّلوا! Thank you!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g1-english-t1-u2-04-project-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "lab",
+   "kind": "bag",
+   "title": "My activity: My school bag",
+   "say": "Let's pack the school bag! Put the school things in the bag. Toys stay at home!",
+   "msgs": {
+    "pen": "I've got a pen.",
+    "pencil": "I've got a pencil.",
+    "ruler": "I've got a ruler.",
+    "book": "I've got a book.",
+    "crayon": "I've got a crayon.",
+    "eraser": "I've got an eraser.",
+    "case": "I've got a pencil case.",
+    "no-ball": "A ball is a toy. It isn't for school!",
+    "no-teddy": "A teddy is a toy. It isn't for school!"
+   },
+   "tasks": [
+    {
+     "id": "pen",
+     "t": "pen"
+    },
+    {
+     "id": "pencil",
+     "t": "pencil"
+    },
+    {
+     "id": "ruler",
+     "t": "ruler"
+    },
+    {
+     "id": "book",
+     "t": "book"
+    },
+    {
+     "id": "crayon",
+     "t": "crayon"
+    },
+    {
+     "id": "eraser",
+     "t": "eraser"
+    },
+    {
+     "id": "case",
+     "t": "pencil case"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "In my school bag: I've got a book. I've got a pencil case. I haven't got a ball!",
+   "title": "My school bag",
+   "emoji": "🎒",
+   "say": "احكي عن شنطتك: In my school bag: I've got a book. I've got a pencil case. I haven't got a ball!"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "⚽ Is a ball for your school bag?",
+    "options": [
+     {
+      "text": "No, it's a toy."
+     },
+     {
+      "text": "Yes."
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-proj2-ball"
+   }
+  },
+  {
+   "type": "say",
+   "text": "bag, book, crayon, eraser, pen, pencil, pencil case, ruler",
+   "title": "Picture dictionary",
+   "emoji": "📒",
+   "say": "هاي كل كلمات الوحدة، اسمع وردّد: bag, book, crayon, eraser, pen, pencil, pencil case, ruler"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "bag",
+      "🎒"
+     ],
+     [
+      "pen",
+      "🖊️"
+     ],
+     [
+      "eraser",
+      "🧽"
+     ],
+     [
+      "ruler",
+      "📏"
+     ]
+    ],
+    "id": "g1en1-proj2-pd"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "👝 What's this?",
+    "options": [
+     {
+      "text": "pencil case"
+     },
+     {
+      "text": "crayon"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-proj2-case"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make the word: bag",
+    "items": [
+     "b",
+     "a",
+     "g"
+    ],
+    "id": "g1en1-proj2-spell"
+   }
+  },
+  {
+   "type": "say",
+   "text": "فرجي شنطتك لعيلتك وقول: I've got … واحكي شو عندك.",
+   "title": "Well done!",
+   "emoji": "🏆"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-english-t1-u2-04-project-pop0",
+    "rounds": [
+     {
+      "q": "⚽ Is a ball for your school bag?",
+      "options": [
+       "No, it's a toy.",
+       "Yes."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "👝 What's this?",
+      "options": [
+       "pencil case",
+       "crayon"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🧽 What's this?",
+      "options": [
+       "eraser",
+       "ruler"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "I've got a ___. 📕",
+      "options": [
+       "book",
+       "ball"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🖍️ What's this?",
+      "options": [
+       "crayon",
+       "pen"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-english-t1-u2-04-project-memory1",
+    "pairs": [
+     [
+      "bag",
+      "🎒"
+     ],
+     [
+      "pen",
+      "🖊️"
+     ],
+     [
+      "eraser",
+      "🧽"
+     ],
+     [
+      "ruler",
+      "📏"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: Project",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🧽 What's this?",
+     "options": [
+      {
+       "text": "eraser"
+      },
+      {
+       "text": "ruler"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-proj2-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "I've got a ___. 📕",
+     "options": [
+      {
+       "text": "book"
+      },
+      {
+       "text": "ball"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-proj2-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "🖍️ What's this?",
+     "options": [
+      {
+       "text": "crayon"
+      },
+      {
+       "text": "pen"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-proj2-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "Look after your …",
+     "options": [
+      {
+       "text": "things"
+      },
+      {
+       "text": "toys only"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-proj2-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "A teddy is a school thing.",
+     "answer": false,
+     "id": "g1en1-proj2-quiz-5"
+    }
+   ]
+  }
+ ]
+}

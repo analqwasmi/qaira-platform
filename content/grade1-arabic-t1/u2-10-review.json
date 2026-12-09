@@ -127,6 +127,154 @@
    ]
   },
   {
+   "type": "life",
+   "title": "لافتة الدكّانة",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "شوفوا اللافتة على الدكّانة! مين بيقرأ؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u2-10-review-01"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "مكتوب: دكّان. فيها دال ونون.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏪",
+      "t": "دُكّان",
+      "look": "sign"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u2-10-review-02"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "وعلى الباب: رز وسمن. فيهم راء وسين ونون!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🍚",
+        "t": "رز"
+       },
+       {
+        "e": "🧈",
+        "t": "سمن"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "في كلمةِ «سمن» حرفُ:",
+      "options": [
+       {
+        "text": "السين"
+       },
+       {
+        "text": "الدال"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u2-10-review-1"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u2-10-review-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "صرتوا تقرأوا اللافتات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u2-10-review-04"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -430,6 +578,83 @@
    "emoji": "📝",
    "say": "أنا أستطيع: أن أنظرَ إلى المتحدّث وأستأذنَ قبلَ التحدّث، وأن أتعرّفَ الحروف لام ودال ونون وراء وسين، وتنوينَ الضمّ، وأن أحلّلَ الكلماتِ وأركّبها، وأن أنشدَ نشيدَ وطني. إذا في شي مش متأكّد منه، ارجع للدرس وراجعه.",
    "audio": "/lessons/1-arabic/g1t1/a1291.mp3"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t1-u2-10-review-pop0",
+    "rounds": [
+     {
+      "q": "المس الحرف الذي تسمعه",
+      "options": [
+       "ل",
+       "د",
+       "ن",
+       "ر"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "أيُّ حرفٍ له شكلٌ واحد ولا يتّصلُ بما بعده؟",
+      "options": [
+       "ل",
+       "ر",
+       "ن"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "أيُّ كلمةٍ فيها تنوينُ ضمّ؟",
+      "options": [
+       "أَسَدٌ",
+       "الْأَسَدُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ركّب:  سَا + مِي =",
+      "options": [
+       "سَامِي",
+       "رَامِي",
+       "نَادِي"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-arabic-t1-u2-10-review-memory1",
+    "pairs": [
+     [
+      "ل",
+      "لـ"
+     ],
+     [
+      "ن",
+      "نـ"
+     ],
+     [
+      "س",
+      "سـ"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
   },
   {
    "type": "say",

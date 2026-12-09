@@ -1,0 +1,657 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يراجع العدّ والمقارنة والترتيب والتقدير"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "اختبار نهاية الوحدة الثانية. ركّز، وخذ وقتك!",
+   "title": "اخْتِبارُ نِهايَةِ الْوَحْدَةِ",
+   "emoji": "📝",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t1/m0815.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: مراجعة مقارنة الأعداد وترتيبها",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "مراجعة الوحدة 2",
+     "say": "يلّا نراجع الوحدة الثانية!",
+     "emoji": "🎬",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t1/m0816.mp3"
+    },
+    {
+     "kind": "line",
+     "min": 0,
+     "max": 10,
+     "start": 0,
+     "jumps": [
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "say": "العدُّ القفزيّ بالاثنينات: اثنان، أربعة، ستّة، ثمانية، عشرة.",
+     "dur": 6.5,
+     "audio": "/lessons/1-math/g1t1/m0817.mp3"
+    },
+    {
+     "kind": "cmp",
+     "a": 52,
+     "b": 47,
+     "emoji": "🟩",
+     "say": "اثنان وخمسون أكبرُ من سبعةٍ وأربعين.",
+     "dur": 27.75,
+     "audio": "/lessons/1-math/g1t1/m0818.mp3"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "text": "36"
+      },
+      {
+       "text": "78"
+      },
+      {
+       "text": "96"
+      }
+     ],
+     "say": "ترتيبٌ تصاعديّ: ستّةٌ وثلاثون، ثمانيةٌ وسبعون، ستّةٌ وتسعون.",
+     "audio": "/lessons/1-math/g1t1/m0819.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "جاهز؟",
+     "say": "يلّا على الاختبار!",
+     "emoji": "💪",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t1/m0583.mp3"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "مراجعة على الدرج",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "درج العمارة فيه خمسين درجة. يلّا نعدّ قفزي ونحن طالعين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u2-08-unit-test-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "اتنين، أربعة، ستّة، تمانية، عشرة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🪜",
+      "t": "2، 4، 6، 8، 10"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u2-08-unit-test-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "وشقّتنا اتنين وخمسين، أكبر من شقّة الجيران سبعة وأربعين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "t": "52"
+       },
+       {
+        "t": ">"
+       },
+       {
+        "t": "47"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "52 ... 47",
+      "options": [
+       {
+        "text": ">"
+       },
+       {
+        "text": "<"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-matht1-u2-08-unit-test-1"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u2-08-unit-test-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "وصلنا! جاهزين للامتحان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u2-08-unit-test-04"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "missing",
+    "prompt": "اكتب العدد المفقود",
+    "seq": [
+     26,
+     28,
+     30,
+     32,
+     34
+    ],
+    "hide": [
+     2
+    ],
+    "id": "g1ma1-test-q-1",
+    "audio": "/lessons/1-math/g1t1/m0177.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "missing",
+    "prompt": "اكتب العدد المفقود",
+    "seq": [
+     40,
+     45,
+     50,
+     55
+    ],
+    "hide": [
+     3
+    ],
+    "id": "g1ma1-test-q-2",
+    "audio": "/lessons/1-math/g1t1/m0177.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "قارن",
+    "a": 25,
+    "b": 21,
+    "symbols": true,
+    "id": "g1ma1-test-cmp-1",
+    "audio": "/lessons/1-math/g1t1/m0714.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "قارن",
+    "a": 84,
+    "b": 94,
+    "symbols": true,
+    "id": "g1ma1-test-cmp-2",
+    "audio": "/lessons/1-math/g1t1/m0714.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "قارن",
+    "a": 97,
+    "b": 97,
+    "symbols": true,
+    "id": "g1ma1-test-cmp-3",
+    "audio": "/lessons/1-math/g1t1/m0714.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "قارن",
+    "a": 41,
+    "b": 44,
+    "symbols": true,
+    "id": "g1ma1-test-cmp-4",
+    "audio": "/lessons/1-math/g1t1/m0714.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّب تصاعدياً: 96 ، 36 ، 78",
+    "items": [
+     "36",
+     "78",
+     "96"
+    ],
+    "id": "g1ma1-test-ord-1",
+    "audio": "/lessons/1-math/g1t1/m0757.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّب تنازلياً: 89 ، 65 ، 90",
+    "items": [
+     "90",
+     "89",
+     "65"
+    ],
+    "id": "g1ma1-test-ord-2",
+    "audio": "/lessons/1-math/g1t1/m0758.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "جمعت عبير 21 صدفة من شاطئ العقبة، وجمعت أختها 27 صدفة. أيّهما جمعت أكثر؟",
+    "options": [
+     {
+      "text": "عبير",
+      "audio": "/lessons/1-math/g1t1/m0821.mp3"
+     },
+     {
+      "text": "أختها",
+      "audio": "/lessons/1-math/g1t1/m0822.mp3"
+     }
+    ],
+    "answer": 1,
+    "id": "g1ma1-test-word-1",
+    "audio": "/lessons/1-math/g1t1/m0820.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "وفّر أحمد 85 قرشاً، وسهاد 70، ويوسف 90. رتّب ما وفّروه من الأكثر إلى الأقل",
+    "items": [
+     "90",
+     "85",
+     "70"
+    ],
+    "id": "g1ma1-test-word-2",
+    "audio": "/lessons/1-math/g1t1/m0823.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "تدريبٌ على الاختباراتِ الدوليّة.",
+   "title": "تَدْريبٌ عَلى الِاخْتِباراتِ الدَّوْلِيَّةِ",
+   "emoji": "🌍",
+   "audio": "/lessons/1-math/g1t1/m0591.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أحوّط العدد الأصغر من 71:",
+    "options": [
+     {
+      "text": "72",
+      "audio": "/lessons/1-math/g1t1/m0388.mp3"
+     },
+     {
+      "text": "69",
+      "audio": "/lessons/1-math/g1t1/m0575.mp3"
+     },
+     {
+      "text": "81",
+      "audio": "/lessons/1-math/g1t1/m0443.mp3"
+     },
+     {
+      "text": "73",
+      "audio": "/lessons/1-math/g1t1/m0825.mp3"
+     }
+    ],
+    "answer": 1,
+    "id": "g1ma1-test-intl-1",
+    "audio": "/lessons/1-math/g1t1/m0824.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "العدد التالي للعدد 57 هو:",
+    "options": [
+     {
+      "text": "56",
+      "audio": "/lessons/1-math/g1t1/m0827.mp3"
+     },
+     {
+      "text": "58",
+      "audio": "/lessons/1-math/g1t1/m0455.mp3"
+     },
+     {
+      "text": "59",
+      "audio": "/lessons/1-math/g1t1/m0828.mp3"
+     },
+     {
+      "text": "60",
+      "audio": "/lessons/1-math/g1t1/m0829.mp3"
+     }
+    ],
+    "answer": 1,
+    "id": "g1ma1-test-intl-2",
+    "audio": "/lessons/1-math/g1t1/m0826.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أسئلةٌ تراكميّة.",
+   "title": "أَسْئِلَةٌ تَراكُمِيَّةٌ",
+   "emoji": "🔁",
+   "audio": "/lessons/1-math/g1t1/m0830.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم عشرة؟",
+    "answer": 8,
+    "model": 84,
+    "id": "g1ma1-test-cum-1",
+    "audio": "/lessons/1-math/g1t1/m0302.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم آحاداً؟",
+    "answer": 5,
+    "model": 65,
+    "id": "g1ma1-test-cum-2",
+    "audio": "/lessons/1-math/g1t1/m0342.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 70,
+    "expr": "71 = ? + 1",
+    "id": "g1ma1-test-cum-3",
+    "audio": "/lessons/1-math/g1t1/m0831.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 8,
+    "expr": "98 = 90 + ?",
+    "id": "g1ma1-test-cum-4",
+    "audio": "/lessons/1-math/g1t1/m0832.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "12: زوجي أم فردي؟",
+    "options": [
+     {
+      "text": "زوجي",
+      "audio": "/lessons/1-math/g1t1/m0481.mp3"
+     },
+     {
+      "text": "فردي",
+      "audio": "/lessons/1-math/g1t1/m0482.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ma1-test-cum-5",
+    "audio": "/lessons/1-math/g1t1/m0833.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-math-t1-u2-08-unit-test-pop0",
+    "rounds": [
+     {
+      "q": "جمعت عبير 21 صدفة من شاطئ العقبة، وجمعت أختها 27 صدفة. أيّهما جمعت أكثر؟",
+      "options": [
+       "عبير",
+       "أختها"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "أحوّط العدد الأصغر من 71:",
+      "options": [
+       "72",
+       "69",
+       "81",
+       "73"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "العدد التالي للعدد 57 هو:",
+      "options": [
+       "56",
+       "58",
+       "59",
+       "60"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "12: زوجي أم فردي؟",
+      "options": [
+       "زوجي",
+       "فردي"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "قدّر عدد النقاط",
+      "options": [
+       "10 تقريباً",
+       "40 تقريباً"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار نهاية الوحدة 2",
+   "pass": 70,
+   "questions": [
+    {
+     "type": "compare",
+     "prompt": "قارن",
+     "a": 63,
+     "b": 36,
+     "symbols": true,
+     "id": "g1ma1-test-quiz-1",
+     "audio": "/lessons/1-math/g1t1/m0714.mp3"
+    },
+    {
+     "type": "missing",
+     "prompt": "عُدَّ بالعشرات",
+     "seq": [
+      10,
+      20,
+      30,
+      40,
+      50
+     ],
+     "hide": [
+      3,
+      4
+     ],
+     "id": "g1ma1-test-quiz-2",
+     "audio": "/lessons/1-math/g1t1/m0834.mp3"
+    },
+    {
+     "type": "number",
+     "prompt": "العدد الواقع بينهما",
+     "answer": 50,
+     "expr": "49 , ? , 51",
+     "id": "g1ma1-test-quiz-3",
+     "audio": "/lessons/1-math/g1t1/m0835.mp3"
+    },
+    {
+     "type": "order",
+     "prompt": "رتّب تصاعدياً",
+     "items": [
+      "14",
+      "41",
+      "44"
+     ],
+     "id": "g1ma1-test-quiz-4",
+     "audio": "/lessons/1-math/g1t1/m0628.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "قدّر عدد النقاط",
+     "options": [
+      {
+       "text": "10 تقريباً",
+       "audio": "/lessons/1-math/g1t1/m0775.mp3"
+      },
+      {
+       "text": "40 تقريباً",
+       "audio": "/lessons/1-math/g1t1/m0788.mp3"
+      }
+     ],
+     "answer": 0,
+     "emoji": "🔴🔴🔴🔴🔴🔴🔴🔴🔴",
+     "id": "g1ma1-test-quiz-5",
+     "audio": "/lessons/1-math/g1t1/m0836.mp3"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "مشروع الوحدة «نماذج الأعداد»: اصنعا معاً طبق العدّ القفزي من طبق ورقيّ ومشابك، وخطّ أعداد من ملاقط خشبية، واستعملاهما للعدّ القفزي والعدد السابق والتالي.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: مشروع الوحدة «نماذج الأعداد»: اصنعا معاً طبق العدّ القفزي من طبق ورقيّ ومشابك، وخطّ أعداد من ملاقط خشبية، واستعملاهما للعدّ القفزي والعدد السابق والتالي.",
+   "audio": "/lessons/1-math/g1t1/m0837.mp3"
+  },
+  {
+   "type": "say",
+   "text": "مبروك! أنهيت الوحدة الثانية. الوحدة الجاية: الجمع! ➕",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t1/m0838.mp3"
+  }
+ ]
+}

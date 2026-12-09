@@ -11,6 +11,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
     <AppShell
       nav={[
         { href: "/admin", label: t("المدارس", "Schools") },
+        { href: "/admin/library", label: t("مكتبة الدروس", "Lesson library") },
         { href: "/admin/content", label: t("المحتوى", "Content") },
         { href: "/admin/inquiries", label: t("طلبات العروض", "Demo requests") },
       ]}

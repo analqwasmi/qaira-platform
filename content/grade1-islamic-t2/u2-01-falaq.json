@@ -1,0 +1,1022 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يتلو سورة الفلق تلاوة سليمة ويحفظها غيباً.",
+  "يبيّن معاني المفردات: الفلق، غاسق، وقب، النفّاثات.",
+  "يستعيذ بالله تعالى من كلّ شرّ ويتمنّى الخير للآخرين."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا يا بطل! اليوم رح نتعلّم سورة بنقرأها الصبح والمسا عشان الله يحمينا: سورة الفلق.",
+   "title": "سُورَةُ الْفَلَقِ",
+   "emoji": "📖",
+   "dialect": "jo",
+   "audio": "/lessons/1-islamic/g1t2/i0206.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: سورة الفلق",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "سورة الفلق",
+     "say": "يلّا نتفرّج ونتعرّف على سورة الفلق!",
+     "emoji": "🎬",
+     "dialect": "jo",
+     "audio": "/lessons/1-islamic/g1t2/i0207.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "الفَلَق: الصُّبح",
+     "say": "الفلقُ هو الصّبح. نلجأُ إلى ربِّ الصّبحِ ليحميَنا.",
+     "emoji": "🌅",
+     "stop": {
+      "id": "g1is2-falaq-v1",
+      "type": "choice",
+      "prompt": "معنى «الفلق»:",
+      "options": [
+       {
+        "emoji": "🌅",
+        "text": "الصُّبْحُ",
+        "audio": "/lessons/1-islamic/g1t2/i0213.mp3"
+       },
+       {
+        "emoji": "🌑",
+        "text": "اللَّيْلُ",
+        "audio": "/lessons/1-islamic/g1t2/i0214.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-islamic/g1t2/i0212.mp3"
+     },
+     "audio": "/lessons/1-islamic/g1t2/i0208.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "من شرِّ ما خلق",
+     "say": "نحتمي باللهِ من شرِّ المخلوقاتِ الضارّة.",
+     "emoji": "🦂",
+     "audio": "/lessons/1-islamic/g1t2/i0209.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "غاسقٌ إذا وقب",
+     "say": "الغاسقُ: اللّيلُ المظلم، ووقبَ: دخلَ ظلامُه.",
+     "emoji": "🌑",
+     "stop": {
+      "id": "g1is2-falaq-v2",
+      "type": "choice",
+      "prompt": "معنى «غاسق»:",
+      "options": [
+       {
+        "text": "اللَّيْلُ الْمُظْلِمُ",
+        "audio": "/lessons/1-islamic/g1t2/i0216.mp3"
+       },
+       {
+        "text": "النَّهَارُ",
+        "audio": "/lessons/1-islamic/g1t2/i0217.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-islamic/g1t2/i0215.mp3"
+     },
+     "audio": "/lessons/1-islamic/g1t2/i0210.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "من شرِّ حاسد",
+     "say": "ونحتمي باللهِ ممّن يتمنّى للناسِ الشرّ.",
+     "emoji": "🤲",
+     "audio": "/lessons/1-islamic/g1t2/i0211.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "برافو عليك!",
+     "say": "برافو! يلّا نسمع السورة ونحفظها.",
+     "emoji": "👏",
+     "dialect": "jo",
+     "audio": "/lessons/1-islamic/g1t2/i0007.mp3"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "قبل النوم",
+   "shots": [
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ماما، أنا خايفة من العتمة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t2-u2-01-falaq-01"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "لا تخافي حبيبتي. منقرأ سورة الفلق، ومنلجأ لله يحمينا من كل شرّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌙",
+      "t": "نستعيذُ بالله"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t2-u2-01-falaq-02"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "والله أقوى من كل إشي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t2-u2-01-falaq-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "بمين منحتمي من الشرّ؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "بمَن نستعيذُ من الشرّ؟",
+      "options": [
+       {
+        "text": "باللهِ تعالى"
+       },
+       {
+        "text": "بالضوء فقط"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-islamict2-u2-01-falaq-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t2-u2-01-falaq-04"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "صرت مرتاحة. تصبحوا على خير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t2-u2-01-falaq-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "يلجأُ المسلمُ إلى اللهِ تعالى؛ ليحميَهُ من كلِّ شرٍّ وأذى.",
+   "title": "الْفِكْرَةُ الرَّئِيسَةُ",
+   "emoji": "💡",
+   "audio": "/lessons/1-islamic/g1t2/i0218.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّب الحروفَ لتكوّنَ اسمَ سورةٍ من القرآن الكريم",
+    "items": [
+     "الْ",
+     "فَ",
+     "لَ",
+     "قُ"
+    ],
+    "id": "g1is2-falaq-letters",
+    "audio": "/lessons/1-islamic/g1t2/i0219.mp3",
+    "itemsAudio": [
+     "/lessons/1-islamic/g1t2/i0153.mp3",
+     "/lessons/1-islamic/g1t2/i0220.mp3",
+     "/lessons/1-islamic/g1t2/i0221.mp3",
+     "/lessons/1-islamic/g1t2/i0222.mp3"
+    ]
+   }
+  },
+  {
+   "type": "quran",
+   "surah": 113,
+   "name": "الفلق",
+   "ayahs": [
+    {
+     "s": 113,
+     "a": 1,
+     "text": "قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ"
+    },
+    {
+     "s": 113,
+     "a": 2,
+     "text": "مِن شَرِّ مَا خَلَقَ"
+    },
+    {
+     "s": 113,
+     "a": 3,
+     "text": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ"
+    },
+    {
+     "s": 113,
+     "a": 4,
+     "text": "وَمِن شَرِّ ٱلنَّفَّـٰثَٰتِ فِي ٱلۡعُقَدِ"
+    },
+    {
+     "s": 113,
+     "a": 5,
+     "text": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ"
+    }
+   ],
+   "mode": "listen"
+  },
+  {
+   "type": "say",
+   "text": "أَعُوذُ: أحتمي.\nالْفَلَقِ: الصُّبح.\nغَاسِقٍ: اللّيلُ المظلم.\nوَقَبَ: دخلَ ظلامُه.\nالنَّفَّاثَاتِ: الذين يعملونَ الشرّ.",
+   "title": "الْمُفْرَدَاتُ وَالتَّرَاكِيبُ",
+   "emoji": "📚",
+   "audio": "/lessons/1-islamic/g1t2/i0223.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "صِلِ الكلمةَ بمعناها",
+    "pairs": [
+     [
+      "أَعُوذُ",
+      "أَحْتَمِي"
+     ],
+     [
+      "الْفَلَقُ",
+      "الصُّبْحُ"
+     ],
+     [
+      "غَاسِقٌ",
+      "اللَّيْلُ الْمُظْلِمُ"
+     ],
+     [
+      "وَقَبَ",
+      "دَخَلَ ظَلَامُهُ"
+     ]
+    ],
+    "id": "g1is2-falaq-vocab",
+    "audio": "/lessons/1-islamic/g1t2/i0019.mp3",
+    "pairsAudio": [
+     [
+      "/lessons/1-islamic/g1t2/i0224.mp3",
+      "/lessons/1-islamic/g1t2/i0225.mp3"
+     ],
+     [
+      "/lessons/1-islamic/g1t2/i0226.mp3",
+      "/lessons/1-islamic/g1t2/i0213.mp3"
+     ],
+     [
+      "/lessons/1-islamic/g1t2/i0227.mp3",
+      "/lessons/1-islamic/g1t2/i0216.mp3"
+     ],
+     [
+      "/lessons/1-islamic/g1t2/i0228.mp3",
+      "/lessons/1-islamic/g1t2/i0229.mp3"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "صِلِ الكلمةَ بالصورةِ المناسبة",
+    "pairs": [
+     [
+      "الْفَلَقُ",
+      "🌅"
+     ],
+     [
+      "غَاسِقٌ",
+      "🌑"
+     ]
+    ],
+    "id": "g1is2-falaq-pics",
+    "audio": "/lessons/1-islamic/g1t2/i0230.mp3",
+    "pairsAudio": [
+     [
+      "/lessons/1-islamic/g1t2/i0226.mp3",
+      null
+     ],
+     [
+      "/lessons/1-islamic/g1t2/i0227.mp3",
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "text": "﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ﴾\nنحتمي باللهِ تعالى، ونلجأُ إليه في جميعِ الأوقات، من شرِّ المخلوقاتِ الضارّة.",
+   "title": "أَوَّلًا: نَلْجَأُ إِلَى اللهِ",
+   "emoji": "🛡️",
+   "say": "أوّلاً: نحتمي باللهِ تعالى، ونلجأُ إليه في جميعِ الأوقات، من شرِّ المخلوقاتِ الضارّة.",
+   "audio": "/lessons/1-islamic/g1t2/i0231.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ هذه المخلوقاتِ قد تؤذينا؟",
+    "options": [
+     {
+      "emoji": "🦂",
+      "text": "الْعَقْرَبُ",
+      "audio": "/lessons/1-islamic/g1t2/i0233.mp3"
+     },
+     {
+      "emoji": "🐰",
+      "text": "الْأَرْنَبُ",
+      "audio": "/lessons/1-islamic/g1t2/i0234.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is2-falaq-harm-1",
+    "audio": "/lessons/1-islamic/g1t2/i0232.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ هذه المخلوقاتِ قد تؤذينا؟",
+    "options": [
+     {
+      "emoji": "🐰",
+      "text": "الْأَرْنَبُ",
+      "audio": "/lessons/1-islamic/g1t2/i0234.mp3"
+     },
+     {
+      "emoji": "🐺",
+      "text": "الضَّبْعُ",
+      "audio": "/lessons/1-islamic/g1t2/i0235.mp3"
+     }
+    ],
+    "answer": 1,
+    "id": "g1is2-falaq-harm-2",
+    "audio": "/lessons/1-islamic/g1t2/i0232.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "عندما يأتي الليل، ماذا أفعلُ بالباب؟",
+    "options": [
+     {
+      "emoji": "🚪",
+      "text": "أُغْلِقُهُ",
+      "audio": "/lessons/1-islamic/g1t2/i0237.mp3"
+     },
+     {
+      "emoji": "🌙",
+      "text": "أَتْرُكُهُ مَفْتُوحًا",
+      "audio": "/lessons/1-islamic/g1t2/i0238.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is2-falaq-door",
+    "audio": "/lessons/1-islamic/g1t2/i0236.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "﴿وَمِن شَرِّ ٱلنَّفَّـٰثَٰتِ فِي ٱلۡعُقَدِ ۝ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ﴾\nنحتمي باللهِ تعالى ممّن يؤذي الناس، وممّن يتمنّى لهم الشرّ.",
+   "title": "ثَانِيًا: نَحْتَمِي بِاللهِ مِنَ الْأَذَى",
+   "emoji": "🤲",
+   "say": "ثانياً: نحتمي باللهِ تعالى ممّن يؤذي الناس، وممّن يتمنّى لهم الشرّ.",
+   "audio": "/lessons/1-islamic/g1t2/i0239.mp3"
+  },
+  {
+   "type": "say",
+   "text": "ذهبَ حمزةُ لزيارةِ صديقِه مازن، فوجدَ معه لعبةً جديدة، فلعبَ معه، وتمنّى له دوامَ النعمةِ والسعادة، وقال: ما شاءَ الله!",
+   "title": "أُعَبِّرُ عَنْ رَأْيِي",
+   "emoji": "🧸",
+   "audio": "/lessons/1-islamic/g1t2/i0240.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما رأيُك في سلوكِ حمزة؟",
+    "options": [
+     {
+      "emoji": "👍",
+      "text": "سُلُوكٌ جَمِيلٌ",
+      "audio": "/lessons/1-islamic/g1t2/i0242.mp3"
+     },
+     {
+      "emoji": "👎",
+      "text": "سُلُوكٌ خَاطِئٌ",
+      "audio": "/lessons/1-islamic/g1t2/i0243.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is2-falaq-hamza",
+    "audio": "/lessons/1-islamic/g1t2/i0241.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "إذا رأيتُ شيئاً يُعجبُني أقول:",
+    "options": [
+     {
+      "text": "مَا شَاءَ اللهُ",
+      "audio": "/lessons/1-islamic/g1t2/i0245.mp3"
+     },
+     {
+      "text": "لِمَاذَا لَيْسَ لِي؟",
+      "audio": "/lessons/1-islamic/g1t2/i0246.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is2-falaq-mashallah",
+    "audio": "/lessons/1-islamic/g1t2/i0244.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "كم شيئاً نستعيذُ باللهِ منه في سورةِ الفلق؟ (شرُّ ما خلق، الغاسق، النفّاثات، الحاسد)",
+    "options": [
+     {
+      "text": "٢",
+      "audio": "/lessons/1-islamic/g1t2/i0039.mp3"
+     },
+     {
+      "text": "٤",
+      "audio": "/lessons/1-islamic/g1t2/i0041.mp3"
+     },
+     {
+      "text": "٦",
+      "audio": "/lessons/1-islamic/g1t2/i0248.mp3"
+     }
+    ],
+    "answer": 1,
+    "id": "g1is2-falaq-math",
+    "audio": "/lessons/1-islamic/g1t2/i0247.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "هلّق دورك! اسمع كلّ آية من سورة الفلق وردّدها بعد القارئ بصوت واضح.",
+   "title": "أَسْتَمِعُ وَأُرَدِّدُ",
+   "emoji": "🗣️",
+   "dialect": "jo",
+   "audio": "/lessons/1-islamic/g1t2/i0249.mp3"
+  },
+  {
+   "type": "quran",
+   "surah": 113,
+   "name": "الفلق",
+   "ayahs": [
+    {
+     "s": 113,
+     "a": 1,
+     "text": "قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ"
+    },
+    {
+     "s": 113,
+     "a": 2,
+     "text": "مِن شَرِّ مَا خَلَقَ"
+    },
+    {
+     "s": 113,
+     "a": 3,
+     "text": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ"
+    },
+    {
+     "s": 113,
+     "a": 4,
+     "text": "وَمِن شَرِّ ٱلنَّفَّـٰثَٰتِ فِي ٱلۡعُقَدِ"
+    },
+    {
+     "s": 113,
+     "a": 5,
+     "text": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ"
+    }
+   ],
+   "mode": "repeat",
+   "title": "أُرَدِّدُ: سُورَةُ الفلق"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "recite",
+    "prompt": "اتلُ الآيات (١–٣) وأنت تنظر إليها",
+    "ayahs": [
+     {
+      "s": 113,
+      "a": 1,
+      "text": "قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ"
+     },
+     {
+      "s": 113,
+      "a": 2,
+      "text": "مِن شَرِّ مَا خَلَقَ"
+     },
+     {
+      "s": 113,
+      "a": 3,
+      "text": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ"
+     }
+    ],
+    "hidden": false,
+    "review": false,
+    "id": "g1is2-falaq-rec-1",
+    "audio": "/lessons/1-islamic/g1t2/i0250.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "recite",
+    "prompt": "اتلُ الآيات (٤–٥)",
+    "ayahs": [
+     {
+      "s": 113,
+      "a": 4,
+      "text": "وَمِن شَرِّ ٱلنَّفَّـٰثَٰتِ فِي ٱلۡعُقَدِ"
+     },
+     {
+      "s": 113,
+      "a": 5,
+      "text": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ"
+     }
+    ],
+    "hidden": false,
+    "review": false,
+    "id": "g1is2-falaq-rec-2",
+    "audio": "/lessons/1-islamic/g1t2/i0251.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّب آيات السورة كما في المصحف",
+    "items": [
+     "قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ",
+     "مِن شَرِّ مَا خَلَقَ",
+     "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+     "وَمِن شَرِّ ٱلنَّفَّـٰثَٰتِ فِي ٱلۡعُقَدِ"
+    ],
+    "quran": true,
+    "id": "g1is2-falaq-order",
+    "audio": "/lessons/1-islamic/g1t2/i0045.mp3",
+    "itemsAudio": [
+     "/lessons/quran/113001.mp3",
+     "/lessons/quran/113002.mp3",
+     "/lessons/quran/113003.mp3",
+     "/lessons/quran/113004.mp3"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "أكمل الآية الكريمة",
+    "sentence": "قُلۡ أَعُوذُ بِرَبِّ ___",
+    "options": [
+     "ٱلنَّاسِ",
+     "ٱلۡفَلَقِ"
+    ],
+    "answer": 1,
+    "quran": true,
+    "id": "g1is2-falaq-fill-1",
+    "audio": "/lessons/1-islamic/g1t2/i0046.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "أكمل الآية الكريمة",
+    "sentence": "وَمِن شَرِّ ___ إِذَا وَقَبَ",
+    "options": [
+     "حَاسِدٍ",
+     "غَاسِقٍ"
+    ],
+    "answer": 1,
+    "quran": true,
+    "id": "g1is2-falaq-fill-2",
+    "audio": "/lessons/1-islamic/g1t2/i0046.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "أكمل الآية الكريمة",
+    "sentence": "وَمِن شَرِّ حَاسِدٍ إِذَا ___",
+    "options": [
+     "حَسَدَ",
+     "وَقَبَ"
+    ],
+    "answer": 0,
+    "quran": true,
+    "id": "g1is2-falaq-fill-3",
+    "audio": "/lessons/1-islamic/g1t2/i0046.mp3",
+    "optionsAudio": [
+     null,
+     "/lessons/1-islamic/g1t2/i0228.mp3"
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "text": "يلّا نحفظ! اختار «أحفظ»، واخفي الكلمات شوي شوي، ولمّا تنسى كلمة المسها.",
+   "title": "أَحْفَظُ السُّورَةَ",
+   "emoji": "🧠",
+   "dialect": "jo",
+   "audio": "/lessons/1-islamic/g1t2/i0047.mp3"
+  },
+  {
+   "type": "quran",
+   "surah": 113,
+   "name": "الفلق",
+   "ayahs": [
+    {
+     "s": 113,
+     "a": 1,
+     "text": "قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ"
+    },
+    {
+     "s": 113,
+     "a": 2,
+     "text": "مِن شَرِّ مَا خَلَقَ"
+    },
+    {
+     "s": 113,
+     "a": 3,
+     "text": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ"
+    },
+    {
+     "s": 113,
+     "a": 4,
+     "text": "وَمِن شَرِّ ٱلنَّفَّـٰثَٰتِ فِي ٱلۡعُقَدِ"
+    },
+    {
+     "s": 113,
+     "a": 5,
+     "text": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ"
+    }
+   ],
+   "mode": "memorize",
+   "title": "أَحْفَظُ: سُورَةُ الفلق"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "recite",
+    "prompt": "اتلُ سورة الفلق غيباً",
+    "ayahs": [
+     {
+      "s": 113,
+      "a": 1,
+      "text": "قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ"
+     },
+     {
+      "s": 113,
+      "a": 2,
+      "text": "مِن شَرِّ مَا خَلَقَ"
+     },
+     {
+      "s": 113,
+      "a": 3,
+      "text": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ"
+     },
+     {
+      "s": 113,
+      "a": 4,
+      "text": "وَمِن شَرِّ ٱلنَّفَّـٰثَٰتِ فِي ٱلۡعُقَدِ"
+     },
+     {
+      "s": 113,
+      "a": 5,
+      "text": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ"
+     }
+    ],
+    "hidden": true,
+    "review": false,
+    "id": "g1is2-falaq-rec-all",
+    "audio": "/lessons/1-islamic/g1t2/i0252.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أستعيذُ باللهِ تعالى من كلِّ شرّ، وأقرأُ سورةَ الفلقِ في الصباحِ والمساء.",
+   "title": "أَسْمُو بِقِيَمِي",
+   "emoji": "🏆",
+   "audio": "/lessons/1-islamic/g1t2/i0253.mp3"
+  },
+  {
+   "type": "say",
+   "text": "برافو عليك! اقرأ سورة الفلق الصبح والمسا، والله يحميك.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo",
+   "audio": "/lessons/1-islamic/g1t2/i0254.mp3"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-islamic-t2-u2-01-falaq-pop0",
+    "rounds": [
+     {
+      "q": "أيُّ هذه المخلوقاتِ قد تؤذينا؟",
+      "options": [
+       "🦂 الْعَقْرَبُ",
+       "🐰 الْأَرْنَبُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "عندما يأتي الليل، ماذا أفعلُ بالباب؟",
+      "options": [
+       "🚪 أُغْلِقُهُ",
+       "🌙 أَتْرُكُهُ مَفْتُوحًا"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ما رأيُك في سلوكِ حمزة؟",
+      "options": [
+       "👍 سُلُوكٌ جَمِيلٌ",
+       "👎 سُلُوكٌ خَاطِئٌ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "إذا رأيتُ شيئاً يُعجبُني أقول:",
+      "options": [
+       "مَا شَاءَ اللهُ",
+       "لِمَاذَا لَيْسَ لِي؟"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "كم شيئاً نستعيذُ باللهِ منه في سورةِ الفلق؟ (شرُّ ما خلق، الغاسق، النفّاثات، الحاسد)",
+      "options": [
+       "٢",
+       "٤",
+       "٦"
+      ],
+      "answer": 1
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-islamic-t2-u2-01-falaq-memory1",
+    "pairs": [
+     [
+      "أَعُوذُ",
+      "أَحْتَمِي"
+     ],
+     [
+      "الْفَلَقُ",
+      "الصُّبْحُ"
+     ],
+     [
+      "غَاسِقٌ",
+      "اللَّيْلُ الْمُظْلِمُ"
+     ],
+     [
+      "وَقَبَ",
+      "دَخَلَ ظَلَامُهُ"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: سورة الفلق",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "نستعيذُ باللهِ تعالى من…",
+     "options": [
+      {
+       "text": "الشَّرِّ",
+       "audio": "/lessons/1-islamic/g1t2/i0256.mp3"
+      },
+      {
+       "text": "الْخَيْرِ",
+       "audio": "/lessons/1-islamic/g1t2/i0257.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1is2-falaq-quiz-1",
+     "audio": "/lessons/1-islamic/g1t2/i0255.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "معنى «الفَلَق»:",
+     "options": [
+      {
+       "text": "الصُّبْحُ",
+       "audio": "/lessons/1-islamic/g1t2/i0213.mp3"
+      },
+      {
+       "text": "اللَّيْلُ",
+       "audio": "/lessons/1-islamic/g1t2/i0214.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1is2-falaq-quiz-2",
+     "audio": "/lessons/1-islamic/g1t2/i0258.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "معنى «وَقَبَ» في قوله: ﴿وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ﴾",
+     "options": [
+      {
+       "text": "دَخَلَ ظَلَامُهُ",
+       "audio": "/lessons/1-islamic/g1t2/i0229.mp3"
+      },
+      {
+       "text": "دَخَلَ نُورُهُ",
+       "audio": "/lessons/1-islamic/g1t2/i0260.mp3"
+      }
+     ],
+     "answer": 0,
+     "say": "ما معنى كلمةِ «وقب»؟",
+     "id": "g1is2-falaq-quiz-3",
+     "audio": "/lessons/1-islamic/g1t2/i0259.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "نحتمي باللهِ تعالى ممّن يتمنّى…",
+     "options": [
+      {
+       "text": "زَوَالَ النِّعْمَةِ عَنِ الْآخَرِينَ",
+       "audio": "/lessons/1-islamic/g1t2/i0262.mp3"
+      },
+      {
+       "text": "الْخَيْرَ لِلْآخَرِينَ",
+       "audio": "/lessons/1-islamic/g1t2/i0263.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1is2-falaq-quiz-4",
+     "audio": "/lessons/1-islamic/g1t2/i0261.mp3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "نقرأُ سورةَ الفلقِ في الصباحِ والمساء",
+     "answer": true,
+     "id": "g1is2-falaq-quiz-5",
+     "audio": "/lessons/1-islamic/g1t2/i0264.mp3"
+    }
+   ]
+  }
+ ]
+}

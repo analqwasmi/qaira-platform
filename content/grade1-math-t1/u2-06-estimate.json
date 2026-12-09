@@ -1,0 +1,624 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يقدّر عدد مجموعة من الأشياء بتحويط عشرة"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلين! بالمرطبان حلوى كتير. ما بدنا نعدّها وحدة وحدة، بدنا نقدّر: تقريباً كم؟ 🍬",
+   "title": "التَّقْديرُ",
+   "emoji": "🫙",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t1/m0765.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: التقدير",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "التقدير",
+     "say": "يلّا نتفرّج! كيف نقدّرُ عدداً كبيراً من الأشياء؟",
+     "emoji": "🫙",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t1/m0766.mp3"
+    },
+    {
+     "kind": "frame",
+     "n": 10,
+     "say": "أحوّطُ عشرةً منها أوّلاً.",
+     "dur": 6.0,
+     "emoji": "🌸",
+     "audio": "/lessons/1-math/g1t1/m0767.mp3"
+    },
+    {
+     "kind": "frame",
+     "n": 30,
+     "say": "ثمّ أنظرُ: كم عشرةً تقريباً؟ ثلاثُ عشرات. إذن: ثلاثون وردة تقريباً.",
+     "dur": 15.0,
+     "text": "30 تقريباً",
+     "stop": {
+      "id": "g1ma1-estimate-v1",
+      "type": "choice",
+      "prompt": "التقدير هو:",
+      "options": [
+       {
+        "text": "عدّ كلّ شيء بدقّة",
+        "audio": "/lessons/1-math/g1t1/m0771.mp3"
+       },
+       {
+        "text": "عدد قريب من العدد الحقيقي",
+        "audio": "/lessons/1-math/g1t1/m0772.mp3"
+       }
+      ],
+      "answer": 1,
+      "audio": "/lessons/1-math/g1t1/m0770.mp3"
+     },
+     "emoji": "🌸",
+     "audio": "/lessons/1-math/g1t1/m0768.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "أحسنت!",
+     "say": "برافو! التقدير يعني تقريباً.",
+     "emoji": "🌟",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t1/m0769.mp3"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "ورد الحديقة",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "شوفوا الورد! قدّيش تقريباً في وردة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u2-06-estimate-01"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "بعدّ عشرة أول وبحوّطهم بإيدي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌷",
+      "t": "10"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u2-06-estimate-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "والباقي متل هاي المجموعة تقريباً مرّتين كمان. يعني تلاتين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌷",
+      "t": "≈ 30"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u2-06-estimate-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "التقدير يعني تقريباً، مش بالزبط.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "التقديرُ يعني:",
+      "options": [
+       {
+        "text": "العدد بالضبط"
+       },
+       {
+        "text": "العدد تقريباً"
+       }
+      ],
+      "answer": 1,
+      "id": "life-g1-matht1-u2-06-estimate-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u2-06-estimate-04"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "ومرّة تانية بنعدّ بالزبط!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u2-06-estimate-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "كم قطعةَ حلوى تقريباً في الوعاءِ الزجاجيّ؟ 🫙🍬",
+   "title": "أَسْتَكْشِفُ",
+   "emoji": "🔎",
+   "audio": "/lessons/1-math/g1t1/m0773.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "كم قطعة حلوى تقريباً؟",
+    "options": [
+     {
+      "text": "10 تقريباً",
+      "audio": "/lessons/1-math/g1t1/m0775.mp3"
+     },
+     {
+      "text": "50 تقريباً",
+      "audio": "/lessons/1-math/g1t1/m0776.mp3"
+     }
+    ],
+    "answer": 1,
+    "emoji": "🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬",
+    "id": "g1ma1-estimate-explore-1",
+    "audio": "/lessons/1-math/g1t1/m0774.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "لكي أقدّرَ عددَ مجموعةٍ من الأشياء، أحوّطُ 10 منها، ثمّ أنظرُ كم عشرةً تقريباً في المجموعة كلِّها.",
+   "title": "أَتَعَلَّمُ",
+   "emoji": "✏️",
+   "audio": "/lessons/1-math/g1t1/m0777.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "tapcount",
+    "prompt": "أحوّط 10 ورود: المس 10 فقط",
+    "emoji": "🌸",
+    "n": 10,
+    "total": 30,
+    "say": "المس عشرة فقط.",
+    "id": "g1ma1-estimate-learn-1",
+    "audio": "/lessons/1-math/g1t1/m0778.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "إذا كانت الورود 3 مجموعات من 10 تقريباً، فعددها:",
+    "options": [
+     {
+      "text": "10 تقريباً",
+      "audio": "/lessons/1-math/g1t1/m0775.mp3"
+     },
+     {
+      "text": "30 تقريباً",
+      "audio": "/lessons/1-math/g1t1/m0780.mp3"
+     },
+     {
+      "text": "60 تقريباً",
+      "audio": "/lessons/1-math/g1t1/m0781.mp3"
+     }
+    ],
+    "answer": 1,
+    "id": "g1ma1-estimate-learn-2",
+    "audio": "/lessons/1-math/g1t1/m0779.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "كيف أقدّرُ عددَ مجموعةٍ من الأشياء؟ أجمعُ عشرةً، ثمّ أقارنُ بقيّةَ المجموعةِ بها.",
+   "title": "أَتَحَدَّثُ",
+   "emoji": "🗣️",
+   "audio": "/lessons/1-math/g1t1/m0782.mp3"
+  },
+  {
+   "type": "say",
+   "text": "أحوّطُ التقديرَ المناسب.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅",
+   "audio": "/lessons/1-math/g1t1/m0783.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "قدّر عدد الفراشات",
+    "options": [
+     {
+      "text": "20 تقريباً",
+      "audio": "/lessons/1-math/g1t1/m0785.mp3"
+     },
+     {
+      "text": "50 تقريباً",
+      "audio": "/lessons/1-math/g1t1/m0776.mp3"
+     }
+    ],
+    "answer": 0,
+    "emoji": "🦋🦋🦋🦋🦋🦋🦋🦋🦋🦋🦋🦋🦋🦋🦋🦋🦋🦋🦋🦋🦋",
+    "id": "g1ma1-estimate-check-1",
+    "audio": "/lessons/1-math/g1t1/m0784.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "قدّر عدد الكرز",
+    "options": [
+     {
+      "text": "30 تقريباً",
+      "audio": "/lessons/1-math/g1t1/m0780.mp3"
+     },
+     {
+      "text": "60 تقريباً",
+      "audio": "/lessons/1-math/g1t1/m0781.mp3"
+     }
+    ],
+    "answer": 1,
+    "emoji": "🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒🍒",
+    "id": "g1ma1-estimate-check-2",
+    "audio": "/lessons/1-math/g1t1/m0786.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "قدّر عدد الأزرار",
+    "options": [
+     {
+      "text": "20 تقريباً",
+      "audio": "/lessons/1-math/g1t1/m0785.mp3"
+     },
+     {
+      "text": "40 تقريباً",
+      "audio": "/lessons/1-math/g1t1/m0788.mp3"
+     }
+    ],
+    "answer": 1,
+    "emoji": "🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵",
+    "id": "g1ma1-estimate-check-3",
+    "audio": "/lessons/1-math/g1t1/m0787.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "تحدٍّ: أحوّطُ التقديرَ المناسبَ لعددِ حبّاتِ الفراولة في الصندوق.",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🧩",
+   "audio": "/lessons/1-math/g1t1/m0789.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "قدّر عدد الفراولة",
+    "options": [
+     {
+      "text": "20 تقريباً",
+      "audio": "/lessons/1-math/g1t1/m0785.mp3"
+     },
+     {
+      "text": "50 تقريباً",
+      "audio": "/lessons/1-math/g1t1/m0776.mp3"
+     }
+    ],
+    "answer": 0,
+    "emoji": "🍓🍓🍓🍓🍓🍓🍓🍓🍓🍓🍓🍓🍓🍓🍓🍓🍓🍓🍓",
+    "id": "g1ma1-estimate-problem-1",
+    "audio": "/lessons/1-math/g1t1/m0790.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t1/m0312.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "قدّر عدد النجوم",
+    "options": [
+     {
+      "text": "10 تقريباً",
+      "audio": "/lessons/1-math/g1t1/m0775.mp3"
+     },
+     {
+      "text": "40 تقريباً",
+      "audio": "/lessons/1-math/g1t1/m0788.mp3"
+     }
+    ],
+    "answer": 0,
+    "emoji": "⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐",
+    "id": "g1ma1-estimate-ex-1",
+    "audio": "/lessons/1-math/g1t1/m0791.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "قدّر عدد الأسماك",
+    "options": [
+     {
+      "text": "30 تقريباً",
+      "audio": "/lessons/1-math/g1t1/m0780.mp3"
+     },
+     {
+      "text": "70 تقريباً",
+      "audio": "/lessons/1-math/g1t1/m0793.mp3"
+     }
+    ],
+    "answer": 0,
+    "emoji": "🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟",
+    "id": "g1ma1-estimate-ex-2",
+    "audio": "/lessons/1-math/g1t1/m0792.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "التقدير يعطي عدداً قريباً من العدد الحقيقي",
+    "answer": true,
+    "id": "g1ma1-estimate-ex-3",
+    "audio": "/lessons/1-math/g1t1/m0794.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
+   "title": "جاهز للاختبار؟",
+   "emoji": "📝",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t1/m0031.mp3"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-math-t1-u2-06-estimate-pop0",
+    "rounds": [
+     {
+      "q": "كم قطعة حلوى تقريباً؟",
+      "options": [
+       "10 تقريباً",
+       "50 تقريباً"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "إذا كانت الورود 3 مجموعات من 10 تقريباً، فعددها:",
+      "options": [
+       "10 تقريباً",
+       "30 تقريباً",
+       "60 تقريباً"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "قدّر عدد الفراشات",
+      "options": [
+       "20 تقريباً",
+       "50 تقريباً"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "قدّر عدد الكرز",
+      "options": [
+       "30 تقريباً",
+       "60 تقريباً"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "قدّر عدد الأزرار",
+      "options": [
+       "20 تقريباً",
+       "40 تقريباً"
+      ],
+      "answer": 1
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار التقدير",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "قدّر عدد التفاحات",
+     "options": [
+      {
+       "text": "10 تقريباً",
+       "audio": "/lessons/1-math/g1t1/m0775.mp3"
+      },
+      {
+       "text": "30 تقريباً",
+       "audio": "/lessons/1-math/g1t1/m0780.mp3"
+      }
+     ],
+     "answer": 1,
+     "emoji": "🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎",
+     "id": "g1ma1-estimate-quiz-1",
+     "audio": "/lessons/1-math/g1t1/m0795.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "قدّر عدد البالونات",
+     "options": [
+      {
+       "text": "20 تقريباً",
+       "audio": "/lessons/1-math/g1t1/m0785.mp3"
+      },
+      {
+       "text": "60 تقريباً",
+       "audio": "/lessons/1-math/g1t1/m0781.mp3"
+      }
+     ],
+     "answer": 0,
+     "emoji": "🎈🎈🎈🎈🎈🎈🎈🎈🎈🎈🎈🎈🎈🎈🎈🎈🎈🎈🎈🎈🎈🎈",
+     "id": "g1ma1-estimate-quiz-2",
+     "audio": "/lessons/1-math/g1t1/m0796.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "لأقدّر، أحوّط أوّلاً:",
+     "options": [
+      {
+       "text": "10",
+       "audio": "/lessons/1-math/g1t1/m0188.mp3"
+      },
+      {
+       "text": "1",
+       "audio": "/lessons/1-math/g1t1/m0048.mp3"
+      },
+      {
+       "text": "100",
+       "audio": "/lessons/1-math/g1t1/m0798.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ma1-estimate-quiz-3",
+     "audio": "/lessons/1-math/g1t1/m0797.mp3"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "ضع أمام طفلك حفنة من الحبوب، ثمّ اطلب إليه تقدير عددها، ثمّ عدّاها معاً لتريا كم كان التقدير قريباً.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: ضع أمام طفلك حفنة من الحبوب، ثمّ اطلب إليه تقدير عددها، ثمّ عدّاها معاً لتريا كم كان التقدير قريباً.",
+   "audio": "/lessons/1-math/g1t1/m0799.mp3"
+  },
+  {
+   "type": "say",
+   "text": "برافو! صرت تقدّر بسرعة.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t1/m0800.mp3"
+  }
+ ]
+}

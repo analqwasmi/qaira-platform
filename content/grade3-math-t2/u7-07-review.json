@@ -1,0 +1,1215 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يراجع مفاهيم وحدة الضرب ويختبر فهمه"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! خلّصنا وحدة الضرب! يلّا نلعب «القفل والمفتاح»: كل قفل عليه مسألة ضرب، ومفتاحه هو الناتج.",
+   "title": "مُراجَعَةُ الْوَحْدَةِ: لِنَلْعَبْ مَعاً",
+   "emoji": "🔐",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: سباق الحارة",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "اليوم سباق الحارة! وكل شي بالسباق بدّنا نحسبه بالضرب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-07-review-01"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "المتسابقين 4 فرق، بكل فريق 20 واحد: 4 × 2 = 8، ومنضيف صفر: 80 متسابق.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "3 × 80 = …",
+      "options": [
+       {
+        "text": "240"
+       },
+       {
+        "text": "83"
+       },
+       {
+        "text": "2400"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-review-t2"
+     },
+     "prop": {
+      "kind": "mulz",
+      "a": 4,
+      "b": 20
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-07-review-02"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "والميّ: 7 كراتين، بكل كرتونة 28 قنينة. تقريباً: 28 بتصير 30، و7 × 30 = 210.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "round",
+       "round": {
+        "n": 28,
+        "to": 10
+       }
+      },
+      "pal": 0,
+      "title": "28 لأقربِ عشرة"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-07-review-03"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "والأعلام: 3 صفوف، بكل صف 11 علم. بالتوزيع: 3 × 10 = 30، و3 × 1 = 3، والمجموع 33.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "3 × 11 = (3 × 10) + (3 × 1) = …",
+      "options": [
+       {
+        "text": "33"
+       },
+       {
+        "text": "31"
+       },
+       {
+        "text": "311"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-review-t3"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "grid",
+       "grid": {
+        "R": 3,
+        "C": 11,
+        "cells": [
+         0,
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         22,
+         23,
+         24,
+         25,
+         26,
+         27,
+         28,
+         29,
+         30,
+         31
+        ],
+        "cells2": [
+         10,
+         21,
+         32
+        ],
+        "color": "#ff5c8a",
+        "color2": "#3ccf6e"
+       }
+      },
+      "pal": 0,
+      "title": "3 × 11 = 30 + 3"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-07-review-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "والميداليات: 2 × 43. الآحاد 2 × 3 = 6، والعشرات 2 × 4 = 8: 86 ميدالية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "vmul",
+       "vmul": {
+        "a": 43,
+        "b": 2
+       }
+      },
+      "pal": 0,
+      "title": "2 × 43"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-07-review-05"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "والعصير: 7 صناديق، بكل صندوق 64 علبة. 7 × 4 = 28: بكتب 8 وبحمل 2. 7 × 6 = 42، زائد 2: 44. يعني 448!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "23 × 4 = …",
+      "options": [
+       {
+        "text": "92"
+       },
+       {
+        "text": "82"
+       },
+       {
+        "text": "812"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-review-t15"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "vmul",
+       "vmul": {
+        "a": 64,
+        "b": 7
+       }
+      },
+      "pal": 0,
+      "title": "7 × 64"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-07-review-06"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "والجوايز 24 دينار لفريقين، والأوّل أخد 3 أمثال التاني. بخمّن التاني 6: الأوّل 18، والمجموع 24!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏆",
+      "t": "24 ديناراً"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "تبرّعتْ ليلى وأخوها بـ 24 JD، وما تبرّعتْ به ليلى 3 أمثالِ ما تبرّعَ به أخوها. كم تبرّعَ أخوها؟",
+      "options": [
+       {
+        "text": "6"
+       },
+       {
+        "text": "8"
+       },
+       {
+        "text": "18"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-review-t14"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-07-review-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو! بوحدة الضرب تعلّمنا: الضرب بمضاعفات العشرة، والتقدير، وخاصّية التوزيع، والضرب العمودي مع وبدون إعادة تجميع، والتخمين والتحقّق.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dur": 14,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "مضاعفاتُ العشرة · التقدير",
+       "خاصّيّةُ التوزيع",
+       "الضربُ العموديّ",
+       "التخمينُ والتحقّق"
+      ],
+      "e": "🏆"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-07-review-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والسرّ دايماً: بقدّر أوّل، وبحسب، وبتأكّد إنّ الجواب معقول.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أقدّرُ · أحسبُ · أتحقّقُ"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-07-review-09"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "مين ربح السباق؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-07-review-10"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "كل الحارة ربحت، وإنتو ربحتوا الحساب!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u7-07-review-11"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "القفل والمفتاح",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "القفل عليه 23 × 3!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u7-07-review-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "69! انفتح!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔐",
+      "t": "23 × 3"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u7-07-review-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "والثاني 14 × 5 = 70!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u7-07-review-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "23 × 3 = ؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "23 × 3",
+      "options": [
+       {
+        "text": "69"
+       },
+       {
+        "text": "26"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-matht2-u7-07-review-1"
+     },
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u7-07-review-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "فتحنا كل الأقفال!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u7-07-review-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "أجدُ ناتجَ المسألةِ على كلِّ قفل، ثمّ أصلُه بالمفتاحِ الذي يحملُ الناتج. مَن يفتحُ أقفالاً أكثرَ هو الفائز!",
+   "title": "لِنَلْعَبْ مَعاً: الْقُفْلُ وَالْمِفْتاحُ",
+   "emoji": "🔐"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أصلُ كلَّ قفلٍ بمفتاحِه",
+    "pairs": [
+     [
+      "🔒 12 × 3",
+      "🔑 36"
+     ],
+     [
+      "🔒 36 × 4",
+      "🔑 144"
+     ],
+     [
+      "🔒 22 × 7",
+      "🔑 154"
+     ],
+     [
+      "🔒 31 × 5",
+      "🔑 155"
+     ]
+    ],
+    "id": "g3ma2-review-play-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أصلُ كلَّ قفلٍ بمفتاحِه",
+    "pairs": [
+     [
+      "🔒 25 × 3",
+      "🔑 75"
+     ],
+     [
+      "🔒 71 × 4",
+      "🔑 284"
+     ],
+     [
+      "🔒 47 × 5",
+      "🔑 235"
+     ],
+     [
+      "🔒 19 × 8",
+      "🔑 152"
+     ]
+    ],
+    "id": "g3ma2-review-play-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يلّا على تحدّي السرعة! حلّ المسائل وحدة ورا التانية، وكل ما جاوبت صح بتكبر شعلة 🔥. والمسألة اللي بتغلط فيها بترجعلك بالآخر لتتقنها.",
+   "title": "تَحَدّي الضَّرْبِ",
+   "emoji": "⚡",
+   "dialect": "jo"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "drill",
+    "prompt": "حقائقُ الضرب",
+    "facts": [
+     [
+      3,
+      "×",
+      6
+     ],
+     [
+      7,
+      "×",
+      3
+     ],
+     [
+      7,
+      "×",
+      7
+     ],
+     [
+      4,
+      "×",
+      3
+     ],
+     [
+      10,
+      "×",
+      3
+     ],
+     [
+      6,
+      "×",
+      1
+     ],
+     [
+      8,
+      "×",
+      4
+     ],
+     [
+      4,
+      "×",
+      8
+     ],
+     [
+      3,
+      "×",
+      8
+     ],
+     [
+      8,
+      "×",
+      5
+     ],
+     [
+      4,
+      "×",
+      7
+     ],
+     [
+      5,
+      "×",
+      8
+     ],
+     [
+      9,
+      "×",
+      2
+     ],
+     [
+      8,
+      "×",
+      7
+     ],
+     [
+      2,
+      "×",
+      8
+     ],
+     [
+      10,
+      "×",
+      9
+     ]
+    ],
+    "say": "حقائقُ الضرب",
+    "id": "g3ma2-review-drill"
+   }
+  },
+  {
+   "type": "say",
+   "text": "اختبارُ نهايةِ الوحدة.",
+   "title": "اِخْتِبارُ نِهايَةِ الْوَحْدَةِ",
+   "emoji": "📝"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 200,
+    "expr": "5 × 40 = ?",
+    "id": "g3ma2-review-t1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colmul",
+    "prompt": "أجدُ ناتجَ الضربِ عموديّاً",
+    "a": 33,
+    "b": 3,
+    "say": "أجدُ ناتجَ ثلاثة وثلاثون ضرب ثلاثة، وأبدأُ بالآحاد.",
+    "id": "g3ma2-review-t4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colmul",
+    "prompt": "أجدُ ناتجَ الضربِ عموديّاً",
+    "a": 12,
+    "b": 3,
+    "say": "أجدُ ناتجَ اثنا عشر ضرب ثلاثة، وأبدأُ بالآحاد.",
+    "id": "g3ma2-review-t5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colmul",
+    "prompt": "أجدُ ناتجَ الضربِ عموديّاً",
+    "a": 13,
+    "b": 5,
+    "say": "أجدُ ناتجَ ثلاثة عشر ضرب خمسة، وأبدأُ بالآحاد.",
+    "id": "g3ma2-review-t6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colmul",
+    "prompt": "أجدُ ناتجَ الضربِ عموديّاً",
+    "a": 74,
+    "b": 8,
+    "say": "أجدُ ناتجَ أربعة وسبعون ضرب ثمانية، وأبدأُ بالآحاد.",
+    "id": "g3ma2-review-t7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colmul",
+    "prompt": "أجدُ ناتجَ الضربِ عموديّاً",
+    "a": 23,
+    "b": 9,
+    "say": "أجدُ ناتجَ ثلاثة وعشرون ضرب تسعة، وأبدأُ بالآحاد.",
+    "id": "g3ma2-review-t8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colmul",
+    "prompt": "أجدُ ناتجَ الضربِ عموديّاً",
+    "a": 64,
+    "b": 7,
+    "say": "أجدُ ناتجَ أربعة وستون ضرب سبعة، وأبدأُ بالآحاد.",
+    "id": "g3ma2-review-t9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 8,
+    "expr": "?2 × 9 = 738",
+    "explain": "82 × 9 = 738",
+    "say": "أجدُ رقمَ العشراتِ المفقود: عددٌ آحادُه اثنان، ضرب تسعة، يساوي سبعَمئةٍ وثمانيةً وثلاثين.",
+    "id": "g3ma2-review-t10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 4,
+    "expr": "21 × ? = 84",
+    "id": "g3ma2-review-t11",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 7,
+    "expr": "5? × 3 = 171",
+    "explain": "57 × 3 = 171",
+    "say": "أجدُ رقمَ الآحادِ المفقود: عددٌ عشراتُه خمسة، ضرب ثلاثة، يساوي مئةً وواحداً وسبعين.",
+    "id": "g3ma2-review-t12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "يستعملُ الخبّازُ 4 أكوابٍ من الطحينِ لصنعِ قالبِ حلوى. كم كوباً يحتاجُ لصنعِ 36 قالباً؟ …",
+    "answer": 144,
+    "id": "g3ma2-review-t13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "صندوقُ عصيرٍ يحتوي 18 علبة. كم علبةَ عصيرٍ في 3 صناديق؟",
+    "options": [
+     {
+      "text": "64"
+     },
+     {
+      "text": "54"
+     },
+     {
+      "text": "74"
+     },
+     {
+      "text": "34"
+     }
+    ],
+    "answer": 1,
+    "id": "g3ma2-review-t16"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أسئلةٌ تراكميّة: أراجعُ الأعدادَ ضمنَ 9999.",
+   "title": "أَسْئِلَةٌ تَراكُمِيَّةٌ",
+   "emoji": "🔁"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "الصيغةُ التحليليّةُ للعدد 2547 هي…",
+    "options": [
+     {
+      "text": "2000 + 500 + 40 + 7"
+     },
+     {
+      "text": "2000 + 50 + 40 + 7"
+     },
+     {
+      "text": "200 + 500 + 40 + 7"
+     }
+    ],
+    "answer": 0,
+    "id": "g3ma2-review-c1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "الصيغةُ التحليليّةُ للعدد 1658 هي…",
+    "options": [
+     {
+      "text": "1000 + 600 + 50 + 8"
+     },
+     {
+      "text": "1000 + 60 + 50 + 8"
+     },
+     {
+      "text": "100 + 600 + 50 + 8"
+     }
+    ],
+    "answer": 0,
+    "id": "g3ma2-review-c2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "أرتّبُ الأعدادَ تصاعديّاً",
+    "items": [
+     "4327",
+     "6089",
+     "6291"
+    ],
+    "id": "g3ma2-review-c3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g3-math-t2-u7-07-review-pop0",
+    "rounds": [
+     {
+      "q": "إذا كانتْ سعةُ حافلةٍ 23 راكباً، فكم راكباً تتّسعُ له 4 حافلات؟",
+      "options": [
+       "92",
+       "812",
+       "82",
+       "912"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "صندوقُ عصيرٍ يحتوي 18 علبة. كم علبةَ عصيرٍ في 3 صناديق؟",
+      "options": [
+       "64",
+       "54",
+       "74",
+       "34"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "الصيغةُ التحليليّةُ للعدد 2547 هي…",
+      "options": [
+       "2000 + 500 + 40 + 7",
+       "2000 + 50 + 40 + 7",
+       "200 + 500 + 40 + 7"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "الصيغةُ التحليليّةُ للعدد 1658 هي…",
+      "options": [
+       "1000 + 600 + 50 + 8",
+       "1000 + 60 + 50 + 8",
+       "100 + 600 + 50 + 8"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "مجموعُ عددين 20، والأكبرُ 4 أمثالِ الأصغر. ما الأصغر؟",
+      "options": [
+       "4",
+       "5",
+       "16"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g3-math-t2-u7-07-review-memory1",
+    "pairs": [
+     [
+      "🔒 12 × 3",
+      "🔑 36"
+     ],
+     [
+      "🔒 36 × 4",
+      "🔑 144"
+     ],
+     [
+      "🔒 22 × 7",
+      "🔑 154"
+     ],
+     [
+      "🔒 31 × 5",
+      "🔑 155"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار وحدة الضرب",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 420,
+     "expr": "6 × 70 = ?",
+     "id": "g3ma2-review-quiz-1",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+    },
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 200,
+     "expr": "4 × 52 ≈ ?",
+     "id": "g3ma2-review-quiz-2",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+    },
+    {
+     "type": "colmul",
+     "prompt": "أجدُ ناتجَ الضربِ عموديّاً",
+     "a": 38,
+     "b": 4,
+     "id": "g3ma2-review-quiz-3"
+    },
+    {
+     "type": "colmul",
+     "prompt": "أجدُ ناتجَ الضربِ عموديّاً",
+     "a": 43,
+     "b": 2,
+     "id": "g3ma2-review-quiz-4"
+    },
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 30,
+     "expr": "5 × 16 = 50 + ?",
+     "id": "g3ma2-review-quiz-5",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "مجموعُ عددين 20، والأكبرُ 4 أمثالِ الأصغر. ما الأصغر؟",
+     "options": [
+      {
+       "text": "4"
+      },
+      {
+       "text": "5"
+      },
+      {
+       "text": "16"
+      }
+     ],
+     "answer": 0,
+     "id": "g3ma2-review-quiz-6"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "نلعبُ «القفل والمفتاح» في البيت: أكتبُ مسائلَ ضربٍ على أوراقٍ صغيرة ونواتجَها على أوراقٍ أخرى. ونعرضُ مشروعَ «الخضراوات والضرب»: نجدُ ثمنَ 2 kg و 3 kg و 6 kg من كلِّ صنف.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: نلعبُ «القفل والمفتاح» في البيت: أكتبُ مسائلَ ضربٍ على أوراقٍ صغيرة ونواتجَها على أوراقٍ أخرى. ونعرضُ مشروعَ «الخضراوات والضرب»: نجدُ ثمنَ 2 kg و 3 kg و 6 kg من كلِّ صنف."
+  }
+ ],
+ "practiced": true
+}

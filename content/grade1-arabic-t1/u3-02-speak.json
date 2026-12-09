@@ -102,6 +102,195 @@
    ]
   },
   {
+   "type": "life",
+   "title": "غرفتنا نظيفة",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "الغرفة صارت مكركبة! مين بيساعد؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-02-speak-01"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "أنا بكنس، ويزن بيمسح الغبرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧽",
+      "t": "نتعاون"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-02-speak-02"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "ورتّبنا الألعاب بالصندوق.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-02-speak-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "النظافة من الإيمان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا فعلَ يزن؟",
+      "options": [
+       {
+        "text": "مسحَ الغبار"
+       },
+       {
+        "text": "نامَ"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u3-02-speak-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-02-speak-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "يا سلام على الترتيب!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-02-speak-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "لمّا نحكي، بنحترم اللي بسمعونا: بنحكي بصوت واضح وكلام مهذّب.",
    "title": "أَحْتَرِمُ الْمُسْتَمِعِينَ",
@@ -290,6 +479,101 @@
     "explain": "كلّها صحيحة! كلّ واحدة منها مساعدة حلوة لأهلك.",
     "id": "g1ar1-speak3-help",
     "audio": "/lessons/1-arabic/g1t1/a1368.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-arabic-t1-u3-02-speak-memory0",
+    "pairs": [
+     [
+      "الْبَيْتُ",
+      "نَمْسَحُ الْغُبَارَ"
+     ],
+     [
+      "السَّاحَةُ",
+      "نَجْمَعُ النُّفَايَاتِ"
+     ],
+     [
+      "غُرْفَةُ النَّوْمِ",
+      "نُرَتِّبُ السَّرِيرَ"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-arabic-t1-u3-02-speak-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "أتحدّثُ بلغةٍ سليمةٍ وكلامٍ مهذّب",
+      "b": 0
+     },
+     {
+      "t": "أصرخُ وأنا أتحدّثُ أمامَ زملائي",
+      "b": 1
+     },
+     {
+      "t": "أحترمُ المستمعينَ وأتحدّثُ بكلامٍ مهذّب",
+      "b": 0
+     },
+     {
+      "t": "تنظيفُ البيتِ عملُ الكبارِ فقط",
+      "b": 1
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t1-u3-02-speak-sayit2",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "يُنَظِّفُونَ الْبَيْتَ",
+      "e": "🧹"
+     },
+     {
+      "t": "يَلْعَبُونَ الْكُرَةَ",
+      "e": "⚽"
+     },
+     {
+      "t": "فِي سَلَّةِ الْمُهْمَلَاتِ",
+      "e": "🗑️"
+     },
+     {
+      "t": "تَحْتَ الشَّجَرَةِ",
+      "e": "🌳"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {

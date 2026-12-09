@@ -1,0 +1,669 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يقيس سعة الأوعية باستعمال وحدات غير قياسيّة"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلين! ليلى بدها تعبّي الدلو رمل بالمجرفة. كم مرّة بدها؟ اليوم رح نقيس السعة بالأكواب!",
+   "title": "وَحَدَاتُ السَّعَةِ غَيْرُ الْقِيَاسِيَّةِ",
+   "emoji": "🪣",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n1238.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: وحدات السعة غير القياسيّة",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "كم مرّة؟",
+     "say": "كم مرّةً ستستعملُ ليلى المجرفةَ لملءِ الدلوِ بالرمل؟",
+     "emoji": "🏖️",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t2/n1239.mp3"
+    },
+    {
+     "kind": "measure",
+     "measure": {
+      "kind": "cap",
+      "items": [
+       {
+        "e": "🧃",
+        "v": 1,
+        "t": "علبة العصير"
+       }
+      ],
+      "unit": "🥤"
+     },
+     "say": "أستعملُ الكوبَ لتقديرِ سعةِ كلِّ وعاءٍ تقريباً. علبةُ العصيرِ: كوبٌ واحدٌ تقريباً.",
+     "dur": 5,
+     "audio": "/lessons/1-math/g1t2/n1240.mp3"
+    },
+    {
+     "kind": "measure",
+     "measure": {
+      "kind": "cap",
+      "items": [
+       {
+        "e": "🍶",
+        "v": 3,
+        "t": "القارورة"
+       }
+      ],
+      "unit": "🥤"
+     },
+     "say": "القارورةُ: ثلاثةُ أكوابٍ تقريباً.",
+     "dur": 5,
+     "audio": "/lessons/1-math/g1t2/n1241.mp3"
+    },
+    {
+     "kind": "measure",
+     "measure": {
+      "kind": "cap",
+      "items": [
+       {
+        "e": "🪣",
+        "v": 20,
+        "t": "الدلو"
+       }
+      ],
+      "unit": "🥤"
+     },
+     "say": "والدلو: عشرون كوباً تقريباً!",
+     "dur": 6,
+     "stop": {
+      "id": "g1ma2-capunits-v1",
+      "type": "choice",
+      "prompt": "أيّها يحتاج أكواباً أكثر؟",
+      "options": [
+       {
+        "text": "الدلو",
+        "audio": "/lessons/1-math/g1t2/n1245.mp3"
+       },
+       {
+        "text": "القارورة",
+        "audio": "/lessons/1-math/g1t2/n1213.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-math/g1t2/n1244.mp3"
+     },
+     "audio": "/lessons/1-math/g1t2/n1242.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "أحسنت!",
+     "say": "برافو! صرت تقدّر السعة بالأكواب.",
+     "emoji": "🌟",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t2/n1243.mp3"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "دلو الرمل",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "بالبحر! كم مجرفة رمل بدنا نعبّي الدلو؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-06-capacity-units-01"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "واحد، اتنين، تلاتة... تمان مجرفات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🪣",
+      "t": "8 مجرفات"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-06-capacity-units-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "والكاسة الصغيرة بتعبّيها تلات مجرفات بس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🥤",
+      "t": "3 مجرفات"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-06-capacity-units-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "المجرفة وحدة قياس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "الدلو = 8 مجرفات، والكأس = 3. الأكبرُ سعة:",
+      "options": [
+       {
+        "text": "الدلو"
+       },
+       {
+        "text": "الكأس"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-matht2-u11-06-capacity-units-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-06-capacity-units-04"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "يلّا نبني قلعة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-06-capacity-units-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "كم مرّةً ستستعملُ ليلى المجرفةَ لملءِ الدلوِ بالرمل؟",
+   "title": "أَسْتَكْشِفُ",
+   "emoji": "🏖️",
+   "audio": "/lessons/1-math/g1t2/n1246.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "المجرفة صغيرة والدلو كبير. ستحتاج ليلى…",
+    "options": [
+     {
+      "text": "مرّات كثيرة",
+      "audio": "/lessons/1-math/g1t2/n1248.mp3"
+     },
+     {
+      "text": "مرّة واحدة",
+      "audio": "/lessons/1-math/g1t2/n1249.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ma2-capunits-explore-1",
+    "audio": "/lessons/1-math/g1t2/n1247.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أستعملُ الكوبَ 🥤 لتقديرِ سعةِ كلِّ وعاءٍ تقريباً: علبةُ العصيرِ 1 كوب، القارورةُ 3 أكواب، الدلو 20 كوباً.",
+   "title": "أَتَعَلَّمُ",
+   "emoji": "✏️",
+   "say": "أستعملُ الكوبَ لتقديرِ سعةِ كلِّ وعاءٍ تقريباً: علبةُ العصيرِ كوبٌ واحد، والقارورةُ ثلاثةُ أكواب، والدلو عشرون كوباً.",
+   "audio": "/lessons/1-math/g1t2/n1250.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "سعة القارورة = … أكواب",
+    "answer": 3,
+    "measure": {
+     "kind": "cap",
+     "items": [
+      {
+       "e": "🍶",
+       "v": 3
+      }
+     ],
+     "unit": "🥤"
+    },
+    "id": "g1ma2-capunits-learn-1",
+    "audio": "/lessons/1-math/g1t2/n1251.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "كيف أستعملُ الكوبَ لإيجادِ سعةِ وعاء؟",
+   "title": "أَتَحَدَّثُ",
+   "emoji": "🗣️",
+   "audio": "/lessons/1-math/g1t2/n1252.mp3"
+  },
+  {
+   "type": "say",
+   "text": "أختارُ تقديرَ السعةِ المناسبَ لكلِّ وعاء.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅",
+   "audio": "/lessons/1-math/g1t2/n1253.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "تقديرُ سعةِ 🍲 القِدر:",
+    "options": [
+     {
+      "text": "8 أكواب",
+      "audio": "/lessons/1-math/g1t2/n1255.mp3"
+     },
+     {
+      "text": "2 أكواب",
+      "audio": "/lessons/1-math/g1t2/n1256.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ma2-capunits-check-1",
+    "audio": "/lessons/1-math/g1t2/n1254.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "تقديرُ سعةِ ☕ الكوب الأخضر:",
+    "options": [
+     {
+      "text": "7 أكواب",
+      "audio": "/lessons/1-math/g1t2/n1258.mp3"
+     },
+     {
+      "text": "1 أكواب",
+      "audio": "/lessons/1-math/g1t2/n1259.mp3"
+     }
+    ],
+    "answer": 1,
+    "id": "g1ma2-capunits-check-2",
+    "audio": "/lessons/1-math/g1t2/n1257.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "تقديرُ سعةِ 🫖 الإبريق:",
+    "options": [
+     {
+      "text": "5 أكواب",
+      "audio": "/lessons/1-math/g1t2/n1261.mp3"
+     },
+     {
+      "text": "15 أكواب",
+      "audio": "/lessons/1-math/g1t2/n1262.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ma2-capunits-check-3",
+    "audio": "/lessons/1-math/g1t2/n1260.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "تقديرُ سعةِ 💧 قارورة الماء الكبيرة:",
+    "options": [
+     {
+      "text": "3 أكواب",
+      "audio": "/lessons/1-math/g1t2/n1264.mp3"
+     },
+     {
+      "text": "30 أكواب",
+      "audio": "/lessons/1-math/g1t2/n1265.mp3"
+     }
+    ],
+    "answer": 1,
+    "id": "g1ma2-capunits-check-4",
+    "audio": "/lessons/1-math/g1t2/n1263.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "تقديرُ سعةِ 🫖 الغلّاية:",
+    "options": [
+     {
+      "text": "10 أكواب",
+      "audio": "/lessons/1-math/g1t2/n1267.mp3"
+     },
+     {
+      "text": "60 أكواب",
+      "audio": "/lessons/1-math/g1t2/n1268.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ma2-capunits-check-5",
+    "audio": "/lessons/1-math/g1t2/n1266.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "تقديرُ سعةِ 🛢️ غالون الزيت:",
+    "options": [
+     {
+      "text": "6 أكواب",
+      "audio": "/lessons/1-math/g1t2/n1270.mp3"
+     },
+     {
+      "text": "25 أكواب",
+      "audio": "/lessons/1-math/g1t2/n1271.mp3"
+     }
+    ],
+    "answer": 1,
+    "id": "g1ma2-capunits-check-6",
+    "audio": "/lessons/1-math/g1t2/n1269.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "تبرير: يحتاجُ ملءُ الدلوِ إلى 5 أكواب. كم كوباً يلزمُ لملءِ دلوين؟",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🪣",
+   "say": "تبرير: يحتاجُ ملءُ الدلوِ إلى خمسةِ أكواب. كم كوباً يلزمُ لملءِ دلوين؟",
+   "audio": "/lessons/1-math/g1t2/n1272.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "5 + 5 = … أكواب",
+    "answer": 10,
+    "id": "g1ma2-capunits-problem-1",
+    "audio": "/lessons/1-math/g1t2/n1273.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n0022.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "سعة الإبريق = … أكواب",
+    "answer": 4,
+    "measure": {
+     "kind": "cap",
+     "items": [
+      {
+       "e": "🫖",
+       "v": 4
+      }
+     ],
+     "unit": "🥤"
+    },
+    "id": "g1ma2-capunits-ex-1",
+    "audio": "/lessons/1-math/g1t2/n1274.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيّها سعته كوب واحد تقريباً؟",
+    "options": [
+     {
+      "text": "علبة العصير 🧃",
+      "audio": "/lessons/1-math/g1t2/n1276.mp3"
+     },
+     {
+      "text": "الدلو 🪣",
+      "audio": "/lessons/1-math/g1t2/n1245.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ma2-capunits-ex-2",
+    "audio": "/lessons/1-math/g1t2/n1275.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
+   "title": "جاهز للاختبار؟",
+   "emoji": "📝",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n0030.mp3"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-math-t2-u11-06-capacity-units-pop0",
+    "rounds": [
+     {
+      "q": "المجرفة صغيرة والدلو كبير. ستحتاج ليلى…",
+      "options": [
+       "مرّات كثيرة",
+       "مرّة واحدة"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "تقديرُ سعةِ 🍲 القِدر:",
+      "options": [
+       "8 أكواب",
+       "2 أكواب"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "تقديرُ سعةِ ☕ الكوب الأخضر:",
+      "options": [
+       "7 أكواب",
+       "1 أكواب"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "تقديرُ سعةِ 🫖 الإبريق:",
+      "options": [
+       "5 أكواب",
+       "15 أكواب"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "تقديرُ سعةِ 💧 قارورة الماء الكبيرة:",
+      "options": [
+       "3 أكواب",
+       "30 أكواب"
+      ],
+      "answer": 1
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار وحدات السعة",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "number",
+     "prompt": "السعة = … أكواب",
+     "answer": 2,
+     "measure": {
+      "kind": "cap",
+      "items": [
+       {
+        "e": "🍶",
+        "v": 2
+       }
+      ],
+      "unit": "🥤"
+     },
+     "id": "g1ma2-capunits-quiz-1",
+     "audio": "/lessons/1-math/g1t2/n1277.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "تقدير سعة الطنجرة الكبيرة:",
+     "options": [
+      {
+       "text": "8 أكواب",
+       "audio": "/lessons/1-math/g1t2/n1255.mp3"
+      },
+      {
+       "text": "1 كوب",
+       "audio": "/lessons/1-math/g1t2/n1279.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ma2-capunits-quiz-2",
+     "audio": "/lessons/1-math/g1t2/n1278.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "تقدير سعة الفنجان:",
+     "options": [
+      {
+       "text": "1 كوب",
+       "audio": "/lessons/1-math/g1t2/n1279.mp3"
+      },
+      {
+       "text": "20 كوباً",
+       "audio": "/lessons/1-math/g1t2/n1281.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ma2-capunits-quiz-3",
+     "audio": "/lessons/1-math/g1t2/n1280.mp3"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "اطلب إلى طفلك استعمال كوب ماء لقياس سعة بعض آنية المطبخ المختلفة.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: اطلب إلى طفلك استعمال كوب ماء لقياس سعة بعض آنية المطبخ المختلفة.",
+   "audio": "/lessons/1-math/g1t2/n1282.mp3"
+  },
+  {
+   "type": "say",
+   "text": "برافو! صرت تقيس السعة بالأكواب.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n1283.mp3"
+  }
+ ]
+}

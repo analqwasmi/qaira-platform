@@ -118,6 +118,170 @@
    ]
   },
   {
+   "type": "life",
+   "title": "قطف الزيتون مع العيلة",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "اليوم موسم الزيتون! كل واحد إله شغلة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-01-listen-01"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "أنا بفرش الشرشف تحت الشجرة، ويزن بيلمّ الحبّات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🫒",
+      "t": "نتعاون"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-01-listen-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "وبابا بيهزّ الأغصان، وماما بتعبّي السطول.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-01-listen-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "لما نتعاون بنخلص بسرعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا فعلتِ الأسرةُ معاً؟",
+      "options": [
+       {
+        "text": "قطفتِ الزيتون"
+       },
+       {
+        "text": "نامتْ"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u1-01-listen-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-01-listen-04"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "وبالآخر أكلنا زعتر وزيت مع بعض!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-01-listen-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "قبل ما نسمع، بنقعد قعدة صحيحة: ظهرنا مستقيم، وإيدينا قدّامنا، وعيونا على اللي بحكي.",
    "title": "الْجِلْسَةُ الصَّحِيحَةُ",
@@ -482,6 +646,158 @@
     "explain": "كلّ رأي محترم! احكِ لأهلك ليش.",
     "id": "g1ar1-listen1-taste",
     "audio": "/lessons/1-arabic/g1t1/a0052.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t1-u1-01-listen-pop0",
+    "rounds": [
+     {
+      "q": "ماذا فتحت بيان؟",
+      "options": [
+       "🚪 الْبَابَ",
+       "🪟 النَّافِذَةَ",
+       "🗄️ الْخِزَانَةَ"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "دخلت بيانُ الحديقة، وفي يدِها…",
+      "options": [
+       "🍇 الْعِنَبُ",
+       "🖍️ عُلْبَةُ أَلْوَانٍ",
+       "🖼️ اللَّوْحَةُ"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "ما الثمارُ التي قطفتها الأسرة؟",
+      "options": [
+       "🍊 الْبُرْتُقَالُ",
+       "🍇 الْعِنَبُ",
+       "🟢 التِّينُ"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "أين كانت بيانُ عندما شاهدت أسرتَها؟",
+      "options": [
+       "🚪 أَمَامَ الْبَابِ",
+       "🪜 أَعْلَى الدَّرَجِ",
+       "🪟 عِنْدَ النَّافِذَةِ"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "مَن الشخصيّةُ التي لم ترسمْها بيانُ أوّلاً؟",
+      "options": [
+       "👧 بَيَانُ نَفْسُهَا",
+       "👦 مَازِنٌ",
+       "👩 الْأُمُّ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-arabic-t1-u1-01-listen-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "الأسرةُ في الحديقةِ تقطفُ العنب",
+      "b": 0
+     },
+     {
+      "t": "قالَ مازن: أحبُّ الرسمَ والألوان",
+      "b": 1
+     },
+     {
+      "t": "رسمت بيانُ أسرتَها في لوحة",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-arabic-t1-u1-01-listen-spell2",
+    "lang": "ar",
+    "words": [
+     {
+      "w": "الْبَابَ",
+      "e": "🚪"
+     },
+     {
+      "w": "النَّافِذَةَ",
+      "e": "🪟"
+     },
+     {
+      "w": "الْخِزَانَةَ",
+      "e": "🗄️"
+     },
+     {
+      "w": "الْعِنَبُ",
+      "e": "🍇"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t1-u1-01-listen-sayit3",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "الْبَابَ",
+      "e": "🚪"
+     },
+     {
+      "t": "النَّافِذَةَ",
+      "e": "🪟"
+     },
+     {
+      "t": "الْخِزَانَةَ",
+      "e": "🗄️"
+     },
+     {
+      "t": "الْعِنَبُ",
+      "e": "🍇"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {

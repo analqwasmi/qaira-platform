@@ -1,0 +1,923 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يحسب طول الفترة الزمنية بالساعات والدقائق باستعمال خط الأعداد"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلين! أسرة علياء زارت متحف الأردن من 9:30 لـ 11:55. كم ساعة ودقيقة قضوا هناك؟ رح نستعمل خط الأعداد!",
+   "title": "الْفَتَراتُ الزَّمَنِيَّةُ (2)",
+   "emoji": "🏛️",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: رحلة جرش",
+   "shots": [
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "وصلنا جرش! الساعة هلّأ 10:15 قبل الظهر.",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏛️",
+      "t": "جرش · 10:15"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-05-elapsed-hours-01"
+    },
+    {
+     "set": "road",
+     "who": "girl",
+     "say": "ورح نرجع الساعة 1:40 بعد الظهر. قدّيش رح نقعد؟",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "two",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-05-elapsed-hours-02"
+    },
+    {
+     "set": "road",
+     "who": "boy",
+     "say": "من 10 لـ 1… هاي أكيد مش طرح عادي!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-05-elapsed-hours-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! اليوم الفترة الزمنيّة بالساعات والدقائق. منرسم خط أعداد، ومنعدّ بالساعات أوّلاً، وبعدين بالدقائق.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 12,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الفترةُ بالساعاتِ والدقائق",
+       "أعدُّ الساعاتِ أوّلاً ثمّ الدقائق"
+      ],
+      "e": "🗺️"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-05-elapsed-hours-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "من 1:40 لـ 4:52: منعدّ ساعات: 2:40، 3:40، 4:40: تلات ساعات. وبعدين بالخمسات: 4:45، 4:50، وبالآحاد: 4:51، 4:52. المجموع: 3 ساعات و12 دقيقة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "البداية 2:10 p.m.، والنهاية 4:35 p.m. طولُ الفترة:",
+      "options": [
+       {
+        "text": "ساعتان و25 دقيقة"
+       },
+       {
+        "text": "ساعتان و35 دقيقة"
+       },
+       {
+        "text": "3 ساعات و25 دقيقة"
+       }
+      ],
+      "answer": 0,
+      "id": "film-g3-matht2-u10-05-elapsed-hours-1"
+     },
+     "prop": {
+      "kind": "tspan",
+      "a": "1:40",
+      "b": "4:52"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-05-elapsed-hours-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "انتبهوا: قفزة الساعة بتخلّي الدقائق متل ما هي: 1:40، 2:40، 3:40. الدقائق منعدّها بالآخر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 11,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "قفزةُ الساعة: الدقائقُ لا تتغيّر",
+       "1:40 · 2:40 · 3:40"
+      ],
+      "e": "⚠️"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-05-elapsed-hours-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ورحلة جرش؟ من 10:15 قبل الظهر لـ 1:40 بعد الظهر. ساعات: 11:15، 12:15، 1:15: تلاتة. وبالخمسات لـ 1:40: 25 دقيقة. يعني 3 ساعات و25 دقيقة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "بدأَ مزارعٌ العملَ الساعة 8:15 a.m.، وانتهى الساعة 2:35 p.m. كم ساعةً كاملةً عمل؟",
+      "options": [
+       {
+        "text": "6"
+       },
+       {
+        "text": "5"
+       },
+       {
+        "text": "7"
+       }
+      ],
+      "answer": 0,
+      "id": "film-g3-matht2-u10-05-elapsed-hours-2"
+     },
+     "prop": {
+      "kind": "tspan",
+      "a": "10:15 am",
+      "b": "1:40 pm"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-05-elapsed-hours-07"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "يعني قعدنا بجرش أكتر من 3 ساعات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-05-elapsed-hours-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: بحدّد البداية على خط الأعداد، بعدّ بالساعات، وبعدين بالدقائق: بالخمسات وبالآحاد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أحدّدُ البداية",
+       "أعدُّ بالساعات",
+       "ثمّ بالدقائق"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-05-elapsed-hours-09"
+    },
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "يلّا، صارت 1:40. خلصت 3 ساعات و25 دقيقة!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "two",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-05-elapsed-hours-10"
+    },
+    {
+     "set": "road",
+     "who": "boy",
+     "say": "مرقت بسرعة… بدّي 3 ساعات كمان!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-05-elapsed-hours-11"
+    },
+    {
+     "set": "road",
+     "who": "girl",
+     "say": "خلّيها للرحلة الجاية، ومنحسبها من أوّلها!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "two",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-05-elapsed-hours-12"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "متحف الأردن",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "دخلنا المتحف 10:15، وطلعنا 12:45.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u10-05-elapsed-hours-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "ساعتين ونصّ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏛️",
+      "t": "10:15 → 12:45"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u10-05-elapsed-hours-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "يعني ساعتين و30 دقيقة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u10-05-elapsed-hours-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "كم بقينا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "المدّة",
+      "options": [
+       {
+        "text": "ساعتان و30 دقيقة"
+       },
+       {
+        "text": "ساعة"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-matht2-u10-05-elapsed-hours-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u10-05-elapsed-hours-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "متحف رائع!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u10-05-elapsed-hours-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "title": "الفترةُ بالساعاتِ والدقائق",
+   "text": "أعدُّ بالساعاتِ أوّلاً، ثمّ بالدقائق.",
+   "emoji": "🗺️"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الوقتُ في المتحف: الساعات",
+    "answer": 2,
+    "expr": "?",
+    "id": "g3ma2-elapsed-hours-explore-1h"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الدقائق",
+    "answer": 25,
+    "expr": "?",
+    "explain": "2 ساعة و 25 دقيقة",
+    "id": "g3ma2-elapsed-hours-explore-1m"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "من 3:15 a.m. حتّى 5:07 a.m.: الساعات",
+    "answer": 1,
+    "expr": "?",
+    "id": "g3ma2-elapsed-hours-learn-1h"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الدقائق",
+    "answer": 52,
+    "expr": "?",
+    "explain": "1 ساعة و 52 دقيقة",
+    "id": "g3ma2-elapsed-hours-learn-1m"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أجدُ طولَ الفترةِ الزمنيّة.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "البداية 2:10 p.m.، النهاية 4:35 p.m.. الساعات",
+    "answer": 2,
+    "expr": "?",
+    "id": "g3ma2-elapsed-hours-check-1h"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الدقائق",
+    "answer": 25,
+    "expr": "?",
+    "explain": "2 ساعة و 25 دقيقة",
+    "id": "g3ma2-elapsed-hours-check-1m"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "البداية 12:55 a.m.، النهاية 4:45 a.m.. الساعات",
+    "answer": 3,
+    "expr": "?",
+    "id": "g3ma2-elapsed-hours-check-2h"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الدقائق",
+    "answer": 50,
+    "expr": "?",
+    "explain": "3 ساعة و 50 دقيقة",
+    "id": "g3ma2-elapsed-hours-check-2m"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "البداية 7:20 a.m.، النهاية 9:05 a.m.. الساعات",
+    "answer": 1,
+    "expr": "?",
+    "id": "g3ma2-elapsed-hours-check-3h"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الدقائق",
+    "answer": 45,
+    "expr": "?",
+    "explain": "1 ساعة و 45 دقيقة",
+    "id": "g3ma2-elapsed-hours-check-3m"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "البداية 4:15 p.m.، النهاية 8:40 p.m.. الساعات",
+    "answer": 4,
+    "expr": "?",
+    "id": "g3ma2-elapsed-hours-check-4h"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الدقائق",
+    "answer": 25,
+    "expr": "?",
+    "explain": "4 ساعة و 25 دقيقة",
+    "id": "g3ma2-elapsed-hours-check-4m"
+   }
+  },
+  {
+   "type": "say",
+   "text": "بدأَ محمودٌ العملَ في مزرعتِه الساعة 8:15 a.m.، وانتهى منه الساعة 2:35 p.m. كم أمضى محمودٌ من الوقتِ في العملِ في مزرعتِه؟",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🚜"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الساعات",
+    "answer": 6,
+    "expr": "?",
+    "id": "g3ma2-elapsed-hours-problem-1h"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الدقائق",
+    "answer": 20,
+    "expr": "?",
+    "explain": "6 ساعة و 20 دقيقة",
+    "id": "g3ma2-elapsed-hours-problem-1m"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "من 7:30 a.m. حتّى 8:45 a.m.: الساعات",
+    "answer": 1,
+    "expr": "?",
+    "id": "g3ma2-elapsed-hours-ex-1h"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الدقائق",
+    "answer": 15,
+    "expr": "?",
+    "explain": "1 ساعة و 15 دقيقة",
+    "id": "g3ma2-elapsed-hours-ex-1m"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "من 10:30 p.m. حتّى 11:37 p.m.: الساعات",
+    "answer": 1,
+    "expr": "?",
+    "id": "g3ma2-elapsed-hours-ex-2h"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الدقائق",
+    "answer": 7,
+    "expr": "?",
+    "explain": "1 ساعة و 7 دقيقة",
+    "id": "g3ma2-elapsed-hours-ex-2m"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "من 3:10 p.m. حتّى 5:30 p.m.: الساعات",
+    "answer": 2,
+    "expr": "?",
+    "id": "g3ma2-elapsed-hours-ex-3h"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الدقائق",
+    "answer": 20,
+    "expr": "?",
+    "explain": "2 ساعة و 20 دقيقة",
+    "id": "g3ma2-elapsed-hours-ex-3m"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g3-math-t2-u10-05-elapsed-hours-pop0",
+    "rounds": [
+     {
+      "q": "من 10:00 a.m. إلى 1:00 p.m.:",
+      "options": [
+       "3 ساعات",
+       "9 ساعات",
+       "1 ساعة"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "من 4:10 p.m. إلى 6:40 p.m.:",
+      "options": [
+       "2 ساعة و 30 دقيقة",
+       "2 ساعة و 40 دقيقة",
+       "3 ساعات"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "من 7:45 a.m. إلى 9:00 a.m.:",
+      "options": [
+       "1 ساعة و 15 دقيقة",
+       "2 ساعة و 15 دقيقة",
+       "1 ساعة و 45 دقيقة"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "الوقتُ في المتحف: الساعات  ?",
+      "options": [
+       "2",
+       "3",
+       "1"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "الدقائق  ?",
+      "options": [
+       "25",
+       "26",
+       "24",
+       "35"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار الفترات الزمنية (2)",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "من 10:00 a.m. إلى 1:00 p.m.:",
+     "options": [
+      {
+       "text": "3 ساعات"
+      },
+      {
+       "text": "9 ساعات"
+      },
+      {
+       "text": "1 ساعة"
+      }
+     ],
+     "answer": 0,
+     "id": "g3ma2-elapsed-hours-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "من 4:10 p.m. إلى 6:40 p.m.:",
+     "options": [
+      {
+       "text": "2 ساعة و 30 دقيقة"
+      },
+      {
+       "text": "2 ساعة و 40 دقيقة"
+      },
+      {
+       "text": "3 ساعات"
+      }
+     ],
+     "answer": 0,
+     "id": "g3ma2-elapsed-hours-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "من 7:45 a.m. إلى 9:00 a.m.:",
+     "options": [
+      {
+       "text": "1 ساعة و 15 دقيقة"
+      },
+      {
+       "text": "2 ساعة و 15 دقيقة"
+      },
+      {
+       "text": "1 ساعة و 45 دقيقة"
+      }
+     ],
+     "answer": 0,
+     "id": "g3ma2-elapsed-hours-quiz-3"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "أحدّدُ لطفلي وقتَ بدءِ نشاطٍ يمكنُ أداؤُه خلالَ اليوم (مثل: حلّ الواجبات، الدوام في المدرسة)، ثمّ أطلبُ إليه إيجادَ طولِ الفترةِ الزمنيّةِ بالساعاتِ والدقائق.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: أحدّدُ لطفلي وقتَ بدءِ نشاطٍ يمكنُ أداؤُه خلالَ اليوم (مثل: حلّ الواجبات، الدوام في المدرسة)، ثمّ أطلبُ إليه إيجادَ طولِ الفترةِ الزمنيّةِ بالساعاتِ والدقائق."
+  }
+ ],
+ "practiced": true
+}

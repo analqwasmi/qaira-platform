@@ -1,0 +1,1006 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يقدّر ناتج القسمة باستعمال الأعداد المتناغمة"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلين! 92 طالب زاروا المتحف خلال 3 أيام. كم طالب كل يوم تقريباً؟ رح نستعمل أعداد «متناغمة» بتتقسم بسهولة!",
+   "title": "تَقْديرُ ناتِجِ الْقِسْمَةِ",
+   "emoji": "🐠",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: كعك العيد",
+   "shots": [
+    {
+     "set": "street",
+     "who": "mom",
+     "say": "كل عام وإنتو بخير! خبزت 43 كعكة، وبدّي أوزّعهم على 6 جيران.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🍪",
+      "t": "43 كعكة · 6 جيران"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-02-estimate-quotients-01"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "كم كعكة بكل صحن تقريباً؟ 43 مش بجدول الستة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-02-estimate-quotients-02"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "ما بدنا بالزبط، بدنا تقريباً بسرعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-02-estimate-quotients-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! اليوم تقدير ناتج القسمة بالأعداد المتناغمة: عددين سهل نقسمهم براسنا، لأنّهم من نفس عائلة الحقائق.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 12,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "تقديرُ ناتجِ القسمة",
+       "الأعدادُ المتناغمة"
+      ],
+      "e": "🎯"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-02-estimate-quotients-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منفتّش بجدول الستة عن أقرب عدد لـ 43: عنّا 36 و42 و48. أقربهم 42. و42 ÷ 6 = 7. يعني بكل صحن 7 كعكات تقريباً.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 15,
+     "stop": {
+      "type": "choice",
+      "prompt": "العددُ القريبُ من 22 والمتناغمُ مع 7:",
+      "options": [
+       {
+        "text": "21"
+       },
+       {
+        "text": "20"
+       },
+       {
+        "text": "24"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-estimate-div-learn-1"
+     },
+     "prop": {
+      "kind": "cdiv",
+      "a": 43,
+      "b": 6
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-02-estimate-quotients-05"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "يعني 43 ÷ 6 تقريباً 7!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-02-estimate-quotients-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مثال تاني: 25 ÷ 3. بجدول التلاتة: 24 و27. الأقرب لـ 25 هو 24، و24 ÷ 3 = 8.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 13,
+     "stop": {
+      "type": "choice",
+      "prompt": "37 ÷ 6 ≈ 36 ÷ 6 = …",
+      "options": [
+       {
+        "text": "6"
+       },
+       {
+        "text": "7"
+       },
+       {
+        "text": "5"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-ed-f1"
+     },
+     "prop": {
+      "kind": "cdiv",
+      "a": 25,
+      "b": 3
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-02-estimate-quotients-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "انتبهوا: ما منقرّب لأقرب عشرة هون. 43 لأقرب عشرة 40، و40 ÷ 6 صعبة. المتناغم 42 أسهل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "40 ÷ 6 ✗ صعبة",
+       "42 ÷ 6 = 7 ✓"
+      ],
+      "e": "⚠️"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-02-estimate-quotients-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مسألة: مزرعة فيها 83 شتلة على 9 صفوف تقريباً بالتساوي. بجدول التسعة: 81 أقرب عدد. 81 ÷ 9 = 9.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "مزرعةٌ فيها 83 شتلة، موزّعةً على 9 صفوفٍ بالتساوي تقريباً. أيُّ تقديرٍ هو الأنسب؟",
+      "options": [
+       {
+        "text": "81 ÷ 9 = 9"
+       },
+       {
+        "text": "80 ÷ 9"
+       },
+       {
+        "text": "90 ÷ 9 = 10"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-estimate-div-problem-1"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "83 ÷ 9 ≈ 81 ÷ 9",
+       "81 ÷ 9 = 9"
+      ],
+      "e": "🌱"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-02-estimate-quotients-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: بفتّش بجدول المقسوم عليه عن أقرب عدد، وبقسمه براسي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أقربُ عددٍ من الجدول",
+       "أقسمُ ذهنيّاً"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-02-estimate-quotients-10"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "خالتو! هاد صحنك: 7 كعكات تقريباً.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-02-estimate-quotients-11"
+    },
+    {
+     "set": "street",
+     "who": "mom",
+     "say": "وبالزبط ضلّ معي كعكة وحدة زيادة، إلي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u8-02-estimate-quotients-12"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "متحف الأحياء",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "92 طالب بمجموعات من 3.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u8-02-estimate-quotients-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "90 ÷ 3 = 30، يعني تقريباً 30 مجموعة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🦋",
+      "t": "92 ÷ 3 ≈ 30"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u8-02-estimate-quotients-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "أعداد متناغمة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u8-02-estimate-quotients-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تقدير 92 ÷ 3؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "تقديرُ 92 ÷ 3",
+      "options": [
+       {
+        "text": "30"
+       },
+       {
+        "text": "90"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-matht2-u8-02-estimate-quotients-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u8-02-estimate-quotients-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "رحلة منظّمة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u8-02-estimate-quotients-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "title": "أقدّرُ ناتجَ القسمة",
+   "text": "أختارُ عدداً قريباً من المقسومِ في جدولِ المقسومِ عليه، ثمّ أقسم.",
+   "emoji": "🎯"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أصلُ كلَّ قسمةٍ بالعددِ المتناغم",
+    "pairs": [
+     [
+      "29 ÷ 4",
+      "28 ÷ 4"
+     ],
+     [
+      "46 ÷ 5",
+      "45 ÷ 5"
+     ],
+     [
+      "55 ÷ 8",
+      "56 ÷ 8"
+     ]
+    ],
+    "id": "g3ma2-ed-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ عددٍ قريبٍ من 92 يقبلُ القسمةَ على 3 بسهولة؟",
+    "options": [
+     {
+      "text": "90"
+     },
+     {
+      "text": "92"
+     },
+     {
+      "text": "95"
+     }
+    ],
+    "answer": 0,
+    "id": "g3ma2-estimate-div-explore-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 30,
+    "expr": "90 ÷ 3 = ?",
+    "id": "g3ma2-estimate-div-explore-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 3,
+    "expr": "21 ÷ 7 = ?",
+    "id": "g3ma2-estimate-div-learn-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أستعملُ الأعدادَ المتناغمةَ لأقدّرَ ناتجَ القسمة.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 5,
+    "expr": "16 ÷ 3 ≈ 15 ÷ 3 = ?",
+    "id": "g3ma2-estimate-div-check-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 4,
+    "expr": "30 ÷ 7 ≈ 28 ÷ 7 = ?",
+    "id": "g3ma2-estimate-div-check-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 8,
+    "expr": "62 ÷ 8 ≈ 64 ÷ 8 = ?",
+    "id": "g3ma2-estimate-div-check-3",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 9,
+    "expr": "44 ÷ 5 ≈ 45 ÷ 5 = ?",
+    "id": "g3ma2-estimate-div-check-4",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 9,
+    "expr": "79 ÷ 9 ≈ 81 ÷ 9 = ?",
+    "id": "g3ma2-estimate-div-check-5",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 9,
+    "expr": "60 ÷ 7 ≈ 63 ÷ 7 = ?",
+    "id": "g3ma2-estimate-div-check-6",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "تحتوي مزرعةٌ 83 شتلةَ بندورة، موزّعةً على 9 صفوفٍ بالتساوي تقريباً. كم شتلةَ بندورةٍ في كلِّ صفٍّ تقريباً؟",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🍅"
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 5,
+    "expr": "14 ÷ 3 ≈ 15 ÷ 3 = ?",
+    "id": "g3ma2-estimate-div-ex-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 10,
+    "expr": "29 ÷ 3 ≈ 30 ÷ 3 = ?",
+    "id": "g3ma2-estimate-div-ex-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 10,
+    "expr": "52 ÷ 5 ≈ 50 ÷ 5 = ?",
+    "id": "g3ma2-estimate-div-ex-3",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 5,
+    "expr": "37 ÷ 7 ≈ 35 ÷ 7 = ?",
+    "id": "g3ma2-estimate-div-ex-4",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 9,
+    "expr": "37 ÷ 4 ≈ 36 ÷ 4 = ?",
+    "id": "g3ma2-estimate-div-ex-5",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 8,
+    "expr": "58 ÷ 7 ≈ 56 ÷ 7 = ?",
+    "id": "g3ma2-estimate-div-ex-6",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 7,
+    "expr": "34 ÷ 5 ≈ 35 ÷ 5 = ?",
+    "id": "g3ma2-estimate-div-ex-7",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 9,
+    "expr": "73 ÷ 8 ≈ 72 ÷ 8 = ?",
+    "id": "g3ma2-estimate-div-ex-8",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "يملكُ كريمٌ 20 عصفورَ كنار، أرادَ توزيعَها على 7 أقفاصٍ بالتساوي تقريباً. كم عصفوراً في كلِّ قفصٍ تقريباً؟ …",
+    "answer": 3,
+    "explain": "21 ÷ 7 = 3",
+    "id": "g3ma2-estimate-div-ex-9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أنفقتْ لبانُ 42 JD خلالَ 5 أيّام. كم ديناراً أنفقتْ في كلِّ يومٍ تقريباً؟ …",
+    "answer": 8,
+    "explain": "40 ÷ 5 = 8",
+    "id": "g3ma2-estimate-div-ex-10"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g3-math-t2-u8-02-estimate-quotients-pop0",
+    "rounds": [
+     {
+      "q": "أيُّ عددٍ قريبٍ من 92 يقبلُ القسمةَ على 3 بسهولة؟",
+      "options": [
+       "90",
+       "92",
+       "95"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ما العددُ القريبُ من 22 والمتناغمُ مع 7؟",
+      "options": [
+       "21",
+       "20",
+       "24"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "أيُّ تقديرٍ هو الأنسب؟",
+      "options": [
+       "81 ÷ 9 = 9",
+       "80 ÷ 9",
+       "90 ÷ 9 = 10"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "أفضلُ تقديرٍ لـ 47 ÷ 6 هو…",
+      "options": [
+       "48 ÷ 6 = 8",
+       "40 ÷ 6",
+       "50 ÷ 6"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "العددان 36 و 4 متناغمان لأنّ…",
+      "options": [
+       "4 × 9 = 36",
+       "36 + 4 = 40",
+       "36 − 4 = 32"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار تقدير ناتج القسمة",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "أفضلُ تقديرٍ لـ 47 ÷ 6 هو…",
+     "options": [
+      {
+       "text": "48 ÷ 6 = 8"
+      },
+      {
+       "text": "40 ÷ 6"
+      },
+      {
+       "text": "50 ÷ 6"
+      }
+     ],
+     "answer": 0,
+     "id": "g3ma2-estimate-div-quiz-1"
+    },
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 5,
+     "expr": "26 ÷ 5 ≈ 25 ÷ 5 = ?",
+     "id": "g3ma2-estimate-div-quiz-2",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+    },
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 7,
+     "expr": "55 ÷ 8 ≈ 56 ÷ 8 = ?",
+     "id": "g3ma2-estimate-div-quiz-3",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "العددان 36 و 4 متناغمان لأنّ…",
+     "options": [
+      {
+       "text": "4 × 9 = 36"
+      },
+      {
+       "text": "36 + 4 = 40"
+      },
+      {
+       "text": "36 − 4 = 32"
+      }
+     ],
+     "answer": 0,
+     "id": "g3ma2-estimate-div-quiz-4"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "أطلبُ إلى طفلي توزيعَ 20 حصوةً على 3 أكياسٍ بالتساوي تقريباً، ومناقشةَ اختيارِ العددِ التقريبيِّ للحصواتِ في كلِّ كيس.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: أطلبُ إلى طفلي توزيعَ 20 حصوةً على 3 أكياسٍ بالتساوي تقريباً، ومناقشةَ اختيارِ العددِ التقريبيِّ للحصواتِ في كلِّ كيس."
+  }
+ ],
+ "practiced": true
+}

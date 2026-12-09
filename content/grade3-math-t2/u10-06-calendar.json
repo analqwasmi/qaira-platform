@@ -1,0 +1,1093 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يستعمل التقويم لحساب الفترات الزمنية بالأيام والأسابيع"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "مرحبا! عيد العمال 1 أيار، وعيد الاستقلال 25 أيار. كم يوم بينهم؟ التقويم رح يساعدنا!",
+   "title": "التَّقْويمُ",
+   "emoji": "📅",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: المخيّم الصيفي",
+   "shots": [
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "اليوم 3 تمّوز، والمخيّم الصيفي ببلّش 21 تمّوز. كم يوم لازم أستنّى؟!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏕️",
+      "t": "المخيّمُ: 21 تمّوز"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-06-calendar-01"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "خلّينا نعدّ على الرزنامة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-06-calendar-02"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "في طريقة أسرع من إنّكم تعدّوا على أصابعكم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-06-calendar-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! اليوم التقويم: بنظّم أيّام السنة لشهور وأسابيع وأيّام. السنة 12 شهر، والأسبوع 7 أيّام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 12,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "التقويم",
+       "1 سنة = 12 شهراً",
+       "1 أسبوع = 7 أيّام"
+      ],
+      "e": "🔢"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-06-calendar-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منحطّ إصبعنا على 3 تمّوز، ومنعدّ الأيّام بعده لحدّ 21: 1، 2، 3… 18 يوم. وبطريقة أسرع: منطرح 21 − 3 = 18.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 17,
+     "stop": {
+      "type": "choice",
+      "prompt": "ما طولُ الفترةِ الزمنيّةِ من 5 آب إلى 30 آب؟",
+      "options": [
+       {
+        "text": "25 يوماً"
+       },
+       {
+        "text": "35 يوماً"
+       },
+       {
+        "text": "24 يوماً"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-calendar-check-5"
+     },
+     "prop": {
+      "kind": "tcal",
+      "title": "تمّوز",
+      "days": 31,
+      "start": 3,
+      "a": 3,
+      "b": 21
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-06-calendar-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ومع الأسابيع أسرع: كل أسبوع 7 أيّام، يعني سطر كامل لتحت. من 3 تمّوز بعد أسبوع: 10، وبعد أسبوعين: 17.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "ما التاريخُ بعدَ أسبوعٍ من 13 آب؟",
+      "options": [
+       {
+        "text": "20 آب"
+       },
+       {
+        "text": "14 آب"
+       },
+       {
+        "text": "27 آب"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-calendar-check-7"
+     },
+     "prop": {
+      "kind": "tcal",
+      "title": "تمّوز",
+      "days": 31,
+      "start": 3,
+      "a": 3,
+      "add": 14,
+      "week": true
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-06-calendar-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يعني الـ 18 يوم: أسبوعين و4 أيّام، لأنّ 14 + 4 = 18.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "18 يوماً = أسبوعان و 4 أيّام"
+      ],
+      "e": "➕"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-06-calendar-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والشهور بالترتيب: كانون التاني، شباط، آذار، نيسان، أيّار، حزيران، تمّوز، آب، أيلول، تشرين الأوّل، تشرين التاني، كانون الأوّل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 15,
+     "stop": {
+      "type": "choice",
+      "prompt": "ما اسمُ الشهرِ الذي يسبقُ آب؟",
+      "options": [
+       {
+        "text": "تمّوز"
+       },
+       {
+        "text": "أيلول"
+       },
+       {
+        "text": "حزيران"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-calendar-check-3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "كانون الثاني · شباط · آذار · نيسان",
+       "أيّار · حزيران · تمّوز · آب",
+       "أيلول · تشرين الأوّل · تشرين الثاني · كانون الأوّل"
+      ],
+      "e": "🗂️"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-06-calendar-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مسألة: الفصل التاني بلّش 6 شباط، وشباط فيه 28 يوم. كم يوم من 6 شباط لآخر الشهر؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "عددُ الأيّام:",
+      "options": [
+       {
+        "text": "22"
+       },
+       {
+        "text": "34"
+       },
+       {
+        "text": "21"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-calendar-problem-1"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "6 شباط",
+       "شباط: 28 يوماً"
+      ],
+      "e": "🏫"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-06-calendar-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منطرح: 28 − 6 = 22 يوم. وعلى التقويم كمان: من 6 لـ 28 بالزبط 22.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "tcal",
+      "title": "شباط",
+      "days": 28,
+      "start": 3,
+      "a": 6,
+      "b": 28
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-06-calendar-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: بطرح التاريخين، أو بعدّ بالأسابيع: كل أسبوع 7 أيّام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أطرحُ التاريخين",
+       "أو أعدُّ بالأسابيع: 7 أيّام"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-06-calendar-11"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "18 يوم… يعني أسبوعين و4 أيّام بس!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-06-calendar-12"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "وكل يوم منشطب مربّع على الرزنامة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-06-calendar-13"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وأنا بعمل عدّ تنازلي: 18، 17، 16…!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-06-calendar-14"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "التقويم",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "يوم العمّال 1 أيّار. اليوم 24 نيسان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u10-06-calendar-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "نيسان 30 يوم، يعني ضلّ 7 أيّام!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🗓️",
+      "t": "1 أيّار"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u10-06-calendar-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "أسبوع كامل!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u10-06-calendar-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "كم يوم بالأسبوع؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "عددُ أيّامِ الأسبوع",
+      "options": [
+       {
+        "text": "7"
+       },
+       {
+        "text": "30"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-matht2-u10-06-calendar-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u10-06-calendar-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "منحتفل بالعمّال!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u10-06-calendar-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "title": "أستعملُ التقويم",
+   "text": "أطرحُ التاريخين، أو أعدُّ بالأسابيع: الأسبوعُ 7 أيّام.",
+   "emoji": "🔢"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الفترةُ بالأيّام",
+    "answer": 24,
+    "expr": "?",
+    "cal": {
+     "title": "أيّار",
+     "days": 31,
+     "start": 5,
+     "mark": [
+      1,
+      25
+     ]
+    },
+    "id": "g3ma2-calendar-explore-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "من 7 أيلول إلى 23 أيلول: … يوماً",
+    "answer": 16,
+    "cal": {
+     "title": "أيلول",
+     "days": 30,
+     "start": 4,
+     "mark": [
+      7,
+      23
+     ]
+    },
+    "id": "g3ma2-calendar-learn-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "16 يوماً = 2 أسبوع و … يوم",
+    "answer": 2,
+    "id": "g3ma2-calendar-learn-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أستعملُ تقويمَ شهرِ آب لأجيبَ عن الأسئلة.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما اسمُ هذا الشهر؟",
+    "options": [
+     {
+      "text": "آب"
+     },
+     {
+      "text": "أيلول"
+     },
+     {
+      "text": "تمّوز"
+     }
+    ],
+    "answer": 0,
+    "cal": {
+     "title": "آب",
+     "days": 31,
+     "start": 0
+    },
+    "id": "g3ma2-calendar-check-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم يوماً فيه؟ …",
+    "answer": 31,
+    "cal": {
+     "title": "آب",
+     "days": 31,
+     "start": 0
+    },
+    "id": "g3ma2-calendar-check-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما اسمُ الشهرِ التالي له؟",
+    "options": [
+     {
+      "text": "أيلول"
+     },
+     {
+      "text": "تمّوز"
+     },
+     {
+      "text": "تشرين الأوّل"
+     }
+    ],
+    "answer": 0,
+    "id": "g3ma2-calendar-check-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "ما هو التاريخُ بعدَ 10 أيّامٍ من 11 آب؟ … آب",
+    "answer": 21,
+    "cal": {
+     "title": "آب",
+     "days": 31,
+     "start": 0
+    },
+    "id": "g3ma2-calendar-check-6"
+   }
+  },
+  {
+   "type": "say",
+   "text": "تفكيرٌ منطقيّ: بدأَ الفصلُ الدراسيُّ الثاني في إحدى السنوات في 6 شباط. كم يوماً من 6 شباط إلى نهايةِ الشهر، إذا كانَ عددُ أيّامِ شباطَ 28 يوماً؟",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🏫"
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "تبدأُ إحدى المسابقاتِ الرياضيّةِ في 7 أيلول وتنتهي في 5 تشرين الأوّل. كم يوماً تستمرُّ المسابقة؟ …",
+    "answer": 28,
+    "cal": {
+     "title": "أيلول",
+     "days": 30,
+     "start": 4,
+     "mark": [
+      7
+     ]
+    },
+    "explain": "من 7 إلى 30 أيلول 23 يوماً، و 5 أيّامٍ من تشرين الأوّل: 28 يوماً.",
+    "id": "g3ma2-calendar-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "بدأَ ريّانُ مشروعَه في 3 أيلول وأنهاه في 27 أيلول. كم يوماً استمرَّ مشروعُه؟ …",
+    "answer": 24,
+    "cal": {
+     "title": "أيلول",
+     "days": 30,
+     "start": 4,
+     "mark": [
+      3,
+      27
+     ]
+    },
+    "id": "g3ma2-calendar-ex-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "سافرَ خانُ في رحلةِ عملٍ في 27 أيلول وعادَ بعدَ 14 يوماً. في أيِّ يومٍ من تشرين الأوّل عاد؟ …",
+    "answer": 11,
+    "cal": {
+     "title": "تشرين الأوّل",
+     "days": 31,
+     "start": 6
+    },
+    "id": "g3ma2-calendar-ex-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم يوماً بينَ يومِ الأربعاءِ الثاني من شهرِ تشرين الأوّل ويومِ الاثنين الأخيرِ من الشهرِ نفسِه؟ …",
+    "answer": 19,
+    "cal": {
+     "title": "تشرين الأوّل",
+     "days": 31,
+     "start": 6
+    },
+    "explain": "الأربعاءُ الثاني 12، والاثنين الأخير 31: 31 − 12 = 19",
+    "id": "g3ma2-calendar-ex-4"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g3-math-t2-u10-06-calendar-pop0",
+    "rounds": [
+     {
+      "q": "ما اسمُ الشهرِ السابقِ له؟",
+      "options": [
+       "تمّوز",
+       "أيلول",
+       "حزيران"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ما اسمُ الشهرِ التالي له؟",
+      "options": [
+       "أيلول",
+       "تمّوز",
+       "تشرين الأوّل"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "بعدَ أسبوعٍ من 25 آب يكونُ التاريخ:",
+      "options": [
+       "1 أيلول",
+       "32 آب",
+       "30 آب"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "16 يوماً = 2 أسبوع و … يوم",
+      "options": [
+       "2",
+       "3",
+       "1"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "1 سنة = … شهراً",
+      "options": [
+       "12",
+       "13",
+       "11",
+       "22"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار التقويم",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "number",
+     "prompt": "1 سنة = … شهراً",
+     "answer": 12,
+     "id": "g3ma2-calendar-quiz-1"
+    },
+    {
+     "type": "number",
+     "prompt": "3 أسابيع = … يوماً",
+     "answer": 21,
+     "id": "g3ma2-calendar-quiz-2"
+    },
+    {
+     "type": "number",
+     "prompt": "من 4 آب إلى 18 آب: … يوماً",
+     "answer": 14,
+     "cal": {
+      "title": "آب",
+      "days": 31,
+      "start": 0
+     },
+     "id": "g3ma2-calendar-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "بعدَ أسبوعٍ من 25 آب يكونُ التاريخ:",
+     "options": [
+      {
+       "text": "1 أيلول"
+      },
+      {
+       "text": "32 آب"
+      },
+      {
+       "text": "30 آب"
+      }
+     ],
+     "answer": 0,
+     "id": "g3ma2-calendar-quiz-4"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "أفتحُ معَ طفلي التقويمَ الإلكترونيَّ للشهرِ الحالي، وأطلبُ إليه إيجادَ طولِ الفترةِ الزمنيّةِ بينَ يومين متباعدين خلالَ الشهر.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: أفتحُ معَ طفلي التقويمَ الإلكترونيَّ للشهرِ الحالي، وأطلبُ إليه إيجادَ طولِ الفترةِ الزمنيّةِ بينَ يومين متباعدين خلالَ الشهر."
+  }
+ ],
+ "practiced": true
+}

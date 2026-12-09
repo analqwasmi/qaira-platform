@@ -1,0 +1,898 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يتلو سورة الإخلاص تلاوة سليمة ويحفظها غيباً.",
+  "يبيّن معاني المفردات: أحد، الصمد، كفواً.",
+  "يستنتج أنّ الله تعالى واحد لا شبيه له ونحتاج إليه."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا يا بطل! اليوم رح نتعلّم سورة قصيرة وعظيمة: سورة الإخلاص. بتعرّفنا على ربّنا سبحانه.",
+   "title": "سُورَةُ الْإِخْلَاصِ",
+   "emoji": "📖",
+   "dialect": "jo",
+   "audio": "/lessons/1-islamic/g1t2/i0001.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: سورة الإخلاص",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "سورة الإخلاص",
+     "say": "يلّا نتفرّج ونتعرّف على سورة الإخلاص!",
+     "emoji": "🎬",
+     "dialect": "jo",
+     "audio": "/lessons/1-islamic/g1t2/i0002.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "اللهُ واحدٌ",
+     "say": "اللهُ تعالى واحدٌ، لا إلهَ غيرُه، فنعبدُهُ وحدَه.",
+     "emoji": "☝️",
+     "audio": "/lessons/1-islamic/g1t2/i0003.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "اللهُ الصَّمَد",
+     "say": "الصّمدُ: الذي تحتاجُ إليه جميعُ المخلوقات. نحتاجُ إلى اللهِ في طعامِنا وشرابِنا وصحّتِنا.",
+     "emoji": "🤲",
+     "stop": {
+      "id": "g1is2-ikhlas-v1",
+      "type": "choice",
+      "prompt": "ماذا يعني «الصَّمَد»؟",
+      "options": [
+       {
+        "text": "الَّذِي تَحْتَاجُ إِلَيْهِ الْمَخْلُوقَاتُ",
+        "audio": "/lessons/1-islamic/g1t2/i0009.mp3"
+       },
+       {
+        "text": "الشَّبِيهُ",
+        "audio": "/lessons/1-islamic/g1t2/i0010.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-islamic/g1t2/i0008.mp3"
+     },
+     "audio": "/lessons/1-islamic/g1t2/i0004.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "عادلٌ يدعو ربَّه",
+     "say": "مرضَ عادلٌ فدعا اللهَ تعالى، وأخذَ الدواء، فشفاهُ الله.",
+     "emoji": "🤒",
+     "audio": "/lessons/1-islamic/g1t2/i0005.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "لا يُشبهُهُ شيء",
+     "say": "اللهُ تعالى ليسَ له أبٌ ولا ابنٌ، ولا يُشبهُهُ أحد.",
+     "emoji": "✨",
+     "stop": {
+      "id": "g1is2-ikhlas-v2",
+      "type": "choice",
+      "prompt": "هل يُشبهُ اللهَ تعالى أحد؟",
+      "options": [
+       {
+        "emoji": "✅",
+        "text": "نَعَمْ",
+        "audio": "/lessons/1-islamic/g1t2/i0012.mp3"
+       },
+       {
+        "emoji": "❌",
+        "text": "لَا",
+        "audio": "/lessons/1-islamic/g1t2/i0013.mp3"
+       }
+      ],
+      "answer": 1,
+      "audio": "/lessons/1-islamic/g1t2/i0011.mp3"
+     },
+     "audio": "/lessons/1-islamic/g1t2/i0006.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "برافو عليك!",
+     "say": "برافو! يلّا نسمع السورة ونحفظها.",
+     "emoji": "👏",
+     "dialect": "jo",
+     "audio": "/lessons/1-islamic/g1t2/i0007.mp3"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "سؤال الصاحب",
+   "shots": [
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "صاحبي سألني: كم إله في؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t2-u1-01-ikhlas-01"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شو جاوبته يا يزن؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t2-u1-01-ikhlas-02"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "قلتله: الله واحد، ما إله شريك، وما إله مثيل. زي ما بتعلّمنا سورة الإخلاص.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "☝️",
+      "t": "اللهُ واحد"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t2-u1-01-ikhlas-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "كم إله منعبد؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كم إلهاً نعبد؟",
+      "options": [
+       {
+        "text": "إلهاً واحداً هو الله"
+       },
+       {
+        "text": "اثنين"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-islamict2-u1-01-ikhlas-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t2-u1-01-ikhlas-04"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "الله أحد، ومنحبّه كثير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t2-u1-01-ikhlas-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "اللهُ تعالى واحدٌ لا شريكَ له، ولا يُشبهُهُ أحدٌ، وتحتاجُ إليه جميعُ المخلوقات.",
+   "title": "الْفِكْرَةُ الرَّئِيسَةُ",
+   "emoji": "💡",
+   "audio": "/lessons/1-islamic/g1t2/i0014.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "مَن خلقَ الشمسَ والقمرَ والأشجارَ والإنسان؟",
+    "options": [
+     {
+      "emoji": "🤲",
+      "text": "اللهُ تعالى",
+      "audio": "/lessons/1-islamic/g1t2/i0016.mp3"
+     },
+     {
+      "emoji": "👨",
+      "text": "الْإِنْسَانُ",
+      "audio": "/lessons/1-islamic/g1t2/i0017.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is2-ikhlas-warm",
+    "audio": "/lessons/1-islamic/g1t2/i0015.mp3"
+   }
+  },
+  {
+   "type": "quran",
+   "surah": 112,
+   "name": "الإخلاص",
+   "ayahs": [
+    {
+     "s": 112,
+     "a": 1,
+     "text": "قُلۡ هُوَ ٱللَّهُ أَحَدٌ"
+    },
+    {
+     "s": 112,
+     "a": 2,
+     "text": "ٱللَّهُ ٱلصَّمَدُ"
+    },
+    {
+     "s": 112,
+     "a": 3,
+     "text": "لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ"
+    },
+    {
+     "s": 112,
+     "a": 4,
+     "text": "وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ"
+    }
+   ],
+   "mode": "listen"
+  },
+  {
+   "type": "say",
+   "text": "أَحَدٌ: واحدٌ لا إلهَ غيرُه.\nالصَّمَدُ: الذي تحتاجُ إليه جميعُ المخلوقات.\nكُفُوًا: شبيهاً.",
+   "title": "الْمُفْرَدَاتُ وَالتَّرَاكِيبُ",
+   "emoji": "📚",
+   "audio": "/lessons/1-islamic/g1t2/i0018.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "صِلِ الكلمةَ بمعناها",
+    "pairs": [
+     [
+      "أَحَدٌ",
+      "وَاحِدٌ لَا إِلَهَ غَيْرُهُ"
+     ],
+     [
+      "الصَّمَدُ",
+      "تَحْتَاجُ إِلَيْهِ جَمِيعُ الْمَخْلُوقَاتِ"
+     ],
+     [
+      "كُفُوًا",
+      "شَبِيهًا"
+     ]
+    ],
+    "id": "g1is2-ikhlas-vocab",
+    "audio": "/lessons/1-islamic/g1t2/i0019.mp3",
+    "pairsAudio": [
+     [
+      "/lessons/1-islamic/g1t2/i0020.mp3",
+      "/lessons/1-islamic/g1t2/i0021.mp3"
+     ],
+     [
+      "/lessons/1-islamic/g1t2/i0022.mp3",
+      "/lessons/1-islamic/g1t2/i0023.mp3"
+     ],
+     [
+      "/lessons/1-islamic/g1t2/i0024.mp3",
+      "/lessons/1-islamic/g1t2/i0025.mp3"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "text": "﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ﴾\nاللهُ تعالى واحدٌ، لا إلهَ غيرُه، فنعبدُهُ وحدَه.",
+   "title": "أَوَّلًا: اللهُ وَاحِدٌ",
+   "emoji": "☝️",
+   "say": "أوّلاً: اللهُ تعالى واحدٌ، لا إلهَ غيرُه، فنعبدُهُ وحدَه.",
+   "audio": "/lessons/1-islamic/g1t2/i0026.mp3"
+  },
+  {
+   "type": "say",
+   "text": "﴿ٱللَّهُ ٱلصَّمَدُ﴾\nنحتاجُ إلى اللهِ تعالى في كلِّ شيء: في طعامِنا وشرابِنا وصحّتِنا، فندعوهُ ونطلبُ منه.",
+   "title": "ثَانِيًا: نَحْتَاجُ إِلَى اللهِ",
+   "emoji": "🤲",
+   "say": "ثانياً: نحتاجُ إلى اللهِ تعالى في كلِّ شيء: في طعامِنا وشرابِنا وصحّتِنا، فندعوهُ ونطلبُ منه.",
+   "audio": "/lessons/1-islamic/g1t2/i0027.mp3"
+  },
+  {
+   "type": "say",
+   "text": "مرضَ عادلٌ، فرفعَ يديهِ ودعا: يا ربِّ اشفِني. وأخذَ الدواءَ، فشفاهُ اللهُ تعالى.",
+   "title": "عَادِلٌ يَدْعُو رَبَّهُ",
+   "emoji": "🤒",
+   "audio": "/lessons/1-islamic/g1t2/i0028.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ماذا فعلَ عادلٌ عندما مرض؟",
+    "options": [
+     {
+      "emoji": "🤲",
+      "text": "دَعَا اللهَ تَعَالَى",
+      "audio": "/lessons/1-islamic/g1t2/i0030.mp3"
+     },
+     {
+      "emoji": "😠",
+      "text": "غَضِبَ وَبَكَى",
+      "audio": "/lessons/1-islamic/g1t2/i0031.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is2-ikhlas-adel",
+    "audio": "/lessons/1-islamic/g1t2/i0029.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "﴿لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ۝ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ﴾\nاللهُ تعالى ليسَ له أبٌ ولا ابنٌ، ولا يُشبهُهُ شيء.",
+   "title": "ثَالِثًا: لَا يُشْبِهُهُ شَيْءٌ",
+   "emoji": "✨",
+   "say": "ثالثاً: اللهُ تعالى ليسَ له أبٌ ولا ابنٌ، ولا يُشبهُهُ شيء.",
+   "audio": "/lessons/1-islamic/g1t2/i0032.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "اللهُ تعالى واحدٌ لا شريكَ له",
+    "answer": true,
+    "id": "g1is2-ikhlas-tf-1",
+    "audio": "/lessons/1-islamic/g1t2/i0033.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "يُشبهُ اللهَ تعالى أحدٌ من خلقِه",
+    "answer": false,
+    "id": "g1is2-ikhlas-tf-2",
+    "audio": "/lessons/1-islamic/g1t2/i0034.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما الاسمُ من أسماءِ اللهِ الحسنى الذي لم يَرِدْ في سورةِ الإخلاص؟",
+    "options": [
+     {
+      "text": "الصَّمَدُ",
+      "audio": "/lessons/1-islamic/g1t2/i0022.mp3"
+     },
+     {
+      "text": "الْأَحَدُ",
+      "audio": "/lessons/1-islamic/g1t2/i0036.mp3"
+     },
+     {
+      "text": "الْغَفُورُ",
+      "audio": "/lessons/1-islamic/g1t2/i0037.mp3"
+     }
+    ],
+    "answer": 2,
+    "id": "g1is2-ikhlas-names",
+    "audio": "/lessons/1-islamic/g1t2/i0035.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أعدُّ كلمةَ «لَمْ» في السورة: ﴿لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ۝ وَلَمۡ يَكُن﴾",
+    "options": [
+     {
+      "text": "٢",
+      "audio": "/lessons/1-islamic/g1t2/i0039.mp3"
+     },
+     {
+      "text": "٣",
+      "audio": "/lessons/1-islamic/g1t2/i0040.mp3"
+     },
+     {
+      "text": "٤",
+      "audio": "/lessons/1-islamic/g1t2/i0041.mp3"
+     }
+    ],
+    "answer": 1,
+    "say": "كم مرّةً وردتْ كلمةُ «لَمْ» في سورةِ الإخلاص؟",
+    "id": "g1is2-ikhlas-math",
+    "audio": "/lessons/1-islamic/g1t2/i0038.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "هلّق دورك! اسمع كلّ آية من سورة الإخلاص وردّدها بعد القارئ بصوت واضح.",
+   "title": "أَسْتَمِعُ وَأُرَدِّدُ",
+   "emoji": "🗣️",
+   "dialect": "jo",
+   "audio": "/lessons/1-islamic/g1t2/i0042.mp3"
+  },
+  {
+   "type": "quran",
+   "surah": 112,
+   "name": "الإخلاص",
+   "ayahs": [
+    {
+     "s": 112,
+     "a": 1,
+     "text": "قُلۡ هُوَ ٱللَّهُ أَحَدٌ"
+    },
+    {
+     "s": 112,
+     "a": 2,
+     "text": "ٱللَّهُ ٱلصَّمَدُ"
+    },
+    {
+     "s": 112,
+     "a": 3,
+     "text": "لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ"
+    },
+    {
+     "s": 112,
+     "a": 4,
+     "text": "وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ"
+    }
+   ],
+   "mode": "repeat",
+   "title": "أُرَدِّدُ: سُورَةُ الإخلاص"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "recite",
+    "prompt": "اتلُ الآيات (١–٢) وأنت تنظر إليها",
+    "ayahs": [
+     {
+      "s": 112,
+      "a": 1,
+      "text": "قُلۡ هُوَ ٱللَّهُ أَحَدٌ"
+     },
+     {
+      "s": 112,
+      "a": 2,
+      "text": "ٱللَّهُ ٱلصَّمَدُ"
+     }
+    ],
+    "hidden": false,
+    "review": false,
+    "id": "g1is2-ikhlas-rec-1",
+    "audio": "/lessons/1-islamic/g1t2/i0043.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "recite",
+    "prompt": "اتلُ الآيات (٣–٤)",
+    "ayahs": [
+     {
+      "s": 112,
+      "a": 3,
+      "text": "لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ"
+     },
+     {
+      "s": 112,
+      "a": 4,
+      "text": "وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ"
+     }
+    ],
+    "hidden": false,
+    "review": false,
+    "id": "g1is2-ikhlas-rec-2",
+    "audio": "/lessons/1-islamic/g1t2/i0044.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّب آيات السورة كما في المصحف",
+    "items": [
+     "قُلۡ هُوَ ٱللَّهُ أَحَدٌ",
+     "ٱللَّهُ ٱلصَّمَدُ",
+     "لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ",
+     "وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ"
+    ],
+    "quran": true,
+    "id": "g1is2-ikhlas-order",
+    "audio": "/lessons/1-islamic/g1t2/i0045.mp3",
+    "itemsAudio": [
+     "/lessons/quran/112001.mp3",
+     "/lessons/quran/112002.mp3",
+     "/lessons/quran/112003.mp3",
+     "/lessons/quran/112004.mp3"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "أكمل الآية الكريمة",
+    "sentence": "ٱللَّهُ ___",
+    "options": [
+     "أَحَدٌ",
+     "ٱلصَّمَدُ"
+    ],
+    "answer": 1,
+    "quran": true,
+    "id": "g1is2-ikhlas-fill-1",
+    "audio": "/lessons/1-islamic/g1t2/i0046.mp3",
+    "optionsAudio": [
+     "/lessons/1-islamic/g1t2/i0020.mp3",
+     null
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "أكمل الآية الكريمة",
+    "sentence": "وَلَمۡ يَكُن لَّهُۥ ___ أَحَدُۢ",
+    "options": [
+     "كُفُوًا",
+     "يُولَدۡ"
+    ],
+    "answer": 0,
+    "quran": true,
+    "id": "g1is2-ikhlas-fill-2",
+    "audio": "/lessons/1-islamic/g1t2/i0046.mp3",
+    "optionsAudio": [
+     "/lessons/1-islamic/g1t2/i0024.mp3",
+     null
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "text": "يلّا نحفظ! اختار «أحفظ»، واخفي الكلمات شوي شوي، ولمّا تنسى كلمة المسها.",
+   "title": "أَحْفَظُ السُّورَةَ",
+   "emoji": "🧠",
+   "dialect": "jo",
+   "audio": "/lessons/1-islamic/g1t2/i0047.mp3"
+  },
+  {
+   "type": "quran",
+   "surah": 112,
+   "name": "الإخلاص",
+   "ayahs": [
+    {
+     "s": 112,
+     "a": 1,
+     "text": "قُلۡ هُوَ ٱللَّهُ أَحَدٌ"
+    },
+    {
+     "s": 112,
+     "a": 2,
+     "text": "ٱللَّهُ ٱلصَّمَدُ"
+    },
+    {
+     "s": 112,
+     "a": 3,
+     "text": "لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ"
+    },
+    {
+     "s": 112,
+     "a": 4,
+     "text": "وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ"
+    }
+   ],
+   "mode": "memorize",
+   "title": "أَحْفَظُ: سُورَةُ الإخلاص"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "recite",
+    "prompt": "اتلُ سورة الإخلاص غيباً",
+    "ayahs": [
+     {
+      "s": 112,
+      "a": 1,
+      "text": "قُلۡ هُوَ ٱللَّهُ أَحَدٌ"
+     },
+     {
+      "s": 112,
+      "a": 2,
+      "text": "ٱللَّهُ ٱلصَّمَدُ"
+     },
+     {
+      "s": 112,
+      "a": 3,
+      "text": "لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ"
+     },
+     {
+      "s": 112,
+      "a": 4,
+      "text": "وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ"
+     }
+    ],
+    "hidden": true,
+    "review": false,
+    "id": "g1is2-ikhlas-rec-all",
+    "audio": "/lessons/1-islamic/g1t2/i0048.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أحبُّ اللهَ تعالى، وأعبدُهُ وحدَه، وأدعوهُ في كلِّ أحوالي.",
+   "title": "أَسْمُو بِقِيَمِي",
+   "emoji": "🏆",
+   "audio": "/lessons/1-islamic/g1t2/i0049.mp3"
+  },
+  {
+   "type": "say",
+   "text": "برافو عليك! صرت تحفظ سورة الإخلاص. اقرأها كل يوم مع أهلك.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo",
+   "audio": "/lessons/1-islamic/g1t2/i0050.mp3"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-islamic-t2-u1-01-ikhlas-pop0",
+    "rounds": [
+     {
+      "q": "مَن خلقَ الشمسَ والقمرَ والأشجارَ والإنسان؟",
+      "options": [
+       "🤲 اللهُ تعالى",
+       "👨 الْإِنْسَانُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ماذا فعلَ عادلٌ عندما مرض؟",
+      "options": [
+       "🤲 دَعَا اللهَ تَعَالَى",
+       "😠 غَضِبَ وَبَكَى"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ما الاسمُ من أسماءِ اللهِ الحسنى الذي لم يَرِدْ في سورةِ الإخلاص؟",
+      "options": [
+       "الصَّمَدُ",
+       "الْأَحَدُ",
+       "الْغَفُورُ"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "أعدُّ كلمةَ «لَمْ» في السورة: ﴿لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ۝ وَلَمۡ يَكُن﴾",
+      "options": [
+       "٢",
+       "٣",
+       "٤"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "سورةُ الإخلاصِ تُعرّفُنا أنّ اللهَ تعالى…",
+      "options": [
+       "وَاحِدٌ لَا شَرِيكَ لَهُ",
+       "لَهُ شَبِيهٌ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-islamic-t2-u1-01-ikhlas-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "اللهُ تعالى واحدٌ لا شريكَ له",
+      "b": 0
+     },
+     {
+      "t": "يُشبهُ اللهَ تعالى أحدٌ من خلقِه",
+      "b": 1
+     },
+     {
+      "t": "إذا مرضتُ أدعو اللهَ تعالى أن يشفيَني",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: سورة الإخلاص",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "سورةُ الإخلاصِ تُعرّفُنا أنّ اللهَ تعالى…",
+     "options": [
+      {
+       "text": "وَاحِدٌ لَا شَرِيكَ لَهُ",
+       "audio": "/lessons/1-islamic/g1t2/i0052.mp3"
+      },
+      {
+       "text": "لَهُ شَبِيهٌ",
+       "audio": "/lessons/1-islamic/g1t2/i0053.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1is2-ikhlas-quiz-1",
+     "audio": "/lessons/1-islamic/g1t2/i0051.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "معنى «الصَّمَد»:",
+     "options": [
+      {
+       "text": "الَّذِي تَحْتَاجُ إِلَيْهِ جَمِيعُ الْمَخْلُوقَاتِ",
+       "audio": "/lessons/1-islamic/g1t2/i0055.mp3"
+      },
+      {
+       "text": "الشَّبِيهُ",
+       "audio": "/lessons/1-islamic/g1t2/i0010.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1is2-ikhlas-quiz-2",
+     "audio": "/lessons/1-islamic/g1t2/i0054.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "معنى «كُفُوًا»:",
+     "options": [
+      {
+       "text": "شَبِيهًا",
+       "audio": "/lessons/1-islamic/g1t2/i0025.mp3"
+      },
+      {
+       "text": "كَبِيرًا",
+       "audio": "/lessons/1-islamic/g1t2/i0057.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1is2-ikhlas-quiz-3",
+     "audio": "/lessons/1-islamic/g1t2/i0056.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "ما الآيةُ الأولى من سورةِ الإخلاص؟",
+     "options": [
+      {
+       "text": "قُلۡ هُوَ ٱللَّهُ أَحَدٌ",
+       "audio": "/lessons/quran/112001.mp3"
+      },
+      {
+       "text": "ٱللَّهُ ٱلصَّمَدُ",
+       "audio": "/lessons/quran/112002.mp3"
+      }
+     ],
+     "answer": 0,
+     "quran": true,
+     "id": "g1is2-ikhlas-quiz-4",
+     "audio": "/lessons/1-islamic/g1t2/i0058.mp3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "إذا مرضتُ أدعو اللهَ تعالى أن يشفيَني",
+     "answer": true,
+     "id": "g1is2-ikhlas-quiz-5",
+     "audio": "/lessons/1-islamic/g1t2/i0059.mp3"
+    }
+   ]
+  }
+ ]
+}

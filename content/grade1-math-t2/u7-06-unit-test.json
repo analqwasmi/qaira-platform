@@ -1,0 +1,670 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يراجع طرح العشرات والطرح الذهنيّ وطرح عددين من منزلتين واختيار العمليّة"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "اختبار نهاية الوحدة السابعة. ركّز، وخذ وقتك!",
+   "title": "اخْتِبارُ نِهايَةِ الْوَحْدَةِ",
+   "emoji": "📝",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n0385.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: مراجعة الطرح ضمن منزلتين",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "مراجعة الوحدة 7",
+     "say": "يلّا نراجع الوحدة السابعة!",
+     "emoji": "🎬",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t2/n0386.mp3"
+    },
+    {
+     "kind": "blocks",
+     "n": 40,
+     "say": "ثمانون ناقص أربعين يساوي أربعين: نطرحُ العشرات.",
+     "dur": 7.0,
+     "audio": "/lessons/1-math/g1t2/n0387.mp3"
+    },
+    {
+     "kind": "line",
+     "min": 20,
+     "max": 30,
+     "start": 28,
+     "jumps": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+     ],
+     "say": "ثمانيةٌ وعشرون ناقص سبعة: نعدُّ تنازليّاً سبعةَ آحاد. واحدٌ وعشرون.",
+     "dur": 8,
+     "text": "28 - 7 = 21",
+     "audio": "/lessons/1-math/g1t2/n0388.mp3"
+    },
+    {
+     "kind": "col",
+     "a": 69,
+     "b": 28,
+     "op": "-",
+     "say": "تسعةٌ وستّون ناقص ثمانيةٍ وعشرين: الآحادُ واحد، والعشراتُ أربعة. واحدٌ وأربعون.",
+     "dur": 8,
+     "text": "41",
+     "audio": "/lessons/1-math/g1t2/n0389.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "جاهز؟",
+     "say": "يلّا على الاختبار!",
+     "emoji": "💪",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t2/n0191.mp3"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "مراجعة بالمكتبة",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بالمكتبة تمانين قصّة، استعرنا أربعين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u7-06-unit-test-01"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "تمانين ناقص أربعين: أربعين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📚",
+      "t": "80 − 40 = 40"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u7-06-unit-test-02"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "وتمانية وعشرين ناقص سبعة: واحد وعشرين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📚",
+      "t": "28 − 7 = 21"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "65 − 4 = ؟",
+      "options": [
+       {
+        "text": "61"
+       },
+       {
+        "text": "69"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-matht2-u7-06-unit-test-1"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u7-06-unit-test-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "جاهزين للامتحان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u7-06-unit-test-04"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "أجدُ ناتجَ الطرحِ ذهنيّاً.",
+   "title": "الطَّرْحُ الذِّهْنِيُّ",
+   "emoji": "🧠",
+   "audio": "/lessons/1-math/g1t2/n0273.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 40,
+    "expr": "80 - 40 = ?",
+    "id": "g1ma2-test-m-1",
+    "audio": "/lessons/1-math/g1t2/n0390.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 25,
+    "expr": "95 - 70 = ?",
+    "id": "g1ma2-test-m-2",
+    "audio": "/lessons/1-math/g1t2/n0391.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 51,
+    "expr": "55 - 4 = ?",
+    "id": "g1ma2-test-m-3",
+    "audio": "/lessons/1-math/g1t2/n0392.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 21,
+    "expr": "28 - 7 = ?",
+    "id": "g1ma2-test-m-4",
+    "audio": "/lessons/1-math/g1t2/n0393.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أجدُ ناتجَ الطرح.",
+   "title": "طَرْحُ عَدَدَيْنِ",
+   "emoji": "➖",
+   "audio": "/lessons/1-math/g1t2/n0236.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد ناتج الطرح",
+    "answer": 41,
+    "col": {
+     "a": 69,
+     "b": 28,
+     "op": "-"
+    },
+    "id": "g1ma2-test-c-1",
+    "audio": "/lessons/1-math/g1t2/n0315.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أجد ناتج الطرح",
+    "answer": 44,
+    "col": {
+     "a": 75,
+     "b": 31,
+     "op": "-"
+    },
+    "id": "g1ma2-test-c-2",
+    "audio": "/lessons/1-math/g1t2/n0315.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 63,
+    "expr": "99 - 36 = ?",
+    "id": "g1ma2-test-c-3",
+    "audio": "/lessons/1-math/g1t2/n0394.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 40,
+    "expr": "63 - 23 = ?",
+    "id": "g1ma2-test-c-4",
+    "audio": "/lessons/1-math/g1t2/n0395.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أجدُ العددَ المفقود.",
+   "title": "الْعَدَدُ الْمَفْقُودُ",
+   "emoji": "❓",
+   "audio": "/lessons/1-math/g1t2/n0061.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 30,
+    "expr": "83 - ? = 53",
+    "id": "g1ma2-test-f-1",
+    "audio": "/lessons/1-math/g1t2/n0396.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 60,
+    "expr": "70 - ? = 10",
+    "id": "g1ma2-test-f-2",
+    "audio": "/lessons/1-math/g1t2/n0397.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 43,
+    "expr": "? - 20 = 23",
+    "id": "g1ma2-test-f-3",
+    "audio": "/lessons/1-math/g1t2/n0398.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 66,
+    "expr": "? - 41 = 25",
+    "id": "g1ma2-test-f-4",
+    "audio": "/lessons/1-math/g1t2/n0399.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "لدى أحمد 25 لعبة، تبرّع منها بـ 11 لعبة. كم لعبةً بقيتْ لديه؟",
+    "answer": 14,
+    "emoji": "🧸",
+    "id": "g1ma2-test-w-1",
+    "audio": "/lessons/1-math/g1t2/n0400.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "في مكتبةِ شهد 43 كتاباً، قرأتْ منها 21 كتاباً. كم كتاباً لم تقرأْه شهدُ بعد؟",
+    "answer": 22,
+    "emoji": "📕",
+    "id": "g1ma2-test-w-2",
+    "audio": "/lessons/1-math/g1t2/n0401.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "تدريبٌ على الاختباراتِ الدوليّة.",
+   "title": "تَدْريبٌ عَلى الِاخْتِباراتِ الدَّوْلِيَّةِ",
+   "emoji": "🌍",
+   "audio": "/lessons/1-math/g1t2/n0203.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ناتج طرح 54 من 98 هو:",
+    "options": [
+     {
+      "text": "44",
+      "audio": "/lessons/1-math/g1t2/n0160.mp3"
+     },
+     {
+      "text": "34",
+      "audio": "/lessons/1-math/g1t2/n0161.mp3"
+     },
+     {
+      "text": "54",
+      "audio": "/lessons/1-math/g1t2/n0162.mp3"
+     },
+     {
+      "text": "64",
+      "audio": "/lessons/1-math/g1t2/n0360.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ma2-test-intl-1",
+    "audio": "/lessons/1-math/g1t2/n0402.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "حلّ مسألة الطرح 89 - 31 هو:",
+    "options": [
+     {
+      "text": "48",
+      "audio": "/lessons/1-math/g1t2/n0123.mp3"
+     },
+     {
+      "text": "58",
+      "audio": "/lessons/1-math/g1t2/n0122.mp3"
+     },
+     {
+      "text": "68",
+      "audio": "/lessons/1-math/g1t2/n0124.mp3"
+     },
+     {
+      "text": "38",
+      "audio": "/lessons/1-math/g1t2/n0404.mp3"
+     }
+    ],
+    "answer": 1,
+    "id": "g1ma2-test-intl-2",
+    "audio": "/lessons/1-math/g1t2/n0403.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "العدد المفقود في جملة الطرح: ? - 20 = 47",
+    "options": [
+     {
+      "text": "87",
+      "audio": "/lessons/1-math/g1t2/n0406.mp3"
+     },
+     {
+      "text": "77",
+      "audio": "/lessons/1-math/g1t2/n0111.mp3"
+     },
+     {
+      "text": "57",
+      "audio": "/lessons/1-math/g1t2/n0407.mp3"
+     },
+     {
+      "text": "67",
+      "audio": "/lessons/1-math/g1t2/n0408.mp3"
+     }
+    ],
+    "answer": 3,
+    "id": "g1ma2-test-intl-3",
+    "audio": "/lessons/1-math/g1t2/n0405.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أسئلةٌ تراكميّة.",
+   "title": "أَسْئِلَةٌ تَراكُمِيَّةٌ",
+   "emoji": "🔁",
+   "audio": "/lessons/1-math/g1t2/n0212.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 17,
+    "expr": "8 + 9 = ?",
+    "id": "g1ma2-test-cum-1",
+    "audio": "/lessons/1-math/g1t2/n0409.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 8,
+    "expr": "17 - 9 = ?",
+    "id": "g1ma2-test-cum-2",
+    "audio": "/lessons/1-math/g1t2/n0410.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أنا عددٌ، رقمُ آحادي 4، ورقمُ عشراتي 7. مَن أنا؟",
+    "answer": 74,
+    "emoji": "🤔",
+    "id": "g1ma2-test-cum-3",
+    "audio": "/lessons/1-math/g1t2/n0411.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-math-t2-u7-06-unit-test-pop0",
+    "rounds": [
+     {
+      "q": "ناتج طرح 54 من 98 هو:",
+      "options": [
+       "44",
+       "34",
+       "54",
+       "64"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "حلّ مسألة الطرح 89 - 31 هو:",
+      "options": [
+       "48",
+       "58",
+       "68",
+       "38"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "العدد المفقود في جملة الطرح: ? - 20 = 47",
+      "options": [
+       "87",
+       "77",
+       "57",
+       "67"
+      ],
+      "answer": 3
+     },
+     {
+      "q": "كانَ في الصفّ 28 طالباً، خرجَ 12. أختار:",
+      "options": [
+       "طرح",
+       "جمع"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "80 - 40 = ?",
+      "options": [
+       "40",
+       "41",
+       "39",
+       "50"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار نهاية الوحدة 7",
+   "pass": 70,
+   "questions": [
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 30,
+     "expr": "60 - 30 = ?",
+     "id": "g1ma2-test-quiz-1",
+     "audio": "/lessons/1-math/g1t2/n0238.mp3"
+    },
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 42,
+     "expr": "47 - 5 = ?",
+     "id": "g1ma2-test-quiz-2",
+     "audio": "/lessons/1-math/g1t2/n0412.mp3"
+    },
+    {
+     "type": "number",
+     "prompt": "أجد ناتج الطرح",
+     "answer": 33,
+     "col": {
+      "a": 86,
+      "b": 53,
+      "op": "-"
+     },
+     "id": "g1ma2-test-quiz-3",
+     "audio": "/lessons/1-math/g1t2/n0315.mp3"
+    },
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 75,
+     "expr": "? - 30 = 45",
+     "id": "g1ma2-test-quiz-4",
+     "audio": "/lessons/1-math/g1t2/n0413.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "كانَ في الصفّ 28 طالباً، خرجَ 12. أختار:",
+     "options": [
+      {
+       "text": "طرح",
+       "audio": "/lessons/1-math/g1t2/n0341.mp3"
+      },
+      {
+       "text": "جمع",
+       "audio": "/lessons/1-math/g1t2/n0342.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ma2-test-quiz-5",
+     "audio": "/lessons/1-math/g1t2/n0414.mp3"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "العبا معاً لعبة «البائع»: ضع أشياء بأسعار من منزلتين، وادفع لطفلك مبلغاً، واطلب إليه أن يحسب الباقي بالطرح.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: العبا معاً لعبة «البائع»: ضع أشياء بأسعار من منزلتين، وادفع لطفلك مبلغاً، واطلب إليه أن يحسب الباقي بالطرح.",
+   "audio": "/lessons/1-math/g1t2/n0415.mp3"
+  },
+  {
+   "type": "say",
+   "text": "مبروك! أنهيت وحدة الطرح. الوحدة الجاية: الأشكال الهندسيّة! 🔷",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n0416.mp3"
+  }
+ ]
+}

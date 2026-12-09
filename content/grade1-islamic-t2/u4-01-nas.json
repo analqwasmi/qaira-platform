@@ -1,0 +1,1087 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يتلو سورة الناس تلاوة سليمة ويحفظها غيباً.",
+  "يبيّن معاني المفردات والتراكيب الواردة في السورة.",
+  "يستعيذ بالله من الشيطان ويصاحب من يعملون الخير."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا يا بطل! عندي لغز: أنا آخر سورة بالمصحف، تكرّرت فيّ كلمة «الناس» خمس مرّات، وعدد آياتي ستّ. مين أنا؟",
+   "title": "مَنْ أَنَا؟",
+   "emoji": "❓",
+   "dialect": "jo",
+   "audio": "/lessons/1-islamic/g1t2/i0563.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: سورة الناس",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "سورة الناس",
+     "say": "يلّا نتفرّج ونتعرّف على سورة الناس!",
+     "emoji": "🎬",
+     "dialect": "jo",
+     "audio": "/lessons/1-islamic/g1t2/i0564.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "ربُّ الناس",
+     "say": "اللهُ تعالى خالقُ الناس، والقادرُ على حفظِهم من كلِّ شرّ.",
+     "emoji": "🌍",
+     "stop": {
+      "id": "g1is2-nas-v1",
+      "type": "choice",
+      "prompt": "مَن خالقُ الناس؟",
+      "options": [
+       {
+        "text": "اللهُ تَعَالَى",
+        "audio": "/lessons/1-islamic/g1t2/i0309.mp3"
+       },
+       {
+        "text": "الشَّمْسُ",
+        "audio": "/lessons/1-islamic/g1t2/i0570.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-islamic/g1t2/i0569.mp3"
+     },
+     "audio": "/lessons/1-islamic/g1t2/i0565.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "نعبدُهُ وحدَه",
+     "say": "لذا نعبدُ اللهَ وحدَه، ونطيعُ أوامرَه.",
+     "emoji": "🕌",
+     "audio": "/lessons/1-islamic/g1t2/i0566.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "الوسواس الخنّاس",
+     "say": "الوسواسُ الخنّاسُ هو الشيطان، نحتمي باللهِ من شرِّه.",
+     "emoji": "🛡️",
+     "stop": {
+      "id": "g1is2-nas-v2",
+      "type": "choice",
+      "prompt": "الوسواسُ الخنّاسُ هو:",
+      "options": [
+       {
+        "text": "الشَّيْطَانُ",
+        "audio": "/lessons/1-islamic/g1t2/i0572.mp3"
+       },
+       {
+        "text": "الْإِنْسَانُ",
+        "audio": "/lessons/1-islamic/g1t2/i0017.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-islamic/g1t2/i0571.mp3"
+     },
+     "audio": "/lessons/1-islamic/g1t2/i0567.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "قبل النوم",
+     "say": "كان النبيُّ صلّى اللهُ عليهِ وسلّمَ يقرأُ الإخلاصَ والمعوّذتينِ قبلَ النوم.",
+     "emoji": "🌙",
+     "audio": "/lessons/1-islamic/g1t2/i0568.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "برافو عليك!",
+     "say": "برافو! يلّا نسمع السورة ونحفظها.",
+     "emoji": "👏",
+     "dialect": "jo",
+     "audio": "/lessons/1-islamic/g1t2/i0007.mp3"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "خبّرت ماما",
+   "shots": [
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "ولد بالمدرسة قلّي أعمل إشي غلط... حسّيت بوسوسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t2-u4-01-nas-01"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "منلجأ لله، ومنقرأ سورة الناس ليحمينا من الوسوسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🛡️",
+      "t": "نستعيذُ باللهِ من الوسواس"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t2-u4-01-nas-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ومنحكي لماما وبابا إذا حدا طلب منّا إشي غلط.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t2-u4-01-nas-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "شو منعمل لمّا نحسّ بوسوسة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا نفعلُ عندَ الوسوسة؟",
+      "options": [
+       {
+        "text": "نستعيذُ باللهِ ونتركُ الخطأ"
+       },
+       {
+        "text": "نفعلُ الخطأ"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-islamict2-u4-01-nas-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t2-u4-01-nas-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "برافو عليك إنّك خبّرتنا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t2-u4-01-nas-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "مَن أنا؟",
+    "options": [
+     {
+      "text": "سُورَةُ النَّاسِ",
+      "audio": "/lessons/1-islamic/g1t2/i0387.mp3"
+     },
+     {
+      "text": "سُورَةُ الْفَلَقِ",
+      "audio": "/lessons/1-islamic/g1t2/i0574.mp3"
+     },
+     {
+      "text": "سُورَةُ الْإِخْلَاصِ",
+      "audio": "/lessons/1-islamic/g1t2/i0575.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is2-nas-riddle",
+    "audio": "/lessons/1-islamic/g1t2/i0573.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "اللهُ تعالى هو خالقُ الناس؛ لذا نطلبُ إليه المساعدة، وندعوهُ أن يحفظَنا من كلِّ شرّ.",
+   "title": "الْفِكْرَةُ الرَّئِيسَةُ",
+   "emoji": "💡",
+   "audio": "/lessons/1-islamic/g1t2/i0576.mp3"
+  },
+  {
+   "type": "quran",
+   "surah": 114,
+   "name": "الناس",
+   "ayahs": [
+    {
+     "s": 114,
+     "a": 1,
+     "text": "قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ"
+    },
+    {
+     "s": 114,
+     "a": 2,
+     "text": "مَلِكِ ٱلنَّاسِ"
+    },
+    {
+     "s": 114,
+     "a": 3,
+     "text": "إِلَٰهِ ٱلنَّاسِ"
+    },
+    {
+     "s": 114,
+     "a": 4,
+     "text": "مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ"
+    },
+    {
+     "s": 114,
+     "a": 5,
+     "text": "ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ"
+    },
+    {
+     "s": 114,
+     "a": 6,
+     "text": "مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ"
+    }
+   ],
+   "mode": "listen"
+  },
+  {
+   "type": "say",
+   "text": "أَعُوذُ: أحتمي.\nالْوَسْوَاسِ الْخَنَّاسِ: الشيطان.",
+   "title": "الْمُفْرَدَاتُ وَالتَّرَاكِيبُ",
+   "emoji": "📚",
+   "audio": "/lessons/1-islamic/g1t2/i0577.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "صِلِ الكلمةَ بمعناها",
+    "pairs": [
+     [
+      "أَعُوذُ",
+      "أَحْتَمِي"
+     ],
+     [
+      "الْوَسْوَاسُ الْخَنَّاسُ",
+      "الشَّيْطَانُ"
+     ]
+    ],
+    "id": "g1is2-nas-vocab",
+    "audio": "/lessons/1-islamic/g1t2/i0019.mp3",
+    "pairsAudio": [
+     [
+      "/lessons/1-islamic/g1t2/i0224.mp3",
+      "/lessons/1-islamic/g1t2/i0225.mp3"
+     ],
+     [
+      "/lessons/1-islamic/g1t2/i0578.mp3",
+      "/lessons/1-islamic/g1t2/i0572.mp3"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "text": "المُعوِّذتانِ هما: سورةُ الفلق، وسورةُ الناس.",
+   "title": "إِضَاءَةٌ",
+   "emoji": "🔆",
+   "audio": "/lessons/1-islamic/g1t2/i0579.mp3"
+  },
+  {
+   "type": "say",
+   "text": "﴿قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ ۝ مَلِكِ ٱلنَّاسِ ۝ إِلَٰهِ ٱلنَّاسِ﴾\nنحتمي باللهِ تعالى من كلِّ الشرور؛ لأنّه خالقُ الناس، والقادرُ على حفظِهم من كلِّ شرّ؛ لذا يجبُ علينا عبادتُهُ وحدَه، وطاعةُ أوامرِه.",
+   "title": "أَوَّلًا: اللهُ رَبُّ النَّاسِ",
+   "emoji": "🛡️",
+   "say": "أوّلاً: نحتمي باللهِ تعالى من كلِّ الشرور؛ لأنّه خالقُ الناس، والقادرُ على حفظِهم من كلِّ شرّ؛ لذا يجبُ علينا عبادتُهُ وحدَه، وطاعةُ أوامرِه.",
+   "audio": "/lessons/1-islamic/g1t2/i0580.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "صِلِ العبادةَ بالصّورةِ الدّالّةِ عليها",
+    "pairs": [
+     [
+      "طَاعَةُ الْوَالِدَيْنِ",
+      "👵"
+     ],
+     [
+      "الْحَجُّ",
+      "🕋"
+     ],
+     [
+      "الدُّعَاءُ",
+      "🤲"
+     ],
+     [
+      "الصَّلَاةُ",
+      "🕌"
+     ]
+    ],
+    "id": "g1is2-nas-worship",
+    "audio": "/lessons/1-islamic/g1t2/i0581.mp3",
+    "pairsAudio": [
+     [
+      "/lessons/1-islamic/g1t2/i0582.mp3",
+      null
+     ],
+     [
+      "/lessons/1-islamic/g1t2/i0069.mp3",
+      null
+     ],
+     [
+      "/lessons/1-islamic/g1t2/i0583.mp3",
+      null
+     ],
+     [
+      "/lessons/1-islamic/g1t2/i0068.mp3",
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "text": "﴿مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ۝ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ ۝ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ﴾\nنحتمي باللهِ تعالى، ونلجأُ إليه من شرِّ الشيطان، ومن شرِّ بعضِ الناس.",
+   "title": "ثَانِيًا: نَحْتَمِي مِنْ شَرِّ الشَّيْطَانِ",
+   "emoji": "🤲",
+   "say": "ثانياً: نحتمي باللهِ تعالى، ونلجأُ إليه من شرِّ الشيطان، ومن شرِّ بعضِ الناس.",
+   "audio": "/lessons/1-islamic/g1t2/i0584.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "مَن يعملُ الخير؟",
+    "options": [
+     {
+      "emoji": "🧑‍⚕️",
+      "text": "الطَّبِيبُ يُعَالِجُ الْمَرْضَى",
+      "audio": "/lessons/1-islamic/g1t2/i0586.mp3"
+     },
+     {
+      "emoji": "🦹",
+      "text": "اللِّصُّ يَسْرِقُ",
+      "audio": "/lessons/1-islamic/g1t2/i0587.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is2-nas-good-1",
+    "audio": "/lessons/1-islamic/g1t2/i0585.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "مَن يُطيعُ الشيطانَ ويعملُ الشرّ؟",
+    "options": [
+     {
+      "emoji": "👮",
+      "text": "الشُّرْطِيُّ يَحْمِي النَّاسَ",
+      "audio": "/lessons/1-islamic/g1t2/i0589.mp3"
+     },
+     {
+      "emoji": "🦹",
+      "text": "اللِّصُّ يَسْرِقُ",
+      "audio": "/lessons/1-islamic/g1t2/i0587.mp3"
+     }
+    ],
+    "answer": 1,
+    "id": "g1is2-nas-good-2",
+    "audio": "/lessons/1-islamic/g1t2/i0588.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "طلبَ عدنانُ إلى سامرٍ أن يأخذَ قلمَ زميلِهِ فارس، ويُخفيَهُ عنه.",
+   "title": "أُقَدِّمُ نَصِيحَةً",
+   "emoji": "✏️",
+   "audio": "/lessons/1-islamic/g1t2/i0590.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "بماذا تنصحُ سامراً؟",
+    "options": [
+     {
+      "text": "لَا تُطِعْهُ؛ هَذَا مِنْ وَسْوَسَةِ الشَّيْطَانِ",
+      "audio": "/lessons/1-islamic/g1t2/i0592.mp3"
+     },
+     {
+      "text": "خُذِ الْقَلَمَ وَأَخْفِهِ",
+      "audio": "/lessons/1-islamic/g1t2/i0593.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is2-nas-advice-1",
+    "audio": "/lessons/1-islamic/g1t2/i0591.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "سخرتْ زميلاتُ بشرى منها؛ لأنّها لم تستطعِ القراءة. بماذا تنصحُهنّ؟",
+    "options": [
+     {
+      "text": "نُسَاعِدُهَا وَلَا نَسْخَرُ مِنْهَا",
+      "audio": "/lessons/1-islamic/g1t2/i0595.mp3"
+     },
+     {
+      "text": "نَضْحَكُ عَلَيْهَا",
+      "audio": "/lessons/1-islamic/g1t2/i0596.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is2-nas-advice-2",
+    "audio": "/lessons/1-islamic/g1t2/i0594.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "كان سيّدُنا محمّدٌ ﷺ يقرأُ سورةَ الإخلاصِ والمعوّذتين (سورتَي الفلقِ والناس) قبلَ النوم.",
+   "title": "أَسْتَزِيدُ",
+   "emoji": "🌙",
+   "audio": "/lessons/1-islamic/g1t2/i0597.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما الكلمةُ التي تكرّرتْ خمسَ مرّاتٍ في سورةِ الناس؟",
+    "options": [
+     {
+      "text": "ٱلنَّاسِ"
+     },
+     {
+      "text": "ٱلۡخَنَّاسِ"
+     },
+     {
+      "text": "يُوَسۡوِسُ"
+     }
+    ],
+    "answer": 0,
+    "quran": true,
+    "id": "g1is2-nas-arabic",
+    "audio": "/lessons/1-islamic/g1t2/i0598.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "عددُ آياتِ سورةِ الناس:",
+    "options": [
+     {
+      "text": "٤",
+      "audio": "/lessons/1-islamic/g1t2/i0041.mp3"
+     },
+     {
+      "text": "٦",
+      "audio": "/lessons/1-islamic/g1t2/i0248.mp3"
+     },
+     {
+      "text": "٣",
+      "audio": "/lessons/1-islamic/g1t2/i0040.mp3"
+     }
+    ],
+    "answer": 1,
+    "id": "g1is2-nas-count",
+    "audio": "/lessons/1-islamic/g1t2/i0599.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "هلّق دورك! اسمع كلّ آية من سورة الناس وردّدها بعد القارئ بصوت واضح.",
+   "title": "أَسْتَمِعُ وَأُرَدِّدُ",
+   "emoji": "🗣️",
+   "dialect": "jo",
+   "audio": "/lessons/1-islamic/g1t2/i0600.mp3"
+  },
+  {
+   "type": "quran",
+   "surah": 114,
+   "name": "الناس",
+   "ayahs": [
+    {
+     "s": 114,
+     "a": 1,
+     "text": "قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ"
+    },
+    {
+     "s": 114,
+     "a": 2,
+     "text": "مَلِكِ ٱلنَّاسِ"
+    },
+    {
+     "s": 114,
+     "a": 3,
+     "text": "إِلَٰهِ ٱلنَّاسِ"
+    },
+    {
+     "s": 114,
+     "a": 4,
+     "text": "مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ"
+    },
+    {
+     "s": 114,
+     "a": 5,
+     "text": "ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ"
+    },
+    {
+     "s": 114,
+     "a": 6,
+     "text": "مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ"
+    }
+   ],
+   "mode": "repeat",
+   "title": "أُرَدِّدُ: سُورَةُ الناس"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "recite",
+    "prompt": "اتلُ الآيات (١–٣) وأنت تنظر إليها",
+    "ayahs": [
+     {
+      "s": 114,
+      "a": 1,
+      "text": "قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ"
+     },
+     {
+      "s": 114,
+      "a": 2,
+      "text": "مَلِكِ ٱلنَّاسِ"
+     },
+     {
+      "s": 114,
+      "a": 3,
+      "text": "إِلَٰهِ ٱلنَّاسِ"
+     }
+    ],
+    "hidden": false,
+    "review": false,
+    "id": "g1is2-nas-rec-1",
+    "audio": "/lessons/1-islamic/g1t2/i0250.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "recite",
+    "prompt": "اتلُ الآيات (٤–٦)",
+    "ayahs": [
+     {
+      "s": 114,
+      "a": 4,
+      "text": "مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ"
+     },
+     {
+      "s": 114,
+      "a": 5,
+      "text": "ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ"
+     },
+     {
+      "s": 114,
+      "a": 6,
+      "text": "مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ"
+     }
+    ],
+    "hidden": false,
+    "review": false,
+    "id": "g1is2-nas-rec-2",
+    "audio": "/lessons/1-islamic/g1t2/i0601.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّب آيات السورة كما في المصحف",
+    "items": [
+     "قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
+     "مَلِكِ ٱلنَّاسِ",
+     "إِلَٰهِ ٱلنَّاسِ",
+     "مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ"
+    ],
+    "quran": true,
+    "id": "g1is2-nas-order",
+    "audio": "/lessons/1-islamic/g1t2/i0045.mp3",
+    "itemsAudio": [
+     "/lessons/quran/114001.mp3",
+     "/lessons/quran/114002.mp3",
+     "/lessons/quran/114003.mp3",
+     "/lessons/quran/114004.mp3"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "أكمل الآية الكريمة",
+    "sentence": "قُلۡ أَعُوذُ بِرَبِّ ___",
+    "options": [
+     "ٱلۡفَلَقِ",
+     "ٱلنَّاسِ"
+    ],
+    "answer": 1,
+    "quran": true,
+    "id": "g1is2-nas-fill-1",
+    "audio": "/lessons/1-islamic/g1t2/i0046.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "أكمل الآية الكريمة",
+    "sentence": "مِن شَرِّ ٱلۡوَسۡوَاسِ ___",
+    "options": [
+     "ٱلۡخَنَّاسِ",
+     "ٱلۡجِنَّةِ"
+    ],
+    "answer": 0,
+    "quran": true,
+    "id": "g1is2-nas-fill-2",
+    "audio": "/lessons/1-islamic/g1t2/i0046.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "أكمل الآية الكريمة",
+    "sentence": "ٱلَّذِي يُوَسۡوِسُ فِي ___ ٱلنَّاسِ",
+    "options": [
+     "صُدُورِ",
+     "شَرِّ"
+    ],
+    "answer": 0,
+    "quran": true,
+    "id": "g1is2-nas-fill-3",
+    "audio": "/lessons/1-islamic/g1t2/i0046.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يلّا نحفظ! اختار «أحفظ»، واخفي الكلمات شوي شوي، ولمّا تنسى كلمة المسها.",
+   "title": "أَحْفَظُ السُّورَةَ",
+   "emoji": "🧠",
+   "dialect": "jo",
+   "audio": "/lessons/1-islamic/g1t2/i0047.mp3"
+  },
+  {
+   "type": "quran",
+   "surah": 114,
+   "name": "الناس",
+   "ayahs": [
+    {
+     "s": 114,
+     "a": 1,
+     "text": "قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ"
+    },
+    {
+     "s": 114,
+     "a": 2,
+     "text": "مَلِكِ ٱلنَّاسِ"
+    },
+    {
+     "s": 114,
+     "a": 3,
+     "text": "إِلَٰهِ ٱلنَّاسِ"
+    },
+    {
+     "s": 114,
+     "a": 4,
+     "text": "مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ"
+    },
+    {
+     "s": 114,
+     "a": 5,
+     "text": "ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ"
+    },
+    {
+     "s": 114,
+     "a": 6,
+     "text": "مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ"
+    }
+   ],
+   "mode": "memorize",
+   "title": "أَحْفَظُ: سُورَةُ الناس"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "recite",
+    "prompt": "اتلُ سورة الناس غيباً",
+    "ayahs": [
+     {
+      "s": 114,
+      "a": 1,
+      "text": "قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ"
+     },
+     {
+      "s": 114,
+      "a": 2,
+      "text": "مَلِكِ ٱلنَّاسِ"
+     },
+     {
+      "s": 114,
+      "a": 3,
+      "text": "إِلَٰهِ ٱلنَّاسِ"
+     },
+     {
+      "s": 114,
+      "a": 4,
+      "text": "مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ"
+     },
+     {
+      "s": 114,
+      "a": 5,
+      "text": "ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ"
+     },
+     {
+      "s": 114,
+      "a": 6,
+      "text": "مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ"
+     }
+    ],
+    "hidden": true,
+    "review": false,
+    "id": "g1is2-nas-rec-all",
+    "audio": "/lessons/1-islamic/g1t2/i0602.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "صِلِ الجملةَ في العمودِ الأوّلِ بما يناسبُها في العمودِ الثاني",
+    "pairs": [
+     [
+      "أَسْتَعِيذُ بِاللهِ مِنَ",
+      "الشَّيْطَانِ الرَّجِيمِ"
+     ],
+     [
+      "أُصَاحِبُ مَنْ",
+      "يَعْمَلُونَ الْخَيْرَ"
+     ],
+     [
+      "أَبْتَعِدُ عَنِ",
+      "الْأَشْرَارِ"
+     ]
+    ],
+    "id": "g1is2-nas-match",
+    "audio": "/lessons/1-islamic/g1t2/i0603.mp3",
+    "pairsAudio": [
+     [
+      "/lessons/1-islamic/g1t2/i0604.mp3",
+      "/lessons/1-islamic/g1t2/i0605.mp3"
+     ],
+     [
+      "/lessons/1-islamic/g1t2/i0606.mp3",
+      "/lessons/1-islamic/g1t2/i0607.mp3"
+     ],
+     [
+      "/lessons/1-islamic/g1t2/i0608.mp3",
+      "/lessons/1-islamic/g1t2/i0609.mp3"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "text": "أستعيذُ باللهِ من الشيطانِ الرجيمِ ومن كلِّ شرّ، وأعتادُ قراءةَ سورةِ الناسِ في الصباحِ والمساء.",
+   "title": "أَسْمُو بِقِيَمِي",
+   "emoji": "🏆",
+   "audio": "/lessons/1-islamic/g1t2/i0610.mp3"
+  },
+  {
+   "type": "say",
+   "text": "برافو عليك! هيك صرت تحفظ المعوّذتين: الفلق والناس. اقرأهم قبل ما تنام.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo",
+   "audio": "/lessons/1-islamic/g1t2/i0611.mp3"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-islamic-t2-u4-01-nas-pop0",
+    "rounds": [
+     {
+      "q": "مَن أنا؟",
+      "options": [
+       "سُورَةُ النَّاسِ",
+       "سُورَةُ الْفَلَقِ",
+       "سُورَةُ الْإِخْلَاصِ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "عددُ آياتِ سورةِ الناس:",
+      "options": [
+       "٤",
+       "٦",
+       "٣"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "يُقصَدُ بـ«الوَسْواسِ الخنّاس»:",
+      "options": [
+       "الشَّيْطَانُ",
+       "الْحَيَوَانُ",
+       "النَّبَاتُ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-islamic-t2-u4-01-nas-memory1",
+    "pairs": [
+     [
+      "طَاعَةُ الْوَالِدَيْنِ",
+      "👵"
+     ],
+     [
+      "الْحَجُّ",
+      "🕋"
+     ],
+     [
+      "الدُّعَاءُ",
+      "🤲"
+     ],
+     [
+      "الصَّلَاةُ",
+      "🕌"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: سورة الناس",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "يُقصَدُ بـ«الوَسْواسِ الخنّاس»:",
+     "options": [
+      {
+       "text": "الشَّيْطَانُ",
+       "audio": "/lessons/1-islamic/g1t2/i0572.mp3"
+      },
+      {
+       "text": "الْحَيَوَانُ",
+       "audio": "/lessons/1-islamic/g1t2/i0613.mp3"
+      },
+      {
+       "text": "النَّبَاتُ",
+       "audio": "/lessons/1-islamic/g1t2/i0614.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1is2-nas-quiz-1",
+     "audio": "/lessons/1-islamic/g1t2/i0612.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "عددُ آياتِ سورةِ الناس:",
+     "options": [
+      {
+       "text": "٦ آيَاتٍ",
+       "audio": "/lessons/1-islamic/g1t2/i0615.mp3"
+      },
+      {
+       "text": "٤ آيَاتٍ",
+       "audio": "/lessons/1-islamic/g1t2/i0616.mp3"
+      },
+      {
+       "text": "٣ آيَاتٍ",
+       "audio": "/lessons/1-islamic/g1t2/i0617.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1is2-nas-quiz-2",
+     "audio": "/lessons/1-islamic/g1t2/i0599.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "المعوّذتان:",
+     "options": [
+      {
+       "text": "الْفَلَقُ وَالنَّاسُ",
+       "audio": "/lessons/1-islamic/g1t2/i0619.mp3"
+      },
+      {
+       "text": "الْإِخْلَاصُ وَالْكَوْثَرُ",
+       "audio": "/lessons/1-islamic/g1t2/i0620.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1is2-nas-quiz-3",
+     "audio": "/lessons/1-islamic/g1t2/i0618.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "ما الآيةُ الأخيرةُ من سورةِ الناس؟",
+     "options": [
+      {
+       "text": "مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ",
+       "audio": "/lessons/quran/114006.mp3"
+      },
+      {
+       "text": "مَلِكِ ٱلنَّاسِ",
+       "audio": "/lessons/quran/114002.mp3"
+      }
+     ],
+     "answer": 0,
+     "quran": true,
+     "id": "g1is2-nas-quiz-4",
+     "audio": "/lessons/1-islamic/g1t2/i0621.mp3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "سورةُ الناسِ آخرُ سورةٍ في ترتيبِ المصحف",
+     "answer": true,
+     "id": "g1is2-nas-quiz-5",
+     "audio": "/lessons/1-islamic/g1t2/i0622.mp3"
+    }
+   ]
+  }
+ ]
+}

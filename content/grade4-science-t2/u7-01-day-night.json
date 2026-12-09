@@ -1,0 +1,1030 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يصف محور الأرض ودورتها اليوميّة.",
+  "يفسّر تعاقب الليل والنهار.",
+  "يفسّر الحركة الظاهريّة للشمس في السماء."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا يا عالِم! ليش إحنا بالنهار بنروح عالمدرسة، وبالليل بننام؟ مين بيطفي الشمس؟ يلّا نكتشف!",
+   "title": "اللَّيْلُ وَالنَّهَارُ",
+   "emoji": "🌗",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: مين بيطفّي الشمس؟",
+   "shots": [
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بابا، ليش لازم أنام؟ بدّي النهار يضلّ على طول! مين بيطفّي الشمس كل يوم؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🌙",
+      "t": "مين بيطفّي الشمس؟"
+     },
+     "night": "blue",
+     "dialect": "jo",
+     "id": "fm-g4-science-t2-u7-01-day-night-01"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "ولا حدا بيطفّيها! الشمس بتضلّ منوّرة. تعال نعمل تجربة: هاي الكرة الأرضيّة، وهاد المصباح هو الشمس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "hold"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "night": "blue",
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "fm-g4-science-t2-u7-01-day-night-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وأنا بلزق نجمة صغيرة مكان الأردن، عشان نعرف وين إحنا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "night": "blue",
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-science-t2-u7-01-day-night-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "الأرض بتدور حول محور وهمي: خطّ تخيّلي من القطب الشمالي للقطب الجنوبي، مارق بمركزها، ومايل شوي. وبتكمّل دورة كاملة حوالين محورها كل أربعة وعشرين ساعة، يعني يوم كامل، وهاي اسمها دورة الأرض اليوميّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 26,
+     "stop": {
+      "type": "choice",
+      "prompt": "كم يوماً تحتاجُ الأرضُ لتدورَ حولَ محورِها ثلاثَ دورات؟",
+      "options": [
+       {
+        "text": "٣ أيّام"
+       },
+       {
+        "text": "يومٌ واحد"
+       },
+       {
+        "text": "٣٦٥ يوماً"
+       }
+      ],
+      "answer": 0,
+      "id": "g4sc2-dn-f1"
+     },
+     "prop": {
+      "kind": "globe",
+      "phase": "spin"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-science-t2-u7-01-day-night-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "شوف النجمة: لمّا يكون الأردن بالجهة المواجهة للشمس، عنّا نهار. ولمّا الأرض تلفّ ويصير بالجهة التانية، عنّا ليل. ومع استمرار الدوران، الليل والنهار بيتعاقبوا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "عندما يكونُ الأردنُّ في الجهةِ غيرِ المواجهةِ للشمس، يكونُ فيه:",
+      "options": [
+       {
+        "text": "ليل"
+       },
+       {
+        "text": "نهار"
+       }
+      ],
+      "answer": 0,
+      "id": "g4sc2-dn-f2"
+     },
+     "prop": {
+      "kind": "globe",
+      "phase": "spin"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-science-t2-u7-01-day-night-05"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "يعني هلّق، وإحنا بالليل، في ناس بالجهة التانية من الأرض عندهم نهار؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "night": "blue",
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-science-t2-u7-01-day-night-06"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "بالزبط! ولمّا إحنا بالنهار، همّ بيكونوا نايمين. يلّا، تصبحوا على خير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "wave"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "night": "blue",
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "fm-g4-science-t2-u7-01-day-night-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "سامي حكالي عن تجربة الكرة الأرضيّة. طيّب: ليش بنحسّ إنّه الشمس بتمشي بالسما؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g4-science-t2-u7-01-day-night-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الشمس بتبيّن إنّها بتتحرّك بالسما من الشرق للغرب: بتشرق الصبح من الشرق، وبتكون عالية وقت الظهيرة، وبتغرب المسا بالغرب. بس بالحقيقة الشمس ما بتلفّ حوالين الأرض: الأرض هي اللي بتدور حول محورها من الغرب للشرق.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 30,
+     "stop": {
+      "type": "truefalse",
+      "id": "g4sc2-dn-f3",
+      "prompt": "تشرقُ الشمسُ من الغرب، وتغربُ في الشرق.",
+      "answer": false
+     },
+     "prop": {
+      "kind": "globe",
+      "phase": "sky"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-science-t2-u7-01-day-night-09"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "متل لمّا نكون بالسيّارة، وبنحسّ إنّه الشجر هو اللي بيركض لورا، مع إنّه إحنا اللي ماشيين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g4-science-t2-u7-01-day-night-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تشبيه ممتاز يا ليان! وفي معلومة كمان: محور الأرض مايل شوي، ولهالميل أثر كبير بحدوث الفصول الأربعة، ورح نتعلّمه بالدرس الجاي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الأرضُ تدورُ من الغربِ إلى الشرق",
+       "فتبدو الشمسُ متحرّكةً من الشرقِ إلى الغرب",
+       "ميلُ المحور ← الفصولُ الأربعة (الدرسُ القادم)"
+      ],
+      "e": "🌍"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-science-t2-u7-01-day-night-11"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ماما، كتبت عن يومي: بالنهار بروح عالمدرسة وبلعب بالحديقة، وبالليل بتعشّى معكم وبنام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📝",
+      "t": "يومي: نهارٌ وليل"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-science-t2-u7-01-day-night-12"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ملخّص: الأرض بتدور حول محورها المايل كل أربعة وعشرين ساعة. الجهة المواجهة للشمس عندها نهار، والتانية ليل. والشمس بتبيّن متحرّكة من الشرق للغرب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الأرضُ تدورُ حولَ محورٍ مائلٍ كلَّ ٢٤ ساعة",
+       "الجهةُ المواجهةُ للشمسِ نهار، والأخرى ليل",
+       "تبدو الشمسُ متحرّكةً من الشرقِ إلى الغرب"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-science-t2-u7-01-day-night-13"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "مكالمة لعمّي",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "عمّكم بأمريكا، عندهم ليل وعنّا نهار!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-science-t2-u7-01-day-night-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "لأنّ الأرض بتدور حوالين محورها!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌍",
+      "t": "الليل والنهار"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-science-t2-u7-01-day-night-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "النصّ اللي مقابل الشمس نهار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g4-science-t2-u7-01-day-night-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "ليش بيصير ليل ونهار؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "سببُ الليلِ والنهار",
+      "options": [
+       {
+        "text": "دورانُ الأرضِ حولَ محورِها"
+       },
+       {
+        "text": "دورانُ الشمس"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-sciencet2-u7-01-day-night-1"
+     },
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g4-science-t2-u7-01-day-night-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "تصبح على خير يا عمّو!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g4-science-t2-u7-01-day-night-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "لو توقّفتِ الأرضُ عن الدورانِ حولَ محورِها، فإنّ:",
+    "options": [
+     {
+      "text": "جهةً تبقى نهاراً دائماً، والأخرى ليلاً دائماً"
+     },
+     {
+      "text": "الليلَ والنهارَ يتعاقبانِ أسرع"
+     }
+    ],
+    "answer": 0,
+    "id": "g4sc2-dn-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g4sc2-dn-p2",
+    "prompt": "المحورُ خطٌّ حقيقيٌّ نراه مرسوماً على الأرض.",
+    "answer": false
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "محورُ الأرضِ خطٌّ وهميٌّ يمتدُّ من:",
+    "options": [
+     {
+      "text": "الْقُطْبِ الشَّمَالِيِّ إِلَى الْقُطْبِ الْجَنُوبِيِّ"
+     },
+     {
+      "text": "الشَّرْقِ إِلَى الْغَرْبِ"
+     },
+     {
+      "text": "الْأَرْضِ إِلَى الشَّمْسِ"
+     }
+    ],
+    "answer": 0,
+    "id": "g4sc2-daynight-axis"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "spin",
+   "title": "مختبري: الأرضُ تدورُ حولَ محورِها",
+   "say": "أدرِ الأرضَ، وراقبْ بلدي: متى يكونُ فيه نهارٌ ومتى يكونُ ليل؟ ثمّ شغّلْ دورةً كاملة.",
+   "msgs": {
+    "day": "بلدي الآنَ في الجهةِ المواجهةِ للشمس، لذلكَ الوقتُ فيه نهار.",
+    "night": "بلدي الآنَ في الجهةِ غيرِ المواجهةِ للشمس، لذلكَ الوقتُ فيه ليل.",
+    "full": "أكملتِ الأرضُ دورةً كاملةً حولَ محورِها في أربعٍ وعشرينَ ساعة، وهذه هي دورةُ الأرضِ اليوميّة، فتعاقبَ الليلُ والنهار."
+   },
+   "tasks": [
+    {
+     "id": "day",
+     "t": "نهار في بلدي"
+    },
+    {
+     "id": "night",
+     "t": "ليل في بلدي"
+    },
+    {
+     "id": "full",
+     "t": "دورة كاملة"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "يكونُ الوقتُ نهاراً في بلدي عندما يكون:",
+    "options": [
+     {
+      "text": "فِي الْجِهَةِ الْمُوَاجِهَةِ لِلشَّمْسِ"
+     },
+     {
+      "text": "فِي الْجِهَةِ غَيْرِ الْمُوَاجِهَةِ لِلشَّمْسِ"
+     }
+    ],
+    "answer": 0,
+    "id": "g4sc2-daynight-spin-q"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "الشمسُ هي التي تدورُ حولَ الأرض، فيتعاقبُ الليلُ والنهار.",
+    "answer": false,
+    "id": "g4sc2-daynight-sun-moves"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "أرتّبُ ما يحدثُ في بلدي خلالَ يومٍ واحد",
+    "items": [
+     "تُشْرِقُ الشَّمْسُ مِنَ الشَّرْقِ",
+     "تَكُونُ الشَّمْسُ عَالِيَةً وَقْتَ الظَّهِيرَةِ",
+     "تَغْرُبُ الشَّمْسُ فِي الْغَرْبِ",
+     "يَحِلُّ اللَّيْلُ"
+    ],
+    "id": "g4sc2-daynight-order-day"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "كم دورةً تدورُ الأرضُ حولَ محورِها في أسبوعٍ واحد؟",
+    "options": [
+     {
+      "text": "٧"
+     },
+     {
+      "text": "١"
+     },
+     {
+      "text": "٢٤"
+     },
+     {
+      "text": "٣٦٥"
+     }
+    ],
+    "answer": 0,
+    "id": "g4sc2-daynight-week"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "لو كانتِ الأرضُ تُكملُ دورتَها حولَ محورِها في ١٢ ساعةً بدلَ ٢٤، فإنَّ النهار:",
+    "options": [
+     {
+      "text": "يَصِيرُ أَقْصَرَ"
+     },
+     {
+      "text": "يَصِيرُ أَطْوَلَ"
+     },
+     {
+      "text": "لَا يَتَغَيَّرُ"
+     }
+    ],
+    "answer": 0,
+    "id": "g4sc2-daynight-twelve"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "لا أرى الشمسَ في الليل؛ لأنَّ:",
+    "options": [
+     {
+      "text": "بَلَدِي يَكُونُ فِي الْجِهَةِ غَيْرِ الْمُوَاجِهَةِ لِلشَّمْسِ"
+     },
+     {
+      "text": "الشَّمْسَ تَنْطَفِئُ"
+     },
+     {
+      "text": "الْقَمَرَ يُغَطِّي الشَّمْسَ"
+     }
+    ],
+    "answer": 0,
+    "id": "g4sc2-daynight-night-sun"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g4-science-t2-u7-01-day-night-pop0",
+    "rounds": [
+     {
+      "q": "كم دورةً تدورُ الأرضُ حولَ محورِها في أسبوعٍ واحد؟",
+      "options": [
+       "٧",
+       "١",
+       "٢٤",
+       "٣٦٥"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "لو كانتِ الأرضُ تُكملُ دورتَها حولَ محورِها في ١٢ ساعةً بدلَ ٢٤، فإنَّ النهار:",
+      "options": [
+       "يَصِيرُ أَقْصَرَ",
+       "يَصِيرُ أَطْوَلَ",
+       "لَا يَتَغَيَّرُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "تُكملُ الأرضُ دورةً حولَ محورِها كلّ:",
+      "options": [
+       "٢٤ سَاعَةً",
+       "١٢ سَاعَةً",
+       "٣٦٥ يَوْمًا"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "الجانبُ المواجهُ للشمسِ يكونُ فيه:",
+      "options": [
+       "☀️ نَهَارٌ",
+       "🌙 لَيْلٌ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g4-science-t2-u7-01-day-night-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "محورُ الأرضِ مائلٌ قليلاً",
+      "b": 0
+     },
+     {
+      "t": "الشمسُ هي التي تدورُ حولَ الأرض، فيتعاقبُ الليلُ والنهار.",
+      "b": 1
+     },
+     {
+      "t": "المحورُ خطٌّ حقيقيٌّ نراه مرسوماً على الأرض.",
+      "b": 1
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: الليل والنهار",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "تُكملُ الأرضُ دورةً حولَ محورِها كلّ:",
+     "options": [
+      {
+       "text": "٢٤ سَاعَةً"
+      },
+      {
+       "text": "١٢ سَاعَةً"
+      },
+      {
+       "text": "٣٦٥ يَوْمًا"
+      }
+     ],
+     "answer": 0,
+     "id": "g4sc2-daynight-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "يحدثُ تعاقبُ الليلِ والنهارِ بسبب:",
+     "options": [
+      {
+       "text": "دَوَرَانِ الْأَرْضِ حَوْلَ مِحْوَرِهَا"
+      },
+      {
+       "text": "دَوَرَانِ الشَّمْسِ حَوْلَ الْأَرْضِ"
+      },
+      {
+       "text": "دَوَرَانِ الْقَمَرِ حَوْلَ الْأَرْضِ"
+      }
+     ],
+     "answer": 0,
+     "id": "g4sc2-daynight-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "تدورُ الأرضُ حولَ محورِها من:",
+     "options": [
+      {
+       "text": "الْغَرْبِ إِلَى الشَّرْقِ"
+      },
+      {
+       "text": "الشَّرْقِ إِلَى الْغَرْبِ"
+      }
+     ],
+     "answer": 0,
+     "id": "g4sc2-daynight-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "الجانبُ المواجهُ للشمسِ يكونُ فيه:",
+     "options": [
+      {
+       "emoji": "☀️",
+       "text": "نَهَارٌ"
+      },
+      {
+       "emoji": "🌙",
+       "text": "لَيْلٌ"
+      }
+     ],
+     "answer": 0,
+     "id": "g4sc2-daynight-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "محورُ الأرضِ مائلٌ قليلاً",
+     "answer": true,
+     "id": "g4sc2-daynight-quiz-5"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

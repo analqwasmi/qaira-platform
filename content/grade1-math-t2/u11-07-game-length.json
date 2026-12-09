@@ -1,0 +1,393 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يراجع قياس الطول بوحدات غير قياسيّة"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يلّا نلعب «قياس الطول»! زميلك بيختارلك شيء، وإنت بتقيس طوله بالمكعّبات. يلّا!",
+   "title": "لِنَلْعَبْ مَعاً: قِياسُ الطّولِ",
+   "emoji": "📏",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n1284.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: قياس الطول",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "قياس الطول",
+     "say": "يختارُ لي زميلي دائرةً من ورقةِ اللعب، فأبحثُ عن الشيءِ الموجودِ فيها داخلَ الصفّ، ثمّ أقيسُ طولَه باستعمالِ المكعّبات.",
+     "emoji": "🎯",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t2/n1285.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "يتحقّق زميلي",
+     "say": "يتحقّقُ زميلي من إجابتي، فإذا كانتْ صحيحةً فإنّني أضعُ إشارةً على الدائرة. تنتهي اللعبةُ عندما نغطّي جميعَ المربّعات.",
+     "emoji": "✅",
+     "audio": "/lessons/1-math/g1t2/n1286.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "يلّا نلعب!",
+     "say": "يلّا نلعب!",
+     "emoji": "🏁",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t2/n0168.mp3"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "لعبة القياس",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "اختار دائرة، ودوّر على الإشي اللي فيها وقيسه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-07-game-length-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "الدائرة فيها ممحاة. طولها مكعّبين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧽",
+      "t": "2 🧊"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-07-game-length-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "والمسطرة طولها عشر مكعّبات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📏",
+      "t": "10 🧊"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "الأطول:",
+      "options": [
+       {
+        "text": "المسطرة"
+       },
+       {
+        "text": "الممحاة"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-matht2-u11-07-game-length-1"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-07-game-length-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو، لوّنوا الدائرة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-07-game-length-04"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎯 الدائرة 1: كم مكعّباً طوله؟",
+    "answer": 5,
+    "measure": {
+     "kind": "len",
+     "items": [
+      {
+       "e": "📕",
+       "v": 5
+      }
+     ],
+     "unit": "🟥"
+    },
+    "id": "g1ma2-measuregame-step-1",
+    "audio": "/lessons/1-math/g1t2/n1287.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎯 الدائرة 2: كم مكعّباً طوله؟",
+    "answer": 4,
+    "measure": {
+     "kind": "len",
+     "items": [
+      {
+       "e": "✂️",
+       "v": 4
+      }
+     ],
+     "unit": "🟥"
+    },
+    "id": "g1ma2-measuregame-step-2",
+    "audio": "/lessons/1-math/g1t2/n1288.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎯 الدائرة 3: كم مكعّباً طوله؟",
+    "answer": 8,
+    "measure": {
+     "kind": "len",
+     "items": [
+      {
+       "e": "🪑",
+       "v": 8
+      }
+     ],
+     "unit": "🟥"
+    },
+    "id": "g1ma2-measuregame-step-3",
+    "audio": "/lessons/1-math/g1t2/n1289.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎯 الدائرة 4: كم مكعّباً طوله؟",
+    "answer": 6,
+    "measure": {
+     "kind": "len",
+     "items": [
+      {
+       "e": "🎨",
+       "v": 6
+      }
+     ],
+     "unit": "🟥"
+    },
+    "id": "g1ma2-measuregame-step-4",
+    "audio": "/lessons/1-math/g1t2/n1290.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎯 الدائرة 5: كم مكعّباً طوله؟",
+    "answer": 5,
+    "measure": {
+     "kind": "len",
+     "items": [
+      {
+       "e": "📗",
+       "v": 5
+      }
+     ],
+     "unit": "🟥"
+    },
+    "id": "g1ma2-measuregame-step-5",
+    "audio": "/lessons/1-math/g1t2/n1291.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎯 الدائرة 6: كم مكعّباً طوله؟",
+    "answer": 3,
+    "measure": {
+     "kind": "len",
+     "items": [
+      {
+       "e": "🖍️",
+       "v": 3
+      }
+     ],
+     "unit": "🟥"
+    },
+    "id": "g1ma2-measuregame-step-6",
+    "audio": "/lessons/1-math/g1t2/n1292.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎯 الدائرة 7: كم مكعّباً طوله؟",
+    "answer": 4,
+    "measure": {
+     "kind": "len",
+     "items": [
+      {
+       "e": "🧴",
+       "v": 4
+      }
+     ],
+     "unit": "🟥"
+    },
+    "id": "g1ma2-measuregame-step-7",
+    "audio": "/lessons/1-math/g1t2/n1293.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎯 الدائرة 8: كم مكعّباً طوله؟",
+    "answer": 2,
+    "measure": {
+     "kind": "len",
+     "items": [
+      {
+       "e": "📎",
+       "v": 2
+      }
+     ],
+     "unit": "🟥"
+    },
+    "id": "g1ma2-measuregame-step-8",
+    "audio": "/lessons/1-math/g1t2/n1294.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎯 الدائرة 9: كم مكعّباً طوله؟",
+    "answer": 4,
+    "measure": {
+     "kind": "len",
+     "items": [
+      {
+       "e": "🖊️",
+       "v": 4
+      }
+     ],
+     "unit": "🟥"
+    },
+    "id": "g1ma2-measuregame-step-9",
+    "audio": "/lessons/1-math/g1t2/n1295.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎯 الدائرة 10: كم مكعّباً طوله؟",
+    "answer": 3,
+    "measure": {
+     "kind": "len",
+     "items": [
+      {
+       "e": "🧃",
+       "v": 3
+      }
+     ],
+     "unit": "🟥"
+    },
+    "id": "g1ma2-measuregame-step-10",
+    "audio": "/lessons/1-math/g1t2/n1296.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "قستَ كلَّ الأشياء! برافو عليك.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🏆",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n1297.mp3"
+  }
+ ]
+}

@@ -1,0 +1,1101 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يراجع مفاهيم الوحدة: دورة الحياة، والسلوك، والسلسلة الغذائيّة.",
+  "يحلّ مسائل بالأرقام والبيانات.",
+  "يصمّم نموذجاً لمراقبة دورة حياة حشرة."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! يلّا نراجع الوحدة الأولى: دورات الحياة، والسلوك، والأنظمة البيئية.",
+   "title": "مُرَاجَعَةُ الْوَحْدَةِ",
+   "emoji": "📝",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: دفترُ ذبابةِ الفاكهة",
+   "shots": [
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ماما، هاي قنّينتي: فيها شقفة موز، وسكّرتها بقماشة فيها ثقوب صغار. بدّي أراقبها تلات أسابيع!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🍌",
+      "t": "نموذجُ المراقبة"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-science-t1-u1-04-review-01"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "وشو رح تكتبي بدفترك؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "think"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "fm-g3-science-t1-u1-04-review-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "دورة حياة ذبابة الفاكهة! كل يوم برسم شو بشوف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-science-t1-u1-04-review-03"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "أوّل أسبوع شفت بيض صغير كتير، بعدين طلعت يرقات بيضا بتزحف، بعدين صارت عذارى بنّيّة ما بتتحرّك، وبالآخر طلعت ذبابات كاملة بأجنحة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "وصفُ التغيّراتِ التي يمرُّ بها الكائنُ الحيُّ خلالَ مدّةِ حياتِه:",
+      "options": [
+       {
+        "text": "دورةُ الحياة"
+       },
+       {
+        "text": "السلوك"
+       },
+       {
+        "text": "السلسلةُ الغذائيّة"
+       }
+      ],
+      "answer": 0,
+      "id": "g3sc1-review1-fill1"
+     },
+     "prop": {
+      "kind": "cycle",
+      "stages": [
+       {
+        "e": "🥚",
+        "t": "بيض"
+       },
+       {
+        "e": "🐛",
+        "t": "يرقة"
+       },
+       {
+        "d": "pupa",
+        "t": "عذراء"
+       },
+       {
+        "e": "🪰",
+        "t": "ذبابةٌ بالغة"
+       }
+      ],
+      "edges": [
+       "يفقس",
+       "تكبر",
+       "تتغيّرُ في داخلِها",
+       "تضعُ البيض"
+      ],
+      "hub": "دورةُ حياةِ ذبابةِ الفاكهة"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-science-t1-u1-04-review-04"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بس اليرقة ما بتشبه الذبانة أبداً! متل أبو ذنيبة اللي ما بيشبه الضفدع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ الحيواناتِ الآتيةِ لا يُشبهُ والديه في مرحلةٍ أو أكثرَ من دورةِ حياتِه؟",
+      "options": [
+       {
+        "text": "الضفدع"
+       },
+       {
+        "text": "الماعز"
+       },
+       {
+        "text": "الحصان"
+       }
+      ],
+      "answer": 0,
+      "id": "g3sc1-review1-noegg"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-science-t1-u1-04-review-05"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "تعالوا شوفوا هالفيلم: صغار السلحفاة طالعين من البيض بالرمل، وكلّهم رايحين لحالهم على البحر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐢",
+      "t": "صغارُ السلاحفِ إلى البحر"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-science-t1-u1-04-review-06"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ما حدا علّمهم الطريق! يعني هاد سلوك فطري.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "🐢 صغيرُ السلحفاةِ يخرجُ من البيضةِ ويتّجهُ نحوَ البحر. ما نوعُ هذا السلوك؟",
+      "options": [
+       {
+        "text": "فطريّ"
+       },
+       {
+        "text": "متعلَّم"
+       }
+      ],
+      "answer": 0,
+      "id": "g3sc1-review1-hatch"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-science-t1-u1-04-review-07"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "وهي بالفيلم كمان: الفيلة الكبار بيمشّوا الصغار بيناتهم عشان يحموهم من الحيوانات المفترسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐘",
+      "t": "رعايةُ الصغار"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-science-t1-u1-04-review-08"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وأنا تعلّمت الرسم بالتدريب، يعني سلوك متعلَّم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أحدُ السلوكاتِ الآتيةِ يحتاجُ إلى تدريب:",
+      "options": [
+       {
+        "text": "الرسم"
+       },
+       {
+        "text": "الرضاعة"
+       },
+       {
+        "text": "النوم"
+       }
+      ],
+      "answer": 0,
+      "id": "g3sc1-review1-train"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-science-t1-u1-04-review-09"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "وهاد خبر حزين: بغابة ما، الناس عم يقطعوا الشجر، وعدد الشجر كل سنة أقلّ من اللي قبلها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "think"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "fm-g3-science-t1-u1-04-review-10"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "شوفوا الرسم: كل سنة الأشجار بتقلّ. والأشجار منتِجات، يعني الأرانب والسناجب رح تلاقي أكل أقلّ، وبعدها الثعالب والبوم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "📉 عددُ الأشجارِ في نظامٍ بيئيٍّ يقلُّ عاماً بعدَ عام. كيفَ يؤثّرُ ذلك في الشبكاتِ الغذائيّة؟",
+      "options": [
+       {
+        "text": "يقلُّ الغذاءُ للمستهلِكات"
+       },
+       {
+        "text": "لا يؤثّرُ أبداً"
+       }
+      ],
+      "answer": 0,
+      "id": "g3sc1-review1-trees"
+     },
+     "prop": {
+      "kind": "tbar",
+      "rows": [
+       {
+        "e": "🌳",
+        "t": "السنةُ ١",
+        "n": 9
+       },
+       {
+        "e": "🌳",
+        "t": "السنةُ ٢",
+        "n": 7
+       },
+       {
+        "e": "🌳",
+        "t": "السنةُ ٣",
+        "n": 5
+       },
+       {
+        "e": "🌳",
+        "t": "السنةُ ٤",
+        "n": 3
+       }
+      ],
+      "title": "عددُ الأشجارِ (بالمئات)"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-science-t1-u1-04-review-11"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "مسار الطاقة من الشمس للشجر للأرانب… بينقطع! هاي السلسلة الغذائيّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "مسارُ انتقالِ الطاقةِ من كائنٍ حيٍّ إلى آخرَ في النظامِ البيئيّ:",
+      "options": [
+       {
+        "text": "السلسلةُ الغذائيّة"
+       },
+       {
+        "text": "السلوك"
+       },
+       {
+        "text": "دورةُ الحياة"
+       }
+      ],
+      "answer": 0,
+      "id": "g3sc1-review1-fill3"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-science-t1-u1-04-review-12"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "بابا، شوف هالجذع الميّت: طالع عليه فطر، وصاير طري ومفتّت!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🍄",
+      "t": "فطرٌ على جذعٍ ميّت"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-science-t1-u1-04-review-13"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "الفطر محلِّل: بيتغذّى على الكائنات الميتة وبيرجّعها للتربة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "يُسمّى الكائنُ الحيُّ الذي يتغذّى على أجسامِ الكائناتِ الميتة:",
+      "options": [
+       {
+        "text": "محلِّلاً"
+       },
+       {
+        "text": "منتِجاً"
+       },
+       {
+        "text": "آكلَ أعشاب"
+       }
+      ],
+      "answer": 0,
+      "id": "g3sc1-review1-dead"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "fm-g3-science-t1-u1-04-review-14"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "وتعرف يا بابا؟ السلحفاة البحريّة بتحطّ مية بيضة بالمرّة، وبتحطّ تلات مرّات بالسنة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "number",
+      "prompt": "تضعُ السلحفاةُ 100 بيضةٍ في كلِّ مرّة، وتضعُ 3 مرّاتٍ في السنة. كم بيضةً تضعُ في السنة؟",
+      "answer": 300,
+      "id": "g3sc1-review1-turtle"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-science-t1-u1-04-review-15"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "وبالآخر خبر حلو: في علماء بيراقبوا البحار والمحيطات من الفضاء بالأقمار الصناعيّة، وبيكشفوا السفن اللي بتصيد بطريقة ممنوعة، عشان تضلّ الكائنات البحريّة موجودة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🛰️",
+        "t": "أقمارٌ صناعيّة",
+        "s": "ترصدُ البحارَ من الفضاء"
+       },
+       {
+        "e": "🚢",
+        "t": "سفنُ الصيد",
+        "s": "تُكشَفُ مخالفاتُها"
+       },
+       {
+        "e": "🐟",
+        "t": "الكائناتُ البحريّة",
+        "s": "تبقى محميّة"
+       }
+      ],
+      "cols": 3,
+      "title": "حرّاسُ المحيط"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-science-t1-u1-04-review-16"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مراجعة وحدتنا: لكل كائن دورة حياة، والسلوك فطري أو متعلَّم، والطاقة بتنتقل من الشمس للمنتِجات للمستهلِكات، والمحلِّلات بترجّع كل شي للتربة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "دوراتُ الحياة",
+       "السلوك: فطريٌّ ومتعلَّم",
+       "منتِجٌ · مستهلِك · محلِّل"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-science-t1-u1-04-review-17"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "دفتر المراقبة",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "يلّا نسجّل اللي شفناه اليوم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-science-t1-u1-04-review-01"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "فراشة طلعت من الشرنقة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🦋",
+      "t": "دورة حياة"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-science-t1-u1-04-review-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "والنمل بيجمع أكل للشتا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-science-t1-u1-04-review-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "الفراشة بتطلع من شو؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "تخرجُ الفراشةُ من...",
+      "options": [
+       {
+        "text": "الشرنقة"
+       },
+       {
+        "text": "البيضة مباشرة"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-sciencet1-u1-04-review-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g3-science-t1-u1-04-review-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "علماء صغار!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g3-science-t1-u1-04-review-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "أملأُ الفراغ",
+    "sentence": "الأعمالُ والحركاتُ التي ينفّذُها الكائنُ الحيُّ استجابةً لمؤثّر: ____",
+    "options": [
+     "السُّلُوكُ",
+     "دَوْرَةُ الْحَيَاةِ",
+     "السِّلْسِلَةُ الْغِذَائِيَّةُ"
+    ],
+    "answer": 0,
+    "id": "g3sc1-review1-fill2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🐘 لماذا تحرصُ الفيلةُ البالغةُ على جعلِ الصغارِ تسيرُ بينَها؟",
+    "options": [
+     {
+      "text": "لِتَحْمِيَهَا مِنَ الْخَطَرِ"
+     },
+     {
+      "text": "لِتَأْكُلَ طَعَامَهَا"
+     }
+    ],
+    "answer": 0,
+    "id": "g3sc1-review1-eleph"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g3-science-t1-u1-04-review-pop0",
+    "rounds": [
+     {
+      "q": "تضعُ سلحفاةٌ مئةَ بيضةٍ في كلِّ مرّة، فإذا وضعتْ ثلاثَ مرّاتٍ في السنة، فكم بيضةً تضعُ في السنة؟",
+      "options": [
+       "٣٠٠",
+       "١٠٣"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🐢 صغيرُ السلحفاةِ يخرجُ من البيضةِ ويتّجهُ نحوَ البحر. ما نوعُ هذا السلوك؟",
+      "options": [
+       "فِطْرِيٌّ",
+       "مُتَعَلَّمٌ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "يُسمّى الكائنُ الحيُّ الذي يتغذّى على أجسامِ الكائناتِ الميتة:",
+      "options": [
+       "مُحَلِّلًا",
+       "مُنْتِجًا",
+       "آكِلَ أَعْشَابٍ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "أيُّ الحيواناتِ الآتيةِ لا يُشبهُ والديه في مرحلةٍ أو أكثرَ من دورةِ حياتِه؟",
+      "options": [
+       "الضِّفْدَعُ",
+       "الْمَاعِزُ",
+       "الْحِصَانُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "أحدُ السلوكاتِ الآتيةِ يحتاجُ إلى تدريب:",
+      "options": [
+       "الرَّسْمُ",
+       "الرَّضَاعَةُ",
+       "النَّوْمُ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: مراجعة الوحدة",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "تبدأُ دورةُ حياةِ البطّةِ بـ…",
+     "options": [
+      {
+       "text": "الْبَيْضَةِ"
+      },
+      {
+       "text": "الْفَرْخِ"
+      }
+     ],
+     "answer": 0,
+     "id": "g3sc1-review1-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "السلوكُ المتعلَّمُ يحتاجُ إلى…",
+     "options": [
+      {
+       "text": "تَدْرِيبٍ"
+      },
+      {
+       "text": "وِلَادَةٍ"
+      }
+     ],
+     "answer": 0,
+     "id": "g3sc1-review1-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "من المنتجات:",
+     "options": [
+      {
+       "text": "النَّبَاتَاتُ"
+      },
+      {
+       "text": "الْأُسُودُ"
+      }
+     ],
+     "answer": 0,
+     "id": "g3sc1-review1-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "البركةُ نظامٌ بيئيٌّ مياهُه…",
+     "options": [
+      {
+       "text": "عَذْبَةٌ"
+      },
+      {
+       "text": "مَالِحَةٌ"
+      }
+     ],
+     "answer": 0,
+     "id": "g3sc1-review1-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "المستهلكاتُ تصنعُ غذاءَها بنفسِها",
+     "answer": false,
+     "id": "g3sc1-review1-quiz-5"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

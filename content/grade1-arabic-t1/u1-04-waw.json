@@ -159,6 +159,206 @@
    ]
   },
   {
+   "type": "life",
+   "title": "صيد الواو",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "يلّا نلعب لعبة صيد الحروف! مين بيلاقي حرف المدّ الواو حوالينا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-04-waw-01"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "لقيته! بكلمة فول.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🫘",
+      "t": "فول"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-04-waw-02"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وأنا لقيته بكلمة ورود، وبكلمة خبز طابون كمان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🌹",
+        "t": "ورود"
+       },
+       {
+        "e": "🍞",
+        "t": "خبز طابون"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-04-waw-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "شاطرين! أي كلمة فيها حرف المدّ الواو؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ كلمةٍ فيها حرفُ المدّ الواو؟",
+      "options": [
+       {
+        "text": "توت"
+       },
+       {
+        "text": "باب"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u1-04-waw-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-04-waw-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "الواو بتمدّ الصوت: فوووول!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-04-waw-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "حرفُ الواو له شكلٌ واحد: و . ولا يتّصلُ بالحرف الذي يليه.",
    "title": "شَكْلُ الْوَاوِ",
@@ -779,6 +979,182 @@
       null
      ]
     ]
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t1-u1-04-waw-pop0",
+    "rounds": [
+     {
+      "q": "أيّهما صوتٌ طويل؟",
+      "options": [
+       "بُ",
+       "بُو"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "أيّ طعامٍ فيه صوتُ المدّ الواو؟",
+      "options": [
+       "🫘 فُول",
+       "🍞 خُبْز"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "أيّ شيءٍ فيه صوتُ المدّ الواو؟",
+      "options": [
+       "🥛 حَلِيب",
+       "☕ كُوب"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "المس حرف المدّ الواو",
+      "options": [
+       "ا",
+       "و",
+       "ب",
+       "ى"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "استمع: أيّ كلمة فيها حرف المدّ الواو؟",
+      "options": [
+       "🫘 فُول",
+       "👦 سَعِيد"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-arabic-t1-u1-04-waw-memory1",
+    "pairs": [
+     [
+      "فُول",
+      "🫘"
+     ],
+     [
+      "تُوت",
+      "🫐"
+     ],
+     [
+      "كُوب",
+      "☕"
+     ],
+     [
+      "بُوق",
+      "🎺"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-arabic-t1-u1-04-waw-bins2",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "حرف المدّ الواو يأتي قبله حرف حركته الضمّة",
+      "b": 0
+     },
+     {
+      "t": "حرف الواو يتّصل بالحرف الذي بعده",
+      "b": 1
+     },
+     {
+      "t": "كلمة «سَعِيد» فيها حرف المدّ الواو",
+      "b": 1
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-arabic-t1-u1-04-waw-spell3",
+    "lang": "ar",
+    "words": [
+     {
+      "w": "فُول",
+      "e": "🫘"
+     },
+     {
+      "w": "تُوت",
+      "e": "🫐"
+     },
+     {
+      "w": "بُوق",
+      "e": "🎺"
+     },
+     {
+      "w": "خُبْز",
+      "e": "🍞"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t1-u1-04-waw-sayit4",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "فُول",
+      "e": "🫘"
+     },
+     {
+      "t": "تُوت",
+      "e": "🫐"
+     },
+     {
+      "t": "بُوق",
+      "e": "🎺"
+     },
+     {
+      "t": "خُبْز",
+      "e": "🍞"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {

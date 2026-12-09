@@ -1,0 +1,1035 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يميّز النقطة والقطعة المستقيمة والشعاع والمستقيم",
+  "يصنّف الزوايا إلى حادة وقائمة ومنفرجة ومستقيمة"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلين بالمهندسين الصغار! اليوم رح نتعرّف على النقطة والقطعة والشعاع والمستقيم والزوايا.",
+   "title": "الْخُطوطُ وَالْأَشِعَّةُ وَالزَّوايا",
+   "emoji": "📐",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: طيّارة الورق",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "اليوم يوم طيّارات الورق! شوفوا: الطيّارة إلها خيط، وإلها أطراف، وإلها زوايا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "hold"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u5-01-lines-01"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "وشوفوا أشعّة الشمس! طالعة من الشمس وماشية لبعيد، ما إلها آخر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u5-01-lines-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "والشارع اللي جنب الحديقة دغري، ما بشوف أوّله ولا آخره!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u5-01-lines-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "كل هاي أشكال هندسية، وإلها أسماء. بكرة اسألوا معلّمتكم عنها، وارجعوا علّموني.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u5-01-lines-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "خلّينا نتعرّف عليهم واحد واحد. النقطة: موقع محدّد، زي رأس القلم على الورقة. القطعة المستقيمة: إلها نقطتين نهاية، زي خيط الطيّارة من إيد بابا للطيّارة. الشعاع: إله نقطة بداية، وبيمتد بدون نهاية باتّجاه واحد، زي شعاع الشمس. والمستقيم بيمتد بالاتّجاهين بدون نهاية، زي الشارع اللي ما بتشوفوا آخره.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "geopick",
+      "prompt": "ألمسُ الشعاع",
+      "opts": [
+       "line",
+       "point",
+       "segment",
+       "ray"
+      ],
+      "answer": 3,
+      "id": "g4ma1-lines-f1"
+     },
+     "prop": {
+      "kind": "gfig",
+      "items": [
+       "point",
+       "segment",
+       "ray",
+       "line"
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u5-01-lines-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ولمّا يطلع شعاعين من نفس النقطة، بيعملوا زاوية. النقطة المشتركة اسمها رأس الزاوية، والشعاعين اسمهم ضلعا الزاوية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الزاوية: شعاعانِ من نقطةٍ واحدة",
+       "النقطةُ المشتركة: الرأس",
+       "الشعاعان: ضلعا الزاوية"
+      ],
+      "e": "📐"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u5-01-lines-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "هلّق شوفوا الضلع وهو بيفتح. لمّا الزاوية أصغر من زاوية الدفتر، اسمها حادّة. لمّا تصير زي زاوية الدفتر بالزبط، 90 درجة، اسمها قائمة، ومنعلّمها بمربّع صغير. أكبر من القائمة وأصغر من 180 درجة، اسمها منفرجة. ولمّا الضلعين يصيروا على خط واحد، 180 درجة، اسمها زاوية مستقيمة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "عقربا الساعةِ عندَ الساعةِ 4:00 يصنعان زاويةً:",
+      "options": [
+       {
+        "text": "منفرجة"
+       },
+       {
+        "text": "حادّة"
+       },
+       {
+        "text": "قائمة"
+       }
+      ],
+      "answer": 0,
+      "id": "g4ma1-lines-f2"
+     },
+     "prop": {
+      "kind": "asweep"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u5-01-lines-07"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "يعني زاوية ركن الباب قائمة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u5-01-lines-08"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وزاوية طرف شقفة البيتزا حادّة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u5-01-lines-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بالزبط! الزوايا حوالينا بكل مكان. وتذكّروا: القطعة إلها نهايتين، والشعاع إله بداية بس، والمستقيم ما إله نهاية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ شكلٍ له نقطتا نهاية؟",
+      "options": [
+       {
+        "text": "القطعةُ المستقيمة"
+       },
+       {
+        "text": "الشعاع"
+       },
+       {
+        "text": "المستقيم"
+       }
+      ],
+      "answer": 0,
+      "id": "g4ma1-lines-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "القطعة: نهايتان",
+       "الشعاع: بدايةٌ فقط",
+       "المستقيم: بلا نهاية"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u5-01-lines-10"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "بابا، خيط الطيّارة قطعة مستقيمة: إلها نهايتين، إيدك والطيّارة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u5-01-lines-11"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "وشعاع الشمس شعاع، والشارع مستقيم. وطيّارتنا فيها زاويتين حادّتين، وزاويتين منفرجتين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u5-01-lines-12"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "صرتوا مهندسين صغار! يلّا نطيّرها!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u5-01-lines-13"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "خريطة الشوارع",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "شوفوا الشوارع: خطوط وأشعّة وزوايا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-math-t1-u5-01-lines-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "ضوّ اللمبة شعاع: إله بداية!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📐",
+      "t": "خط · شعاع · زاوية"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-math-t1-u5-01-lines-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "وتقاطع الشارعين بيعمل زاوية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g4-math-t1-u5-01-lines-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "الشعاع إله شو؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "الشعاعُ له...",
+      "options": [
+       {
+        "text": "بداية فقط"
+       },
+       {
+        "text": "بداية ونهاية"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-matht1-u5-01-lines-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g4-math-t1-u5-01-lines-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "مهندسين مدن!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g4-math-t1-u5-01-lines-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "title": "أسمّي الأشكال",
+   "text": "لكلِّ شكلٍ اسمٌ وصفة.",
+   "emoji": "📐"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أصلُ كلَّ شكلٍ بوصفِه",
+    "pairs": [
+     [
+      "النقطة",
+      "موقعٌ محدّد"
+     ],
+     [
+      "القطعةُ المستقيمة",
+      "لها نقطتا نهاية"
+     ],
+     [
+      "الشعاع",
+      "له نقطةُ بدايةٍ فقط"
+     ],
+     [
+      "المستقيم",
+      "بلا نهايةٍ في الاتّجاهين"
+     ]
+    ],
+    "id": "g4ma1-lines-match-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أصنّفُ الزوايا",
+    "bins": [
+     {
+      "t": "حادّة",
+      "e": "🔺"
+     },
+     {
+      "t": "منفرجة",
+      "e": "📖"
+     }
+    ],
+    "items": [
+     {
+      "t": "35°",
+      "b": 0
+     },
+     {
+      "t": "120°",
+      "b": 1
+     },
+     {
+      "t": "89°",
+      "b": 0
+     },
+     {
+      "t": "91°",
+      "b": 1
+     },
+     {
+      "t": "10°",
+      "b": 0
+     },
+     {
+      "t": "170°",
+      "b": 1
+     }
+    ],
+    "hint": "الحادّةُ أقلُّ من 90°، والمنفرجةُ بين 90° و 180°.",
+    "id": "g4ma1-lines-sort-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "geopick",
+    "prompt": "ألمسُ الشعاع",
+    "opts": [
+     "ray",
+     "segment",
+     "line",
+     "point"
+    ],
+    "answer": 0,
+    "id": "g4ma1-lines-explore-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "geopick",
+    "prompt": "ألمسُ القطعةَ المستقيمة",
+    "opts": [
+     "line",
+     "segment",
+     "ray",
+     "point"
+    ],
+    "answer": 1,
+    "id": "g4ma1-lines-learn-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "angle",
+    "prompt": "أدوّرُ الذراعَ لأرسمَ زاويةً حادّة",
+    "want": "acute",
+    "id": "g4ma1-lines-learn-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أسمّي الأشكالَ والزوايا.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "geopick",
+    "prompt": "ألمسُ المستقيم",
+    "opts": [
+     "segment",
+     "ray",
+     "line",
+     "point"
+    ],
+    "answer": 2,
+    "id": "g4ma1-lines-check-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "geopick",
+    "prompt": "ألمسُ الزاويةَ المنفرجة",
+    "opts": [
+     "acute",
+     "right",
+     "obtuse",
+     "segment"
+    ],
+    "answer": 2,
+    "id": "g4ma1-lines-check-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "angle",
+    "prompt": "أدوّرُ الذراعَ لأرسمَ زاويةً منفرجة",
+    "want": "obtuse",
+    "id": "g4ma1-lines-check-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "زاويةٌ قياسُها 180° هي زاويةٌ:",
+    "options": [
+     {
+      "text": "مستقيمة"
+     },
+     {
+      "text": "قائمة"
+     },
+     {
+      "text": "حادّة"
+     }
+    ],
+    "answer": 0,
+    "id": "g4ma1-lines-check-4"
+   }
+  },
+  {
+   "type": "say",
+   "text": "عقربا الساعةِ عندَ الثالثةِ تماماً يصنعان زاوية. ما نوعُها؟",
+   "title": "مِنَ الْحَياةِ",
+   "emoji": "🌍"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "عندَ الساعةِ 3:00 الزاويةُ:",
+    "options": [
+     {
+      "text": "قائمة"
+     },
+     {
+      "text": "حادّة"
+     },
+     {
+      "text": "منفرجة"
+     }
+    ],
+    "answer": 0,
+    "id": "g4ma1-lines-life-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "كم زاويةً قائمةً في المربّع؟",
+   "title": "مَهاراتُ التَّفْكيرِ الْعُلْيا",
+   "emoji": "💡"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عددُ الزوايا القائمةِ في المربّع:",
+    "answer": 4,
+    "id": "g4ma1-lines-problem-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "angle",
+    "prompt": "أدوّرُ الذراعَ لأرسمَ زاويةً قائمة",
+    "want": "right",
+    "id": "g4ma1-lines-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "geopick",
+    "prompt": "ألمسُ الزاويةَ الحادّة",
+    "opts": [
+     "obtuse",
+     "acute",
+     "right",
+     "line"
+    ],
+    "answer": 1,
+    "id": "g4ma1-lines-ex-2"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g4-math-t1-u5-01-lines-pop0",
+    "rounds": [
+     {
+      "q": "زاويةٌ قياسُها 180° هي زاويةٌ:",
+      "options": [
+       "مستقيمة",
+       "قائمة",
+       "حادّة"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "عندَ الساعةِ 3:00 الزاويةُ:",
+      "options": [
+       "قائمة",
+       "حادّة",
+       "منفرجة"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "زاويةٌ قياسُها 120°:",
+      "options": [
+       "منفرجة",
+       "حادّة",
+       "قائمة"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "الجزءُ الذي له نقطتا نهاية:",
+      "options": [
+       "القطعة المستقيمة",
+       "الشعاع",
+       "المستقيم"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "عددُ الزوايا القائمةِ في المربّع:",
+      "options": [
+       "3",
+       "4",
+       "5"
+      ],
+      "answer": 1
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g4-math-t1-u5-01-lines-memory1",
+    "pairs": [
+     [
+      "النقطة",
+      "موقعٌ محدّد"
+     ],
+     [
+      "القطعةُ المستقيمة",
+      "لها نقطتا نهاية"
+     ],
+     [
+      "الشعاع",
+      "له نقطةُ بدايةٍ فقط"
+     ],
+     [
+      "المستقيم",
+      "بلا نهايةٍ في الاتّجاهين"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار الخطوط والأشعة والزوايا",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "geopick",
+     "prompt": "ألمسُ الشعاع",
+     "opts": [
+      "line",
+      "ray",
+      "segment",
+      "point"
+     ],
+     "answer": 1,
+     "id": "g4ma1-lines-quiz-1"
+    },
+    {
+     "type": "angle",
+     "prompt": "أرسمُ زاويةً حادّة",
+     "want": "acute",
+     "id": "g4ma1-lines-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "زاويةٌ قياسُها 120°:",
+     "options": [
+      {
+       "text": "منفرجة"
+      },
+      {
+       "text": "حادّة"
+      },
+      {
+       "text": "قائمة"
+      }
+     ],
+     "answer": 0,
+     "id": "g4ma1-lines-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "الجزءُ الذي له نقطتا نهاية:",
+     "options": [
+      {
+       "text": "القطعة المستقيمة"
+      },
+      {
+       "text": "الشعاع"
+      },
+      {
+       "text": "المستقيم"
+      }
+     ],
+     "answer": 0,
+     "id": "g4ma1-lines-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "الزاويةُ القائمةُ قياسُها 90°.",
+     "answer": true,
+     "id": "g4ma1-lines-quiz-5"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "مشروعُ الوحدة: «أصنعُ نموذجاً لمدينةٍ صغيرة»: نرسمُ مع طفلي شوارعَ على كرتونة، ونسمّي فيها القطعَ والأشعّةَ والزوايا.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: مشروعُ الوحدة: «أصنعُ نموذجاً لمدينةٍ صغيرة»: نرسمُ مع طفلي شوارعَ على كرتونة، ونسمّي فيها القطعَ والأشعّةَ والزوايا."
+  }
+ ],
+ "practiced": true
+}

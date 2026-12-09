@@ -1,0 +1,1023 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Read about historic buildings in Jordan and the world.",
+  "Make recommendations: You should go and see it!",
+  "Read and write about a town then and now, and say the /ɔɪ/ sound."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلاً! البنايات التاريخيّة مش دايماً قديمة، ممكن تكون حديثة كمان! يلّا نشوف.",
+   "title": "Historic buildings",
+   "emoji": "🏛️"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: عرضُ البنايات",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "اليوم كل واحد بيعرض بناية تاريخيّة. والبناية التاريخيّة مش دايماً قديمة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏛️",
+      "t": "historic buildings"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u6-04-buildings-01"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "الكولوسيوم بروما: مسرح قديم، مدوّر وكبير، عمره أكثر من ألفين سنة، وكان زمان فيه إزعاج كثير. ديوان الدوق بعمّان سنة 1924: مبني من حجر، كان أوّل مكتب بريد، بعدين صار فندق، وهلّق متحف. ومطار الملكة علياء: بناية حديثة كثير ومشغولة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "dur": 28,
+     "stop": {
+      "type": "choice",
+      "prompt": "Which building is modern?",
+      "options": [
+       {
+        "text": "Queen Alia Airport"
+       },
+       {
+        "text": "the Colosseum"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-tw4-s1"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🏟️",
+        "t": "the Colosseum",
+        "s": "Rome: more than 2,000 years old"
+       },
+       {
+        "e": "🏛️",
+        "t": "the Duke's Diwan",
+        "s": "1924: post office, hotel, museum"
+       },
+       {
+        "e": "✈️",
+        "t": "Queen Alia Airport",
+        "s": "Amman: very modern and busy"
+       }
+      ],
+      "cols": 3,
+      "title": "historic buildings"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u6-04-buildings-02"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "عن جد ديوان الدوق كان فندق؟ أنا زرته يوم الجمعة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u6-04-buildings-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ليان سألت سامي عن زيارته: What was it like? وسامي نصحها تروح.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "The park was beautiful. You say:",
+      "options": [
+       {
+        "text": "You should go and see it!"
+       },
+       {
+        "text": "You shouldn't go."
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-tw4-s2"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "I was at the Duke's Diwan on Friday."
+       },
+       {
+        "e": "👧",
+        "t": "Really? What was it like?",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "It was quiet and very interesting. The tickets were cheap. You should go and see it!"
+       },
+       {
+        "e": "👧",
+        "t": "Good idea!",
+        "r": true
+       }
+      ],
+      "title": "What was it like?"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u6-04-buildings-04"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وأنا كنت بالمول الجديد، بس كان busy كثير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u6-04-buildings-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ليان كتبت عن مدينتها: قبل مية سنة كان في خيل وعرباي، وبيوت حجر صغيرة، وما كان في ضو بالشوارع. واليوم في باصات وسيّارات، وعمارات حديثة عالية، وضو بكل شارع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "prop": {
+      "kind": "then",
+      "a": "100 years ago",
+      "b": "today",
+      "items": [
+       {
+        "e": "🐎",
+        "t": "There were horses and carts.",
+        "k": 0
+       },
+       {
+        "e": "🚌",
+        "t": "There are buses and cars.",
+        "k": 1
+       },
+       {
+        "e": "🏠",
+        "t": "There were small, stone houses.",
+        "k": 0
+       },
+       {
+        "e": "🏢",
+        "t": "There are tall, modern buildings.",
+        "k": 1
+       },
+       {
+        "e": "🕯️",
+        "t": "There weren't any street lights.",
+        "k": 0
+       },
+       {
+        "e": "💡",
+        "t": "There are lights in every street.",
+        "k": 1
+       }
+      ],
+      "title": "my town then and now"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u6-04-buildings-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "نصيحة بالكتابة: لمّا نحطّ صفتين ورا بعض، منحطّ بيناتهم فاصلة: a big, busy city.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "Choose the correct one.",
+      "options": [
+       {
+        "text": "a big, busy city"
+       },
+       {
+        "text": "a big busy, city"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-tw4-s3"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Amman is a big, busy city.",
+        "hl": [
+         "big,",
+         "busy"
+        ],
+        "m": "عمّانُ مدينةٌ كبيرةٌ مزدحمة.",
+        "e": "🏙️"
+       },
+       {
+        "t": "Our school is a new, modern building.",
+        "hl": [
+         "new,",
+         "modern"
+        ],
+        "m": "مدرستُنا بنايةٌ جديدةٌ حديثة.",
+        "e": "🏫"
+       }
+      ],
+      "title": "a comma between two adjectives"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u6-04-buildings-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وصوت أوي: boy، و toy، و coin، و oil. بس مش متل cow ولا boat.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "Which word has the /ɔɪ/ sound?",
+      "options": [
+       {
+        "text": "toy"
+       },
+       {
+        "text": "cow"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-tw4-s4"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🔊",
+        "t": "/ɔɪ/ (boy)"
+       },
+       {
+        "e": "🔇",
+        "t": "not /ɔɪ/"
+       }
+      ],
+      "items": [
+       {
+        "e": "👦",
+        "t": "boy",
+        "b": 0
+       },
+       {
+        "e": "🐄",
+        "t": "cow",
+        "b": 1
+       },
+       {
+        "e": "🪙",
+        "t": "coin",
+        "b": 0
+       },
+       {
+        "e": "🛢️",
+        "t": "oil",
+        "b": 0
+       },
+       {
+        "e": "⛵",
+        "t": "boat",
+        "b": 1
+       },
+       {
+        "e": "🧸",
+        "t": "toy",
+        "b": 0
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u6-04-buildings-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "عروض رائعة! البنايات بتحكيلنا تاريخنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏛️",
+      "t": "Our buildings tell our history."
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u6-04-buildings-09"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "بنايات تاريخيّة",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "Historic buildings can be old!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-english-t2-u6-04-buildings-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "The Citadel is very old!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏰",
+      "t": "historic"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-english-t2-u6-04-buildings-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "It's on a hill in Amman.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g4-english-t2-u6-04-buildings-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "شو يعني historic؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What does historic mean?",
+      "options": [
+       {
+        "text": "تاريخي"
+       },
+       {
+        "text": "حديث"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-englisht2-u6-04-buildings-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g4-english-t2-u6-04-buildings-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "تاريخ عريق!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g4-english-t2-u6-04-buildings-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "id": "g4en2-tw4-p1",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "🏟️ the Colosseum",
+      "an ancient theatre in Rome"
+     ],
+     [
+      "🏛️ the Duke's Diwan",
+      "a museum in Amman"
+     ],
+     [
+      "✈️ Queen Alia Airport",
+      "a modern, busy airport"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g4en2-tw4-p2",
+    "prompt": "Choose the words.",
+    "sentence": "It's a ___ city.",
+    "options": [
+     "small, quiet",
+     "small quiet,"
+    ],
+    "answer": 0
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "The Colosseum is …",
+    "options": [
+     {
+      "text": "an ancient theatre in Rome"
+     },
+     {
+      "text": "a modern airport"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-tw4-colosseum"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "The Duke's Diwan was the first … in Amman.",
+    "options": [
+     {
+      "text": "post office"
+     },
+     {
+      "text": "zoo"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-tw4-diwan"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Queen Alia International Airport is …",
+    "options": [
+     {
+      "text": "very modern and busy"
+     },
+     {
+      "text": "ancient and quiet"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-tw4-airport"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "The museum was really interesting.",
+    "options": [
+     {
+      "text": "You should go and see it!"
+     },
+     {
+      "text": "You shouldn't go."
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-tw4-should"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose the correct sentence.",
+    "sentence": "Aqaba is a ___ port city.",
+    "options": [
+     "big, modern",
+     "big modern,"
+    ],
+    "answer": 0,
+    "id": "g4en2-tw4-comma"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: The /ɔɪ/ sound",
+   "say": "Listen to each word. Which sound has it got? Put it with its letters.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Listen again. Which sound can you hear?",
+    "boy": "boy: oy.",
+    "toy": "toy: oy.",
+    "coin": "coin: oi.",
+    "oil": "oil: oi.",
+    "soil": "soil: oi.",
+    "point": "point: oi.",
+    "boil": "boil: oi."
+   },
+   "tasks": [
+    {
+     "id": "oy",
+     "t": "oy"
+    },
+    {
+     "id": "oi",
+     "t": "oi"
+    }
+   ],
+   "bins": [
+    {
+     "id": "oy",
+     "e": "oy",
+     "t": ""
+    },
+    {
+     "id": "oi",
+     "e": "oi",
+     "t": ""
+    }
+   ],
+   "items": [
+    {
+     "id": "boy",
+     "e": "👦",
+     "t": "boy",
+     "bin": "oy"
+    },
+    {
+     "id": "toy",
+     "e": "🧸",
+     "t": "toy",
+     "bin": "oy"
+    },
+    {
+     "id": "coin",
+     "e": "🪙",
+     "t": "coin",
+     "bin": "oi"
+    },
+    {
+     "id": "oil",
+     "e": "🫒",
+     "t": "oil",
+     "bin": "oi"
+    },
+    {
+     "id": "soil",
+     "e": "🌱",
+     "t": "soil",
+     "bin": "oi"
+    },
+    {
+     "id": "point",
+     "e": "👉",
+     "t": "point",
+     "bin": "oi"
+    },
+    {
+     "id": "boil",
+     "e": "♨️",
+     "t": "boil",
+     "bin": "oi"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g4-english-t2-u6-04-buildings-pop0",
+    "rounds": [
+     {
+      "q": "The Duke's Diwan was the first … in Amman.",
+      "options": [
+       "post office",
+       "zoo"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Queen Alia International Airport is …",
+      "options": [
+       "very modern and busy",
+       "ancient and quiet"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "The Colosseum is more than ___ years old.",
+      "options": [
+       "2,000",
+       "20"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Now the Duke's Diwan is a …",
+      "options": [
+       "museum",
+       "hotel"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What was it like?",
+      "options": [
+       "It was very busy.",
+       "I was at the museum."
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g4-english-t2-u6-04-buildings-spell1",
+    "lang": "en",
+    "words": [
+     {
+      "w": "coin",
+      "e": "🪙"
+     },
+     {
+      "w": "cow",
+      "e": "🐄"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g4-english-t2-u6-04-buildings-sayit2",
+    "lang": "en",
+    "items": [
+     {
+      "t": "coin",
+      "e": "🪙"
+     },
+     {
+      "t": "cow",
+      "e": "🐄"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Historic buildings · You should see it! · /ɔɪ/",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "The Colosseum is more than ___ years old.",
+     "options": [
+      {
+       "text": "2,000"
+      },
+      {
+       "text": "20"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-tw4-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "Now the Duke's Diwan is a …",
+     "options": [
+      {
+       "text": "museum"
+      },
+      {
+       "text": "hotel"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-tw4-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "What was it like?",
+     "options": [
+      {
+       "text": "It was very busy."
+      },
+      {
+       "text": "I was at the museum."
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-tw4-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "Which word has the /ɔɪ/ sound?",
+     "options": [
+      {
+       "emoji": "🪙",
+       "text": "coin"
+      },
+      {
+       "emoji": "🐄",
+       "text": "cow"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-tw4-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "Use a comma between two adjectives.",
+     "answer": true,
+     "id": "g4en2-tw4-quiz-5"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

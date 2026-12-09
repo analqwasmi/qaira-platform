@@ -1,0 +1,1124 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يجد قيمة عبارات عددية باستعمال أولويات العمليات"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "هلا! 3 + 4 × 2: 14 ولا 11؟ في قانون بيرتّب الشغل، يلّا نتعلّمه!",
+   "title": "أَوْلَوِيّاتُ الْعَمَلِيّاتِ الْحِسابِيَّةِ",
+   "emoji": "🧮",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: آلة الدكّان",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "عمّو، بدنا دفتر رسم بـ 3 دنانير، و4 أقلام تلوين، القلم بدينارين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "📓",
+        "t": "دفترُ رسمٍ: 3 دنانير"
+       },
+       {
+        "e": "🖍️",
+        "t": "4 أقلام، القلمُ بدينارين"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u3-05-order-01"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "تكرموا. بحسبها على الآلة: 3 زائد 4 ضرب 2… بيساوي 14 دينار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "hold"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧮",
+      "t": "3 + 4 × 2 = 14 ؟"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u3-05-order-02"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "بس أنا حسبتها براسي: الأقلام 8 دنانير، والدفتر 3، يعني 11!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u3-05-order-03"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "وأنا كتبتها على موبايل بابا، وطلعت 11! ليش الآلتين مختلفات؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u3-05-order-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "والله هالآلة قديمة… اسألوا معلّمتكم مين الصح، وأنا بستنّاكم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "think"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u3-05-order-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "لمّا يكون بالعبارة أكتر من عمليّة، في ترتيب متّفقين عليه بالعالم كلّه، اسمه أولويّات العمليّات. أوّل إشي القوسين، بعدين الضرب والقسمة، وآخر إشي الجمع والطرح.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 13,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "① ما بينَ القوسين",
+       "② الضربُ والقسمة",
+       "③ الجمعُ والطرح"
+      ],
+      "e": "🥇"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u3-05-order-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "3 زائد 4 ضرب 2: ما في قوسين، فبنبدأ بالضرب قبل الجمع. 4 ضرب 2 بيساوي 8. وبعدين 3 زائد 8 بيساوي 11. فالجواب الصح 11.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "ops",
+      "a": "3 + 4 × 2"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u3-05-order-07"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "يعني آلة عمّو حسبت من اليسار على طول: 3 زائد 4 سبعة، ضرب 2، 14. وهيك غلط!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u3-05-order-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صح. والقصّة نفسها بتحكي هيك: 4 أقلام ضرب 2 دينار، وبعدين بنزيد الدفتر. ولو بدنا نجمع أوّل، لازم نحطّ قوسين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "3 + 4 × 2 = 11",
+       "(3 + 4) × 2 = 14"
+      ],
+      "e": "🔀"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u3-05-order-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "القوسين بيقولوا: ابدأ فيّ! 3 زائد 4 بيساوي 7، وبعدين 7 ضرب 2 بيساوي 14. يعني القوسين بيغيّروا الترتيب، وبيغيّروا الناتج.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "30 − 18 ÷ 6 =",
+      "options": [
+       {
+        "text": "27"
+       },
+       {
+        "text": "2"
+       },
+       {
+        "text": "4"
+       }
+      ],
+      "answer": 0,
+      "id": "g4ma1-ops-f1"
+     },
+     "prop": {
+      "kind": "ops",
+      "a": "(3 + 4) × 2"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u3-05-order-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وإذا كان عنّا ضرب وقسمة مع بعض؟ ولا وحدة أهمّ من التانية، فبنمشي من اليسار لليمين. 24 على 4 بيساوي 6، وبعدين 6 ضرب 3 بيساوي 18. ونفس الشي للجمع والطرح.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "30 − 8 − 2 =",
+      "options": [
+       {
+        "text": "20"
+       },
+       {
+        "text": "24"
+       },
+       {
+        "text": "16"
+       }
+      ],
+      "answer": 0,
+      "id": "g4ma1-ops-f2"
+     },
+     "prop": {
+      "kind": "ops",
+      "a": "24 ÷ 4 × 3"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u3-05-order-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وهلّق عبارة فيها كل إشي: 5 زائد 4 ضرب، قوس 6 ناقص 3. أوّل القوسين: 3. بعدين الضرب: 4 ضرب 3 بيساوي 12. وآخر إشي الجمع: 5 زائد 12 بيساوي 17.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "(10 − 4) × 3 + 2 =",
+      "options": [
+       {
+        "text": "20"
+       },
+       {
+        "text": "36"
+       },
+       {
+        "text": "12"
+       }
+      ],
+      "answer": 0,
+      "id": "g4ma1-ops-f3"
+     },
+     "prop": {
+      "kind": "ops",
+      "a": "5 + 4 × (6 − 3)"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u3-05-order-12"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "عمّو! الجواب الصح 11 دينار، لأنّ الضرب قبل الجمع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u3-05-order-13"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "يعني الآلة كانت رح تاخد منكم 3 دنانير زيادة! يا عيب الشوم عليها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "think"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u3-05-order-14"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "لازم الآلة كمان تتعلّم أولويّات العمليّات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u3-05-order-15"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "تفضّلوا، 11 دينار بس. وشكراً إنكم علّمتوني!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u3-05-order-16"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "مين صحّ؟",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يزن قال 3 + 4 × 2 = 14، وجنى قالت 11.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-math-t1-u3-05-order-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "الضرب أوّل! 4 × 2 = 8، و3 + 8 = 11.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧮",
+      "t": "أولويّات العمليّات"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-math-t1-u3-05-order-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "يعني جنى صحّ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g4-math-t1-u3-05-order-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "5 + 2 × 3 = ؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "5 + 2 × 3",
+      "options": [
+       {
+        "text": "11"
+       },
+       {
+        "text": "21"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-matht1-u3-05-order-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-math-t1-u3-05-order-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الترتيب مهمّ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-math-t1-u3-05-order-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "title": "أين القوسان؟",
+   "text": "أضعُ القوسين حيثُ يجعلانِ العبارةَ صحيحة.",
+   "emoji": "🔀"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أينَ أضعُ القوسين لتصبحَ العبارةُ صحيحة؟ 2 + 3 × 4 = 20",
+    "options": [
+     {
+      "text": "(2 + 3) × 4 = 20"
+     },
+     {
+      "text": "2 + (3 × 4) = 20"
+     }
+    ],
+    "answer": 0,
+    "id": "g4ma1-ops-paren-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "أرتّبُ خطواتِ حلِّ 18 − (2 + 4) × 2",
+    "items": [
+     "2 + 4 = 6",
+     "6 × 2 = 12",
+     "18 − 12 = 6"
+    ],
+    "id": "g4ma1-ops-order-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أصلُ كلَّ عبارةٍ بقيمتِها",
+    "pairs": [
+     [
+      "2 + 3 × 4",
+      "14"
+     ],
+     [
+      "(2 + 3) × 4",
+      "20"
+     ],
+     [
+      "12 ÷ 4 + 2",
+      "5"
+     ],
+     [
+      "12 ÷ (4 + 2)",
+      "2"
+     ]
+    ],
+    "id": "g4ma1-ops-match-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "الصواب:",
+    "options": [
+     {
+      "text": "ليلى: 11"
+     },
+     {
+      "text": "سامي: 14"
+     }
+    ],
+    "answer": 0,
+    "id": "g4ma1-ops-explore-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 17,
+    "expr": "20 − 12 ÷ 4 = ?",
+    "id": "g4ma1-ops-learn-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 2,
+    "expr": "(20 − 12) ÷ 4 = ?",
+    "id": "g4ma1-ops-learn-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أجدُ قيمةَ كلِّ عبارة.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 26,
+    "expr": "5 × 6 − 4 = ?",
+    "id": "g4ma1-ops-check-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 22,
+    "expr": "18 + 12 ÷ 3 = ?",
+    "id": "g4ma1-ops-check-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 30,
+    "expr": "(9 + 6) × 2 = ?",
+    "id": "g4ma1-ops-check-3",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 16,
+    "expr": "40 ÷ 5 × 2 = ?",
+    "id": "g4ma1-ops-check-4",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 35,
+    "expr": "50 − 10 − 5 = ?",
+    "id": "g4ma1-ops-check-5",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "اشترتْ منى 3 دفاترَ بـ 2 دينارٍ للدفتر، وقلماً بدينار. كم دفعتْ؟ أكتبُ عبارةً وأجدُ قيمتَها.",
+   "title": "مِنَ الْحَياةِ",
+   "emoji": "🌍"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 7,
+    "expr": "3 × 2 + 1 = ?",
+    "id": "g4ma1-ops-life-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أضعُ قوسين لتصبحَ العبارةُ صحيحة: 6 + 4 × 5 = 50",
+   "title": "مَهاراتُ التَّفْكيرِ الْعُلْيا",
+   "emoji": "💡"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "العبارةُ الصحيحة:",
+    "options": [
+     {
+      "text": "(6 + 4) × 5 = 50"
+     },
+     {
+      "text": "6 + (4 × 5) = 50"
+     }
+    ],
+    "answer": 0,
+    "id": "g4ma1-ops-problem-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 34,
+    "expr": "7 + 3 × 9 = ?",
+    "id": "g4ma1-ops-ex-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 8,
+    "expr": "(48 − 8) ÷ 5 = ?",
+    "id": "g4ma1-ops-ex-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 14,
+    "expr": "36 ÷ 6 + 4 × 2 = ?",
+    "id": "g4ma1-ops-ex-3",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "أرتّبُ أولويّاتِ العمليّات",
+    "items": [
+     "الأقواس",
+     "الضرب والقسمة",
+     "الجمع والطرح"
+    ],
+    "id": "g4ma1-ops-ex-4"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g4-math-t1-u3-05-order-pop0",
+    "rounds": [
+     {
+      "q": "أينَ أضعُ القوسين لتصبحَ العبارةُ صحيحة؟ 2 + 3 × 4 = 20",
+      "options": [
+       "(2 + 3) × 4 = 20",
+       "2 + (3 × 4) = 20"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "الصواب:",
+      "options": [
+       "ليلى: 11",
+       "سامي: 14"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "العبارةُ الصحيحة:",
+      "options": [
+       "(6 + 4) × 5 = 50",
+       "6 + (4 × 5) = 50"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "أبدأُ أوّلاً بـ:",
+      "options": [
+       "ما بين الأقواس",
+       "الجمع"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "20 − 12 ÷ 4 = ?",
+      "options": [
+       "17",
+       "18",
+       "16",
+       "27"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g4-math-t1-u3-05-order-memory1",
+    "pairs": [
+     [
+      "2 + 3 × 4",
+      "14"
+     ],
+     [
+      "(2 + 3) × 4",
+      "20"
+     ],
+     [
+      "12 ÷ 4 + 2",
+      "5"
+     ],
+     [
+      "12 ÷ (4 + 2)",
+      "2"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار أولويات العمليات الحسابية",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 18,
+     "expr": "8 + 2 × 5 = ?",
+     "id": "g4ma1-ops-quiz-1",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+    },
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 50,
+     "expr": "(8 + 2) × 5 = ?",
+     "id": "g4ma1-ops-quiz-2",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+    },
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 28,
+     "expr": "30 − 6 ÷ 3 = ?",
+     "id": "g4ma1-ops-quiz-3",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "أبدأُ أوّلاً بـ:",
+     "options": [
+      {
+       "text": "ما بين الأقواس"
+      },
+      {
+       "text": "الجمع"
+      }
+     ],
+     "answer": 0,
+     "id": "g4ma1-ops-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "12 − 4 + 2 = 6",
+     "answer": false,
+     "id": "g4ma1-ops-quiz-5"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "ألعبُ مع طفلي لعبةَ «أين القوسان؟»: أكتبُ عبارةً وناتجاً، ويضعُ هو القوسين ليصحَّ الناتج.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: ألعبُ مع طفلي لعبةَ «أين القوسان؟»: أكتبُ عبارةً وناتجاً، ويضعُ هو القوسين ليصحَّ الناتج."
+  }
+ ],
+ "practiced": true
+}

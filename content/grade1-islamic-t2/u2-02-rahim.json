@@ -1,0 +1,719 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يتعرّف معنى اسم الله تعالى «الرحيم».",
+  "يعدّد مظاهر رحمة الله تعالى بالإنسان والحيوان.",
+  "يميّز الأعمال التي تدلّ على خلق الرحمة ويتعامل برحمة."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! شوف هالصور: مطر بيسقي الأرض، بنت بتطعمي قطّة، ودبّة بتحضن صغيرها. شو بيجمعهم؟ الرحمة!",
+   "title": "الرَّحِيمُ",
+   "emoji": "💚",
+   "dialect": "jo",
+   "audio": "/lessons/1-islamic/g1t2/i0265.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: الرحيم",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "الرّحيم",
+     "say": "يلّا نتعرّف على اسم من أسماء الله الحسنى: الرحيم!",
+     "emoji": "🎬",
+     "dialect": "jo",
+     "audio": "/lessons/1-islamic/g1t2/i0266.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "الرّحمة",
+     "say": "الرحمةُ: اللّطفُ والشّفقةُ والرّفق.",
+     "emoji": "💚",
+     "audio": "/lessons/1-islamic/g1t2/i0267.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "رحمتُه بالإنسان",
+     "say": "خلقَ اللهُ الإنسانَ في أحسنِ صورة، وجعلَ له كلَّ ما في الكونِ ليَنتفعَ به.",
+     "emoji": "🧒",
+     "stop": {
+      "id": "g1is2-rahim-v1",
+      "type": "choice",
+      "prompt": "خلقَ اللهُ الإنسانَ في…",
+      "options": [
+       {
+        "text": "أَحْسَنِ صُورَةٍ",
+        "audio": "/lessons/1-islamic/g1t2/i0272.mp3"
+       },
+       {
+        "text": "صُورَةٍ ضَعِيفَةٍ",
+        "audio": "/lessons/1-islamic/g1t2/i0273.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-islamic/g1t2/i0271.mp3"
+     },
+     "audio": "/lessons/1-islamic/g1t2/i0268.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "رحمتُه بالحيوان",
+     "say": "رزقَ اللهُ الحيواناتِ الغذاء، وعلّمَها كيف تحمي نفسَها وصغارَها.",
+     "emoji": "🐧",
+     "stop": {
+      "id": "g1is2-rahim-v2",
+      "type": "choice",
+      "prompt": "مَن يحمي صغارَه؟",
+      "options": [
+       {
+        "emoji": "🐧",
+        "text": "الْبِطْرِيقُ",
+        "audio": "/lessons/1-islamic/g1t2/i0275.mp3"
+       },
+       {
+        "emoji": "🪨",
+        "text": "الْحَجَرُ",
+        "audio": "/lessons/1-islamic/g1t2/i0276.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-islamic/g1t2/i0274.mp3"
+     },
+     "audio": "/lessons/1-islamic/g1t2/i0269.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "خُفُّ الجمل",
+     "say": "وخلقَ للجملِ خُفّاً يمشي به على الرمال.",
+     "emoji": "🐪",
+     "audio": "/lessons/1-islamic/g1t2/i0270.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "برافو عليك!",
+     "say": "برافو! يلّا نكمّل الدرس.",
+     "emoji": "👏",
+     "dialect": "jo",
+     "audio": "/lessons/1-islamic/g1t2/i0066.mp3"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "القطّة الجوعانة",
+   "shots": [
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "بابا، شوف القطّة! شكلها جوعانة وبردانة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t2-u2-02-rahim-01"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "منحطّلها أكل ومي. الله الرحيم بحبّ اللي برحم غيره.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐱",
+      "t": "اللهُ الرحيم"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t2-u2-02-rahim-02"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "وأنا بجيبلها كرتونة تنام فيها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t2-u2-02-rahim-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "شو معنى الرحيم؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ما معنى الرحيم؟",
+      "options": [
+       {
+        "text": "كثيرُ الرحمة"
+       },
+       {
+        "text": "كثيرُ الغضب"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-islamict2-u2-02-rahim-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t2-u2-02-rahim-04"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "الله رحيم فينا، وإحنا منرحم القطّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t2-u2-02-rahim-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "الرّحيمُ اسمٌ من أسماءِ اللهِ تعالى الحسنى، ويدلُّ على لطفِ اللهِ تعالى بكلِّ مخلوقاتِه.",
+   "title": "الْفِكْرَةُ الرَّئِيسَةُ",
+   "emoji": "💡",
+   "audio": "/lessons/1-islamic/g1t2/i0277.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "تدلُّ الصّورُ جميعُها على أمرٍ مشترك، ما هو؟",
+    "options": [
+     {
+      "emoji": "💚",
+      "text": "الرَّحْمَةُ",
+      "audio": "/lessons/1-islamic/g1t2/i0279.mp3"
+     },
+     {
+      "emoji": "⚽",
+      "text": "اللَّعِبُ",
+      "audio": "/lessons/1-islamic/g1t2/i0112.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is2-rahim-warm",
+    "audio": "/lessons/1-islamic/g1t2/i0278.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "الرَّحْمَةُ: اللُّطفُ والشّفقةُ والرِّفق.",
+   "title": "إِضَاءَةٌ",
+   "emoji": "🔆",
+   "audio": "/lessons/1-islamic/g1t2/i0280.mp3"
+  },
+  {
+   "type": "say",
+   "text": "رحمةُ اللهِ تعالى كبيرة؛ خلقَ الإنسانَ في أحسنِ صورة، وجعلَ له كلَّ ما في الكونِ ليَنتفعَ به.",
+   "title": "أَوَّلًا: رَحْمَةُ اللهِ بِالْإِنْسَانِ",
+   "emoji": "🧒",
+   "audio": "/lessons/1-islamic/g1t2/i0281.mp3"
+  },
+  {
+   "type": "quran",
+   "title": "قال تعالى",
+   "surah": 7,
+   "name": "الأعراف",
+   "ref": "الأعراف: ١٥٦",
+   "ayahs": [
+    {
+     "s": 7,
+     "a": 156,
+     "text": "وَرَحۡمَتِي وَسِعَتۡ كُلَّ شَيۡءٖۚ",
+     "audio": "007156-p"
+    }
+   ],
+   "mode": "listen",
+   "bismillah": false
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "من رحمةِ اللهِ بنا أنْ جعلَ لنا وقتاً لـ…",
+    "options": [
+     {
+      "emoji": "😴",
+      "text": "النَّوْمِ وَالرَّاحَةِ",
+      "audio": "/lessons/1-islamic/g1t2/i0283.mp3"
+     },
+     {
+      "emoji": "😠",
+      "text": "الْغَضَبِ",
+      "audio": "/lessons/1-islamic/g1t2/i0284.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is2-rahim-rest",
+    "audio": "/lessons/1-islamic/g1t2/i0282.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "من رحمةِ اللهِ بالإنسانِ أنّه خلقَهُ…",
+    "options": [
+     {
+      "text": "فِي أَحْسَنِ صُورَةٍ",
+      "audio": "/lessons/1-islamic/g1t2/i0286.mp3"
+     },
+     {
+      "text": "بِلَا يَدَيْنِ",
+      "audio": "/lessons/1-islamic/g1t2/i0287.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is2-rahim-body",
+    "audio": "/lessons/1-islamic/g1t2/i0285.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "من رحمةِ اللهِ تعالى بالحيواناتِ أنّه رزقَها الغذاء، وعلّمَها كيف تحصلُ عليه، وجعلَها تحمي نفسَها وصغارَها.",
+   "title": "ثَانِيًا: رَحْمَةُ اللهِ بِالْحَيَوَانِ",
+   "emoji": "🐧",
+   "audio": "/lessons/1-islamic/g1t2/i0288.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "صِلِ الحيوانَ بمظهرِ رحمةِ اللهِ به",
+    "pairs": [
+     [
+      "🐜 النَّمْلَةُ",
+      "تَجْمَعُ طَعَامَهَا"
+     ],
+     [
+      "🦔 الْقُنْفُذُ",
+      "يَحْمِي نَفْسَهُ بِشَوْكِهِ"
+     ],
+     [
+      "🐦 الْعُصْفُورُ",
+      "يَبْنِي عُشًّا لِصِغَارِهِ"
+     ]
+    ],
+    "id": "g1is2-rahim-animals",
+    "audio": "/lessons/1-islamic/g1t2/i0289.mp3",
+    "pairsAudio": [
+     [
+      "/lessons/1-islamic/g1t2/i0290.mp3",
+      "/lessons/1-islamic/g1t2/i0291.mp3"
+     ],
+     [
+      "/lessons/1-islamic/g1t2/i0292.mp3",
+      "/lessons/1-islamic/g1t2/i0293.mp3"
+     ],
+     [
+      "/lessons/1-islamic/g1t2/i0294.mp3",
+      "/lessons/1-islamic/g1t2/i0295.mp3"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "text": "خلقَ اللهُ تعالى للجملِ خُفّاً يمشي به على رمالِ الصحراء، وللدّبِّ القطبيِّ فروًا يحميه من البرد.",
+   "title": "أَرْبِطُ مَعَ الْعُلُومِ",
+   "emoji": "🐪",
+   "audio": "/lessons/1-islamic/g1t2/i0296.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما الذي يساعدُ الجملَ على المشي في الصحراء؟",
+    "options": [
+     {
+      "emoji": "🐪",
+      "text": "الْخُفُّ",
+      "audio": "/lessons/1-islamic/g1t2/i0298.mp3"
+     },
+     {
+      "emoji": "🧥",
+      "text": "الْفَرْوُ",
+      "audio": "/lessons/1-islamic/g1t2/i0299.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is2-rahim-camel",
+    "audio": "/lessons/1-islamic/g1t2/i0297.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "قالَ رسولُ اللهِ ﷺ: «مَنْ لَا يَرْحَمِ النَّاسَ لَا يَرْحَمْهُ اللهُ عَزَّ وَجَلَّ». [رواه مسلم]",
+   "title": "أَسْتَزِيدُ",
+   "emoji": "🌹",
+   "audio": "/lessons/1-islamic/g1t2/i0300.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "هل هذا العملُ يدلُّ على خُلُقِ الرحمة؟ 🐔 طفلةٌ تُطعمُ الصيصان",
+    "options": [
+     {
+      "emoji": "✅",
+      "text": "نَعَمْ",
+      "audio": "/lessons/1-islamic/g1t2/i0012.mp3"
+     },
+     {
+      "emoji": "❌",
+      "text": "لَا",
+      "audio": "/lessons/1-islamic/g1t2/i0013.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is2-rahim-sort-1",
+    "audio": "/lessons/1-islamic/g1t2/i0301.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "هل هذا العملُ يدلُّ على خُلُقِ الرحمة؟ 🐈 طفلٌ يركلُ قطّة",
+    "options": [
+     {
+      "emoji": "✅",
+      "text": "نَعَمْ",
+      "audio": "/lessons/1-islamic/g1t2/i0012.mp3"
+     },
+     {
+      "emoji": "❌",
+      "text": "لَا",
+      "audio": "/lessons/1-islamic/g1t2/i0013.mp3"
+     }
+    ],
+    "answer": 1,
+    "id": "g1is2-rahim-sort-2",
+    "audio": "/lessons/1-islamic/g1t2/i0302.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "هل هذا العملُ يدلُّ على خُلُقِ الرحمة؟ 🧑‍🚒 رجلُ إطفاءٍ يُنقذُ طفلاً",
+    "options": [
+     {
+      "emoji": "✅",
+      "text": "نَعَمْ",
+      "audio": "/lessons/1-islamic/g1t2/i0012.mp3"
+     },
+     {
+      "emoji": "❌",
+      "text": "لَا",
+      "audio": "/lessons/1-islamic/g1t2/i0013.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is2-rahim-sort-3",
+    "audio": "/lessons/1-islamic/g1t2/i0303.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "هل هذا العملُ يدلُّ على خُلُقِ الرحمة؟ 👊 ولدٌ يضربُ صديقَه",
+    "options": [
+     {
+      "emoji": "✅",
+      "text": "نَعَمْ",
+      "audio": "/lessons/1-islamic/g1t2/i0012.mp3"
+     },
+     {
+      "emoji": "❌",
+      "text": "لَا",
+      "audio": "/lessons/1-islamic/g1t2/i0013.mp3"
+     }
+    ],
+    "answer": 1,
+    "id": "g1is2-rahim-sort-4",
+    "audio": "/lessons/1-islamic/g1t2/i0304.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "كيف أكونُ رحيماً بجدّي وجدّتي؟",
+    "options": [
+     {
+      "text": "أُسَاعِدُهُمَا وَأُطِيعُهُمَا",
+      "audio": "/lessons/1-islamic/g1t2/i0306.mp3"
+     },
+     {
+      "text": "أَرْفَعُ صَوْتِي عَلَيْهِمَا",
+      "audio": "/lessons/1-islamic/g1t2/i0307.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is2-rahim-parents",
+    "audio": "/lessons/1-islamic/g1t2/i0305.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "مَن هو أرحمُ الرّاحمين؟",
+    "options": [
+     {
+      "text": "اللهُ تَعَالَى",
+      "audio": "/lessons/1-islamic/g1t2/i0309.mp3"
+     },
+     {
+      "text": "الْأُمُّ",
+      "audio": "/lessons/1-islamic/g1t2/i0310.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is2-rahim-who",
+    "audio": "/lessons/1-islamic/g1t2/i0308.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أقتدي بسيّدِنا محمّدٍ ﷺ في خُلُقِ الرحمة، وأتعاملُ برحمةٍ مع جميعِ المخلوقات.",
+   "title": "أَسْمُو بِقِيَمِي",
+   "emoji": "🏆",
+   "audio": "/lessons/1-islamic/g1t2/i0311.mp3"
+  },
+  {
+   "type": "say",
+   "text": "برافو عليك! كون رحيم بالناس والحيوانات والنبات، والله يرحمك.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo",
+   "audio": "/lessons/1-islamic/g1t2/i0312.mp3"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-islamic-t2-u2-02-rahim-pop0",
+    "rounds": [
+     {
+      "q": "تدلُّ الصّورُ جميعُها على أمرٍ مشترك، ما هو؟",
+      "options": [
+       "💚 الرَّحْمَةُ",
+       "⚽ اللَّعِبُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "من رحمةِ اللهِ بنا أنْ جعلَ لنا وقتاً لـ…",
+      "options": [
+       "😴 النَّوْمِ وَالرَّاحَةِ",
+       "😠 الْغَضَبِ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "من رحمةِ اللهِ بالإنسانِ أنّه خلقَهُ…",
+      "options": [
+       "فِي أَحْسَنِ صُورَةٍ",
+       "بِلَا يَدَيْنِ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ما الذي يساعدُ الجملَ على المشي في الصحراء؟",
+      "options": [
+       "🐪 الْخُفُّ",
+       "🧥 الْفَرْوُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "هل هذا العملُ يدلُّ على خُلُقِ الرحمة؟ 🐔 طفلةٌ تُطعمُ الصيصان",
+      "options": [
+       "✅ نَعَمْ",
+       "❌ لَا"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: من أسماء الله الحسنى",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "الرحيمُ اسمٌ من أسماءِ اللهِ يدلُّ على…",
+     "options": [
+      {
+       "text": "لُطْفِهِ بِمَخْلُوقَاتِهِ",
+       "audio": "/lessons/1-islamic/g1t2/i0314.mp3"
+      },
+      {
+       "text": "قُوَّتِهِ فَقَطْ",
+       "audio": "/lessons/1-islamic/g1t2/i0315.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1is2-rahim-quiz-1",
+     "audio": "/lessons/1-islamic/g1t2/i0313.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "من مظاهرِ رحمةِ اللهِ بالحيوان:",
+     "options": [
+      {
+       "text": "عَلَّمَهُ كَيْفَ يَحْصُلُ عَلَى غِذَائِهِ",
+       "audio": "/lessons/1-islamic/g1t2/i0317.mp3"
+      },
+      {
+       "text": "جَعَلَهُ بِلَا طَعَامٍ",
+       "audio": "/lessons/1-islamic/g1t2/i0318.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1is2-rahim-quiz-2",
+     "audio": "/lessons/1-islamic/g1t2/i0316.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "أيُّ عملٍ فيه رحمة؟",
+     "options": [
+      {
+       "emoji": "🐦",
+       "text": "أَسْقِي الْعَصَافِيرَ",
+       "audio": "/lessons/1-islamic/g1t2/i0320.mp3"
+      },
+      {
+       "emoji": "🌳",
+       "text": "أَكْسِرُ الْأَغْصَانَ",
+       "audio": "/lessons/1-islamic/g1t2/i0321.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1is2-rahim-quiz-3",
+     "audio": "/lessons/1-islamic/g1t2/i0319.mp3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "مَن لا يرحمِ الناسَ لا يرحمْهُ الله",
+     "answer": true,
+     "id": "g1is2-rahim-quiz-4",
+     "audio": "/lessons/1-islamic/g1t2/i0322.mp3"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,902 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يراجع مفاهيم وحدة الكسور والأشكال الهندسيّة ويختبر فهمه"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! خلّصنا الكسور والأشكال! يلّا نلعب لعبة «الأشكال الهندسية»: كل ما توقف على شكل لازم تحكي اسمه وأوصافه.",
+   "title": "مُراجَعَةُ الْوَحْدَةِ: لِنَلْعَبْ مَعاً",
+   "emoji": "🎲",
+   "dialect": "jo"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: لعبة الأشكال الهندسية",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "لعبة الأشكال",
+     "say": "لنلعبْ معاً! أحرّكُ القرصَ الدوّار، فإذا توقّفَ المؤشّرُ عند اللونِ الأبيضِ أحرّكُ زرّي خطوتين، وإذا توقّفَ عند الأحمرِ خطوةً واحدة، وأذكرُ اسمَ الشكلِ الذي أصلُ إليه وأصفُه.",
+     "emoji": "🎲",
+     "dialect": "jo"
+    },
+    {
+     "kind": "shapes",
+     "row": [
+      {
+       "shape": "triangle",
+       "color": "#38b6ff",
+       "size": "m"
+      },
+      {
+       "shape": "sphere",
+       "color": "#e63946",
+       "size": "m"
+      },
+      {
+       "shape": "square",
+       "color": "#2f6fde",
+       "size": "m"
+      }
+     ],
+     "say": "وصلتُ إلى الكرة: ليسَ لها رؤوسٌ ولا أحرف، ولها سطحٌ منحنٍ.",
+     "dur": 3.2
+    },
+    {
+     "kind": "shapes",
+     "row": [
+      {
+       "shape": "cube",
+       "color": "#2fbf5b",
+       "size": "m"
+      },
+      {
+       "shape": "pentagon",
+       "color": "#ff4fa3",
+       "size": "m"
+      }
+     ],
+     "say": "ووصلَ زميلي إلى الخماسيّ: له خمسةُ أضلاعٍ وخمسةُ رؤوس.",
+     "dur": 2.8,
+     "stop": {
+      "id": "g2ma2-review-v1",
+      "type": "number",
+      "prompt": "كم وجهاً للمكعّب؟",
+      "expr": "?",
+      "answer": 6
+     }
+    },
+    {
+     "kind": "title",
+     "text": "يلّا نلعب!",
+     "say": "الفائز اللي بيوصل لمربّع النهاية أوّل. يلّا!",
+     "emoji": "🌟",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "القرص الدوّار",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "دوّرت القرص، وقف عالمكعّب!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u8-08-review-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "6 أوجه!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎡",
+      "t": "مكعّب"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u8-08-review-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ووقف عندي عالمثلّث: 3 رؤوس!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u8-08-review-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "كم رأس للمثلّث؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "عددُ رؤوسِ المثلّث",
+      "options": [
+       {
+        "text": "3"
+       },
+       {
+        "text": "4"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-matht2-u8-08-review-1"
+     },
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u8-08-review-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "لعبة حلوة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u8-08-review-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "أتحرّكُ على ورقةِ اللعب، وأذكرُ اسمَ الشكلِ الذي أصلُ إليه وأصفُه: عددَ الرؤوسِ والأضلاعِ والأوجه.",
+   "title": "لِنَلْعَبْ مَعاً: الْأَشْكالُ الْهَنْدَسِيَّةُ",
+   "emoji": "🎲"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما اسمُ الشكل؟",
+    "options": [
+     {
+      "text": "أسطوانة"
+     },
+     {
+      "text": "مكعّب"
+     },
+     {
+      "text": "مخروط"
+     }
+    ],
+    "answer": 0,
+    "row": [
+     {
+      "shape": "cylinder",
+      "color": "#e63946",
+      "size": "l"
+     }
+    ],
+    "id": "g2ma2-review-play-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم ضلعاً للسداسيّ؟",
+    "answer": 6,
+    "row": [
+     {
+      "shape": "hexagon",
+      "color": "#2fbf5b",
+      "size": "l"
+     }
+    ],
+    "id": "g2ma2-review-play-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم رأساً للمخروط؟",
+    "answer": 1,
+    "row": [
+     {
+      "shape": "cone",
+      "color": "#ff8c1a",
+      "size": "l"
+     }
+    ],
+    "id": "g2ma2-review-play-3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "اختبارُ نهايةِ الوحدة.",
+   "title": "اِخْتِبارُ نِهايَةِ الْوَحْدَةِ",
+   "emoji": "📝"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما الكسر؟",
+    "options": [
+     {
+      "text": "1/8"
+     },
+     {
+      "text": "1/6"
+     },
+     {
+      "text": "1/4"
+     }
+    ],
+    "answer": 0,
+    "frac": {
+     "shape": "rect",
+     "parts": 8,
+     "shaded": [
+      3
+     ]
+    },
+    "id": "g2ma2-review-t1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما الكسر؟",
+    "options": [
+     {
+      "text": "1/6"
+     },
+     {
+      "text": "1/5"
+     }
+    ],
+    "answer": 0,
+    "frac": {
+     "shape": "rect",
+     "parts": 6,
+     "shaded": [
+      5
+     ]
+    },
+    "id": "g2ma2-review-t2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما الكسرُ الدالُّ على المعيّنِ الأصفر؟",
+    "options": [
+     {
+      "text": "1/7"
+     },
+     {
+      "text": "1/6"
+     }
+    ],
+    "answer": 0,
+    "emoji": "🔷 🔷 🔷 🔷 🔷 🔶 🔷",
+    "id": "g2ma2-review-t3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما الكسرُ الدالُّ على القلبِ الأصفر؟",
+    "options": [
+     {
+      "text": "1/4"
+     },
+     {
+      "text": "1/3"
+     }
+    ],
+    "answer": 0,
+    "emoji": "❤️ ❤️ ❤️ 💛",
+    "id": "g2ma2-review-t4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما اسمُ المجسّم؟",
+    "options": [
+     {
+      "text": "أسطوانة"
+     },
+     {
+      "text": "مخروط"
+     },
+     {
+      "text": "كرة"
+     }
+    ],
+    "answer": 0,
+    "row": [
+     {
+      "shape": "cylinder",
+      "color": "#ff4fa3",
+      "size": "l"
+     }
+    ],
+    "id": "g2ma2-review-t5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما اسمُ المجسّم؟",
+    "options": [
+     {
+      "text": "مخروط"
+     },
+     {
+      "text": "هرم"
+     },
+     {
+      "text": "كرة"
+     }
+    ],
+    "answer": 0,
+    "row": [
+     {
+      "shape": "cone",
+      "color": "#2f6fde",
+      "size": "l"
+     }
+    ],
+    "id": "g2ma2-review-t6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما اسمُ الشكل؟",
+    "options": [
+     {
+      "text": "سداسيّ"
+     },
+     {
+      "text": "خماسيّ"
+     },
+     {
+      "text": "مثلّث"
+     }
+    ],
+    "answer": 0,
+    "row": [
+     {
+      "shape": "hexagon",
+      "color": "#2fbf5b",
+      "size": "l"
+     }
+    ],
+    "id": "g2ma2-review-t7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما وحدةُ النمط؟",
+    "options": [
+     {
+      "text": "مثلّثان ودائرة"
+     },
+     {
+      "text": "مثلّثٌ ودائرة"
+     }
+    ],
+    "answer": 0,
+    "row": [
+     {
+      "shape": "triangle",
+      "color": "#e63946",
+      "size": "m"
+     },
+     {
+      "shape": "triangle",
+      "color": "#e63946",
+      "size": "m"
+     },
+     {
+      "shape": "circle",
+      "color": "#2fbf5b",
+      "size": "m"
+     },
+     {
+      "shape": "triangle",
+      "color": "#e63946",
+      "size": "m"
+     },
+     {
+      "shape": "triangle",
+      "color": "#e63946",
+      "size": "m"
+     },
+     {
+      "shape": "circle",
+      "color": "#2fbf5b",
+      "size": "m"
+     }
+    ],
+    "id": "g2ma2-review-t8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "الشكلُ الذي ليسَ له سطحٌ منحنٍ هو…",
+    "options": [
+     {
+      "text": "الهرم"
+     },
+     {
+      "text": "الكرة"
+     },
+     {
+      "text": "الأسطوانة"
+     },
+     {
+      "text": "المخروط"
+     }
+    ],
+    "answer": 0,
+    "row": [
+     {
+      "shape": "sphere",
+      "color": "#ff4fa3",
+      "size": "m"
+     },
+     {
+      "shape": "cylinder",
+      "color": "#2f6fde",
+      "size": "m"
+     },
+     {
+      "shape": "pyramid",
+      "color": "#e63946",
+      "size": "m"
+     },
+     {
+      "shape": "cone",
+      "color": "#ffc61a",
+      "size": "m"
+     }
+    ],
+    "id": "g2ma2-review-t9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "الشكلُ الذي له وجهان فقط هو…",
+    "options": [
+     {
+      "text": "الأسطوانة"
+     },
+     {
+      "text": "الهرم"
+     },
+     {
+      "text": "المكعّب"
+     },
+     {
+      "text": "متوازي المستطيلات"
+     }
+    ],
+    "answer": 0,
+    "id": "g2ma2-review-t10"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أسئلةٌ تراكميّة: أراجعُ الضربَ والقسمة.",
+   "title": "أَسْئِلَةٌ تَراكُمِيَّةٌ",
+   "emoji": "🔁"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 12,
+    "expr": "4 × 3 = ?",
+    "emoji": "🟧",
+    "groups": [
+     3,
+     3,
+     3,
+     3
+    ],
+    "id": "g2ma2-review-c1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 8,
+    "expr": "2 × 4 = ?",
+    "emoji": "🟦",
+    "groups": [
+     4,
+     4
+    ],
+    "id": "g2ma2-review-c2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "share",
+    "prompt": "أقسمُ 8 مربّعاتٍ إلى مجموعات، في كلٍّ منها 4",
+    "total": 8,
+    "k": 2,
+    "size": 4,
+    "e": "🟦",
+    "id": "g2ma2-review-c3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "share",
+    "prompt": "أقسمُ 4 دوائرَ إلى مجموعات، في كلٍّ منها 2",
+    "total": 4,
+    "k": 2,
+    "size": 2,
+    "e": "⭕",
+    "id": "g2ma2-review-c4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "missing",
+    "prompt": "أعدُّ تنازليّاً",
+    "seq": [
+     560,
+     550,
+     540,
+     530
+    ],
+    "hide": [
+     2,
+     3
+    ],
+    "id": "g2ma2-review-c5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "missing",
+    "prompt": "أعدُّ تنازليّاً",
+    "seq": [
+     910,
+     810,
+     710,
+     610
+    ],
+    "hide": [
+     2,
+     3
+    ],
+    "id": "g2ma2-review-c6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 548,
+    "expr": "576 - 28 = ?",
+    "id": "g2ma2-review-c7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 225,
+    "expr": "436 - 211 = ?",
+    "id": "g2ma2-review-c8"
+   }
+  },
+  {
+   "type": "say",
+   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
+   "title": "جاهز للاختبار؟",
+   "emoji": "📝",
+   "dialect": "jo"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g2-math-t2-u8-08-review-pop0",
+    "rounds": [
+     {
+      "q": "ما الكسرُ الدالُّ على المعيّنِ الأصفر؟",
+      "options": [
+       "1/7",
+       "1/6"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ما الكسرُ الدالُّ على القلبِ الأصفر؟",
+      "options": [
+       "1/4",
+       "1/3"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "الشكلُ الذي له وجهان فقط هو…",
+      "options": [
+       "الأسطوانة",
+       "الهرم",
+       "المكعّب",
+       "متوازي المستطيلات"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "576 - 28 = ?",
+      "options": [
+       "547",
+       "558",
+       "548",
+       "549"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "436 - 211 = ?",
+      "options": [
+       "225",
+       "226",
+       "224",
+       "235"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار وحدة الكسور والأشكال",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "ما الكسر؟",
+     "options": [
+      {
+       "text": "1/3"
+      },
+      {
+       "text": "1/4"
+      }
+     ],
+     "answer": 0,
+     "frac": {
+      "shape": "circle",
+      "parts": 3,
+      "shaded": [
+       0
+      ]
+     },
+     "id": "g2ma2-review-quiz-1"
+    },
+    {
+     "type": "number",
+     "prompt": "عددُ أوجهِ المكعّب",
+     "answer": 6,
+     "expr": "?",
+     "id": "g2ma2-review-quiz-2"
+    },
+    {
+     "type": "number",
+     "prompt": "عددُ أضلاعِ الخماسيّ",
+     "answer": 5,
+     "expr": "?",
+     "id": "g2ma2-review-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "ما اسمُ المجسّم؟",
+     "options": [
+      {
+       "text": "كرة"
+      },
+      {
+       "text": "دائرة"
+      }
+     ],
+     "answer": 0,
+     "row": [
+      {
+       "shape": "sphere",
+       "color": "#e63946",
+       "size": "l"
+      }
+     ],
+     "id": "g2ma2-review-quiz-4"
+    },
+    {
+     "type": "shade",
+     "prompt": "لوّن 1/5 المستطيل",
+     "shape": "rect",
+     "parts": 5,
+     "need": 1,
+     "say": "لوّنْ خُمُسَ المستطيل.",
+     "id": "g2ma2-review-quiz-5"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "نلعبُ لعبةَ الأشكالِ الهندسيّة في البيت، ونعرضُ «صاروخ الأشكال الهندسيّة» أمامَ الأهل، ويسمّي طفلي المجسّماتِ والأشكالَ التي استخدمَها.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: نلعبُ لعبةَ الأشكالِ الهندسيّة في البيت، ونعرضُ «صاروخ الأشكال الهندسيّة» أمامَ الأهل، ويسمّي طفلي المجسّماتِ والأشكالَ التي استخدمَها."
+  },
+  {
+   "type": "say",
+   "text": "مبروك! خلّصت وحدة الكسور والأشكال. إنت بطل!",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo"
+  }
+ ]
+}

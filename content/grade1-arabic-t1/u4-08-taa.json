@@ -173,6 +173,206 @@
    ]
   },
   {
+   "type": "life",
+   "title": "صيد الطاء",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "يلّا نلعب لعبة صيد الحروف! مين بيلاقي حرف الطاء حوالينا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u4-08-taa-01"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "لقيته! بكلمة طابة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⚽",
+      "t": "طابة"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u4-08-taa-02"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وأنا لقيته بكلمة طيّارة، وبكلمة بندورة طازة كمان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "✈️",
+        "t": "طيّارة"
+       },
+       {
+        "e": "🍅",
+        "t": "بندورة طازة"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u4-08-taa-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "شاطرين! أي كلمة فيها حرف الطاء؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ كلمةٍ فيها حرفُ الطاء؟",
+      "options": [
+       {
+        "text": "طابة"
+       },
+       {
+        "text": "دفتر"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u4-08-taa-1"
+     },
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u4-08-taa-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "الطاء صوتها قوي ومفخّم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u4-08-taa-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "حرفُ الطاء له شكلٌ واحد:  ط  ويتّصلُ بالحرفِ الذي قبله والذي بعده.",
    "title": "لَهُ شَكْلٌ وَاحِدٌ",
@@ -1147,6 +1347,157 @@
     "answer": 0,
     "id": "g1ar1-taa-ex-7",
     "audio": "/lessons/1-arabic/g1t1/a2540.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t1-u4-08-taa-pop0",
+    "rounds": [
+     {
+      "q": "أيّ شيءٍ فيه صوتُ حرف الطاء؟",
+      "options": [
+       "🧑‍🍳 طَبَّاخٌ",
+       "👨‍🏫 مُعَلِّمٌ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "استمع: أيّ مقطعٍ سمعت؟",
+      "options": [
+       "طَ",
+       "طُ",
+       "طِ"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "أيّ مقطعٍ طويل؟",
+      "options": [
+       "طَ",
+       "طَا"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "المس حرف الطاء",
+      "options": [
+       "ظ",
+       "ط",
+       "ض",
+       "ص"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "استمع إلى «طَحِينٌ». ما حركة حرف الطاء فيها؟",
+      "options": [
+       "ـَ",
+       "ـُ",
+       "ـِ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-arabic-t1-u4-08-taa-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "في كلمة «بَطْنٌ» حرف الطاء ساكن",
+      "b": 0
+     },
+     {
+      "t": "في كلمة «طَيَّارٌ» حرف الطاء ساكن",
+      "b": 1
+     },
+     {
+      "t": "في كلمة «قُطْنٌ» حرف الطاء ساكن",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-arabic-t1-u4-08-taa-spell2",
+    "lang": "ar",
+    "words": [
+     {
+      "w": "طَحِينٌ",
+      "e": "🌾"
+     },
+     {
+      "w": "مِطْرَقَةٌ",
+      "e": "🔨"
+     },
+     {
+      "w": "مُشْطٌ",
+      "e": "🪮"
+     },
+     {
+      "w": "طَبَّاخٌ",
+      "e": "🧑‍🍳"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t1-u4-08-taa-sayit3",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "طَحِينٌ",
+      "e": "🌾"
+     },
+     {
+      "t": "مِطْرَقَةٌ",
+      "e": "🔨"
+     },
+     {
+      "t": "مُشْطٌ",
+      "e": "🪮"
+     },
+     {
+      "t": "طَبَّاخٌ",
+      "e": "🧑‍🍳"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {

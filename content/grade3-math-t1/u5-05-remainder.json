@@ -1,0 +1,966 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يقسم ويجد الباقي",
+  "يعرف أن الباقي أقل من المقسوم عليه"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلين! رحلة لصرح الشهيد، وكل مقعد بالحافلة لشخصين. بس العدد فردي! شو بصير بالشخص الزايد؟ هاد اسمه الباقي.",
+   "title": "الْباقي",
+   "emoji": "🚌",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: سيّارات الملاهي",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "شوفوا لعبة السيّارات! كل سيّارة بتاخد 4 أولاد، وعلى الدور 14 ولد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎠",
+      "t": "14 ولداً · 4 في كلِّ سيّارة"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-05-remainder-01"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "14 ÷ 4… بس 14 مش بجدول الأربعة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-05-remainder-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "يعني رح يضلّ أولاد بدون سيّارة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-05-remainder-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! أحياناً ما منقدر نقسم الأشياء لمجموعات متساوية، وبيضلّ شويّة. اللي بيضلّ اسمه الباقي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الباقي"
+      ],
+      "e": "🧩"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-05-remainder-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منعبّي السيّارات: أوّل سيّارة 4، تاني سيّارة 4، تالت سيّارة 4. صاروا 12 ولد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "arr",
+       "arr": {
+        "r": 3,
+        "c": 4,
+        "e": "🙂"
+       }
+      },
+      "pal": 0,
+      "title": "3 × 4 = 12"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-05-remainder-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ضلّ ولدين، وهدول أقلّ من 4، فما بيعبّوا سيّارة كاملة. منكتب: 14 ÷ 4 = 3، والباقي 2.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "9 ÷ 2 = 4 والباقي …",
+      "options": [
+       {
+        "text": "1"
+       },
+       {
+        "text": "0"
+       },
+       {
+        "text": "2"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma1-rem-f1"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "14 ÷ 4 = 3",
+       "والباقي 2"
+      ],
+      "e": "🙋"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-05-remainder-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ومنكتبها كمان بشكل القسمة الطويلة: 4 بالـ 14 بتدخل 3 مرّات، 3 × 4 = 12، و14 − 12 = 2. هاد الباقي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "ldiv",
+      "a": 14,
+      "b": 4
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-05-remainder-07"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وإذا ما ضلّ ولا إشي؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-05-remainder-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بيكون الباقي صفر: 12 ÷ 4 = 3 والباقي 0. يعني القسمة طلعت بالزبط.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "12 ÷ 4 = 3",
+       "والباقي 0"
+      ],
+      "e": "0️⃣"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-05-remainder-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "قاعدة مهمّة: الباقي دايماً أصغر من المقسوم عليه. إذا ضلّ 4 أو أكتر، بنعبّي سيّارة كمان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "في قسمةٍ على 5، الباقي يمكنُ أن يكون:",
+      "options": [
+       {
+        "text": "3"
+       },
+       {
+        "text": "5"
+       },
+       {
+        "text": "7"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma1-rem-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الباقي أصغرُ من",
+       "المقسومِ عليه"
+      ],
+      "e": "⚠️"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-05-remainder-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وشو يعني الجواب بالقصّة؟ 3 سيّارات مليانين، والولدين الباقيين بدهم سيّارة رابعة. يعني بدنا 4 سيّارات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "28 صورةً، كلُّ 5 في ورقة. كم ورقةً نحتاج؟",
+      "options": [
+       {
+        "text": "6"
+       },
+       {
+        "text": "5"
+       },
+       {
+        "text": "3"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma1-remainder-problem-2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "3 سيّاراتٍ ممتلئة",
+       "وسيّارةٌ للولدين",
+       "المجموع: 4 سيّارات"
+      ],
+      "e": "🎠"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-05-remainder-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: اللي بيضلّ بعد التوزيع هو الباقي، وهو دايماً أصغر من المقسوم عليه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "14 ÷ 4 = 3 والباقي 2"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-05-remainder-12"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "بابا! بدهم 4 سيّارات: 3 مليانين، والرابعة فيها ولدين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-05-remainder-13"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "ونحنا الاتنين، أنا وسامي، منركب بالرابعة مع الولدين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-05-remainder-14"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "صارت مليانة بالزبط: 4! وأنا بركب بالدور الجاي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t1-u5-05-remainder-15"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "باصات الرحلة",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "عنّا 25 طالب، وكل سيّارة بتاخد 4.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-math-t1-u5-05-remainder-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "25 ÷ 4 = 6 والباقي 1!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚐",
+      "t": "25 ÷ 4 = 6 ب 1"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-math-t1-u5-05-remainder-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "يعني بدنا 7 سيّارات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g3-math-t1-u5-05-remainder-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "كم الباقي؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "باقي 25 ÷ 4",
+      "options": [
+       {
+        "text": "1"
+       },
+       {
+        "text": "2"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-matht1-u5-05-remainder-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g3-math-t1-u5-05-remainder-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ما حدا بيضلّ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g3-math-t1-u5-05-remainder-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "title": "أجدُ الباقي",
+   "text": "أقسمُ، والذي يبقى أقلُّ من المقسومِ عليه.",
+   "emoji": "🧩"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أصلُ كلَّ قسمةٍ بباقيها",
+    "pairs": [
+     [
+      "13 ÷ 4",
+      "الباقي 1"
+     ],
+     [
+      "17 ÷ 5",
+      "الباقي 2"
+     ],
+     [
+      "20 ÷ 5",
+      "الباقي 0"
+     ],
+     [
+      "11 ÷ 3",
+      "الباقي 2"
+     ]
+    ],
+    "id": "g3ma1-rem-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم مقعداً يحتاجون؟ …",
+    "answer": 12,
+    "explain": "23 ÷ 2 = 11 والباقي 1، فالشخصُ الباقي يحتاجُ مقعداً إضافيّاً: 12.",
+    "id": "g3ma1-remainder-explore-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "longdiv",
+    "prompt": "أقسمُ، وأجدُ الباقي",
+    "a": 9,
+    "b": 2,
+    "rem": true,
+    "id": "g3ma1-remainder-learn-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أقسمُ، وأجدُ عددَ المجموعاتِ والباقي.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "longdiv",
+    "prompt": "أقسمُ 13 نجمةَ بحرٍ إلى مجموعاتٍ في كلٍّ منها 4",
+    "a": 13,
+    "b": 4,
+    "rem": true,
+    "id": "g3ma1-remainder-check-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "longdiv",
+    "prompt": "أقسمُ 10 صدفاتٍ إلى مجموعاتٍ في كلٍّ منها 3",
+    "a": 10,
+    "b": 3,
+    "rem": true,
+    "id": "g3ma1-remainder-check-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "longdiv",
+    "prompt": "أقسمُ 15 وردةً بالتساوي إلى 7 مجموعات",
+    "a": 15,
+    "b": 7,
+    "rem": true,
+    "id": "g3ma1-remainder-check-3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "تبرير: يملكُ رامي 28 صورةً تذكاريّة. إذا وضعَ كلَّ 5 صورٍ منها في ورقةٍ من الألبوم، فأجدُ عددَ الأوراقِ التي استخدمَها من الألبوم.",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "📷",
+   "say": "تبرير: يملكُ رامي ثمانياً وعشرين صورة. إذا وضعَ كلَّ خمسِ صورٍ في ورقةٍ من الألبوم، فكم ورقةً استخدم؟"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "longdiv",
+    "prompt": "28 ÷ 5",
+    "a": 28,
+    "b": 5,
+    "rem": true,
+    "id": "g3ma1-remainder-problem-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "longdiv",
+    "prompt": "أقسمُ، وأجدُ الباقي",
+    "a": 17,
+    "b": 3,
+    "rem": true,
+    "id": "g3ma1-remainder-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "longdiv",
+    "prompt": "أقسمُ، وأجدُ الباقي",
+    "a": 22,
+    "b": 4,
+    "rem": true,
+    "id": "g3ma1-remainder-ex-2"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g3-math-t1-u5-05-remainder-pop0",
+    "rounds": [
+     {
+      "q": "في 17 ÷ 3 الباقي:",
+      "options": [
+       "2",
+       "5",
+       "3"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "كم مقعداً يحتاجون؟ …",
+      "options": [
+       "11",
+       "22",
+       "12",
+       "13"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "كم ورقةً استخدمَ رامي؟ …",
+      "options": [
+       "7",
+       "5",
+       "6"
+      ],
+      "answer": 2
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار الباقي",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "longdiv",
+     "prompt": "أقسمُ، وأجدُ الباقي",
+     "a": 11,
+     "b": 2,
+     "rem": true,
+     "id": "g3ma1-remainder-quiz-1"
+    },
+    {
+     "type": "longdiv",
+     "prompt": "أقسمُ، وأجدُ الباقي",
+     "a": 19,
+     "b": 5,
+     "rem": true,
+     "id": "g3ma1-remainder-quiz-2"
+    },
+    {
+     "type": "longdiv",
+     "prompt": "أقسمُ، وأجدُ الباقي",
+     "a": 26,
+     "b": 6,
+     "rem": true,
+     "id": "g3ma1-remainder-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "في 17 ÷ 3 الباقي:",
+     "options": [
+      {
+       "text": "2"
+      },
+      {
+       "text": "5"
+      },
+      {
+       "text": "3"
+      }
+     ],
+     "answer": 0,
+     "id": "g3ma1-remainder-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "الباقي يمكنُ أن يكونَ أكبرَ من المقسومِ عليه.",
+     "answer": false,
+     "id": "g3ma1-remainder-quiz-5"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "أضعُ أمامَ طفلي مجموعةَ مكعّبات، وأطلبُ إليه تقسيمَها إلى مجموعاتٍ محدّدة، وتحديدَ ناتجِ القسمةِ والباقي في كلِّ مرّة.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: أضعُ أمامَ طفلي مجموعةَ مكعّبات، وأطلبُ إليه تقسيمَها إلى مجموعاتٍ محدّدة، وتحديدَ ناتجِ القسمةِ والباقي في كلِّ مرّة."
+  }
+ ],
+ "practiced": true
+}

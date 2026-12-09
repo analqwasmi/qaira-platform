@@ -1,0 +1,547 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Follow the story «The robot».",
+  "Follow action instructions: move, bend, stretch, touch, stamp, clap.",
+  "Value: exercise every day."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلاً! الروبوت Gymbot بدّه يعمل رياضة. يلّا نسمع ونتحرّك معه.",
+   "title": "Story time",
+   "emoji": "🤖"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Gymbot at the park",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "At the park",
+     "say": "Sami و Bo بالحديقة: Sami and Bo are at the park.",
+     "emoji": "🏞️",
+     "dialect": "jo"
+    },
+    {
+     "kind": "title",
+     "text": "Gymbot",
+     "say": "الروبوت بيقول: Hello! I'm Gymbot. I can move! يعني بقدر أتحرّك.",
+     "emoji": "🤖"
+    },
+    {
+     "kind": "title",
+     "text": "Bend and stretch",
+     "say": "Gymbot بيثني ركبه وبيمدّ إيديه: Gymbot bends his knees and stretches his arms.",
+     "emoji": "🙆",
+     "stop": {
+      "id": "g2en1-body2-v1",
+      "type": "choice",
+      "prompt": "Gymbot bends his …",
+      "options": [
+       {
+        "text": "knees"
+       },
+       {
+        "text": "ears"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Stuck!",
+     "say": "يا ويلي! علق وما عاد يتحرّك: Oh no! Gymbot is stuck!",
+     "emoji": "😟"
+    },
+    {
+     "kind": "title",
+     "text": "Clap and stamp",
+     "say": "Sami ساعده: Touch your toes! Stamp your feet! Clap your hands!",
+     "emoji": "👏",
+     "stop": {
+      "id": "g2en1-body2-v2",
+      "type": "choice",
+      "prompt": "👏 Clap your …",
+      "options": [
+       {
+        "text": "hands"
+       },
+       {
+        "text": "feet"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Exercise!",
+     "say": "والعبرة: Exercise every day! اعمل رياضة كل يوم.",
+     "emoji": "💪",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "تمارين بالحديقة",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "يلّا نتحرّك متل الروبوت!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-english-t1-u3-02-story-01"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "I can jump!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🦘",
+      "t": "I can jump!"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-english-t1-u3-02-story-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "I can run! وأنا بقدر أنطّ كمان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g2-english-t1-u3-02-story-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "كيف منقول بقدر أركض؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "How do we say بقدر أركض؟",
+      "options": [
+       {
+        "text": "I can run."
+       },
+       {
+        "text": "I can jump."
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-englisht1-u3-02-story-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g2-english-t1-u3-02-story-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "رياضيّين أبطال!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g2-english-t1-u3-02-story-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "move 🕺   bend 🙇   stretch 🙆   touch 👆   stamp 🦶   clap 👏",
+   "title": "Actions",
+   "emoji": "🤸",
+   "say": "حركات الرياضة: move تحرّك، bend انحني، stretch تمدّد، touch المس، stamp دبّ بإجرك، clap صفّق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "👏 Clap your …",
+    "options": [
+     {
+      "text": "hands"
+     },
+     {
+      "text": "feet"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-body2-clap"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🦶 Stamp your …",
+    "options": [
+     {
+      "text": "feet"
+     },
+     {
+      "text": "hands"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-body2-stamp"
+   }
+  },
+  {
+   "type": "say",
+   "text": "1. Sami and Bo are at the park. Look! A robot!\n2. Hello! I'm Gymbot. I can move!\n3. Gymbot bends his knees and stretches his arms.\n4. Oh no! He's stuck! Gymbot can't move.\n5. Sami helps him. Touch your toes, Gymbot! Stamp your feet!\n6. Now Gymbot can move again. Thank you, Sami! Exercise every day!",
+   "title": "The robot",
+   "emoji": "🤖",
+   "say": "اسمع القصّة بالإنجليزي، والصور بتساعدك تفهم: 1. Sami and Bo are at the park. Look! A robot! 2. Hello! I'm Gymbot. I can move! 3. Gymbot bends his knees and stretches his arms. 4. Oh no! He's stuck! Gymbot can't move. 5. Sami helps him. Touch your toes, Gymbot! Stamp your feet! 6. Now Gymbot can move again. Thank you, Sami! Exercise every day!"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Gymbot is stuck. Who helps him?",
+    "options": [
+     {
+      "text": "Sami"
+     },
+     {
+      "text": "Tom"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-body2-stuck"
+   }
+  },
+  {
+   "type": "say",
+   "text": "العبرة: اعمل رياضة كل يوم، مفيدة إلك. بالإنجليزي: Exercise every day!",
+   "title": "Exercise",
+   "emoji": "💪"
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Which part do you move?",
+   "say": "Which body part do you use? Sort the actions.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Try the action. Which part moves?",
+    "clap": "Clap your hands!",
+    "touch": "Touch your toes with your hands!",
+    "wave": "Wave your hands!",
+    "stamp": "Stamp your feet!",
+    "jump": "Jump with your feet!",
+    "run": "Run with your feet!"
+   },
+   "tasks": [
+    {
+     "id": "hands",
+     "t": "hands"
+    },
+    {
+     "id": "feet",
+     "t": "feet"
+    }
+   ],
+   "bins": [
+    {
+     "id": "hands",
+     "e": "👐",
+     "t": "hands"
+    },
+    {
+     "id": "feet",
+     "e": "🦶",
+     "t": "feet"
+    }
+   ],
+   "items": [
+    {
+     "id": "clap",
+     "e": "👏",
+     "t": "clap",
+     "bin": "hands"
+    },
+    {
+     "id": "touch",
+     "e": "👆",
+     "t": "touch",
+     "bin": "hands"
+    },
+    {
+     "id": "wave",
+     "e": "👋",
+     "t": "wave",
+     "bin": "hands"
+    },
+    {
+     "id": "stamp",
+     "e": "🦶",
+     "t": "stamp",
+     "bin": "feet"
+    },
+    {
+     "id": "jump",
+     "e": "🦘",
+     "t": "jump",
+     "bin": "feet"
+    },
+    {
+     "id": "run",
+     "e": "🏃",
+     "t": "run",
+     "bin": "feet"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the story in order.",
+    "items": [
+     "Sami and Bo see a robot.",
+     "Gymbot bends and stretches.",
+     "Gymbot is stuck.",
+     "Sami helps Gymbot."
+    ],
+    "id": "g2en1-body2-story"
+   }
+  },
+  {
+   "type": "say",
+   "text": "ممتاز! اثني ركبك، مدّ إيديك، وصفّق: Bend your knees, stretch your arms and clap your hands!",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g2-english-t1-u3-02-story-pop0",
+    "rounds": [
+     {
+      "q": "👏 Clap your …",
+      "options": [
+       "hands",
+       "feet"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🦶 Stamp your …",
+      "options": [
+       "feet",
+       "hands"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Gymbot is stuck. Who helps him?",
+      "options": [
+       "Sami",
+       "Tom"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🙆 is …",
+      "options": [
+       "stretch",
+       "clap"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Bend your …",
+      "options": [
+       "knees",
+       "head"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: Story",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🙆 is …",
+     "options": [
+      {
+       "text": "stretch"
+      },
+      {
+       "text": "clap"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-body2-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "Bend your …",
+     "options": [
+      {
+       "text": "knees"
+      },
+      {
+       "text": "head"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-body2-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "Gymbot is a …",
+     "options": [
+      {
+       "text": "robot"
+      },
+      {
+       "text": "cat"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-body2-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "Exercise every …",
+     "options": [
+      {
+       "text": "day"
+      },
+      {
+       "text": "toy"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-body2-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "Sami helps Gymbot.",
+     "answer": true,
+     "id": "g2en1-body2-quiz-5"
+    }
+   ]
+  }
+ ]
+}

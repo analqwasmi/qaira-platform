@@ -1,0 +1,498 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "ينشد نشيد «علم الأردنّ» مراعياً الإيقاع.",
+  "يتذكّر أسطر النشيد ويرتّبها.",
+  "يعبّر عن حبّه لعلم وطنه."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يلّا ننشد نشيد «علم الأردنّ». وقّف منتصب، وردّد ورا كل سطرين بصوت قوي وفخور!",
+   "title": "أُنْشِدُ: عَلَمُ الْأُرْدُنِّ",
+   "emoji": "🎵",
+   "dialect": "jo",
+   "audio": "/lessons/1-arabic/g1t2/b1123.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: نشيد عَلَمُ الْأُرْدُنِّ",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "عَلَمُ الْأُرْدُنِّ",
+     "say": "يلّا نتفرّج ونسمع نشيد عَلَمُ الْأُرْدُنِّ، ونردّد ورا كل سطرين!",
+     "emoji": "🎬",
+     "dialect": "jo",
+     "audio": "/lessons/1-arabic/g1t2/b1124.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "عَلَمُ الْأُرْدُنِّ الْغَالِي\nدَوْمًا يَخْفِقُ فِي الْعَالِي",
+     "say": "عَلَمُ الْأُرْدُنِّ الْغَالِي . دَوْمًا يَخْفِقُ فِي الْعَالِي",
+     "emoji": "🇯🇴",
+     "audio": "/lessons/1-arabic/g1t2/b1125.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "مَا أَحْلَاهُ! مَا أَغْلَاهُ!\nهُوَ فِي قَلْبِي أَنَا أَهْوَاهُ",
+     "say": "مَا أَحْلَاهُ! مَا أَغْلَاهُ! . هُوَ فِي قَلْبِي أَنَا أَهْوَاهُ",
+     "emoji": "😍",
+     "stop": {
+      "id": "g1ar2-nasheed7-v1",
+      "type": "choice",
+      "prompt": "أين يخفقُ علمُ الأردنّ؟",
+      "options": [
+       {
+        "text": "فِي الْعَالِي",
+        "audio": "/lessons/1-arabic/g1t2/b1130.mp3"
+       },
+       {
+        "text": "فِي الْبَحْرِ",
+        "audio": "/lessons/1-arabic/g1t2/b1131.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-arabic/g1t2/b1129.mp3"
+     },
+     "audio": "/lessons/1-arabic/g1t2/b1126.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "فِيهِ الْأَلْوَانُ الْحُلْوَةْ\nفِيهِ الْبَسْمَةُ وَالْقُوَّةْ",
+     "say": "فِيهِ الْأَلْوَانُ الْحُلْوَةْ . فِيهِ الْبَسْمَةُ وَالْقُوَّةْ",
+     "emoji": "🎨",
+     "audio": "/lessons/1-arabic/g1t2/b1127.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "سَأَعِيشُ الْعُمْرَ أُغَنِّي\nعِشْتَ عَزِيزًا يَا وَطَنِي",
+     "say": "سَأَعِيشُ الْعُمْرَ أُغَنِّي . عِشْتَ عَزِيزًا يَا وَطَنِي",
+     "emoji": "🎤",
+     "stop": {
+      "id": "g1ar2-nasheed7-v2",
+      "type": "choice",
+      "prompt": "ماذا في علمِ الأردنّ؟",
+      "options": [
+       {
+        "text": "الْأَلْوَانُ الْحُلْوَةُ",
+        "audio": "/lessons/1-arabic/g1t2/b1133.mp3"
+       },
+       {
+        "text": "الْأَشْجَارُ",
+        "audio": "/lessons/1-arabic/g1t2/b1134.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-arabic/g1t2/b1132.mp3"
+     },
+     "audio": "/lessons/1-arabic/g1t2/b1128.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "برافو عليك!",
+     "say": "برافو! يلّا نحفظ النشيد.",
+     "emoji": "👏",
+     "dialect": "jo",
+     "audio": "/lessons/1-arabic/g1t2/b0448.mp3"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "نغنّي للعلم",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يوم العلم رح نغنّي نشيد علم الأردنّ، وكل واحد معه علم صغير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u7-05-nasheed-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "منرفرف بالعلم مع كل سطر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u7-05-nasheed-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "علمنا بيخفق عالي دايماً.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🇯🇴",
+      "t": "يخفقُ في العالي"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u7-05-nasheed-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وين بيخفق العلم بالنشيد؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أينَ يخفقُ العلمُ في النشيد؟",
+      "options": [
+       {
+        "text": "في العالي"
+       },
+       {
+        "text": "في الماء"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict2-u7-05-nasheed-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u7-05-nasheed-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صوتكم حلو! عاش الأردنّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u7-05-nasheed-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "عَلَمُ الْأُرْدُنِّ الْغَالِي\nدَوْمًا يَخْفِقُ فِي الْعَالِي",
+   "title": "عَلَمُ الْأُرْدُنِّ",
+   "emoji": "🇯🇴",
+   "say": "عَلَمُ الْأُرْدُنِّ الْغَالِي . دَوْمًا يَخْفِقُ فِي الْعَالِي",
+   "audio": "/lessons/1-arabic/g1t2/b1125.mp3"
+  },
+  {
+   "type": "say",
+   "text": "مَا أَحْلَاهُ! مَا أَغْلَاهُ!\nهُوَ فِي قَلْبِي أَنَا أَهْوَاهُ",
+   "title": "عَلَمُ الْأُرْدُنِّ",
+   "emoji": "😍",
+   "say": "مَا أَحْلَاهُ! مَا أَغْلَاهُ! . هُوَ فِي قَلْبِي أَنَا أَهْوَاهُ",
+   "audio": "/lessons/1-arabic/g1t2/b1126.mp3"
+  },
+  {
+   "type": "say",
+   "text": "فِيهِ الْأَلْوَانُ الْحُلْوَةْ\nفِيهِ الْبَسْمَةُ وَالْقُوَّةْ",
+   "title": "عَلَمُ الْأُرْدُنِّ",
+   "emoji": "🎨",
+   "say": "فِيهِ الْأَلْوَانُ الْحُلْوَةْ . فِيهِ الْبَسْمَةُ وَالْقُوَّةْ",
+   "audio": "/lessons/1-arabic/g1t2/b1127.mp3"
+  },
+  {
+   "type": "say",
+   "text": "سَأَعِيشُ الْعُمْرَ أُغَنِّي\nعِشْتَ عَزِيزًا يَا وَطَنِي",
+   "title": "عَلَمُ الْأُرْدُنِّ",
+   "emoji": "🎤",
+   "say": "سَأَعِيشُ الْعُمْرَ أُغَنِّي . عِشْتَ عَزِيزًا يَا وَطَنِي",
+   "audio": "/lessons/1-arabic/g1t2/b1128.mp3"
+  },
+  {
+   "type": "say",
+   "text": "عَلَمُ الْأُرْدُنِّ الْغَالِي\nدَوْمًا يَخْفِقُ فِي الْعَالِي\nمَا أَحْلَاهُ! مَا أَغْلَاهُ!\nهُوَ فِي قَلْبِي أَنَا أَهْوَاهُ\nفِيهِ الْأَلْوَانُ الْحُلْوَةْ\nفِيهِ الْبَسْمَةُ وَالْقُوَّةْ\nسَأَعِيشُ الْعُمْرَ أُغَنِّي\nعِشْتَ عَزِيزًا يَا وَطَنِي",
+   "title": "النَّشِيدُ كَامِلاً",
+   "emoji": "🎶",
+   "say": "عَلَمُ الْأُرْدُنِّ الْغَالِي . دَوْمًا يَخْفِقُ فِي الْعَالِي . مَا أَحْلَاهُ! مَا أَغْلَاهُ! . هُوَ فِي قَلْبِي أَنَا أَهْوَاهُ . فِيهِ الْأَلْوَانُ الْحُلْوَةْ . فِيهِ الْبَسْمَةُ وَالْقُوَّةْ . سَأَعِيشُ الْعُمْرَ أُغَنِّي . عِشْتَ عَزِيزًا يَا وَطَنِي",
+   "audio": "/lessons/1-arabic/g1t2/b1135.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أين يخفقُ علمُ الأردنّ؟",
+    "options": [
+     {
+      "text": "فِي الْعَالِي",
+      "audio": "/lessons/1-arabic/g1t2/b1130.mp3"
+     },
+     {
+      "text": "فِي الْبَحْرِ",
+      "audio": "/lessons/1-arabic/g1t2/b1131.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-nasheed7-q-1",
+    "audio": "/lessons/1-arabic/g1t2/b1129.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ماذا في علمِ الأردنّ؟",
+    "options": [
+     {
+      "text": "الْأَلْوَانُ الْحُلْوَةُ",
+      "audio": "/lessons/1-arabic/g1t2/b1133.mp3"
+     },
+     {
+      "text": "الْأَشْجَارُ",
+      "audio": "/lessons/1-arabic/g1t2/b1134.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-nasheed7-q-2",
+    "audio": "/lessons/1-arabic/g1t2/b1132.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أين علمُ الأردنّ؟",
+    "options": [
+     {
+      "emoji": "❤️",
+      "text": "فِي قَلْبِي",
+      "audio": "/lessons/1-arabic/g1t2/b1137.mp3"
+     },
+     {
+      "emoji": "🎒",
+      "text": "فِي حَقِيبَتِي",
+      "audio": "/lessons/1-arabic/g1t2/b1138.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-nasheed7-q-3",
+    "audio": "/lessons/1-arabic/g1t2/b1136.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّب أسطر النشيد",
+    "items": [
+     "عَلَمُ الْأُرْدُنِّ الْغَالِي",
+     "دَوْمًا يَخْفِقُ فِي الْعَالِي",
+     "مَا أَحْلَاهُ! مَا أَغْلَاهُ!",
+     "هُوَ فِي قَلْبِي أَنَا أَهْوَاهُ"
+    ],
+    "id": "g1ar2-nasheed7-order",
+    "audio": "/lessons/1-arabic/g1t2/b0462.mp3",
+    "itemsAudio": [
+     "/lessons/1-arabic/g1t2/b1139.mp3",
+     "/lessons/1-arabic/g1t2/b1140.mp3",
+     "/lessons/1-arabic/g1t2/b1141.mp3",
+     "/lessons/1-arabic/g1t2/b1142.mp3"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "أكمل السطر",
+    "sentence": "___ الْأُرْدُنِّ الْغَالِي",
+    "options": [
+     "عَلَمُ",
+     "قَلَمُ"
+    ],
+    "answer": 0,
+    "id": "g1ar2-nasheed7-fill-1",
+    "audio": "/lessons/1-arabic/g1t2/b0467.mp3",
+    "optionsAudio": [
+     "/lessons/1-arabic/g1t2/b1143.mp3",
+     "/lessons/1-arabic/g1t2/b1144.mp3"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "أكمل السطر",
+    "sentence": "عِشْتَ عَزِيزًا يَا ___",
+    "options": [
+     "وَطَنِي",
+     "صَدِيقِي"
+    ],
+    "answer": 0,
+    "id": "g1ar2-nasheed7-fill-2",
+    "audio": "/lessons/1-arabic/g1t2/b0467.mp3",
+    "optionsAudio": [
+     "/lessons/1-arabic/g1t2/b1145.mp3",
+     "/lessons/1-arabic/g1t2/b1146.mp3"
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t2-u7-05-nasheed-pop0",
+    "rounds": [
+     {
+      "q": "أين يخفقُ علمُ الأردنّ؟",
+      "options": [
+       "فِي الْعَالِي",
+       "فِي الْبَحْرِ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ماذا في علمِ الأردنّ؟",
+      "options": [
+       "الْأَلْوَانُ الْحُلْوَةُ",
+       "الْأَشْجَارُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "أين علمُ الأردنّ؟",
+      "options": [
+       "❤️ فِي قَلْبِي",
+       "🎒 فِي حَقِيبَتِي"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t2-u7-05-nasheed-sayit1",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "فِي قَلْبِي",
+      "e": "❤️"
+     },
+     {
+      "t": "فِي حَقِيبَتِي",
+      "e": "🎒"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "برافو عليك! أنشدت لعلم بلادك بفخر.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo",
+   "audio": "/lessons/1-arabic/g1t2/b1147.mp3"
+  }
+ ]
+}

@@ -1,0 +1,1160 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يقرأ الوقت باستعمال (و) و(إلّا)"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلين! كم دقيقة باقي لحتى تصير الساعة 12؟ لما نقرّب للساعة الجاية بنستعمل كلمة «إلّا». يلّا نتعلّمها!",
+   "title": "قِراءَةُ الْوَقْتِ بِاسْتِعْمالِ (وَ، إلّا)",
+   "emoji": "🕛",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: كيكة الفرن",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "الكيكة بالفرن، وبتجهز الساعة خمسة إلّا ربع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎂",
+      "t": "تجهزُ: الخامسةُ إلّا ربعاً"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-02-wa-illa-01"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "خمسة إلّا ربع؟ يعني الخمسة… ولّا قبلها؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-02-wa-illa-02"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وليش «إلّا»؟ ساعتنا الرقميّة بتكتب 4:45!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-02-wa-illa-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! اليوم منقرأ الساعة بكلمتين: «و» و«إلّا». من 12 لـ 6 منقول «و»، ومن 6 لـ 12 منقول «إلّا»، ومنعدّ الدقائق الباقية للساعة الجاية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 13,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "و: من 12 إلى 6",
+       "إلّا: من 6 إلى 12"
+      ],
+      "e": "🕓"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-02-wa-illa-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "هون 2:20: الكبير على الـ 4، يعني 20 دقيقة، وهو بين 12 و6، فمنقول «و»: الساعة اتنين وعشرين دقيقة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "أقرأُ الساعة 2:20:",
+      "options": [
+       {
+        "text": "الثانية وعشرون دقيقة"
+       },
+       {
+        "text": "الثالثة إلا عشرين"
+       },
+       {
+        "text": "الثانية إلا عشرين"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-wa-illa-check-2"
+     },
+     "prop": {
+      "kind": "tread",
+      "h": 2,
+      "m": 20,
+      "read": "الثانيةُ وعشرون دقيقة"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-02-wa-illa-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وهون 5:40: الكبير عدّى الستّة، فمنعدّ لقدّام للـ 12: باقي 20 دقيقة على الستّة. فمنقول: الستّة إلّا عشرين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 17,
+     "stop": {
+      "type": "choice",
+      "prompt": "أقرأُ الساعة 10:35:",
+      "options": [
+       {
+        "text": "الحادية عشرة إلا خمساً وعشرين"
+       },
+       {
+        "text": "العاشرة إلا خمساً وعشرين"
+       },
+       {
+        "text": "العاشرة وخمس وعشرون"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-wa-illa-check-1"
+     },
+     "prop": {
+      "kind": "tread",
+      "h": 5,
+      "m": 40,
+      "illa": true,
+      "read": "السادسةُ إلّا عشرين"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-02-wa-illa-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "انتبهوا: مع «إلّا» منحكي الساعة الجاية، مش اللي عدّت! 5:40 هي الستّة إلّا عشرين، مش الخمسة إلّا عشرين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 12,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "مع إلّا: الساعةُ التالية",
+       "5:40: السادسةُ إلّا عشرين"
+      ],
+      "e": "⚠️"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-02-wa-illa-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والأرباع: الكبير على 3: والربع. على 6: والنص. على 9: إلّا ربع، يعني باقي ربع ساعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 11,
+     "stop": {
+      "type": "choice",
+      "prompt": "الكيكةُ تجهزُ الساعة الخامسة إلّا ربعاً. بالأرقام:",
+      "options": [
+       {
+        "text": "4:45"
+       },
+       {
+        "text": "5:45"
+       },
+       {
+        "text": "5:15"
+       }
+      ],
+      "answer": 0,
+      "id": "film-g3-matht2-u10-02-wa-illa-3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "على 3: والربع",
+       "على 6: والنصف",
+       "على 9: إلّا ربعاً"
+      ],
+      "e": "🍰"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-02-wa-illa-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "حدا قال: الساعة 5:10 هي الخمسة إلّا عشرة. صح؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "هل ما قالَه صحيح؟",
+      "options": [
+       {
+        "text": "لا، إنّها الخامسةُ وعشرُ دقائق"
+       },
+       {
+        "text": "نعم"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-wa-illa-problem-1"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "5:10 = الخامسةُ إلّا عشراً؟"
+      ],
+      "e": "🔍"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-02-wa-illa-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الكبير على الـ 2، بين 12 و6، فمنقول «و»: الخمسة وعشرة. أمّا الخمسة إلّا عشرة فهي 4:50.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 11,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "5:10: الخامسةُ وعشرُ دقائق",
+       "4:50: الخامسةُ إلّا عشراً"
+      ],
+      "e": "✅"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-02-wa-illa-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: الكبير بين 12 و6؟ «و». بين 6 و12؟ «إلّا»، ومنعدّ الباقي للساعة الجاية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "بينَ 12 و 6: و",
+       "بينَ 6 و 12: إلّا"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-02-wa-illa-11"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "صارت 4:45! يعني الخمسة إلّا ربع: الكيكة جهزت!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-02-wa-illa-12"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "صح! بس لازم تبرد ربع ساعة قبل ما نقطّعها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-02-wa-illa-13"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "الخمسة إلّا ربع وربع ساعة: الخمسة بالزبط! أطول ربع ساعة بحياتي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u10-02-wa-illa-14"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "إلّا ربع",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "الساعة 1:45. كيف بنقولها؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u10-02-wa-illa-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "اثنين إلّا ربع!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🕑",
+      "t": "1:45 = 2 إلّا ربع"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u10-02-wa-illa-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "يعني ضلّ 15 دقيقة للساعة اثنين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u10-02-wa-illa-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "1:45 شو بنقول؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "1:45",
+      "options": [
+       {
+        "text": "الثانية إلّا ربعاً"
+       },
+       {
+        "text": "الواحدة والربع"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-matht2-u10-02-wa-illa-1"
+     },
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u10-02-wa-illa-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "صح!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u10-02-wa-illa-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "title": "و، إلّا",
+   "text": "من 12 إلى 6 أقولُ (و)، ومن 6 إلى 12 أقولُ (إلّا) وأعدُّ الدقائقَ الباقيةَ حتّى الساعةِ التالية.",
+   "emoji": "🕓"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أصلُ كلَّ وقتٍ بقراءتِه",
+    "pairs": [
+     [
+      "7:15",
+      "السابعةُ والربع"
+     ],
+     [
+      "7:45",
+      "الثامنةُ إلّا ربعاً"
+     ],
+     [
+      "7:30",
+      "السابعةُ والنصف"
+     ]
+    ],
+    "id": "g3ma2-wi-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الدقائقُ الباقيةُ حتّى الساعة 12",
+    "answer": 10,
+    "expr": "?",
+    "clock": {
+     "h": 11,
+     "m": 50
+    },
+    "id": "g3ma2-wa-illa-explore-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أقرأُ الوقت:",
+    "options": [
+     {
+      "text": "5:40"
+     },
+     {
+      "text": "5:45"
+     },
+     {
+      "text": "6:40"
+     }
+    ],
+    "answer": 0,
+    "clock": {
+     "h": 5,
+     "m": 40
+    },
+    "explain": "الساعة السادسة إلا عشرين",
+    "id": "g3ma2-wa-illa-learn-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أقرؤُها:",
+    "options": [
+     {
+      "text": "السادسة إلا عشرين"
+     },
+     {
+      "text": "الخامسة وأربعون"
+     },
+     {
+      "text": "الخامسة إلا عشرين"
+     }
+    ],
+    "answer": 0,
+    "clock": {
+     "h": 5,
+     "m": 40
+    },
+    "id": "g3ma2-wa-illa-learn-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أقرأُ الوقتَ باستعمالِ (و) أو (إلّا).",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أقرأُ الوقت:",
+    "options": [
+     {
+      "text": "التاسعة إلا عشراً"
+     },
+     {
+      "text": "الثامنة إلا عشراً"
+     },
+     {
+      "text": "الثامنة وعشر دقائق"
+     }
+    ],
+    "answer": 0,
+    "clock": {
+     "h": 8,
+     "m": 50
+    },
+    "id": "g3ma2-wa-illa-check-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "clockset",
+    "prompt": "أرسمُ عقربي الساعة: الخامسة إلا عشرين",
+    "h": 4,
+    "m": 40,
+    "say": "حرّكِ العقاربَ لتُشيرَ إلى الساعة الخامسة إلا عشرين.",
+    "id": "g3ma2-wa-illa-check-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "clockset",
+    "prompt": "أرسمُ عقربي الساعة: الواحدة والربع",
+    "h": 1,
+    "m": 15,
+    "say": "حرّكِ العقاربَ لتُشيرَ إلى الساعة الواحدة والربع.",
+    "id": "g3ma2-wa-illa-check-5"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أكتشفُ الخطأ: يقولُ زياد: إنّ الساعةَ المجاورةَ تشيرُ إلى الخامسة إلا عشراً. هل ما يقولُه زيادٌ صحيح؟",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🔍"
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "clockset",
+    "prompt": "أرسمُ عقربي الساعة: الثامنة إلا ست دقائق",
+    "h": 7,
+    "m": 54,
+    "say": "حرّكِ العقاربَ لتُشيرَ إلى الساعة الثامنة إلا ست دقائق.",
+    "id": "g3ma2-wa-illa-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "clockset",
+    "prompt": "أرسمُ عقربي الساعة: الخامسة وثلاث عشرة دقيقة",
+    "h": 5,
+    "m": 13,
+    "say": "حرّكِ العقاربَ لتُشيرَ إلى الساعة الخامسة وثلاث عشرة دقيقة.",
+    "id": "g3ma2-wa-illa-ex-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "clockset",
+    "prompt": "أرسمُ عقربي الساعة: الثالثة وثماني عشرة دقيقة",
+    "h": 3,
+    "m": 18,
+    "say": "حرّكِ العقاربَ لتُشيرَ إلى الساعة الثالثة وثماني عشرة دقيقة.",
+    "id": "g3ma2-wa-illa-ex-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "clockset",
+    "prompt": "أرسمُ عقربي الساعة: السابعة إلا إحدى عشرة دقيقة",
+    "h": 6,
+    "m": 49,
+    "say": "حرّكِ العقاربَ لتُشيرَ إلى الساعة السابعة إلا إحدى عشرة دقيقة.",
+    "id": "g3ma2-wa-illa-ex-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "clockset",
+    "prompt": "أرسمُ عقربي الساعة: التاسعة إلا أربع دقائق",
+    "h": 8,
+    "m": 56,
+    "say": "حرّكِ العقاربَ لتُشيرَ إلى الساعة التاسعة إلا أربع دقائق.",
+    "id": "g3ma2-wa-illa-ex-5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "clockset",
+    "prompt": "أرسمُ عقربي الساعة: الواحدة وثماني وعشرون دقيقة",
+    "h": 1,
+    "m": 28,
+    "say": "حرّكِ العقاربَ لتُشيرَ إلى الساعة الواحدة وثماني وعشرون دقيقة.",
+    "id": "g3ma2-wa-illa-ex-6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الخامسة إلا عشراً، أكتبُها رقميّاً: الدقائق ?",
+    "answer": 50,
+    "expr": "4:?",
+    "id": "g3ma2-wa-illa-ex-r1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "العاشرة وأربع دقائق، أكتبُها رقميّاً: الدقائق ?",
+    "answer": 4,
+    "expr": "10:?",
+    "id": "g3ma2-wa-illa-ex-r2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "السابعة إلا خمساً وعشرين، أكتبُها رقميّاً: الدقائق ?",
+    "answer": 35,
+    "expr": "6:?",
+    "id": "g3ma2-wa-illa-ex-r3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الثامنة إلا إحدى عشرة دقيقة، أكتبُها رقميّاً: الدقائق ?",
+    "answer": 49,
+    "expr": "7:?",
+    "id": "g3ma2-wa-illa-ex-r4"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g3-math-t2-u10-02-wa-illa-pop0",
+    "rounds": [
+     {
+      "q": "أستعملُ (إلّا) عندما يكونُ عقربُ الدقائقِ بينَ…",
+      "options": [
+       "6 و 12",
+       "12 و 6"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "الواحدة إلا خمساً = ؟",
+      "options": [
+       "12:55",
+       "1:55",
+       "1:05"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "الخامسة إلا عشراً، أكتبُها رقميّاً: الدقائق ?  4:?",
+      "options": [
+       "50",
+       "51",
+       "49",
+       "60"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "العاشرة وأربع دقائق، أكتبُها رقميّاً: الدقائق ?  10:?",
+      "options": [
+       "4",
+       "5",
+       "3"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "السابعة إلا خمساً وعشرين، أكتبُها رقميّاً: الدقائق ?  6:?",
+      "options": [
+       "35",
+       "36",
+       "34",
+       "45"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار و، إلا",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "أقرأ:",
+     "options": [
+      {
+       "text": "الرابعة إلا ربعاً"
+      },
+      {
+       "text": "الثالثة إلا ربعاً"
+      },
+      {
+       "text": "الثالثة والربع"
+      }
+     ],
+     "answer": 0,
+     "clock": {
+      "h": 3,
+      "m": 45
+     },
+     "id": "g3ma2-wa-illa-quiz-1"
+    },
+    {
+     "type": "clockset",
+     "prompt": "أرسم: العاشرة إلا عشرين",
+     "h": 9,
+     "m": 40,
+     "say": "حرّكِ العقاربَ لتُشيرَ إلى الساعة العاشرة إلا عشرين.",
+     "id": "g3ma2-wa-illa-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "أستعملُ (إلّا) عندما يكونُ عقربُ الدقائقِ بينَ…",
+     "options": [
+      {
+       "text": "6 و 12"
+      },
+      {
+       "text": "12 و 6"
+      }
+     ],
+     "answer": 0,
+     "id": "g3ma2-wa-illa-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "الواحدة إلا خمساً = ؟",
+     "options": [
+      {
+       "text": "12:55"
+      },
+      {
+       "text": "1:55"
+      },
+      {
+       "text": "1:05"
+      }
+     ],
+     "answer": 0,
+     "id": "g3ma2-wa-illa-quiz-4"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "أضبطُ ساعةً ذاتَ عقاربَ على أوقاتٍ مختلفة، ثمّ أطلبُ إلى طفلي قراءةَ الوقتِ باستعمالِ (و) أو (إلّا).",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: أضبطُ ساعةً ذاتَ عقاربَ على أوقاتٍ مختلفة، ثمّ أطلبُ إلى طفلي قراءةَ الوقتِ باستعمالِ (و) أو (إلّا)."
+  }
+ ],
+ "practiced": true
+}

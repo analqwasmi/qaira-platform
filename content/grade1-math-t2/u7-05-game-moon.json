@@ -1,0 +1,454 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يراجع الطرح الذهنيّ للعشرات"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يلّا نلعب «من الأرض إلى القمر»! حلّ مسألة الطرح بعقلك في كلّ خليّة، وابنِ طريقك من الأرض للقمر!",
+   "title": "لِنَلْعَبْ مَعاً: مِنَ الْأَرْضِ إِلَى الْقَمَرِ",
+   "emoji": "🚀",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n0365.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: من الأرض إلى القمر",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "من الأرض إلى القمر",
+     "say": "أضعُ زرّي على إحدى الخلايا المقابلةِ لكوكبِ الأرض، وأحلُّ المسألةَ التي فيها ذهنيّاً.",
+     "emoji": "🌍",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t2/n0366.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "أصل إلى القمر",
+     "say": "إذا كانتْ إجابتي صحيحةً أبقي الزرّ. يفوزُ مَن يُكملُ مساراً متّصلاً من الأرضِ إلى القمر.",
+     "emoji": "🌙",
+     "audio": "/lessons/1-math/g1t2/n0367.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "يلّا نلعب!",
+     "say": "يلّا نلعب!",
+     "emoji": "🏁",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t2/n0168.mp3"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "رحلة للقمر",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "يلّا نلعب من الأرض للقمر! كل خليّة فيها مسألة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u7-05-game-moon-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "مسألتي: سبعين ناقص عشرين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌙",
+      "t": "70 − 20"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "70 − 20 = ؟",
+      "options": [
+       {
+        "text": "50"
+       },
+       {
+        "text": "90"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-matht2-u7-05-game-moon-1"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u7-05-game-moon-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "خمسين! تقدّم خطوة نحو القمر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u7-05-game-moon-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "وصلتوا القمر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u7-05-game-moon-04"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🌑 الخليّة 1: أجد ناتج الطرح ذهنياً",
+    "answer": 14,
+    "expr": "24 - 10 = ?",
+    "id": "g1ma2-moon-step-1",
+    "audio": "/lessons/1-math/g1t2/n0368.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🌑 الخليّة 2: أجد ناتج الطرح ذهنياً",
+    "answer": 53,
+    "expr": "63 - 10 = ?",
+    "id": "g1ma2-moon-step-2",
+    "audio": "/lessons/1-math/g1t2/n0369.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🌑 الخليّة 3: أجد ناتج الطرح ذهنياً",
+    "answer": 40,
+    "expr": "70 - 30 = ?",
+    "id": "g1ma2-moon-step-3",
+    "audio": "/lessons/1-math/g1t2/n0370.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🌑 الخليّة 4: أجد ناتج الطرح ذهنياً",
+    "answer": 28,
+    "expr": "48 - 20 = ?",
+    "id": "g1ma2-moon-step-4",
+    "audio": "/lessons/1-math/g1t2/n0371.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🌑 الخليّة 5: أجد ناتج الطرح ذهنياً",
+    "answer": 29,
+    "expr": "79 - 50 = ?",
+    "id": "g1ma2-moon-step-5",
+    "audio": "/lessons/1-math/g1t2/n0372.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🌑 الخليّة 6: أجد ناتج الطرح ذهنياً",
+    "answer": 26,
+    "expr": "86 - 60 = ?",
+    "id": "g1ma2-moon-step-6",
+    "audio": "/lessons/1-math/g1t2/n0373.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🌑 الخليّة 7: أجد ناتج الطرح ذهنياً",
+    "answer": 1,
+    "expr": "71 - 70 = ?",
+    "id": "g1ma2-moon-step-7",
+    "audio": "/lessons/1-math/g1t2/n0374.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🌑 الخليّة 8: أجد ناتج الطرح ذهنياً",
+    "answer": 49,
+    "expr": "59 - 10 = ?",
+    "id": "g1ma2-moon-step-8",
+    "audio": "/lessons/1-math/g1t2/n0375.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🌑 الخليّة 9: أجد ناتج الطرح ذهنياً",
+    "answer": 25,
+    "expr": "55 - 30 = ?",
+    "id": "g1ma2-moon-step-9",
+    "audio": "/lessons/1-math/g1t2/n0376.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🌑 الخليّة 10: أجد ناتج الطرح ذهنياً",
+    "answer": 67,
+    "expr": "97 - 30 = ?",
+    "id": "g1ma2-moon-step-10",
+    "audio": "/lessons/1-math/g1t2/n0377.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🌑 الخليّة 11: أجد ناتج الطرح ذهنياً",
+    "answer": 58,
+    "expr": "98 - 40 = ?",
+    "id": "g1ma2-moon-step-11",
+    "audio": "/lessons/1-math/g1t2/n0378.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🌑 الخليّة 12: أجد ناتج الطرح ذهنياً",
+    "answer": 16,
+    "expr": "36 - 20 = ?",
+    "id": "g1ma2-moon-step-12",
+    "audio": "/lessons/1-math/g1t2/n0379.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🌑 الخليّة 13: أجد ناتج الطرح ذهنياً",
+    "answer": 45,
+    "expr": "65 - 20 = ?",
+    "id": "g1ma2-moon-step-13",
+    "audio": "/lessons/1-math/g1t2/n0380.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🌑 الخليّة 14: أجد ناتج الطرح ذهنياً",
+    "answer": 84,
+    "expr": "94 - 10 = ?",
+    "id": "g1ma2-moon-step-14",
+    "audio": "/lessons/1-math/g1t2/n0381.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🌑 الخليّة 15: أجد ناتج الطرح ذهنياً",
+    "answer": 47,
+    "expr": "87 - 40 = ?",
+    "id": "g1ma2-moon-step-15",
+    "audio": "/lessons/1-math/g1t2/n0382.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🌑 الخليّة 16: أجد ناتج الطرح ذهنياً",
+    "answer": 32,
+    "expr": "82 - 50 = ?",
+    "id": "g1ma2-moon-step-16",
+    "audio": "/lessons/1-math/g1t2/n0383.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-math-t2-u7-05-game-moon-pop0",
+    "rounds": [
+     {
+      "q": "🌑 الخليّة 1: أجد ناتج الطرح ذهنياً  24 - 10 = ?",
+      "options": [
+       "14",
+       "15",
+       "13",
+       "24"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🌑 الخليّة 2: أجد ناتج الطرح ذهنياً  63 - 10 = ?",
+      "options": [
+       "52",
+       "63",
+       "53",
+       "54"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "🌑 الخليّة 3: أجد ناتج الطرح ذهنياً  70 - 30 = ?",
+      "options": [
+       "40",
+       "41",
+       "39",
+       "50"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🌑 الخليّة 4: أجد ناتج الطرح ذهنياً  48 - 20 = ?",
+      "options": [
+       "27",
+       "38",
+       "28",
+       "29"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "🌑 الخليّة 5: أجد ناتج الطرح ذهنياً  79 - 50 = ?",
+      "options": [
+       "29",
+       "30",
+       "28",
+       "39"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "وصلتَ إلى القمر! برافو يا رائد الفضاء.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🏆",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n0384.mp3"
+  }
+ ]
+}

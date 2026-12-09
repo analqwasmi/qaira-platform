@@ -119,6 +119,195 @@
    ]
   },
   {
+   "type": "life",
+   "title": "سهرة الكرتون",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "اخترتوا فيلم كرتون؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u4-06-nasheed-01"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "أيوه! وبنغنّي نشيد فيلم الكرتون قبل ما يبلّش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u4-06-nasheed-02"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بس بنقعد بعيد عن الشاشة شوي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📺",
+      "t": "نجلسُ بعيداً"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u4-06-nasheed-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "صح!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كيف نجلسُ أمامَ الشاشة؟",
+      "options": [
+       {
+        "text": "بعيداً قليلاً"
+       },
+       {
+        "text": "قريباً جدّاً"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u4-06-nasheed-1"
+     },
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u4-06-nasheed-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "فرجة ممتعة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u4-06-nasheed-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "مَا أَحْلَى فِيلْمَ الْكَرْتُونْ\nفَهُوَ جَمِيلٌ يُضْحِكُنِي",
    "title": "فِيلْمُ الْكَرْتُونِ",
@@ -318,6 +507,112 @@
      "/lessons/1-arabic/g1t1/a2373.mp3",
      "/lessons/1-arabic/g1t1/a2374.mp3"
     ]
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t1-u4-06-nasheed-pop0",
+    "rounds": [
+     {
+      "q": "أين نشاهدُ فيلمَ الكرتون؟",
+      "options": [
+       "📺 فِي التِّلِفِزْيُونِ",
+       "📻 فِي الْمِذْيَاعِ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "هل يُشغِلُ فيلمُ الكرتون الطفلَ عن درسه؟",
+      "options": [
+       "نَعَمْ",
+       "لَا"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "مَن يُغنّي في الفيلم؟",
+      "options": [
+       "🐻 الدَّبْدُوبُ",
+       "🦁 الْأَسَدُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ماذا نفعلُ حين نشاهد؟",
+      "options": [
+       "💡 نَتَعَلَّمُ",
+       "😴 نَنَامُ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-arabic-t1-u4-06-nasheed-spell1",
+    "lang": "ar",
+    "words": [
+     {
+      "w": "الدَّبْدُوبُ",
+      "e": "🐻"
+     },
+     {
+      "w": "الْأَسَدُ",
+      "e": "🦁"
+     },
+     {
+      "w": "نَتَعَلَّمُ",
+      "e": "💡"
+     },
+     {
+      "w": "نَنَامُ",
+      "e": "😴"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t1-u4-06-nasheed-sayit2",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "الدَّبْدُوبُ",
+      "e": "🐻"
+     },
+     {
+      "t": "الْأَسَدُ",
+      "e": "🦁"
+     },
+     {
+      "t": "نَتَعَلَّمُ",
+      "e": "💡"
+     },
+     {
+      "t": "نَنَامُ",
+      "e": "😴"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {

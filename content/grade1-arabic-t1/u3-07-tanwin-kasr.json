@@ -147,6 +147,173 @@
    ]
   },
   {
+   "type": "life",
+   "title": "مشوار للسوق",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "رحنا مشوار. احكولي وين وقفنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-07-tanwin-kasr-01"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "وقفنا عند بابٍ كبيرٍ. آخرها كسرتين: بابِن.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚪",
+      "t": "بَابٍ"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-07-tanwin-kasr-02"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "ومرقنا جنب بيتٍ جميلٍ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏠",
+      "t": "بَيْتٍ"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-07-tanwin-kasr-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "هاد تنوين الكسر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كيف نقرأُ «بَابٍ»؟",
+      "options": [
+       {
+        "text": "بَابِن"
+       },
+       {
+        "text": "بَاب"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u3-07-tanwin-kasr-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-07-tanwin-kasr-04"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "مشوار حلو!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-07-tanwin-kasr-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "تنوينُ الكسر يشبهُ كسرتين تحتَ الحرفِ الأخير:  ـٍ",
    "title": "شَكْلُ تَنْوِينِ الْكَسْرِ",
@@ -744,6 +911,178 @@
     "answer": 2,
     "id": "g1ar1-tanwin-kasr-ex-6",
     "audio": "/lessons/1-arabic/g1t1/a1773.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t1-u3-07-tanwin-kasr-pop0",
+    "rounds": [
+     {
+      "q": "أيُّ حركةٍ تشبهُ تنوينَ الكسر في الرسم؟",
+      "options": [
+       "الْفَتْحَةُ  ـَ",
+       "الضَّمَّةُ  ـُ",
+       "الْكَسْرَةُ  ـِ"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "استمع: أيّ كلمةٍ سمعت؟",
+      "options": [
+       "بَابِ",
+       "بَابٍ"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "أيُّ كلمةٍ فيها تنوينُ كسر؟",
+      "options": [
+       "الْحُبُوبِ",
+       "صَحْنٍ"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "أين الحرفُ الأخيرُ مع التنوين في «رَمْلٍ»؟",
+      "options": [
+       "رَمْـ",
+       "لٍ"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "أين الحرفُ الأخيرُ مع التنوين في «صُنْبُورٍ»؟",
+      "options": [
+       "صُنْـ",
+       "بُو",
+       "رٍ"
+      ],
+      "answer": 2
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-arabic-t1-u3-07-tanwin-kasr-memory1",
+    "pairs": [
+     [
+      "ـِ",
+      "الكسرة"
+     ],
+     [
+      "ـٍ",
+      "تنوين الكسر"
+     ],
+     [
+      "ـٌ",
+      "تنوين الضمّ"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-arabic-t1-u3-07-tanwin-kasr-bins2",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "تنوين الكسر يكون تحت الحرف الأخير",
+      "b": 0
+     },
+     {
+      "t": "تنوينُ الكسرِ يكونُ فوقَ الحرف",
+      "b": 1
+     },
+     {
+      "t": "نسمعُ تنوينَ الكسرِ نوناً ولا نكتبُه نوناً",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-arabic-t1-u3-07-tanwin-kasr-spell3",
+    "lang": "ar",
+    "words": [
+     {
+      "w": "بَابٍ",
+      "e": "🚪"
+     },
+     {
+      "w": "خِيَارٍ",
+      "e": "🥒"
+     },
+     {
+      "w": "عَدَسٍ",
+      "e": "🫘"
+     },
+     {
+      "w": "لَيْمُونٍ",
+      "e": "🍋"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t1-u3-07-tanwin-kasr-sayit4",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "بَابٍ",
+      "e": "🚪"
+     },
+     {
+      "t": "خِيَارٍ",
+      "e": "🥒"
+     },
+     {
+      "t": "عَدَسٍ",
+      "e": "🫘"
+     },
+     {
+      "t": "لَيْمُونٍ",
+      "e": "🍋"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {

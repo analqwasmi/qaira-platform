@@ -1,0 +1,587 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Understand what maps and satellite images show.",
+  "Use a compass: north, south, east and west.",
+  "Make and present a map of a town."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلاً! ليش بنحتاج الخرائط؟ يلّا نعرف.",
+   "title": "Maps",
+   "emoji": "🗺️"
+  },
+  {
+   "type": "anim",
+   "title": "Video: What can we see on a map?",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Maps",
+     "say": "ليش بنحتاج الخرائط؟ Why do we need maps?",
+     "emoji": "🗺️",
+     "dialect": "jo"
+    },
+    {
+     "kind": "title",
+     "text": "What are maps?",
+     "say": "الخرائط رسومات للأماكن، بنشوف عليها بلدنا ومدينتنا: Maps are drawings of places.",
+     "emoji": "🏙️"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "⬆️",
+       "text": "north"
+      },
+      {
+       "emoji": "⬇️",
+       "text": "south"
+      },
+      {
+       "emoji": "➡️",
+       "text": "east"
+      },
+      {
+       "emoji": "⬅️",
+       "text": "west"
+      }
+     ],
+     "say": "البوصلة بتبيّن الشمال والجنوب والشرق والغرب: The compass shows north, south, east and west.",
+     "stop": {
+      "id": "g3en2-maps-v1",
+      "type": "choice",
+      "prompt": "The compass shows …",
+      "options": [
+       {
+        "text": "north, south, east and west"
+       },
+       {
+        "text": "the names of people"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Satellite images",
+     "say": "صور الأقمار الصناعيّة صور حقيقيّة من الفضاء: Satellite images show photographs of places.",
+     "emoji": "🛰️",
+     "stop": {
+      "id": "g3en2-maps-v2",
+      "type": "choice",
+      "prompt": "Satellite images show …",
+      "options": [
+       {
+        "text": "photographs"
+       },
+       {
+        "text": "drawings"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Parks and paths",
+     "say": "بتبيّن المزارع والغابات والحدائق والطرق: They show farms and woods, parks and paths.",
+     "emoji": "🌳"
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "شاطر يا قارئ الخرائط: Well done, map reader!",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "خريطة الرحلة",
+   "shots": [
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "Why do we need maps?",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u9-02-maps-01"
+    },
+    {
+     "set": "road",
+     "who": "boy",
+     "say": "To find places!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🗺️",
+      "t": "a map"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u9-02-maps-02"
+    },
+    {
+     "set": "road",
+     "who": "girl",
+     "say": "The museum is next to the park!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u9-02-maps-03"
+    },
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "شو يعني next to؟",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What does next to mean?",
+      "options": [
+       {
+        "text": "جنب"
+       },
+       {
+        "text": "بعيد"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-englisht2-u9-02-maps-1"
+     },
+     "cam": "two",
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u9-02-maps-04"
+    },
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "وصلنا!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u9-02-maps-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "Maps are drawings of places. We can see our country and our town on maps. There are rivers and mountains on maps, too.\nMaps have got the names of places on them. They've also got a compass on them. The compass shows north, south, east and west.\nSatellite images are different. They show photographs of places, not drawings. The images come from satellites in space. They show farms and woods. They've also got parks and paths on them. Satellite images are exciting!",
+   "title": "What are maps?",
+   "emoji": "🛰️",
+   "say": "الخرائط رسومات للأماكن فيها أسماء وبوصلة بتبيّن الشمال والجنوب والشرق والغرب، وصور الأقمار الصناعيّة صور حقيقيّة من الفضاء. اسمع: Maps are drawings of places. We can see our country and our town on maps. There are rivers and mountains on maps, too. Maps have got the names of places on them. They've also got a compass on them. The compass shows north, south, east and west. Satellite images are different. They show photographs of places, not drawings. The images come from satellites in space. They show farms and woods. They've also got parks and paths on them. Satellite images are exciting!"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Maps have got the names of …",
+    "options": [
+     {
+      "text": "places"
+     },
+     {
+      "text": "people"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-maps-names"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧭 The compass shows …",
+    "options": [
+     {
+      "text": "north, south, east and west"
+     },
+     {
+      "text": "names"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-maps-compass"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Satellite images have got ___ on them.",
+    "options": [
+     {
+      "text": "photographs"
+     },
+     {
+      "text": "drawings"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-maps-sat"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Satellite images have got parks and paths on them.",
+    "answer": true,
+    "id": "g3en2-maps-tf-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Maps are photographs of places.",
+    "answer": false,
+    "id": "g3en2-maps-tf-2"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: What's in the north?",
+   "say": "Look at the town map and the compass. What's in the north, south, east and west?",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Look at the compass again.",
+    "bus": "The bus station is in the north.",
+    "fountain": "The fountain is in the south.",
+    "museum": "The museum is in the east.",
+    "hospital": "The hospital is in the west."
+   },
+   "tasks": [
+    {
+     "id": "n",
+     "t": "north"
+    },
+    {
+     "id": "s",
+     "t": "south"
+    },
+    {
+     "id": "e",
+     "t": "east"
+    },
+    {
+     "id": "w",
+     "t": "west"
+    }
+   ],
+   "bins": [
+    {
+     "id": "n",
+     "e": "⬆️",
+     "t": "north"
+    },
+    {
+     "id": "s",
+     "e": "⬇️",
+     "t": "south"
+    },
+    {
+     "id": "e",
+     "e": "➡️",
+     "t": "east"
+    },
+    {
+     "id": "w",
+     "e": "⬅️",
+     "t": "west"
+    }
+   ],
+   "items": [
+    {
+     "id": "bus",
+     "e": "🚌",
+     "t": "the bus station",
+     "bin": "n"
+    },
+    {
+     "id": "fountain",
+     "e": "⛲",
+     "t": "the fountain",
+     "bin": "s"
+    },
+    {
+     "id": "museum",
+     "e": "🏛️",
+     "t": "the museum",
+     "bin": "e"
+    },
+    {
+     "id": "hospital",
+     "e": "🏥",
+     "t": "the hospital",
+     "bin": "w"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Where's the bus station?",
+    "options": [
+     {
+      "text": "It's in the north."
+     },
+     {
+      "text": "It's in the south."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-maps-north"
+   }
+  },
+  {
+   "type": "say",
+   "text": "ورّينا شو تعلّمت: ارسم خريطة لمدينة، وارسم بوصلة، واحكي: The park is in the east. يعني الحديقة بالشرق.",
+   "title": "Project",
+   "emoji": "✏️"
+  },
+  {
+   "type": "say",
+   "text": "ممتاز! اعمل خريطة لمدينتك وفرجيها لصفّك.",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g3-english-t2-u9-02-maps-pop0",
+    "rounds": [
+     {
+      "q": "Maps have got the names of …",
+      "options": [
+       "places",
+       "people"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Satellite images have got ___ on them.",
+      "options": [
+       "photographs",
+       "drawings"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Where's the bus station?",
+      "options": [
+       "It's in the north.",
+       "It's in the south."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Maps are ___ of places.",
+      "options": [
+       "drawings",
+       "songs"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "The images come from satellites in …",
+      "options": [
+       "space",
+       "the sea"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g3-english-t2-u9-02-maps-bins1",
+    "bins": [
+     {
+      "t": "صح · True",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ · False",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "Satellite images have got parks and paths on them.",
+      "b": 0
+     },
+     {
+      "t": "Maps are photographs of places.",
+      "b": 1
+     },
+     {
+      "t": "There are rivers and mountains on maps.",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Social Science",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "Maps are ___ of places.",
+     "options": [
+      {
+       "text": "drawings"
+      },
+      {
+       "text": "songs"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-maps-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "The images come from satellites in …",
+     "options": [
+      {
+       "text": "space"
+      },
+      {
+       "text": "the sea"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-maps-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "⬆️ This is …",
+     "options": [
+      {
+       "text": "north"
+      },
+      {
+       "text": "south"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-maps-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "The compass shows …",
+     "options": [
+      {
+       "text": "directions"
+      },
+      {
+       "text": "photos"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-maps-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "There are rivers and mountains on maps.",
+     "answer": true,
+     "id": "g3en2-maps-quiz-5"
+    }
+   ]
+  }
+ ]
+}

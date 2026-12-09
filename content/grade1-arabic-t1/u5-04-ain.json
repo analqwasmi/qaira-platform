@@ -177,6 +177,181 @@
    ]
   },
   {
+   "type": "life",
+   "title": "صيد العين",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "يلّا نلعب لعبة صيد الحروف! مين بيلاقي حرف العين حوالينا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u5-04-ain-01"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "لقيته! بكلمة عنب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍇",
+      "t": "عنب"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u5-04-ain-02"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "وأنا لقيته بكلمة عسل، وبكلمة عصير كمان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🍯",
+        "t": "عسل"
+       },
+       {
+        "e": "🧃",
+        "t": "عصير"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u5-04-ain-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "شاطرين! أي كلمة فيها حرف العين؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ كلمةٍ فيها حرفُ العين؟",
+      "options": [
+       {
+        "text": "عسل"
+       },
+       {
+        "text": "سكّر"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u5-04-ain-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u5-04-ain-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "العين إلها أربع أشكال!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u5-04-ain-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "حرفُ العين له أربعةُ أشكال:  ع   عـ   ـعـ   ـع",
    "title": "لَهُ أَرْبَعَةُ أَشْكَالٍ",
@@ -1201,6 +1376,157 @@
     "answer": 2,
     "id": "g1ar1-ain-ex-8",
     "audio": "/lessons/1-arabic/g1t1/a2940.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t1-u5-04-ain-pop0",
+    "rounds": [
+     {
+      "q": "أيّ شيءٍ فيه صوتُ حرف العين؟",
+      "options": [
+       "🎂 كَعْكَةٌ",
+       "🎈 بَالُونٌ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "استمع: أيّ مقطعٍ سمعت؟",
+      "options": [
+       "عَ",
+       "عُ",
+       "عِ"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "أيّ مقطعٍ طويل؟",
+      "options": [
+       "عَ",
+       "عَا"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "المس حرف العين",
+      "options": [
+       "غ",
+       "ع",
+       "ح",
+       "ف"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "استمع إلى «عَسَلٌ». ما حركة حرف العين فيها؟",
+      "options": [
+       "ـَ",
+       "ـُ",
+       "ـِ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-arabic-t1-u5-04-ain-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "في كلمة «ثَعْلَبٌ» حرف العين ساكن",
+      "b": 0
+     },
+     {
+      "t": "في كلمة «عَسَلٌ» حرف العين ساكن",
+      "b": 1
+     },
+     {
+      "t": "في كلمة «لُعْبَةٌ» حرف العين ساكن",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-arabic-t1-u5-04-ain-spell2",
+    "lang": "ar",
+    "words": [
+     {
+      "w": "عَلَمٌ",
+      "e": "🇯🇴"
+     },
+     {
+      "w": "ثَعْلَبٌ",
+      "e": "🦊"
+     },
+     {
+      "w": "شَارِعٌ",
+      "e": "🛣️"
+     },
+     {
+      "w": "كَعْكَةٌ",
+      "e": "🎂"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t1-u5-04-ain-sayit3",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "عَلَمٌ",
+      "e": "🇯🇴"
+     },
+     {
+      "t": "ثَعْلَبٌ",
+      "e": "🦊"
+     },
+     {
+      "t": "شَارِعٌ",
+      "e": "🛣️"
+     },
+     {
+      "t": "كَعْكَةٌ",
+      "e": "🎂"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {

@@ -1,0 +1,540 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "ينشد نشيد «النجوم» مراعياً الإيقاع.",
+  "يتذكّر أسطر النشيد ويرتّبها.",
+  "يتأمّل جمال السماء ليلاً."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يلّا ننشد نشيد «النجوم» بصوت هادي وحالم، كأنّك بتطّلع على السما بالليل!",
+   "title": "أُنْشِدُ: النُّجُومُ",
+   "emoji": "🎵",
+   "dialect": "jo",
+   "audio": "/lessons/1-arabic/g1t2/b1432.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: نشيد النُّجُومُ",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "النُّجُومُ",
+     "say": "يلّا نتفرّج ونسمع نشيد النُّجُومُ، ونردّد ورا كل سطرين!",
+     "emoji": "🎬",
+     "dialect": "jo",
+     "audio": "/lessons/1-arabic/g1t2/b1433.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "مَا أَجْمَلَ النُّجُومْ\nفِي ظُلْمَةِ الْمَسَاءْ!",
+     "say": "مَا أَجْمَلَ النُّجُومْ . فِي ظُلْمَةِ الْمَسَاءْ!",
+     "emoji": "✨",
+     "audio": "/lessons/1-arabic/g1t2/b1434.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "كَأَنَّهَا تَحُومْ\nتُشِعُّ فِي السَّمَاءْ",
+     "say": "كَأَنَّهَا تَحُومْ . تُشِعُّ فِي السَّمَاءْ",
+     "emoji": "💫",
+     "stop": {
+      "id": "g1ar2-nasheed8-v1",
+      "type": "choice",
+      "prompt": "متى تَظهرُ النجوم؟",
+      "options": [
+       {
+        "text": "فِي ظُلْمَةِ الْمَسَاءِ",
+        "audio": "/lessons/1-arabic/g1t2/b1441.mp3"
+       },
+       {
+        "text": "فِي الظُّهْرِ",
+        "audio": "/lessons/1-arabic/g1t2/b1343.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-arabic/g1t2/b1440.mp3"
+     },
+     "audio": "/lessons/1-arabic/g1t2/b1435.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "تَنَامُ فِي النَّهَارْ\nفَمَا لَهَا أَنْوَارْ",
+     "say": "تَنَامُ فِي النَّهَارْ . فَمَا لَهَا أَنْوَارْ",
+     "emoji": "☀️",
+     "audio": "/lessons/1-arabic/g1t2/b1436.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "تَصْحُو مَعَ الْغُرُوبْ\nوَتَبْدَأُ الْمِشْوَارْ",
+     "say": "تَصْحُو مَعَ الْغُرُوبْ . وَتَبْدَأُ الْمِشْوَارْ",
+     "emoji": "🌅",
+     "stop": {
+      "id": "g1ar2-nasheed8-v2",
+      "type": "choice",
+      "prompt": "متى تصحو النجوم؟",
+      "options": [
+       {
+        "emoji": "🌅",
+        "text": "مَعَ الْغُرُوبِ",
+        "audio": "/lessons/1-arabic/g1t2/b1443.mp3"
+       },
+       {
+        "emoji": "🌄",
+        "text": "مَعَ الشُّرُوقِ",
+        "audio": "/lessons/1-arabic/g1t2/b1444.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-arabic/g1t2/b1442.mp3"
+     },
+     "audio": "/lessons/1-arabic/g1t2/b1437.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "يَا نَجْمُ يَا صَدِيقْ\nيَا حَارِسَ الرَّفِيقْ",
+     "say": "يَا نَجْمُ يَا صَدِيقْ . يَا حَارِسَ الرَّفِيقْ",
+     "emoji": "🤝",
+     "audio": "/lessons/1-arabic/g1t2/b1438.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "انْزِلْ مَعِي هُنَا\nنَوِّرْ عَلَى الطَّرِيقْ",
+     "say": "انْزِلْ مَعِي هُنَا . نَوِّرْ عَلَى الطَّرِيقْ",
+     "emoji": "👇",
+     "audio": "/lessons/1-arabic/g1t2/b1439.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "برافو عليك!",
+     "say": "برافو! يلّا نحفظ النشيد.",
+     "emoji": "👏",
+     "dialect": "jo",
+     "audio": "/lessons/1-arabic/g1t2/b0448.mp3"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "نغنّي للنجوم",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "قبل النوم، يلّا نغنّي نشيد النجوم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u8-04-nasheed-01"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ما أجملَ النجوم في ظلمة المساء!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✨",
+      "t": "تُشعُّ في السماء"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u8-04-nasheed-02"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بغنّيه وأنا بتطلّع من الشبّاك.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u8-04-nasheed-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "إمتى بتلمع النجوم؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "متى تلمعُ النجوم؟",
+      "options": [
+       {
+        "text": "في المساء"
+       },
+       {
+        "text": "في الصباح"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict2-u8-04-nasheed-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u8-04-nasheed-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "تصبحوا على خير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u8-04-nasheed-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "مَا أَجْمَلَ النُّجُومْ\nفِي ظُلْمَةِ الْمَسَاءْ!",
+   "title": "النُّجُومُ",
+   "emoji": "✨",
+   "say": "مَا أَجْمَلَ النُّجُومْ . فِي ظُلْمَةِ الْمَسَاءْ!",
+   "audio": "/lessons/1-arabic/g1t2/b1434.mp3"
+  },
+  {
+   "type": "say",
+   "text": "كَأَنَّهَا تَحُومْ\nتُشِعُّ فِي السَّمَاءْ",
+   "title": "النُّجُومُ",
+   "emoji": "💫",
+   "say": "كَأَنَّهَا تَحُومْ . تُشِعُّ فِي السَّمَاءْ",
+   "audio": "/lessons/1-arabic/g1t2/b1435.mp3"
+  },
+  {
+   "type": "say",
+   "text": "تَنَامُ فِي النَّهَارْ\nفَمَا لَهَا أَنْوَارْ",
+   "title": "النُّجُومُ",
+   "emoji": "☀️",
+   "say": "تَنَامُ فِي النَّهَارْ . فَمَا لَهَا أَنْوَارْ",
+   "audio": "/lessons/1-arabic/g1t2/b1436.mp3"
+  },
+  {
+   "type": "say",
+   "text": "تَصْحُو مَعَ الْغُرُوبْ\nوَتَبْدَأُ الْمِشْوَارْ",
+   "title": "النُّجُومُ",
+   "emoji": "🌅",
+   "say": "تَصْحُو مَعَ الْغُرُوبْ . وَتَبْدَأُ الْمِشْوَارْ",
+   "audio": "/lessons/1-arabic/g1t2/b1437.mp3"
+  },
+  {
+   "type": "say",
+   "text": "يَا نَجْمُ يَا صَدِيقْ\nيَا حَارِسَ الرَّفِيقْ",
+   "title": "النُّجُومُ",
+   "emoji": "🤝",
+   "say": "يَا نَجْمُ يَا صَدِيقْ . يَا حَارِسَ الرَّفِيقْ",
+   "audio": "/lessons/1-arabic/g1t2/b1438.mp3"
+  },
+  {
+   "type": "say",
+   "text": "انْزِلْ مَعِي هُنَا\nنَوِّرْ عَلَى الطَّرِيقْ",
+   "title": "النُّجُومُ",
+   "emoji": "👇",
+   "say": "انْزِلْ مَعِي هُنَا . نَوِّرْ عَلَى الطَّرِيقْ",
+   "audio": "/lessons/1-arabic/g1t2/b1439.mp3"
+  },
+  {
+   "type": "say",
+   "text": "مَا أَجْمَلَ النُّجُومْ\nفِي ظُلْمَةِ الْمَسَاءْ!\nكَأَنَّهَا تَحُومْ\nتُشِعُّ فِي السَّمَاءْ\nتَنَامُ فِي النَّهَارْ\nفَمَا لَهَا أَنْوَارْ\nتَصْحُو مَعَ الْغُرُوبْ\nوَتَبْدَأُ الْمِشْوَارْ\nيَا نَجْمُ يَا صَدِيقْ\nيَا حَارِسَ الرَّفِيقْ\nانْزِلْ مَعِي هُنَا\nنَوِّرْ عَلَى الطَّرِيقْ",
+   "title": "النَّشِيدُ كَامِلاً",
+   "emoji": "🎶",
+   "say": "مَا أَجْمَلَ النُّجُومْ . فِي ظُلْمَةِ الْمَسَاءْ! . كَأَنَّهَا تَحُومْ . تُشِعُّ فِي السَّمَاءْ . تَنَامُ فِي النَّهَارْ . فَمَا لَهَا أَنْوَارْ . تَصْحُو مَعَ الْغُرُوبْ . وَتَبْدَأُ الْمِشْوَارْ . يَا نَجْمُ يَا صَدِيقْ . يَا حَارِسَ الرَّفِيقْ . انْزِلْ مَعِي هُنَا . نَوِّرْ عَلَى الطَّرِيقْ",
+   "audio": "/lessons/1-arabic/g1t2/b1445.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "متى تَظهرُ النجوم؟",
+    "options": [
+     {
+      "text": "فِي ظُلْمَةِ الْمَسَاءِ",
+      "audio": "/lessons/1-arabic/g1t2/b1441.mp3"
+     },
+     {
+      "text": "فِي الظُّهْرِ",
+      "audio": "/lessons/1-arabic/g1t2/b1343.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-nasheed8-q-1",
+    "audio": "/lessons/1-arabic/g1t2/b1440.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "متى تصحو النجوم؟",
+    "options": [
+     {
+      "emoji": "🌅",
+      "text": "مَعَ الْغُرُوبِ",
+      "audio": "/lessons/1-arabic/g1t2/b1443.mp3"
+     },
+     {
+      "emoji": "🌄",
+      "text": "مَعَ الشُّرُوقِ",
+      "audio": "/lessons/1-arabic/g1t2/b1444.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-nasheed8-q-2",
+    "audio": "/lessons/1-arabic/g1t2/b1442.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ماذا يطلبُ الطفلُ من النجم؟",
+    "options": [
+     {
+      "text": "أَنْ يُنَوِّرَ الطَّرِيقَ",
+      "audio": "/lessons/1-arabic/g1t2/b1447.mp3"
+     },
+     {
+      "text": "أَنْ يَنَامَ",
+      "audio": "/lessons/1-arabic/g1t2/b1448.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-nasheed8-q-3",
+    "audio": "/lessons/1-arabic/g1t2/b1446.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "لماذا لا نرى النجومَ في النهار؟",
+    "options": [
+     {
+      "text": "لِأَنَّهَا تَنَامُ فِي النَّهَارِ",
+      "audio": "/lessons/1-arabic/g1t2/b1450.mp3"
+     },
+     {
+      "text": "لِأَنَّهَا تَسْبَحُ",
+      "audio": "/lessons/1-arabic/g1t2/b1451.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-nasheed8-q-4",
+    "audio": "/lessons/1-arabic/g1t2/b1449.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّب أسطر النشيد",
+    "items": [
+     "مَا أَجْمَلَ النُّجُومْ",
+     "فِي ظُلْمَةِ الْمَسَاءْ!",
+     "كَأَنَّهَا تَحُومْ",
+     "تُشِعُّ فِي السَّمَاءْ"
+    ],
+    "id": "g1ar2-nasheed8-order",
+    "audio": "/lessons/1-arabic/g1t2/b0462.mp3",
+    "itemsAudio": [
+     "/lessons/1-arabic/g1t2/b1452.mp3",
+     "/lessons/1-arabic/g1t2/b1453.mp3",
+     "/lessons/1-arabic/g1t2/b1454.mp3",
+     "/lessons/1-arabic/g1t2/b1455.mp3"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "أكمل السطر",
+    "sentence": "مَا أَجْمَلَ ___",
+    "options": [
+     "النُّجُومْ",
+     "الْغُيُومْ"
+    ],
+    "answer": 0,
+    "id": "g1ar2-nasheed8-fill-1",
+    "audio": "/lessons/1-arabic/g1t2/b0467.mp3",
+    "optionsAudio": [
+     "/lessons/1-arabic/g1t2/b1456.mp3",
+     "/lessons/1-arabic/g1t2/b1457.mp3"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "أكمل السطر",
+    "sentence": "نَوِّرْ عَلَى ___",
+    "options": [
+     "الطَّرِيقْ",
+     "الصَّدِيقْ"
+    ],
+    "answer": 0,
+    "id": "g1ar2-nasheed8-fill-2",
+    "audio": "/lessons/1-arabic/g1t2/b0467.mp3",
+    "optionsAudio": [
+     "/lessons/1-arabic/g1t2/b1458.mp3",
+     "/lessons/1-arabic/g1t2/b1459.mp3"
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t2-u8-04-nasheed-sayit0",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "مَعَ الْغُرُوبِ",
+      "e": "🌅"
+     },
+     {
+      "t": "مَعَ الشُّرُوقِ",
+      "e": "🌄"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "برافو عليك! نشيدك حلو متل النجوم.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo",
+   "audio": "/lessons/1-arabic/g1t2/b1460.mp3"
+  }
+ ]
+}

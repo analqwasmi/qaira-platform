@@ -1,0 +1,735 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يميّز بين السلع والخدمات.",
+  "يذكر أمثلة على السلع والخدمات في الأردنّ.",
+  "يقدّر الخدمات التي تقدّمها الدولة للمواطنين."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! هاي الطفلة مريضة، والطبيبة عم تعتني فيها بالمستشفى. المستشفى خدمة! يلّا نتعرّف على السلع والخدمات.",
+   "title": "السِّلَعُ وَالْخِدْمَاتُ",
+   "emoji": "🏥",
+   "dialect": "jo",
+   "audio": "/lessons/1-social/g1t2/j0417.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: السلع والخدمات",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "السلع والخدمات",
+     "say": "يلّا نتعرّف على السلع والخدمات!",
+     "emoji": "🎬",
+     "dialect": "jo",
+     "audio": "/lessons/1-social/g1t2/j0418.mp3"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🥕",
+       "text": "خُضْرَاوَاتٌ"
+      },
+      {
+       "emoji": "💊",
+       "text": "أَدْوِيَةٌ"
+      },
+      {
+       "emoji": "🧸",
+       "text": "أَلْعَابٌ"
+      }
+     ],
+     "say": "السلعُ أشياءُ نحتاجُ إليها، وتكونُ مفيدةً لنا.",
+     "stop": {
+      "id": "g1ss2-goods-v1",
+      "type": "choice",
+      "prompt": "الأدويةُ:",
+      "options": [
+       {
+        "text": "سِلَعٌ",
+        "audio": "/lessons/1-social/g1t2/j0425.mp3"
+       },
+       {
+        "text": "خِدْمَاتٌ",
+        "audio": "/lessons/1-social/g1t2/j0426.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-social/g1t2/j0424.mp3"
+     },
+     "audio": "/lessons/1-social/g1t2/j0419.mp3"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🏫",
+       "text": "تَعْلِيمِيَّةٌ"
+      },
+      {
+       "emoji": "🏥",
+       "text": "صِحِّيَّةٌ"
+      },
+      {
+       "emoji": "👮",
+       "text": "أَمْنِيَّةٌ"
+      }
+     ],
+     "say": "والخدماتُ تقدّمُها الدولةُ لتسهيلِ حياتِنا.",
+     "stop": {
+      "id": "g1ss2-goods-v2",
+      "type": "choice",
+      "prompt": "المستشفى:",
+      "options": [
+       {
+        "text": "خِدْمَةٌ صِحِّيَّةٌ",
+        "audio": "/lessons/1-social/g1t2/j0428.mp3"
+       },
+       {
+        "text": "سِلْعَةٌ",
+        "audio": "/lessons/1-social/g1t2/j0429.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-social/g1t2/j0427.mp3"
+     },
+     "audio": "/lessons/1-social/g1t2/j0420.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "الكهرباء والمواصلات",
+     "say": "ومن الخدماتِ الكهرباءُ والطرقُ والمواصلات.",
+     "emoji": "💡",
+     "audio": "/lessons/1-social/g1t2/j0421.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "وطني",
+     "say": "وطني الأردنُّ يوفّرُ لنا السلعَ والخدمات.",
+     "emoji": "🇯🇴",
+     "audio": "/lessons/1-social/g1t2/j0422.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "برافو عليك!",
+     "say": "يلّا نصنّف!",
+     "emoji": "👏",
+     "dialect": "jo",
+     "audio": "/lessons/1-social/g1t2/j0423.mp3"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "بالسوق",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "أهلاً! عندي خضرا وخبز وأواعي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u5-03-goods-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "هاي سلع، منشتريها ومنستفيد منها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🛍️",
+      "t": "سلع"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u5-03-goods-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "والمدرسة والمستشفى خدمات بتقدّمها الدولة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u5-03-goods-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "الخبز سلعة ولّا خدمة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "الخبزُ...",
+      "options": [
+       {
+        "text": "سلعة"
+       },
+       {
+        "text": "خدمة"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-socialt2-u5-03-goods-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u5-03-goods-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "تفضّلوا، والله يعطيكم العافية!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u5-03-goods-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "يحتاجُ الإنسانُ إلى كثيرٍ من الأشياءِ في حياتِه.\nالسلع: Goods    الخدمات: Services",
+   "title": "الْفِكْرَةُ الرَّئِيسَةُ",
+   "emoji": "💡",
+   "audio": "/lessons/1-social/g1t2/j0430.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "إلى أين ذهبتِ الطفلةُ المريضة؟",
+    "options": [
+     {
+      "emoji": "🏥",
+      "text": "إِلَى الْمُسْتَشْفَى",
+      "audio": "/lessons/1-social/g1t2/j0432.mp3"
+     },
+     {
+      "emoji": "🏫",
+      "text": "إِلَى الْمَدْرَسَةِ",
+      "audio": "/lessons/1-social/g1t2/j0433.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-goods-where",
+    "audio": "/lessons/1-social/g1t2/j0431.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "السلع: الأشياءُ التي يحتاجُ إليها الإنسانُ وتكونُ مفيدةً له.\nالخدمات: ما تقدّمُه الدولةُ للمواطنينَ لتسهيلِ حياتِهم.",
+   "title": "أَسْتَنْتِجُ",
+   "emoji": "📋",
+   "audio": "/lessons/1-social/g1t2/j0434.mp3"
+  },
+  {
+   "type": "say",
+   "text": "من السلعِ في وطني الأردنّ: الخضراواتُ والفواكه، وألعابُ الأطفال، والأدوية، والأجهزةُ الإلكترونيّة، والمخبوزات، والموادُّ الغذائيّة.",
+   "title": "السِّلَعُ",
+   "emoji": "🛒",
+   "audio": "/lessons/1-social/g1t2/j0435.mp3"
+  },
+  {
+   "type": "say",
+   "text": "ومن الخدماتِ التي يوفّرُها وطني الأردنّ: الخدماتُ التعليميّة، والصحّيّة، والأمنيّة، والكهرباء، والترفيهيّة، والمواصلات.",
+   "title": "الْخِدْمَاتُ",
+   "emoji": "🏛️",
+   "audio": "/lessons/1-social/g1t2/j0436.mp3"
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "نشاطي: سلعةٌ أم خدمة؟",
+   "say": "صنّفْ كلَّ بطاقة: هل هي سلعةٌ نشتريها ونستعملُها، أم خدمةٌ تقدّمُها الدولةُ لنا؟",
+   "msgs": {
+    "ok": "أحسنت! مكانُها صحيح.",
+    "no": "فكّرْ مرّةً أخرى، وجرّبْ مكاناً آخر.",
+    "veg": "الخضراواتُ والفواكهُ سلعٌ نحتاجُ إليها.",
+    "bread": "المخبوزاتُ سلعٌ نشتريها كلَّ يوم.",
+    "toys": "ألعابُ الأطفالِ سلع.",
+    "medicine": "الأدويةُ سلعٌ مفيدةٌ للإنسان.",
+    "tablet": "الأجهزةُ الإلكترونيّةُ سلع.",
+    "school": "المدرسةُ خدمةٌ تعليميّة.",
+    "hospital": "المستشفى خدمةٌ صحّيّة.",
+    "police": "رجالُ الأمنِ يقدّمونَ الخدماتِ الأمنيّة.",
+    "power": "الكهرباءُ خدمةٌ تقدّمُها الدولة.",
+    "park": "مدينةُ الألعابِ من الخدماتِ الترفيهيّة.",
+    "road": "الطرقُ والجسورُ من خدماتِ المواصلات."
+   },
+   "tasks": [
+    {
+     "id": "goods",
+     "t": "سلع"
+    },
+    {
+     "id": "services",
+     "t": "خدمات"
+    }
+   ],
+   "bins": [
+    {
+     "id": "goods",
+     "e": "🛒",
+     "t": "سلع"
+    },
+    {
+     "id": "services",
+     "e": "🏛️",
+     "t": "خدمات"
+    }
+   ],
+   "items": [
+    {
+     "id": "veg",
+     "e": "🥕",
+     "t": "الخضراوات والفواكه",
+     "bin": "goods"
+    },
+    {
+     "id": "bread",
+     "e": "🥖",
+     "t": "المخبوزات",
+     "bin": "goods"
+    },
+    {
+     "id": "toys",
+     "e": "🧸",
+     "t": "ألعاب الأطفال",
+     "bin": "goods"
+    },
+    {
+     "id": "medicine",
+     "e": "💊",
+     "t": "الأدوية",
+     "bin": "goods"
+    },
+    {
+     "id": "tablet",
+     "e": "📱",
+     "t": "الأجهزة الإلكترونيّة",
+     "bin": "goods"
+    },
+    {
+     "id": "school",
+     "e": "🏫",
+     "t": "المدرسة",
+     "bin": "services"
+    },
+    {
+     "id": "hospital",
+     "e": "🏥",
+     "t": "المستشفى",
+     "bin": "services"
+    },
+    {
+     "id": "police",
+     "e": "👮",
+     "t": "رجل الأمن",
+     "bin": "services"
+    },
+    {
+     "id": "power",
+     "e": "💡",
+     "t": "الكهرباء",
+     "bin": "services"
+    },
+    {
+     "id": "park",
+     "e": "🎡",
+     "t": "مدينة الألعاب",
+     "bin": "services"
+    },
+    {
+     "id": "road",
+     "e": "🛣️",
+     "t": "الطرق والجسور",
+     "bin": "services"
+    }
+   ],
+   "audio": "/lessons/1-social/g1t2/j0437.mp3",
+   "msgsAudio": {
+    "ok": "/lessons/1-social/g1t2/j0022.mp3",
+    "no": "/lessons/1-social/g1t2/j0085.mp3",
+    "veg": "/lessons/1-social/g1t2/j0438.mp3",
+    "bread": "/lessons/1-social/g1t2/j0439.mp3",
+    "toys": "/lessons/1-social/g1t2/j0440.mp3",
+    "medicine": "/lessons/1-social/g1t2/j0441.mp3",
+    "tablet": "/lessons/1-social/g1t2/j0442.mp3",
+    "school": "/lessons/1-social/g1t2/j0443.mp3",
+    "hospital": "/lessons/1-social/g1t2/j0444.mp3",
+    "police": "/lessons/1-social/g1t2/j0445.mp3",
+    "power": "/lessons/1-social/g1t2/j0446.mp3",
+    "park": "/lessons/1-social/g1t2/j0447.mp3",
+    "road": "/lessons/1-social/g1t2/j0448.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ سلعةٍ نستهلكُها كلَّ يوم؟",
+    "options": [
+     {
+      "emoji": "🥛",
+      "text": "الْحَلِيبُ وَالطَّعَامُ",
+      "audio": "/lessons/1-social/g1t2/j0450.mp3"
+     },
+     {
+      "emoji": "🚗",
+      "text": "السَّيَّارَةُ",
+      "audio": "/lessons/1-social/g1t2/j0396.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-goods-daily",
+    "audio": "/lessons/1-social/g1t2/j0449.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "صِلِ الصورةَ بنوعِ الخدمة",
+    "pairs": [
+     [
+      "🚑 سَيَّارَةُ الْإِسْعَافِ",
+      "خِدْمَاتٌ صِحِّيَّةٌ"
+     ],
+     [
+      "📝 طَالِبَةٌ تَكْتُبُ",
+      "خِدْمَاتٌ تَعْلِيمِيَّةٌ"
+     ],
+     [
+      "🗼 أَبْرَاجُ الْكَهْرَبَاءِ",
+      "خِدْمَاتُ الْكَهْرَبَاءِ"
+     ]
+    ],
+    "id": "g1ss2-goods-srv",
+    "audio": "/lessons/1-social/g1t2/j0451.mp3",
+    "pairsAudio": [
+     [
+      "/lessons/1-social/g1t2/j0452.mp3",
+      "/lessons/1-social/g1t2/j0453.mp3"
+     ],
+     [
+      "/lessons/1-social/g1t2/j0454.mp3",
+      "/lessons/1-social/g1t2/j0455.mp3"
+     ],
+     [
+      "/lessons/1-social/g1t2/j0456.mp3",
+      "/lessons/1-social/g1t2/j0457.mp3"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ساعدْ أمجدَ وجوانا: أيُّ هذه سلعةٌ يضعانِها في السلّة؟",
+    "options": [
+     {
+      "emoji": "🍗",
+      "text": "الدَّجَاجُ",
+      "audio": "/lessons/1-social/g1t2/j0459.mp3"
+     },
+     {
+      "emoji": "🏥",
+      "text": "الْمُسْتَشْفَى",
+      "audio": "/lessons/1-social/g1t2/j0460.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-goods-cart",
+    "audio": "/lessons/1-social/g1t2/j0458.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "مَن يقدّمُ الخدماتِ للمواطنين؟",
+    "options": [
+     {
+      "text": "الدَّوْلَةُ",
+      "audio": "/lessons/1-social/g1t2/j0462.mp3"
+     },
+     {
+      "text": "الْأَطْفَالُ",
+      "audio": "/lessons/1-social/g1t2/j0463.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-goods-who",
+    "audio": "/lessons/1-social/g1t2/j0461.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "الأدويةُ من السلع",
+    "answer": true,
+    "id": "g1ss2-goods-tf",
+    "audio": "/lessons/1-social/g1t2/j0464.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "نشاط مع أهلك: اجمع صور ٣ سلع و٣ خدمات موجودة بالحيّ اللي ساكن فيه، والزقها.",
+   "title": "نَشَاطٌ مَنْزِلِيٌّ",
+   "emoji": "🏠",
+   "dialect": "jo",
+   "audio": "/lessons/1-social/g1t2/j0465.mp3"
+  },
+  {
+   "type": "say",
+   "text": "برافو عليك! صرت تفرّق بين السلع والخدمات.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo",
+   "audio": "/lessons/1-social/g1t2/j0466.mp3"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-social-t2-u5-03-goods-pop0",
+    "rounds": [
+     {
+      "q": "إلى أين ذهبتِ الطفلةُ المريضة؟",
+      "options": [
+       "🏥 إِلَى الْمُسْتَشْفَى",
+       "🏫 إِلَى الْمَدْرَسَةِ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ساعدْ أمجدَ وجوانا: أيُّ هذه سلعةٌ يضعانِها في السلّة؟",
+      "options": [
+       "🍗 الدَّجَاجُ",
+       "🏥 الْمُسْتَشْفَى"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "مَن يقدّمُ الخدماتِ للمواطنين؟",
+      "options": [
+       "الدَّوْلَةُ",
+       "الْأَطْفَالُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "الخبزُ:",
+      "options": [
+       "سِلْعَةٌ",
+       "خِدْمَةٌ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "المدرسةُ:",
+      "options": [
+       "خِدْمَةٌ تَعْلِيمِيَّةٌ",
+       "سِلْعَةٌ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: السلع والخدمات",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "الخبزُ:",
+     "options": [
+      {
+       "text": "سِلْعَةٌ",
+       "audio": "/lessons/1-social/g1t2/j0429.mp3"
+      },
+      {
+       "text": "خِدْمَةٌ",
+       "audio": "/lessons/1-social/g1t2/j0468.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ss2-goods-quiz-1",
+     "audio": "/lessons/1-social/g1t2/j0467.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "المدرسةُ:",
+     "options": [
+      {
+       "text": "خِدْمَةٌ تَعْلِيمِيَّةٌ",
+       "audio": "/lessons/1-social/g1t2/j0470.mp3"
+      },
+      {
+       "text": "سِلْعَةٌ",
+       "audio": "/lessons/1-social/g1t2/j0429.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ss2-goods-quiz-2",
+     "audio": "/lessons/1-social/g1t2/j0469.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "سيّارةُ الإسعافِ من الخدمات:",
+     "options": [
+      {
+       "text": "الصِّحِّيَّةِ",
+       "audio": "/lessons/1-social/g1t2/j0472.mp3"
+      },
+      {
+       "text": "التَّرْفِيهِيَّةِ",
+       "audio": "/lessons/1-social/g1t2/j0473.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ss2-goods-quiz-3",
+     "audio": "/lessons/1-social/g1t2/j0471.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "«Goods» تعني:",
+     "options": [
+      {
+       "text": "السِّلَعَ",
+       "audio": "/lessons/1-social/g1t2/j0475.mp3"
+      },
+      {
+       "text": "الْخِدْمَاتِ",
+       "audio": "/lessons/1-social/g1t2/j0476.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ss2-goods-quiz-4",
+     "audio": "/lessons/1-social/g1t2/j0474.mp3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "الكهرباءُ خدمةٌ تقدّمُها الدولة",
+     "answer": true,
+     "id": "g1ss2-goods-quiz-5",
+     "audio": "/lessons/1-social/g1t2/j0477.mp3"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,701 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Name food: lemonade, lemons, apples, cakes.",
+  "Say what you like: I like …"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلاً! جوعان؟ يلّا نتعلّم أسماء الأكل بالإنجليزي.",
+   "title": "I like cakes",
+   "emoji": "🍰"
+  },
+  {
+   "type": "anim",
+   "title": "Video: I like cakes",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "I like cakes",
+     "say": "يلّا نتعلّم أسماء الأكل.",
+     "emoji": "🍰",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🥤",
+       "text": "lemonade"
+      },
+      {
+       "emoji": "🍋",
+       "text": "lemons"
+      },
+      {
+       "emoji": "🍎",
+       "text": "apples"
+      },
+      {
+       "emoji": "🍰",
+       "text": "cakes"
+      }
+     ],
+     "say": "Lemonade ليموناضة، lemons ليمون، apples تفّاح، cakes كيك.",
+     "stop": {
+      "id": "g1en2-fd1-v1",
+      "type": "choice",
+      "prompt": "🍋 What are these?",
+      "options": [
+       {
+        "text": "lemons",
+        "audio": "/lessons/1-english/g1t2/e0460.mp3"
+       },
+       {
+        "text": "cakes",
+        "audio": "/lessons/1-english/g1t2/e0461.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-english/g1t2/e0459.mp3"
+     }
+    },
+    {
+     "kind": "title",
+     "text": "I like apples",
+     "say": "أنا بحبّ التفّاح: I like apples!",
+     "emoji": "😋"
+    },
+    {
+     "kind": "title",
+     "text": "I like cakes",
+     "say": "وبحبّ الكيك: I like cakes!",
+     "emoji": "🍰",
+     "stop": {
+      "id": "g1en2-fd1-v2",
+      "type": "choice",
+      "prompt": "😋🍰 I like …",
+      "options": [
+       {
+        "text": "cakes",
+        "audio": "/lessons/1-english/g1t2/e0461.mp3"
+       },
+       {
+        "text": "socks",
+        "audio": "/lessons/1-english/g1t2/e0227.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-english/g1t2/e0464.mp3"
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "شاطر! Well done!",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "عصير الليمون",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "حرّ اليوم! مين بدّه lemonade؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-english-t2-u8-01-food-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "I like lemonade!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍋",
+      "t": "lemonade"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-english-t2-u8-01-food-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "And I like apples and cakes!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-english-t2-u8-01-food-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "كيف منقول بحبّ التفّاح؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "How do we say بحبّ التفّاح؟",
+      "options": [
+       {
+        "text": "I like apples."
+       },
+       {
+        "text": "I like cakes."
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-englisht2-u8-01-food-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-english-t2-u8-01-food-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "صحّة وهنا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g1-english-t2-u8-01-food-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "lemonade 🥤   lemons 🍋   apples 🍎   cakes 🍰",
+   "title": "New words",
+   "emoji": "📖",
+   "say": "أكل وشرب: lemonade ليموناضة، lemons ليمون، apples تفّاح، cakes كيك."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🍎 What's this?",
+    "options": [
+     {
+      "text": "apples",
+      "audio": "/lessons/1-english/g1t2/e0467.mp3"
+     },
+     {
+      "text": "lemons",
+      "audio": "/lessons/1-english/g1t2/e0460.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-fd1-apples",
+    "audio": "/lessons/1-english/g1t2/e0466.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🍰 What's this?",
+    "options": [
+     {
+      "text": "cakes",
+      "audio": "/lessons/1-english/g1t2/e0461.mp3"
+     },
+     {
+      "text": "apples",
+      "audio": "/lessons/1-english/g1t2/e0467.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-fd1-cakes",
+    "audio": "/lessons/1-english/g1t2/e0468.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🍋 What's this?",
+    "options": [
+     {
+      "text": "lemons",
+      "audio": "/lessons/1-english/g1t2/e0460.mp3"
+     },
+     {
+      "text": "lemonade",
+      "audio": "/lessons/1-english/g1t2/e0470.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-fd1-lemons",
+    "audio": "/lessons/1-english/g1t2/e0469.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "I like apples. 😋\nI like cakes. 😋",
+   "title": "I like …",
+   "emoji": "❤️",
+   "say": "لما بحبّ إشي بقول I like، اسمع: I like apples. I like cakes."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "😋🍎 I ___ apples.",
+    "options": [
+     {
+      "text": "like",
+      "audio": "/lessons/1-english/g1t2/e0473.mp3"
+     },
+     {
+      "text": "am",
+      "audio": "/lessons/1-english/g1t2/e0474.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-fd1-like",
+    "audio": "/lessons/1-english/g1t2/e0472.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "lemonade",
+      "🥤"
+     ],
+     [
+      "lemons",
+      "🍋"
+     ],
+     [
+      "apples",
+      "🍎"
+     ],
+     [
+      "cakes",
+      "🍰"
+     ]
+    ],
+    "id": "g1en2-fd1-words",
+    "audio": "/lessons/1-english/g1t2/e0017.mp3",
+    "pairsAudio": [
+     [
+      "/lessons/1-english/g1t2/e0470.mp3",
+      null
+     ],
+     [
+      "/lessons/1-english/g1t2/e0460.mp3",
+      null
+     ],
+     [
+      "/lessons/1-english/g1t2/e0467.mp3",
+      null
+     ],
+     [
+      "/lessons/1-english/g1t2/e0461.mp3",
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete.",
+    "sentence": "I like ___. 🍰",
+    "options": [
+     "cakes",
+     "lemons"
+    ],
+    "answer": 0,
+    "id": "g1en2-fd1-fill",
+    "audio": "/lessons/1-english/g1t2/e0049.mp3",
+    "optionsAudio": [
+     "/lessons/1-english/g1t2/e0461.mp3",
+     "/lessons/1-english/g1t2/e0460.mp3"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make the word: cake",
+    "items": [
+     "c",
+     "a",
+     "k",
+     "e"
+    ],
+    "id": "g1en2-fd1-spell",
+    "audio": "/lessons/1-english/g1t2/e0475.mp3",
+    "itemsAudio": [
+     "/lessons/1-english/g1t2/e0314.mp3",
+     "/lessons/1-english/g1t2/e0082.mp3",
+     "/lessons/1-english/g1t2/e0315.mp3",
+     "/lessons/1-english/g1t2/e0081.mp3"
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "text": "ممتاز! شو بتحبّ؟ قول: I like …",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-english-t2-u8-01-food-pop0",
+    "rounds": [
+     {
+      "q": "🍎 What's this?",
+      "options": [
+       "apples",
+       "lemons"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🍰 What's this?",
+      "options": [
+       "cakes",
+       "apples"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🍋 What's this?",
+      "options": [
+       "lemons",
+       "lemonade"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "😋🍎 I ___ apples.",
+      "options": [
+       "like",
+       "am"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🍎 What are these?",
+      "options": [
+       "apples",
+       "cakes"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-english-t2-u8-01-food-memory1",
+    "pairs": [
+     [
+      "lemonade",
+      "🥤"
+     ],
+     [
+      "lemons",
+      "🍋"
+     ],
+     [
+      "apples",
+      "🍎"
+     ],
+     [
+      "cakes",
+      "🍰"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-english-t2-u8-01-food-spell2",
+    "lang": "en",
+    "words": [
+     {
+      "w": "lemonade",
+      "e": "🥤"
+     },
+     {
+      "w": "lemons",
+      "e": "🍋"
+     },
+     {
+      "w": "apples",
+      "e": "🍎"
+     },
+     {
+      "w": "cakes",
+      "e": "🍰"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-english-t2-u8-01-food-sayit3",
+    "lang": "en",
+    "items": [
+     {
+      "t": "lemonade",
+      "e": "🥤"
+     },
+     {
+      "t": "lemons",
+      "e": "🍋"
+     },
+     {
+      "t": "apples",
+      "e": "🍎"
+     },
+     {
+      "t": "cakes",
+      "e": "🍰"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: Food",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🍎 What are these?",
+     "options": [
+      {
+       "text": "apples",
+       "audio": "/lessons/1-english/g1t2/e0467.mp3"
+      },
+      {
+       "text": "cakes",
+       "audio": "/lessons/1-english/g1t2/e0461.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-fd1-quiz-1",
+     "audio": "/lessons/1-english/g1t2/e0477.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "🥤 What's this?",
+     "options": [
+      {
+       "text": "lemonade",
+       "audio": "/lessons/1-english/g1t2/e0470.mp3"
+      },
+      {
+       "text": "lemons",
+       "audio": "/lessons/1-english/g1t2/e0460.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-fd1-quiz-2",
+     "audio": "/lessons/1-english/g1t2/e0478.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "I ___ cakes.",
+     "options": [
+      {
+       "text": "like",
+       "audio": "/lessons/1-english/g1t2/e0473.mp3"
+      },
+      {
+       "text": "got",
+       "audio": "/lessons/1-english/g1t2/e0050.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-fd1-quiz-3",
+     "audio": "/lessons/1-english/g1t2/e0479.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "🍋 What are these?",
+     "options": [
+      {
+       "text": "lemons",
+       "audio": "/lessons/1-english/g1t2/e0460.mp3"
+      },
+      {
+       "text": "apples",
+       "audio": "/lessons/1-english/g1t2/e0467.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-fd1-quiz-4",
+     "audio": "/lessons/1-english/g1t2/e0459.mp3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "🍰 These are cakes.",
+     "answer": true,
+     "id": "g1en2-fd1-quiz-5",
+     "audio": "/lessons/1-english/g1t2/e0480.mp3"
+    }
+   ]
+  }
+ ]
+}

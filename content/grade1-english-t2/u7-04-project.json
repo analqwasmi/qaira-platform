@@ -1,0 +1,681 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Make an animal mask and act it out.",
+  "Review all animal words.",
+  "Say what animals have got."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلاً! اليوم رح نعمل أقنعة حيوانات ونلعب.",
+   "title": "Project",
+   "emoji": "🎭"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Animals review",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Animal masks",
+     "say": "يلّا نعمل أقنعة حيوانات!",
+     "emoji": "🎭",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🦒",
+       "text": "giraffe"
+      },
+      {
+       "emoji": "🦓",
+       "text": "zebra"
+      },
+      {
+       "emoji": "🐅",
+       "text": "tiger"
+      },
+      {
+       "emoji": "🐒",
+       "text": "monkey"
+      }
+     ],
+     "say": "نتذكّر: Giraffe, zebra, tiger, monkey.",
+     "stop": {
+      "id": "g1en2-proj7-v1",
+      "type": "choice",
+      "prompt": "🐅 What's this?",
+      "options": [
+       {
+        "text": "tiger",
+        "audio": "/lessons/1-english/g1t2/e0338.mp3"
+       },
+       {
+        "text": "zebra",
+        "audio": "/lessons/1-english/g1t2/e0328.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-english/g1t2/e0337.mp3"
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🐸",
+       "text": "frog"
+      },
+      {
+       "emoji": "🦎",
+       "text": "lizard"
+      },
+      {
+       "emoji": "🐍",
+       "text": "snake"
+      },
+      {
+       "emoji": "🕷️",
+       "text": "spider"
+      }
+     ],
+     "say": "وكمان: Frog, lizard, snake, spider."
+    },
+    {
+     "kind": "title",
+     "text": "No legs!",
+     "say": "سؤال: الأفعى إلها إجرين؟ لا! A snake hasn't got legs!",
+     "emoji": "🐍",
+     "stop": {
+      "id": "g1en2-proj7-v2",
+      "type": "choice",
+      "prompt": "🐍 Has a snake got legs?",
+      "options": [
+       {
+        "text": "No",
+        "audio": "/lessons/1-english/g1t2/e0430.mp3"
+       },
+       {
+        "text": "Yes",
+        "audio": "/lessons/1-english/g1t2/e0431.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-english/g1t2/e0429.mp3"
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "برافو! يلّا نصنّف الحيوانات.",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "حفلة الأقنعة",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "لابسين أقنعة! What are you?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-english-t2-u7-04-project-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "I'm a tiger!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎭",
+      "t": "I'm a..."
+     },
+     "dialect": "jo",
+     "id": "lf-g1-english-t2-u7-04-project-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "I'm a monkey! I'm a frog!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g1-english-t2-u7-04-project-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شو يعني frog؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What is a frog?",
+      "options": [
+       {
+        "text": "ضفدع"
+       },
+       {
+        "text": "سحلية"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-englisht2-u7-04-project-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g1-english-t2-u7-04-project-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "حفلة حلوة كثير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g1-english-t2-u7-04-project-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Legs or no legs?",
+   "say": "Look at the animals. Have they got legs? Sort them.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Look again! Has it got legs?",
+    "giraffe": "A giraffe has got four long legs.",
+    "zebra": "A zebra has got four legs.",
+    "tiger": "A tiger has got four legs.",
+    "monkey": "A monkey has got two arms and two legs.",
+    "frog": "A frog has got four legs. It can jump!",
+    "lizard": "A lizard has got four short legs.",
+    "spider": "A spider has got eight legs!",
+    "snake": "A snake hasn't got legs!"
+   },
+   "tasks": [
+    {
+     "id": "legs",
+     "t": "It's got legs"
+    },
+    {
+     "id": "nolegs",
+     "t": "It hasn't got legs"
+    }
+   ],
+   "bins": [
+    {
+     "id": "legs",
+     "e": "🦵",
+     "t": "It's got legs"
+    },
+    {
+     "id": "nolegs",
+     "e": "🚫",
+     "t": "It hasn't got legs"
+    }
+   ],
+   "items": [
+    {
+     "id": "giraffe",
+     "e": "🦒",
+     "t": "giraffe",
+     "bin": "legs"
+    },
+    {
+     "id": "zebra",
+     "e": "🦓",
+     "t": "zebra",
+     "bin": "legs"
+    },
+    {
+     "id": "tiger",
+     "e": "🐅",
+     "t": "tiger",
+     "bin": "legs"
+    },
+    {
+     "id": "monkey",
+     "e": "🐒",
+     "t": "monkey",
+     "bin": "legs"
+    },
+    {
+     "id": "frog",
+     "e": "🐸",
+     "t": "frog",
+     "bin": "legs"
+    },
+    {
+     "id": "lizard",
+     "e": "🦎",
+     "t": "lizard",
+     "bin": "legs"
+    },
+    {
+     "id": "spider",
+     "e": "🕷️",
+     "t": "spider",
+     "bin": "legs"
+    },
+    {
+     "id": "snake",
+     "e": "🐍",
+     "t": "snake",
+     "bin": "nolegs"
+    }
+   ],
+   "audio": "/lessons/1-english/g1t2/e0433.mp3",
+   "msgsAudio": {
+    "ok": "/lessons/1-english/g1t2/e0040.mp3",
+    "no": "/lessons/1-english/g1t2/e0434.mp3",
+    "giraffe": "/lessons/1-english/g1t2/e0435.mp3",
+    "zebra": "/lessons/1-english/g1t2/e0436.mp3",
+    "tiger": "/lessons/1-english/g1t2/e0437.mp3",
+    "monkey": "/lessons/1-english/g1t2/e0438.mp3",
+    "frog": "/lessons/1-english/g1t2/e0439.mp3",
+    "lizard": "/lessons/1-english/g1t2/e0440.mp3",
+    "spider": "/lessons/1-english/g1t2/e0441.mp3",
+    "snake": "/lessons/1-english/g1t2/e0428.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "I'm a tiger! Roar!\nI'm a monkey! Ooh ooh!\nI'm a snake! Ssss!",
+   "title": "Animal masks",
+   "emoji": "🎭",
+   "say": "كل واحد بيلبس قناع وبيقول: I'm a tiger! Roar! I'm a monkey! Ooh ooh! I'm a snake! Ssss!"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🐅 I'm a tiger! I say …",
+    "options": [
+     {
+      "text": "Roar!",
+      "audio": "/lessons/1-english/g1t2/e0444.mp3"
+     },
+     {
+      "text": "Ssss!",
+      "audio": "/lessons/1-english/g1t2/e0445.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-proj7-mask",
+    "audio": "/lessons/1-english/g1t2/e0443.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "frog, giraffe, lizard, monkey, snake, spider, tiger, zebra",
+   "title": "Picture dictionary",
+   "emoji": "📒",
+   "say": "هاي كل كلمات الوحدة، اسمع وردّد: frog, giraffe, lizard, monkey, snake, spider, tiger, zebra"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "frog",
+      "🐸"
+     ],
+     [
+      "giraffe",
+      "🦒"
+     ],
+     [
+      "snake",
+      "🐍"
+     ],
+     [
+      "zebra",
+      "🦓"
+     ]
+    ],
+    "id": "g1en2-proj7-pd",
+    "audio": "/lessons/1-english/g1t2/e0017.mp3",
+    "pairsAudio": [
+     [
+      "/lessons/1-english/g1t2/e0358.mp3",
+      null
+     ],
+     [
+      "/lessons/1-english/g1t2/e0336.mp3",
+      null
+     ],
+     [
+      "/lessons/1-english/g1t2/e0374.mp3",
+      null
+     ],
+     [
+      "/lessons/1-english/g1t2/e0328.mp3",
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🦎 What's this?",
+    "options": [
+     {
+      "text": "lizard",
+      "audio": "/lessons/1-english/g1t2/e0372.mp3"
+     },
+     {
+      "text": "spider",
+      "audio": "/lessons/1-english/g1t2/e0357.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-proj7-lizard",
+    "audio": "/lessons/1-english/g1t2/e0447.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make the word: frog",
+    "items": [
+     "f",
+     "r",
+     "o",
+     "g"
+    ],
+    "id": "g1en2-proj7-spell",
+    "audio": "/lessons/1-english/g1t2/e0448.mp3",
+    "itemsAudio": [
+     "/lessons/1-english/g1t2/e0139.mp3",
+     "/lessons/1-english/g1t2/e0449.mp3",
+     "/lessons/1-english/g1t2/e0268.mp3",
+     "/lessons/1-english/g1t2/e0140.mp3"
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "text": "اعمل قناع مع عيلتك والعبوا لعبة الحيوانات!",
+   "title": "Well done!",
+   "emoji": "🏆"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-english-t2-u7-04-project-pop0",
+    "rounds": [
+     {
+      "q": "🐅 I'm a tiger! I say …",
+      "options": [
+       "Roar!",
+       "Ssss!"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🦎 What's this?",
+      "options": [
+       "lizard",
+       "spider"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🐒 What's this?",
+      "options": [
+       "monkey",
+       "tiger"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🐍 A snake ___ got legs.",
+      "options": [
+       "hasn't",
+       "has"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🕷️🕷️ They're …",
+      "options": [
+       "spiders",
+       "frogs"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-english-t2-u7-04-project-memory1",
+    "pairs": [
+     [
+      "frog",
+      "🐸"
+     ],
+     [
+      "giraffe",
+      "🦒"
+     ],
+     [
+      "snake",
+      "🐍"
+     ],
+     [
+      "zebra",
+      "🦓"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: Project",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🐒 What's this?",
+     "options": [
+      {
+       "text": "monkey",
+       "audio": "/lessons/1-english/g1t2/e0327.mp3"
+      },
+      {
+       "text": "tiger",
+       "audio": "/lessons/1-english/g1t2/e0338.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-proj7-quiz-1",
+     "audio": "/lessons/1-english/g1t2/e0326.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "🐍 A snake ___ got legs.",
+     "options": [
+      {
+       "text": "hasn't",
+       "audio": "/lessons/1-english/g1t2/e0121.mp3"
+      },
+      {
+       "text": "has",
+       "audio": "/lessons/1-english/g1t2/e0122.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-proj7-quiz-2",
+     "audio": "/lessons/1-english/g1t2/e0451.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "🕷️🕷️ They're …",
+     "options": [
+      {
+       "text": "spiders",
+       "audio": "/lessons/1-english/g1t2/e0453.mp3"
+      },
+      {
+       "text": "frogs",
+       "audio": "/lessons/1-english/g1t2/e0454.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-proj7-quiz-3",
+     "audio": "/lessons/1-english/g1t2/e0452.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "🦒 What's this?",
+     "options": [
+      {
+       "text": "giraffe",
+       "audio": "/lessons/1-english/g1t2/e0336.mp3"
+      },
+      {
+       "text": "zebra",
+       "audio": "/lessons/1-english/g1t2/e0328.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en2-proj7-quiz-4",
+     "audio": "/lessons/1-english/g1t2/e0335.mp3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "🐸 A frog can jump.",
+     "answer": true,
+     "id": "g1en2-proj7-quiz-5",
+     "audio": "/lessons/1-english/g1t2/e0455.mp3"
+    }
+   ]
+  }
+ ]
+}

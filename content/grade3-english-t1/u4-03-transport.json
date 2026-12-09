@@ -1,0 +1,651 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Name six kinds of transport.",
+  "Say He/She goes to work by …"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "بيب بيب! كيف بتروح عالمدرسة؟ يلّا نتعلّم وسائل النقل بالإنجليزي.",
+   "title": "Transport",
+   "emoji": "🚌"
+  },
+  {
+   "type": "anim",
+   "title": "Video: Off to work they go!",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "Off to work!",
+     "say": "بيب بيب! كل واحد رايح على شغله: Off to work they go!",
+     "emoji": "🚌",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🚌",
+       "text": "bus"
+      },
+      {
+       "emoji": "🚗",
+       "text": "car"
+      },
+      {
+       "emoji": "🏍️",
+       "text": "motorbike"
+      }
+     ],
+     "say": "باص، سيّارة، موتور: bus, car, motorbike.",
+     "stop": {
+      "id": "g3en1-tr4-v1",
+      "type": "choice",
+      "prompt": "🚗 What's this?",
+      "options": [
+       {
+        "text": "car"
+       },
+       {
+        "text": "bus"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🚆",
+       "text": "train"
+      },
+      {
+       "emoji": "🚇",
+       "text": "underground"
+      },
+      {
+       "emoji": "⛴️",
+       "text": "boat"
+      }
+     ],
+     "say": "قطار، مترو، قارب: train, underground, boat."
+    },
+    {
+     "kind": "title",
+     "text": "The teacher",
+     "say": "المعلّمة بتروح عالشغل بالباص: The teacher goes to work by bus.",
+     "emoji": "👩‍🏫",
+     "stop": {
+      "id": "g3en1-tr4-v2",
+      "type": "choice",
+      "prompt": "How does the teacher go to work?",
+      "options": [
+       {
+        "text": "by bus"
+       },
+       {
+        "text": "by boat"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "هلأ ساعد الكل يوصلوا على شغلهم!",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "كيف بيروحوا عالشغل؟",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "Off to work they go!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u4-03-transport-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "He goes by bus!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚌",
+      "t": "by bus"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u4-03-transport-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "She goes by car!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u4-03-transport-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "شو يعني by bus؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What does by bus mean?",
+      "options": [
+       {
+        "text": "بالباص"
+       },
+       {
+        "text": "مشي"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-englisht1-u4-03-transport-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u4-03-transport-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "يلّا عالشغل!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u4-03-transport-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "bus 🚌   boat ⛴️   underground 🚇   train 🚆   motorbike 🏍️   car 🚗",
+   "title": "New words",
+   "emoji": "📖",
+   "say": "وسائل النقل: bus باص، boat قارب، underground مترو، train قطار، motorbike موتور، car سيّارة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🚌 What's this?",
+    "options": [
+     {
+      "text": "bus"
+     },
+     {
+      "text": "car"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-tr4-w-bus"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🚇 What's this?",
+    "options": [
+     {
+      "text": "underground"
+     },
+     {
+      "text": "train"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-tr4-w-under"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🏍️ What's this?",
+    "options": [
+     {
+      "text": "motorbike"
+     },
+     {
+      "text": "boat"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-tr4-w-moto"
+   }
+  },
+  {
+   "type": "say",
+   "text": "♪ Off to work they go! The teacher goes by bus. The doctor goes by car.\nThe pilot goes by train. Beep, beep! Choo, choo! Off to work they go! ♪",
+   "title": "Listen and sing: Off to work they go",
+   "emoji": "🎵",
+   "say": "بنقول by bus يعني بالباص. اسمع الأغنية: Off to work they go! The teacher goes by bus. The doctor goes by car. The pilot goes by train. Beep, beep! Choo, choo! Off to work they go!"
+  },
+  {
+   "type": "say",
+   "text": "He goes to work by car. She goes to work by bus.",
+   "title": "Grammar: by + transport",
+   "emoji": "✏️",
+   "say": "اسمع: He goes to work by car. She goes to work by bus."
+  },
+  {
+   "type": "lab",
+   "kind": "travel",
+   "title": "My activity: Off to work!",
+   "say": "These people go to work. Drag each person to the right vehicle. Listen to them first!",
+   "msgs": {
+    "ask-teacher": "I'm a teacher. I go to work by bus.",
+    "ask-doctor": "I'm a doctor. I go to work by car.",
+    "ask-pilot": "I'm a pilot. I go to work by train.",
+    "ask-chef": "I'm a chef. I go to work by underground.",
+    "ask-artist": "I'm an artist. I go to work by motorbike.",
+    "ask-builder": "I'm a builder. I go to work by boat.",
+    "no": "Oops! Listen again. How does this person go to work?",
+    "teacher:bus": "She goes to work by bus.",
+    "doctor:car": "He goes to work by car.",
+    "pilot:train": "He goes to work by train.",
+    "chef:underground": "She goes to work by underground.",
+    "artist:motorbike": "She goes to work by motorbike.",
+    "builder:boat": "He goes to work by boat."
+   },
+   "tasks": [
+    {
+     "id": "teacher:bus",
+     "t": "teacher"
+    },
+    {
+     "id": "doctor:car",
+     "t": "doctor"
+    },
+    {
+     "id": "pilot:train",
+     "t": "pilot"
+    },
+    {
+     "id": "chef:underground",
+     "t": "chef"
+    },
+    {
+     "id": "artist:motorbike",
+     "t": "artist"
+    },
+    {
+     "id": "builder:boat",
+     "t": "builder"
+    }
+   ],
+   "items": [
+    {
+     "id": "teacher:bus",
+     "e": "👩‍🏫",
+     "t": "teacher",
+     "bin": ""
+    },
+    {
+     "id": "doctor:car",
+     "e": "🧑‍⚕️",
+     "t": "doctor",
+     "bin": ""
+    },
+    {
+     "id": "pilot:train",
+     "e": "🧑‍✈️",
+     "t": "pilot",
+     "bin": ""
+    },
+    {
+     "id": "chef:underground",
+     "e": "🧑‍🍳",
+     "t": "chef",
+     "bin": ""
+    },
+    {
+     "id": "artist:motorbike",
+     "e": "🧑‍🎨",
+     "t": "artist",
+     "bin": ""
+    },
+    {
+     "id": "builder:boat",
+     "e": "👷",
+     "t": "builder",
+     "bin": ""
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🚆 She goes to work ___ train.",
+    "options": [
+     {
+      "text": "by"
+     },
+     {
+      "text": "on"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-tr4-by"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🚗 He ___ to work by car.",
+    "options": [
+     {
+      "text": "goes"
+     },
+     {
+      "text": "go"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-tr4-goes"
+   }
+  },
+  {
+   "type": "say",
+   "text": "ممتاز! كيف بتروح عالمدرسة؟ احكي لصاحبك.",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g3-english-t1-u4-03-transport-pop0",
+    "rounds": [
+     {
+      "q": "🚌 What's this?",
+      "options": [
+       "bus",
+       "car"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🚇 What's this?",
+      "options": [
+       "underground",
+       "train"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🏍️ What's this?",
+      "options": [
+       "motorbike",
+       "boat"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🚆 She goes to work ___ train.",
+      "options": [
+       "by",
+       "on"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🚗 He ___ to work by car.",
+      "options": [
+       "goes",
+       "go"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g3-english-t1-u4-03-transport-spell1",
+    "lang": "en",
+    "words": [
+     {
+      "w": "bus",
+      "e": "🚌"
+     },
+     {
+      "w": "boat",
+      "e": "⛴️"
+     },
+     {
+      "w": "train",
+      "e": "🚆"
+     },
+     {
+      "w": "motorbike",
+      "e": "🏍️"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g3-english-t1-u4-03-transport-sayit2",
+    "lang": "en",
+    "items": [
+     {
+      "t": "bus",
+      "e": "🚌"
+     },
+     {
+      "t": "boat",
+      "e": "⛴️"
+     },
+     {
+      "t": "train",
+      "e": "🚆"
+     },
+     {
+      "t": "motorbike",
+      "e": "🏍️"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: He goes to work by bus.",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "⛴️",
+     "options": [
+      {
+       "text": "boat"
+      },
+      {
+       "text": "bus"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-tr4-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "She goes to work ___ motorbike.",
+     "options": [
+      {
+       "text": "by"
+      },
+      {
+       "text": "in"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-tr4-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "🚇",
+     "options": [
+      {
+       "text": "underground"
+      },
+      {
+       "text": "car"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-tr4-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "He ___ to school by bus.",
+     "options": [
+      {
+       "text": "goes"
+      },
+      {
+       "text": "go"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-tr4-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "A train goes on water.",
+     "answer": false,
+     "id": "g3en1-tr4-quiz-5"
+    }
+   ]
+  }
+ ]
+}

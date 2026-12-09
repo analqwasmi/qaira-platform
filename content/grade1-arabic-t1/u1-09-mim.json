@@ -174,6 +174,206 @@
    ]
   },
   {
+   "type": "life",
+   "title": "صيد الميم",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "يلّا نلعب لعبة صيد الحروف! مين بيلاقي حرف الميم حوالينا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-09-mim-01"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "لقيته! بكلمة مانجا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🥭",
+      "t": "مانجا"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-09-mim-02"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وأنا لقيته بكلمة مفتاح، وبكلمة سلّة ملابس كمان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🔑",
+        "t": "مفتاح"
+       },
+       {
+        "e": "🧺",
+        "t": "سلّة ملابس"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-09-mim-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "شاطرين! أي كلمة فيها حرف الميم؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ كلمةٍ فيها حرفُ الميم؟",
+      "options": [
+       {
+        "text": "موز"
+       },
+       {
+        "text": "تين"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u1-09-mim-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-09-mim-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "الميم بتسكّر الشفايف: مممم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-09-mim-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "حرفُ الميم له شكلان اثنان:  م   مـ",
    "title": "لَهُ شَكْلانِ",
@@ -1050,6 +1250,161 @@
     "emoji": "🐯",
     "id": "g1ar1-mim-ex-6",
     "audio": "/lessons/1-arabic/g1t1/a0605.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t1-u1-09-mim-pop0",
+    "rounds": [
+     {
+      "q": "أيّ شيءٍ فيه صوتُ حرف الْمِيمِ؟",
+      "options": [
+       "🏟️ مَلْعَب",
+       "🏠 بَيْت"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "استمع: أيّ مقطعٍ سمعت؟",
+      "options": [
+       "مَ",
+       "مُ",
+       "مِ"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "أيّ مقطعٍ طويل؟",
+      "options": [
+       "مَا",
+       "مَ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "المس حرف الْمِيمِ",
+      "options": [
+       "ب",
+       "و",
+       "م",
+       "لـ"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "استمع إلى «مَلْعَب». ما حركة حرف الْمِيمِ في أوّلها؟",
+      "options": [
+       "ـَ",
+       "ـُ",
+       "ـِ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-arabic-t1-u1-09-mim-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "في كلمة «شَمْس» حرف الْمِيمِ ساكن",
+      "b": 0
+     },
+     {
+      "t": "في كلمة «نَمْلَة» حرف الميم ساكن",
+      "b": 0
+     },
+     {
+      "t": "في كلمة «رَمْل» حرف الْمِيمِ ساكن",
+      "b": 0
+     },
+     {
+      "t": "في كلمة «قَمَر» حرف الْمِيمِ ساكن",
+      "b": 1
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-arabic-t1-u1-09-mim-spell2",
+    "lang": "ar",
+    "words": [
+     {
+      "w": "مِفْتَاح",
+      "e": "🔑"
+     },
+     {
+      "w": "قَلَم",
+      "e": "✏️"
+     },
+     {
+      "w": "مِيزَان",
+      "e": "⚖️"
+     },
+     {
+      "w": "مَامَا",
+      "e": "👩"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t1-u1-09-mim-sayit3",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "مِفْتَاح",
+      "e": "🔑"
+     },
+     {
+      "t": "قَلَم",
+      "e": "✏️"
+     },
+     {
+      "t": "مِيزَان",
+      "e": "⚖️"
+     },
+     {
+      "t": "مَامَا",
+      "e": "👩"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {

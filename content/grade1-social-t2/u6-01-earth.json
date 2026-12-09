@@ -1,0 +1,803 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يصف شكل الكرة الأرضيّة.",
+  "يذكر مكوّنات الكرة الأرضيّة: اليابسة والماء والهواء.",
+  "يميّز الأعمال التي تحافظ على الكرة الأرضيّة."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! شوف هالمجسّم: هاي الكرة الأرضيّة، بيتنا الكبير! يلّا نتعرّف عليها.",
+   "title": "كَوْكَبُنَا الْجَمِيلُ",
+   "emoji": "🌍",
+   "dialect": "jo",
+   "audio": "/lessons/1-social/g1t2/j0505.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: كرتي الأرضيّة",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "كرتي الأرضيّة",
+     "say": "يلّا نتعرّف على كوكبنا!",
+     "emoji": "🎬",
+     "dialect": "jo",
+     "audio": "/lessons/1-social/g1t2/j0506.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "شكلها كرويّ",
+     "say": "للكرةِ الأرضيّةِ شكلٌ كرويّ، ونعيشُ عليها.",
+     "emoji": "🌍",
+     "stop": {
+      "id": "g1ss2-earth-v1",
+      "type": "choice",
+      "prompt": "شكلُ الكرةِ الأرضيّة:",
+      "options": [
+       {
+        "emoji": "⚽",
+        "text": "كُرَوِيٌّ",
+        "audio": "/lessons/1-social/g1t2/j0513.mp3"
+       },
+       {
+        "emoji": "📦",
+        "text": "مُكَعَّبٌ",
+        "audio": "/lessons/1-social/g1t2/j0514.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-social/g1t2/j0512.mp3"
+     },
+     "audio": "/lessons/1-social/g1t2/j0507.mp3"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🏜️",
+       "text": "يَابِسَةٌ"
+      },
+      {
+       "emoji": "🌊",
+       "text": "مَاءٌ"
+      },
+      {
+       "emoji": "🌬️",
+       "text": "هَوَاءٌ"
+      }
+     ],
+     "say": "تتكوّنُ من اليابسةِ والماء، ويحيطُ بها الهواء.",
+     "audio": "/lessons/1-social/g1t2/j0508.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "الأرض الحزينة",
+     "say": "التلوّثُ والحرائقُ تُحزنُ الأرض.",
+     "emoji": "😢",
+     "stop": {
+      "id": "g1ss2-earth-v2",
+      "type": "choice",
+      "prompt": "الحرائقُ تجعلُ الأرض:",
+      "options": [
+       {
+        "text": "حَزِينَةً",
+        "audio": "/lessons/1-social/g1t2/j0516.mp3"
+       },
+       {
+        "text": "سَعِيدَةً",
+        "audio": "/lessons/1-social/g1t2/j0517.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-social/g1t2/j0515.mp3"
+     },
+     "audio": "/lessons/1-social/g1t2/j0509.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "الأرض السعيدة",
+     "say": "الزراعةُ والنظافةُ وفرزُ النفاياتِ تُسعدُها.",
+     "emoji": "😊",
+     "audio": "/lessons/1-social/g1t2/j0510.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "برافو عليك!",
+     "say": "يلّا نسعد كرتنا الأرضيّة!",
+     "emoji": "👏",
+     "dialect": "jo",
+     "audio": "/lessons/1-social/g1t2/j0511.mp3"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "الكرة الأرضيّة",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شوفوا المجسّم! هاي الكرة الأرضيّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u6-01-earth-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "الأزرق مي، والأخضر والبنّي يابسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌍",
+      "t": "يابسة وماء"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u6-01-earth-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "والهوا محيط فيها من كل الجهات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u6-01-earth-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شو شكل الأرض؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ما شكلُ الكرةِ الأرضيّة؟",
+      "options": [
+       {
+        "text": "كرويّ"
+       },
+       {
+        "text": "مسطّح"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-socialt2-u6-01-earth-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u6-01-earth-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "هاي بيتنا الكبير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u6-01-earth-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "نعيشُ على كوكبٍ جميلٍ يُسمّى الأرض، فلنحافظْ عليه.",
+   "title": "الْفِكْرَةُ الْعَامَّةُ",
+   "emoji": "💡",
+   "audio": "/lessons/1-social/g1t2/j0518.mp3"
+  },
+  {
+   "type": "say",
+   "text": "للكرةِ الأرضيّةِ شكلٌ كرويّ، وهي كوكبٌ تعيشُ فيه كائناتٌ حيّة، ومنها الإنسان، ويتكوّنُ من يابسةٍ وماء.\nThe Earth الكرة الأرضيّة · Land يابسة · Water ماء · Air هواء",
+   "title": "الْفِكْرَةُ الرَّئِيسَةُ",
+   "emoji": "🌍",
+   "audio": "/lessons/1-social/g1t2/j0519.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما شكلُ المجسّمِ في الصورة؟",
+    "options": [
+     {
+      "emoji": "⚽",
+      "text": "كُرَوِيٌّ",
+      "audio": "/lessons/1-social/g1t2/j0513.mp3"
+     },
+     {
+      "emoji": "📦",
+      "text": "مُكَعَّبٌ",
+      "audio": "/lessons/1-social/g1t2/j0514.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-earth-shape",
+    "audio": "/lessons/1-social/g1t2/j0520.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "اللونُ الأزرقُ على الكرةِ الأرضيّةِ هو لونُ:",
+    "options": [
+     {
+      "emoji": "🌊",
+      "text": "الْمَاءِ",
+      "audio": "/lessons/1-social/g1t2/j0522.mp3"
+     },
+     {
+      "emoji": "🏜️",
+      "text": "الْيَابِسَةِ",
+      "audio": "/lessons/1-social/g1t2/j0523.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-earth-colors",
+    "audio": "/lessons/1-social/g1t2/j0521.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "مَن يعيشُ على الكرةِ الأرضيّة؟",
+    "options": [
+     {
+      "text": "الْإِنْسَانُ وَالْكَائِنَاتُ الْحَيَّةُ",
+      "audio": "/lessons/1-social/g1t2/j0525.mp3"
+     },
+     {
+      "text": "لَا أَحَدَ",
+      "audio": "/lessons/1-social/g1t2/j0526.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-earth-who",
+    "audio": "/lessons/1-social/g1t2/j0524.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أنا اليابسة: تعيشُ على أرضي كائناتٌ حيّة.\nأنا الماء: أساسُ الحياة.\nأنا الهواء: أحيطُ بالكرةِ الأرضيّة.",
+   "title": "مُكَوِّنَاتُ الْكُرَةِ الْأَرْضِيَّةِ",
+   "emoji": "🗺️",
+   "audio": "/lessons/1-social/g1t2/j0527.mp3"
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "نشاطي: مكوّناتُ الكرةِ الأرضيّة",
+   "say": "تتكوّنُ الكرةُ الأرضيّةُ من اليابسةِ والماءِ والهواء. ضعْ كلَّ صورةٍ في مكانِها.",
+   "msgs": {
+    "ok": "أحسنت! مكانُها صحيح.",
+    "no": "فكّرْ مرّةً أخرى، وجرّبْ مكاناً آخر.",
+    "desert": "الصحراءُ جزءٌ من اليابسة.",
+    "mountain": "الجبلُ جزءٌ من اليابسة، نعيشُ عليها.",
+    "sea": "البحرُ ماء، والماءُ أساسُ الحياة.",
+    "river": "النهرُ ماءٌ عذبٌ يجري.",
+    "plane": "الطائرةُ تطيرُ في الهواءِ الذي يحيطُ بالأرض.",
+    "kite": "الطائرةُ الورقيّةُ يحملُها الهواء."
+   },
+   "tasks": [
+    {
+     "id": "land",
+     "t": "اليابسة"
+    },
+    {
+     "id": "water",
+     "t": "الماء"
+    },
+    {
+     "id": "air",
+     "t": "الهواء"
+    }
+   ],
+   "bins": [
+    {
+     "id": "land",
+     "e": "🏜️",
+     "t": "اليابسة"
+    },
+    {
+     "id": "water",
+     "e": "🌊",
+     "t": "الماء"
+    },
+    {
+     "id": "air",
+     "e": "🌬️",
+     "t": "الهواء"
+    }
+   ],
+   "items": [
+    {
+     "id": "desert",
+     "e": "🏜️",
+     "t": "الصحراء",
+     "bin": "land"
+    },
+    {
+     "id": "mountain",
+     "e": "⛰️",
+     "t": "الجبل",
+     "bin": "land"
+    },
+    {
+     "id": "sea",
+     "e": "🌊",
+     "t": "البحر",
+     "bin": "water"
+    },
+    {
+     "id": "river",
+     "e": "🏞️",
+     "t": "النهر",
+     "bin": "water"
+    },
+    {
+     "id": "plane",
+     "e": "✈️",
+     "t": "طائرة تطير",
+     "bin": "air"
+    },
+    {
+     "id": "kite",
+     "e": "🪁",
+     "t": "طائرة ورقيّة",
+     "bin": "air"
+    }
+   ],
+   "audio": "/lessons/1-social/g1t2/j0528.mp3",
+   "msgsAudio": {
+    "ok": "/lessons/1-social/g1t2/j0022.mp3",
+    "no": "/lessons/1-social/g1t2/j0085.mp3",
+    "desert": "/lessons/1-social/g1t2/j0529.mp3",
+    "mountain": "/lessons/1-social/g1t2/j0530.mp3",
+    "sea": "/lessons/1-social/g1t2/j0531.mp3",
+    "river": "/lessons/1-social/g1t2/j0532.mp3",
+    "plane": "/lessons/1-social/g1t2/j0533.mp3",
+    "kite": "/lessons/1-social/g1t2/j0534.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ماذا سيحصلُ لو لم يوجدْ ماءٌ وهواءٌ على الكرةِ الأرضيّة؟",
+    "options": [
+     {
+      "text": "لَنْ تَعِيشَ الْكَائِنَاتُ الْحَيَّةُ",
+      "audio": "/lessons/1-social/g1t2/j0536.mp3"
+     },
+     {
+      "text": "لَنْ يَتَغَيَّرَ شَيْءٌ",
+      "audio": "/lessons/1-social/g1t2/j0537.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-earth-nowater",
+    "audio": "/lessons/1-social/g1t2/j0535.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "للكرةِ الأرضيّةِ شكلٌ كرويّ، وهي تتكوّنُ من اليابسةِ والماء، ويحيطُ بها الهواء.",
+   "title": "أَسْتَنْتِجُ",
+   "emoji": "🌐",
+   "audio": "/lessons/1-social/g1t2/j0538.mp3"
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "نشاطي: أُسعِدُ كرتي الأرضيّة",
+   "say": "بعضُ الأعمالِ تجعلُ الكرةَ الأرضيّةَ سعيدة، وبعضُها يجعلُها حزينة. صنّفْها.",
+   "msgs": {
+    "ok": "أحسنت! مكانُها صحيح.",
+    "no": "فكّرْ مرّةً أخرى، وجرّبْ مكاناً آخر.",
+    "plant": "زراعةُ الأشجارِ تُسعدُ كرتَنا الأرضيّة.",
+    "recycle": "فرزُ النفاياتِ وإعادةُ تدويرِها يُسعدُ الأرض.",
+    "clean": "تنظيفُ الأماكنِ العامّةِ يُسعدُ الأرض.",
+    "smoke": "دخانُ المصانعِ يلوّثُ الهواءَ ويُحزنُ الأرض.",
+    "fire": "حرقُ الأشجارِ يُحزنُ الأرض.",
+    "bottles": "رميُ النفاياتِ على الشاطئِ يلوّثُ الماء.",
+    "cars": "عوادمُ السيّاراتِ تلوّثُ الهواء."
+   },
+   "tasks": [
+    {
+     "id": "happy",
+     "t": "تُسعد الأرض"
+    },
+    {
+     "id": "sad",
+     "t": "تُحزن الأرض"
+    }
+   ],
+   "bins": [
+    {
+     "id": "happy",
+     "e": "😊",
+     "t": "تُسعد الأرض"
+    },
+    {
+     "id": "sad",
+     "e": "😢",
+     "t": "تُحزن الأرض"
+    }
+   ],
+   "items": [
+    {
+     "id": "plant",
+     "e": "🌱",
+     "t": "زراعة الأشجار",
+     "bin": "happy"
+    },
+    {
+     "id": "recycle",
+     "e": "♻️",
+     "t": "فرز النفايات",
+     "bin": "happy"
+    },
+    {
+     "id": "clean",
+     "e": "🧹",
+     "t": "تنظيف الحديقة",
+     "bin": "happy"
+    },
+    {
+     "id": "smoke",
+     "e": "🏭",
+     "t": "دخان المصانع",
+     "bin": "sad"
+    },
+    {
+     "id": "fire",
+     "e": "🔥",
+     "t": "حرق الأشجار",
+     "bin": "sad"
+    },
+    {
+     "id": "bottles",
+     "e": "🧴",
+     "t": "رمي البلاستيك على الشاطئ",
+     "bin": "sad"
+    },
+    {
+     "id": "cars",
+     "e": "🚗",
+     "t": "عوادم السيّارات",
+     "bin": "sad"
+    }
+   ],
+   "audio": "/lessons/1-social/g1t2/j0539.mp3",
+   "msgsAudio": {
+    "ok": "/lessons/1-social/g1t2/j0022.mp3",
+    "no": "/lessons/1-social/g1t2/j0085.mp3",
+    "plant": "/lessons/1-social/g1t2/j0540.mp3",
+    "recycle": "/lessons/1-social/g1t2/j0541.mp3",
+    "clean": "/lessons/1-social/g1t2/j0542.mp3",
+    "smoke": "/lessons/1-social/g1t2/j0543.mp3",
+    "fire": "/lessons/1-social/g1t2/j0544.mp3",
+    "bottles": "/lessons/1-social/g1t2/j0545.mp3",
+    "cars": "/lessons/1-social/g1t2/j0546.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "طفلانِ يضعانِ النفاياتِ في سلّةِ إعادةِ التدوير. سلوكُهما:",
+    "options": [
+     {
+      "emoji": "😊",
+      "text": "صَحِيحٌ",
+      "audio": "/lessons/1-social/g1t2/j0041.mp3"
+     },
+     {
+      "emoji": "😟",
+      "text": "غَيْرُ صَحِيحٍ",
+      "audio": "/lessons/1-social/g1t2/j0042.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-earth-b-1",
+    "audio": "/lessons/1-social/g1t2/j0547.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "مصنعٌ يُطلقُ دخاناً كثيفاً في الهواء. هذا:",
+    "options": [
+     {
+      "emoji": "😟",
+      "text": "يُحْزِنُ الْأَرْضَ",
+      "audio": "/lessons/1-social/g1t2/j0549.mp3"
+     },
+     {
+      "emoji": "😊",
+      "text": "يُسْعِدُ الْأَرْضَ",
+      "audio": "/lessons/1-social/g1t2/j0550.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-earth-b-2",
+    "audio": "/lessons/1-social/g1t2/j0548.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "أكملِ الجملة",
+    "sentence": "أُحَافِظُ عَلَى ___ الْأَرْضِيَّةِ.",
+    "options": [
+     "كُرَتِي",
+     "لُعْبَتِي"
+    ],
+    "answer": 0,
+    "id": "g1ss2-earth-line",
+    "audio": "/lessons/1-social/g1t2/j0045.mp3",
+    "optionsAudio": [
+     "/lessons/1-social/g1t2/j0551.mp3",
+     "/lessons/1-social/g1t2/j0552.mp3"
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "text": "نشاط مع أهلك: مرّر قلمك على النقاط واكتشف شكل الكرة الأرضيّة، ولوّنها: الأزرق للماء والأصفر والأخضر لليابسة.",
+   "title": "نَشَاطٌ مَنْزِلِيٌّ",
+   "emoji": "🏠",
+   "dialect": "jo",
+   "audio": "/lessons/1-social/g1t2/j0553.mp3"
+  },
+  {
+   "type": "say",
+   "text": "برافو يا صديق الأرض! كوكبنا بيحبّك.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo",
+   "audio": "/lessons/1-social/g1t2/j0554.mp3"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-social-t2-u6-01-earth-pop0",
+    "rounds": [
+     {
+      "q": "اللونُ الأزرقُ على الكرةِ الأرضيّةِ هو لونُ:",
+      "options": [
+       "🌊 الْمَاءِ",
+       "🏜️ الْيَابِسَةِ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "طفلانِ يضعانِ النفاياتِ في سلّةِ إعادةِ التدوير. سلوكُهما:",
+      "options": [
+       "😊 صَحِيحٌ",
+       "😟 غَيْرُ صَحِيحٍ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "مصنعٌ يُطلقُ دخاناً كثيفاً في الهواء. هذا:",
+      "options": [
+       "😟 يُحْزِنُ الْأَرْضَ",
+       "😊 يُسْعِدُ الْأَرْضَ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "شكلُ الكرةِ الأرضيّة:",
+      "options": [
+       "كُرَوِيٌّ",
+       "مُرَبَّعٌ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "تتكوّنُ الكرةُ الأرضيّةُ من:",
+      "options": [
+       "الْيَابِسَةِ وَالْمَاءِ",
+       "الْحَدِيدِ فَقَطْ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: كرتي الأرضيّة",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "شكلُ الكرةِ الأرضيّة:",
+     "options": [
+      {
+       "text": "كُرَوِيٌّ",
+       "audio": "/lessons/1-social/g1t2/j0513.mp3"
+      },
+      {
+       "text": "مُرَبَّعٌ",
+       "audio": "/lessons/1-social/g1t2/j0555.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ss2-earth-quiz-1",
+     "audio": "/lessons/1-social/g1t2/j0512.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "تتكوّنُ الكرةُ الأرضيّةُ من:",
+     "options": [
+      {
+       "text": "الْيَابِسَةِ وَالْمَاءِ",
+       "audio": "/lessons/1-social/g1t2/j0557.mp3"
+      },
+      {
+       "text": "الْحَدِيدِ فَقَطْ",
+       "audio": "/lessons/1-social/g1t2/j0558.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ss2-earth-quiz-2",
+     "audio": "/lessons/1-social/g1t2/j0556.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "يحيطُ بالكرةِ الأرضيّة:",
+     "options": [
+      {
+       "text": "الْهَوَاءُ",
+       "audio": "/lessons/1-social/g1t2/j0560.mp3"
+      },
+      {
+       "text": "الرَّمْلُ",
+       "audio": "/lessons/1-social/g1t2/j0561.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ss2-earth-quiz-3",
+     "audio": "/lessons/1-social/g1t2/j0559.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "أيُّ عملٍ يُسعدُ الأرض؟",
+     "options": [
+      {
+       "text": "زِرَاعَةُ الْأَشْجَارِ",
+       "audio": "/lessons/1-social/g1t2/j0563.mp3"
+      },
+      {
+       "text": "حَرْقُ الْأَشْجَارِ",
+       "audio": "/lessons/1-social/g1t2/j0564.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ss2-earth-quiz-4",
+     "audio": "/lessons/1-social/g1t2/j0562.mp3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "الماءُ أساسُ الحياة",
+     "answer": true,
+     "id": "g1ss2-earth-quiz-5",
+     "audio": "/lessons/1-social/g1t2/j0565.mp3"
+    }
+   ]
+  }
+ ]
+}

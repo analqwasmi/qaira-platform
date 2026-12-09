@@ -175,6 +175,181 @@
    ]
   },
   {
+   "type": "life",
+   "title": "صيد القاف",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يلّا نلعب لعبة صيد الحروف! مين بيلاقي حرف القاف حوالينا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-05-qaf-01"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "لقيته! بكلمة قلم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✏️",
+      "t": "قلم"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-05-qaf-02"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "وأنا لقيته بكلمة قمر، وبكلمة قطّة كمان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🌙",
+        "t": "قمر"
+       },
+       {
+        "e": "🐈",
+        "t": "قطّة"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-05-qaf-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شاطرين! أي كلمة فيها حرف القاف؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ كلمةٍ فيها حرفُ القاف؟",
+      "options": [
+       {
+        "text": "قلم"
+       },
+       {
+        "text": "باب"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u3-05-qaf-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-05-qaf-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "القاف فوقها نقطتين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-05-qaf-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "حرفُ القاف له ثلاثةُ أشكال:  ق   قـ   ـقـ",
    "title": "لَهُ ثَلَاثَةُ أَشْكَالٍ",
@@ -1214,6 +1389,157 @@
      "/lessons/1-arabic/g1t1/a1647.mp3",
      "/lessons/1-arabic/g1t1/a1153.mp3"
     ]
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t1-u3-05-qaf-pop0",
+    "rounds": [
+     {
+      "q": "أيّ شيءٍ فيه صوتُ حرف القاف؟",
+      "options": [
+       "✏️ قَلَمٌ",
+       "📏 مِسْطَرَةٌ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "استمع: أيّ مقطعٍ سمعت؟",
+      "options": [
+       "قَ",
+       "قُ",
+       "قِ"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "أيّ مقطعٍ طويل؟",
+      "options": [
+       "قَ",
+       "قَا"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "المس حرف القاف",
+      "options": [
+       "ف",
+       "غ",
+       "ق",
+       "ع"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "استمع إلى «قَلَمٌ». ما حركة حرف القاف فيها؟",
+      "options": [
+       "ـَ",
+       "ـُ",
+       "ـِ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-arabic-t1-u3-05-qaf-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "في كلمة «سَقْفٌ» حرف القاف ساكن",
+      "b": 0
+     },
+     {
+      "t": "في كلمة «قَارِبٌ» حرف القاف ساكن",
+      "b": 1
+     },
+     {
+      "t": "في كلمة «مِقْلَاةٌ» حرف القاف ساكن",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-arabic-t1-u3-05-qaf-spell2",
+    "lang": "ar",
+    "words": [
+     {
+      "w": "قَلَمٌ",
+      "e": "✏️"
+     },
+     {
+      "w": "صَقْرٌ",
+      "e": "🦅"
+     },
+     {
+      "w": "وَرَقٌ",
+      "e": "📄"
+     },
+     {
+      "w": "مِسْطَرَةٌ",
+      "e": "📏"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t1-u3-05-qaf-sayit3",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "قَلَمٌ",
+      "e": "✏️"
+     },
+     {
+      "t": "صَقْرٌ",
+      "e": "🦅"
+     },
+     {
+      "t": "وَرَقٌ",
+      "e": "📄"
+     },
+     {
+      "t": "مِسْطَرَةٌ",
+      "e": "📏"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {

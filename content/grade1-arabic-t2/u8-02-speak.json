@@ -1,0 +1,634 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يحترم حقّ الآخرين في التحدّث ويحترم المستمعين.",
+  "يستخدم الإيماءات ولغة الجسد في أثناء التحدّث.",
+  "يبني قصّة من أربع صور ويتحدّث عمّا يراه في السماء ليلاً."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! شوف الصورة: ولد وبنت بيطّلعوا على السما بالمنظار. بتحبّ تتأمّل السما بالليل؟ ليش؟",
+   "title": "أَتَحَدَّثُ بِطَلَاقَةٍ",
+   "emoji": "🔭",
+   "dialect": "jo",
+   "audio": "/lessons/1-arabic/g1t2/b1323.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: نتأمّل السماء",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "نتأمّل السماء",
+     "say": "يلّا نتفرّج على أسرة بتتأمّل السما بالليل!",
+     "emoji": "🎬",
+     "dialect": "jo",
+     "audio": "/lessons/1-arabic/g1t2/b1324.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "المنظار",
+     "say": "أَحْضَرَ الْأَبُ إِلَى الْبَيْتِ مِنْظَارًا كَبِيرًا، فَفَرِحَ الْأَطْفَالُ.",
+     "emoji": "🔭",
+     "stop": {
+      "id": "g1ar2-speak8-v1",
+      "type": "choice",
+      "prompt": "ماذا أحضرَ الأب؟",
+      "options": [
+       {
+        "emoji": "🔭",
+        "text": "مِنْظَارًا",
+        "audio": "/lessons/1-arabic/g1t2/b1331.mp3"
+       },
+       {
+        "emoji": "📺",
+        "text": "تِلْفَازًا",
+        "audio": "/lessons/1-arabic/g1t2/b1332.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-arabic/g1t2/b1330.mp3"
+     },
+     "audio": "/lessons/1-arabic/g1t2/b1325.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "كيف ننظر؟",
+     "say": "شَرَحَ الْأَبُ لِأَبْنَائِهِ كَيْفَ يَنْظُرُونَ فِي الْمِنْظَارِ.",
+     "emoji": "👨‍👧‍👦",
+     "audio": "/lessons/1-arabic/g1t2/b1326.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "القمر",
+     "say": "فِي اللَّيْلِ، نَظَرَ الْابْنُ فِي الْمِنْظَارِ، فَرَأَى الْقَمَرَ قَرِيبًا.",
+     "emoji": "🌙",
+     "stop": {
+      "id": "g1ar2-speak8-v2",
+      "type": "choice",
+      "prompt": "ماذا رأى الابن؟",
+      "options": [
+       {
+        "emoji": "🌙",
+        "text": "الْقَمَرَ",
+        "audio": "/lessons/1-arabic/g1t2/b1334.mp3"
+       },
+       {
+        "emoji": "☀️",
+        "text": "الشَّمْسَ",
+        "audio": "/lessons/1-arabic/g1t2/b1335.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-arabic/g1t2/b1333.mp3"
+     },
+     "audio": "/lessons/1-arabic/g1t2/b1327.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "النجوم",
+     "say": "أَشَارَ الْأَطْفَالُ إِلَى النُّجُومِ اللَّامِعَةِ، وَقَالُوا: مَا أَجْمَلَ السَّمَاءَ!",
+     "emoji": "✨",
+     "audio": "/lessons/1-arabic/g1t2/b1328.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "برافو عليك!",
+     "say": "برافو! هلّق احكِ القصّة بلغة جسدك.",
+     "emoji": "👏",
+     "dialect": "jo",
+     "audio": "/lessons/1-arabic/g1t2/b1329.mp3"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "نتأمّل السما بالليل",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "الليلة صافية. يلّا نتطلّع عالسما.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u8-02-speak-01"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "شوفوا القمر! ونجوم كثير بتلمع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌙",
+      "t": "القمرُ والنجوم"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u8-02-speak-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "القمر بالليل، والشمس بالنهار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u8-02-speak-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "إمتى منشوف القمر والنجوم؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "متى نرى النجوم؟",
+      "options": [
+       {
+        "text": "في الليل"
+       },
+       {
+        "text": "في الظهر"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict2-u8-02-speak-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u8-02-speak-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "سبحان الله، شو حلوة السما!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u8-02-speak-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "لكل واحد حقّ يحكي. بنسمع لصاحبنا للآخر، وبنحترم اللي بيسمعونا كمان.",
+   "title": "أَحْتَرِمُ حَقَّ الْآخَرِينَ فِي التَّحَدُّثِ",
+   "emoji": "🤝",
+   "dialect": "jo",
+   "audio": "/lessons/1-arabic/g1t2/b1336.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "أحترمُ حقَّ زميلي في التحدّث",
+    "answer": true,
+    "id": "g1ar2-speak8-manners",
+    "audio": "/lessons/1-arabic/g1t2/b1337.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "لمّا نحكي بنستعمل إيدينا ووجهنا: بنأشّر على السما، وبنفتح عيونا لمّا نتفاجأ. هاي اسمها لغة الجسد.",
+   "title": "أَسْتَخْدِمُ لُغَةَ الْجَسَدِ",
+   "emoji": "🙌",
+   "dialect": "jo",
+   "audio": "/lessons/1-arabic/g1t2/b1338.mp3"
+  },
+  {
+   "type": "say",
+   "text": "أَحْضَرَ الْأَبُ إِلَى الْبَيْتِ مِنْظَارًا كَبِيرًا، فَفَرِحَ الْأَطْفَالُ.",
+   "title": "الصُّورَةُ الْأُولَى",
+   "emoji": "🔭",
+   "audio": "/lessons/1-arabic/g1t2/b1325.mp3"
+  },
+  {
+   "type": "say",
+   "text": "شَرَحَ الْأَبُ لِأَبْنَائِهِ كَيْفَ يَنْظُرُونَ فِي الْمِنْظَارِ.",
+   "title": "الصُّورَةُ الثَّانِيَةُ",
+   "emoji": "👨‍👧‍👦",
+   "audio": "/lessons/1-arabic/g1t2/b1326.mp3"
+  },
+  {
+   "type": "say",
+   "text": "فِي اللَّيْلِ، نَظَرَ الْابْنُ فِي الْمِنْظَارِ، فَرَأَى الْقَمَرَ قَرِيبًا.",
+   "title": "الصُّورَةُ الثَّالِثَةُ",
+   "emoji": "🌙",
+   "audio": "/lessons/1-arabic/g1t2/b1327.mp3"
+  },
+  {
+   "type": "say",
+   "text": "أَشَارَ الْأَطْفَالُ إِلَى النُّجُومِ اللَّامِعَةِ، وَقَالُوا: مَا أَجْمَلَ السَّمَاءَ!",
+   "title": "الصُّورَةُ الرَّابِعَةُ",
+   "emoji": "✨",
+   "audio": "/lessons/1-arabic/g1t2/b1328.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ماذا أحضرَ الأب؟",
+    "options": [
+     {
+      "emoji": "🔭",
+      "text": "مِنْظَارًا",
+      "audio": "/lessons/1-arabic/g1t2/b1331.mp3"
+     },
+     {
+      "emoji": "📺",
+      "text": "تِلْفَازًا",
+      "audio": "/lessons/1-arabic/g1t2/b1332.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-speak8-pic-1",
+    "audio": "/lessons/1-arabic/g1t2/b1330.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ماذا رأى الابنُ في المنظار؟",
+    "options": [
+     {
+      "emoji": "🌙",
+      "text": "الْقَمَرَ",
+      "audio": "/lessons/1-arabic/g1t2/b1334.mp3"
+     },
+     {
+      "emoji": "🌳",
+      "text": "شَجَرَةً",
+      "audio": "/lessons/1-arabic/g1t2/b1340.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-speak8-pic-2",
+    "audio": "/lessons/1-arabic/g1t2/b1339.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "متى نظرَ الأطفالُ إلى النجوم؟",
+    "options": [
+     {
+      "emoji": "🌙",
+      "text": "فِي اللَّيْلِ",
+      "audio": "/lessons/1-arabic/g1t2/b1342.mp3"
+     },
+     {
+      "emoji": "☀️",
+      "text": "فِي الظُّهْرِ",
+      "audio": "/lessons/1-arabic/g1t2/b1343.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-speak8-pic-3",
+    "audio": "/lessons/1-arabic/g1t2/b1341.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّب أحداثَ القصّة",
+    "items": [
+     "إحضار المنظار",
+     "شرح الأب",
+     "رؤية القمر",
+     "النجوم اللامعة"
+    ],
+    "id": "g1ar2-speak8-story",
+    "audio": "/lessons/1-arabic/g1t2/b0960.mp3",
+    "itemsAudio": [
+     "/lessons/1-arabic/g1t2/b1344.mp3",
+     "/lessons/1-arabic/g1t2/b1345.mp3",
+     "/lessons/1-arabic/g1t2/b1346.mp3",
+     "/lessons/1-arabic/g1t2/b1347.mp3"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "اختر عنواناً مناسباً للقصّة",
+    "options": [
+     {
+      "text": "لَيْلَةٌ مَعَ النُّجُومِ",
+      "audio": "/lessons/1-arabic/g1t2/b1348.mp3"
+     },
+     {
+      "text": "يَوْمٌ فِي الْمَدْرَسَةِ",
+      "audio": "/lessons/1-arabic/g1t2/b1349.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-speak8-title",
+    "audio": "/lessons/1-arabic/g1t2/b0094.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "عندما أقولُ «انظروا إلى السماء»، أستخدمُ يدي لـ…",
+    "options": [
+     {
+      "emoji": "☝️",
+      "text": "أُشِيرُ إِلَى السَّمَاءِ",
+      "audio": "/lessons/1-arabic/g1t2/b1351.mp3"
+     },
+     {
+      "emoji": "🙈",
+      "text": "أُغَطِّي عَيْنَيَّ",
+      "audio": "/lessons/1-arabic/g1t2/b1352.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-speak8-gesture",
+    "audio": "/lessons/1-arabic/g1t2/b1350.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "هلّق دورك: احكِ القصّة بالصور الأربع، واستعمل إيديك ووجهك. وبعدين احكِ عن إشي شفته بالسما بالليل: القمر؟ النجوم؟",
+   "title": "أُكَوِّنُ قِصَّةً",
+   "emoji": "🗣️",
+   "dialect": "jo",
+   "audio": "/lessons/1-arabic/g1t2/b1353.mp3"
+  },
+  {
+   "type": "say",
+   "text": "برافو عليك! حكيت بلغة الجسد، واحترمت دور صحابك.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo",
+   "audio": "/lessons/1-arabic/g1t2/b1354.mp3"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t2-u8-02-speak-pop0",
+    "rounds": [
+     {
+      "q": "ماذا أحضرَ الأب؟",
+      "options": [
+       "🔭 مِنْظَارًا",
+       "📺 تِلْفَازًا"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ماذا رأى الابنُ في المنظار؟",
+      "options": [
+       "🌙 الْقَمَرَ",
+       "🌳 شَجَرَةً"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "متى نظرَ الأطفالُ إلى النجوم؟",
+      "options": [
+       "🌙 فِي اللَّيْلِ",
+       "☀️ فِي الظُّهْرِ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "اختر عنواناً مناسباً للقصّة",
+      "options": [
+       "لَيْلَةٌ مَعَ النُّجُومِ",
+       "يَوْمٌ فِي الْمَدْرَسَةِ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "بماذا ننظرُ إلى النجومِ البعيدة؟",
+      "options": [
+       "🔭 الْمِنْظَارِ",
+       "🥄 الْمِلْعَقَةِ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-arabic-t2-u8-02-speak-spell1",
+    "lang": "ar",
+    "words": [
+     {
+      "w": "مِنْظَارًا",
+      "e": "🔭"
+     },
+     {
+      "w": "تِلْفَازًا",
+      "e": "📺"
+     },
+     {
+      "w": "الْقَمَرَ",
+      "e": "🌙"
+     },
+     {
+      "w": "شَجَرَةً",
+      "e": "🌳"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t2-u8-02-speak-sayit2",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "مِنْظَارًا",
+      "e": "🔭"
+     },
+     {
+      "t": "تِلْفَازًا",
+      "e": "📺"
+     },
+     {
+      "t": "الْقَمَرَ",
+      "e": "🌙"
+     },
+     {
+      "t": "شَجَرَةً",
+      "e": "🌳"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: أتحدّث بطلاقة",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "truefalse",
+     "prompt": "أُقاطعُ زميلي وهو يتحدّث",
+     "answer": false,
+     "id": "g1ar2-speak8-quiz-1",
+     "audio": "/lessons/1-arabic/g1t2/b1355.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "أستخدمُ في أثناءِ حديثي…",
+     "options": [
+      {
+       "text": "الْإِيمَاءَاتِ وَلُغَةَ الْجَسَدِ",
+       "audio": "/lessons/1-arabic/g1t2/b1357.mp3"
+      },
+      {
+       "text": "الصُّرَاخَ",
+       "audio": "/lessons/1-arabic/g1t2/b1358.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ar2-speak8-quiz-2",
+     "audio": "/lessons/1-arabic/g1t2/b1356.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "بماذا ننظرُ إلى النجومِ البعيدة؟",
+     "options": [
+      {
+       "emoji": "🔭",
+       "text": "الْمِنْظَارِ",
+       "audio": "/lessons/1-arabic/g1t2/b1360.mp3"
+      },
+      {
+       "emoji": "🥄",
+       "text": "الْمِلْعَقَةِ",
+       "audio": "/lessons/1-arabic/g1t2/b1361.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ar2-speak8-quiz-3",
+     "audio": "/lessons/1-arabic/g1t2/b1359.mp3"
+    }
+   ]
+  }
+ ]
+}

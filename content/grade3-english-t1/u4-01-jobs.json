@@ -1,0 +1,749 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Name ten jobs.",
+  "Say I want to be a/an …"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "شو بدّك تصير لما تكبر؟ دكتور؟ طيّار؟ يلّا نتعلّم أسماء المهن بالإنجليزي.",
+   "title": "I want to be a teacher!",
+   "emoji": "💼"
+  },
+  {
+   "type": "anim",
+   "title": "Video: What do you want to be?",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "What do you want to be?",
+     "say": "يلّا نتعرّف على الناس ومهنهم: Let's meet people and their jobs!",
+     "emoji": "💼",
+     "dialect": "jo"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "👩‍🏫",
+       "text": "teacher"
+      },
+      {
+       "emoji": "🧑‍⚕️",
+       "text": "doctor"
+      },
+      {
+       "emoji": "👩‍⚕️",
+       "text": "nurse"
+      }
+     ],
+     "say": "معلّمة، دكتور، ممرّضة: a teacher, a doctor, a nurse.",
+     "stop": {
+      "id": "g3en1-jb4-v1",
+      "type": "choice",
+      "prompt": "🧑‍⚕️ What's the job?",
+      "options": [
+       {
+        "text": "doctor"
+       },
+       {
+        "text": "chef"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🧑‍🚒",
+       "text": "firefighter"
+      },
+      {
+       "emoji": "👮",
+       "text": "police officer"
+      },
+      {
+       "emoji": "👷",
+       "text": "builder"
+      }
+     ],
+     "say": "إطفائي، شرطي، عامل بناء: a firefighter, a police officer, a builder."
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🧑‍🚀",
+       "text": "astronaut"
+      },
+      {
+       "emoji": "🧑‍✈️",
+       "text": "pilot"
+      },
+      {
+       "emoji": "🧑‍🎨",
+       "text": "artist"
+      }
+     ],
+     "say": "رائد فضاء، طيّار، فنّان: an astronaut, a pilot, an artist.",
+     "stop": {
+      "id": "g3en1-jb4-v2",
+      "type": "choice",
+      "prompt": "I want to be ___ astronaut.",
+      "options": [
+       {
+        "text": "an"
+       },
+       {
+        "text": "a"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "أنا بدّي أصير… وإنت؟ I want to be a … What about you?",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "لمّا أكبر",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "What do you want to be?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u4-01-jobs-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "I want to be a doctor!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🩺",
+      "t": "I want to be..."
+     },
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u4-01-jobs-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "I want to be a pilot!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u4-01-jobs-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "شو يعني pilot؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What is a pilot?",
+      "options": [
+       {
+        "text": "طيّار"
+       },
+       {
+        "text": "طبيب"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-englisht1-u4-01-jobs-1"
+     },
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u4-01-jobs-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "أحلام كبيرة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u4-01-jobs-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "teacher 👩‍🏫   doctor 🧑‍⚕️   nurse 👩‍⚕️   firefighter 🧑‍🚒   astronaut 🧑‍🚀\npilot 🧑‍✈️   police officer 👮   builder 👷   chef 🧑‍🍳   artist 🧑‍🎨",
+   "title": "New words",
+   "emoji": "📖",
+   "say": "المهن: teacher معلّم، doctor دكتور، nurse ممرّض، firefighter إطفائي، astronaut رائد فضاء، pilot طيّار، police officer شرطي، builder عامل بناء، chef طبّاخ، artist فنّان."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧑‍🚒 What's the job?",
+    "options": [
+     {
+      "text": "firefighter"
+     },
+     {
+      "text": "police officer"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-jb4-w-ff"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "👩‍⚕️ What's the job?",
+    "options": [
+     {
+      "text": "nurse"
+     },
+     {
+      "text": "chef"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-jb4-w-nurse"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧑‍🚀 What's the job?",
+    "options": [
+     {
+      "text": "astronaut"
+     },
+     {
+      "text": "pilot"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-jb4-w-astro"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "👷 What's the job?",
+    "options": [
+     {
+      "text": "builder"
+     },
+     {
+      "text": "artist"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-jb4-w-bld"
+   }
+  },
+  {
+   "type": "say",
+   "text": "♪ I want to be a doctor. I want to help people. I want to be a pilot. I want to fly a plane.\nI want to be an astronaut. I want to go to space! What do you want to be? ♪",
+   "title": "Listen and chant",
+   "emoji": "🎵",
+   "say": "بنقول I want to be يعني بدّي أصير. اسمع الأغنية: I want to be a doctor. I want to help people. I want to be a pilot. I want to fly a plane. I want to be an astronaut. I want to go to space! What do you want to be?"
+  },
+  {
+   "type": "say",
+   "text": "I want to be a teacher. I want to be an artist.\nWe say an before a, e, i, o, u: an astronaut, an artist.",
+   "title": "Grammar: I want to be a/an …",
+   "emoji": "✏️",
+   "say": "قبل الكلمة اللي بتبلّش بـ a, e, i, o, u منقول an بدل a: an astronaut, an artist. اسمع: I want to be a teacher. I want to be an artist. We say an before a, e, i, o, u: an astronaut, an artist."
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: a or an?",
+   "say": "Do we say a or an? Put each job in the right box.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Listen to the first sound: a, e, i, o, u? Then say an.",
+    "teacher": "a teacher",
+    "doctor": "a doctor",
+    "pilot": "a pilot",
+    "astronaut": "an astronaut",
+    "artist": "an artist",
+    "chef": "a chef"
+   },
+   "tasks": [
+    {
+     "id": "a",
+     "t": "a …"
+    },
+    {
+     "id": "an",
+     "t": "an …"
+    }
+   ],
+   "bins": [
+    {
+     "id": "a",
+     "e": "🅰️",
+     "t": "a …"
+    },
+    {
+     "id": "an",
+     "e": "🔤",
+     "t": "an …"
+    }
+   ],
+   "items": [
+    {
+     "id": "teacher",
+     "e": "👩‍🏫",
+     "t": "teacher",
+     "bin": "a"
+    },
+    {
+     "id": "doctor",
+     "e": "🧑‍⚕️",
+     "t": "doctor",
+     "bin": "a"
+    },
+    {
+     "id": "pilot",
+     "e": "🧑‍✈️",
+     "t": "pilot",
+     "bin": "a"
+    },
+    {
+     "id": "astronaut",
+     "e": "🧑‍🚀",
+     "t": "astronaut",
+     "bin": "an"
+    },
+    {
+     "id": "artist",
+     "e": "🧑‍🎨",
+     "t": "artist",
+     "bin": "an"
+    },
+    {
+     "id": "chef",
+     "e": "🧑‍🍳",
+     "t": "chef",
+     "bin": "a"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧑‍🚀 I want to be ___ astronaut.",
+    "options": [
+     {
+      "text": "an"
+     },
+     {
+      "text": "a"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-jb4-an"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧑‍⚕️ I want to be ___ doctor.",
+    "options": [
+     {
+      "text": "a"
+     },
+     {
+      "text": "an"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-jb4-a"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the job and the place.",
+    "pairs": [
+     [
+      "🧑‍🍳 chef",
+      "kitchen"
+     ],
+     [
+      "👩‍🏫 teacher",
+      "school"
+     ],
+     [
+      "🧑‍⚕️ doctor",
+      "hospital"
+     ],
+     [
+      "🧑‍✈️ pilot",
+      "plane"
+     ]
+    ],
+    "id": "g3en1-jb4-match"
+   }
+  },
+  {
+   "type": "say",
+   "text": "ممتاز! قول لعيلتك: I want to be …",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g3-english-t1-u4-01-jobs-pop0",
+    "rounds": [
+     {
+      "q": "🧑‍🚒 What's the job?",
+      "options": [
+       "firefighter",
+       "police officer"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "👩‍⚕️ What's the job?",
+      "options": [
+       "nurse",
+       "chef"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🧑‍🚀 What's the job?",
+      "options": [
+       "astronaut",
+       "pilot"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "👷 What's the job?",
+      "options": [
+       "builder",
+       "artist"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🧑‍🚀 I want to be ___ astronaut.",
+      "options": [
+       "an",
+       "a"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g3-english-t1-u4-01-jobs-memory1",
+    "pairs": [
+     [
+      "🧑‍🍳 chef",
+      "kitchen"
+     ],
+     [
+      "👩‍🏫 teacher",
+      "school"
+     ],
+     [
+      "🧑‍⚕️ doctor",
+      "hospital"
+     ],
+     [
+      "🧑‍✈️ pilot",
+      "plane"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g3-english-t1-u4-01-jobs-spell2",
+    "lang": "en",
+    "words": [
+     {
+      "w": "teacher",
+      "e": "👩‍🏫"
+     },
+     {
+      "w": "doctor",
+      "e": "🧑‍⚕️"
+     },
+     {
+      "w": "nurse",
+      "e": "👩‍⚕️"
+     },
+     {
+      "w": "astronaut",
+      "e": "🧑‍🚀"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g3-english-t1-u4-01-jobs-sayit3",
+    "lang": "en",
+    "items": [
+     {
+      "t": "teacher",
+      "e": "👩‍🏫"
+     },
+     {
+      "t": "doctor",
+      "e": "🧑‍⚕️"
+     },
+     {
+      "t": "nurse",
+      "e": "👩‍⚕️"
+     },
+     {
+      "t": "astronaut",
+      "e": "🧑‍🚀"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: I want to be a teacher!",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "👮",
+     "options": [
+      {
+       "text": "police officer"
+      },
+      {
+       "text": "firefighter"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-jb4-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "I want to be ___ artist.",
+     "options": [
+      {
+       "text": "an"
+      },
+      {
+       "text": "a"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-jb4-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "🧑‍🍳 A chef works in a …",
+     "options": [
+      {
+       "text": "kitchen"
+      },
+      {
+       "text": "plane"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-jb4-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "🧑‍🚒",
+     "options": [
+      {
+       "text": "firefighter"
+      },
+      {
+       "text": "builder"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-jb4-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "I want to be a nurse. ✅",
+     "answer": true,
+     "id": "g3en1-jb4-quiz-5"
+    }
+   ]
+  }
+ ]
+}

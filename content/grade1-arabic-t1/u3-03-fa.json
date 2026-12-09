@@ -175,6 +175,181 @@
    ]
   },
   {
+   "type": "life",
+   "title": "صيد الفاء",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "يلّا نلعب لعبة صيد الحروف! مين بيلاقي حرف الفاء حوالينا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-03-fa-01"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "لقيته! بكلمة فراولة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍓",
+      "t": "فراولة"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-03-fa-02"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "وأنا لقيته بكلمة فول، وبكلمة تفاح كمان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🫘",
+        "t": "فول"
+       },
+       {
+        "e": "🍎",
+        "t": "تفاح"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-03-fa-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "شاطرين! أي كلمة فيها حرف الفاء؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ كلمةٍ فيها حرفُ الفاء؟",
+      "options": [
+       {
+        "text": "فراولة"
+       },
+       {
+        "text": "موز"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u3-03-fa-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-03-fa-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "الفاء فوقها نقطة وحدة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u3-03-fa-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
    "type": "say",
    "text": "حرفُ الفاء له ثلاثةُ أشكال:  ف   فـ   ـفـ",
    "title": "لَهُ ثَلَاثَةُ أَشْكَالٍ",
@@ -1173,6 +1348,157 @@
     "answer": 0,
     "id": "g1ar1-fa-ex-8",
     "audio": "/lessons/1-arabic/g1t1/a1467.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t1-u3-03-fa-pop0",
+    "rounds": [
+     {
+      "q": "أيّ شيءٍ فيه صوتُ حرف الفاء؟",
+      "options": [
+       "🦋 فَرَاشَةٌ",
+       "🐝 نَحْلَةٌ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "استمع: أيّ مقطعٍ سمعت؟",
+      "options": [
+       "فَ",
+       "فُ",
+       "فِ"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "أيّ مقطعٍ طويل؟",
+      "options": [
+       "فَ",
+       "فَا"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "المس حرف الفاء",
+      "options": [
+       "ق",
+       "ف",
+       "غ",
+       "ع"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "استمع إلى «فَرَاشَةٌ». ما حركة حرف الفاء فيها؟",
+      "options": [
+       "ـَ",
+       "ـُ",
+       "ـِ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-arabic-t1-u3-03-fa-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "في كلمة «دَفْتَرٌ» حرف الفاء ساكن",
+      "b": 0
+     },
+     {
+      "t": "في كلمة «فَانُوسٌ» حرف الفاء ساكن",
+      "b": 1
+     },
+     {
+      "t": "في كلمة «مِفْتَاحٌ» حرف الفاء ساكن",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-arabic-t1-u3-03-fa-spell2",
+    "lang": "ar",
+    "words": [
+     {
+      "w": "فُطْرٌ",
+      "e": "🍄"
+     },
+     {
+      "w": "قُفْلٌ",
+      "e": "🔒"
+     },
+     {
+      "w": "هَاتِفٌ",
+      "e": "📱"
+     },
+     {
+      "w": "فَرَاشَةٌ",
+      "e": "🦋"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t1-u3-03-fa-sayit3",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "فُطْرٌ",
+      "e": "🍄"
+     },
+     {
+      "t": "قُفْلٌ",
+      "e": "🔒"
+     },
+     {
+      "t": "هَاتِفٌ",
+      "e": "📱"
+     },
+     {
+      "t": "فَرَاشَةٌ",
+      "e": "🦋"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {

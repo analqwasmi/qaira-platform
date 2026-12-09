@@ -1,0 +1,1172 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يصف إمكانية وقوع حدث: أكيد، ممكن، مستحيل"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! إذا سحبت حبّة حلوى من الكيس وإنت مغمّض، شو بيطلع معك؟ أكيد؟ ممكن؟ ولّا مستحيل؟ يلّا نشوف!",
+   "title": "أَكيدٌ، مُمْكِنٌ، مُسْتَحيلٌ",
+   "emoji": "🍬",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: كيس الملبّس",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "جبتلكم ملبّس! غمّضوا عيونكم، وكل واحد يسحب حبّة من الكيس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🍬",
+      "t": "أسحبُ من دونِ أن أنظر"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u12-05-certain-possible-impossible-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بدّي شوكولاتة! أكيد رح تطلع معي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u12-05-certain-possible-impossible-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "أكيد؟ يمكن ما في شوكولاتة أصلاً بالكيس!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u12-05-certain-possible-impossible-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! لمّا نسحب من كيس بدون ما نشوف: إذا كل اللي بالكيس من النوع اللي بدّنا ياه: أكيد. إذا بعضه: ممكن. وإذا ولا وحدة: مستحيل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 15,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أكيد: كلُّها منه",
+       "ممكن: بعضُها منه",
+       "مستحيل: لا شيءَ منه"
+      ],
+      "e": "🎒"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u12-05-certain-possible-impossible-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الكيس الأوّل كلّه فراولة: سحب فراولة أكيد. التاني فيه ليمونة وحدة: سحب الليمون ممكن. والتالت ما فيه ولا فراولة: سحبها مستحيل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 24,
+     "stop": {
+      "type": "choice",
+      "prompt": "الكيسُ فيه 🍓🍓🍋🍫. اختيارُ 🍋…",
+      "options": [
+       {
+        "text": "أكيد"
+       },
+       {
+        "text": "ممكن"
+       },
+       {
+        "text": "مستحيل"
+       }
+      ],
+      "answer": 1,
+      "id": "g3ma2-chance-explore-1"
+     },
+     "prop": {
+      "kind": "bags",
+      "bags": [
+       {
+        "items": [
+         "🍓",
+         "🍓",
+         "🍓",
+         "🍓"
+        ],
+        "pick": "🍓"
+       },
+       {
+        "items": [
+         "🍓",
+         "🍋",
+         "🍫",
+         "🍓"
+        ],
+        "pick": "🍋"
+       },
+       {
+        "items": [
+         "🍫",
+         "🍫",
+         "🍋",
+         "🍋"
+        ],
+        "pick": "🍓"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u12-05-certain-possible-impossible-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وهلّق كرات ملوّنة: كيس كلّه أخضر: سحب الأزرق مستحيل. وكيس كلّه أصفر: سحب الأصفر أكيد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 17,
+     "stop": {
+      "type": "choice",
+      "prompt": "الكيسُ فيه 🟡🟡🟡🟡. اختيارُ 🟠…",
+      "options": [
+       {
+        "text": "أكيد"
+       },
+       {
+        "text": "ممكن"
+       },
+       {
+        "text": "مستحيل"
+       }
+      ],
+      "answer": 2,
+      "id": "g3ma2-chance-check-2"
+     },
+     "prop": {
+      "kind": "bags",
+      "bags": [
+       {
+        "items": [
+         "🟢",
+         "🟢",
+         "🟢"
+        ],
+        "pick": "🔵"
+       },
+       {
+        "items": [
+         "🟡",
+         "🟡",
+         "🟡"
+        ],
+        "pick": "🟡"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u12-05-certain-possible-impossible-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تحدّي: بدّنا كيس فيه 3 مكعّبات، وسحب الأزرق ممكن. لازم نحطّ أزرق واحد على الأقلّ، بس مش كلّهم أزرق.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ كيسٍ يجعلُ اختيارَ 🟦 ممكناً (لا أكيداً)؟",
+      "options": [
+       {
+        "text": "🟦🟥🟥"
+       },
+       {
+        "text": "🟦🟦🟦"
+       },
+       {
+        "text": "🟥🟥🟨"
+       }
+      ],
+      "answer": 0,
+      "id": "g3ma2-chance-f1"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "ممكن: 🟦 🟥 🟥",
+       "أكيد: 🟦 🟦 🟦",
+       "مستحيل: 🟥 🟥 🟨"
+      ],
+      "e": "🧩"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u12-05-certain-possible-impossible-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: أكيد يعني أكيد بيصير، ممكن يعني يمكن يصير، ومستحيل يعني أبداً ما بيصير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أكيد · ممكن · مستحيل"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u12-05-certain-possible-impossible-08"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "طلعتلي ملبّسة بيضا… ما في شوكولاتة بالكيس أصلاً!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u12-05-certain-possible-impossible-09"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "يعني الشوكولاتة كانت مستحيلة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u12-05-certain-possible-impossible-10"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "وهاد كيس تاني كلّه فراولة: هلّق الفراولة أكيد!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "fm-g3-math-t2-u12-05-certain-possible-impossible-11"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "كيس الحلو",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "بالكيس حلو أحمر بس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u12-05-certain-possible-impossible-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "أكيد بسحب أحمر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍬",
+      "t": "أكيد · ممكن · مستحيل"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u12-05-certain-possible-impossible-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ومستحيل أسحب أزرق!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u12-05-certain-possible-impossible-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "سحب أزرق؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "سحبُ حلوى زرقاء",
+      "options": [
+       {
+        "text": "مستحيل"
+       },
+       {
+        "text": "أكيد"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-matht2-u12-05-certain-possible-impossible-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u12-05-certain-possible-impossible-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "احتمالات حلوة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g3-math-t2-u12-05-certain-possible-impossible-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "title": "أكيد، ممكن، مستحيل",
+   "text": "أكيد: كلُّ ما في الكيسِ منه. ممكن: بعضُه. مستحيل: لا شيءَ منه.",
+   "emoji": "🎒"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "اختيارُ 🔴 من الكيس:",
+    "options": [
+     {
+      "text": "أكيد"
+     },
+     {
+      "text": "ممكن"
+     },
+     {
+      "text": "مستحيل"
+     }
+    ],
+    "answer": 0,
+    "bag": {
+     "items": [
+      "🔴",
+      "🔴",
+      "🔴",
+      "🔴",
+      "🔴"
+     ],
+     "pick": "🔴"
+    },
+    "id": "g3ma2-chance-learn-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "اختيارُ 🔴 من الكيس:",
+    "options": [
+     {
+      "text": "أكيد"
+     },
+     {
+      "text": "ممكن"
+     },
+     {
+      "text": "مستحيل"
+     }
+    ],
+    "answer": 1,
+    "bag": {
+     "items": [
+      "🔴",
+      "🔵",
+      "🟢",
+      "🟡",
+      "🔴"
+     ],
+     "pick": "🔴"
+    },
+    "id": "g3ma2-chance-learn-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "اختيارُ 🔴 من الكيس:",
+    "options": [
+     {
+      "text": "أكيد"
+     },
+     {
+      "text": "ممكن"
+     },
+     {
+      "text": "مستحيل"
+     }
+    ],
+    "answer": 2,
+    "bag": {
+     "items": [
+      "🔵",
+      "🔵",
+      "🟢",
+      "🟡",
+      "🔵"
+     ],
+     "pick": "🔴"
+    },
+    "id": "g3ma2-chance-learn-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "الكيسُ فيه 🟣🟣🟣🟣🟣. اختيارُ 🟣…",
+    "options": [
+     {
+      "text": "أكيد"
+     },
+     {
+      "text": "ممكن"
+     },
+     {
+      "text": "مستحيل"
+     }
+    ],
+    "answer": 0,
+    "bag": {
+     "items": [
+      "🟣",
+      "🟣",
+      "🟣",
+      "🟣",
+      "🟣"
+     ],
+     "pick": "🟣"
+    },
+    "id": "g3ma2-chance-talk-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أحوّطُ الكلمةَ المناسبة: أكيد، ممكن، مستحيل.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "اختيارُ 🟣 من الكيسِ المجاور:",
+    "options": [
+     {
+      "text": "أكيد"
+     },
+     {
+      "text": "ممكن"
+     },
+     {
+      "text": "مستحيل"
+     }
+    ],
+    "answer": 1,
+    "bag": {
+     "items": [
+      "🔵",
+      "🔵",
+      "🔵",
+      "🟣"
+     ],
+     "pick": "🟣"
+    },
+    "id": "g3ma2-chance-check-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "اختيارُ 🟢 من الكيسِ المجاور:",
+    "options": [
+     {
+      "text": "أكيد"
+     },
+     {
+      "text": "ممكن"
+     },
+     {
+      "text": "مستحيل"
+     }
+    ],
+    "answer": 1,
+    "bag": {
+     "items": [
+      "🟢",
+      "🔵",
+      "🔴",
+      "🟡"
+     ],
+     "pick": "🟢"
+    },
+    "id": "g3ma2-chance-check-3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "التفكيرُ المنطقيّ: أرسمُ 3 مربّعاتٍ في كلِّ كيسٍ وألوّنُها لكي تكونَ الجملةُ صحيحة.",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🎨"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bagfill",
+    "prompt": "من الأكيدِ اختيارُ مربّعٍ أحمر 🟥",
+    "n": 3,
+    "palette": [
+     "🟥",
+     "🟦",
+     "🟨"
+    ],
+    "pick": "🟥",
+    "rule": "certain",
+    "id": "g3ma2-chance-problem-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bagfill",
+    "prompt": "من الممكنِ اختيارُ مربّعٍ أزرق 🟦",
+    "n": 3,
+    "palette": [
+     "🟥",
+     "🟦",
+     "🟨"
+    ],
+    "pick": "🟦",
+    "rule": "possible",
+    "id": "g3ma2-chance-problem-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bagfill",
+    "prompt": "من المستحيلِ اختيارُ مربّعٍ أصفر 🟨",
+    "n": 3,
+    "palette": [
+     "🟥",
+     "🟦",
+     "🟨"
+    ],
+    "pick": "🟨",
+    "rule": "impossible",
+    "id": "g3ma2-chance-problem-3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "اختيارُ 🔵 من الكيس:",
+    "options": [
+     {
+      "text": "أكيد"
+     },
+     {
+      "text": "ممكن"
+     },
+     {
+      "text": "مستحيل"
+     }
+    ],
+    "answer": 1,
+    "bag": {
+     "items": [
+      "🔴",
+      "🔴",
+      "🔵"
+     ],
+     "pick": "🔵"
+    },
+    "id": "g3ma2-chance-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "اختيارُ 🟢 من الكيس:",
+    "options": [
+     {
+      "text": "أكيد"
+     },
+     {
+      "text": "ممكن"
+     },
+     {
+      "text": "مستحيل"
+     }
+    ],
+    "answer": 0,
+    "bag": {
+     "items": [
+      "🟢",
+      "🟢",
+      "🟢"
+     ],
+     "pick": "🟢"
+    },
+    "id": "g3ma2-chance-ex-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "اختيارُ 🔴 من الكيس:",
+    "options": [
+     {
+      "text": "أكيد"
+     },
+     {
+      "text": "ممكن"
+     },
+     {
+      "text": "مستحيل"
+     }
+    ],
+    "answer": 2,
+    "bag": {
+     "items": [
+      "🟡",
+      "🔵",
+      "🔵"
+     ],
+     "pick": "🔴"
+    },
+    "id": "g3ma2-chance-ex-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "اختيارُ 🔴 من الكيس:",
+    "options": [
+     {
+      "text": "أكيد"
+     },
+     {
+      "text": "ممكن"
+     },
+     {
+      "text": "مستحيل"
+     }
+    ],
+    "answer": 1,
+    "bag": {
+     "items": [
+      "🟣",
+      "🔴",
+      "🟣",
+      "🔴"
+     ],
+     "pick": "🔴"
+    },
+    "id": "g3ma2-chance-ex-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "إذا كانتْ كلُّ الكراتِ في الكيسِ زرقاء، فمن المستحيلِ اختيارُ كرةٍ زرقاء.",
+    "answer": false,
+    "explain": "بل من الأكيد.",
+    "id": "g3ma2-chance-ex-5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bagfill",
+    "prompt": "أملأُ الكيسَ بـ 4 كراتٍ لكي يكونَ اختيارُ 🟢 ممكناً",
+    "n": 4,
+    "palette": [
+     "🔴",
+     "🟢",
+     "🔵"
+    ],
+    "pick": "🟢",
+    "rule": "possible",
+    "id": "g3ma2-chance-ex-6"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار أكيد، ممكن، مستحيل",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "اختيارُ 🔴 من 🔵🟢🟡:",
+     "options": [
+      {
+       "text": "أكيد"
+      },
+      {
+       "text": "ممكن"
+      },
+      {
+       "text": "مستحيل"
+      }
+     ],
+     "answer": 2,
+     "bag": {
+      "items": [
+       "🔵",
+       "🟢",
+       "🟡"
+      ],
+      "pick": "🔴"
+     },
+     "id": "g3ma2-chance-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "اختيارُ 🟡 من 🟡🟡🟡:",
+     "options": [
+      {
+       "text": "أكيد"
+      },
+      {
+       "text": "ممكن"
+      },
+      {
+       "text": "مستحيل"
+      }
+     ],
+     "answer": 0,
+     "bag": {
+      "items": [
+       "🟡",
+       "🟡",
+       "🟡"
+      ],
+      "pick": "🟡"
+     },
+     "id": "g3ma2-chance-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "اختيارُ 🔵 من 🔵🔴🔵:",
+     "options": [
+      {
+       "text": "أكيد"
+      },
+      {
+       "text": "ممكن"
+      },
+      {
+       "text": "مستحيل"
+      }
+     ],
+     "answer": 1,
+     "bag": {
+      "items": [
+       "🔵",
+       "🔴",
+       "🔵"
+      ],
+      "pick": "🔵"
+     },
+     "id": "g3ma2-chance-quiz-3"
+    },
+    {
+     "type": "bagfill",
+     "prompt": "من المستحيلِ اختيارُ 🔴",
+     "n": 3,
+     "palette": [
+      "🔴",
+      "🔵",
+      "🟢"
+     ],
+     "pick": "🔴",
+     "rule": "impossible",
+     "id": "g3ma2-chance-quiz-4"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "أضعُ لطفلي 4 مكعّباتٍ لونُها أحمرُ في كيس، ثمّ أطلبُ إليه تحديدَ ما إذا كانَ من الأكيدِ أم من الممكنِ أم من المستحيلِ اختيارُ مكعّبٍ أخضر.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: أضعُ لطفلي 4 مكعّباتٍ لونُها أحمرُ في كيس، ثمّ أطلبُ إليه تحديدَ ما إذا كانَ من الأكيدِ أم من الممكنِ أم من المستحيلِ اختيارُ مكعّبٍ أخضر."
+  }
+ ],
+ "practiced": true
+}

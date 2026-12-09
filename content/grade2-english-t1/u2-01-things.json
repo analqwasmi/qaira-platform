@@ -1,0 +1,675 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Name ten school things.",
+  "Say: This is my … / These are my …"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلاً! يلّا نفتح شنطة المدرسة، شو فيها؟",
+   "title": "My school things",
+   "emoji": "🎒"
+  },
+  {
+   "type": "anim",
+   "title": "Video: My school things",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "My school bag",
+     "say": "Laila فتحت شنطتها: Laila opens her school bag.",
+     "emoji": "🎒",
+     "dialect": "jo"
+    },
+    {
+     "kind": "word",
+     "emoji": "✏️",
+     "text": "pencil",
+     "say": "هاد قلمي الرصاص: This is my pencil."
+    },
+    {
+     "kind": "word",
+     "emoji": "📏",
+     "text": "ruler",
+     "say": "وهاي مسطرتي: This is my ruler.",
+     "stop": {
+      "id": "g2en1-sch1-v1",
+      "type": "choice",
+      "prompt": "📏 This is my …",
+      "options": [
+       {
+        "text": "ruler"
+       },
+       {
+        "text": "pen"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "word",
+     "emoji": "🖍️",
+     "text": "crayons",
+     "say": "وهدول ألواني، لأنهم كثار منقول these: These are my crayons."
+    },
+    {
+     "kind": "word",
+     "emoji": "✂️",
+     "text": "scissors",
+     "say": "وهاد مقصّي، كلمة scissors دايماً جمع: These are my scissors.",
+     "stop": {
+      "id": "g2en1-sch1-v2",
+      "type": "choice",
+      "prompt": "✂️ These are my …",
+      "options": [
+       {
+        "text": "scissors"
+       },
+       {
+        "text": "books"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "My pencil case",
+     "say": "وهاي مقلمتي، لونها بنفسجي: And this is my pencil case. It's purple!",
+     "emoji": "👝"
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "شاطر! يلّا نصنّف: this ولّا these؟",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "تجهيز الشنطة",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "يلّا نجهّز أغراض المدرسة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-english-t1-u2-01-things-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "This is my pencil.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✏️",
+      "t": "This is my pencil."
+     },
+     "dialect": "jo",
+     "id": "lf-g2-english-t1-u2-01-things-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "And this is my ruler! وهاي ممحاتي: my rubber.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g2-english-t1-u2-01-things-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "شو يعني ruler؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What is a ruler?",
+      "options": [
+       {
+        "text": "مسطرة"
+       },
+       {
+        "text": "ممحاة"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-englisht1-u2-01-things-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g2-english-t1-u2-01-things-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "كلشي جاهز!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g2-english-t1-u2-01-things-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "bag 🎒   book 📘   pencil case 👝   pen 🖊️   pencil ✏️\ncrayon 🖍️   ruler 📏   pencil sharpener 🔧   eraser 🧽   scissors ✂️",
+   "title": "School things",
+   "emoji": "✏️",
+   "say": "أغراض المدرسة: bag, book, pencil case, pen, pencil. crayon, ruler, pencil sharpener, eraser, scissors"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "✏️🔧 What's this?",
+    "options": [
+     {
+      "text": "pencil sharpener"
+     },
+     {
+      "text": "eraser"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-sch1-sharp"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "👝 What's this?",
+    "options": [
+     {
+      "text": "pencil case"
+     },
+     {
+      "text": "bag"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-sch1-case"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "✂️ What's this?",
+    "options": [
+     {
+      "text": "scissors"
+     },
+     {
+      "text": "ruler"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-sch1-scis"
+   }
+  },
+  {
+   "type": "say",
+   "text": "This is my pencil. ☝️\nThese are my crayons. 🖐️",
+   "title": "This is / These are",
+   "emoji": "👆",
+   "say": "لإشي واحد منقول This: This is my pencil. ولأكثر من واحد منقول These: These are my crayons."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🖍️🖍️🖍️",
+    "options": [
+     {
+      "text": "These are my crayons."
+     },
+     {
+      "text": "This is my crayons."
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-sch1-these"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "📏",
+    "options": [
+     {
+      "text": "This is my ruler."
+     },
+     {
+      "text": "These are my ruler."
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-sch1-this"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: This is or These are?",
+   "say": "One thing or many things? Sort the pictures.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "One or many? Look again!",
+    "bag": "This is my bag.",
+    "ruler": "This is my ruler.",
+    "book": "This is my book.",
+    "pens": "These are my pens.",
+    "crayons": "These are my crayons.",
+    "scissors": "These are my scissors."
+   },
+   "tasks": [
+    {
+     "id": "this",
+     "t": "This is my …"
+    },
+    {
+     "id": "these",
+     "t": "These are my …"
+    }
+   ],
+   "bins": [
+    {
+     "id": "this",
+     "e": "☝️",
+     "t": "This is my …"
+    },
+    {
+     "id": "these",
+     "e": "🖐️",
+     "t": "These are my …"
+    }
+   ],
+   "items": [
+    {
+     "id": "bag",
+     "e": "🎒",
+     "t": "bag",
+     "bin": "this"
+    },
+    {
+     "id": "ruler",
+     "e": "📏",
+     "t": "ruler",
+     "bin": "this"
+    },
+    {
+     "id": "book",
+     "e": "📘",
+     "t": "book",
+     "bin": "this"
+    },
+    {
+     "id": "pens",
+     "e": "🖊️🖊️",
+     "t": "pens",
+     "bin": "these"
+    },
+    {
+     "id": "crayons",
+     "e": "🖍️🖍️🖍️",
+     "t": "crayons",
+     "bin": "these"
+    },
+    {
+     "id": "scissors",
+     "e": "✂️",
+     "t": "scissors",
+     "bin": "these"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete.",
+    "sentence": "___ are my pens.",
+    "options": [
+     "These",
+     "This"
+    ],
+    "answer": 0,
+    "id": "g2en1-sch1-fill"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make the word: desk",
+    "items": [
+     "d",
+     "e",
+     "s",
+     "k"
+    ],
+    "id": "g2en1-sch1-spell"
+   }
+  },
+  {
+   "type": "say",
+   "text": "ممتاز! فرجي صاحبك أغراضك وقول: This is my …",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g2-english-t1-u2-01-things-pop0",
+    "rounds": [
+     {
+      "q": "✏️🔧 What's this?",
+      "options": [
+       "pencil sharpener",
+       "eraser"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "👝 What's this?",
+      "options": [
+       "pencil case",
+       "bag"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "✂️ What's this?",
+      "options": [
+       "scissors",
+       "ruler"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🖍️🖍️🖍️",
+      "options": [
+       "These are my crayons.",
+       "This is my crayons."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "📏",
+      "options": [
+       "This is my ruler.",
+       "These are my ruler."
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g2-english-t1-u2-01-things-spell1",
+    "lang": "en",
+    "words": [
+     {
+      "w": "pencil",
+      "e": "✏️"
+     },
+     {
+      "w": "ruler",
+      "e": "📏"
+     },
+     {
+      "w": "crayons",
+      "e": "🖍️"
+     },
+     {
+      "w": "scissors",
+      "e": "✂️"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g2-english-t1-u2-01-things-sayit2",
+    "lang": "en",
+    "items": [
+     {
+      "t": "pencil",
+      "e": "✏️"
+     },
+     {
+      "t": "ruler",
+      "e": "📏"
+     },
+     {
+      "t": "crayons",
+      "e": "🖍️"
+     },
+     {
+      "t": "scissors",
+      "e": "✂️"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: Where's my pen? This is my …",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🧽 What's this?",
+     "options": [
+      {
+       "text": "an eraser"
+      },
+      {
+       "text": "a pen"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-sch1-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "___ is my bag.",
+     "options": [
+      {
+       "text": "This"
+      },
+      {
+       "text": "These"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-sch1-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "These are my …",
+     "options": [
+      {
+       "text": "pencils"
+      },
+      {
+       "text": "pencil"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-sch1-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "✂️ are …",
+     "options": [
+      {
+       "text": "scissors"
+      },
+      {
+       "text": "crayons"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-sch1-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "📘 This is my book.",
+     "answer": true,
+     "id": "g2en1-sch1-quiz-5"
+    }
+   ]
+  }
+ ]
+}

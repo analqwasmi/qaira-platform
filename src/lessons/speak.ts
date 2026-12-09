@@ -6,18 +6,54 @@ export function stopSpeaking() {
   if (typeof window !== "undefined") window.speechSynthesis?.cancel();
 }
 
+/** Splits a line into runs by script, so Arabic explanation and the English words inside it are each read in their own
+ *  language ("هاي اسمها apple، يعني تفّاحة" → ar, en, ar). Digits and punctuation stay with the run they sit in. */
+export function splitLang(text: string, base: "ar" | "en"): { t: string; lang: "ar" | "en"; at: number }[] {
+  const out: { t: string; lang: "ar" | "en"; at: number }[] = [];
+  let cur: { t: string; lang: "ar" | "en" | null; at: number } = { t: "", lang: null, at: 0 };
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    const k: "ar" | "en" | null = /[A-Za-z]/.test(c) ? "en" : /[\u0600-\u06FF\u0750-\u077F]/.test(c) ? "ar" : null;
+    if (k && cur.lang && k !== cur.lang) {
+      // a trailing space or comma belongs to the run before; the new run starts at this letter
+      out.push({ t: cur.t, lang: cur.lang, at: cur.at }); cur = { t: "", lang: k, at: i };
+    }
+    if (k && !cur.lang) cur.lang = k;
+    cur.t += c;
+  }
+  if (cur.t) out.push({ t: cur.t, lang: cur.lang ?? base, at: cur.at });
+  return out.filter((x) => /[\p{L}\p{N}]/u.test(x.t));
+}
+
+const voiceFor = (lang: "ar" | "en") => window.speechSynthesis.getVoices().find((x) => x.lang.toLowerCase().startsWith(lang));
+
+/** Reads a line with the device voice, switching between Arabic and English voices inside it. Returns a stop function. */
+export function talk(text: string, base: "ar" | "en", o: { rate?: number; pitch?: number; onEnd?: () => void; onWord?: (charIndex: number) => void } = {}): () => void {
+  if (typeof window === "undefined" || !window.speechSynthesis) { o.onEnd?.(); return () => {}; }
+  window.speechSynthesis.cancel();
+  const parts = splitLang(text, base);
+  if (!parts.length) { o.onEnd?.(); return () => {}; }
+  let stopped = false;
+  parts.forEach((p, k) => {
+    const u = new SpeechSynthesisUtterance(p.t);
+    u.lang = p.lang === "ar" ? "ar-SA" : "en-US";
+    const v = voiceFor(p.lang); if (v) u.voice = v;
+    u.rate = (o.rate ?? 0.88) * (p.lang === "en" && base === "ar" ? 0.95 : 1); if (o.pitch) u.pitch = o.pitch;
+    if (o.onWord) u.onboundary = (e) => { if (e.name === "word" || e.name === undefined) o.onWord!(p.at + e.charIndex); };
+    if (k === parts.length - 1) { u.onend = () => { if (!stopped) o.onEnd?.(); }; u.onerror = u.onend; }
+    window.speechSynthesis.speak(u);
+  });
+  return () => { stopped = true; window.speechSynthesis.cancel(); };
+}
+
 /** Plays a recorded clip when there is one, otherwise reads the text with the device voice. */
 export function speak(text: string | undefined, lang: "ar" | "en", audio?: string) {
   if (typeof window === "undefined") return;
   stopSpeaking();
+  if (audio && text) return clipOr(audio, text, lang);   // a clip not recorded yet falls back to the device voice
   if (audio) { current = new Audio(audio); current.play().catch(() => {}); return; }
-  if (!text || !window.speechSynthesis) return;
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = lang === "ar" ? "ar-SA" : "en-US";
-  const v = window.speechSynthesis.getVoices().find((x) => x.lang.toLowerCase().startsWith(lang));
-  if (v) u.voice = v;
-  u.rate = 0.88;
-  window.speechSynthesis.speak(u);
+  if (!text) return;
+  talk(text, lang);
 }
 
 /** Plays a recorded clip; if it can't be loaded, falls back to the device voice. */
@@ -38,8 +74,11 @@ const PRAISE_TTS = { ar: ["أحسنت!", "رائع!", "ممتاز!", "برافو
 const RETRY_TTS = { ar: ["حاول مرة أخرى", "قرّبت! جرّب مرة ثانية"], en: ["Try again", "Almost! Have another go"] };
 const pick = <T,>(a: T[]) => a[Math.floor(Math.random() * a.length)];
 export function feedback(ok: boolean, lang: "ar" | "en") {
+  if (lang !== "ar") {   // English lessons: en-praise-1..4 / en-retry-1..2, the same lines as PRAISE_TTS.en / RETRY_TTS.en
+    const k = Math.floor(Math.random() * (ok ? PRAISE_TTS.en.length : RETRY_TTS.en.length));
+    return clipOr(`/lessons/_shared/en-${ok ? "praise" : "retry"}-${k + 1}.mp3`, (ok ? PRAISE_TTS.en : RETRY_TTS.en)[k], lang);
+  }
   const text = pick(ok ? PRAISE_TTS[lang] : RETRY_TTS[lang]);
-  if (lang !== "ar") return speak(text, lang);
   const n = 1 + Math.floor(Math.random() * (ok ? PRAISE : RETRY));
   clipOr(`/lessons/_shared/${ok ? "praise" : "retry"}-${n}.mp3`, text, lang);
 }

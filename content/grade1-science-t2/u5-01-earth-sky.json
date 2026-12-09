@@ -1,0 +1,689 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يصف شكل الأرض ويعلّل تسميتها كوكب الحياة.",
+  "يبيّن فائدة الشمس للكائنات الحيّة.",
+  "يقارن بين الشمس والأرض والقمر."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا يا عالِم! ليش الأرض كوكب مناسب للحياة؟ يلّا نطلع على الفضاء ونكتشف!",
+   "title": "عُلُومُ الْأَرْضِ وَالْفَضَاءِ",
+   "emoji": "🌍",
+   "dialect": "jo",
+   "audio": "/lessons/1-science/g1t2/s0178.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: الأرض والسماء",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "الأرض والسماء",
+     "say": "يلّا نطلع على الفضاء!",
+     "emoji": "🎬",
+     "dialect": "jo",
+     "audio": "/lessons/1-science/g1t2/s0179.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "الأرض",
+     "say": "الأرضُ كوكبُنا، شكلُه كرويّ، وعليه الماءُ والهواء؛ لذلك يُسمّى كوكبَ الحياة.",
+     "emoji": "🌍",
+     "stop": {
+      "id": "g1sc2-sky-v1",
+      "type": "choice",
+      "prompt": "ما شكلُ الأرض؟",
+      "options": [
+       {
+        "text": "كُرَوِيٌّ",
+        "audio": "/lessons/1-science/g1t2/s0184.mp3"
+       },
+       {
+        "text": "مُرَبَّعٌ",
+        "audio": "/lessons/1-science/g1t2/s0185.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-science/g1t2/s0183.mp3"
+     },
+     "audio": "/lessons/1-science/g1t2/s0180.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "الشمس",
+     "say": "الشمسُ نجمٌ كرويّ، يمدُّ الأرضَ بالضوءِ والحرارة.",
+     "emoji": "☀️",
+     "audio": "/lessons/1-science/g1t2/s0181.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "القمر",
+     "say": "القمرُ كرويّ، أصغرُ من الأرض، ويدورُ حولَها، ونراهُ غالباً في الليل.",
+     "emoji": "🌕",
+     "stop": {
+      "id": "g1sc2-sky-v2",
+      "type": "choice",
+      "prompt": "متى يظهرُ القمرُ غالباً؟",
+      "options": [
+       {
+        "emoji": "🌙",
+        "text": "فِي اللَّيْلِ",
+        "audio": "/lessons/1-science/g1t2/s0187.mp3"
+       },
+       {
+        "emoji": "☀️",
+        "text": "فِي النَّهَارِ",
+        "audio": "/lessons/1-science/g1t2/s0188.mp3"
+       }
+      ],
+      "answer": 0,
+      "audio": "/lessons/1-science/g1t2/s0186.mp3"
+     },
+     "audio": "/lessons/1-science/g1t2/s0182.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "برافو عليك!",
+     "say": "برافو! يلّا نجرّب بالمختبر.",
+     "emoji": "👏",
+     "dialect": "jo",
+     "audio": "/lessons/1-science/g1t2/s0007.mp3"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "سهرة عالسطح",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "طلعنا عالسطح نتفرّج عالسما بالليل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-science-t2-u5-01-earth-sky-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "هداك القمر! بيضوّي من ضوء الشمس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌙",
+      "t": "القمر"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-science-t2-u5-01-earth-sky-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "والشمس نجم كبير، والأرض كوكبنا الكروي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-science-t2-u5-01-earth-sky-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "شو شكل الأرض؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ما شكلُ الأرض؟",
+      "options": [
+       {
+        "text": "كرويّ"
+       },
+       {
+        "text": "مربّع"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-sciencet2-u5-01-earth-sky-1"
+     },
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g1-science-t2-u5-01-earth-sky-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "سبحان الله! سما حلوة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-science-t2-u5-01-earth-sky-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "خلقَ اللهُ تعالى الأرضَ، وأوجدَ الصخورَ والمياهَ والهواءَ والشمسَ والقمر؛ لنتمكّنَ من العيشِ عليها.",
+   "title": "الْفِكْرَةُ الْعَامَّةُ",
+   "emoji": "💡",
+   "audio": "/lessons/1-science/g1t2/s0189.mp3"
+  },
+  {
+   "type": "say",
+   "text": "الأرضُ هي الكوكبُ الذي نعيشُ عليه، وشكلُه كرويّ. يوجدُ الماءُ والهواءُ على الأرض؛ لذلك يُسمّى كوكبَ الحياة.",
+   "title": "مَا الْأَرْضُ؟",
+   "emoji": "🌍",
+   "audio": "/lessons/1-science/g1t2/s0190.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما شكلُ الأرض؟",
+    "options": [
+     {
+      "emoji": "⚪",
+      "text": "كُرَوِيٌّ",
+      "audio": "/lessons/1-science/g1t2/s0184.mp3"
+     },
+     {
+      "emoji": "⬜",
+      "text": "مُرَبَّعٌ",
+      "audio": "/lessons/1-science/g1t2/s0185.mp3"
+     },
+     {
+      "emoji": "🔺",
+      "text": "مُثَلَّثٌ",
+      "audio": "/lessons/1-science/g1t2/s0191.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1sc2-sky-shape",
+    "audio": "/lessons/1-science/g1t2/s0183.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "لماذا تُسمّى الأرضُ كوكبَ الحياة؟",
+    "options": [
+     {
+      "text": "لِوُجُودِ الْمَاءِ وَالْهَوَاءِ عَلَيْهَا",
+      "audio": "/lessons/1-science/g1t2/s0193.mp3"
+     },
+     {
+      "text": "لِأَنَّهَا كَبِيرَةٌ",
+      "audio": "/lessons/1-science/g1t2/s0194.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1sc2-sky-life",
+    "audio": "/lessons/1-science/g1t2/s0192.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "عندما ننظرُ إلى السماءِ فإنّنا نرى الشمسَ ونجوماً أخرى. الشمسُ كغيرِها من النجومِ كرويّةُ الشكل، وتُصدرُ الضوء.\nتمدُّ الشمسُ الأرضَ بالضوءِ والحرارةِ اللازمينِ للكائناتِ الحيّة.",
+   "title": "مَاذَا يُوجَدُ فِي السَّمَاءِ؟",
+   "emoji": "☀️",
+   "audio": "/lessons/1-science/g1t2/s0195.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ماذا نستفيدُ من الشمس؟",
+    "options": [
+     {
+      "emoji": "☀️",
+      "text": "الضَّوْءَ وَالْحَرَارَةَ",
+      "audio": "/lessons/1-science/g1t2/s0197.mp3"
+     },
+     {
+      "emoji": "💧",
+      "text": "الْمَاءَ",
+      "audio": "/lessons/1-science/g1t2/s0198.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1sc2-sky-sun",
+    "audio": "/lessons/1-science/g1t2/s0196.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "ونرى في السماءِ القمر، وهو كرويُّ الشكل، أصغرُ من الأرض، ويدورُ حولَها. يظهرُ القمرُ غالباً في الليل.",
+   "title": "الْقَمَرُ",
+   "emoji": "🌕",
+   "audio": "/lessons/1-science/g1t2/s0199.mp3"
+  },
+  {
+   "type": "lab",
+   "kind": "sky",
+   "title": "مختبري: الأرضُ والشمسُ والقمر",
+   "say": "شاهدِ الأرضَ تدورُ حولَ الشمس، والقمرَ يدورُ حولَ الأرض. المسْ كلَّ واحدٍ منها.",
+   "msgs": {
+    "sun": "الشمسُ نجمٌ كرويُّ الشكل، يمدُّ الأرضَ بالضوءِ والحرارة.",
+    "earth": "الأرضُ كوكبُنا، شكلُها كرويّ، وعليها الماءُ والهواء.",
+    "moon": "القمرُ كرويُّ الشكل، أصغرُ من الأرض، ويدورُ حولَها."
+   },
+   "tasks": [
+    {
+     "id": "sun",
+     "t": "الشمس"
+    },
+    {
+     "id": "earth",
+     "t": "الأرض"
+    },
+    {
+     "id": "moon",
+     "t": "القمر"
+    }
+   ],
+   "audio": "/lessons/1-science/g1t2/s0200.mp3",
+   "msgsAudio": {
+    "sun": "/lessons/1-science/g1t2/s0201.mp3",
+    "earth": "/lessons/1-science/g1t2/s0202.mp3",
+    "moon": "/lessons/1-science/g1t2/s0203.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "صِلِ المفهومَ بالصورة",
+    "pairs": [
+     [
+      "الشَّمْسُ",
+      "☀️"
+     ],
+     [
+      "الْأَرْضُ",
+      "🌍"
+     ],
+     [
+      "الْقَمَرُ",
+      "🌕"
+     ]
+    ],
+    "id": "g1sc2-sky-terms",
+    "audio": "/lessons/1-science/g1t2/s0030.mp3",
+    "pairsAudio": [
+     [
+      "/lessons/1-science/g1t2/s0204.mp3",
+      null
+     ],
+     [
+      "/lessons/1-science/g1t2/s0205.mp3",
+      null
+     ],
+     [
+      "/lessons/1-science/g1t2/s0206.mp3",
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّهما أصغر؟",
+    "options": [
+     {
+      "emoji": "🌕",
+      "text": "الْقَمَرُ",
+      "audio": "/lessons/1-science/g1t2/s0206.mp3"
+     },
+     {
+      "emoji": "🌍",
+      "text": "الْأَرْضُ",
+      "audio": "/lessons/1-science/g1t2/s0205.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1sc2-sky-moon-1",
+    "audio": "/lessons/1-science/g1t2/s0207.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "حولَ أيِّ شيءٍ يدورُ القمر؟",
+    "options": [
+     {
+      "emoji": "🌍",
+      "text": "حَوْلَ الْأَرْضِ",
+      "audio": "/lessons/1-science/g1t2/s0209.mp3"
+     },
+     {
+      "emoji": "⭐",
+      "text": "حَوْلَ النُّجُومِ",
+      "audio": "/lessons/1-science/g1t2/s0210.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1sc2-sky-moon-2",
+    "audio": "/lessons/1-science/g1t2/s0208.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما وجهُ الشبهِ بين الشمسِ والأرضِ والقمر؟",
+    "options": [
+     {
+      "text": "كُلُّهَا كُرَوِيَّةُ الشَّكْلِ",
+      "audio": "/lessons/1-science/g1t2/s0212.mp3"
+     },
+     {
+      "text": "كُلُّهَا تُصْدِرُ الضَّوْءَ",
+      "audio": "/lessons/1-science/g1t2/s0213.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1sc2-sky-same",
+    "audio": "/lessons/1-science/g1t2/s0211.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "الشمسُ تُصدرُ الضوء",
+    "answer": true,
+    "id": "g1sc2-sky-light",
+    "audio": "/lessons/1-science/g1t2/s0214.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "نشاط: اعمل من المعجون كرة صفرا كبيرة للشمس، وكرة زرقا أصغر للأرض. قارن بيناتهم!",
+   "title": "أَسْتَكْشِفُ",
+   "emoji": "🎨",
+   "dialect": "jo",
+   "audio": "/lessons/1-science/g1t2/s0215.mp3"
+  },
+  {
+   "type": "say",
+   "text": "برافو عليك! صرت تعرف الأرض والشمس والقمر.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🎉",
+   "dialect": "jo",
+   "audio": "/lessons/1-science/g1t2/s0216.mp3"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-science-t2-u5-01-earth-sky-pop0",
+    "rounds": [
+     {
+      "q": "ما شكلُ الأرض؟",
+      "options": [
+       "⚪ كُرَوِيٌّ",
+       "⬜ مُرَبَّعٌ",
+       "🔺 مُثَلَّثٌ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "أيُّهما أصغر؟",
+      "options": [
+       "🌕 الْقَمَرُ",
+       "🌍 الْأَرْضُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "حولَ أيِّ شيءٍ يدورُ القمر؟",
+      "options": [
+       "🌍 حَوْلَ الْأَرْضِ",
+       "⭐ حَوْلَ النُّجُومِ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "الكوكبُ الذي نعيشُ عليه:",
+      "options": [
+       "الْأَرْضُ",
+       "الْقَمَرُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "تمدُّ الشمسُ الأرضَ بـ:",
+      "options": [
+       "الضَّوْءِ وَالْحَرَارَةِ",
+       "الْهَوَاءِ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-science-t2-u5-01-earth-sky-memory1",
+    "pairs": [
+     [
+      "الشَّمْسُ",
+      "☀️"
+     ],
+     [
+      "الْأَرْضُ",
+      "🌍"
+     ],
+     [
+      "الْقَمَرُ",
+      "🌕"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: الأرض والسماء",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "الكوكبُ الذي نعيشُ عليه:",
+     "options": [
+      {
+       "text": "الْأَرْضُ",
+       "audio": "/lessons/1-science/g1t2/s0205.mp3"
+      },
+      {
+       "text": "الْقَمَرُ",
+       "audio": "/lessons/1-science/g1t2/s0206.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1sc2-sky-quiz-1",
+     "audio": "/lessons/1-science/g1t2/s0217.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "تمدُّ الشمسُ الأرضَ بـ:",
+     "options": [
+      {
+       "text": "الضَّوْءِ وَالْحَرَارَةِ",
+       "audio": "/lessons/1-science/g1t2/s0219.mp3"
+      },
+      {
+       "text": "الْهَوَاءِ",
+       "audio": "/lessons/1-science/g1t2/s0220.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1sc2-sky-quiz-2",
+     "audio": "/lessons/1-science/g1t2/s0218.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "يدورُ القمرُ حولَ:",
+     "options": [
+      {
+       "text": "الْأَرْضِ",
+       "audio": "/lessons/1-science/g1t2/s0222.mp3"
+      },
+      {
+       "text": "الشَّمْسِ فَقَطْ",
+       "audio": "/lessons/1-science/g1t2/s0223.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1sc2-sky-quiz-3",
+     "audio": "/lessons/1-science/g1t2/s0221.mp3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "القمرُ أكبرُ من الأرض",
+     "answer": false,
+     "id": "g1sc2-sky-quiz-4",
+     "audio": "/lessons/1-science/g1t2/s0224.mp3"
+    }
+   ]
+  }
+ ]
+}

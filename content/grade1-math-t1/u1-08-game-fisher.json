@@ -1,0 +1,327 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يراجع العشرات والآحاد وقراءة الأعداد"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يلّا نساعد الصيّاد! كل سمكة عليها سؤال. إذا جاوبت صح بتصطاد السمكة!",
+   "title": "لِنَلْعَبْ مَعاً: أُساعِدُ الصَّيّادَ",
+   "emoji": "🎣",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t1/m0563.mp3"
+  },
+  {
+   "type": "anim",
+   "title": "فيديو: أساعد الصيّاد",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "أساعد الصيّاد",
+     "say": "في البحيرة سمكاتٌ ملوّنة، على كلِّ سمكةٍ سؤال.",
+     "emoji": "🎣",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t1/m0564.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "ارمِ حجر النرد!",
+     "say": "نرمي حجرَ النرد، ونحلُّ سؤالَ السمكةِ التي تحملُ رقمَه.",
+     "emoji": "🎲",
+     "audio": "/lessons/1-math/g1t1/m0565.mp3"
+    },
+    {
+     "kind": "title",
+     "text": "يلّا نصطاد!",
+     "say": "يلّا نصطاد!",
+     "emoji": "🎉",
+     "dialect": "jo",
+     "audio": "/lessons/1-math/g1t1/m0566.mp3"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "صيد في العقبة",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "إحنا عند البحر بالعقبة! يلّا نلعب لعبة الصيّاد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u1-08-game-fisher-01"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "رميت حجر النرد وطلع خمسة، بصطاد السمكة رقم خمسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎲",
+      "t": "5"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u1-08-game-fisher-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "سؤال السمكة: كم عشرة بالعدد خمسين؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐟",
+      "t": "50"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "كم عشرةً في العدد 50؟",
+      "options": [
+       {
+        "text": "5"
+       },
+       {
+        "text": "50"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-matht1-u1-08-game-fisher-1"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u1-08-game-fisher-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "خمس عشرات! صدتي السمكة يا جنى.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-math-t1-u1-08-game-fisher-04"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 1  🐟  كم عشرة في العدد 75؟",
+    "answer": 7,
+    "id": "g1ma1-fisher-fish-1",
+    "audio": "/lessons/1-math/g1t1/m0567.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 2  🐠  كم عشرة في العدد 38؟",
+    "answer": 3,
+    "id": "g1ma1-fisher-fish-2",
+    "audio": "/lessons/1-math/g1t1/m0568.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🎲 3  🐡  اقرأ العدد 52",
+    "options": [
+     {
+      "text": "اثنان وخمسون",
+      "audio": "/lessons/1-math/g1t1/m0570.mp3"
+     },
+     {
+      "text": "خمسة وعشرون",
+      "audio": "/lessons/1-math/g1t1/m0571.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ma1-fisher-fish-3",
+    "audio": "/lessons/1-math/g1t1/m0569.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 4  🐟  اقرأ العدد واكتبه",
+    "answer": 46,
+    "model": 46,
+    "id": "g1ma1-fisher-fish-4",
+    "audio": "/lessons/1-math/g1t1/m0572.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "🎲 5  🐠  اقرأ العدد واكتبه",
+    "answer": 57,
+    "model": 57,
+    "id": "g1ma1-fisher-fish-5",
+    "audio": "/lessons/1-math/g1t1/m0573.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🎲 6  🐡  اقرأ العدد 96",
+    "options": [
+     {
+      "text": "ستة وتسعون",
+      "audio": "/lessons/1-math/g1t1/m0461.mp3"
+     },
+     {
+      "text": "تسعة وستون",
+      "audio": "/lessons/1-math/g1t1/m0575.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ma1-fisher-fish-6",
+    "audio": "/lessons/1-math/g1t1/m0574.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-math-t1-u1-08-game-fisher-pop0",
+    "rounds": [
+     {
+      "q": "🎲 3  🐡  اقرأ العدد 52",
+      "options": [
+       "اثنان وخمسون",
+       "خمسة وعشرون"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🎲 6  🐡  اقرأ العدد 96",
+      "options": [
+       "ستة وتسعون",
+       "تسعة وستون"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🎲 1  🐟  كم عشرة في العدد 75؟",
+      "options": [
+       "8",
+       "6",
+       "7"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "🎲 2  🐠  كم عشرة في العدد 38؟",
+      "options": [
+       "3",
+       "4",
+       "2"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "اصطدتَ السمكاتِ كلَّها! برافو عليك يا صيّاد.",
+   "title": "أَحْسَنْتَ!",
+   "emoji": "🏆",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t1/m0576.mp3"
+  }
+ ]
+}

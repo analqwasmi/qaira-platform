@@ -1,0 +1,676 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Name toys: ball, car, robot, teddy.",
+  "Ask and answer: What colour is it? It's …",
+  "Say how you feel: I'm happy / sad."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلاً! بتحبّ الألعاب؟ يلّا نتعلّم أسماءها وألوانها بالإنجليزي.",
+   "title": "My favourite toy",
+   "emoji": "🧸"
+  },
+  {
+   "type": "anim",
+   "title": "Video: My toys",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "My toys",
+     "say": "يلّا نتفرّج على ألعابي!",
+     "emoji": "🧸",
+     "dialect": "jo"
+    },
+    {
+     "kind": "word",
+     "emoji": "⚽",
+     "text": "ball",
+     "say": "هاي طابة: A ball. وبنسأل: What colour is it? يعني شو لونها؟ It's blue. لونها أزرق.",
+     "stop": {
+      "id": "g1en1-toy1-v1",
+      "type": "choice",
+      "prompt": "⚽ What's this?",
+      "options": [
+       {
+        "text": "ball"
+       },
+       {
+        "text": "car"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "word",
+     "emoji": "🚗",
+     "text": "car",
+     "say": "وهاي سيّارة: A car. It's red. لونها أحمر."
+    },
+    {
+     "kind": "word",
+     "emoji": "🤖",
+     "text": "robot",
+     "say": "وهاد روبوت: A robot. It's green. لونه أخضر."
+    },
+    {
+     "kind": "word",
+     "emoji": "🧸",
+     "text": "teddy",
+     "say": "وهاد دبدوب: A teddy. It's brown. لونه بنّي.",
+     "stop": {
+      "id": "g1en1-toy1-v2",
+      "type": "choice",
+      "prompt": "😀 I'm …",
+      "options": [
+       {
+        "text": "happy"
+       },
+       {
+        "text": "sad"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "I'm happy!",
+     "say": "جبتلي لعبة جديدة، أنا مبسوط: I've got a new toy. I'm happy!",
+     "emoji": "😀"
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "شاطر! يلّا نلوّن الألعاب.",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "صندوق الألعاب",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "يلّا نرتّب الألعاب! What colour is it?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-english-t1-u4-01-toys-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "It's a ball. It's blue!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⚽",
+      "t": "a blue ball"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-english-t1-u4-01-toys-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "And it's a doll. It's pink!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-english-t1-u4-01-toys-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "شو يعني What colour is it؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What does What colour is it mean?",
+      "options": [
+       {
+        "text": "شو لونه؟"
+       },
+       {
+        "text": "شو اسمه؟"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-englisht1-u4-01-toys-1"
+     },
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g1-english-t1-u4-01-toys-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "ترتّب الصندوق! برافو.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-english-t1-u4-01-toys-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "ball ⚽   car 🚗   robot 🤖   teddy 🧸",
+   "title": "New words",
+   "emoji": "📖",
+   "say": "أسماء الألعاب: ball طابة، car سيّارة، robot روبوت، teddy دبدوب."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "⚽ What's this?",
+    "options": [
+     {
+      "text": "ball"
+     },
+     {
+      "text": "car"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-toy1-ball"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🤖 What's this?",
+    "options": [
+     {
+      "text": "robot"
+     },
+     {
+      "text": "teddy"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-toy1-robot"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧸 What's this?",
+    "options": [
+     {
+      "text": "teddy"
+     },
+     {
+      "text": "ball"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-toy1-teddy"
+   }
+  },
+  {
+   "type": "say",
+   "text": "What colour is it? — It's red.\nI'm happy! 😀  I'm sad. 😢",
+   "title": "What colour is it?",
+   "emoji": "🎨",
+   "say": "لما بدّي أسأل عن اللون بقول: What colour is it? والجواب: It's red. ولما أكون مبسوط بقول: I'm happy! ولما أكون زعلان: I'm sad."
+  },
+  {
+   "type": "lab",
+   "kind": "toys",
+   "title": "My activity: Colour the toys",
+   "say": "Let's colour the toys! Make the car red.",
+   "msgs": {
+    "car-red": "The car is red!",
+    "go-car-red": "Make the car red.",
+    "ball-blue": "The ball is blue!",
+    "go-ball-blue": "Make the ball blue.",
+    "robot-green": "The robot is green!",
+    "go-robot-green": "Make the robot green.",
+    "no-red": "That's red. Try again!",
+    "no-green": "That's green. Try again!",
+    "no-blue": "That's blue. Try again!"
+   },
+   "tasks": [
+    {
+     "id": "car-red",
+     "t": "red car"
+    },
+    {
+     "id": "ball-blue",
+     "t": "blue ball"
+    },
+    {
+     "id": "robot-green",
+     "t": "green robot"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🚗 What colour is it?",
+    "options": [
+     {
+      "text": "It's red."
+     },
+     {
+      "text": "It's happy."
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-toy1-colour"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Happy or sad?",
+   "say": "Is it happy or sad? Sort the faces.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Look at the picture again!",
+    "gift": "A new toy! I'm happy.",
+    "broken": "My toy is broken. I'm sad.",
+    "play": "I play with my friends. I'm happy.",
+    "lost": "My teddy is lost. I'm sad.",
+    "share": "We share toys. We're happy!",
+    "rain": "No park today. I'm sad."
+   },
+   "tasks": [
+    {
+     "id": "happy",
+     "t": "happy"
+    },
+    {
+     "id": "sad",
+     "t": "sad"
+    }
+   ],
+   "bins": [
+    {
+     "id": "happy",
+     "e": "😀",
+     "t": "happy"
+    },
+    {
+     "id": "sad",
+     "e": "😢",
+     "t": "sad"
+    }
+   ],
+   "items": [
+    {
+     "id": "gift",
+     "e": "🎁",
+     "t": "a new toy",
+     "bin": "happy"
+    },
+    {
+     "id": "broken",
+     "e": "💔",
+     "t": "a broken toy",
+     "bin": "sad"
+    },
+    {
+     "id": "play",
+     "e": "⚽",
+     "t": "play with friends",
+     "bin": "happy"
+    },
+    {
+     "id": "lost",
+     "e": "🧸",
+     "t": "my teddy is lost",
+     "bin": "sad"
+    },
+    {
+     "id": "share",
+     "e": "🤝",
+     "t": "share toys",
+     "bin": "happy"
+    },
+    {
+     "id": "rain",
+     "e": "🌧️",
+     "t": "no park today",
+     "bin": "sad"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete.",
+    "sentence": "I'm ___. 😀",
+    "options": [
+     "happy",
+     "sad"
+    ],
+    "answer": 0,
+    "id": "g1en1-toy1-fill"
+   }
+  },
+  {
+   "type": "say",
+   "text": "ممتاز! اسأل صاحبك عن لون لعبته: What colour is it?",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-english-t1-u4-01-toys-pop0",
+    "rounds": [
+     {
+      "q": "⚽ What's this?",
+      "options": [
+       "ball",
+       "car"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🤖 What's this?",
+      "options": [
+       "robot",
+       "teddy"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🧸 What's this?",
+      "options": [
+       "teddy",
+       "ball"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🚗 What colour is it?",
+      "options": [
+       "It's red.",
+       "It's happy."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🔵 What colour is it?",
+      "options": [
+       "It's blue.",
+       "It's red."
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-english-t1-u4-01-toys-spell1",
+    "lang": "en",
+    "words": [
+     {
+      "w": "ball",
+      "e": "⚽"
+     },
+     {
+      "w": "car",
+      "e": "🚗"
+     },
+     {
+      "w": "robot",
+      "e": "🤖"
+     },
+     {
+      "w": "teddy",
+      "e": "🧸"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-english-t1-u4-01-toys-sayit2",
+    "lang": "en",
+    "items": [
+     {
+      "t": "ball",
+      "e": "⚽"
+     },
+     {
+      "t": "car",
+      "e": "🚗"
+     },
+     {
+      "t": "robot",
+      "e": "🤖"
+     },
+     {
+      "t": "teddy",
+      "e": "🧸"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: My favourite toy",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🤖 What's this?",
+     "options": [
+      {
+       "text": "robot"
+      },
+      {
+       "text": "teddy"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-toy1-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "🔵 What colour is it?",
+     "options": [
+      {
+       "text": "It's blue."
+      },
+      {
+       "text": "It's red."
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-toy1-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "😢 I'm …",
+     "options": [
+      {
+       "text": "sad"
+      },
+      {
+       "text": "happy"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-toy1-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "🚗 What's this?",
+     "options": [
+      {
+       "text": "car"
+      },
+      {
+       "text": "ball"
+      }
+     ],
+     "answer": 0,
+     "id": "g1en1-toy1-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "😀 I'm happy.",
+     "answer": true,
+     "id": "g1en1-toy1-quiz-5"
+    }
+   ]
+  }
+ ]
+}

@@ -15,7 +15,7 @@ export default async function About() {
         title={t("نؤمن أن الطالب يفهم العلم حين يلمسه.", "We believe students understand science when they can touch it.")}
         lead={t("QAIRA شركة تعليمية تطوّر محتوى تفاعلياً للمدارس الخاصة في كل المواد، من الفيزياء إلى الشعر. نعمل عند تقاطع ثلاثة أشياء: محتوى دقيق، تصميم هادئ، وتعليم يُقاس أثره.", "QAIRA is an education company developing interactive content for private schools in every subject, from physics to poetry. We work where three things meet: accurate content, calm design, and teaching whose impact can be measured.")} />
 
-      <section className="bg-night text-mist grid-night">
+      <section className="bg-forest text-snow grid-forest">
         <div className="mx-auto grid max-w-7xl items-center gap-16 px-5 py-24 md:grid-cols-[1.3fr_1fr] md:px-10 md:py-32">
           <div>
             <Eyebrow dark>{t("لماذا بدأنا", "Why we started")}</Eyebrow>
@@ -26,13 +26,13 @@ export default async function About() {
               )}
             </p>
           </div>
-          <Monogram className="mx-auto h-56 w-56 text-mist/15 md:h-80 md:w-80" gold="#D9BC85" />
+          <Monogram className="mx-auto h-56 w-56 md:h-80 md:w-80" tone="dark" />
         </div>
       </section>
 
       <Section>
         <Eyebrow>{t("ما نؤمن به", "What we hold to")}</Eyebrow>
-        <div className="mt-12 grid gap-px bg-line md:grid-cols-3">
+        <div className="mt-12 grid gap-4 cards md:grid-cols-3">
           {[
             [t("الدقة أولاً", "Accuracy first"), t("لا نبسّط المادة إلى حد الخطأ. كل مختبر مراجَع رياضياً، وكل قصة ونص مراجَعان علمياً ولغوياً.", "We never simplify a subject into error. Every lab is mathematically checked; every story and text is reviewed for accuracy and language.")],
             [t("الهدوء في التصميم", "Calm design"), t("واجهات بلا ضجيج، كي ينشغل الطالب بالفكرة لا بالأزرار. نصمم كما يصمم صانعو الأجهزة العلمية.", "Interfaces without noise, so students focus on ideas, not buttons. We design the way instrument makers do.")],
@@ -46,7 +46,7 @@ export default async function About() {
         </div>
       </Section>
 
-      <section className="bg-ivory">
+      <section className="bg-mint">
         <div className="mx-auto grid max-w-7xl gap-14 px-5 py-24 md:grid-cols-2 md:px-10 md:py-32">
           <div>
             <Eyebrow>{t("ما نقدمه", "What we do")}</Eyebrow>
@@ -65,7 +65,7 @@ export default async function About() {
               <h3 className="display text-2xl">{t("تطوير المحتوى التعليمي", "Learning content development")}</h3>
               <p className="mt-3 leading-8 text-slate">{t("دروس وأوراق عمل وأسئلة نصممها مع معلمي المدرسة وفق منهاجها، وتظهر للطلاب داخل المنصة نفسها بشعار المدرسة وألوانها.", "Lessons, worksheets and questions designed with the school's teachers around its curriculum, delivered inside the same platform — in the school's own logo and colours.")}</p>
             </div>
-            <Link href="/contact" className="group inline-flex items-center gap-2 text-sm underline decoration-gold underline-offset-8">{t("تحدث مع فريقنا", "Talk to our team")} <Arrow /></Link>
+            <Link href="/contact" className="group inline-flex items-center gap-2 text-sm underline decoration-orange underline-offset-8">{t("تحدث مع فريقنا", "Talk to our team")} <Arrow /></Link>
           </div>
         </div>
       </section>

@@ -1,0 +1,626 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Read about farm weekends in Jordan.",
+  "Ask for clarification politely.",
+  "Hear and say ng and ing."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلاً! بتحبّ المزارع؟ بالأردن بتقدر تقضي العطلة بمزرعة!",
+   "title": "Farms in Jordan",
+   "emoji": "🫒"
+  },
+  {
+   "type": "anim",
+   "title": "Video: A farm in Jordan",
+   "scenes": [
+    {
+     "kind": "title",
+     "text": "A farm in Jordan",
+     "say": "يلّا نقضي عطلة بمزرعة: Let's spend a weekend on a farm!",
+     "emoji": "🫒",
+     "dialect": "jo"
+    },
+    {
+     "kind": "title",
+     "text": "Help on the farm",
+     "say": "بنساعد وبنعتني بالحيوانات، وهي عم تمشّط حصان: She's brushing a horse.",
+     "emoji": "🐴",
+     "stop": {
+      "id": "g3en2-fm4-v1",
+      "type": "choice",
+      "prompt": "What are they collecting?",
+      "options": [
+       {
+        "emoji": "🫒",
+        "text": "olives"
+       },
+       {
+        "emoji": "🥚",
+        "text": "eggs only"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "A picnic",
+     "say": "هالعيلة عاملين رحلة وعم يلمّوا زيتون: They're collecting olives.",
+     "emoji": "🧺"
+    },
+    {
+     "kind": "title",
+     "text": "Can you repeat that?",
+     "say": "صلّح البوّابة لو سمحت. عفواً، بتعيد؟ Sorry, can you repeat that? Yes. Fix the gate, please.",
+     "emoji": "🗣️"
+    },
+    {
+     "kind": "row",
+     "items": [
+      {
+       "emoji": "🪽",
+       "text": "wing"
+      },
+      {
+       "emoji": "💍",
+       "text": "ring"
+      },
+      {
+       "emoji": "🎤",
+       "text": "singing"
+      },
+      {
+       "emoji": "🥛",
+       "text": "milking"
+      }
+     ],
+     "say": "صوت ng: wing, ring. و ing: singing, milking.",
+     "stop": {
+      "id": "g3en2-fm4-v2",
+      "type": "choice",
+      "prompt": "🪽 wing: ng or ing?",
+      "options": [
+       {
+        "text": "ng"
+       },
+       {
+        "text": "ing"
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "kind": "title",
+     "text": "Well done!",
+     "say": "شاطر! The man with his big ring is singing!",
+     "emoji": "🎉",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "عطلة بالمزرعة",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "Let's spend a weekend on a farm!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u5-04-phonics-01"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "We help with the sheep!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐑",
+      "t": "sheep"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u5-04-phonics-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "And we plant trees!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u5-04-phonics-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "شو يعني sheep؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What are sheep?",
+      "options": [
+       {
+        "text": "خراف"
+       },
+       {
+        "text": "بقر"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-englisht2-u5-04-phonics-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u5-04-phonics-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "عطلة حلوة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u5-04-phonics-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "text": "Do you like animals? Do you like farms? In Jordan, you can go to a farm for the weekend. It's fun for all the family!\nYou help on the farm. You take care of the animals. Look! She's brushing a horse.\nYou learn about food. You learn about chickens, too. Look, they're collecting eggs.\nLook at this family. They're having a picnic. Are they collecting eggs? No, they aren't. They're collecting olives. They're having fun outside on the farm!",
+   "title": "Culture: A farm in Jordan",
+   "emoji": "🧺",
+   "say": "العطلة بالمزرعة بالأردن: بنساعد وبنعتني بالحيوانات وبنلمّ الزيتون. اسمع: Do you like animals? Do you like farms? In Jordan, you can go to a farm for the weekend. It's fun for all the family! You help on the farm. You take care of the animals. Look! She's brushing a horse. You learn about food. You learn about chickens, too. Look, they're collecting eggs. Look at this family. They're having a picnic. Are they collecting eggs? No, they aren't. They're collecting olives. They're having fun outside on the farm!"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "People ___ the animals on the farm.",
+    "options": [
+     {
+      "text": "take care of"
+     },
+     {
+      "text": "fix"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fm4-care"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🫒 Some farms in Jordan have olive trees. You can help …",
+    "options": [
+     {
+      "text": "collect the olives"
+     },
+     {
+      "text": "clean the olives"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fm4-olives"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Families have picnics …",
+    "options": [
+     {
+      "text": "outside"
+     },
+     {
+      "text": "inside"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fm4-picnic"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Fix the gate, please.\nSorry, can you repeat that?\nYes. Fix the gate, please.\nOK! I can feed the ducks, too.\nThank you.",
+   "title": "English in action: asking for clarification",
+   "emoji": "🗣️",
+   "say": "لما ما نسمع منيح بنطلب نعيد بأدب: Sorry, can you repeat that? اسمع: Fix the gate, please. Sorry, can you repeat that? Yes. Fix the gate, please. OK! I can feed the ducks, too. Thank you."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "You don't understand. You say:",
+    "options": [
+     {
+      "text": "Sorry, can you repeat that?"
+     },
+     {
+      "text": "Thank you."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fm4-repeat"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the dialogue in order.",
+    "items": [
+     "Fix the gate, please.",
+     "Sorry, can you repeat that?",
+     "Yes. Fix the gate, please.",
+     "OK! Thank you."
+    ],
+    "id": "g3en2-fm4-dialog"
+   }
+  },
+  {
+   "type": "say",
+   "text": "ng: wing, ring, king\ning: singing, milking, jumping",
+   "title": "Phonics: ng, ing",
+   "emoji": "🔤",
+   "say": "صوت ng بآخر الكلمة زي «نغ»: wing, ring, king. ونهاية ing: singing, milking, jumping."
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: ng or ing?",
+   "say": "Listen to each word. Which sound has it got? Put it with its letters.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Listen again. Which sound can you hear?",
+    "wing": "wing: ng.",
+    "ring": "ring: ng.",
+    "king": "king: ng.",
+    "singing": "singing: ing.",
+    "milking": "milking: ing.",
+    "jumping": "jumping: ing."
+   },
+   "tasks": [
+    {
+     "id": "ng",
+     "t": "ng"
+    },
+    {
+     "id": "ing",
+     "t": "ing"
+    }
+   ],
+   "bins": [
+    {
+     "id": "ng",
+     "e": "ng",
+     "t": ""
+    },
+    {
+     "id": "ing",
+     "e": "ing",
+     "t": ""
+    }
+   ],
+   "items": [
+    {
+     "id": "wing",
+     "e": "🪽",
+     "t": "wing",
+     "bin": "ng"
+    },
+    {
+     "id": "ring",
+     "e": "💍",
+     "t": "ring",
+     "bin": "ng"
+    },
+    {
+     "id": "king",
+     "e": "🤴",
+     "t": "king",
+     "bin": "ng"
+    },
+    {
+     "id": "singing",
+     "e": "🎤",
+     "t": "singing",
+     "bin": "ing"
+    },
+    {
+     "id": "milking",
+     "e": "🥛",
+     "t": "milking",
+     "bin": "ing"
+    },
+    {
+     "id": "jumping",
+     "e": "🦘",
+     "t": "jumping",
+     "bin": "ing"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "say",
+   "text": "The man with his big ring is singing and milking the cow.",
+   "title": "Tongue twister",
+   "emoji": "😜",
+   "say": "جملة سريعة، جرّب: The man with his big ring is singing and milking the cow."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete the word.",
+    "sentence": "💍 ri___",
+    "options": [
+     "ng",
+     "ing"
+    ],
+    "answer": 0,
+    "id": "g3en2-fm4-ring"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete the word.",
+    "sentence": "🎤 sing___",
+    "options": [
+     "ing",
+     "ng"
+    ],
+    "answer": 0,
+    "id": "g3en2-fm4-sing"
+   }
+  },
+  {
+   "type": "say",
+   "text": "Project: make a collage of a farm. Choose the animals, find photos and draw pictures. Write: It's a day on the farm. Look at the sheep. They're running.",
+   "title": "Project",
+   "emoji": "🖼️",
+   "say": "مشروع: لوحة مجمّعة للمزرعة. اسمع: Project: make a collage of a farm. Choose the animals, find photos and draw pictures. Write: It's a day on the farm. Look at the sheep. They're running."
+  },
+  {
+   "type": "say",
+   "text": "برافو! فرجي لوحة المزرعة لصفّك.",
+   "title": "Well done!",
+   "emoji": "🎉"
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g3-english-t2-u5-04-phonics-pop0",
+    "rounds": [
+     {
+      "q": "People ___ the animals on the farm.",
+      "options": [
+       "take care of",
+       "fix"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🫒 Some farms in Jordan have olive trees. You can help …",
+      "options": [
+       "collect the olives",
+       "clean the olives"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Families have picnics …",
+      "options": [
+       "outside",
+       "inside"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "💍 ring: ng or ing?",
+      "options": [
+       "ng",
+       "ing"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🎤 singing: it ends with …",
+      "options": [
+       "ing",
+       "ng"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Phonics",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "💍 ring: ng or ing?",
+     "options": [
+      {
+       "text": "ng"
+      },
+      {
+       "text": "ing"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fm4-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "🎤 singing: it ends with …",
+     "options": [
+      {
+       "text": "ing"
+      },
+      {
+       "text": "ng"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fm4-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "Sorry, can you ___ that?",
+     "options": [
+      {
+       "text": "repeat"
+      },
+      {
+       "text": "fix"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fm4-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "They're collecting …",
+     "options": [
+      {
+       "text": "olives"
+      },
+      {
+       "text": "cars"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fm4-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "In Jordan, you can go to a farm for the weekend.",
+     "answer": true,
+     "id": "g3en2-fm4-quiz-5"
+    }
+   ]
+  }
+ ]
+}
