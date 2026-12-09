@@ -450,8 +450,9 @@ function Senses({ items, together, note, u, t }: { items: { org: Org; e: string;
       </g>; })}
     {bubble && brain > 0.2 && <g opacity={brain}>
       <circle cx={600} cy={210} r={10} fill="#fff" stroke="#cbd5e1" strokeWidth="3" /><circle cx={560} cy={180} r={15} fill="#fff" stroke="#cbd5e1" strokeWidth="3" />
-      <rect x={250} y={118} width={300} height={56} rx="28" fill="#fff" stroke="#facc15" strokeWidth="4" />
-      <T x={400} y={146} s={fit(bubble, 270, 24)} c={INK} ltr={false}>{bubble}</T></g>}
+      {(() => { const bw = Math.min(480, Math.max(300, bubble.length * 12 + 50)); return <>
+        <rect x={420 - bw / 2} y={118} width={bw} height={56} rx="28" fill="#fff" stroke="#facc15" strokeWidth="4" />
+        <T x={420} y={146} s={fit(bubble, bw - 30, 24)} c={INK} ltr={false}>{bubble}</T></>; })()}</g>}
     <Pill x={1150} y={140} w={380} h={42} fill={PINK} fs={21} o={ease((u - 0.02) / 0.06)}>{"الدماغُ مركزُ تحليلِ المعلومات"}</Pill>
     {note && !together && <Pill x={800} y={624} w={Math.max(420, note.length * 14 + 60)} h={40} fill={INK} fs={21} o={ease((u - 0.9) / 0.05)}>{note}</Pill>}
   </g>;
