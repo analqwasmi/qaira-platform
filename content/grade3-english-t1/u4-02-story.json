@@ -8,79 +8,629 @@
  "steps": [
   {
    "type": "say",
-   "text": "اليوم معرض المهن بالمدرسة! ناس بييجوا يحكوا عن شغلهم. يلّا نقرأ.",
+   "text": "اليوم معرض المهن بمدرسة ليان وسامي! ناس بييجوا يحكوا عن شغلهم. يلّا نشوف القصّة.",
    "title": "The job fair",
    "emoji": "🎪"
   },
   {
-   "type": "anim",
-   "title": "Video: The job fair",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: معرضُ المهنِ في مدرستنا",
+   "shots": [
     {
-     "kind": "title",
-     "text": "The job fair",
-     "say": "أهلاً بمعرض المهن: Welcome to our job fair!",
-     "emoji": "🎪",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "Welcome to our job fair! اليوم أهالي الطلّاب بيحكولنا عن شغلهم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎪",
+      "t": "the job fair"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u4-02-story-01"
     },
     {
-     "kind": "title",
-     "text": "Aunt Maha",
-     "say": "هي فنّانة، بترسم لوحات حلوة: She's an artist. She paints beautiful pictures.",
-     "emoji": "🧑‍🎨"
+     "set": "class",
+     "who": "girl",
+     "say": "Look, it's Aunt Rana! عمّتي! What does she do?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u4-02-story-02"
     },
     {
-     "kind": "title",
-     "text": "Mr Hani",
-     "say": "هو طيّار، بيطيّر طيّارات: He's a pilot. He flies planes.",
-     "emoji": "🧑‍✈️",
+     "set": "class",
+     "who": "teacher",
+     "say": "She's an artist. She paints beautiful pictures. شوفوا لوحاتها الملوّنة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧑‍🎨",
+      "t": "She's an artist."
+     },
      "stop": {
-      "id": "g3en1-st4-v1",
       "type": "choice",
-      "prompt": "Mr Hani is a …",
+      "prompt": "What does Aunt Rana do?",
+      "options": [
+       {
+        "text": "She's an artist."
+       },
+       {
+        "text": "She's a chef."
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-st4-f1"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u4-02-story-03"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "وهاد خالي خالد! This is Uncle Khaled. He's a pilot. He flies planes to many countries. I want to be a pilot!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧑‍✈️",
+      "t": "He's a pilot."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u4-02-story-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منقول He's للرجل و She's للمرأة، ومنحكي شو بيعمل: He flies planes. She paints pictures.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "🧑‍✈️ Uncle Khaled is a …",
       "options": [
        {
         "text": "pilot"
        },
        {
-        "text": "chef"
+        "text": "doctor"
        }
       ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "title",
-     "text": "Mrs Halima",
-     "say": "هي طبّاخة، بتعمل أكل طيّب: She's a chef. She makes delicious food.",
-     "emoji": "🧑‍🍳"
-    },
-    {
-     "kind": "title",
-     "text": "Mr Kareem",
-     "say": "هو دكتور، ساعد Lisa لما وجعتها بطنها: He's a doctor. He helps Lisa.",
-     "emoji": "💊",
-     "stop": {
-      "id": "g3en1-st4-v2",
-      "type": "choice",
-      "prompt": "Who is the doctor?",
-      "options": [
+      "answer": 0,
+      "id": "g3en1-st4-f2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
        {
-        "text": "Mr Kareem"
+        "t": "She's an artist. She paints beautiful pictures.",
+        "hl": [
+         "She's",
+         "paints"
+        ],
+        "m": "هي فنّانة. ترسمُ لوحاتٍ جميلة.",
+        "e": "🎨"
        },
        {
-        "text": "Aunt Maha"
+        "t": "He's a pilot. He flies planes to many countries.",
+        "hl": [
+         "He's",
+         "flies"
+        ],
+        "m": "هو طيّار. يقودُ الطائراتِ إلى بلدانٍ كثيرة.",
+        "e": "✈️"
+       },
+       {
+        "t": "Mrs Huda is a chef. She makes delicious food.",
+        "hl": [
+         "chef.",
+         "makes"
+        ],
+        "m": "السيّدةُ هدى طاهية. تصنعُ طعاماً لذيذاً.",
+        "e": "🧑‍🍳"
        }
       ],
-      "answer": 0
-     }
+      "title": "What does she do?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u4-02-story-05"
     },
     {
-     "kind": "title",
-     "text": "Follow your dreams",
-     "say": "لاحق حلمك: Follow your dreams!",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "class",
+     "who": "girl",
+     "say": "وهاي طاولة الطبخ! Mrs Huda is a chef. She makes delicious food. شوفوا الكيك!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🧑‍🍳",
+      "t": "Mrs Huda is a chef."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u4-02-story-06"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "Mmm! Can I have a cake, please? وكمان وحدة… وكمان وحدة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍰",
+      "t": "Can I have a cake, please?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u4-02-story-07"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "آه! بطني! Oh, no!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u4-02-story-08"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "Sami has a stomach ache. Too much cake!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🤢",
+      "t": "a stomach ache"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Why has Sami got a stomach ache?",
+      "options": [
+       {
+        "text": "Too much cake!"
+       },
+       {
+        "text": "Too much water!"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-st4-f3"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u4-02-story-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "Dr Faris is a doctor. He gives Sami some medicine. وبعد شوي صار أحسن.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💊",
+      "t": "some medicine"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u4-02-story-10"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "Thank you, Dr Faris!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 410,
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u4-02-story-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "خلّينا نعيد اللي صار مع سامي بالإنجليزي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Can I have a cake, please?",
+        "hl": [
+         "Can",
+         "please?"
+        ],
+        "m": "هل يمكنني أن آخذَ كعكة، من فضلك؟",
+        "e": "🍰"
+       },
+       {
+        "t": "Oh, no! Sami has a stomach ache. Too much cake!",
+        "hl": [
+         "stomach",
+         "ache."
+        ],
+        "m": "يا إلهي! سامي يؤلمُه بطنُه. كعكٌ كثيرٌ جدّاً!",
+        "e": "🤢"
+       },
+       {
+        "t": "He gives Sami some medicine.",
+        "hl": [
+         "medicine."
+        ],
+        "m": "يعطي سامي بعضَ الدواء.",
+        "e": "💊"
+       },
+       {
+        "t": "Thank you, Dr Faris!",
+        "hl": [
+         "Thank",
+         "you,"
+        ],
+        "m": "شكراً يا دكتور فارس!",
+        "e": "🙏"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u4-02-story-12"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين قابلنا بالمعرض؟ فنّانة بترسم، وطيّار بيطيّر طيّارات، وطبّاخة بتعمل أكل طيّب، ودكتور بيساعد الناس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "Who helps Sami?",
+      "options": [
+       {
+        "text": "Dr Faris, the doctor"
+       },
+       {
+        "text": "Uncle Khaled, the pilot"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-st4-f4"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🧑‍🎨",
+        "t": "Aunt Rana",
+        "s": "an artist: paints pictures"
+       },
+       {
+        "e": "🧑‍✈️",
+        "t": "Uncle Khaled",
+        "s": "a pilot: flies planes"
+       },
+       {
+        "e": "🧑‍🍳",
+        "t": "Mrs Huda",
+        "s": "a chef: makes delicious food"
+       },
+       {
+        "e": "🧑‍⚕️",
+        "t": "Dr Faris",
+        "s": "a doctor: helps people"
+       }
+      ],
+      "cols": 4,
+      "title": "the job fair"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u4-02-story-13"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "أنا قرّرت! I want to be a doctor. I want to help people.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧑‍⚕️",
+      "t": "I want to be a doctor."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u4-02-story-14"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "Follow your dreams, Layan! اجتهدي ولاحقي حلمك: Work hard and follow your dreams!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "⭐",
+      "t": "Follow your dreams!"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "I want to be an astronaut. What can I do?",
+      "options": [
+       {
+        "text": "Work hard and follow my dream."
+       },
+       {
+        "text": "Stop dreaming."
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-st4-value"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u4-02-story-15"
     }
    ]
   },
@@ -249,123 +799,44 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "Welcome to our job fair! Look, it's Aunt Maha! What does she do? She's an artist. She paints beautiful pictures.\nThis is Mr Hani. He's a pilot. He flies planes to many countries. I want to be a pilot!\nMrs Halima is a chef. She makes delicious food. Mmm! Can I have a cake, please?",
-   "title": "Story part 1",
-   "emoji": "📖",
-   "say": "اسمع القصّة بالإنجليزي، والصور بتساعدك تفهم: Welcome to our job fair! Look, it's Aunt Maha! What does she do? She's an artist. She paints beautiful pictures. This is Mr Hani. He's a pilot. He flies planes to many countries. I want to be a pilot! Mrs Halima is a chef. She makes delicious food. Mmm! Can I have a cake, please?"
-  },
-  {
    "type": "question",
    "q": {
-    "type": "choice",
-    "prompt": "What does Aunt Maha do?",
-    "options": [
-     {
-      "emoji": "🧑‍🎨",
-      "text": "She's an artist."
-     },
-     {
-      "emoji": "🧑‍🍳",
-      "text": "She's a chef."
-     }
-    ],
-    "answer": 0,
-    "id": "g3en1-st4-maha"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "🧑‍✈️ Mr Hani is a …",
-    "options": [
-     {
-      "text": "pilot"
-     },
-     {
-      "text": "doctor"
-     }
-    ],
-    "answer": 0,
-    "id": "g3en1-st4-hani"
-   }
-  },
-  {
-   "type": "say",
-   "text": "Oh, no! Lisa has a stomach ache. Too much cake! Mr Kareem is a doctor. He gives Lisa some medicine. Thank you, Mr Kareem!\nI want to be a doctor. I want to help people. Follow your dreams, Lisa!",
-   "title": "Story part 2",
-   "emoji": "📖",
-   "say": "وكمّلت القصّة: Oh, no! Lisa has a stomach ache. Too much cake! Mr Kareem is a doctor. He gives Lisa some medicine. Thank you, Mr Kareem! I want to be a doctor. I want to help people. Follow your dreams, Lisa!"
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "Who helps Lisa?",
-    "options": [
-     {
-      "text": "Mr Kareem, the doctor"
-     },
-     {
-      "text": "Mr Hani, the pilot"
-     }
-    ],
-    "answer": 0,
-    "id": "g3en1-st4-kareem"
+    "type": "order",
+    "id": "g3en1-st4-p1",
+    "prompt": "Put our story in order.",
+    "items": [
+     "🧑‍🎨 Aunt Rana paints.",
+     "🧑‍✈️ Uncle Khaled flies planes.",
+     "🍰 Sami eats cake.",
+     "💊 Dr Faris gives Sami medicine."
+    ]
    }
   },
   {
    "type": "question",
    "q": {
     "type": "truefalse",
-    "prompt": "Mrs Halima makes cakes.",
-    "answer": true,
-    "id": "g3en1-st4-cake"
+    "id": "g3en1-st4-p2",
+    "prompt": "Mrs Huda makes cakes.",
+    "answer": true
    }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "order",
-    "prompt": "Put the story in order.",
-    "items": [
-     "🧑‍🎨 Aunt Maha paints.",
-     "🧑‍✈️ Mr Hani flies planes.",
-     "🍰 Lisa eats cake.",
-     "💊 Mr Kareem gives Lisa medicine."
-    ],
-    "id": "g3en1-st4-story"
-   }
-  },
-  {
-   "type": "say",
-   "text": "شو بدّك تصير؟ اجتهد ولاحق حلمك. بالإنجليزي: Work hard and follow your dreams!",
-   "title": "Values: follow your dreams",
-   "emoji": "🌟"
   },
   {
    "type": "question",
    "q": {
     "type": "choice",
-    "prompt": "I want to be an astronaut. What can I do?",
+    "prompt": "💊 Dr Faris gives Sami some …",
     "options": [
      {
-      "text": "Work hard and follow my dream."
+      "text": "medicine"
      },
      {
-      "text": "Stop dreaming."
+      "text": "cake"
      }
     ],
     "answer": 0,
-    "id": "g3en1-st4-value"
+    "id": "g3en1-st4-p3"
    }
-  },
-  {
-   "type": "say",
-   "text": "حلو! ارسم حالك بالمهنة اللي بتحلم فيها.",
-   "title": "Well done!",
-   "emoji": "🎉"
   },
   {
    "type": "say",
@@ -382,31 +853,15 @@
     "id": "gm-g3-english-t1-u4-02-story-pop0",
     "rounds": [
      {
-      "q": "What does Aunt Maha do?",
+      "q": "💊 Dr Faris gives Sami some …",
       "options": [
-       "🧑‍🎨 She's an artist.",
-       "🧑‍🍳 She's a chef."
+       "medicine",
+       "cake"
       ],
       "answer": 0
      },
      {
-      "q": "🧑‍✈️ Mr Hani is a …",
-      "options": [
-       "pilot",
-       "doctor"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "Who helps Lisa?",
-      "options": [
-       "Mr Kareem, the doctor",
-       "Mr Hani, the pilot"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "Mrs Halima is a …",
+      "q": "Mrs Huda is a …",
       "options": [
        "chef",
        "pilot"
@@ -414,35 +869,31 @@
       "answer": 0
      },
      {
-      "q": "Lisa has a …",
+      "q": "Sami has a …",
       "options": [
        "stomach ache",
        "new bike"
       ],
       "answer": 0
+     },
+     {
+      "q": "What does Layan want to be?",
+      "options": [
+       "a doctor",
+       "a builder"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Aunt Rana paints …",
+      "options": [
+       "pictures",
+       "cars"
+      ],
+      "answer": 0
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g3-english-t1-u4-02-story-sayit1",
-    "lang": "en",
-    "items": [
-     {
-      "t": "She's an artist.",
-      "e": "🧑‍🎨"
-     },
-     {
-      "t": "She's a chef.",
-      "e": "🧑‍🍳"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {
@@ -452,7 +903,7 @@
    "questions": [
     {
      "type": "choice",
-     "prompt": "Mrs Halima is a …",
+     "prompt": "Mrs Huda is a …",
      "options": [
       {
        "text": "chef"
@@ -462,11 +913,11 @@
       }
      ],
      "answer": 0,
-     "id": "g3en1-st4-quiz-1"
+     "id": "g3en1-st4-qz6"
     },
     {
      "type": "choice",
-     "prompt": "Lisa has a …",
+     "prompt": "Sami has a …",
      "options": [
       {
        "text": "stomach ache"
@@ -476,11 +927,11 @@
       }
      ],
      "answer": 0,
-     "id": "g3en1-st4-quiz-2"
+     "id": "g3en1-st4-qz7"
     },
     {
      "type": "choice",
-     "prompt": "What does Lisa want to be?",
+     "prompt": "What does Layan want to be?",
      "options": [
       {
        "text": "a doctor"
@@ -490,11 +941,11 @@
       }
      ],
      "answer": 0,
-     "id": "g3en1-st4-quiz-3"
+     "id": "g3en1-st4-qz8"
     },
     {
      "type": "choice",
-     "prompt": "Aunt Maha paints …",
+     "prompt": "Aunt Rana paints …",
      "options": [
       {
        "text": "pictures"
@@ -504,15 +955,16 @@
       }
      ],
      "answer": 0,
-     "id": "g3en1-st4-quiz-4"
+     "id": "g3en1-st4-qz9"
     },
     {
      "type": "truefalse",
-     "prompt": "Mr Hani flies planes.",
-     "answer": true,
-     "id": "g3en1-st4-quiz-5"
+     "id": "g3en1-st4-qz10",
+     "prompt": "Uncle Khaled flies planes.",
+     "answer": true
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

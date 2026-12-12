@@ -14,53 +14,279 @@
    "emoji": "🧑‍🌾"
   },
   {
-   "type": "anim",
-   "title": "Video: On the farm today",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: ما في وقت للعب",
+   "shots": [
     {
-     "kind": "title",
-     "text": "On the farm today",
-     "say": "ما في وقت للعب: There's no time to play!",
-     "emoji": "🧑‍🌾",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "park",
+     "who": "dad",
+     "say": "اليوم ما في وقت للعب! There's no time to play! كل واحد إله شغلة بالمزرعة.",
+     "cast": [
       {
-       "emoji": "🥚",
-       "text": "collect the eggs"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🥛",
-       "text": "milk the cows"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🪮",
-       "text": "brush the horses"
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
       }
      ],
-     "say": "collect the eggs نلمّ البيض، milk the cows نحلب البقر، brush the horses نمشّط الخيل."
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🧑‍🌾",
+      "t": "There's no time to play!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-03-jobs-01"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "park",
+     "who": "dad",
+     "say": "شغل المزرعة: collect the eggs نلمّ البيض، milk the cows نحلب البقر، brush the horses نمشّط الخيل، fix the gate نصلّح البوّابة، sweep the barn نكنس الحظيرة، و clean the cage ننظّف القفص.",
+     "cast": [
       {
-       "emoji": "🔧",
-       "text": "fix the gate"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🧹",
-       "text": "sweep the barn"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🧽",
-       "text": "clean the cage"
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
       }
      ],
-     "say": "fix the gate نصلّح البوّابة، sweep the barn نكنس الحظيرة، clean the cage ننظّف القفص.",
+     "dur": 24,
      "stop": {
-      "id": "g3en2-fm3-v1",
+      "type": "choice",
+      "prompt": "🧹 What's this job?",
+      "options": [
+       {
+        "text": "sweep the barn"
+       },
+       {
+        "text": "fix the gate"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-fm3-s1"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🥚",
+        "w": "collect the eggs",
+        "m": "نجمعُ البيض"
+       },
+       {
+        "e": "🥛",
+        "w": "milk the cows",
+        "m": "نحلبُ الأبقار"
+       },
+       {
+        "e": "🪮",
+        "w": "brush the horses",
+        "m": "نمشّطُ الخيول"
+       },
+       {
+        "e": "🔧",
+        "w": "fix the gate",
+        "m": "نُصلحُ البوّابة"
+       },
+       {
+        "e": "🧹",
+        "w": "sweep the barn",
+        "m": "نكنسُ الحظيرة"
+       },
+       {
+        "e": "🧽",
+        "w": "clean the cage",
+        "m": "ننظّفُ القفص"
+       }
+      ],
+      "title": "farm jobs"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-03-jobs-02"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "كل حيوان إله شغله: البقر منحلبهم ومنكنس حظيرتهم، والخيل منمشّطهم ومنصلّح بوّابتهم، والجاج منلمّ بيضهم ومننظّف قفصهم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🐄",
+        "t": "cows"
+       },
+       {
+        "e": "🐴",
+        "t": "horses"
+       },
+       {
+        "e": "🐔",
+        "t": "chickens"
+       }
+      ],
+      "items": [
+       {
+        "e": "🥛",
+        "t": "milk the cows",
+        "b": 0
+       },
+       {
+        "e": "🪮",
+        "t": "brush the horses",
+        "b": 1
+       },
+       {
+        "e": "🥚",
+        "t": "collect the eggs",
+        "b": 2
+       },
+       {
+        "e": "🧹",
+        "t": "sweep the barn",
+        "b": 0
+       },
+       {
+        "e": "🔧",
+        "t": "fix the gate",
+        "b": 1
+       },
+       {
+        "e": "🧽",
+        "t": "clean the cage",
+        "b": 2
+       }
+      ],
+      "title": "Which animal?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-03-jobs-03"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "أنا بحبّ الخيل! I'm brushing the horses!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🪮",
+      "t": "I'm brushing the horses."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-03-jobs-04"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "بابا، شو عم يعملوا سامي وخالي هناك؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-03-jobs-05"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "منسأل: What are they doing? والجواب: They're fixing the gate. ومنسأل كمان: Are they milking the cows? Yes, they are. أو No, they aren't.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "stop": {
       "type": "choice",
       "prompt": "🔧 What are they doing?",
       "options": [
@@ -68,44 +294,325 @@
         "text": "They're fixing the gate."
        },
        {
-        "text": "They're milking the cows."
+        "text": "They're sweeping the barn."
        }
       ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "title",
-     "text": "Are they …?",
-     "say": "عم بيحلبوا البقر؟ Are they milking the cows? Yes, they are. عم بينظّفوا القفص؟ No, they aren't.",
-     "emoji": "❓",
-     "stop": {
-      "id": "g3en2-fm3-v2",
-      "type": "choice",
-      "prompt": "Are they milking the cows? ✅",
-      "options": [
+      "answer": 0,
+      "id": "g3en2-fm3-s2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
        {
-        "text": "Yes, they are."
+        "t": "What are they doing?",
+        "hl": [
+         "What",
+         "doing?"
+        ],
+        "m": "ماذا يفعلون؟",
+        "e": "❓"
        },
        {
-        "text": "No, they aren't."
+        "t": "They're fixing the gate.",
+        "hl": [
+         "They're",
+         "fixing"
+        ],
+        "m": "إنّهم يُصلحونَ البوّابة.",
+        "e": "🔧"
+       },
+       {
+        "t": "Are they milking the cows? Yes, they are.",
+        "hl": [
+         "Are",
+         "they",
+         "are."
+        ],
+        "m": "هل يحلبونَ الأبقار؟ نعم.",
+        "e": "🥛"
+       },
+       {
+        "t": "Are they cleaning the cage? No, they aren't.",
+        "hl": [
+         "Are",
+         "they",
+         "aren't."
+        ],
+        "m": "هل ينظّفونَ القفص؟ لا.",
+        "e": "🧽"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-03-jobs-06"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "وغنّينا ونحنا بنشتغل: On the farm today!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "___ they sweeping the barn?",
+      "options": [
+       {
+        "text": "Are"
+       },
+       {
+        "text": "Is"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g3en2-fm3-s3"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "On the farm today, there's no time to play.",
+        "hl": [
+         "today,"
+        ],
+        "m": "في المزرعةِ اليوم، لا وقتَ للّعب.",
+        "e": "🎵"
+       },
+       {
+        "t": "Are they sweeping the barn? Yes, they are.",
+        "hl": [
+         "Are",
+         "sweeping"
+        ],
+        "e": "🧹"
+       },
+       {
+        "t": "Are they brushing the horses? No, they aren't.",
+        "hl": [
+         "Are",
+         "brushing",
+         "aren't."
+        ],
+        "e": "🪮"
+       },
+       {
+        "t": "They're fixing the gate.",
+        "hl": [
+         "fixing"
+        ],
+        "e": "🔧"
+       }
+      ],
+      "title": "♪ On the farm today"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-03-jobs-07"
     },
     {
-     "kind": "title",
-     "text": "A farm visit",
-     "say": "عيلة نورة بتساعد بالمزرعة، وشوف! عمّها نايم: Look! Her uncle is sleeping!",
-     "emoji": "🏡"
+     "set": "park",
+     "who": "boy",
+     "say": "ليان! تلفونك عم يرنّ. صاحبتك نورا عم تبعتلك فيديو!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📱",
+      "t": "a video from Noura"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-03-jobs-08"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر يا مساعد المزرعة: Well done, farm helper!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "park",
+     "who": "girl",
+     "say": "نورا كمان عم تساعد بمزرعة عمّها، وحكتلنا شو بيعمل كل واحد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 24,
+     "stop": {
+      "type": "choice",
+      "prompt": "Are Noura's brothers milking the cows?",
+      "options": [
+       {
+        "text": "No, they aren't. They're collecting eggs."
+       },
+       {
+        "text": "Yes, they are."
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-fm3-s4"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧🏽",
+        "t": "My name is Noura. My family and I are helping on my uncle's farm."
+       },
+       {
+        "e": "👧🏽",
+        "t": "My mum and dad are feeding the turkeys."
+       },
+       {
+        "e": "👧🏽",
+        "t": "My brothers are collecting eggs."
+       },
+       {
+        "e": "👧🏽",
+        "t": "My aunt and cousin are brushing the horses."
+       },
+       {
+        "e": "👧🏽",
+        "t": "And look! My uncle is sleeping!"
+       }
+      ],
+      "title": "A farm visit"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-03-jobs-09"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "Is her uncle brushing the horses? No, he isn't. He's sleeping!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-03-jobs-10"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "هههه! عمّها نايم والكل عم يشتغل! Her uncle is sleeping!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "😴",
+      "t": "Her uncle is sleeping!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-03-jobs-11"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "يعطيكم العافية يا مساعدين المزرعة! Well done, farm helpers!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎉",
+      "t": "Well done, farm helpers!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-03-jobs-12"
     }
    ]
   },
@@ -274,11 +781,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "collect the eggs 🥚   milk the cows 🥛   brush the horses 🪮\nfix the gate 🔧   sweep the barn 🧹   clean the cage 🧽",
-   "title": "New words",
-   "emoji": "📖",
-   "say": "شغل المزرعة: collect the eggs نلمّ البيض، milk the cows نحلب البقر، brush the horses نمشّط الخيل، fix the gate نصلّح البوّابة، sweep the barn نكنس الحظيرة، clean the cage ننظّف القفص."
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🥚 What are they doing?",
+    "options": [
+     {
+      "text": "They're collecting the eggs."
+     },
+     {
+      "text": "They're fixing the gate."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fm3-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g3en2-fm3-p2",
+    "prompt": "Noura's mum and dad are feeding the turkeys.",
+    "answer": true
+   }
   },
   {
    "type": "question",
@@ -313,13 +839,6 @@
     "answer": 0,
     "id": "g3en2-fm3-w-milk"
    }
-  },
-  {
-   "type": "say",
-   "text": "♪ On the farm today, there's no time to play. Are they milking the cows? Are they sweeping the barn? Yes, they are. They're sweeping the barn.\nAre they brushing the horses? Are they cleaning the cage? No, they aren't. They're fixing the gate. ♪",
-   "title": "Listen and sing",
-   "emoji": "🎵",
-   "say": "بنسأل عن جماعة بـ Are they …ing؟ اسمع الأغنية: On the farm today, there's no time to play. Are they milking the cows? Are they sweeping the barn? Yes, they are. They're sweeping the barn. Are they brushing the horses? Are they cleaning the cage? No, they aren't. They're fixing the gate."
   },
   {
    "type": "question",
@@ -444,13 +963,6 @@
    "caption": true
   },
   {
-   "type": "say",
-   "text": "My name is Noura. My family and I are helping on my uncle's farm.\nMy mum and dad are feeding the turkeys. My brothers are collecting eggs.\nMy aunt and cousin are brushing the horses. And look! My uncle is sleeping!",
-   "title": "Read: A farm visit",
-   "emoji": "🏡",
-   "say": "نورة بتحكي عن عيلتها بالمزرعة. اسمع: My name is Noura. My family and I are helping on my uncle's farm. My mum and dad are feeding the turkeys. My brothers are collecting eggs. My aunt and cousin are brushing the horses. And look! My uncle is sleeping!"
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -542,12 +1054,6 @@
     ],
     "id": "g3en2-fm3-jobs"
    }
-  },
-  {
-   "type": "say",
-   "text": "ممتاز! اكتب عن عيلتك: My mum is … My brothers are …",
-   "title": "Well done!",
-   "emoji": "🎉"
   },
   {
    "type": "say",
@@ -643,20 +1149,12 @@
     "lang": "en",
     "items": [
      {
-      "t": "collect the eggs",
-      "e": "🥚"
+      "t": "Yes, they are.",
+      "e": "✅"
      },
      {
-      "t": "milk the cows",
-      "e": "🥛"
-     },
-     {
-      "t": "brush the horses",
-      "e": "🪮"
-     },
-     {
-      "t": "fix the gate",
-      "e": "🔧"
+      "t": "No, they aren't.",
+      "e": "❌"
      }
     ],
     "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
@@ -731,5 +1229,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

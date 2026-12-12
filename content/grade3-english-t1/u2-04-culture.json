@@ -14,35 +14,144 @@
    "emoji": "🎉"
   },
   {
-   "type": "anim",
-   "title": "Video: Parade time!",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: قبلَ العيد",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Parade time!",
-     "say": "يلّا نروح على استعراضات حوالين العالم: Let's go to big parades around the world!",
-     "emoji": "🎉",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "dad",
+     "say": "تعالوا شوفوا عالتلفزيون: استعراضات كبيرة بالعالم! Parades are popular around the world.",
+     "cast": [
       {
-       "emoji": "🎭",
-       "text": "masks"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "👘",
-       "text": "kimonos"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🏴",
-       "text": "kilts"
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
-     "say": "الناس بيلبسوا ملابس ملوّنة بالاستعراضات: People wear colourful clothes in parades.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📺",
+      "t": "big parades"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-04-culture-01"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "People wear colourful clothes: بسويسرا الناس راكبين على عربة مزيّنة، لابسين قمصان فخمة وأقنعة. باليابان لابسين كيمونو. وباسكتلندا الرجال لابسين kilts.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
      "stop": {
-      "id": "g3en1-cu2-v1",
+      "type": "choice",
+      "prompt": "👘 People wear kimonos in …",
+      "options": [
+       {
+        "text": "Japan"
+       },
+       {
+        "text": "Scotland"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-cu2-f1"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🎭",
+        "t": "Switzerland",
+        "s": "a float, fancy shirts, masks"
+       },
+       {
+        "e": "👘",
+        "t": "Japan",
+        "s": "kimonos"
+       },
+       {
+        "e": "🏴",
+        "t": "Scotland",
+        "s": "kilts"
+       }
+      ],
+      "cols": 3,
+      "title": "parades"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-04-culture-02"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "شوفوا هالرجال: Are they wearing skirts? لا! No, they're wearing kilts. هاي لبسة اسكتلندا التقليديّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 18,
+     "stop": {
       "type": "choice",
       "prompt": "What are the men in Scotland wearing?",
       "options": [
@@ -50,44 +159,484 @@
         "text": "kilts"
        },
        {
-        "text": "skirts"
+        "text": "kimonos"
        }
       ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "title",
-     "text": "Eid Al-Fitr",
-     "say": "أبوي لابس ثوب وكوفيّة وعقال: My father is wearing a thobe, kuffiyah and ogal.",
-     "emoji": "🌙"
-    },
-    {
-     "kind": "title",
-     "text": "How much is it?",
-     "say": "قدّيش هالكاب؟ عشرة دنانير: How much is this baseball cap? It's 10 JD.",
-     "emoji": "💵",
-     "stop": {
-      "id": "g3en1-cu2-v2",
-      "type": "choice",
-      "prompt": "How much is the cap?",
-      "options": [
+      "answer": 0,
+      "id": "g3en1-cu2-f2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
        {
-        "text": "10 JD"
+        "t": "These people are riding on a float.",
+        "hl": [
+         "float."
+        ],
+        "m": "هؤلاءِ الناسُ يركبون عربةً مزيّنة.",
+        "e": "🎭"
        },
        {
-        "text": "100 JD"
+        "t": "They're wearing fancy shirts and masks.",
+        "hl": [
+         "masks."
+        ],
+        "m": "يرتدون قمصاناً فاخرةً وأقنعة.",
+        "e": "🎭"
+       },
+       {
+        "t": "Are they wearing skirts? No, they're wearing kilts.",
+        "hl": [
+         "kilts."
+        ],
+        "m": "هل يرتدون تنانير؟ لا، يرتدون الكِلت.",
+        "e": "🏴"
        }
-      ],
-      "answer": 0
-     }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-04-culture-03"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! بعدها أصوات dr و tr و br.",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "shop",
+     "who": "seller",
+     "say": "أهلاً وسهلاً! ملابس العيد وصلت.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🛍️",
+      "t": "Eid clothes"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-04-culture-04"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "ليان بدها تعرف سعر الكاب لسامي. منسأل عن السعر بـ How much.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "🧢 How much is this baseball cap?",
+      "options": [
+       {
+        "text": "It's 10 JD."
+       },
+       {
+        "text": "It's blue."
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-cu2-price"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "Excuse me.",
+        "r": true
+       },
+       {
+        "e": "🧔",
+        "t": "Yes, can I help you?"
+       },
+       {
+        "e": "👧",
+        "t": "How much is this baseball cap?",
+        "r": true
+       },
+       {
+        "e": "🧔",
+        "t": "It's 10 JD."
+       },
+       {
+        "e": "👧",
+        "t": "Here you are.",
+        "r": true
+       },
+       {
+        "e": "🧔",
+        "t": "Thank you."
+       }
+      ],
+      "title": "How much is this?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-04-culture-05"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "وأنا بدّي شال: How much is this scarf?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-04-culture-06"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "It's 8 JD. ولونه حلو عليك!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "hold"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧣",
+      "t": "8 JD"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "You want a scarf. What do you say?",
+      "options": [
+       {
+        "text": "How much is this scarf?"
+       },
+       {
+        "text": "What colour is this scarf?"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-cu2-ask"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-04-culture-07"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "وهاد لبس العيد للرجال، وبابا جرّبه: thobe ثوب، kuffiyah كوفيّة، و ogal عقال.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🥻",
+        "w": "thobe",
+        "m": "ثوب"
+       },
+       {
+        "e": "🧣",
+        "w": "kuffiyah",
+        "m": "كوفيّة"
+       },
+       {
+        "e": "⭕",
+        "w": "ogal",
+        "m": "عقال"
+       }
+      ],
+      "title": "Eid clothes"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-04-culture-08"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "صباح العيد صوّرت بابا: This is a photo of my father at Eid Al-Fitr. He's wearing a thobe, kuffiyah and ogal.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📸",
+      "t": "Eid Al-Fitr"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-04-culture-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وبالصف أصوات جديدة: dr متل dress و drum، tr متل trainers و tree و train، و br متل bread و brush.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "___ain 🚆",
+      "options": [
+       {
+        "text": "tr"
+       },
+       {
+        "text": "dr"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-cu2-f3"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🥁",
+        "t": "dr"
+       },
+       {
+        "e": "🚆",
+        "t": "tr"
+       },
+       {
+        "e": "🍞",
+        "t": "br"
+       }
+      ],
+      "items": [
+       {
+        "e": "👗",
+        "t": "dress",
+        "b": 0
+       },
+       {
+        "e": "🥁",
+        "t": "drum",
+        "b": 0
+       },
+       {
+        "e": "👟",
+        "t": "trainers",
+        "b": 1
+       },
+       {
+        "e": "🌳",
+        "t": "tree",
+        "b": 1
+       },
+       {
+        "e": "🚆",
+        "t": "train",
+        "b": 1
+       },
+       {
+        "e": "🍞",
+        "t": "bread",
+        "b": 2
+       },
+       {
+        "e": "🪥",
+        "t": "brush",
+        "b": 2
+       }
+      ],
+      "title": "dr, tr or br?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-04-culture-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "جملة سريعة: She trips over the tree and drops her drum.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "She trips over the tree",
+        "hl": [
+         "trips",
+         "tree"
+        ],
+        "e": "🌳"
+       },
+       {
+        "t": "and drops her drum.",
+        "hl": [
+         "drops",
+         "drum."
+        ],
+        "e": "🥁"
+       }
+      ],
+      "title": "tongue twister"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-04-culture-11"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ومجموعتنا عملت بوستر عن يوم مميّز: صورة بابا بالعيد!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🖼️",
+      "t": "a special day: Eid"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-04-culture-12"
     }
    ]
   },
@@ -256,11 +805,35 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "Parades are popular around the world. People wear colourful clothes.\nThis is a parade in Switzerland. These people are riding on a float. They're wearing fancy shirts. They're wearing masks, too.\nThis is a parade in Japan. They're wearing kimonos.\nLook at these men. Are they wearing skirts? No, they're wearing kilts. They're in a parade in Scotland.",
-   "title": "Culture: big parades",
-   "emoji": "🌍",
-   "say": "الاستعراضات مشهورة بالعالم، بسويسرا أقنعة، باليابان كيمونو، وباسكتلندا التنّورة الرجّالية kilt. اسمع: Parades are popular around the world. People wear colourful clothes. This is a parade in Switzerland. These people are riding on a float. They're wearing fancy shirts. They're wearing masks, too. This is a parade in Japan. They're wearing kimonos. Look at these men. Are they wearing skirts? No, they're wearing kilts. They're in a parade in Scotland."
+   "type": "question",
+   "q": {
+    "type": "match",
+    "id": "g3en1-cu2-p1",
+    "prompt": "Match the word and the sound.",
+    "pairs": [
+     [
+      "drum",
+      "dr"
+     ],
+     [
+      "tree",
+      "tr"
+     ],
+     [
+      "bread",
+      "br"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g3en1-cu2-p2",
+    "prompt": "At Eid, Layan's father is wearing a kimono.",
+    "answer": false
+   }
   },
   {
    "type": "question",
@@ -285,13 +858,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "This is a photo of my father at Eid Al-Fitr. He's wearing a thobe, kuffiyah and ogal.",
-   "title": "Listen and read",
-   "emoji": "🌙",
-   "say": "وهاي صورة أبو حدا بعيد الفطر لابس ثوب وكوفيّة وعقال. اسمع: This is a photo of my father at Eid Al-Fitr. He's wearing a thobe, kuffiyah and ogal."
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -306,47 +872,6 @@
     ],
     "answer": 0,
     "id": "g3en1-cu2-eid"
-   }
-  },
-  {
-   "type": "say",
-   "text": "Excuse me. Yes, can I help you? How much is this baseball cap? It's 10 JD. Here you are. Thank you.",
-   "title": "English in action: asking the price",
-   "emoji": "💵",
-   "say": "بالدكّان بنسأل عن السعر بـ How much. اسمع: Excuse me. Yes, can I help you? How much is this baseball cap? It's 10 JD. Here you are. Thank you."
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "🧢 How much is this baseball cap?",
-    "options": [
-     {
-      "text": "It's 10 JD."
-     },
-     {
-      "text": "It's blue."
-     }
-    ],
-    "answer": 0,
-    "id": "g3en1-cu2-price"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "You want a scarf. What do you say?",
-    "options": [
-     {
-      "text": "How much is this scarf?"
-     },
-     {
-      "text": "What colour is this scarf?"
-     }
-    ],
-    "answer": 0,
-    "id": "g3en1-cu2-ask"
    }
   },
   {
@@ -444,19 +969,6 @@
   },
   {
    "type": "say",
-   "text": "She trips over the tree and drops her drum.",
-   "title": "Tongue twister",
-   "emoji": "👅",
-   "say": "جملة سريعة فيها dr و tr و br، جرّب: She trips over the tree and drops her drum."
-  },
-  {
-   "type": "say",
-   "text": "رائع! اعمل مع مجموعتك بوستر عن يوم مميّز.",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -469,14 +981,6 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g3-english-t1-u2-04-culture-pop0",
     "rounds": [
-     {
-      "q": "🧢 How much is this baseball cap?",
-      "options": [
-       "It's 10 JD.",
-       "It's blue."
-      ],
-      "answer": 0
-     },
      {
       "q": "👘 People wear kimonos in …",
       "options": [
@@ -521,16 +1025,16 @@
     "id": "gm-g3-english-t1-u2-04-culture-memory1",
     "pairs": [
      [
-      "🎭 masks",
-      "Switzerland"
+      "drum",
+      "dr"
      ],
      [
-      "👘 kimonos",
-      "Japan"
+      "tree",
+      "tr"
      ],
      [
-      "🏴 kilts",
-      "Scotland"
+      "bread",
+      "br"
      ]
     ],
     "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
@@ -605,5 +1109,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

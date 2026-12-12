@@ -14,94 +14,644 @@
    "emoji": "📍"
   },
   {
-   "type": "anim",
-   "title": "Video: Where is it?",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: قطّةُ ليان المختبئة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Where is it?",
-     "say": "يلّا ندوّر عالأشياء بالغرفة: Let's find things in the room!",
-     "emoji": "📍",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "girl",
+     "say": "وين القطّة؟ Where's the cat? دوّرت بكل مكان!",
+     "cast": [
       {
-       "emoji": "⬆️",
-       "text": "behind"
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
       },
       {
-       "emoji": "⬇️",
-       "text": "in front of"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "↔️",
-       "text": "next to"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
-     "say": "behind ورا، in front of قدّام، next to جنب.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🐈",
+      "t": "Where's the cat?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-03-places-01"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "كلمات المكان: in front of قدّام، behind ورا، next to جنب، between بين، و opposite مقابل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
      "stop": {
-      "id": "g3en2-st3-v1",
       "type": "choice",
-      "prompt": "🐈 The cat is ___ the sofa (we can't see it).",
+      "prompt": "↔️ The lamp is ___ the sofa.",
       "options": [
+       {
+        "text": "next to"
+       },
+       {
+        "text": "between"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-st3-s1"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "⬇️",
+        "w": "in front of",
+        "m": "أمام"
+       },
+       {
+        "e": "⬆️",
+        "w": "behind",
+        "m": "خلف"
+       },
+       {
+        "e": "↔️",
+        "w": "next to",
+        "m": "بجانب"
+       },
+       {
+        "e": "📚🕰️📚",
+        "w": "between",
+        "m": "بين"
+       },
+       {
+        "e": "🚪 ↔ 📚",
+        "w": "opposite",
+        "m": "مقابل"
+       }
+      ],
+      "title": "Where is it?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-03-places-02"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "Is it in front of the sofa? لا، هاي بس الطابة قدّام الكنباية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-03-places-03"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "Is it between the bookcases? لا، هاي الساعة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🕰️",
+      "t": "between the bookcases"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-03-places-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "شوفوا الصالون: الطابة قدّام الكنباية، والضو جنبها، والساعة بين المكتبتين، والمكتبة مقابل الباب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "🚪 ↔ 📚 Across the room: the bookcase is ___ the door.",
+      "options": [
+       {
+        "text": "opposite"
+       },
        {
         "text": "behind"
-       },
-       {
-        "text": "in front of"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g3en2-st3-s2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "The ball is in front of the sofa.",
+        "hl": [
+         "in",
+         "front",
+         "of"
+        ],
+        "m": "الكرةُ أمامَ الأريكة.",
+        "e": "⚽"
+       },
+       {
+        "t": "The lamp is next to the sofa.",
+        "hl": [
+         "next",
+         "to"
+        ],
+        "m": "المصباحُ بجانبِ الأريكة.",
+        "e": "🪔"
+       },
+       {
+        "t": "The clock is between the bookcases.",
+        "hl": [
+         "between"
+        ],
+        "m": "الساعةُ بينَ المكتبتين.",
+        "e": "🕰️"
+       },
+       {
+        "t": "The bookcase is opposite the door.",
+        "hl": [
+         "opposite"
+        ],
+        "m": "المكتبةُ مقابلَ الباب.",
+        "e": "📚"
+       }
+      ],
+      "title": "our living room"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-03-places-05"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "girl",
+     "say": "لقيتها! The cat is behind the sofa!",
+     "cast": [
       {
-       "emoji": "📚",
-       "text": "between"
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
       },
       {
-       "emoji": "🚪",
-       "text": "opposite"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
-     "say": "between بين، opposite مقابل."
+     "prop": {
+      "kind": "card",
+      "e": "🐈",
+      "t": "behind the sofa"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-03-places-06"
     },
     {
-     "kind": "title",
-     "text": "Between",
-     "say": "الساعة بين المكتبتين: The clock is between the bookcases.",
-     "emoji": "🕰️"
+     "set": "home",
+     "who": "boy",
+     "say": "ومعها لعبتي! My action figure is behind the sofa, too!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🦸",
+      "t": "behind the sofa"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-03-places-07"
     },
     {
-     "kind": "title",
-     "text": "There isn't / There aren't",
-     "say": "ما في كرسي: There isn't a chair. وما في تخوت: There aren't any beds.",
-     "emoji": "❌",
+     "set": "home",
+     "who": "girl",
+     "say": "وغنّت ليان أغنية عن غرفة نومها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 24,
      "stop": {
-      "id": "g3en2-st3-v2",
       "type": "choice",
-      "prompt": "___ any beds in the kitchen.",
+      "prompt": "Where are Layan's chairs?",
       "options": [
        {
-        "text": "There aren't"
+        "text": "in front of the window"
        },
        {
-        "text": "There isn't"
+        "text": "behind the door"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g3en2-st3-s3"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "There isn't a bookcase next to my bed. It's opposite the door, and it's red.",
+        "hl": [
+         "isn't",
+         "opposite"
+        ],
+        "e": "📕"
+       },
+       {
+        "t": "There aren't any chairs behind the door. They're in front of the window, on the floor.",
+        "hl": [
+         "aren't",
+         "any",
+         "in",
+         "front",
+         "of"
+        ],
+        "e": "🪑"
+       },
+       {
+        "t": "There isn't a clock between the desk and me. It's next to the picture of the tree.",
+        "hl": [
+         "isn't",
+         "next",
+         "to"
+        ],
+        "e": "🕰️"
+       }
+      ],
+      "title": "♪ This is my bedroom"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-03-places-08"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! صرت تلاقي كل شي.",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "home",
+     "who": "mom",
+     "say": "والنفي: لشي واحد There isn't a، ولأكثر من واحد There aren't any.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "❌ ___ a TV in my bedroom.",
+      "options": [
+       {
+        "text": "There isn't"
+       },
+       {
+        "text": "There aren't any"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-st3-s4"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "There isn't a chair.",
+        "hl": [
+         "isn't"
+        ],
+        "m": "لا يوجدُ كرسيّ.",
+        "e": "❌"
+       },
+       {
+        "t": "There aren't any beds.",
+        "hl": [
+         "aren't",
+         "any"
+        ],
+        "m": "لا توجدُ أيُّ أسرّة.",
+        "e": "❌"
+       },
+       {
+        "t": "There aren't any beds in the kitchen.",
+        "hl": [
+         "aren't",
+         "any"
+        ],
+        "m": "لا توجدُ أسرّةٌ في المطبخ.",
+        "e": "🍳"
+       }
+      ],
+      "title": "There isn't / There aren't"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-03-places-09"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "سامي، صاحبك عمر بعتلك فيديو عن العلّيّة تبعتهم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "hold"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎥",
+      "t": "Omar's attic"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-03-places-10"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "عمر فرجانا العلّيّة ببيته.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "Are there any books on Omar's bookcase?",
+      "options": [
+       {
+        "text": "No, there aren't. There are toys."
+       },
+       {
+        "text": "Yes, there are."
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-st3-s5"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "🧒",
+        "t": "I'm Omar. This is the attic in my home."
+       },
+       {
+        "e": "🧒",
+        "t": "Look! There's an armchair behind the bookcase."
+       },
+       {
+        "e": "🧒",
+        "t": "There aren't any books on the bookcase. There are toys on it."
+       },
+       {
+        "e": "🧒",
+        "t": "I play with my toys in the attic. I like the attic."
+       }
+      ],
+      "title": "In the attic"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-03-places-11"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بدّي علّيّة متل عمر، فيها ألعابي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-03-places-12"
     }
    ]
   },
@@ -295,11 +845,27 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "in front of   behind   next to   between   opposite",
-   "title": "New words",
-   "emoji": "📖",
-   "say": "كلمات المكان: in front of قدّام، behind ورا، next to جنب، between بين، opposite مقابل."
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g3en2-st3-p1",
+    "prompt": "Choose the words.",
+    "sentence": "The cat is ___ the sofa. We can't see it.",
+    "options": [
+     "behind",
+     "in front of"
+    ],
+    "answer": 0
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g3en2-st3-p2",
+    "prompt": "There's an armchair behind Omar's bookcase.",
+    "answer": true
+   }
   },
   {
    "type": "question",
@@ -441,13 +1007,6 @@
    "caption": true
   },
   {
-   "type": "say",
-   "text": "♪ This is my bedroom. What can you see? Sing the song along with me.\nThere isn't a bookcase next to my bed. It's opposite the door, and it's red.\nThere aren't any chairs behind the door. They're in front of the window, on the floor.\nThere isn't a clock between the desk and me. It's next to the picture of the tree. ♪",
-   "title": "Listen and sing",
-   "emoji": "🎵",
-   "say": "يلّا نغنّي عن الغرفة: This is my bedroom. What can you see? Sing the song along with me. There isn't a bookcase next to my bed. It's opposite the door, and it's red. There aren't any chairs behind the door. They're in front of the window, on the floor. There isn't a clock between the desk and me. It's next to the picture of the tree."
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -480,13 +1039,6 @@
     "answer": 0,
     "id": "g3en2-st3-chairs"
    }
-  },
-  {
-   "type": "say",
-   "text": "There isn't a chair.\nThere aren't any beds.",
-   "title": "Grammar",
-   "emoji": "✍️",
-   "say": "للنفي: There isn't لإشي واحد، و There aren't any لأكثر من واحد. اسمع: There isn't a chair. There aren't any beds."
   },
   {
    "type": "question",
@@ -523,13 +1075,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "I'm Omar. This is the attic in my home. Look! There's an armchair behind the bookcase.\nThere aren't any books on the bookcase. There are toys on it. I play with my toys in the attic. I like the attic.",
-   "title": "Read: In the attic",
-   "emoji": "🧸",
-   "say": "عمر بيحكي عن العلّيّة ببيته. اسمع: I'm Omar. This is the attic in my home. Look! There's an armchair behind the bookcase. There aren't any books on the bookcase. There are toys on it. I play with my toys in the attic. I like the attic."
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -562,12 +1107,6 @@
     "answer": 0,
     "id": "g3en2-st3-books"
    }
-  },
-  {
-   "type": "say",
-   "text": "ممتاز! العب لعبة صح أو غلط: There isn't a clock next to the door. True!",
-   "title": "Well done!",
-   "emoji": "🎉"
   },
   {
    "type": "say",
@@ -625,51 +1164,6 @@
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g3-english-t2-u7-03-places-spell1",
-    "lang": "en",
-    "words": [
-     {
-      "w": "behind"
-     },
-     {
-      "w": "between"
-     },
-     {
-      "w": "opposite"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g3-english-t2-u7-03-places-sayit2",
-    "lang": "en",
-    "items": [
-     {
-      "t": "behind"
-     },
-     {
-      "t": "between"
-     },
-     {
-      "t": "opposite"
-     },
-     {
-      "t": "in front of"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {
@@ -741,5 +1235,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

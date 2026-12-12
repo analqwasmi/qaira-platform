@@ -14,104 +14,663 @@
    "emoji": "👗"
   },
   {
-   "type": "anim",
-   "title": "Video: What are you wearing?",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: جواربُ سامي",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Let's dress up!",
-     "say": "شو لابس اليوم؟ What are you wearing today?",
-     "emoji": "👗",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "boy",
+     "say": "يلّا بسرعة! لبست البوط… بس وين الكلسات؟",
+     "cast": [
       {
-       "emoji": "👖",
-       "text": "jeans"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "👔",
-       "text": "shirt"
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
       },
       {
-       "emoji": "👟",
-       "text": "trainers"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
-     "say": "إحنا لابسين جينز وقمصان وبوط رياضة: We're wearing jeans, shirts and trainers.",
-     "stop": {
-      "id": "g3en1-cl2-v1",
-      "type": "choice",
-      "prompt": "👟",
-      "options": [
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "👟"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-01-clothes-01"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "يا سامي! أوّل شي الكلسات، وبعدين البوط: socks first, then trainers!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
        {
-        "text": "trainers"
+        "e": "🧦",
+        "t": "socks first"
        },
+       {
+        "e": "👟",
+        "t": "then trainers"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-01-clothes-02"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "أسماء الملابس: dress فستان، sandals صندل، socks كلسات، hat برنيطة، scarf شال، jeans جينز، pyjamas بيجاما، trainers بوط رياضة، baseball cap كاب، و shirt قميص.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 30,
+     "stop": {
+      "type": "choice",
+      "prompt": "🧦 What are these?",
+      "options": [
        {
         "text": "socks"
-       }
-      ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "👗",
-       "text": "dress"
-      },
-      {
-       "emoji": "👒",
-       "text": "hat"
-      },
-      {
-       "emoji": "🩴",
-       "text": "sandals"
-      }
-     ],
-     "say": "إنتِ لابسة فستان وبرنيطة وصندل: You're wearing a dress, a hat and sandals."
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "🛌",
-       "text": "pyjamas"
-      },
-      {
-       "emoji": "🧦",
-       "text": "socks"
-      },
-      {
-       "emoji": "🧣",
-       "text": "scarves"
-      }
-     ],
-     "say": "هم لابسين بيجامات وكلسات وشالات: They're wearing pyjamas, socks and scarves.",
-     "stop": {
-      "id": "g3en1-cl2-v2",
-      "type": "choice",
-      "prompt": "🛌 They're wearing …",
-      "options": [
-       {
-        "text": "pyjamas"
        },
        {
-        "text": "jeans"
+        "text": "sandals"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g3en1-cl2-f1"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "👗",
+        "w": "dress",
+        "m": "فستان"
+       },
+       {
+        "e": "🩴",
+        "w": "sandals",
+        "m": "صندل"
+       },
+       {
+        "e": "🧦",
+        "w": "socks",
+        "m": "جوارب"
+       },
+       {
+        "e": "👒",
+        "w": "hat",
+        "m": "قبّعة"
+       },
+       {
+        "e": "🧣",
+        "w": "scarf",
+        "m": "وشاح"
+       },
+       {
+        "e": "👖",
+        "w": "jeans",
+        "m": "بنطالُ جينز"
+       },
+       {
+        "e": "🛌",
+        "w": "pyjamas",
+        "m": "ملابسُ نوم"
+       },
+       {
+        "e": "👟",
+        "w": "trainers",
+        "m": "حذاءٌ رياضيّ"
+       },
+       {
+        "e": "🧢",
+        "w": "baseball cap",
+        "m": "قبّعةٌ رياضيّة"
+       },
+       {
+        "e": "👔",
+        "w": "shirt",
+        "m": "قميص"
+       }
+      ],
+      "title": "clothes"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-01-clothes-03"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "هلأ لبّس Sami!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "home",
+     "who": "mom",
+     "say": "وانتبهوا: شال واحد scarf، بس شالين scarves.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "🧣🧣🧣 three …",
+      "options": [
+       {
+        "text": "scarves"
+       },
+       {
+        "text": "scarfs"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-cl2-f2"
+     },
+     "prop": {
+      "kind": "vform",
+      "items": [
+       {
+        "a": "one scarf",
+        "b": "two scarves",
+        "e": "🧣"
+       }
+      ],
+      "title": "one and two"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-01-clothes-04"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ماما، تعالي نتفرّج عألبوم الصور! كل صورة فيها لبس مختلف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📷",
+      "t": "the family album"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-01-clothes-05"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "في أغنية عن اللبس: مع we و you و they منقول are wearing.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 24,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "We're wearing jeans, shirts and trainers. We look cool.",
+        "hl": [
+         "We're",
+         "wearing"
+        ],
+        "e": "👖"
+       },
+       {
+        "t": "You're wearing a dress, a hat and sandals. You look cool.",
+        "hl": [
+         "You're",
+         "wearing"
+        ],
+        "e": "👗"
+       },
+       {
+        "t": "They're wearing pyjamas, socks and scarves.",
+        "hl": [
+         "They're",
+         "wearing"
+        ],
+        "e": "🛌"
+       },
+       {
+        "t": "Red baseball caps, too. That's not cool!",
+        "hl": [
+         "caps,"
+        ],
+        "e": "🧢"
+       }
+      ],
+      "title": "♪ we're ready to play"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-01-clothes-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "We're يعني إحنا، You're يعني إنت أو إنتو، و They're يعني هم. وبعدها wearing يعني لابسين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "👨‍👩 (Mum and Dad) ___ wearing hats.",
+      "options": [
+       {
+        "text": "They're"
+       },
+       {
+        "text": "He's"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-cl2-f3"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "We're wearing jeans and trainers.",
+        "hl": [
+         "We're",
+         "wearing"
+        ],
+        "m": "نحن نرتدي الجينزَ والأحذيةَ الرياضيّة.",
+        "e": "👫"
+       },
+       {
+        "t": "You're wearing a dress.",
+        "hl": [
+         "You're",
+         "wearing"
+        ],
+        "m": "أنتِ ترتدين فستاناً.",
+        "e": "👗"
+       },
+       {
+        "t": "They're wearing baseball caps and shirts.",
+        "hl": [
+         "They're",
+         "wearing"
+        ],
+        "m": "هم يرتدون قبّعاتٍ وقمصاناً.",
+        "e": "🧢"
+       }
+      ],
+      "title": "We're / You're / They're wearing …"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-01-clothes-07"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "سامي وليان صاروا يوصفوا الصور.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 18,
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "Look, Layan! You're wearing a dress, a hat and sandals.",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "And you're wearing jeans and a shirt. You look cool!"
+       },
+       {
+        "e": "👦",
+        "t": "Look at our cousins. They're wearing pyjamas and scarves!",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "That's not cool!"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-01-clothes-08"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وهاي صورة بابا وماما بالعرس: They're wearing hats!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👒",
+      "t": "They're wearing hats."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-01-clothes-09"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "ويلّا يا سامي، البس من جديد بالترتيب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-01-clothes-10"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "Shirt، jeans، وبعدين socks، وبعدين trainers، وآخر شي scarf و baseball cap.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "What do you put on first?",
+      "options": [
+       {
+        "text": "socks"
+       },
+       {
+        "text": "trainers"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-cl2-f4"
+     },
+     "prop": {
+      "kind": "path",
+      "items": [
+       {
+        "e": "👕",
+        "t": "shirt"
+       },
+       {
+        "e": "👖",
+        "t": "jeans"
+       },
+       {
+        "e": "🧦",
+        "t": "socks"
+       },
+       {
+        "e": "👟",
+        "t": "trainers"
+       },
+       {
+        "e": "🧣",
+        "t": "scarf"
+       },
+       {
+        "e": "🧢",
+        "t": "baseball cap"
+       }
+      ],
+      "title": "I'm ready!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-01-clothes-11"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "We're ready to play! يلّا ليان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "😎",
+      "t": "We look cool!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-01-clothes-12"
     }
    ]
   },
@@ -305,11 +864,27 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "dress 👗   sandals 🩴   socks 🧦   hat 👒   scarf 🧣\njeans 👖   pyjamas 🛌   trainers 👟   baseball cap 🧢   shirt 👔",
-   "title": "New words",
-   "emoji": "📖",
-   "say": "الملابس: dress فستان، sandals صندل، socks كلسات، hat برنيطة، scarf شال، jeans جينز، pyjamas بيجاما، trainers بوط رياضة، baseball cap كاب، shirt قميص."
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g3en1-cl2-p1",
+    "prompt": "Choose the word.",
+    "sentence": "👗 You ___ wearing a dress.",
+    "options": [
+     "are",
+     "is"
+    ],
+    "answer": 0
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g3en1-cl2-p2",
+    "prompt": "We put on trainers first, then socks.",
+    "answer": false
+   }
   },
   {
    "type": "question",
@@ -378,26 +953,6 @@
     "answer": 0,
     "id": "g3en1-cl2-w-scarf"
    }
-  },
-  {
-   "type": "say",
-   "text": "انتبه: كلمة scarf جمعها scarves.",
-   "title": "One and two",
-   "emoji": "🧣"
-  },
-  {
-   "type": "say",
-   "text": "♪ We're wearing jeans, shirts and trainers. We're ready to play. We look cool.\nYou're wearing a dress, a hat and sandals. You're ready to play. You look cool.\nThey're wearing pyjamas, socks and scarves. Red baseball caps, too. That's not cool! ♪",
-   "title": "Listen and chant",
-   "emoji": "🎵",
-   "say": "مع we و you و they منقول are wearing. اسمع الأغنية: We're wearing jeans, shirts and trainers. We're ready to play. We look cool. You're wearing a dress, a hat and sandals. You're ready to play. You look cool. They're wearing pyjamas, socks and scarves. Red baseball caps, too. That's not cool!"
-  },
-  {
-   "type": "say",
-   "text": "You're wearing jeans and trainers. They're wearing baseball caps and shirts.",
-   "title": "Grammar: You're / They're wearing …",
-   "emoji": "✏️",
-   "say": "اسمع: You're wearing jeans and trainers. They're wearing baseball caps and shirts."
   },
   {
    "type": "question",
@@ -558,12 +1113,6 @@
   },
   {
    "type": "say",
-   "text": "ممتاز! قول لصاحبك: You're wearing …",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -648,62 +1197,6 @@
    }
   },
   {
-   "type": "question",
-   "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g3-english-t1-u2-01-clothes-spell2",
-    "lang": "en",
-    "words": [
-     {
-      "w": "dress",
-      "e": "👗"
-     },
-     {
-      "w": "sandals",
-      "e": "🩴"
-     },
-     {
-      "w": "socks",
-      "e": "🧦"
-     },
-     {
-      "w": "hat",
-      "e": "👒"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g3-english-t1-u2-01-clothes-sayit3",
-    "lang": "en",
-    "items": [
-     {
-      "t": "dress",
-      "e": "👗"
-     },
-     {
-      "t": "sandals",
-      "e": "🩴"
-     },
-     {
-      "t": "socks",
-      "e": "🧦"
-     },
-     {
-      "t": "hat",
-      "e": "👒"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
-   }
-  },
-  {
    "type": "quiz",
    "title": "Quiz: Let's dress up!",
    "pass": 60,
@@ -772,5 +1265,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

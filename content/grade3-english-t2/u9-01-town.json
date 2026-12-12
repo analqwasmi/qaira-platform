@@ -9,88 +9,455 @@
  "steps": [
   {
    "type": "say",
-   "text": "أهلاً بنادي Atomic! كم مكان بالمدينة بتعرف تقول بالإنجليزي؟",
+   "text": "أهلاً! كم مكان بالمدينة بتعرف تقول بالإنجليزي؟",
    "title": "Places in town",
    "emoji": "🏙️"
   },
   {
-   "type": "anim",
-   "title": "Video: Places in town",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: مشاويرُ السبت",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Places in town",
-     "say": "يلّا عالمدينة: Let's go to town!",
-     "emoji": "🏙️",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "street",
+     "who": "dad",
+     "say": "اليوم السبت، وعنّا مشاوير كثير بالمدينة!",
+     "cast": [
       {
-       "emoji": "🌳",
-       "text": "park"
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🏬",
-       "text": "department store"
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🛒",
-       "text": "supermarket"
-      },
-      {
-       "emoji": "💊",
-       "text": "chemist's"
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
       }
      ],
-     "say": "park حديقة، department store مول، supermarket سوبرماركت، chemist's صيدليّة."
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏙️",
+      "t": "Let's go to town!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-01-town-01"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "street",
+     "who": "dad",
+     "say": "أماكن بالمدينة: park حديقة، department store مول كبير، supermarket سوبرماركت، و chemist's صيدليّة.",
+     "cast": [
       {
-       "emoji": "🥖",
-       "text": "bakery"
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "📮",
-       "text": "post office"
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🏦",
-       "text": "bank"
-      },
-      {
-       "emoji": "📚",
-       "text": "bookshop"
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
       }
      ],
-     "say": "bakery مخبز، post office بريد، bank بنك، bookshop مكتبة.",
+     "dur": 16,
      "stop": {
-      "id": "g3en2-town-v1",
       "type": "choice",
-      "prompt": "📮 Where's this?",
+      "prompt": "🏬 What's this place?",
       "options": [
        {
-        "text": "post office"
+        "text": "department store"
        },
        {
         "text": "bank"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g3en2-town-s1"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🌳",
+        "w": "park",
+        "m": "حديقة"
+       },
+       {
+        "e": "🏬",
+        "w": "department store",
+        "m": "متجرٌ كبير"
+       },
+       {
+        "e": "🛒",
+        "w": "supermarket",
+        "m": "سوبرماركت"
+       },
+       {
+        "e": "💊",
+        "w": "chemist's",
+        "m": "صيدليّة"
+       }
+      ],
+      "title": "places in town (1)"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-01-town-02"
     },
     {
-     "kind": "title",
-     "text": "Yesterday",
-     "say": "مبارح كنت بالمول، وما كنت بالحديقة: I was at the department store yesterday. I wasn't at the park.",
-     "emoji": "⏪",
+     "set": "street",
+     "who": "dad",
+     "say": "وكمان: bakery مخبز، post office بريد، bank بنك، و bookshop مكتبة بتبيع كتب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
      "stop": {
-      "id": "g3en2-town-v2",
       "type": "choice",
-      "prompt": "Yesterday I ___ at the park.",
+      "prompt": "📮 What's this place?",
+      "options": [
+       {
+        "text": "post office"
+       },
+       {
+        "text": "bookshop"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-town-s2"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🥖",
+        "w": "bakery",
+        "m": "مخبز"
+       },
+       {
+        "e": "📮",
+        "w": "post office",
+        "m": "مكتبُ البريد"
+       },
+       {
+        "e": "🏦",
+        "w": "bank",
+        "m": "بنك"
+       },
+       {
+        "e": "📚",
+        "w": "bookshop",
+        "m": "مكتبةٌ لبيعِ الكتب"
+       }
+      ],
+      "title": "places in town (2)"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-01-town-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "سامي، بدنا خبز. بتقدر تجيبه من المخبز؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-01-town-04"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "أكيد! بس… وين المخبز؟ بسأل هالعمّو.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-01-town-05"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "سامي سأل بأدب: Excuse me. يعني لو سمحت.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "Is the bakery next to the bank?",
+      "options": [
+       {
+        "text": "No, it's next to the bookshop."
+       },
+       {
+        "text": "Yes, I was."
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-town-s3"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "Excuse me. Where's the bakery?"
+       },
+       {
+        "e": "👨‍🦳",
+        "t": "It's on Green Street.",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "Is it next to the bank?"
+       },
+       {
+        "e": "👨‍🦳",
+        "t": "No, it's next to the bookshop.",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "Thank you."
+       }
+      ],
+      "title": "Where's the bakery?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-01-town-06"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "تفضّل الخبز طازة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "hold"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🥖",
+      "t": "Here's your bread!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-01-town-07"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "Thank you!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-01-town-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يوم الأحد بالصفّ: Where were you yesterday? وين كنتوا مبارح؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "⏪",
+      "t": "yesterday"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-01-town-09"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "I was at the department store yesterday. I wasn't at the park.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏬",
+      "t": "I was at the department store."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-01-town-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "عن مبارح منقول was يعني كان، و wasn't يعني ما كان، مع I و he و she.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "Sami ___ at the bakery yesterday.",
       "options": [
        {
         "text": "was"
@@ -99,21 +466,229 @@
         "text": "is"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g3en2-town-s4"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "I was at the bakery.",
+        "hl": [
+         "was"
+        ],
+        "m": "كنتُ في المخبز.",
+        "e": "🥖"
+       },
+       {
+        "t": "He was at the bank.",
+        "hl": [
+         "was"
+        ],
+        "m": "كانَ في البنك.",
+        "e": "🏦"
+       },
+       {
+        "t": "She wasn't at the park.",
+        "hl": [
+         "wasn't"
+        ],
+        "m": "لم تكنْ في الحديقة.",
+        "e": "🌳"
+       },
+       {
+        "t": "I / He / She was … — wasn't …",
+        "hl": [
+         "was",
+         "wasn't"
+        ],
+        "e": "⏪"
+       }
+      ],
+      "title": "was / wasn't"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-01-town-11"
     },
     {
-     "kind": "title",
-     "text": "Where's the bakery?",
-     "say": "لو سمحت وين المخبز؟ جنب المكتبة: Where's the bakery? It's next to the bookshop.",
-     "emoji": "🧭"
+     "set": "class",
+     "who": "teacher",
+     "say": "وجاوب الصف كمان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 24,
+     "stop": {
+      "type": "choice",
+      "prompt": "Where was Reem yesterday?",
+      "options": [
+       {
+        "text": "at the bakery"
+       },
+       {
+        "text": "at the bank"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-town-s5"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "🧒",
+        "t": "Fadi: I was at the department store."
+       },
+       {
+        "e": "👧",
+        "t": "Reem: I was at the bakery.",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "Ramzi: I was at the supermarket."
+       },
+       {
+        "e": "👧🏽",
+        "t": "Nadia: I wasn't at the chemist's.",
+        "r": true
+       },
+       {
+        "e": "🧒🏽",
+        "t": "Lama: I wasn't at the park."
+       },
+       {
+        "e": "👦🏽",
+        "t": "Issa: I wasn't at the post office.",
+        "r": true
+       }
+      ],
+      "title": "Where were you yesterday?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-01-town-12"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! صرت تعرف مدينتك.",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "ومنحكي عنهم: Fadi was at the department store.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "❌📮 Issa ___ at the post office.",
+      "options": [
+       {
+        "text": "wasn't"
+       },
+       {
+        "text": "was"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-town-s6"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Fadi was at the department store.",
+        "hl": [
+         "was"
+        ],
+        "e": "🏬"
+       },
+       {
+        "t": "Reem was at the bakery. Ramzi was at the supermarket.",
+        "hl": [
+         "was"
+        ],
+        "e": "🥖"
+       },
+       {
+        "t": "Nadia wasn't at the chemist's. Lama wasn't at the park.",
+        "hl": [
+         "wasn't"
+        ],
+        "e": "💊"
+       },
+       {
+        "t": "Issa wasn't at the post office.",
+        "hl": [
+         "wasn't"
+        ],
+        "e": "📮"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-01-town-13"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "And I was at the bakery! جبتلك كعكة يا مِس!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🥯",
+      "t": "I was at the bakery!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-01-town-14"
     }
    ]
   },
@@ -282,11 +857,44 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "park 🌳   department store 🏬   supermarket 🛒   chemist's 💊\nbakery 🥖   post office 📮   bank 🏦   bookshop 📚",
-   "title": "New words",
-   "emoji": "📖",
-   "say": "أماكن المدينة: park حديقة، department store مول، supermarket سوبرماركت، chemist's صيدليّة، bakery مخبز، post office بريد، bank بنك، bookshop مكتبة كتب."
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g3en2-town-p1",
+    "prompt": "Choose the word.",
+    "sentence": "I ___ at the park yesterday. ❌",
+    "options": [
+     "wasn't",
+     "was"
+    ],
+    "answer": 0
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "id": "g3en2-town-p2",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "💊",
+      "chemist's"
+     ],
+     [
+      "📮",
+      "post office"
+     ],
+     [
+      "🏦",
+      "bank"
+     ],
+     [
+      "📚",
+      "bookshop"
+     ]
+    ]
+   }
   },
   {
    "type": "question",
@@ -338,13 +946,6 @@
     "answer": 0,
     "id": "g3en2-town-w-bookshop"
    }
-  },
-  {
-   "type": "say",
-   "text": "I was at the department store yesterday. I wasn't at the park.\nI/He/She was at the park. I/He/She wasn't at the park.\nFadi was at the department store. Reem was at the bakery. Ramzi was at the supermarket.\nNadia wasn't at the chemist's. Lama wasn't at the park. Issa wasn't at the post office.",
-   "title": "Grammar: was / wasn't",
-   "emoji": "⏪",
-   "say": "للماضي بنقول was يعني كان، و wasn't يعني ما كان. اسمع: I was at the department store yesterday. I wasn't at the park. I/He/She was at the park. I/He/She wasn't at the park. Fadi was at the department store. Reem was at the bakery. Ramzi was at the supermarket. Nadia wasn't at the chemist's. Lama wasn't at the park. Issa wasn't at the post office."
   },
   {
    "type": "lab",
@@ -446,13 +1047,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "Excuse me. Where's the bakery?\nIt's on Green Street.\nIs it next to the bank?\nNo, it's next to the bookshop.\nThank you.",
-   "title": "Asking for directions",
-   "emoji": "🧭",
-   "say": "بنسأل عن مكان بأدب. اسمع: Excuse me. Where's the bakery? It's on Green Street. Is it next to the bank? No, it's next to the bookshop. Thank you."
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -500,12 +1094,6 @@
     ],
     "id": "g3en2-town-dialog"
    }
-  },
-  {
-   "type": "say",
-   "text": "ممتاز! ارسم واكتب وين كنت إنت وعيلتك مبارح.",
-   "title": "Well done!",
-   "emoji": "🎉"
   },
   {
    "type": "say",
@@ -568,57 +1156,28 @@
   {
    "type": "question",
    "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g3-english-t2-u9-01-town-spell1",
-    "lang": "en",
-    "words": [
-     {
-      "w": "park",
-      "e": "🌳"
-     },
-     {
-      "w": "bakery",
-      "e": "🥖"
-     },
-     {
-      "w": "bank",
-      "e": "🏦"
-     },
-     {
-      "w": "bookshop",
-      "e": "📚"
-     }
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g3-english-t2-u9-01-town-memory1",
+    "pairs": [
+     [
+      "💊",
+      "chemist's"
+     ],
+     [
+      "📮",
+      "post office"
+     ],
+     [
+      "🏦",
+      "bank"
+     ],
+     [
+      "📚",
+      "bookshop"
+     ]
     ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g3-english-t2-u9-01-town-sayit2",
-    "lang": "en",
-    "items": [
-     {
-      "t": "park",
-      "e": "🌳"
-     },
-     {
-      "t": "bakery",
-      "e": "🥖"
-     },
-     {
-      "t": "bank",
-      "e": "🏦"
-     },
-     {
-      "t": "bookshop",
-      "e": "📚"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
    }
   },
   {
@@ -690,5 +1249,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

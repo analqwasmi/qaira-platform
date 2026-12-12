@@ -14,78 +14,715 @@
    "emoji": "🔍"
   },
   {
-   "type": "anim",
-   "title": "Video: Fun at Tom's house",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: مفاجأةُ الحديقة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Fun at Tom's house",
-     "say": "يلّا نلعب لعبة الأدلّة: Let's play the clue game!",
-     "emoji": "🔍",
-     "dialect": "jo"
+     "set": "home",
+     "who": "dad",
+     "say": "We've got a game for you. Read the clues. Then find a surprise!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "hold"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🔍",
+      "t": "Read the clues!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-02-story-01"
     },
     {
-     "kind": "title",
-     "text": "Clue 1",
-     "say": "وقت اللعب! الدليل ورا الساعة: It's time to play! The clue is behind the clock.",
-     "emoji": "🕰️",
+     "set": "home",
+     "who": "boy",
+     "say": "Yay! أنا بلاقي المفاجأة لحالي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-02-story-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "سامي، خلّينا نشتغل سوا. Here's a clue. Read it, Sami!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📜",
+      "t": "a clue"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-02-story-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "أوّل دليل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 12,
      "stop": {
-      "id": "g3en2-st2-v1",
       "type": "choice",
-      "prompt": "Where's the first clue?",
+      "prompt": "What time is it? It's time to play! The clue is …",
       "options": [
        {
-        "emoji": "🕰️",
         "text": "behind the clock"
        },
        {
-        "emoji": "🚪",
         "text": "next to the door"
        }
       ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "title",
-     "text": "Clue 2",
-     "say": "في بيجامة ودبدوب على التخت، والدليل تحته: There's a clue under it!",
-     "emoji": "🛏️"
-    },
-    {
-     "kind": "title",
-     "text": "Clue 3",
-     "say": "في سيّارات وبسكليتات بالكراج، والدليل تحت السيّارة: The clue is under the car.",
-     "emoji": "🚗"
-    },
-    {
-     "kind": "title",
-     "text": "The surprise!",
-     "say": "بالحديقة! طلع تلسكوب، بنقدر نشوف النجوم: It's a telescope! We can look at the stars.",
-     "emoji": "🔭",
-     "stop": {
-      "id": "g3en2-st2-v2",
-      "type": "choice",
-      "prompt": "What's the surprise?",
-      "options": [
+      "answer": 0,
+      "id": "g3en2-st2-s1"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
        {
-        "emoji": "🔭",
-        "text": "a telescope"
+        "t": "What time is it? It's time to play!",
+        "hl": [
+         "time"
+        ],
+        "m": "كم الساعة؟ حانَ وقتُ اللعب!",
+        "e": "🕰️"
        },
        {
-        "emoji": "🧸",
-        "text": "a teddy"
+        "t": "Look behind this for a clue.",
+        "hl": [
+         "behind"
+        ],
+        "m": "ابحثْ خلفَ هذا عن دليل.",
+        "e": "🔍"
        }
       ],
-      "answer": 0
-     }
+      "title": "clue 1"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-02-story-04"
     },
     {
-     "kind": "title",
-     "text": "Work together",
-     "say": "شاطر! اشتغلوا مع بعض: Work together!",
-     "emoji": "🤝",
-     "dialect": "jo"
+     "set": "home",
+     "who": "girl",
+     "say": "A-ha! I know! The clue is behind the clock in the hall!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🕰️",
+      "t": "behind the clock"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-02-story-05"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "الدليل الثاني.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Pyjamas and a teddy are on this.",
+        "hl": [
+         "on"
+        ],
+        "m": "بيجامةٌ ودبدوبٌ فوقَ هذا.",
+        "e": "🧸"
+       },
+       {
+        "t": "There's a clue under it!",
+        "hl": [
+         "under"
+        ],
+        "m": "يوجدُ دليلٌ تحتَه!",
+        "e": "🔍"
+       }
+      ],
+      "title": "clue 2"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-02-story-06"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "I know! There are pyjamas and a teddy on my bed! The clue is in my bedroom. Come on! Let's go!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🛏️",
+      "t": "on the bed"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Where's the second clue?",
+      "options": [
+       {
+        "text": "under the teddy on the bed"
+       },
+       {
+        "text": "behind the TV"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-st2-s2"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-02-story-07"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "الدليل الثالث، اقرئيه يا ليان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "There are cars and bikes in here.",
+        "hl": [
+         "There",
+         "are"
+        ],
+        "m": "توجدُ سيّاراتٌ ودرّاجاتٌ هنا.",
+        "e": "🚗"
+       },
+       {
+        "t": "There's a clue next to the door!",
+        "hl": [
+         "next",
+         "to"
+        ],
+        "m": "يوجدُ دليلٌ بجانبِ الباب!",
+        "e": "🚪"
+       }
+      ],
+      "title": "clue 3"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-02-story-08"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "The garage! Look! The clue is under the car!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚗",
+      "t": "under the car"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-02-story-09"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "وآخر دليل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "There's a cool surprise behind the garage.",
+        "hl": [
+         "behind"
+        ],
+        "m": "توجدُ مفاجأةٌ رائعةٌ خلفَ المرآب.",
+        "e": "🎁"
+       },
+       {
+        "t": "Hurry and look!",
+        "hl": [
+         "Hurry"
+        ],
+        "m": "أسرعْ وانظر!",
+        "e": "🏃"
+       }
+      ],
+      "title": "clue 4"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-02-story-10"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بس… There aren't any rooms behind the garage! ما بعرف!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-02-story-11"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "It's not in a room! It's in the garden! Let's go, Sami!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-02-story-12"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "شوفوا طريق الأدلّة: الساعة بالممرّ، بعدين التخت بغرفة النوم، بعدين السيّارة بالكراج، وآخر شي الحديقة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "Where's the surprise?",
+      "options": [
+       {
+        "text": "in the garden"
+       },
+       {
+        "text": "in the garage"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-st2-s3"
+     },
+     "prop": {
+      "kind": "path",
+      "items": [
+       {
+        "e": "🕰️",
+        "t": "hall",
+        "s": "behind the clock"
+       },
+       {
+        "e": "🛏️",
+        "t": "bedroom",
+        "s": "under the teddy on the bed"
+       },
+       {
+        "e": "🚗",
+        "t": "garage",
+        "s": "under the car"
+       },
+       {
+        "e": "🔭",
+        "t": "garden",
+        "s": "the surprise!"
+       }
+      ],
+      "title": "the clues"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-02-story-13"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "Wow! It's a telescope! We can look at the stars.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "cheer"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔭",
+      "t": "a telescope"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-02-story-14"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "I can see the Moon! Thanks for the telescope, Mum and Dad. Thank you for the fun game.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌙",
+      "t": "I can see the Moon!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-02-story-15"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "You're welcome, children! لقيتوها لأنّكم اشتغلتوا سوا: Work together!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🤝",
+      "t": "Work together"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u7-02-story-16"
     }
    ]
   },
@@ -279,23 +916,35 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "1. We've got a game for you. Read the clues. Then find a surprise! Yay! We love games! Here's a clue. Read it, Tom!\n«What time is it? It's time to play! Look behind this for a clue.»\n2. A-ha! I know! The clue is behind the clock. Here's the next clue!\n«Pyjamas and a teddy are on this. There's a clue under it!»\n3. I know! There are pyjamas and a teddy on your bed! The clue is in your bedroom. Come on! Let's go!",
-   "title": "Fun at Tom's house (1)",
-   "emoji": "🕰️",
-   "say": "اسمع القصّة بالإنجليزي، والصور بتساعدك تفهم: 1. We've got a game for you. Read the clues. Then find a surprise! Yay! We love games! Here's a clue. Read it, Tom! «What time is it? It's time to play! Look behind this for a clue.». 2. A-ha! I know! The clue is behind the clock. Here's the next clue! «Pyjamas and a teddy are on this. There's a clue under it!». 3. I know! There are pyjamas and a teddy on your bed! The clue is in your bedroom. Come on! Let's go!"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g3en2-st2-p1",
+    "prompt": "Sami and Layan work together.",
+    "answer": true
+   }
   },
   {
-   "type": "say",
-   "text": "4. I've got the clue. Read it, Laila! «There are cars and bikes in here. There's a clue next to the door!»\n5. Look! The clue is under the car! «There's a cool surprise behind the garage. Hurry and look!»\n6. There aren't any rooms behind the garage! It's not in a room! It's in the garden! Let's go!\n7. Wow! It's a telescope! We can look at the stars. I can see the Moon.\n8. Thanks for the telescope, Mum and Dad. Thank you for the fun game. You're welcome, children.",
-   "title": "Fun at Tom's house (2)",
-   "emoji": "🔭",
-   "say": "وكمّلت القصّة: 4. I've got the clue. Read it, Laila! «There are cars and bikes in here. There's a clue next to the door!». 5. Look! The clue is under the car! «There's a cool surprise behind the garage. Hurry and look!». 6. There aren't any rooms behind the garage! It's not in a room! It's in the garden! Let's go! 7. Wow! It's a telescope! We can look at the stars. I can see the Moon. 8. Thanks for the telescope, Mum and Dad. Thank you for the fun game. You're welcome, children."
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Thanks for the telescope! — …",
+    "options": [
+     {
+      "text": "You're welcome."
+     },
+     {
+      "text": "I'm sorry."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-st2-p2"
+   }
   },
   {
    "type": "lab",
    "kind": "rooms",
-   "title": "My activity: Fun at Tom's house",
+   "title": "My activity: Fun at our house",
    "say": "Mum and Dad have got a game for the children. Open each door and read the clue. Find the surprise!",
    "msgs": {
     "hall": "The clue is behind the clock in the hall. It says: Look in your bedroom.",
@@ -446,12 +1095,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "العبرة: لما نشتغل مع بعض بنوصل. بالإنجليزي: Work together.",
-   "title": "Work together",
-   "emoji": "🤝"
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -470,12 +1113,6 @@
   },
   {
    "type": "say",
-   "text": "ممتاز! خبّي إشي بالصفّ واكتب دليل لصاحبك.",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -488,6 +1125,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g3-english-t2-u7-02-story-pop0",
     "rounds": [
+     {
+      "q": "Thanks for the telescope! — …",
+      "options": [
+       "You're welcome.",
+       "I'm sorry."
+      ],
+      "answer": 0
+     },
      {
       "q": "Where's the first clue?",
       "options": [
@@ -519,14 +1164,6 @@
        "sleep"
       ],
       "answer": 0
-     },
-     {
-      "q": "The telescope is in the …",
-      "options": [
-       "garden",
-       "hall"
-      ],
-      "answer": 0
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
@@ -550,15 +1187,15 @@
     ],
     "items": [
      {
-      "t": "There's a clue behind the clock.",
-      "b": 0
-     },
-     {
-      "t": "The children work together.",
+      "t": "Sami and Layan work together.",
       "b": 0
      },
      {
       "t": "There's a teddy on the bed.",
+      "b": 0
+     },
+     {
+      "t": "There's a clue behind the clock.",
       "b": 0
      },
      {
@@ -666,5 +1303,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

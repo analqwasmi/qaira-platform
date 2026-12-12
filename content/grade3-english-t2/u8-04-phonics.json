@@ -14,86 +14,616 @@
    "emoji": "🦁"
   },
   {
-   "type": "anim",
-   "title": "Video: Helping wild animals",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: زيارةُ مركز الإنقاذ",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Helping wild animals",
-     "say": "يلّا نزور مركز إنقاذ: Let's visit a rescue centre!",
-     "emoji": "🦁",
-     "dialect": "jo"
-    },
-    {
-     "kind": "title",
-     "text": "Wildlife in Jordan",
-     "say": "بالأردن حياة برّية كثيرة، وعصفور الورد السينائي طائر الأردن الوطني: The Sinai rosefinch is the national bird of Jordan.",
-     "emoji": "🐦",
-     "stop": {
-      "id": "g3en2-an4-v1",
-      "type": "choice",
-      "prompt": "The national bird of Jordan:",
-      "options": [
-       {
-        "text": "Sinai rosefinch"
-       },
-       {
-        "text": "penguin"
-       }
-      ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "title",
-     "text": "Rescue centres",
-     "say": "الأسود والنمور عايشين بمراكز الإنقاذ، والناس بيحموهم: People keep them safe and healthy.",
-     "emoji": "🏥"
-    },
-    {
-     "kind": "title",
-     "text": "I'm thirsty",
-     "say": "أنا عطشان. لازم تشرب عصير برتقال: I'm thirsty. You should have some orange juice.",
-     "emoji": "🧃"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "road",
+     "who": "dad",
+     "say": "رايحين نزور مركز إنقاذ للحيوانات البرّيّة بالأردن!",
+     "riders": [
       {
-       "emoji": "🐸",
-       "text": "frog"
+       "who": "dad",
+       "seat": 0
       },
       {
-       "emoji": "🍇",
-       "text": "grapes"
+       "who": "boy",
+       "seat": 1
       },
       {
-       "emoji": "🦀",
-       "text": "crab"
+       "who": "girl",
+       "seat": 2
       }
      ],
-     "say": "fr: frog. gr: grapes. cr: crab.",
-     "stop": {
-      "id": "g3en2-an4-v2",
-      "type": "choice",
-      "prompt": "🐊 crocodile starts with …",
-      "options": [
-       {
-        "text": "cr"
-       },
-       {
-        "text": "fr"
-       }
-      ],
-      "answer": 0
-     }
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🦁",
+      "t": "a rescue centre"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-04-phonics-01"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! The cross crab looks at a green frog!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "road",
+     "who": "girl",
+     "say": "بابا شوف! عصفور زهري عالصخرة!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐦"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-04-phonics-02"
+    },
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "بالأردن في حياة برّيّة كثيرة، خصوصاً بالصحرا والجبال. وهاد العصفور اسمه عصفور الورد السينائي، وهو الطائر الوطني للأردن.",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "🐦 The Sinai rosefinch is …",
+      "options": [
+       {
+        "text": "the national bird of Jordan"
+       },
+       {
+        "text": "a farm animal"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-an4-s1"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🏜️",
+        "t": "the desert"
+       },
+       {
+        "e": "⛰️",
+        "t": "the mountains"
+       },
+       {
+        "e": "🐦",
+        "t": "the Sinai rosefinch",
+        "s": "the national bird of Jordan"
+       }
+      ],
+      "cols": 3,
+      "title": "Wildlife in Jordan"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-04-phonics-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "في حيوانات برّيّة مش من الأردن وما بتقدر تعيش بالصحرا، متل الأسود والنمور، فبتعيش بمراكز الإنقاذ. وفي حيوانات مريضة أو مجروحة، والناس بالمراكز بيحموها وبيخلّوها بصحّة منيحة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "Why do lions live in rescue centres in Jordan?",
+      "options": [
+       {
+        "text": "They can't survive in the desert."
+       },
+       {
+        "text": "They like cars."
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-an4-s2"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🦁",
+        "t": "lions and tigers",
+        "s": "They can't survive in the desert."
+       },
+       {
+        "e": "🤕",
+        "t": "sick or hurt animals"
+       },
+       {
+        "e": "🛡️",
+        "t": "People keep them safe and healthy."
+       }
+      ],
+      "cols": 3,
+      "title": "Rescue centres"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-04-phonics-04"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "Look, there's a baby monkey! بدّي أطعميه موزة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐒",
+      "t": "a baby monkey"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-04-phonics-05"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "لا يا سامي. People can visit, but they can't feed the wild animals. منتعلّم عنهم ومننبسط بس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "At the rescue centre, we …",
+      "options": [
+       {
+        "text": "learn about wild animals"
+       },
+       {
+        "text": "feed the lions"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-an4-s3"
+     },
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-04-phonics-06"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "أوف… حرّ. I'm thirsty.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-04-phonics-07"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "بابا نصح سامي: You should have … يعني الأحسن تشرب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "😫 I'm thirsty.",
+      "options": [
+       {
+        "text": "You should have some orange juice."
+       },
+       {
+        "text": "You should have a sleep."
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-an4-s4"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "I'm thirsty."
+       },
+       {
+        "e": "👨",
+        "t": "You should have some orange juice.",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "OK, thank you."
+       },
+       {
+        "e": "👨",
+        "t": "Would you like an apple, too?",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "No, thanks. I'm not hungry."
+       }
+      ],
+      "title": "I'm thirsty."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-04-phonics-08"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "شوفوا: ضفدع أخضر، وسلطعون، وتمساح!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🐸",
+        "t": "frog"
+       },
+       {
+        "e": "🦀",
+        "t": "crab"
+       },
+       {
+        "e": "🐊",
+        "t": "crocodile"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-04-phonics-09"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "صوت fr متل frog و fruit، وصوت gr متل green و grapes، وصوت cr متل crab و crocodile.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "🐸 frog starts with …",
+      "options": [
+       {
+        "text": "fr"
+       },
+       {
+        "text": "cr"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-an4-s5"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🔤",
+        "t": "fr"
+       },
+       {
+        "e": "🔤",
+        "t": "gr"
+       },
+       {
+        "e": "🔤",
+        "t": "cr"
+       }
+      ],
+      "items": [
+       {
+        "e": "🐸",
+        "t": "frog",
+        "b": 0
+       },
+       {
+        "e": "🟢",
+        "t": "green",
+        "b": 1
+       },
+       {
+        "e": "🦀",
+        "t": "crab",
+        "b": 2
+       },
+       {
+        "e": "🍎",
+        "t": "fruit",
+        "b": 0
+       },
+       {
+        "e": "🍇",
+        "t": "grapes",
+        "b": 1
+       },
+       {
+        "e": "🐊",
+        "t": "crocodile",
+        "b": 2
+       }
+      ],
+      "title": "fr, gr or cr?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-04-phonics-10"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "وجملة بتلفّ اللسان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "The cross crab looks at a green frog.",
+        "hl": [
+         "cross",
+         "crab",
+         "green",
+         "frog."
+        ],
+        "m": "السلطعونُ الغاضبُ ينظرُ إلى ضفدعٍ أخضر.",
+        "e": "🦀"
+       }
+      ],
+      "title": "tongue twister"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-04-phonics-11"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "بالبيت ليان عملت نشرة عن مركز إنقاذ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Brown bears live in this rescue centre.",
+        "hl": [
+         "live"
+        ],
+        "m": "تعيشُ الدببةُ البنّيّةُ في مركزِ الإنقاذِ هذا.",
+        "e": "🐻"
+       },
+       {
+        "t": "People can visit but they can't feed the animals.",
+        "hl": [
+         "can",
+         "can't"
+        ],
+        "m": "يمكنُ للناسِ الزيارة، لكن لا يمكنُهم إطعامُ الحيوانات.",
+        "e": "🚫"
+       }
+      ],
+      "title": "our brochure"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-04-phonics-12"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "منحمي الحيوانات البرّيّة! We help wild animals!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "💚",
+      "t": "We help wild animals!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-04-phonics-13"
     }
    ]
   },
@@ -262,11 +792,27 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "There's a lot of wildlife in Jordan, especially in the desert and mountains. For example, this is the Sinai rosefinch, the national bird of Jordan.\nSome wild animals in Jordan don't come from Jordan and they can't survive in the desert. They include lions and tigers. They live in rescue centres in Jordan.\nSome animals are sick or hurt. People at the centres keep them safe and healthy. Are there baby animals in the rescue centres? Yes, sometimes there are! Look, there's a baby monkey!\nPeople can visit the rescue centres. They can't feed the wild animals. They learn about wild animals and have fun.",
-   "title": "Culture: Rescue centres",
-   "emoji": "🏥",
-   "say": "بالأردن حياة برّية كثيرة، وطائر الأردن الوطني هو عصفور الورد السينائي، وفي مراكز بتعتني بالحيوانات المريضة. اسمع: There's a lot of wildlife in Jordan, especially in the desert and mountains. For example, this is the Sinai rosefinch, the national bird of Jordan. Some wild animals in Jordan don't come from Jordan and they can't survive in the desert. They include lions and tigers. They live in rescue centres in Jordan. Some animals are sick or hurt. People at the centres keep them safe and healthy. Are there baby animals in the rescue centres? Yes, sometimes there are! Look, there's a baby monkey! People can visit the rescue centres. They can't feed the wild animals. They learn about wild animals and have fun."
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g3en2-an4-p1",
+    "prompt": "Complete the word.",
+    "sentence": "🍇 ___apes",
+    "options": [
+     "gr",
+     "fr"
+    ],
+    "answer": 0
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g3en2-an4-p2",
+    "prompt": "People at the rescue centres keep the animals safe and healthy.",
+    "answer": true
+   }
   },
   {
    "type": "question",
@@ -322,13 +868,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "I'm thirsty. You should have some orange juice. OK, thank you.\nWould you like an apple, too? No, thanks. I'm not hungry.",
-   "title": "English in action: talking about feelings",
-   "emoji": "🧃",
-   "say": "لما حدا عطشان بننصحه بـ You should. اسمع: I'm thirsty. You should have some orange juice. OK, thank you. Would you like an apple, too? No, thanks. I'm not hungry."
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -363,13 +902,6 @@
     "answer": 0,
     "id": "g3en2-an4-nothanks"
    }
-  },
-  {
-   "type": "say",
-   "text": "fr: frog, fruit\ngr: green, grapes\ncr: crab, crocodile",
-   "title": "Phonics: fr, gr, cr",
-   "emoji": "🔤",
-   "say": "صوت fr زي «فر»: frog, fruit. وصوت gr زي «غر»: green, grapes. وصوت cr زي «كر»: crab, crocodile."
   },
   {
    "type": "lab",
@@ -458,13 +990,6 @@
    "caption": true
   },
   {
-   "type": "say",
-   "text": "The cross crab looks at a green frog.",
-   "title": "Tongue twister",
-   "emoji": "😜",
-   "say": "جملة سريعة، جرّب: The cross crab looks at a green frog."
-  },
-  {
    "type": "question",
    "q": {
     "type": "fill",
@@ -477,19 +1002,6 @@
     "answer": 0,
     "id": "g3en2-an4-frog"
    }
-  },
-  {
-   "type": "say",
-   "text": "Project: make a brochure about an animal rescue centre. Write: Brown bears live in this rescue centre. People can visit but they can't feed the animals.",
-   "title": "Project",
-   "emoji": "📰",
-   "say": "مشروع: نشرة عن مركز إنقاذ حيوانات. اسمع: Project: make a brochure about an animal rescue centre. Write: Brown bears live in this rescue centre. People can visit but they can't feed the animals."
-  },
-  {
-   "type": "say",
-   "text": "برافو! فرجي نشرتك لصفّك.",
-   "title": "Well done!",
-   "emoji": "🎉"
   },
   {
    "type": "say",
@@ -666,5 +1178,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

@@ -13,37 +13,232 @@
    "emoji": "🏓"
   },
   {
-   "type": "anim",
-   "title": "Video: At the activity centre",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: جولةٌ في مركزِ الأنشطة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "The activity centre",
-     "say": "يلّا نزور مركز الأنشطة: Let's visit the activity centre!",
-     "emoji": "🏓",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "street",
+     "who": "dad",
+     "say": "وصلنا مركز الأنشطة! Let's visit the activity centre!",
+     "cast": [
       {
-       "emoji": "🎾",
-       "text": "tennis"
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🏸",
-       "text": "badminton"
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🏓",
-       "text": "table tennis"
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
       }
      ],
-     "say": "هو بيلعب تنس، وهي بتلعب ريشة: He plays tennis. She plays badminton.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏢",
+      "t": "the activity centre"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-01-activities-01"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "واو! في ملاعب وغرف كثيرة! شو بيعملوا الولاد هون؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-01-activities-02"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "الأنشطة: watch TV بتحضر تلفزيون، play table tennis، read books بتقرأ كتب، play badminton، play video games، play tennis، play basketball، roller skate تزلّج بالعجلات، skateboard تزلّج عاللوح، و do karate.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 32,
      "stop": {
-      "id": "g3en1-ac3-v1",
       "type": "choice",
-      "prompt": "🎾 He ___ tennis.",
+      "prompt": "🛼 What's the activity?",
+      "options": [
+       {
+        "text": "roller skate"
+       },
+       {
+        "text": "skateboard"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-ac3-f1"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "📺",
+        "w": "watch TV",
+        "m": "أشاهدُ التلفاز"
+       },
+       {
+        "e": "🏓",
+        "w": "play table tennis",
+        "m": "ألعبُ تنسَ الطاولة"
+       },
+       {
+        "e": "📚",
+        "w": "read books",
+        "m": "أقرأُ الكتب"
+       },
+       {
+        "e": "🏸",
+        "w": "play badminton",
+        "m": "ألعبُ الريشة"
+       },
+       {
+        "e": "🎮",
+        "w": "play video games",
+        "m": "ألعبُ ألعابَ الفيديو"
+       },
+       {
+        "e": "🎾",
+        "w": "play tennis",
+        "m": "ألعبُ التنس"
+       },
+       {
+        "e": "🏀",
+        "w": "play basketball",
+        "m": "ألعبُ كرةَ السلّة"
+       },
+       {
+        "e": "🛼",
+        "w": "roller skate",
+        "m": "أتزلّجُ بالعجلات"
+       },
+       {
+        "e": "🛹",
+        "w": "skateboard",
+        "m": "أتزلّجُ على اللوح"
+       },
+       {
+        "e": "🥋",
+        "w": "do karate",
+        "m": "أمارسُ الكاراتيه"
+       }
+      ],
+      "title": "activities"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-01-activities-03"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "شوف! هاد صاحبي علي بيلعب تنس. وهاي سارة بتلعب ريشة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🎾",
+        "t": "Ali"
+       },
+       {
+        "e": "🏸",
+        "t": "Sara"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-01-activities-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "لمّا نحكي عن ولد he أو بنت she، منزيد s عالفعل: He plays tennis. She plays badminton.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "🎾 Ali ___ tennis.",
       "options": [
        {
         "text": "plays"
@@ -52,48 +247,137 @@
         "text": "play"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g3en1-ac3-plays"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "He plays tennis.",
+        "hl": [
+         "plays"
+        ],
+        "m": "هو يلعبُ التنس.",
+        "e": "🎾"
+       },
+       {
+        "t": "She plays badminton.",
+        "hl": [
+         "plays"
+        ],
+        "m": "هي تلعبُ الريشة.",
+        "e": "🏸"
+       },
+       {
+        "t": "He reads books.",
+        "hl": [
+         "reads"
+        ],
+        "m": "هو يقرأُ الكتب.",
+        "e": "📚"
+       },
+       {
+        "t": "She roller skates. He skateboards.",
+        "hl": [
+         "skates.",
+         "skateboards."
+        ],
+        "m": "هي تتزلّجُ بالعجلات. هو يتزلّجُ على اللوح.",
+        "e": "🛹"
+       }
+      ],
+      "title": "He / She + s"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-01-activities-05"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "street",
+     "who": "boy",
+     "say": "وعلي بيقرأ كتب بالمكتبة كمان. He reads books!",
+     "cast": [
       {
-       "emoji": "🛼",
-       "text": "roller skate"
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🛹",
-       "text": "skateboard"
+       "who": "boy",
+       "x": 610,
+       "pose": "point",
+       "flip": false
       },
       {
-       "emoji": "🥋",
-       "text": "karate"
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
       }
      ],
-     "say": "هي بتتزلّج بالعجلات، وهو بيتزلّج عاللوح: She roller skates. He skateboards."
+     "prop": {
+      "kind": "card",
+      "e": "📚",
+      "t": "He reads books."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-01-activities-06"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "street",
+     "who": "girl",
+     "say": "بس سارة ما بتلعب سلّة. كيف منقولها؟",
+     "cast": [
       {
-       "emoji": "📚",
-       "text": "read books"
+       "who": "girl",
+       "x": 470,
+       "pose": "think",
+       "flip": false
       },
       {
-       "emoji": "📺",
-       "text": "watch TV"
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🎮",
-       "text": "video games"
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
       }
      ],
-     "say": "هو بيقرأ كتب، وهي ما بتحضر تلفزيون: He reads books. She doesn't watch TV.",
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-01-activities-07"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "للنفي مع he و she منقول doesn't، والفعل بيرجع بدون s: She doesn't play basketball. He doesn't watch TV.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
      "stop": {
-      "id": "g3en1-ac3-v2",
       "type": "choice",
-      "prompt": "📺❌ She ___ watch TV.",
+      "prompt": "🏀❌ Sara ___ play basketball.",
       "options": [
        {
         "text": "doesn't"
@@ -102,15 +386,206 @@
         "text": "don't"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g3en1-ac3-doesnt"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "She doesn't play basketball.",
+        "hl": [
+         "doesn't"
+        ],
+        "m": "هي لا تلعبُ كرةَ السلّة.",
+        "e": "🏀"
+       },
+       {
+        "t": "He doesn't play table tennis.",
+        "hl": [
+         "doesn't"
+        ],
+        "m": "هو لا يلعبُ تنسَ الطاولة.",
+        "e": "🏓"
+       },
+       {
+        "t": "She doesn't watch TV.",
+        "hl": [
+         "doesn't"
+        ],
+        "m": "هي لا تشاهدُ التلفاز.",
+        "e": "📺"
+       }
+      ],
+      "title": "doesn't"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-01-activities-08"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "وإنت شو بتعمل بمركز الأنشطة؟ What do you do at the activity centre?",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "وهاي أغنية مركز الأنشطة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "He plays tennis. She plays badminton.",
+        "hl": [
+         "plays"
+        ],
+        "e": "🎾"
+       },
+       {
+        "t": "He doesn't play table tennis.",
+        "hl": [
+         "doesn't"
+        ],
+        "e": "🏓"
+       },
+       {
+        "t": "She roller skates. He skateboards. She doesn't do karate.",
+        "hl": [
+         "skates.",
+         "doesn't"
+        ],
+        "e": "🛼"
+       },
+       {
+        "t": "Come to the activity centre!",
+        "hl": [
+         "Come"
+        ],
+        "e": "🏢"
+       }
+      ],
+      "title": "♪ the activity centre"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-01-activities-09"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "أنا بدّي أعمل كاراتيه! وعلي بيعمل كاراتيه كمان: He does karate!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🥋",
+      "t": "He does karate."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-01-activities-10"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "وأنا بدّي أتزلّج بالعجلات متل سارة: She roller skates!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🛼",
+      "t": "She roller skates."
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "📚 He ___ books.",
+      "options": [
+       {
+        "text": "reads"
+       },
+       {
+        "text": "read"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-ac3-reads"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-01-activities-11"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "ممتاز! المرّة الجاية منيجي سوا، وكل واحد بيعمل نشاطه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-01-activities-12"
     }
    ]
   },
@@ -279,11 +754,53 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "watch TV 📺   play table tennis 🏓   read books 📚   play badminton 🏸   play video games 🎮\nplay tennis 🎾   play basketball 🏀   roller skate 🛼   skateboard 🛹   do karate 🥋",
-   "title": "New words",
-   "emoji": "📖",
-   "say": "الأنشطة: watch TV, play table tennis, read books, play badminton, play video games. play tennis, play basketball, roller skate, skateboard, do karate"
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "id": "g3en1-ac3-p1",
+    "prompt": "Right or wrong?",
+    "bins": [
+     {
+      "e": "✅",
+      "t": "right"
+     },
+     {
+      "e": "❌",
+      "t": "wrong"
+     }
+    ],
+    "items": [
+     {
+      "e": "🎾",
+      "t": "He plays tennis.",
+      "b": 0
+     },
+     {
+      "e": "🏸",
+      "t": "She play badminton.",
+      "b": 1
+     },
+     {
+      "e": "🏀",
+      "t": "She doesn't play basketball.",
+      "b": 0
+     },
+     {
+      "e": "📺",
+      "t": "He don't watch TV.",
+      "b": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g3en1-ac3-p2",
+    "prompt": "🥋 Sami does karate.",
+    "answer": true
+   }
   },
   {
    "type": "question",
@@ -354,71 +871,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "♪ He plays tennis. She plays badminton. He doesn't play table tennis.\nShe roller skates. He skateboards. She doesn't do karate. Come to the activity centre! ♪",
-   "title": "Listen and chant",
-   "emoji": "🎵",
-   "say": "مع he و she بنزيد s عالفعل: He plays. وللنفي doesn't: She doesn't do karate. اسمع الأغنية: He plays tennis. She plays badminton. He doesn't play table tennis. She roller skates. He skateboards. She doesn't do karate. Come to the activity centre!"
-  },
-  {
-   "type": "say",
-   "text": "He plays tennis. She doesn't play basketball.\nHe reads books. She doesn't watch TV.",
-   "title": "Grammar: He/She … / doesn't …",
-   "emoji": "✏️",
-   "say": "اسمع: He plays tennis. She doesn't play basketball. He reads books. She doesn't watch TV."
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "🎾 Ali ___ tennis.",
-    "options": [
-     {
-      "text": "plays"
-     },
-     {
-      "text": "play"
-     }
-    ],
-    "answer": 0,
-    "id": "g3en1-ac3-plays"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "🏀❌ Sara ___ play basketball.",
-    "options": [
-     {
-      "text": "doesn't"
-     },
-     {
-      "text": "don't"
-     }
-    ],
-    "answer": 0,
-    "id": "g3en1-ac3-doesnt"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "📚 He ___ books.",
-    "options": [
-     {
-      "text": "reads"
-     },
-     {
-      "text": "read"
-     }
-    ],
-    "answer": 0,
-    "id": "g3en1-ac3-reads"
-   }
-  },
-  {
    "type": "question",
    "q": {
     "type": "match",
@@ -457,12 +909,6 @@
     "answer": 0,
     "id": "g3en1-ac3-fill"
    }
-  },
-  {
-   "type": "say",
-   "text": "ممتاز! احكي لصاحبك شو بيعمل أخوك أو أختك.",
-   "title": "Well done!",
-   "emoji": "🎉"
   },
   {
    "type": "say",
@@ -511,7 +957,7 @@
       "answer": 0
      },
      {
-      "q": "🎾 Ali ___ tennis.",
+      "q": "🏓 He ___ table tennis.",
       "options": [
        "plays",
        "play"
@@ -547,34 +993,6 @@
      ]
     ],
     "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g3-english-t1-u3-01-activities-sayit2",
-    "lang": "en",
-    "items": [
-     {
-      "t": "watch TV",
-      "e": "📺"
-     },
-     {
-      "t": "play table tennis",
-      "e": "🏓"
-     },
-     {
-      "t": "read books",
-      "e": "📚"
-     },
-     {
-      "t": "play badminton",
-      "e": "🏸"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {
@@ -646,5 +1064,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

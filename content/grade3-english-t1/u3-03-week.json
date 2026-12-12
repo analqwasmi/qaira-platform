@@ -13,35 +13,76 @@
    "emoji": "📅"
   },
   {
-   "type": "anim",
-   "title": "Video: My busy week",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: جدولُ الثلّاجة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "My busy week",
-     "say": "سبع أيّام وسبع أشياء حلوة: Seven days, seven fun things!",
-     "emoji": "📅",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "girl",
+     "say": "ماما، علّقت جدولي عالثلّاجة! My busy week: سبع أيّام، وكل يوم إشي حلو.",
+     "cast": [
       {
-       "emoji": "1️⃣",
-       "text": "Sunday"
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
       },
       {
-       "emoji": "2️⃣",
-       "text": "Monday"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "3️⃣",
-       "text": "Tuesday"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
-     "say": "Sunday الأحد، Monday الاثنين، Tuesday الثلاثاء.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🗓️",
+      "t": "My busy week"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-03-week-01"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "أيّام الأسبوع: Sunday الأحد، Monday الاثنين، Tuesday الثلاثاء، Wednesday الأربعاء، Thursday الخميس، Friday الجمعة، و Saturday السبت.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 24,
      "stop": {
-      "id": "g3en1-wk3-v1",
       "type": "choice",
       "prompt": "What comes after Sunday?",
       "options": [
@@ -49,41 +90,86 @@
         "text": "Monday"
        },
        {
-        "text": "Saturday"
+        "text": "Tuesday"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g3en1-wk3-f1"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "1️⃣",
+        "w": "Sunday",
+        "m": "الأحد"
+       },
+       {
+        "e": "2️⃣",
+        "w": "Monday",
+        "m": "الاثنين"
+       },
+       {
+        "e": "3️⃣",
+        "w": "Tuesday",
+        "m": "الثلاثاء"
+       },
+       {
+        "e": "4️⃣",
+        "w": "Wednesday",
+        "m": "الأربعاء"
+       },
+       {
+        "e": "5️⃣",
+        "w": "Thursday",
+        "m": "الخميس"
+       },
+       {
+        "e": "6️⃣",
+        "w": "Friday",
+        "m": "الجمعة"
+       },
+       {
+        "e": "7️⃣",
+        "w": "Saturday",
+        "m": "السبت"
+       }
+      ],
+      "title": "the days of the week"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-03-week-02"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "mom",
+     "say": "بالأسبوع سبع أيّام: There are seven days in a week. وعنّا بالأردن الجمعة والسبت عطلة: Friday and Saturday are the weekend.",
+     "cast": [
       {
-       "emoji": "4️⃣",
-       "text": "Wednesday"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "5️⃣",
-       "text": "Thursday"
-      }
-     ],
-     "say": "Wednesday الأربعاء، Thursday الخميس."
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "6️⃣",
-       "text": "Friday"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "7️⃣",
-       "text": "Saturday"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
       }
      ],
-     "say": "Friday و Saturday، العطلة: the weekend!",
+     "dur": 14,
      "stop": {
-      "id": "g3en1-wk3-v2",
       "type": "choice",
       "prompt": "The weekend is …",
       "options": [
@@ -91,18 +177,510 @@
         "text": "Friday and Saturday"
        },
        {
-        "text": "Monday and Tuesday"
+        "text": "Sunday and Monday"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g3en1-wk3-f2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "There are seven days in a week.",
+        "hl": [
+         "seven",
+         "days"
+        ],
+        "m": "في الأسبوعِ سبعةُ أيّام.",
+        "e": "7️⃣"
+       },
+       {
+        "t": "Friday and Saturday are the weekend.",
+        "hl": [
+         "weekend."
+        ],
+        "m": "الجمعةُ والسبتُ عطلةُ نهايةِ الأسبوع.",
+        "e": "🎉"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-03-week-03"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "هلأ رتّب أسبوع Laila!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "ويلّا نغنّي أغنية الأيّام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Sunday, Monday, Tuesday, too.",
+        "hl": [
+         "Sunday,",
+         "Monday,",
+         "Tuesday,"
+        ],
+        "e": "🎵"
+       },
+       {
+        "t": "Wednesday, Thursday, what do you do?",
+        "hl": [
+         "Wednesday,",
+         "Thursday,"
+        ],
+        "e": "❓"
+       },
+       {
+        "t": "Friday, Saturday, it's the weekend!",
+        "hl": [
+         "weekend!"
+        ],
+        "e": "🎉"
+       },
+       {
+        "t": "Let's play together with our friends!",
+        "hl": [
+         "play"
+        ],
+        "e": "⚽"
+       }
+      ],
+      "title": "♪ the days of the week"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-03-week-04"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "هاد جدولي: karate يوم الأحد، tennis يوم الثلاثاء، badminton يوم الأربعاء، roller skate يوم الخميس، والسبت read books.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
+     "prop": {
+      "kind": "tt",
+      "days": [
+       "Sun",
+       "Mon",
+       "Tue",
+       "Wed",
+       "Thu",
+       "Fri",
+       "Sat"
+      ],
+      "times": [
+       "after school"
+      ],
+      "cells": [
+       {
+        "d": 0,
+        "t": 0,
+        "e": "🥋",
+        "s": "karate"
+       },
+       {
+        "d": 2,
+        "t": 0,
+        "e": "🎾",
+        "s": "tennis"
+       },
+       {
+        "d": 3,
+        "t": 0,
+        "e": "🏸",
+        "s": "badminton"
+       },
+       {
+        "d": 4,
+        "t": 0,
+        "e": "🛼",
+        "s": "skate"
+       },
+       {
+        "d": 5,
+        "t": 0,
+        "e": "👵",
+        "s": "Granny"
+       },
+       {
+        "d": 6,
+        "t": 0,
+        "e": "📚",
+        "s": "books"
+       }
+      ],
+      "hl": [
+       2,
+       0
+      ],
+      "on": "on Tuesday",
+      "at": "after school"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-03-week-05"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "ويوم الاثنين فاضي؟ Monday is free! بتلعبي مع أصحابك.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-03-week-06"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "ماما، خلّيني أسألك عن جدول ليان بالإنجليزي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-03-week-07"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "سامي بيسأل وماما بتجاوب. مع he و she منسأل بـ Does.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "🎾 Tuesday ✅ Does she play tennis on Tuesday?",
+      "options": [
+       {
+        "text": "Yes, she does."
+       },
+       {
+        "text": "No, she doesn't."
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-wk3-f3"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "Does she play tennis on Sunday?",
+        "r": true
+       },
+       {
+        "e": "👩",
+        "t": "No, she doesn't. She plays tennis on Tuesday."
+       },
+       {
+        "e": "👦",
+        "t": "Does she do karate on Sunday?",
+        "r": true
+       },
+       {
+        "e": "👩",
+        "t": "Yes, she does!"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-03-week-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "القاعدة: Does she …? أو Does he …? والجواب القصير: Yes, she does. أو No, he doesn't.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "___ he play badminton?",
+      "options": [
+       {
+        "text": "Does"
+       },
+       {
+        "text": "Do"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-wk3-f4"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Does she play tennis on Sunday? Yes, she does.",
+        "hl": [
+         "Does",
+         "does."
+        ],
+        "m": "هل تلعبُ التنسَ يومَ الأحد؟ نعم.",
+        "e": "🎾"
+       },
+       {
+        "t": "Does he do karate on Monday? No, he doesn't.",
+        "hl": [
+         "Does",
+         "doesn't."
+        ],
+        "m": "هل يمارسُ الكاراتيه يومَ الاثنين؟ لا.",
+        "e": "🥋"
+       }
+      ],
+      "title": "Does she …?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-03-week-09"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "دوري أسأل: Does Sami do karate on Monday?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-03-week-10"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "No, he doesn't! هو بيلعب كرة سلّة يوم الاثنين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏀",
+      "t": "Monday"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "🥋 Monday ❌ Does he do karate on Monday?",
+      "options": [
+       {
+        "text": "No, he doesn't."
+       },
+       {
+        "text": "Yes, he does."
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-wk3-doesnt"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-03-week-11"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "ويوم الجمعة؟ It's the weekend! منزور ستّكم كلّنا سوا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "cheer"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "👵",
+      "t": "Friday: Granny!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-03-week-12"
     }
    ]
   },
@@ -296,11 +874,27 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "Sunday  Monday  Tuesday  Wednesday  Thursday\nFriday and Saturday are the weekend.",
-   "title": "New words",
-   "emoji": "📖",
-   "say": "أيّام الأسبوع: Sunday الأحد، Monday الاثنين، Tuesday الثلاثاء، Wednesday الأربعاء، Thursday الخميس، و Friday و Saturday هم العطلة the weekend."
+   "type": "question",
+   "q": {
+    "type": "order",
+    "id": "g3en1-wk3-p1",
+    "prompt": "Put the days in order.",
+    "items": [
+     "Wednesday",
+     "Thursday",
+     "Friday",
+     "Saturday"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g3en1-wk3-p2",
+    "prompt": "There are five days in a week.",
+    "answer": false
+   }
   },
   {
    "type": "question",
@@ -350,20 +944,6 @@
     "answer": 0,
     "id": "g3en1-wk3-weekend"
    }
-  },
-  {
-   "type": "say",
-   "text": "♪ Sunday, Monday, Tuesday, too. Wednesday, Thursday, what do you do?\nFriday, Saturday, it's the weekend! Let's play together with our friends! ♪",
-   "title": "Listen and sing",
-   "emoji": "🎵",
-   "say": "يلّا نغنّي: Sunday, Monday, Tuesday, too. Wednesday, Thursday, what do you do? Friday, Saturday, it's the weekend! Let's play together with our friends!"
-  },
-  {
-   "type": "say",
-   "text": "Does she play tennis on Sunday? Yes, she does.\nDoes he do karate on Monday? No, he doesn't.",
-   "title": "Grammar: Does she …?",
-   "emoji": "✏️",
-   "say": "مع he و she بنسأل بـ Does، والجواب: Yes, she does أو No, he doesn't. اسمع: Does she play tennis on Sunday? Yes, she does. Does he do karate on Monday? No, he doesn't."
   },
   {
    "type": "lab",
@@ -478,29 +1058,6 @@
    }
   },
   {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "🥋 Monday ❌ Does he do karate on Monday?",
-    "options": [
-     {
-      "text": "No, he doesn't."
-     },
-     {
-      "text": "Yes, he does."
-     }
-    ],
-    "answer": 0,
-    "id": "g3en1-wk3-doesnt"
-   }
-  },
-  {
-   "type": "say",
-   "text": "ممتاز! اعمل جدولك للأسبوع.",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
    "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
@@ -539,71 +1096,23 @@
       "answer": 0
      },
      {
-      "q": "🥋 Monday ❌ Does he do karate on Monday?",
-      "options": [
-       "No, he doesn't.",
-       "Yes, he does."
-      ],
-      "answer": 0
-     },
-     {
       "q": "What comes before Monday?",
       "options": [
        "Sunday",
        "Tuesday"
       ],
       "answer": 0
+     },
+     {
+      "q": "Does she read books on Saturday? ✅",
+      "options": [
+       "Yes, she does.",
+       "No, she don't."
+      ],
+      "answer": 0
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g3-english-t1-u3-03-week-spell1",
-    "lang": "en",
-    "words": [
-     {
-      "w": "Sunday"
-     },
-     {
-      "w": "Monday"
-     },
-     {
-      "w": "Tuesday"
-     },
-     {
-      "w": "Wednesday"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g3-english-t1-u3-03-week-sayit2",
-    "lang": "en",
-    "items": [
-     {
-      "t": "Sunday"
-     },
-     {
-      "t": "Monday"
-     },
-     {
-      "t": "Tuesday"
-     },
-     {
-      "t": "Wednesday"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {
@@ -675,5 +1184,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

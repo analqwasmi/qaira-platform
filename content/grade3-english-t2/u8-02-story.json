@@ -9,81 +9,600 @@
  "steps": [
   {
    "type": "say",
-   "text": "أهلاً! فريق المساعدين بيعملوا مسرحيّة بحديقة الحيوانات. هاي أقنعتكم!",
+   "text": "أهلاً! صفّ ليان وسامي بيعمل مسرحيّة بحديقة الحيوانات. هاي أقنعتكم!",
    "title": "Story time",
    "emoji": "🎭"
   },
   {
-   "type": "anim",
-   "title": "Video: A play at the zoo",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: مسرحيّةُ الأقنعة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "A play at the zoo",
-     "say": "يلّا نسمع القصّة: Let's listen to the story!",
-     "emoji": "🎭",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "اليوم صفّنا بيعمل مسرحيّة بحديقة الحيوانات. Let's do a play. Here are your masks.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "hold"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎭",
+      "t": "Here are your masks."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-02-story-01"
     },
     {
-     "kind": "title",
-     "text": "The penguin",
-     "say": "أنا بطريق، بسبح بس ما بطير، وباكل سمك: Penguins can swim. They can't fly! They eat fish.",
-     "emoji": "🐧",
+     "set": "class",
+     "who": "girl",
+     "say": "Hi! I'm a penguin. Are there any fish? I'm hungry.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "wave",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐧",
+      "t": "I'm a penguin."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-02-story-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "البطريق بيسبح بس ما بيطير، وبياكل سمك.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
      "stop": {
-      "id": "g3en2-an2-v1",
       "type": "choice",
-      "prompt": "Penguins eat …",
+      "prompt": "What do penguins eat?",
       "options": [
        {
-        "emoji": "🐟",
         "text": "fish"
        },
        {
-        "emoji": "🍌",
-        "text": "fruit"
+        "text": "grass"
        }
       ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "title",
-     "text": "The elephant",
-     "say": "أنا فيل، بمشي وبركض بس ما بنطّ، وباكل عشب: Elephants can walk and run. They can't jump. They eat grass.",
-     "emoji": "🐘"
-    },
-    {
-     "kind": "title",
-     "text": "The monkey",
-     "say": "أنا قرد، بتسلّق الشجر وباكل فواكه: Monkeys can climb trees. They eat fruit.",
-     "emoji": "🐒",
-     "stop": {
-      "id": "g3en2-an2-v2",
-      "type": "choice",
-      "prompt": "Can monkeys climb trees?",
-      "options": [
+      "answer": 0,
+      "id": "g3en2-an2-s1"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
        {
-        "text": "Yes, they can."
+        "t": "Penguins can swim.",
+        "hl": [
+         "can"
+        ],
+        "m": "البطاريقُ تستطيعُ السباحة.",
+        "e": "🐧"
        },
        {
-        "text": "No, they can't."
+        "t": "They can't fly!",
+        "hl": [
+         "can't"
+        ],
+        "m": "لا تستطيعُ الطيران!",
+        "e": "🚫"
+       },
+       {
+        "t": "They eat fish.",
+        "hl": [
+         "fish."
+        ],
+        "m": "تأكلُ السمك.",
+        "e": "🐟"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-02-story-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وصاحبهم عمر لبس قناع الفيل: I'm an elephant. I love eating grass.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐘",
+      "t": "I'm an elephant."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-02-story-04"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "And I'm a monkey. I'm hungry. Is there any fruit?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐒",
+      "t": "I'm a monkey."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-02-story-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "Yes, there is! تفضّل يا قرد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "hold"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍌",
+      "t": "Yes, there is."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-02-story-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شو بيقدر كل حيوان يعمل، وشو بياكل: الفيل بيمشي وبيركض بس ما بينطّ، وبياكل عشب. القرد بيتسلّق الشجر بس ما بيطير، وبياكل فواكه. والنمر والتمساح بيسبحوا، وبياكلوا لحمة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 26,
+     "stop": {
+      "type": "choice",
+      "prompt": "🐘 Elephants eat …",
+      "options": [
+       {
+        "text": "grass"
+       },
+       {
+        "text": "meat"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g3en2-an2-s2"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🐧",
+        "t": "penguins",
+        "s": "swim ✅  fly ❌  🐟 fish"
+       },
+       {
+        "e": "🐘",
+        "t": "elephants",
+        "s": "walk, run ✅  jump ❌  🌿 grass"
+       },
+       {
+        "e": "🐒",
+        "t": "monkeys",
+        "s": "climb trees ✅  fly ❌  🍌 fruit"
+       },
+       {
+        "e": "🐅🐊",
+        "t": "tigers and crocodiles",
+        "s": "swim ✅  🍖 meat"
+       }
+      ],
+      "cols": 4,
+      "title": "A play at the zoo"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-02-story-07"
     },
     {
-     "kind": "title",
-     "text": "Tiger and crocodile",
-     "say": "Atomic نمر و Bo تمساح، بيسبحوا وبياكلوا لحمة: They can swim. They eat meat.",
-     "emoji": "🐅"
+     "set": "class",
+     "who": "teacher",
+     "say": "وآخر شي النمر والتمساح: Crocodiles can swim. Tigers can swim, too! They eat meat.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🐅",
+        "t": "tiger"
+       },
+       {
+        "e": "🐊",
+        "t": "crocodile"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-02-story-08"
     },
     {
-     "kind": "title",
-     "text": "Eat healthy food",
-     "say": "شاطر! كُل صحّي واحترم الحيوانات.",
-     "emoji": "🥗",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "Thanks for helping, children!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-02-story-09"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "You're welcome! Let's have lunch at the café.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-02-story-10"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "I want sweets! بدّي حلو كثير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🍬",
+      "t": "I want sweets!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-02-story-11"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "Eat healthy food, Sami! خذ فواكه وسلطة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🥗",
+      "t": "Eat healthy food!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-02-story-12"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "عنّا فواكه طازة! ولا تعطوا القرود حلو، الحلو بيضرّهم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "hold"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍎"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-02-story-13"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ومنحترم الحيوانات: منتفرّج عليهم بهدوء، ومنتعلّم عنهم، ومنرمي الزبالة بالسلّة. وما منعطي القرود حلو، وما مندقّ عالزجاج.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "At the zoo, we …",
+      "options": [
+       {
+        "text": "look at the animals quietly"
+       },
+       {
+        "text": "bang on the glass"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-an2-s3"
+     },
+     "prop": {
+      "kind": "fork",
+      "a": "✅ Yes",
+      "b": "❌ No",
+      "items": [
+       {
+        "e": "👀",
+        "t": "Look at the animals quietly.",
+        "k": 0
+       },
+       {
+        "e": "🍬",
+        "t": "Give sweets to the monkeys.",
+        "k": 1
+       },
+       {
+        "e": "📖",
+        "t": "Learn about animals.",
+        "k": 0
+       },
+       {
+        "e": "🥁",
+        "t": "Bang on the glass.",
+        "k": 1
+       },
+       {
+        "e": "🗑️",
+        "t": "Put rubbish in the bin.",
+        "k": 0
+       }
+      ],
+      "title": "Respect animals"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-02-story-14"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تعلّمنا اليوم: Eat healthy food. Respect animals.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🥗",
+      "t": "Eat healthy food. Respect animals."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-02-story-15"
     }
    ]
   },
@@ -252,18 +771,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "1. Let's do a play. Here are your masks. Great!\n2. Hello, children. Let's learn about animals. Hi! I'm a penguin. Are there any fish? I'm hungry. Penguins can swim. They can't fly! They eat fish.\n3. I'm an elephant. I love eating grass. Elephants can walk and run. They can't jump. They eat grass.\n4. I'm a monkey. I'm hungry. Is there any fruit? Yes, there is. Monkeys can climb trees. They can't fly. They eat fruit.",
-   "title": "A play at the zoo (1)",
-   "emoji": "🐧",
-   "say": "اسمع القصّة بالإنجليزي، والصور بتساعدك تفهم: 1. Let's do a play. Here are your masks. Great! 2. Hello, children. Let's learn about animals. Hi! I'm a penguin. Are there any fish? I'm hungry. Penguins can swim. They can't fly! They eat fish. 3. I'm an elephant. I love eating grass. Elephants can walk and run. They can't jump. They eat grass. 4. I'm a monkey. I'm hungry. Is there any fruit? Yes, there is. Monkeys can climb trees. They can't fly. They eat fruit."
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g3en2-an2-p1",
+    "prompt": "Penguins can fly.",
+    "answer": false
+   }
   },
   {
-   "type": "say",
-   "text": "5. Look, everyone! Atomic is ready. Bo is ready, too. Good robot, Bo!\n6. Atomic is a tiger and Bo is a crocodile. Crocodiles can swim. Tigers can swim, too! They eat meat.\n7. Thanks for helping! You're welcome, Hassan. Let's have lunch at the café. Good idea! I'm hungry. I want sweets! Eat healthy foods, Tom!",
-   "title": "A play at the zoo (2)",
-   "emoji": "🐯",
-   "say": "وكمّلت القصّة: 5. Look, everyone! Atomic is ready. Bo is ready, too. Good robot, Bo! 6. Atomic is a tiger and Bo is a crocodile. Crocodiles can swim. Tigers can swim, too! They eat meat. 7. Thanks for helping! You're welcome, Hassan. Let's have lunch at the café. Good idea! I'm hungry. I want sweets! Eat healthy foods, Tom!"
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Sami wants sweets. Layan says:",
+    "options": [
+     {
+      "text": "Eat healthy food!"
+     },
+     {
+      "text": "Bang on the glass!"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-an2-p2"
+   }
   },
   {
    "type": "question",
@@ -324,25 +855,6 @@
    "type": "question",
    "q": {
     "type": "choice",
-    "prompt": "Atomic is a …",
-    "options": [
-     {
-      "emoji": "🐅",
-      "text": "tiger"
-     },
-     {
-      "emoji": "🐊",
-      "text": "crocodile"
-     }
-    ],
-    "answer": 0,
-    "id": "g3en2-an2-atomic"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
     "prompt": "Can tigers and crocodiles swim?",
     "options": [
      {
@@ -370,12 +882,6 @@
     ],
     "id": "g3en2-an2-order"
    }
-  },
-  {
-   "type": "say",
-   "text": "العبرة: كُل أكل صحّي واحترم الحيوانات. بالإنجليزي: Eat healthy food. Respect animals.",
-   "title": "Eat healthy food",
-   "emoji": "🥗"
   },
   {
    "type": "lab",
@@ -449,12 +955,6 @@
   },
   {
    "type": "say",
-   "text": "ممتاز! صمّم قناع حيوان وفرجيه لصفّك.",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -467,6 +967,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g3-english-t2-u8-02-story-pop0",
     "rounds": [
+     {
+      "q": "Sami wants sweets. Layan says:",
+      "options": [
+       "Eat healthy food!",
+       "Bang on the glass!"
+      ],
+      "answer": 0
+     },
      {
       "q": "Penguins eat …",
       "options": [
@@ -492,14 +1000,6 @@
       "answer": 0
      },
      {
-      "q": "Atomic is a …",
-      "options": [
-       "🐅 tiger",
-       "🐊 crocodile"
-      ],
-      "answer": 0
-     },
-     {
       "q": "Can tigers and crocodiles swim?",
       "options": [
        "Yes, they can.",
@@ -514,9 +1014,42 @@
   {
    "type": "question",
    "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g3-english-t2-u8-02-story-bins1",
+    "bins": [
+     {
+      "t": "صح · True",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ · False",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "Monkeys can climb trees.",
+      "b": 0
+     },
+     {
+      "t": "We give sweets to the monkeys at the zoo.",
+      "b": 1
+     },
+     {
+      "t": "Penguins can fly.",
+      "b": 1
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
     "type": "spell",
     "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g3-english-t2-u8-02-story-spell1",
+    "id": "gm-g3-english-t2-u8-02-story-spell2",
     "lang": "en",
     "words": [
      {
@@ -544,7 +1077,7 @@
    "q": {
     "type": "sayit",
     "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g3-english-t2-u8-02-story-sayit2",
+    "id": "gm-g3-english-t2-u8-02-story-sayit3",
     "lang": "en",
     "items": [
      {
@@ -601,40 +1134,47 @@
      "id": "g3en2-an2-quiz-2"
     },
     {
-     "type": "choice",
-     "prompt": "Bo is a …",
-     "options": [
-      {
-       "text": "crocodile"
-      },
-      {
-       "text": "monkey"
-      }
-     ],
-     "answer": 0,
-     "id": "g3en2-an2-quiz-3"
-    },
-    {
-     "type": "choice",
-     "prompt": "Tom wants …",
-     "options": [
-      {
-       "text": "sweets"
-      },
-      {
-       "text": "grass"
-      }
-     ],
-     "answer": 0,
-     "id": "g3en2-an2-quiz-4"
-    },
-    {
      "type": "truefalse",
      "prompt": "Monkeys can climb trees.",
      "answer": true,
      "id": "g3en2-an2-quiz-5"
+    },
+    {
+     "type": "choice",
+     "prompt": "Who wants sweets?",
+     "options": [
+      {
+       "text": "Sami"
+      },
+      {
+       "text": "Layan"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-an2-qz6"
+    },
+    {
+     "type": "truefalse",
+     "id": "g3en2-an2-qz7",
+     "prompt": "We give sweets to the monkeys at the zoo.",
+     "answer": false
+    },
+    {
+     "type": "choice",
+     "prompt": "Tigers and crocodiles eat …",
+     "options": [
+      {
+       "text": "meat"
+      },
+      {
+       "text": "fruit"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-an2-qz8"
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

@@ -14,98 +14,620 @@
    "emoji": "🍽️"
   },
   {
-   "type": "anim",
-   "title": "Video: Zoo café",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: مقهى الحديقة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Zoo café",
-     "say": "جوعان! يلّا عالمقهى: I'm hungry! Let's go to the café.",
-     "emoji": "🍽️",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "street",
+     "who": "boy",
+     "say": "أنا جوعان كثير! I'm hungry! Let's go to the café.",
+     "cast": [
       {
-       "emoji": "🥥",
-       "text": "coconut"
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🍔",
-       "text": "burger"
+       "who": "boy",
+       "x": 610,
+       "pose": "think",
+       "flip": false
       },
       {
-       "emoji": "🥝",
-       "text": "kiwi"
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
       }
      ],
-     "say": "coconut جوز هند، burger برغر، kiwi كيوي.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🍽️",
+      "t": "I'm hungry!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-03-food-01"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "وأنا كمان جوعانة! I'm hungry, too!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-03-food-02"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "أهلاً! Welcome to the zoo café! شو بتحبّوا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "☕",
+      "t": "the zoo café"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-03-food-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "عنّا: coconut جوز هند، burger برغر، kiwi كيوي، grapes عنب، mango مانجا، و ice lolly بوظة عالعود.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
      "stop": {
-      "id": "g3en2-an3-v1",
       "type": "choice",
-      "prompt": "🥝 What's this?",
+      "prompt": "🥭 What's this?",
       "options": [
-       {
-        "text": "kiwi"
-       },
        {
         "text": "mango"
-       }
-      ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "🍇",
-       "text": "grapes"
-      },
-      {
-       "emoji": "🥭",
-       "text": "mango"
-      },
-      {
-       "emoji": "🍭",
-       "text": "ice lolly"
-      }
-     ],
-     "say": "grapes عنب، mango مانجا، ice lolly بوظة."
-    },
-    {
-     "kind": "title",
-     "text": "Is there …?",
-     "say": "في مانجا؟ لا. في كيوي؟ آه: Is there a mango? No, there isn't. Is there a kiwi? Yes, there is.",
-     "emoji": "🥭"
-    },
-    {
-     "kind": "title",
-     "text": "Are there any …?",
-     "say": "في برغر؟ لا. في جوز هند؟ آه: Are there any burgers? No, there aren't. Are there any coconuts? Yes, there are.",
-     "emoji": "🍔",
-     "stop": {
-      "id": "g3en2-an3-v2",
-      "type": "choice",
-      "prompt": "Are there any burgers? ❌",
-      "options": [
-       {
-        "text": "No, there aren't."
        },
        {
-        "text": "No, there isn't."
+        "text": "coconut"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g3en2-an3-s1"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🥥",
+        "w": "coconut",
+        "m": "جوزُ الهند"
+       },
+       {
+        "e": "🍔",
+        "w": "burger",
+        "m": "برغر"
+       },
+       {
+        "e": "🥝",
+        "w": "kiwi",
+        "m": "كيوي"
+       },
+       {
+        "e": "🍇",
+        "w": "grapes",
+        "m": "عنب"
+       },
+       {
+        "e": "🥭",
+        "w": "mango",
+        "m": "مانجا"
+       },
+       {
+        "e": "🍭",
+        "w": "ice lolly",
+        "m": "مثلّجاتٌ بعصا"
+       }
+      ],
+      "title": "food"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-03-food-04"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! كُل أكل صحّي.",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "shop",
+     "who": "seller",
+     "say": "ليان سألت عن شي واحد: Is there a …? والجواب: Yes, there is. أو No, there isn't.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "🥭❌ Is there a mango?",
+      "options": [
+       {
+        "text": "No, there isn't."
+       },
+       {
+        "text": "No, there aren't."
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-an3-s2"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "Is there a mango?"
+       },
+       {
+        "e": "🧑‍🍳",
+        "t": "No, there isn't.",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "Is there a kiwi?"
+       },
+       {
+        "e": "🧑‍🍳",
+        "t": "Yes, there is.",
+        "r": true
+       }
+      ],
+      "title": "Is there a …?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-03-food-05"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "وسامي سأل عن أشياء كثيرة: Are there any …? والجواب: Yes, there are. أو No, there aren't.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "Are there any burgers?"
+       },
+       {
+        "e": "🧑‍🍳",
+        "t": "No, there aren't.",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "Are there any coconuts?"
+       },
+       {
+        "e": "🧑‍🍳",
+        "t": "Yes, there are.",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "Yippee!"
+       }
+      ],
+      "title": "Are there any …?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-03-food-06"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "يعني: لشي واحد Is there a، ولأكثر من واحد Are there any.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "🍔🍔 ___ burgers?",
+      "options": [
+       {
+        "text": "Are there any"
+       },
+       {
+        "text": "Is there"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-an3-s3"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Is there a coconut? Yes, there is. / No, there isn't.",
+        "hl": [
+         "Is",
+         "there",
+         "a",
+         "is.",
+         "isn't."
+        ],
+        "m": "هل يوجدُ جوزُ هند؟",
+        "e": "1️⃣"
+       },
+       {
+        "t": "Are there any burgers? Yes, there are. / No, there aren't.",
+        "hl": [
+         "Are",
+         "there",
+         "any",
+         "are.",
+         "aren't."
+        ],
+        "m": "هل توجدُ أيُّ برغرات؟",
+        "e": "🔢"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-03-food-07"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "وغنّينا أغنية الجوعان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "dur": 22,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Are there any coconuts? Yes, there are. Yippee! I'm hungry!",
+        "hl": [
+         "Are",
+         "are."
+        ],
+        "e": "🥥"
+       },
+       {
+        "t": "Is there a mango? No, there isn't. Oh, no! I'm hungry!",
+        "hl": [
+         "Is",
+         "isn't."
+        ],
+        "e": "🥭"
+       },
+       {
+        "t": "Are there any burgers? No, there aren't. Oh, no! I'm hungry!",
+        "hl": [
+         "Are",
+         "aren't."
+        ],
+        "e": "🍔"
+       },
+       {
+        "t": "Is there a kiwi? Yes, there is. Yippee! I'm hungry!",
+        "hl": [
+         "Is",
+         "is."
+        ],
+        "e": "🥝"
+       }
+      ],
+      "title": "♪ I'm hungry!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-03-food-08"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "Here you are! تفضّلوا: جوز هند وكيوي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "hold"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🥥",
+        "t": "coconut"
+       },
+       {
+        "e": "🥝",
+        "t": "kiwi"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-03-food-09"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "طيّب، بدّي ice lolly! كل يوم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍭"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-03-food-10"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "الأكل الصحّي منوكله كثير: الكيوي والعنب والمانجا وجوز الهند. والبرغر والبوظة منوكلهم أحياناً بس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "🍭 An ice lolly: eat it …",
+      "options": [
+       {
+        "text": "sometimes"
+       },
+       {
+        "text": "often"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-an3-s4"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "💪",
+        "t": "Eat it often"
+       },
+       {
+        "e": "🙂",
+        "t": "Eat it sometimes"
+       }
+      ],
+      "items": [
+       {
+        "e": "🥝",
+        "t": "kiwi",
+        "b": 0
+       },
+       {
+        "e": "🍔",
+        "t": "burger",
+        "b": 1
+       },
+       {
+        "e": "🍇",
+        "t": "grapes",
+        "b": 0
+       },
+       {
+        "e": "🍭",
+        "t": "ice lolly",
+        "b": 1
+       },
+       {
+        "e": "🥭",
+        "t": "mango",
+        "b": 0
+       },
+       {
+        "e": "🥥",
+        "t": "coconut",
+        "b": 0
+       }
+      ],
+      "title": "Healthy café"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-03-food-11"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "وأنا بدّي كيوي وعنب! Eat healthy food!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🥝🍇",
+      "t": "Eat healthy food!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u8-03-food-12"
     }
    ]
   },
@@ -274,11 +796,27 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "coconut 🥥   burger 🍔   kiwi 🥝   grapes 🍇   mango 🥭   ice lolly 🍭",
-   "title": "New words",
-   "emoji": "📖",
-   "say": "الأكل: coconut جوز هند، burger برغر، kiwi كيوي، grapes عنب، mango مانجا، ice lolly بوظة عالعود."
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g3en2-an3-p1",
+    "prompt": "Choose the word.",
+    "sentence": "Are there any grapes? Yes, there ___.",
+    "options": [
+     "are",
+     "is"
+    ],
+    "answer": 0
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g3en2-an3-p2",
+    "prompt": "🥝 Kiwi is healthy food.",
+    "answer": true
+   }
   },
   {
    "type": "question",
@@ -330,20 +868,6 @@
     "answer": 0,
     "id": "g3en2-an3-w-lolly"
    }
-  },
-  {
-   "type": "say",
-   "text": "♪ Are there any coconuts? Yes, there are. Yippee! I'm hungry!\nIs there a mango? No, there isn't. Oh, no! I'm hungry!\nAre there any burgers? No, there aren't. Oh, no! I'm hungry!\nIs there a kiwi? Yes, there is. Yippee! I'm hungry! ♪",
-   "title": "Listen and sing",
-   "emoji": "🎵",
-   "say": "بنسأل Is there لإشي واحد، و Are there any لأكثر من واحد. اسمع الأغنية: Are there any coconuts? Yes, there are. Yippee! I'm hungry! Is there a mango? No, there isn't. Oh, no! I'm hungry! Are there any burgers? No, there aren't. Oh, no! I'm hungry! Is there a kiwi? Yes, there is. Yippee! I'm hungry!"
-  },
-  {
-   "type": "say",
-   "text": "Is there a coconut? Yes, there is. / No, there isn't.\nAre there any burgers? Yes, there are. / No, there aren't.",
-   "title": "Grammar",
-   "emoji": "✍️",
-   "say": "اسمع الأسئلة والأجوبة: Is there a coconut? Yes, there is. / No, there isn't. Are there any burgers? Yes, there are. / No, there aren't."
   },
   {
    "type": "question",
@@ -521,12 +1045,6 @@
   },
   {
    "type": "say",
-   "text": "ممتاز! شو في بمقهاك؟ اسأل صاحبك: Is there a …? Are there any …?",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -581,62 +1099,6 @@
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g3-english-t2-u8-03-food-spell1",
-    "lang": "en",
-    "words": [
-     {
-      "w": "coconut",
-      "e": "🥥"
-     },
-     {
-      "w": "burger",
-      "e": "🍔"
-     },
-     {
-      "w": "kiwi",
-      "e": "🥝"
-     },
-     {
-      "w": "grapes",
-      "e": "🍇"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g3-english-t2-u8-03-food-sayit2",
-    "lang": "en",
-    "items": [
-     {
-      "t": "coconut",
-      "e": "🥥"
-     },
-     {
-      "t": "burger",
-      "e": "🍔"
-     },
-     {
-      "t": "kiwi",
-      "e": "🥝"
-     },
-     {
-      "t": "grapes",
-      "e": "🍇"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {
@@ -708,5 +1170,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

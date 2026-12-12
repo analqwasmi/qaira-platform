@@ -14,65 +14,438 @@
    "emoji": "🗺️"
   },
   {
-   "type": "anim",
-   "title": "Video: What can we see on a map?",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: خريطةُ المدينة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Maps",
-     "say": "ليش بنحتاج الخرائط؟ Why do we need maps?",
-     "emoji": "🗺️",
-     "dialect": "jo"
-    },
-    {
-     "kind": "title",
-     "text": "What are maps?",
-     "say": "الخرائط رسومات للأماكن، بنشوف عليها بلدنا ومدينتنا: Maps are drawings of places.",
-     "emoji": "🏙️"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "اليوم عنّا لعبة كنز بخريطة! بس أوّل: ليش منحتاج الخرائط؟ Why do we need maps?",
+     "cast": [
       {
-       "emoji": "⬆️",
-       "text": "north"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "⬇️",
-       "text": "south"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "➡️",
-       "text": "east"
-      },
-      {
-       "emoji": "⬅️",
-       "text": "west"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "hold"
       }
      ],
-     "say": "البوصلة بتبيّن الشمال والجنوب والشرق والغرب: The compass shows north, south, east and west.",
-     "stop": {
-      "id": "g3en2-maps-v1",
-      "type": "choice",
-      "prompt": "The compass shows …",
-      "options": [
-       {
-        "text": "north, south, east and west"
-       },
-       {
-        "text": "the names of people"
-       }
-      ],
-      "answer": 0
-     }
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🗺️",
+      "t": "Why do we need maps?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-02-maps-01"
     },
     {
-     "kind": "title",
-     "text": "Satellite images",
-     "say": "صور الأقمار الصناعيّة صور حقيقيّة من الفضاء: Satellite images show photographs of places.",
-     "emoji": "🛰️",
+     "set": "class",
+     "who": "teacher",
+     "say": "الخريطة رسمة للأماكن. عليها بلدنا ومدينتنا، والأنهار والجبال، وأسماء الأماكن.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
      "stop": {
-      "id": "g3en2-maps-v2",
+      "type": "choice",
+      "prompt": "Maps are ___ of places.",
+      "options": [
+       {
+        "text": "drawings"
+       },
+       {
+        "text": "photographs"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-maps-s1"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Maps are drawings of places.",
+        "hl": [
+         "drawings"
+        ],
+        "m": "الخرائطُ رسوماتٌ للأماكن.",
+        "e": "🗺️"
+       },
+       {
+        "t": "We can see our country and our town on maps.",
+        "hl": [
+         "country",
+         "town"
+        ],
+        "m": "نرى بلدَنا ومدينتَنا على الخرائط.",
+        "e": "🇯🇴"
+       },
+       {
+        "t": "There are rivers and mountains on maps, too.",
+        "hl": [
+         "rivers",
+         "mountains"
+        ],
+        "m": "على الخرائطِ أنهارٌ وجبالٌ أيضاً.",
+        "e": "⛰️"
+       },
+       {
+        "t": "Maps have got the names of places on them.",
+        "hl": [
+         "names"
+        ],
+        "m": "على الخرائطِ أسماءُ الأماكن.",
+        "e": "🏷️"
+       }
+      ],
+      "title": "What are maps?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-02-maps-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "مِس، شو هالدائرة اللي عليها أسهم بزاوية الخريطة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧭"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-02-maps-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "هاي البوصلة compass. بتورجينا الاتّجاهات: north شمال، south جنوب، east شرق، و west غرب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "⬅️ This is …",
+      "options": [
+       {
+        "text": "west"
+       },
+       {
+        "text": "east"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-maps-s2"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🧭",
+        "w": "compass",
+        "m": "البوصلة"
+       },
+       {
+        "e": "⬆️",
+        "w": "north",
+        "m": "الشمال"
+       },
+       {
+        "e": "⬇️",
+        "w": "south",
+        "m": "الجنوب"
+       },
+       {
+        "e": "➡️",
+        "w": "east",
+        "m": "الشرق"
+       },
+       {
+        "e": "⬅️",
+        "w": "west",
+        "m": "الغرب"
+       }
+      ],
+      "title": "The compass"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-02-maps-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شوفوا خريطة المدينة: محطّة الباصات بالشمال، والنافورة بالجنوب، والمتحف بالشرق، والمستشفى بالغرب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "Where's the museum?",
+      "options": [
+       {
+        "text": "It's in the east."
+       },
+       {
+        "text": "It's in the west."
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-maps-s3"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "⬆️",
+        "t": "north"
+       },
+       {
+        "e": "⬇️",
+        "t": "south"
+       },
+       {
+        "e": "➡️",
+        "t": "east"
+       },
+       {
+        "e": "⬅️",
+        "t": "west"
+       }
+      ],
+      "items": [
+       {
+        "e": "🚌",
+        "t": "the bus station",
+        "b": 0
+       },
+       {
+        "e": "⛲",
+        "t": "the fountain",
+        "b": 1
+       },
+       {
+        "e": "🏛️",
+        "t": "the museum",
+        "b": 2
+       },
+       {
+        "e": "🏥",
+        "t": "the hospital",
+        "b": 3
+       }
+      ],
+      "title": "What's in the north?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-02-maps-05"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "Where's the hospital? It's in the west!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏥",
+      "t": "It's in the west."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-02-maps-06"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "لقيت الكنز! It's in the north, next to the bus station!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎁",
+      "t": "in the north"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-02-maps-07"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "شوفوا عالتلفون: هاي صورة من الفضاء لحيّنا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "hold"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🛰️",
+      "t": "a satellite image"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-02-maps-08"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "صور الأقمار الصناعيّة غير الخرائط: الخريطة رسمة، بس صورة القمر الصناعي صورة حقيقيّة للمكان، وبتيجي من أقمار صناعيّة بالفضاء.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 18,
+     "stop": {
       "type": "choice",
       "prompt": "Satellite images show …",
       "options": [
@@ -83,21 +456,159 @@
         "text": "drawings"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g3en2-maps-s4"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🗺️",
+        "t": "maps",
+        "s": "drawings of places, names and a compass"
+       },
+       {
+        "e": "🛰️",
+        "t": "satellite images",
+        "s": "photographs of places from satellites in space"
+       }
+      ],
+      "cols": 2,
+      "title": "maps and satellite images"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-02-maps-09"
     },
     {
-     "kind": "title",
-     "text": "Parks and paths",
-     "say": "بتبيّن المزارع والغابات والحدائق والطرق: They show farms and woods, parks and paths.",
-     "emoji": "🌳"
+     "set": "home",
+     "who": "dad",
+     "say": "وبصور الأقمار الصناعيّة منشوف مزارع وغابات، وحدائق وطرق صغيرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "They show farms and woods.",
+        "hl": [
+         "farms",
+         "woods."
+        ],
+        "m": "تُظهرُ المزارعَ والغابات.",
+        "e": "🌳"
+       },
+       {
+        "t": "They've also got parks and paths on them.",
+        "hl": [
+         "parks",
+         "paths"
+        ],
+        "m": "وعليها أيضاً حدائقُ وممرّات.",
+        "e": "🛤️"
+       },
+       {
+        "t": "Satellite images are exciting!",
+        "hl": [
+         "exciting!"
+        ],
+        "m": "صورُ الأقمارِ الصناعيّةِ مثيرة!",
+        "e": "🤩"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-02-maps-10"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر يا قارئ الخرائط: Well done, map reader!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "home",
+     "who": "girl",
+     "say": "رسمت خريطة لحيّنا مع بوصلة. The park is in the east!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🗺️",
+      "t": "The park is in the east."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-02-maps-11"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وأنا بحطّ عليها الأسماء! Maps are fun!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u9-02-maps-12"
     }
    ]
   },
@@ -238,11 +749,27 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "Maps are drawings of places. We can see our country and our town on maps. There are rivers and mountains on maps, too.\nMaps have got the names of places on them. They've also got a compass on them. The compass shows north, south, east and west.\nSatellite images are different. They show photographs of places, not drawings. The images come from satellites in space. They show farms and woods. They've also got parks and paths on them. Satellite images are exciting!",
-   "title": "What are maps?",
-   "emoji": "🛰️",
-   "say": "الخرائط رسومات للأماكن فيها أسماء وبوصلة بتبيّن الشمال والجنوب والشرق والغرب، وصور الأقمار الصناعيّة صور حقيقيّة من الفضاء. اسمع: Maps are drawings of places. We can see our country and our town on maps. There are rivers and mountains on maps, too. Maps have got the names of places on them. They've also got a compass on them. The compass shows north, south, east and west. Satellite images are different. They show photographs of places, not drawings. The images come from satellites in space. They show farms and woods. They've also got parks and paths on them. Satellite images are exciting!"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g3en2-maps-p1",
+    "prompt": "A compass shows north, south, east and west.",
+    "answer": true
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g3en2-maps-p2",
+    "prompt": "Choose the word.",
+    "sentence": "⬇️ The fountain is in the ___.",
+    "options": [
+     "south",
+     "north"
+    ],
+    "answer": 0
+   }
   },
   {
    "type": "question",
@@ -413,18 +940,6 @@
   },
   {
    "type": "say",
-   "text": "ورّينا شو تعلّمت: ارسم خريطة لمدينة، وارسم بوصلة، واحكي: The park is in the east. يعني الحديقة بالشرق.",
-   "title": "Project",
-   "emoji": "✏️"
-  },
-  {
-   "type": "say",
-   "text": "ممتاز! اعمل خريطة لمدينتك وفرجيها لصفّك.",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -499,16 +1014,20 @@
     ],
     "items": [
      {
+      "t": "A compass shows north, south, east and west.",
+      "b": 0
+     },
+     {
+      "t": "There are rivers and mountains on maps.",
+      "b": 0
+     },
+     {
       "t": "Satellite images have got parks and paths on them.",
       "b": 0
      },
      {
       "t": "Maps are photographs of places.",
       "b": 1
-     },
-     {
-      "t": "There are rivers and mountains on maps.",
-      "b": 0
      }
     ],
     "audio": "/lessons/voice/81dba56165b57c.mp3"
@@ -583,5 +1102,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

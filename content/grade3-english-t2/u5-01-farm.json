@@ -14,114 +14,631 @@
    "emoji": "🚜"
   },
   {
-   "type": "anim",
-   "title": "Video: Fun on the farm",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: مزرعةُ خالي",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Fun on the farm",
-     "say": "يلّا عالمزرعة: Let's go to the farm!",
-     "emoji": "🚜",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "road",
+     "who": "dad",
+     "say": "رايحين على مزرعة خالكم! مين بيعرف أسماء حيوانات المزرعة بالإنجليزي؟",
+     "riders": [
       {
-       "emoji": "🐔",
-       "text": "chicken"
+       "who": "dad",
+       "seat": 0
       },
       {
-       "emoji": "🐄",
-       "text": "cow"
+       "who": "boy",
+       "seat": 1
       },
       {
-       "emoji": "🫏",
-       "text": "donkey"
-      },
-      {
-       "emoji": "🦆",
-       "text": "duck"
-      },
-      {
-       "emoji": "🐐",
-       "text": "goat"
+       "who": "girl",
+       "seat": 2
       }
      ],
-     "say": "chicken جاجة، cow بقرة، donkey حمار، duck بطّة، goat عنزة."
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🚜",
+      "t": "Let's go to the farm!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-01-farm-01"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "park",
+     "who": "boy",
+     "say": "وصلنا! شوفوا: جاجة وبقرة وحمار!",
+     "cast": [
       {
-       "emoji": "🐴",
-       "text": "horse"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🐑",
-       "text": "sheep"
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
       },
       {
-       "emoji": "🐦",
-       "text": "bird"
-      },
-      {
-       "emoji": "🐝",
-       "text": "bee"
-      },
-      {
-       "emoji": "🦃",
-       "text": "turkey"
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
       }
      ],
-     "say": "horse حصان، sheep خاروف، bird عصفور، bee نحلة، turkey حبش.",
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-01-farm-02"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "حيوانات المزرعة: chicken جاجة، cow بقرة، donkey حمار، duck بطّة، و goat عنزة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
      "stop": {
-      "id": "g3en2-fm1-v1",
       "type": "choice",
-      "prompt": "🐑 What's this?",
+      "prompt": "🦆 What's this?",
+      "options": [
+       {
+        "text": "duck"
+       },
+       {
+        "text": "chicken"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-fm1-s1"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🐔",
+        "w": "chicken",
+        "m": "دجاجة"
+       },
+       {
+        "e": "🐄",
+        "w": "cow",
+        "m": "بقرة"
+       },
+       {
+        "e": "🫏",
+        "w": "donkey",
+        "m": "حمار"
+       },
+       {
+        "e": "🦆",
+        "w": "duck",
+        "m": "بطّة"
+       },
+       {
+        "e": "🐐",
+        "w": "goat",
+        "m": "عنزة"
+       }
+      ],
+      "title": "farm animals (1)"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-01-farm-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "وكمان: horse حصان، sheep خاروف، bird عصفور، bee نحلة، و turkey حبش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "🐴 What's this?",
+      "options": [
+       {
+        "text": "horse"
+       },
+       {
+        "text": "donkey"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-fm1-s2"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🐴",
+        "w": "horse",
+        "m": "حصان"
+       },
+       {
+        "e": "🐑",
+        "w": "sheep",
+        "m": "خروف"
+       },
+       {
+        "e": "🐦",
+        "w": "bird",
+        "m": "عصفور"
+       },
+       {
+        "e": "🐝",
+        "w": "bee",
+        "m": "نحلة"
+       },
+       {
+        "e": "🦃",
+        "w": "turkey",
+        "m": "ديكٌ روميّ"
+       }
+      ],
+      "title": "farm animals (2)"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-01-farm-04"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "خالي عنده حصانين وخواريف كثير! Two horses!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐴🐴",
+      "t": "two horses"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-01-farm-05"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "لمّا يكونوا أكثر من واحد منزيد s: horse بتصير horses، و cow بتصير cows. بس انتبهوا: sheep بتضلّ sheep، ما منزيد إشي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "🐑🐑🐑 three …",
       "options": [
        {
         "text": "sheep"
        },
        {
-        "text": "goat"
+        "text": "sheeps"
        }
       ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "title",
-     "text": "Is it flying?",
-     "say": "شوف النحلة، عم بتنطّ؟ لا. عم بتطير؟ آه! Is it jumping? No, it isn't. Is it flying? Yes, it is!",
-     "emoji": "🐝",
-     "stop": {
-      "id": "g3en2-fm1-v2",
-      "type": "choice",
-      "prompt": "🐝 Is it flying?",
-      "options": [
+      "answer": 0,
+      "id": "g3en2-fm1-s3"
+     },
+     "prop": {
+      "kind": "vform",
+      "items": [
        {
-        "text": "Yes, it is."
+        "a": "horse",
+        "b": "horses",
+        "e": "🐴"
        },
        {
-        "text": "No, it isn't."
+        "a": "cow",
+        "b": "cows",
+        "e": "🐄"
+       },
+       {
+        "a": "goat",
+        "b": "goats",
+        "e": "🐐"
+       },
+       {
+        "a": "duck",
+        "b": "ducks",
+        "e": "🦆"
+       },
+       {
+        "a": "sheep",
+        "b": "sheep",
+        "e": "🐑"
        }
       ],
-      "answer": 0
-     }
+      "title": "one → two"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-01-farm-06"
     },
     {
-     "kind": "title",
-     "text": "Is he running?",
-     "say": "شوف الولد، عم بيمشي؟ لا. عم بيركض؟ آه! Is he walking? No, he isn't. Is he running? Yes, he is!",
-     "emoji": "🏃"
+     "set": "park",
+     "who": "boy",
+     "say": "شوفي النحلة! عم بتنطّ؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐝"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-01-farm-07"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! حيوانات المزرعة بتونّس: Farm animals are fun!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "park",
+     "who": "dad",
+     "say": "منسأل: Is it jumping? يعني عم بتنطّ؟ والجواب: No, it isn't. و Is it flying؟ Yes, it is!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "🐝 Is it jumping?",
+      "options": [
+       {
+        "text": "No, it isn't."
+       },
+       {
+        "text": "Yes, it is."
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-fm1-s4"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "Look at the bee. Is it jumping?"
+       },
+       {
+        "e": "👨",
+        "t": "No, it isn't.",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "Is it flying?"
+       },
+       {
+        "e": "👨",
+        "t": "Yes, it is!",
+        "r": true
+       }
+      ],
+      "title": "Is it flying?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-01-farm-08"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "وهلّق سامي ماشي ورا الجاجة… لا، صار يركض!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-01-farm-09"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "ومع الولد منقول he، ومع البنت she: Is he walking? No, he isn't. Is he running? Yes, he is! وليان؟ Is she flying a kite? Yes, she is!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "🏃 Is Sami walking?",
+      "options": [
+       {
+        "text": "No, he isn't. He's running."
+       },
+       {
+        "text": "Yes, he is."
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-fm1-s5"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Is he walking? No, he isn't.",
+        "hl": [
+         "Is",
+         "he",
+         "isn't."
+        ],
+        "m": "هل يمشي؟ لا.",
+        "e": "🚶"
+       },
+       {
+        "t": "Is he running? Yes, he is!",
+        "hl": [
+         "Is",
+         "he",
+         "is!"
+        ],
+        "m": "هل يركض؟ نعم.",
+        "e": "🏃"
+       },
+       {
+        "t": "Is she flying a kite? Yes, she is.",
+        "hl": [
+         "Is",
+         "she",
+         "is."
+        ],
+        "m": "هل تُطيّرُ طائرةً ورقيّة؟ نعم.",
+        "e": "🪁"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-01-farm-10"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "يلّا نشوف الحيوانات: النحلة والعصفور بيطيروا، والبقرة والحمار والحبش بيمشوا، والبطّة بتسبح بالبركة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "🦆 Is the duck flying?",
+      "options": [
+       {
+        "text": "No, it isn't. It's swimming."
+       },
+       {
+        "text": "Yes, it is."
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-fm1-s6"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🪽",
+        "t": "It's flying."
+       },
+       {
+        "e": "🚶",
+        "t": "It's walking."
+       },
+       {
+        "e": "💧",
+        "t": "It's swimming."
+       }
+      ],
+      "items": [
+       {
+        "e": "🐝",
+        "t": "the bee",
+        "b": 0
+       },
+       {
+        "e": "🐄",
+        "t": "the cow",
+        "b": 1
+       },
+       {
+        "e": "🦆",
+        "t": "the duck",
+        "b": 2
+       },
+       {
+        "e": "🐦",
+        "t": "the bird",
+        "b": 0
+       },
+       {
+        "e": "🫏",
+        "t": "the donkey",
+        "b": 1
+       },
+       {
+        "e": "🦃",
+        "t": "the turkey",
+        "b": 1
+       }
+      ],
+      "title": "Is it flying?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-01-farm-11"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "حيوانات المزرعة بتونّس! Farm animals are fun!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🚜",
+      "t": "Farm animals are fun!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-01-farm-12"
     }
    ]
   },
@@ -290,11 +807,27 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "chicken 🐔   cow 🐄   donkey 🫏   duck 🦆   goat 🐐\nhorse 🐴   sheep 🐑   bird 🐦   bee 🐝   turkey 🦃",
-   "title": "New words",
-   "emoji": "📖",
-   "say": "حيوانات المزرعة: chicken جاجة، cow بقرة، donkey حمار، duck بطّة، goat عنزة، horse حصان، sheep خاروف، bird عصفور، bee نحلة، turkey حبش."
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g3en2-fm1-p1",
+    "prompt": "Choose the word.",
+    "sentence": "🐦 Is it flying? Yes, it ___.",
+    "options": [
+     "is",
+     "isn't"
+    ],
+    "answer": 0
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g3en2-fm1-p2",
+    "prompt": "🐄 The cow is flying.",
+    "answer": false
+   }
   },
   {
    "type": "question",
@@ -365,12 +898,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "انتبه: horse جمعها horses، بس sheep جمعها sheep زي ما هي.",
-   "title": "One and two",
-   "emoji": "🐑"
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -386,13 +913,6 @@
     "answer": 0,
     "id": "g3en2-fm1-sheep"
    }
-  },
-  {
-   "type": "say",
-   "text": "♪ Look at the bee. Is it jumping? No, it isn't. Is it flying? Yes, it is!\nLook at the boy. Is he walking? No, he isn't. Is he running? Yes, he is! ♪",
-   "title": "Listen and chant",
-   "emoji": "🎵",
-   "say": "بنسأل عن الشي اللي عم يصير هلأ بـ Is it …ing؟ اسمع الأغنية: Look at the bee. Is it jumping? No, it isn't. Is it flying? Yes, it is! Look at the boy. Is he walking? No, he isn't. Is he running? Yes, he is!"
   },
   {
    "type": "question",
@@ -595,12 +1115,6 @@
   },
   {
    "type": "say",
-   "text": "ممتاز! العب مع صاحبك لعبة تمثيل واسأله: Is he running?",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -687,54 +1201,26 @@
   {
    "type": "question",
    "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g3-english-t2-u5-01-farm-spell2",
-    "lang": "en",
-    "words": [
-     {
-      "w": "chicken",
-      "e": "🐔"
-     },
-     {
-      "w": "cow",
-      "e": "🐄"
-     },
-     {
-      "w": "donkey",
-      "e": "🫏"
-     },
-     {
-      "w": "duck",
-      "e": "🦆"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
     "type": "sayit",
     "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g3-english-t2-u5-01-farm-sayit3",
+    "id": "gm-g3-english-t2-u5-01-farm-sayit2",
     "lang": "en",
     "items": [
      {
-      "t": "chicken",
-      "e": "🐔"
+      "t": "Yes, it is.",
+      "e": "✅"
      },
      {
-      "t": "cow",
-      "e": "🐄"
+      "t": "No, it isn't.",
+      "e": "❌"
      },
      {
-      "t": "donkey",
-      "e": "🫏"
+      "t": "Yes, she is.",
+      "e": "✅"
      },
      {
-      "t": "duck",
-      "e": "🦆"
+      "t": "No, she isn't.",
+      "e": "❌"
      }
     ],
     "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
@@ -809,5 +1295,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

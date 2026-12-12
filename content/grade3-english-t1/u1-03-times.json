@@ -14,25 +14,184 @@
    "emoji": "🕐"
   },
   {
-   "type": "anim",
-   "title": "Video: Morning to night",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: مقابلةُ ليان",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Times of the day",
-     "say": "morning الصبح، afternoon بعد الظهر، evening المسا، night الليل.",
-     "emoji": "🕐",
-     "dialect": "jo"
+     "set": "home",
+     "who": "girl",
+     "say": "بابا، عندي واجب: لازم أعمل مقابلة مع العيلة وأسألكم: When do you …? يعني إمتى بتعملوا الأشياء.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎤",
+      "t": "When do you …?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-03-times-01"
     },
     {
-     "kind": "title",
-     "text": "In the morning",
-     "say": "بنفطر الصبح: We have breakfast in the morning.",
-     "emoji": "🌅",
+     "set": "home",
+     "who": "dad",
+     "say": "تفضّلي يا صحفيّة! بس أوّل شي لازم تعرفي أوقات اليوم بالإنجليزي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "cheer"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-03-times-02"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "اليوم إله أربع أوقات: morning الصبح، afternoon بعد الظهر، evening المسا، و night الليل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 16,
      "stop": {
-      "id": "g3en1-tm1-v1",
       "type": "choice",
-      "prompt": "When do we have breakfast?",
+      "prompt": "☀️ What time of the day?",
+      "options": [
+       {
+        "text": "afternoon"
+       },
+       {
+        "text": "night"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-tm1-f1"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🌅",
+        "t": "morning",
+        "s": "الصباح"
+       },
+       {
+        "e": "☀️",
+        "t": "afternoon",
+        "s": "بعدَ الظهر"
+       },
+       {
+        "e": "🌇",
+        "t": "evening",
+        "s": "المساء"
+       },
+       {
+        "e": "🌙",
+        "t": "night",
+        "s": "الليل"
+       }
+      ],
+      "cols": 4,
+      "title": "times of the day"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-03-times-03"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ليان بلّشت المقابلة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "When do you have breakfast?",
       "options": [
        {
         "text": "in the morning"
@@ -41,47 +200,447 @@
         "text": "at night"
        }
       ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "title",
-     "text": "In the afternoon",
-     "say": "بنتغدّى بعد الظهر: We have lunch in the afternoon.",
-     "emoji": "☀️"
-    },
-    {
-     "kind": "title",
-     "text": "In the evening",
-     "say": "بنتعشّى بالمسا: We have dinner in the evening.",
-     "emoji": "🌇"
-    },
-    {
-     "kind": "title",
-     "text": "At night",
-     "say": "وبننام بالليل: We go to bed at night. Good night!",
-     "emoji": "🌙",
-     "stop": {
-      "id": "g3en1-tm1-v2",
-      "type": "choice",
-      "prompt": "When do we go to bed?",
-      "options": [
+      "answer": 0,
+      "id": "g3en1-tm1-f2"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
        {
-        "text": "at night"
+        "e": "👧",
+        "t": "When do you have breakfast?",
+        "r": true
        },
        {
-        "text": "in the afternoon"
+        "e": "👨",
+        "t": "We have breakfast in the morning."
+       },
+       {
+        "e": "👧",
+        "t": "When do you have lunch?",
+        "r": true
+       },
+       {
+        "e": "👩",
+        "t": "We have lunch in the afternoon."
        }
       ],
-      "answer": 0
-     }
+      "title": "the interview"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-03-times-04"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "هلأ ظبّط ساعة Tom!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "home",
+     "who": "boy",
+     "say": "وأنا كمان بدّي أجاوب! بس بالغنّية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-03-times-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "هاي أغنية When، يعني إمتى. اسمعوا السؤال والجواب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 24,
+     "stop": {
+      "type": "choice",
+      "prompt": "When do you have dinner?",
+      "options": [
+       {
+        "text": "in the evening"
+       },
+       {
+        "text": "in the morning"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-tm1-f3"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "When do you have breakfast? We have breakfast in the morning.",
+        "hl": [
+         "When",
+         "morning."
+        ],
+        "e": "🌅"
+       },
+       {
+        "t": "When do you have lunch? We have lunch in the afternoon.",
+        "hl": [
+         "When",
+         "afternoon."
+        ],
+        "e": "☀️"
+       },
+       {
+        "t": "When do you have dinner? We have dinner in the evening.",
+        "hl": [
+         "When",
+         "evening."
+        ],
+        "e": "🌇"
+       },
+       {
+        "t": "When do you go to bed? We go to bed at night.",
+        "hl": [
+         "When",
+         "night."
+        ],
+        "e": "🌙"
+       }
+      ],
+      "title": "♪ When do you …?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-03-times-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "انتبهوا: منقول in the morning، in the afternoon، in the evening، بس at night. ومع we الفعل بيضلّ متل ما هو: We go home.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "We go to bed ___ night.",
+      "options": [
+       {
+        "text": "at"
+       },
+       {
+        "text": "in"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-tm1-f4"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "When do you go home?",
+        "hl": [
+         "When"
+        ],
+        "m": "متى تعودون إلى البيت؟",
+        "e": "❓"
+       },
+       {
+        "t": "We go home in the afternoon.",
+        "hl": [
+         "in",
+         "the",
+         "afternoon."
+        ],
+        "m": "نعودُ إلى البيتِ بعدَ الظهر.",
+        "e": "🏠"
+       },
+       {
+        "t": "We go to bed at night.",
+        "hl": [
+         "at",
+         "night."
+        ],
+        "m": "نذهبُ إلى النومِ في الليل.",
+        "e": "🛏️"
+       }
+      ],
+      "title": "in the … / at night"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-03-times-07"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ليان رتّبت أجوبة العيلة على دفترها: كل شغلة بوقتها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🌅",
+        "t": "in the morning"
+       },
+       {
+        "e": "☀️",
+        "t": "in the afternoon"
+       },
+       {
+        "e": "🌇",
+        "t": "in the evening"
+       },
+       {
+        "e": "🌙",
+        "t": "at night"
+       }
+      ],
+      "items": [
+       {
+        "e": "🥣",
+        "t": "have breakfast",
+        "b": 0
+       },
+       {
+        "e": "🏫",
+        "t": "go to school",
+        "b": 0
+       },
+       {
+        "e": "🍛",
+        "t": "have lunch",
+        "b": 1
+       },
+       {
+        "e": "🏠",
+        "t": "go home",
+        "b": 1
+       },
+       {
+        "e": "🍽️",
+        "t": "have dinner",
+        "b": 2
+       },
+       {
+        "e": "🛏️",
+        "t": "go to bed",
+        "b": 3
+       }
+      ],
+      "title": "When do you …?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-03-times-08"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "وسؤال كمان: When do you get up? I get up in the morning، عالساعة سبعة بالزبط.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-03-times-09"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "شوفوا الساعة: العقرب القصير على سبعة، والطويل على اثنعش: seven o'clock. وبعد نصّ ساعة: half past seven، وقت الفطور.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 16,
+     "prop": {
+      "kind": "tread",
+      "h": 7,
+      "m": 30,
+      "read": "half past seven"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-03-times-10"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "خلصت المقابلة؟ صار الليل! When do you go to bed?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "night": "dark",
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-03-times-11"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "We go to bed at night! Good night!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌙",
+      "t": "Good night!"
+     },
+     "night": "dark",
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-03-times-12"
     }
    ]
   },
@@ -275,11 +834,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "morning 🌅   afternoon ☀️   evening 🌇   night 🌙",
-   "title": "New words",
-   "emoji": "📖",
-   "say": "أوقات اليوم: morning الصبح، afternoon بعد الظهر، evening المسا، night الليل."
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "When do you go home?",
+    "options": [
+     {
+      "text": "We go home in the afternoon."
+     },
+     {
+      "text": "We go home at night."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-tm1-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g3en1-tm1-p2",
+    "prompt": "🌅 We have breakfast in the evening.",
+    "answer": false
+   }
   },
   {
    "type": "question",
@@ -314,20 +892,6 @@
     "answer": 0,
     "id": "g3en1-tm1-w-eve"
    }
-  },
-  {
-   "type": "say",
-   "text": "♪ When do you have breakfast? We have breakfast in the morning.\nWhen do you have lunch? We have lunch in the afternoon.\nWhen do you have dinner? We have dinner in the evening.\nWhen do you go to bed? We go to bed at night. ♪",
-   "title": "Listen and sing",
-   "emoji": "🎵",
-   "say": "بنسأل بـ When يعني إمتى. اسمع الأغنية: When do you have breakfast? We have breakfast in the morning. When do you have lunch? We have lunch in the afternoon. When do you have dinner? We have dinner in the evening. When do you go to bed? We go to bed at night."
-  },
-  {
-   "type": "say",
-   "text": "When do you go home? We go home in the afternoon.",
-   "title": "Grammar: When do you …?",
-   "emoji": "✏️",
-   "say": "اسمع سؤال وجواب: When do you go home? We go home in the afternoon."
   },
   {
    "type": "lab",
@@ -543,12 +1107,6 @@
   },
   {
    "type": "say",
-   "text": "ممتاز! صرت تحكي إمتى بتعمل الأشياء.",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -603,62 +1161,6 @@
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g3-english-t1-u1-03-times-spell1",
-    "lang": "en",
-    "words": [
-     {
-      "w": "morning",
-      "e": "🌅"
-     },
-     {
-      "w": "afternoon",
-      "e": "☀️"
-     },
-     {
-      "w": "evening",
-      "e": "🌇"
-     },
-     {
-      "w": "night",
-      "e": "🌙"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g3-english-t1-u1-03-times-sayit2",
-    "lang": "en",
-    "items": [
-     {
-      "t": "morning",
-      "e": "🌅"
-     },
-     {
-      "t": "afternoon",
-      "e": "☀️"
-     },
-     {
-      "t": "evening",
-      "e": "🌇"
-     },
-     {
-      "t": "night",
-      "e": "🌙"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {
@@ -730,5 +1232,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

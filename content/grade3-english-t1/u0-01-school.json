@@ -14,84 +14,640 @@
    "emoji": "🏫"
   },
   {
-   "type": "anim",
-   "title": "Video: Back to school",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: أوّلُ يومٍ ورفيقةٌ جديدة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Back to school",
-     "say": "صباح الخير يا جماعة، أهلاً بعودتكم: Good morning, everyone! Welcome back!",
-     "emoji": "🏫",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "Good morning, everyone! Welcome back! أهلاً فيكم بأوّل يوم بالمدرسة.",
+     "cast": [
       {
-       "emoji": "👇",
-       "text": "This is a pen."
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "👇👇",
-       "text": "These are pens."
-      }
-     ],
-     "say": "للقريب: This is a pen. هاد قلم. ولأكثر من واحد: These are pens.",
-     "stop": {
-      "id": "g3en1-sch-v1",
-      "type": "choice",
-      "prompt": "✏️✏️ (near)",
-      "options": [
-       {
-        "text": "These are pencils."
-       },
-       {
-        "text": "That is a pencil."
-       }
-      ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "👉",
-       "text": "That is a book."
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "👉👉",
-       "text": "Those are books."
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
       }
      ],
-     "say": "وللبعيد: That is a book. هداك كتاب. ولأكثر من واحد: Those are books."
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏫",
+      "t": "Welcome back!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-01"
     },
     {
-     "kind": "title",
-     "text": "A, B, C",
-     "say": "صفّق وغنّي معي الحروف: Clap your hands and chant with me. A, B, C!",
-     "emoji": "🔤",
+     "set": "class",
+     "who": "boy",
+     "say": "Good morning, teacher! مِس، شنطتي مليانة أغراض جديدة: أقلام، وألوان، وكتب!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يلّا نحكي عنها بالإنجليزي. للشي القريب منّا منقول this: This is a pen. ولأكثر من واحد قريبين منقول these: These are pens.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
      "stop": {
-      "id": "g3en1-sch-v2",
       "type": "choice",
-      "prompt": "What comes after A?",
+      "prompt": "✏️✏️ (near) ___ are pencils.",
       "options": [
        {
-        "text": "B"
+        "text": "These"
        },
        {
-        "text": "C"
+        "text": "This"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g3en1-sch-f1"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "This is a pen.",
+        "hl": [
+         "This"
+        ],
+        "m": "هذا قلم. (قريب، واحد)",
+        "e": "👇"
+       },
+       {
+        "t": "These are pens.",
+        "hl": [
+         "These"
+        ],
+        "m": "هذه أقلام. (قريبة، أكثرُ من واحد)",
+        "e": "👇👇"
+       },
+       {
+        "t": "These are my crayons.",
+        "hl": [
+         "These"
+        ],
+        "m": "هذه ألواني.",
+        "e": "🖍️"
+       }
+      ],
+      "title": "near: this / these"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-03"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! يلّا نصنّف القريب والبعيد.",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "class",
+     "who": "girl",
+     "say": "وهداك الكتاب البعيد عالرفّ؟ وهديك الطابات بآخر الصف؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "للشي البعيد منقول that: That is a book. ولأكثر من واحد بعاد منقول those: Those are books.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 17,
+     "stop": {
+      "type": "choice",
+      "prompt": "📕 (far) ___ is a book.",
+      "options": [
+       {
+        "text": "That"
+       },
+       {
+        "text": "These"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-sch-f2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "That is a book.",
+        "hl": [
+         "That"
+        ],
+        "m": "ذلك كتاب. (بعيد، واحد)",
+        "e": "👉"
+       },
+       {
+        "t": "Those are books.",
+        "hl": [
+         "Those"
+        ],
+        "m": "تلك كتب. (بعيدة، أكثرُ من واحد)",
+        "e": "👉👉"
+       },
+       {
+        "t": "Those are balls.",
+        "hl": [
+         "Those"
+        ],
+        "m": "تلك كرات.",
+        "e": "⚽"
+       }
+      ],
+      "title": "far: that / those"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يلّا نسأل حالنا سؤالين: قريب ولّا بعيد؟ واحد ولّا أكثر؟ وبعدين منختار الكلمة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "🖍️🖍️ (far) ___ are crayons.",
+      "options": [
+       {
+        "text": "Those"
+       },
+       {
+        "text": "That"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-sch-f3"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "👇",
+        "t": "This is a …"
+       },
+       {
+        "e": "👇👇",
+        "t": "These are …"
+       },
+       {
+        "e": "👉",
+        "t": "That is a …"
+       },
+       {
+        "e": "👉👉",
+        "t": "Those are …"
+       }
+      ],
+      "items": [
+       {
+        "e": "🖊️",
+        "t": "pen (near)",
+        "b": 0
+       },
+       {
+        "e": "✏️✏️",
+        "t": "pencils (near)",
+        "b": 1
+       },
+       {
+        "e": "📕",
+        "t": "book (far)",
+        "b": 2
+       },
+       {
+        "e": "🖍️🖍️",
+        "t": "crayons (far)",
+        "b": 3
+       },
+       {
+        "e": "🎒",
+        "t": "bag (near)",
+        "b": 0
+       },
+       {
+        "e": "⚽⚽",
+        "t": "balls (far)",
+        "b": 3
+       }
+      ],
+      "title": "near or far? one or many?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-06"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "These are my pencils. Wow! Fourteen pencils! و Those pencils are cool!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✏️",
+      "t": "fourteen pencils"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وهلّق صفّقوا وغنّوا معي الحروف بالترتيب: Clap your hands and chant with me!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "What comes after G?",
+      "options": [
+       {
+        "text": "H"
+       },
+       {
+        "text": "F"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-sch-f4"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Clap your hands and chant with me.",
+        "hl": [
+         "Clap",
+         "chant"
+        ],
+        "m": "صفّقْ وغنِّ معي.",
+        "e": "👏"
+       },
+       {
+        "t": "A B C D E F G",
+        "hl": [
+         "A",
+         "B",
+         "C"
+        ]
+       },
+       {
+        "t": "H I J K L M N O P"
+       },
+       {
+        "t": "Q R S T U V, W X Y Z!",
+        "hl": [
+         "Z!"
+        ]
+       }
+      ],
+      "title": "♪ the alphabet chant"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "عنّا طالبة جديدة بالصف! تعالي يا حبيبتي. This is our new friend.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "👧🏽",
+      "t": "a new friend"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-09"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ليان سلّمت عليها وسألتها عن اسمها، وبعدين كيف بتتهجّاه حرف حرف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "How do you spell Sami?",
+      "options": [
+       {
+        "text": "S-a-m-i"
+       },
+       {
+        "text": "S-m-a-i"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-sch-f5"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "Hello. What's your name?",
+        "r": true
+       },
+       {
+        "e": "👧🏽",
+        "t": "My name's Asma."
+       },
+       {
+        "e": "👧",
+        "t": "How do you spell Asma?",
+        "r": true
+       },
+       {
+        "e": "👧🏽",
+        "t": "A-s-m-a."
+       },
+       {
+        "e": "👧",
+        "t": "A-s-m-a? That's right.",
+        "r": true
+       }
+      ],
+      "title": "spelling names"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-10"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "وأنا! My name's Sami. S-a-m-i!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🏷️",
+        "t": "S-a-m-i"
+       },
+       {
+        "e": "🏷️",
+        "t": "L-a-y-a-n"
+       },
+       {
+        "e": "🏷️",
+        "t": "A-s-m-a"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-11"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "Asma, this is my pen، وهاي هديّة إلك عشان أوّل يوم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🖊️",
+      "t": "This is a pen."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-12"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو عليكم! سنة حلوة إلكم كلّكم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-13"
     }
    ]
   },
@@ -260,69 +816,42 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "Good morning! What's your name? My name's Polly. This is Bo.\nPolly, look! These are pencils. Wow! Fourteen pencils! Those pencils are cool.\nWhat's in your bag, Polly? You've got eleven balls, a teddy and… A cat! It's Atomic!\nThese are my crayons. Wow! Twenty crayons! This crayon is purple. I like purple.",
-   "title": "Story: Good morning!",
-   "emoji": "📖",
-   "say": "اسمع المحادثة بالإنجليزي، والصور بتساعدك تفهم: Good morning! What's your name? My name's Polly. This is Bo. Polly, look! These are pencils. Wow! Fourteen pencils! Those pencils are cool. What's in your bag, Polly? You've got eleven balls, a teddy and… A cat! It's Atomic! These are my crayons. Wow! Twenty crayons! This crayon is purple. I like purple."
-  },
-  {
    "type": "question",
    "q": {
-    "type": "choice",
-    "prompt": "What's her name?",
+    "type": "fill",
+    "id": "g3en1-sch-p1",
+    "prompt": "Choose the word.",
+    "sentence": "👉👉 ___ are books. (far)",
     "options": [
-     {
-      "text": "Polly"
-     },
-     {
-      "text": "Laila"
-     }
+     "Those",
+     "These"
     ],
-    "answer": 0,
-    "id": "g3en1-sch-name"
+    "answer": 0
    }
   },
   {
    "type": "question",
    "q": {
-    "type": "choice",
-    "prompt": "✏️ How many pencils?",
-    "options": [
-     {
-      "text": "fourteen"
-     },
-     {
-      "text": "four"
-     }
-    ],
-    "answer": 0,
-    "id": "g3en1-sch-pencils"
+    "type": "order",
+    "id": "g3en1-sch-p2",
+    "prompt": "Spell Layan.",
+    "items": [
+     "L",
+     "a",
+     "y",
+     "a",
+     "n"
+    ]
    }
   },
   {
    "type": "question",
    "q": {
-    "type": "choice",
-    "prompt": "🎒 What's in Polly's bag?",
-    "options": [
-     {
-      "text": "A cat! It's Atomic!"
-     },
-     {
-      "text": "A dog."
-     }
-    ],
-    "answer": 0,
-    "id": "g3en1-sch-bag"
+    "type": "truefalse",
+    "id": "g3en1-sch-p3",
+    "prompt": "👇🖊️ This is a pen. (near)",
+    "answer": true
    }
-  },
-  {
-   "type": "say",
-   "text": "♪ Clap your hands and chant with me. Say a chant of A, B, C!\nA B C D E F G, H I J K L M N O P, Q R S T U V, W X Y Z! ♪",
-   "title": "Listen and chant: the alphabet",
-   "emoji": "🔤",
-   "say": "يلّا نصفّق ونغنّي الحروف: Clap your hands and chant with me. Say a chant of A, B, C! A B C D E F G, H I J K L M N O P, Q R S T U V, W X Y Z!"
   },
   {
    "type": "question",
@@ -355,13 +884,6 @@
     "answer": 0,
     "id": "g3en1-sch-after"
    }
-  },
-  {
-   "type": "say",
-   "text": "This is a pen. These are pens.\nThat is a pen. Those are pens.",
-   "title": "Grammar: this, that, these, those",
-   "emoji": "✏️",
-   "say": "للشي القريب منقول this ولأكثر من واحد these. وللشي البعيد منقول that ولأكثر من واحد those. اسمع: This is a pen. These are pens. That is a pen. Those are pens."
   },
   {
    "type": "lab",
@@ -493,13 +1015,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "Hello. What's your name? My name's Asma.\nHow do you spell Asma? A-s-m-a. A-s-m-a? That's right.",
-   "title": "English in action: spelling names",
-   "emoji": "🗣️",
-   "say": "بنسأل كيف نتهجّى الاسم: How do you spell Asma? وبنجاوب حرف حرف. اسمع: Hello. What's your name? My name's Asma. How do you spell Asma? A-s-m-a. A-s-m-a? That's right."
-  },
-  {
    "type": "question",
    "q": {
     "type": "order",
@@ -512,12 +1027,6 @@
     ],
     "id": "g3en1-sch-spell"
    }
-  },
-  {
-   "type": "say",
-   "text": "برافو! هلأ تهجّى اسمك لصاحبك بالإنجليزي.",
-   "title": "Well done!",
-   "emoji": "🎉"
   },
   {
    "type": "say",
@@ -534,30 +1043,6 @@
     "id": "gm-g3-english-t1-u0-01-school-pop0",
     "rounds": [
      {
-      "q": "What's her name?",
-      "options": [
-       "Polly",
-       "Laila"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "✏️ How many pencils?",
-      "options": [
-       "fourteen",
-       "four"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "🎒 What's in Polly's bag?",
-      "options": [
-       "A cat! It's Atomic!",
-       "A dog."
-      ],
-      "answer": 0
-     },
-     {
       "q": "What comes after M?",
       "options": [
        "N",
@@ -570,6 +1055,30 @@
       "options": [
        "These",
        "This"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "📕 (far) ___ is a book.",
+      "options": [
+       "That",
+       "Those"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "👇✏️✏️ ___ are pencils.",
+      "options": [
+       "These",
+       "That"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "👉🖊️ ___ is a pen.",
+      "options": [
+       "That",
+       "These"
       ],
       "answer": 0
      }
@@ -646,5 +1155,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

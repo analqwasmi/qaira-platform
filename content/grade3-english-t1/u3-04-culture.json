@@ -14,68 +14,670 @@
    "emoji": "🏉"
   },
   {
-   "type": "anim",
-   "title": "Video: Let's play rugby!",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: طابةٌ بيضاويّة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Let's play rugby!",
-     "say": "الطابة بيضاويّة: The ball is oval!",
-     "emoji": "🏉",
-     "dialect": "jo"
+     "set": "home",
+     "who": "dad",
+     "say": "تعالوا! مباراة رغبي عالتلفزيون: Let's watch rugby!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏉",
+      "t": "rugby"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-04-culture-01"
     },
     {
-     "kind": "title",
-     "text": "Fifteen players",
-     "say": "بالفريق خمسطعش لاعب: There are fifteen players in a team.",
-     "emoji": "👥",
+     "set": "home",
+     "who": "boy",
+     "say": "بابا، ليش الطابة مش مدوّرة؟ شكلها متل البيضة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-04-culture-02"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "Rugby is a popular sport ببريطانيا ونيوزيلندا وجنوب أفريقيا. The ball is not round. It's oval! يعني بيضاويّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 16,
      "stop": {
-      "id": "g3en1-cu3-v1",
       "type": "choice",
-      "prompt": "How many players?",
+      "prompt": "🏉 What shape is a rugby ball?",
+      "options": [
+       {
+        "text": "oval"
+       },
+       {
+        "text": "round"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-cu3-ball"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🇬🇧",
+        "t": "the UK"
+       },
+       {
+        "e": "🇳🇿",
+        "t": "New Zealand"
+       },
+       {
+        "e": "🇿🇦",
+        "t": "South Africa"
+       },
+       {
+        "e": "🏉",
+        "t": "an oval ball",
+        "s": "not round"
+       }
+      ],
+      "cols": 4,
+      "title": "rugby"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-04-culture-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "بالفريق خمسطعش لاعب. بيركضوا بالطابة وبيمرّروها لأصحابهم. وإذا لاعب شاط الطابة فوق العمودين بياخد ثلاث نقاط.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "How many players are in a rugby team?",
       "options": [
        {
         "text": "fifteen"
        },
        {
-        "text": "eleven"
+        "text": "five"
        }
       ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "title",
-     "text": "Three points",
-     "say": "شوط الطابة فوق العمودين، ثلاث نقاط: Kick the ball over the posts. Three points!",
-     "emoji": "🥅",
-     "stop": {
-      "id": "g3en1-cu3-v2",
-      "type": "choice",
-      "prompt": "Over the posts = ?",
-      "options": [
+      "answer": 0,
+      "id": "g3en1-cu3-players"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
        {
-        "text": "three points"
+        "t": "There are fifteen players in a team.",
+        "hl": [
+         "fifteen"
+        ],
+        "m": "في الفريقِ خمسةَ عشرَ لاعباً.",
+        "e": "👥"
        },
        {
-        "text": "one point"
+        "t": "They run with the ball and pass it to their friends.",
+        "hl": [
+         "run",
+         "pass"
+        ],
+        "m": "يركضون بالكرةِ ويمرّرونها لأصدقائِهم.",
+        "e": "🏃"
+       },
+       {
+        "t": "A player can kick the ball over the posts.",
+        "hl": [
+         "kick"
+        ],
+        "m": "يستطيعُ اللاعبُ ركلَ الكرةِ فوقَ العمودين.",
+        "e": "🥅"
+       },
+       {
+        "t": "That's three points!",
+        "hl": [
+         "three",
+         "points!"
+        ],
+        "m": "هذه ثلاثُ نقاط!",
+        "e": "3️⃣"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-04-culture-04"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "شاطها فوق العمودين! Three points!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "stop": {
+      "type": "choice",
+      "prompt": "Kick the ball over the posts: how many points?",
+      "options": [
+       {
+        "text": "three"
+       },
+       {
+        "text": "ten"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g3en1-cu3-points"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-04-culture-05"
     },
     {
-     "kind": "title",
-     "text": "What do you like doing?",
-     "say": "بحبّ ألعب سلّة، وإنت؟ I like playing basketball. What about you?",
-     "emoji": "🗣️"
+     "set": "home",
+     "who": "girl",
+     "say": "رياضة حلوة، بس أنا بحبّ كرة السلّة أكثر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-04-culture-06"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! بعدها أصوات sk و sw و st.",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "home",
+     "who": "girl",
+     "say": "صاحبتي أسماء عم تتّصل. بدها تعرف شو بحبّ أعمل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📱",
+      "t": "Asma"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-04-culture-07"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "أسماء وليان حكوا عن هواياتهم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "What do you like doing?",
+      "options": [
+       {
+        "text": "I like playing basketball."
+       },
+       {
+        "text": "It's Saturday."
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-cu3-like"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧🏽",
+        "t": "What do you like doing?"
+       },
+       {
+        "e": "👧",
+        "t": "I like playing basketball. What about you?",
+        "r": true
+       },
+       {
+        "e": "👧🏽",
+        "t": "I like reading books."
+       },
+       {
+        "e": "👧",
+        "t": "Let's go to the library on Saturday!",
+        "r": true
+       },
+       {
+        "e": "👧🏽",
+        "t": "OK!"
+       }
+      ],
+      "title": "What do you like doing?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-04-culture-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بعد I like منزيد ing للفعل: I like playing، I like reading.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "I like ___ tennis.",
+      "options": [
+       {
+        "text": "playing"
+       },
+       {
+        "text": "plays"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-cu3-f1"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "I like playing basketball.",
+        "hl": [
+         "playing"
+        ],
+        "m": "أحبُّ لعبَ كرةِ السلّة.",
+        "e": "🏀"
+       },
+       {
+        "t": "I like reading books.",
+        "hl": [
+         "reading"
+        ],
+        "m": "أحبُّ قراءةَ الكتب.",
+        "e": "📚"
+       },
+       {
+        "t": "What about you?",
+        "hl": [
+         "What",
+         "about"
+        ],
+        "m": "وماذا عنك؟",
+        "e": "❓"
+       }
+      ],
+      "title": "I like + -ing"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-04-culture-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وبالصف صوت جديد: sk متل skate و skirt، sw متل swim و swing و sweets، و st متل star و stop.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "___im 🏊",
+      "options": [
+       {
+        "text": "sw"
+       },
+       {
+        "text": "st"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-cu3-ph"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "⛸️",
+        "t": "sk"
+       },
+       {
+        "e": "🏊",
+        "t": "sw"
+       },
+       {
+        "e": "⭐",
+        "t": "st"
+       }
+      ],
+      "items": [
+       {
+        "e": "⛸️",
+        "t": "skate",
+        "b": 0
+       },
+       {
+        "e": "👗",
+        "t": "skirt",
+        "b": 0
+       },
+       {
+        "e": "🏊",
+        "t": "swim",
+        "b": 1
+       },
+       {
+        "e": "🎠",
+        "t": "swing",
+        "b": 1
+       },
+       {
+        "e": "🍬",
+        "t": "sweets",
+        "b": 1
+       },
+       {
+        "e": "⭐",
+        "t": "star",
+        "b": 2
+       },
+       {
+        "e": "🛑",
+        "t": "stop",
+        "b": 2
+       }
+      ],
+      "title": "sk, sw or st?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-04-culture-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وجملة سريعة: He skates, then stops and eats sweets.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "He skates, then stops",
+        "hl": [
+         "skates,",
+         "stops"
+        ],
+        "e": "⛸️"
+       },
+       {
+        "t": "and eats sweets.",
+        "hl": [
+         "sweets."
+        ],
+        "e": "🍬"
+       }
+      ],
+      "title": "tongue twister"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-04-culture-11"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "وأنا كتبت صفحة عن رياضتي المفضّلة لكتاب الرياضة بالصف: rugby!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏉",
+      "t": "My favourite sport"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-04-culture-12"
     }
    ]
   },
@@ -244,85 +846,34 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "Rugby is a popular sport in the UK, New Zealand and South Africa. The ball is not round. It's oval!\nThere are fifteen players in a team. They run with the ball and pass it to their friends.\nA player can kick the ball over the posts. That's three points!",
-   "title": "Culture: rugby",
-   "emoji": "🌍",
-   "say": "الرغبي مشهورة ببريطانيا ونيوزيلندا وجنوب أفريقيا، والطابة بيضاويّة، والفريق فيه خمسطعش لاعب. اسمع: Rugby is a popular sport in the UK, New Zealand and South Africa. The ball is not round. It's oval! There are fifteen players in a team. They run with the ball and pass it to their friends. A player can kick the ball over the posts. That's three points!"
-  },
-  {
    "type": "question",
    "q": {
-    "type": "choice",
-    "prompt": "🏉 What shape is a rugby ball?",
-    "options": [
-     {
-      "text": "oval"
-     },
-     {
-      "text": "round"
-     }
-    ],
-    "answer": 0,
-    "id": "g3en1-cu3-ball"
+    "type": "match",
+    "id": "g3en1-cu3-p1",
+    "prompt": "Match the word and the sound.",
+    "pairs": [
+     [
+      "skirt",
+      "sk"
+     ],
+     [
+      "swing",
+      "sw"
+     ],
+     [
+      "stop",
+      "st"
+     ]
+    ]
    }
   },
   {
    "type": "question",
    "q": {
-    "type": "choice",
-    "prompt": "How many players are in a rugby team?",
-    "options": [
-     {
-      "text": "fifteen"
-     },
-     {
-      "text": "five"
-     }
-    ],
-    "answer": 0,
-    "id": "g3en1-cu3-players"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "Kick the ball over the posts: how many points?",
-    "options": [
-     {
-      "text": "three"
-     },
-     {
-      "text": "ten"
-     }
-    ],
-    "answer": 0,
-    "id": "g3en1-cu3-points"
-   }
-  },
-  {
-   "type": "say",
-   "text": "What do you like doing? I like playing basketball. What about you? I like reading books. Let's go to the library on Saturday! OK!",
-   "title": "English in action: talking about hobbies",
-   "emoji": "🗣️",
-   "say": "محادثة عن الهوايات، اسمع: What do you like doing? I like playing basketball. What about you? I like reading books. Let's go to the library on Saturday! OK!"
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "What do you like doing?",
-    "options": [
-     {
-      "text": "I like playing basketball."
-     },
-     {
-      "text": "It's Saturday."
-     }
-    ],
-    "answer": 0,
-    "id": "g3en1-cu3-like"
+    "type": "truefalse",
+    "id": "g3en1-cu3-p2",
+    "prompt": "A rugby ball is round.",
+    "answer": false
    }
   },
   {
@@ -420,36 +971,6 @@
   },
   {
    "type": "say",
-   "text": "He skates, then stops and eats sweets.",
-   "title": "Tongue twister",
-   "emoji": "👅",
-   "say": "جملة سريعة فيها sk و sw و st، جرّب: He skates, then stops and eats sweets."
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "___im 🏊",
-    "options": [
-     {
-      "text": "sw"
-     },
-     {
-      "text": "st"
-     }
-    ],
-    "answer": 0,
-    "id": "g3en1-cu3-ph"
-   }
-  },
-  {
-   "type": "say",
-   "text": "رائع! اعمل صفحة عن رياضتك المفضّلة لكتاب الرياضة بالصفّ.",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -463,47 +984,62 @@
     "id": "gm-g3-english-t1-u3-04-culture-pop0",
     "rounds": [
      {
-      "q": "🏉 What shape is a rugby ball?",
-      "options": [
-       "oval",
-       "round"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "How many players are in a rugby team?",
-      "options": [
-       "fifteen",
-       "five"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "Kick the ball over the posts: how many points?",
-      "options": [
-       "three",
-       "ten"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "___im 🏊",
-      "options": [
-       "sw",
-       "st"
-      ],
-      "answer": 0
-     },
-     {
       "q": "Rugby is popular in …",
       "options": [
        "New Zealand",
        "Jordan only"
       ],
       "answer": 0
+     },
+     {
+      "q": "I like ___ tennis.",
+      "options": [
+       "playing",
+       "plays"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "___ar ⭐",
+      "options": [
+       "st",
+       "sk"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "___ing 🎠",
+      "options": [
+       "sw",
+       "sk"
+      ],
+      "answer": 0
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g3-english-t1-u3-04-culture-memory1",
+    "pairs": [
+     [
+      "skirt",
+      "sk"
+     ],
+     [
+      "swing",
+      "sw"
+     ],
+     [
+      "stop",
+      "st"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
    }
   },
   {
@@ -575,5 +1111,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

@@ -8,79 +8,669 @@
  "steps": [
   {
    "type": "say",
-   "text": "وقت القصّة! Bo و Atomic رايحين على حصّة الفنّ. شو رح يصير؟",
-   "title": "Bo is colourful!",
+   "text": "وقت القصّة! ليان وسامي رايحين على نادي الفنّ يوم السبت. شو رح يصير؟",
+   "title": "Mishmish is colourful!",
    "emoji": "🎨"
   },
   {
-   "type": "anim",
-   "title": "Video: Bo is colourful!",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: مشمش الملوّنة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Art lesson",
-     "say": "اليوم سبت، يلّا على حصّة الفنّ: It's Saturday. Let's go to the art lesson!",
-     "emoji": "🎨",
-     "dialect": "jo"
+     "set": "park",
+     "who": "dad",
+     "say": "اليوم سبت، يعني It's Saturday! You don't go to school today.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📅",
+      "t": "It's Saturday!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-02-story-01"
     },
     {
-     "kind": "title",
-     "text": "Let's paint flowers!",
-     "say": "المعلّمة زينة بتقول: Let's paint flowers today! يعني خلّينا نرسم ورد.",
-     "emoji": "🌸"
-    },
-    {
-     "kind": "title",
-     "text": "Atomic, no!",
-     "say": "Atomic على الطاولة! انتبه يا Bo: Atomic is on the table. Look out, Bo!",
-     "emoji": "🐱",
-     "stop": {
-      "id": "g3en1-st1-v1",
-      "type": "choice",
-      "prompt": "Who is on the table?",
-      "options": [
+     "set": "park",
+     "who": "dad",
+     "say": "برنامج اليوم: First, you play tennis. Then, we have lunch in the park. After that, you have an art lesson!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "prop": {
+      "kind": "sent",
+      "lines": [
        {
-        "text": "Atomic"
+        "t": "First, you play tennis.",
+        "hl": [
+         "First"
+        ],
+        "m": "أوّلاً، تلعبون التنس.",
+        "e": "🎾"
        },
        {
-        "text": "Polly"
-       }
-      ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "title",
-     "text": "What a mess!",
-     "say": "صارت فوضى، يلّا نرتّب مع بعض: Let's tidy up together.",
-     "emoji": "🧹"
-    },
-    {
-     "kind": "title",
-     "text": "Blue and yellow",
-     "say": "الأزرق مع الأصفر بيعطوا أخضر، و Bo صار ملوّن: Blue and yellow make green. Bo is colourful!",
-     "emoji": "🟢",
-     "stop": {
-      "id": "g3en1-st1-v2",
-      "type": "choice",
-      "prompt": "Blue and yellow make …",
-      "options": [
-       {
-        "text": "green"
+        "t": "Then, we have lunch in the park.",
+        "hl": [
+         "Then"
+        ],
+        "m": "ثمّ نتغدّى في الحديقة.",
+        "e": "🧺"
        },
        {
-        "text": "purple"
+        "t": "After that, you have an art lesson!",
+        "hl": [
+         "After",
+         "that"
+        ],
+        "m": "بعدَ ذلك، لديكم حصّةُ فنّ!",
+        "e": "🎨"
        }
       ],
-      "answer": 0
-     }
+      "title": "Saturday"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-02-story-02"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شو حلوة حصّة الفنّ: What a cool art lesson!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "park",
+     "who": "girl",
+     "say": "ليان سألت بابا عن التنس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "When do they have tennis lessons?",
+      "options": [
+       {
+        "text": "in the morning"
+       },
+       {
+        "text": "at night"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-st1-f1"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "When do we have tennis lessons?",
+        "r": true
+       },
+       {
+        "e": "👨",
+        "t": "We have tennis lessons in the morning."
+       },
+       {
+        "e": "👦",
+        "t": "And when do we have the art lesson?",
+        "r": true
+       },
+       {
+        "e": "👨",
+        "t": "In the afternoon!"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-02-story-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أهلاً بنادي الفنّ! Look! These are paintbrushes. واليوم: Let's paint flowers today!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "hold"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🖌️",
+      "t": "These are paintbrushes."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-02-story-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أغراض الرسم: paintbrushes فراشي، paints ألوان، flowers ورد، table طاولة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "🎨 The paints are on the …",
+      "options": [
+       {
+        "text": "table"
+       },
+       {
+        "text": "floor"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-st1-f2"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🖌️",
+        "w": "paintbrushes",
+        "m": "فراشي الرسم"
+       },
+       {
+        "e": "🎨",
+        "w": "paints",
+        "m": "ألوانُ الرسم"
+       },
+       {
+        "e": "🌸",
+        "w": "flowers",
+        "m": "ورود"
+       },
+       {
+        "e": "🪑",
+        "w": "table",
+        "m": "طاولة"
+       }
+      ],
+      "title": "the art lesson"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-02-story-05"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "Yay! The paints are on the table. بدّي أرسم وردة صفرا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-02-story-06"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "يا ساتر! قطّة الجيران مشمش فاتت من الشبّاك! Mishmish is on the table, too! Look out!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐱",
+      "t": "Look out!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-02-story-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "Mishmish, no! ووقعت الألوان والورد عالأرض!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "think"
+      }
+     ],
+     "cam": "wide",
+     "stop": {
+      "type": "choice",
+      "prompt": "🐱 The cat is on the table! You say:",
+      "options": [
+       {
+        "text": "Look out!"
+       },
+       {
+        "text": "Good night!"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-st1-f3"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-02-story-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "لمّا يصير هيك منقول: Oh, no! What a mess! يعني يا لها من فوضى. وبعدين: Let's tidy up! خلّينا نرتّب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Oh, no! The flowers! What a mess!",
+        "hl": [
+         "mess!"
+        ],
+        "m": "يا إلهي! الورود! يا لها من فوضى!",
+        "e": "😱"
+       },
+       {
+        "t": "Let's tidy up!",
+        "hl": [
+         "tidy",
+         "up!"
+        ],
+        "m": "هيّا نرتّب!",
+        "e": "🧹"
+       },
+       {
+        "t": "Yes, let's clean the floor.",
+        "hl": [
+         "clean"
+        ],
+        "m": "نعم، لننظّفِ الأرض.",
+        "e": "🧽"
+       }
+      ],
+      "title": "What a mess!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-02-story-09"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "كلّنا مع بعض! أنا بلمّ الفراشي، وسامي بمسح الأرض. We tidy up together!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-02-story-10"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "Look! مشمش مشيت عالأزرق والأصفر، وصارت إجريها خضرا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🔵",
+        "t": "blue"
+       },
+       {
+        "e": "🟡",
+        "t": "yellow"
+       },
+       {
+        "e": "🟢",
+        "t": "green"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-02-story-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صح! الأزرق والأصفر بيعملوا أخضر: Blue and yellow make green. ومشمش صارت ملوّنة: Mishmish is colourful!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "Blue and ___ make green.",
+      "options": [
+       {
+        "text": "yellow"
+       },
+       {
+        "text": "red"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-st1-f4"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Blue and yellow make green!",
+        "hl": [
+         "make",
+         "green!"
+        ],
+        "m": "الأزرقُ والأصفرُ يصنعانِ الأخضر!",
+        "e": "🟢"
+       },
+       {
+        "t": "Mishmish is colourful!",
+        "hl": [
+         "colourful!"
+        ],
+        "m": "مشمش ملوّنة!",
+        "e": "🌈"
+       },
+       {
+        "t": "Let's paint Mishmish. Good idea!",
+        "hl": [
+         "paint"
+        ],
+        "m": "لنرسمْ مشمش. فكرةٌ جيّدة!",
+        "e": "🖼️"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-02-story-12"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "Oh, dear! شوفوا رسمة سامي لمشمش الملوّنة! Great picture, Sami!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🖼️",
+      "t": "Great picture!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-02-story-13"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والعبرة: لمّا تصير فوضى، ما منقول مش ذنبي. كلّنا منشتغل مع بعض ومنرتّب: We tidy up together!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🤝",
+      "t": "We tidy up together!"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "🧹 What a mess! What do you say?",
+      "options": [
+       {
+        "text": "Let's tidy up together!"
+       },
+       {
+        "text": "It's not my mess."
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-st1-value"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-02-story-14"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "What a cool art lesson! وباي يا مشمش!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u1-02-story-15"
     }
    ]
   },
@@ -249,11 +839,36 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "Look! These are paintbrushes. We have art lessons. Where are Tom and Sami?\nOh, right. It's Saturday. You don't go to school today. First, they play tennis and then they have lunch in the park today. After that, they have an art lesson with us!\nWhen do you have tennis lessons? We have tennis lessons in the morning.\nHello, everyone! Hello, Ms. Zeina. Let's paint flowers today! Yay! The paints are on the table. Atomic is on the table, too! Look out, Bo! Atomic, no!",
-   "title": "Story part 1",
-   "emoji": "📖",
-   "say": "اسمع القصّة بالإنجليزي، والصور بتساعدك تفهم: Look! These are paintbrushes. We have art lessons. Where are Tom and Sami? Oh, right. It's Saturday. You don't go to school today. First, they play tennis and then they have lunch in the park today. After that, they have an art lesson with us! When do you have tennis lessons? We have tennis lessons in the morning. Hello, everyone! Hello, Ms. Zeina. Let's paint flowers today! Yay! The paints are on the table. Atomic is on the table, too! Look out, Bo! Atomic, no!"
+   "type": "question",
+   "q": {
+    "type": "order",
+    "id": "g3en1-st1-p1",
+    "prompt": "Put our story in order.",
+    "items": [
+     "🎾 They play tennis.",
+     "🎨 They go to the art lesson.",
+     "🐱 Mishmish is on the table.",
+     "🧹 They tidy up together.",
+     "🖼️ Sami paints Mishmish."
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🐱 Who is colourful at the end?",
+    "options": [
+     {
+      "text": "Mishmish"
+     },
+     {
+      "text": "the teacher"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-st1-p2"
+   }
   },
   {
    "type": "question",
@@ -309,13 +924,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "Oh, no! The flowers! What a mess! Let's tidy up! Yes, let's clean the floor.\nLook! Blue and yellow make green! Oh! Bo's colourful! Let's paint Bo. Good idea!\nOh, dear! Look at Bo! Great picture, Tom! What a cool art lesson!",
-   "title": "Story part 2",
-   "emoji": "📖",
-   "say": "وكمّلت القصّة: Oh, no! The flowers! What a mess! Let's tidy up! Yes, let's clean the floor. Look! Blue and yellow make green! Oh! Bo's colourful! Let's paint Bo. Good idea! Oh, dear! Look at Bo! Great picture, Tom! What a cool art lesson!"
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -351,49 +959,6 @@
    }
   },
   {
-   "type": "question",
-   "q": {
-    "type": "order",
-    "prompt": "Put the story in order.",
-    "items": [
-     "🖌️ They go to the art lesson.",
-     "🐱 Atomic is on the table.",
-     "🧹 They tidy up.",
-     "🎨 They paint Bo."
-    ],
-    "id": "g3en1-st1-story"
-   }
-  },
-  {
-   "type": "say",
-   "text": "العبرة: لما يصير فوضى، بنشتغل مع بعض ونرتّب وننظّف. بالإنجليزي: We tidy up together!",
-   "title": "Values: work together",
-   "emoji": "🤝"
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "🧹 What a mess! What do you say?",
-    "options": [
-     {
-      "text": "Let's tidy up together!"
-     },
-     {
-      "text": "It's not my mess."
-     }
-    ],
-    "answer": 0,
-    "id": "g3en1-st1-value"
-   }
-  },
-  {
-   "type": "say",
-   "text": "حلو! ارسم إشي ملوّن وفرجيه لعيلتك.",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
    "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
@@ -407,6 +972,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g3-english-t1-u1-02-story-pop0",
     "rounds": [
+     {
+      "q": "🐱 Who is colourful at the end?",
+      "options": [
+       "Mishmish",
+       "the teacher"
+      ],
+      "answer": 0
+     },
      {
       "q": "🖌️ What are these?",
       "options": [
@@ -438,14 +1011,6 @@
        "🔴 red"
       ],
       "answer": 0
-     },
-     {
-      "q": "🧹 What a mess! What do you say?",
-      "options": [
-       "Let's tidy up together!",
-       "It's not my mess."
-      ],
-      "answer": 0
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
@@ -473,12 +1038,16 @@
       "b": 0
      },
      {
-      "t": "They don't have tennis lessons.",
-      "b": 1
+      "t": "They don't go to school on Saturday.",
+      "b": 0
      },
      {
       "t": "They paint flowers.",
       "b": 0
+     },
+     {
+      "t": "They don't have tennis lessons.",
+      "b": 1
      }
     ],
     "audio": "/lessons/voice/81dba56165b57c.mp3"
@@ -545,20 +1114,6 @@
     },
     {
      "type": "choice",
-     "prompt": "Who is colourful at the end?",
-     "options": [
-      {
-       "text": "Bo"
-      },
-      {
-       "text": "Tom"
-      }
-     ],
-     "answer": 0,
-     "id": "g3en1-st1-quiz-2"
-    },
-    {
-     "type": "choice",
      "prompt": "When do they have tennis lessons?",
      "options": [
       {
@@ -590,8 +1145,29 @@
      "prompt": "They paint flowers.",
      "answer": true,
      "id": "g3en1-st1-quiz-5"
+    },
+    {
+     "type": "choice",
+     "prompt": "Mishmish is on the …",
+     "options": [
+      {
+       "text": "table"
+      },
+      {
+       "text": "bus"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-st1-qz6"
+    },
+    {
+     "type": "truefalse",
+     "id": "g3en1-st1-qz7",
+     "prompt": "They don't go to school on Saturday.",
+     "answer": true
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }
