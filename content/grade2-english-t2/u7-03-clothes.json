@@ -14,98 +14,624 @@
    "emoji": "🧥"
   },
   {
-   "type": "anim",
-   "title": "Video: I'm wearing …",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: خزانةُ الصيف والشتا",
+   "shots": [
     {
-     "kind": "title",
-     "text": "I'm wearing …",
-     "say": "يلّا نلبس: Let's get dressed!",
-     "emoji": "🧥",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "mom",
+     "say": "الدنيا ثلج برّا! Brrr! يلّا نطلّع أواعي الشتا.",
+     "cast": [
       {
-       "emoji": "👕",
-       "text": "T-shirt"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🩳",
-       "text": "shorts"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "👟",
-       "text": "shoes"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
       }
      ],
-     "say": "الدنيا شوب: It's hot. بنلبس T-shirt و shorts و shoes."
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "❄️",
+      "t": "It's snowy!"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u7-03-clothes-01"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "mom",
+     "say": "أواعي الصيف: T-shirt بلوزة نصّ كمّ، skirt تنّورة، shorts شورت، و shoes حذاء.",
+     "cast": [
       {
-       "emoji": "🧥",
-       "text": "coat"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "👖",
-       "text": "trousers"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🥾",
-       "text": "boots"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
       }
      ],
-     "say": "الدنيا برد: It's cold. بنلبس coat و trousers و boots.",
+     "dur": 12,
      "stop": {
-      "id": "g2en2-wx3-v1",
       "type": "choice",
-      "prompt": "It's cold. I'm wearing …",
+      "prompt": "🩳 What are these?",
       "options": [
-       {
-        "text": "a coat"
-       },
        {
         "text": "shorts"
-       }
-      ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "title",
-     "text": "Put on your coat!",
-     "say": "برد! البس معطفك: Brrr. It's cold. Put on your coat!",
-     "emoji": "🧶"
-    },
-    {
-     "kind": "title",
-     "text": "Take off your jumper!",
-     "say": "شوب! اشلح الكنزة: Phew! It's hot. Take off your jumper!",
-     "emoji": "😅",
-     "stop": {
-      "id": "g2en2-wx3-v2",
-      "type": "choice",
-      "prompt": "It's hot.",
-      "options": [
-       {
-        "text": "Take off your jumper!"
        },
        {
-        "text": "Put on your boots!"
+        "text": "trousers"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2en2-wx3-s1"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "👕",
+        "w": "T-shirt",
+        "m": "قميصٌ قصير"
+       },
+       {
+        "e": "👗",
+        "w": "skirt",
+        "m": "تنّورة"
+       },
+       {
+        "e": "🩳",
+        "w": "shorts",
+        "m": "سروالٌ قصير"
+       },
+       {
+        "e": "👟",
+        "w": "shoes",
+        "m": "حذاء"
+       }
+      ],
+      "title": "clothes (1)"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u7-03-clothes-02"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! شو لابس؟ What are you wearing?",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "home",
+     "who": "mom",
+     "say": "وأواعي الشتا: jumper كنزة، coat معطف، trousers بنطلون، و boots بوط.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "🧶 What's this?",
+      "options": [
+       {
+        "text": "jumper"
+       },
+       {
+        "text": "skirt"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-wx3-s2"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🧶",
+        "w": "jumper",
+        "m": "كنزة"
+       },
+       {
+        "e": "🧥",
+        "w": "coat",
+        "m": "معطف"
+       },
+       {
+        "e": "👖",
+        "w": "trousers",
+        "m": "بنطال"
+       },
+       {
+        "e": "🥾",
+        "w": "boots",
+        "m": "حذاءٌ طويل"
+       }
+      ],
+      "title": "clothes (2)"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u7-03-clothes-03"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "شوفي ماما! I'm wearing a jumper and trousers!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧶👖",
+      "t": "I'm wearing a jumper and trousers."
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u7-03-clothes-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "منقول I'm wearing يعني أنا لابس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "I'm wearing a coat.",
+        "hl": [
+         "I'm",
+         "wearing"
+        ],
+        "m": "أرتدي معطفاً.",
+        "e": "🧥"
+       },
+       {
+        "t": "I'm wearing boots.",
+        "hl": [
+         "I'm",
+         "wearing"
+        ],
+        "m": "أرتدي حذاءً طويلاً.",
+        "e": "🥾"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u7-03-clothes-05"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وغنّينا أغنية الحديقة بالصيف وبالشتا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "It's very hot. I'm wearing a skirt and a …",
+      "options": [
+       {
+        "text": "T-shirt"
+       },
+       {
+        "text": "coat"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-wx3-s3"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "It's sunny in my garden. It's very hot today.",
+        "hl": [
+         "sunny",
+         "hot"
+        ],
+        "e": "☀️"
+       },
+       {
+        "t": "I'm wearing a skirt and a T-shirt. And shoes on my feet.",
+        "hl": [
+         "wearing"
+        ],
+        "e": "👗"
+       },
+       {
+        "t": "It's snowy in my garden. It's very cold today.",
+        "hl": [
+         "snowy",
+         "cold"
+        ],
+        "e": "❄️"
+       },
+       {
+        "t": "I'm wearing a coat and trousers. And boots on my feet.",
+        "hl": [
+         "wearing"
+        ],
+        "e": "🧥"
+       }
+      ],
+      "title": "♪ It's sunny in my garden"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u7-03-clothes-06"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "يوم الشوب منلبس بلوزة وشورت وبرنيطة، ويوم البرد معطف وبوط وكنزة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "☀️",
+        "t": "hot day"
+       },
+       {
+        "e": "❄️",
+        "t": "cold day"
+       }
+      ],
+      "items": [
+       {
+        "e": "👕",
+        "t": "T-shirt",
+        "b": 0
+       },
+       {
+        "e": "🧥",
+        "t": "coat",
+        "b": 1
+       },
+       {
+        "e": "🩳",
+        "t": "shorts",
+        "b": 0
+       },
+       {
+        "e": "🥾",
+        "t": "boots",
+        "b": 1
+       },
+       {
+        "e": "👒",
+        "t": "sun hat",
+        "b": 0
+       },
+       {
+        "e": "🧶",
+        "t": "jumper",
+        "b": 1
+       }
+      ],
+      "title": "Hot day or cold day?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u7-03-clothes-07"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "قعدت جنب الصوبة… Phew! It's hot!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔥",
+      "t": "Phew! It's hot!"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u7-03-clothes-08"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "منعطي تعليمات: Put on يعني البس، و Take off يعني اشلح.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "Brrr! It's snowy. ___ your boots!",
+      "options": [
+       {
+        "text": "Put on"
+       },
+       {
+        "text": "Take off"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-wx3-s4"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "Phew! It's hot."
+       },
+       {
+        "e": "👩",
+        "t": "Take off your jumper!",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "Good idea."
+       },
+       {
+        "e": "👧",
+        "t": "Brrr. It's cold."
+       },
+       {
+        "e": "👩",
+        "t": "Put on your coat!",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "Good idea."
+       }
+      ],
+      "title": "Put on / Take off"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u7-03-clothes-09"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "لعبة تخمين: I'm wearing a coat and boots. What's the weather like?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u7-03-clothes-10"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "It's cold! It's snowy!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "❄️",
+      "t": "It's cold!"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u7-03-clothes-11"
     }
    ]
   },
@@ -299,11 +825,35 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "T-shirt 👕   skirt   shorts 🩳   shoes 👟\njumper   coat 🧥   trousers 👖   boots 🥾",
-   "title": "New words",
-   "emoji": "📖",
-   "say": "الملابس: T-shirt, skirt, shorts, shoes. jumper, coat, trousers, boots"
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Phew! It's hot. I'm wearing …",
+    "options": [
+     {
+      "text": "shorts and a T-shirt"
+     },
+     {
+      "text": "a coat and boots"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-wx3-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g2en2-wx3-p2",
+    "prompt": "Complete.",
+    "sentence": "It's cold. ___ your coat!",
+    "options": [
+     "Put on",
+     "Take off"
+    ],
+    "answer": 0
+   }
   },
   {
    "type": "question",
@@ -355,13 +905,6 @@
     "answer": 0,
     "id": "g2en2-wx3-trousers"
    }
-  },
-  {
-   "type": "say",
-   "text": "♪ It's sunny in my garden. It's very hot today. I'm wearing a skirt and a T-shirt. And shoes on my feet.\nIt's snowy in my garden. It's very cold today. I'm wearing a coat and trousers. And boots on my feet. ♪",
-   "title": "Listen and sing",
-   "emoji": "🎵",
-   "say": "يلّا نغنّي عن اللبس بالشوب وبالبرد: It's sunny in my garden. It's very hot today. I'm wearing a skirt and a T-shirt. And shoes on my feet. It's snowy in my garden. It's very cold today. I'm wearing a coat and trousers. And boots on my feet."
   },
   {
    "type": "question",
@@ -475,13 +1018,6 @@
    "caption": true
   },
   {
-   "type": "say",
-   "text": "Brrr. It's cold. Put on your coat! Good idea.\nPhew! It's hot. Take off your jumper! Good idea.",
-   "title": "English in action: giving instructions",
-   "emoji": "🗣️",
-   "say": "بالبرد منقول البس، وبالشوب منقول اشلح. اسمع: Brrr. It's cold. Put on your coat! Good idea. Phew! It's hot. Take off your jumper! Good idea."
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -517,12 +1053,6 @@
   },
   {
    "type": "say",
-   "text": "ممتاز! العب لعبة تخمين: I'm wearing … What's the weather like?",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -535,6 +1065,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g2-english-t2-u7-03-clothes-pop0",
     "rounds": [
+     {
+      "q": "Phew! It's hot. I'm wearing …",
+      "options": [
+       "shorts and a T-shirt",
+       "a coat and boots"
+      ],
+      "answer": 0
+     },
      {
       "q": "🧥 What's this?",
       "options": [
@@ -566,69 +1104,9 @@
        "shorts and a T-shirt"
       ],
       "answer": 0
-     },
-     {
-      "q": "I'm wearing a jumper, trousers and shoes. What's the weather like?",
-      "options": [
-       "It's cold!",
-       "It's very hot!"
-      ],
-      "answer": 0
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g2-english-t2-u7-03-clothes-spell1",
-    "lang": "en",
-    "words": [
-     {
-      "w": "skirt"
-     },
-     {
-      "w": "shorts",
-      "e": "🩳"
-     },
-     {
-      "w": "shoes",
-      "e": "👟"
-     },
-     {
-      "w": "jumper"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g2-english-t2-u7-03-clothes-sayit2",
-    "lang": "en",
-    "items": [
-     {
-      "t": "skirt"
-     },
-     {
-      "t": "shorts",
-      "e": "🩳"
-     },
-     {
-      "t": "shoes",
-      "e": "👟"
-     },
-     {
-      "t": "jumper"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {
@@ -700,5 +1178,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

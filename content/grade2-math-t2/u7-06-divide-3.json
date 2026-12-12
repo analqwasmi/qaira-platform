@@ -14,60 +14,459 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: القسمة على 3",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: دعسوقات الشجرة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "القسمة على 3",
-     "say": "ما جملةُ القسمةِ التي تعبّرُ عن توزيعِ 12 دعسوقةً على أوراقِ الشجر، 3 على كلِّ ورقة؟",
-     "emoji": "🐞",
-     "dialect": "jo"
-    },
-    {
-     "kind": "title",
-     "text": "ثلاثات",
-     "say": "التوزيعُ ثلاثات يعني القسمةَ على ثلاثة.",
-     "emoji": "÷"
-    },
-    {
-     "kind": "share",
-     "share": {
-      "total": 12,
-      "k": 4,
-      "e": "🟤"
-     },
-     "say": "أقسمُ اثنا عشر إلى مجموعاتٍ في كلٍّ منها ثلاثة. أحصلُ على أربعة مجموعات. وأتذكّر: أربعة ضرب ثلاثة يساوي اثنا عشر.",
-     "dur": 5.6,
-     "text": "12 ÷ 3 = 4"
-    },
-    {
-     "kind": "line",
-     "min": 0,
-     "max": 9,
-     "start": 9,
-     "jumps": [
-      -3,
-      -3,
-      -3
+     "set": "park",
+     "who": "boy",
+     "say": "شوفوا! 12 دعسوقة على ورق الشجرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
      ],
-     "say": "وبالطرحِ المتكرّر: من تسعة أطرحُ ثلاثة ثلاثة مرّاتٍ فأصلُ إلى صفر.",
-     "dur": 4.7,
-     "stop": {
-      "id": "g2ma2-divide-3-v1",
-      "type": "number",
-      "prompt": "أكمل",
-      "expr": "15 ÷ 3 = ?",
-      "answer": 5
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🐞",
+      "t": "12 دُعْسوقَةً"
      },
-     "text": "9 ÷ 3 = 3"
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-06-divide-3-01"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! صرت تقسم على 3.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "park",
+     "who": "girl",
+     "say": "وعلى كل ورقة 3 دعسوقات. على كم ورقة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍃",
+      "t": "3 عَلى كُلِّ وَرَقَةٍ"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-06-divide-3-02"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "اكتبوا جملة القسمة، وبكرا اسألوا المعلّمة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-06-divide-3-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "اليوم القسمة على 3: لمّا نوزّع ثُلاثاتٍ، منكون عم نقسم على 3.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 10,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الْقِسْمَةُ عَلى 3",
+       "التَّوْزيعُ ثُلاثاتٍ"
+      ],
+      "e": "🐞"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-06-divide-3-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "12 دعسوقة، 3 على كل ورقة: 4 ورقات. 12 ÷ 3 = 4.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "ما جُمْلَةُ الْقِسْمَةِ لِـ 12 دُعْسوقَةً، 3 عَلى كُلِّ وَرَقَةٍ؟",
+      "options": [
+       {
+        "text": "12 ÷ 3 = 4"
+       },
+       {
+        "text": "12 ÷ 4 = 2"
+       },
+       {
+        "text": "3 ÷ 12 = 4"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-d3-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "share",
+       "share": {
+        "total": 12,
+        "k": 4,
+        "e": "🐞"
+       },
+       "text": "12 ÷ 3 = 4"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-06-divide-3-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ومنتذكّر الضرب: 4 × 3 = 12، إذن 12 ÷ 3 = 4. ومتلها: 2 × 3 = 6، إذن 6 ÷ 3 = 2.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "2 × 3 = 6، إِذَنْ 6 ÷ 3 = …",
+      "options": [
+       {
+        "text": "2"
+       },
+       {
+        "text": "3"
+       },
+       {
+        "text": "9"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-d3-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "4 × 3 = 12 ← 12 ÷ 3 = 4",
+       "2 × 3 = 6 ← 6 ÷ 3 = 2"
+      ],
+      "e": "🤝"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-06-divide-3-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وبالطرح المتكرّر: من 9 منطرح 3 تلات مرّات ومنوصل صفر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "line",
+       "min": 0,
+       "max": 9,
+       "start": 9,
+       "jumps": [
+        -3,
+        -3,
+        -3
+       ],
+       "text": "9 ÷ 3 = 3"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-06-divide-3-07"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "9 − 3 − 3 − 3 = 0، يعني 9 ÷ 3 = 3.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-06-divide-3-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مسألة: ريماس عندها 12 طير، وبدها تحطّ كل 3 بقفص. كم قفص بدها؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 11,
+     "stop": {
+      "type": "choice",
+      "prompt": "12 طَيْراً، في كُلِّ قَفَصٍ 3. كَمْ قَفَصاً؟",
+      "options": [
+       {
+        "text": "4"
+       },
+       {
+        "text": "3"
+       },
+       {
+        "text": "9"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-d3-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "12 ÷ 3 = 4",
+       "4 × 3 = 12  ✓"
+      ],
+      "e": "🐦"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-06-divide-3-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: القسمة على 3 يعني التوزيع ثلاثات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الْقِسْمَةُ عَلى 3 = ثُلاثاتٌ",
+       "4 × 3 = 12 ← 12 ÷ 3 = 4"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-06-divide-3-10"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "بابا! 12 ÷ 3 = 4 ورقات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-06-divide-3-11"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "صح! 4 ورقات، على كل وحدة 3 دعسوقات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-06-divide-3-12"
     }
    ]
   },
@@ -237,9 +636,35 @@
   },
   {
    "type": "say",
-   "text": "ما جملةُ القسمةِ التي تعبّرُ عن توزيعِ 12 دعسوقةً على أوراقِ الشجر، 3 على كلِّ ورقة؟",
-   "title": "أَسْتَكْشِفُ",
+   "title": "أَقْسِمُ عَلى 3",
+   "text": "أُوَزِّعُ ثُلاثاتٍ، أَوْ أَتَذَكَّرُ حَقيقَةَ الضَّرْبِ: 5 × 3 = 15، إِذَنْ 15 ÷ 3 = 5.",
    "emoji": "🐞"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أَصِلُ كُلَّ مَسْأَلَةٍ بِناتِجِها",
+    "pairs": [
+     [
+      "3 ÷ 3",
+      "1"
+     ],
+     [
+      "15 ÷ 3",
+      "5"
+     ],
+     [
+      "18 ÷ 3",
+      "6"
+     ],
+     [
+      "30 ÷ 3",
+      "10"
+     ]
+    ],
+    "id": "g2ma2-d3-p1"
+   }
   },
   {
    "type": "question",
@@ -260,15 +685,9 @@
     "prompt": "أكمل",
     "answer": 4,
     "expr": "12 ÷ 3 = ?",
-    "id": "g2ma2-divide-3-explore-2"
+    "id": "g2ma2-divide-3-explore-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "التوزيعُ ثلاثات يعني القسمةَ على 3. وأتذكّرُ حقيقةَ الضربِ المترابطة: 4 × 3 = 12، إذن 12 ÷ 3 = 4",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "التوزيعُ ثلاثات يعني القسمةَ على ثلاثة. وأتذكّرُ حقيقةَ الضربِ المترابطة: أربعة ضرب ثلاثة يساوي اثنا عشر، إذن اثنا عشر قسمة ثلاثة يساوي أربعة."
   },
   {
    "type": "question",
@@ -284,14 +703,9 @@
      3,
      3
     ],
-    "id": "g2ma2-divide-3-learn-1"
+    "id": "g2ma2-divide-3-learn-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أقسمُ عدداً على 3؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️"
   },
   {
    "type": "say",
@@ -311,7 +725,8 @@
      3,
      3
     ],
-    "id": "g2ma2-divide-3-check-1"
+    "id": "g2ma2-divide-3-check-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -325,7 +740,8 @@
     "groups": [
      3
     ],
-    "id": "g2ma2-divide-3-check-2"
+    "id": "g2ma2-divide-3-check-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -341,7 +757,8 @@
      3,
      3
     ],
-    "id": "g2ma2-divide-3-check-3"
+    "id": "g2ma2-divide-3-check-3",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -358,7 +775,8 @@
      3,
      3
     ],
-    "id": "g2ma2-divide-3-check-4"
+    "id": "g2ma2-divide-3-check-4",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -374,7 +792,8 @@
     "prompt": "أكمل",
     "answer": 4,
     "expr": "12 ÷ 3 = ?",
-    "id": "g2ma2-divide-3-problem-1"
+    "id": "g2ma2-divide-3-problem-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -450,7 +869,8 @@
    "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
    "title": "تَمارينُ إضافِيَّةٌ",
    "emoji": "⭐",
-   "dialect": "jo"
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
   },
   {
    "type": "question",
@@ -471,7 +891,8 @@
     "prompt": "أكمل",
     "answer": 6,
     "expr": "18 ÷ 3 = ?",
-    "id": "g2ma2-divide-3-ex-2"
+    "id": "g2ma2-divide-3-ex-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -481,15 +902,9 @@
     "prompt": "أكمل",
     "answer": 1,
     "expr": "3 ÷ 3 = ?",
-    "id": "g2ma2-divide-3-ex-3"
+    "id": "g2ma2-divide-3-ex-3",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
   },
   {
    "type": "say",
@@ -554,6 +969,33 @@
    }
   },
   {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g2-math-t2-u7-06-divide-3-memory1",
+    "pairs": [
+     [
+      "3 ÷ 3",
+      "1"
+     ],
+     [
+      "15 ÷ 3",
+      "5"
+     ],
+     [
+      "18 ÷ 3",
+      "6"
+     ],
+     [
+      "30 ÷ 3",
+      "10"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
    "type": "quiz",
    "title": "اختبار القسمة على 3",
    "pass": 60,
@@ -563,14 +1005,16 @@
      "prompt": "أكمل",
      "answer": 2,
      "expr": "6 ÷ 3 = ?",
-     "id": "g2ma2-divide-3-quiz-1"
+     "id": "g2ma2-divide-3-quiz-1",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "number",
      "prompt": "أكمل",
      "answer": 7,
      "expr": "21 ÷ 3 = ?",
-     "id": "g2ma2-divide-3-quiz-2"
+     "id": "g2ma2-divide-3-quiz-2",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "share",
@@ -600,7 +1044,8 @@
      "prompt": "أكمل",
      "answer": 10,
      "expr": "30 ÷ 3 = ?",
-     "id": "g2ma2-divide-3-quiz-5"
+     "id": "g2ma2-divide-3-quiz-5",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     }
    ]
   },
@@ -610,13 +1055,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أطلبُ إلى طفلي توزيعَ أشياءَ من البيت ثلاثات، ثمّ كتابةَ جملةِ القسمةِ المناسبة، ونتسابقُ في حقائقِ القسمةِ على 3."
-  },
-  {
-   "type": "say",
-   "text": "برافو! القسمة على 3 صارت سهلة عليك.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

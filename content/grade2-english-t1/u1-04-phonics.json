@@ -14,75 +14,424 @@
    "emoji": "🙋"
   },
   {
-   "type": "anim",
-   "title": "Video: Can I play with it?",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: سكوترُ عمر",
+   "shots": [
     {
-     "kind": "title",
-     "text": "A new scooter",
-     "say": "بنستأذن بأدب: Excuse me. What's this? يعني لو سمحت شو هاد؟ It's my new scooter.",
-     "emoji": "🛴",
-     "dialect": "jo"
+     "set": "street",
+     "who": "boy",
+     "say": "ليان، شوفي! جارنا عمر معه لعبة جديدة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🧒",
+      "t": "Omar"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-04-phonics-01"
     },
     {
-     "kind": "title",
-     "text": "Please!",
-     "say": "Can I play with it, please? يعني بقدر ألعب فيه؟ Yes, here you are! يعني تفضّل.",
-     "emoji": "🙋",
+     "set": "street",
+     "who": "girl",
+     "say": "بدّي أسأله شو هي، بس بأدب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-04-phonics-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "منبلّش بـ Excuse me يعني لو سمحت.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
      "stop": {
-      "id": "g2en1-toy4-v1",
       "type": "choice",
-      "prompt": "What do you say?",
+      "prompt": "You want to ask Omar. You start with …",
+      "options": [
+       {
+        "text": "Excuse me."
+       },
+       {
+        "text": "Goodbye."
+       }
+      ],
+      "answer": 0,
+      "id": "g2en1-toy4-f1"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "Excuse me. What's this?",
+        "r": true
+       },
+       {
+        "e": "🧒",
+        "t": "It's my new scooter."
+       },
+       {
+        "e": "👧",
+        "t": "Can I play with it, please?",
+        "r": true
+       },
+       {
+        "e": "🧒",
+        "t": "Yes, here you are!"
+       },
+       {
+        "e": "👧",
+        "t": "Thank you!",
+        "r": true
+       }
+      ],
+      "title": "English in action"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-04-phonics-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "Can I play with it, please? يعني بقدر ألعب فيه لو سمحت؟ و Here you are يعني تفضّل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 13,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Can I play with it, please?",
+        "hl": [
+         "Can",
+         "please?"
+        ],
+        "m": "هل أستطيعُ أن ألعبَ بها، من فضلك؟",
+        "e": "🙏"
+       },
+       {
+        "t": "Yes, here you are!",
+        "hl": [
+         "here",
+         "you",
+         "are!"
+        ],
+        "m": "نعم، تفضّلي!",
+        "e": "🛴"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-04-phonics-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "شو منحكي لمّا بدنا نلعب بلعبة صاحبنا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "🛴 Omar has got a new scooter. You say …",
       "options": [
        {
         "text": "Can I play with it, please?"
        },
        {
-        "text": "No!"
+        "text": "Give me that!"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2en1-toy4-f2"
+     },
+     "prop": {
+      "kind": "fork",
+      "a": "Polite ✅",
+      "b": "Not polite ❌",
+      "items": [
+       {
+        "e": "🙋",
+        "t": "Excuse me.",
+        "k": 0
+       },
+       {
+        "e": "😠",
+        "t": "Give me that!",
+        "k": 1
+       },
+       {
+        "e": "🙏",
+        "t": "Can I play with it, please?",
+        "k": 0
+       },
+       {
+        "e": "😊",
+        "t": "Thank you!",
+        "k": 0
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-04-phonics-05"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "اليوم منلعب بالأصوات! لمّا يجي e بآخر الكلمة، الحرف اللي قبله بيطوّل صوته.",
+     "cast": [
       {
-       "emoji": "5️⃣",
-       "text": "five"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🚲",
-       "text": "bike"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🪁",
-       "text": "kite"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
-     "say": "صوت i-e طويل: i-e, five. i-e, bike. i-e, kite."
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🔤",
+      "t": "i-e  a-e"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-04-phonics-06"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "صوت i-e: five, bike, kite, nine. وصوت a-e: cake, plane, game.",
+     "cast": [
       {
-       "emoji": "🎂",
-       "text": "cake"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "✈️",
-       "text": "plane"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🎲",
-       "text": "game"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
-     "say": "وصوت a-e طويل: a-e, cake. a-e, plane. a-e, game.",
+     "dur": 20,
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "5️⃣",
+        "w": "five",
+        "m": "i-e"
+       },
+       {
+        "e": "🚲",
+        "w": "bike",
+        "m": "i-e"
+       },
+       {
+        "e": "🪁",
+        "w": "kite",
+        "m": "i-e"
+       },
+       {
+        "e": "9️⃣",
+        "w": "nine",
+        "m": "i-e"
+       },
+       {
+        "e": "🎂",
+        "w": "cake",
+        "m": "a-e"
+       },
+       {
+        "e": "✈️",
+        "w": "plane",
+        "m": "a-e"
+       },
+       {
+        "e": "🎲",
+        "w": "game",
+        "m": "a-e"
+       }
+      ],
+      "title": "i-e · a-e"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-04-phonics-07"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "مِس! kite و bike متل five: i-e! وسكوتر عمر… لا، هاي ما فيها!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🪁",
+        "t": "kite"
+       },
+       {
+        "e": "🚲",
+        "t": "bike"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-04-phonics-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يلّا نسمع الصوت بنصّ الكلمة: i-e ولّا a-e؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
      "stop": {
-      "id": "g2en1-toy4-v2",
       "type": "choice",
-      "prompt": "🎂 cake has …",
+      "prompt": "🎲 game has the sound …",
       "options": [
        {
         "text": "a-e"
@@ -91,21 +440,181 @@
         "text": "i-e"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2en1-toy4-f3"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🔤",
+        "t": "i-e"
+       },
+       {
+        "e": "🔡",
+        "t": "a-e"
+       }
+      ],
+      "items": [
+       {
+        "e": "5️⃣",
+        "t": "five",
+        "b": 0
+       },
+       {
+        "e": "🎂",
+        "t": "cake",
+        "b": 1
+       },
+       {
+        "e": "🚲",
+        "t": "bike",
+        "b": 0
+       },
+       {
+        "e": "✈️",
+        "t": "plane",
+        "b": 1
+       },
+       {
+        "e": "🪁",
+        "t": "kite",
+        "b": 0
+       },
+       {
+        "e": "🎲",
+        "t": "game",
+        "b": 1
+       },
+       {
+        "e": "9️⃣",
+        "t": "nine",
+        "b": 0
+       }
+      ],
+      "title": "i-e or a-e?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-04-phonics-09"
     },
     {
-     "kind": "title",
-     "text": "Tongue twister",
-     "say": "يلّا نقولها بسرعة: I've got nine cakes, five bikes and a plane!",
-     "emoji": "👅"
+     "set": "class",
+     "who": "teacher",
+     "say": "وجملة سريعة: I've got nine cakes, five bikes and a plane!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "9️⃣ nine has the sound …",
+      "options": [
+       {
+        "text": "i-e"
+       },
+       {
+        "text": "a-e"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en1-toy4-f4"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "I've got nine cakes,",
+        "hl": [
+         "nine",
+         "cakes,"
+        ],
+        "e": "🎂"
+       },
+       {
+        "t": "five bikes and a plane!",
+        "hl": [
+         "five",
+         "bikes",
+         "plane!"
+        ],
+        "e": "✈️"
+       }
+      ],
+      "title": "tongue twister"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-04-phonics-10"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! يلّا نصنّف الأصوات.",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "class",
+     "who": "girl",
+     "say": "I've got nine cakes, five bikes and a plane! قلتها بسرعة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-04-phonics-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو! وتذكّروا: Excuse me و please لمّا بدّكم تلعبوا بلعبة صاحبكم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-04-phonics-12"
     }
    ]
   },
@@ -274,11 +783,58 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "Excuse me. What's this?\nIt's my new scooter.\nCan I play with it, please?\nYes, here you are!",
-   "title": "English in action",
-   "emoji": "🛴",
-   "say": "لما بدّي ألعب بلعبة صاحبي بستأذن هيك، اسمع: Excuse me. What's this? It's my new scooter. Can I play with it, please? Yes, here you are!"
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "id": "g2en1-toy4-p1",
+    "prompt": "i-e or a-e?",
+    "bins": [
+     {
+      "e": "🔤",
+      "t": "i-e"
+     },
+     {
+      "e": "🔡",
+      "t": "a-e"
+     }
+    ],
+    "items": [
+     {
+      "e": "🪁",
+      "t": "kite",
+      "b": 0
+     },
+     {
+      "e": "✈️",
+      "t": "plane",
+      "b": 1
+     },
+     {
+      "e": "9️⃣",
+      "t": "nine",
+      "b": 0
+     },
+     {
+      "e": "🎂",
+      "t": "cake",
+      "b": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g2en1-toy4-p2",
+    "prompt": "Choose the word.",
+    "sentence": "Can I play with it, ___?",
+    "options": [
+     "please",
+     "goodbye"
+    ],
+    "answer": 0
+   }
   },
   {
    "type": "question",
@@ -313,13 +869,6 @@
     "answer": 0,
     "id": "g2en1-toy4-excuse"
    }
-  },
-  {
-   "type": "say",
-   "text": "i-e: five 5️⃣, bike 🚲, kite 🪁, nine 9️⃣\na-e: cake 🎂, plane ✈️, game 🎲",
-   "title": "Phonics: i-e and a-e",
-   "emoji": "🔤",
-   "say": "وهاي الأصوات: لما يجي e بآخر الكلمة، الحرف اللي قبله بيطوّل صوته. i-e زي: five, bike, kite, nine. و a-e زي: cake, plane, game."
   },
   {
    "type": "lab",
@@ -405,13 +954,6 @@
    ]
   },
   {
-   "type": "say",
-   "text": "I've got nine cakes, five bikes and a plane!",
-   "title": "Tongue twister",
-   "emoji": "👅",
-   "say": "جملة سريعة، جرّب تقولها: I've got nine cakes, five bikes and a plane!"
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -441,12 +983,6 @@
     ],
     "id": "g2en1-toy4-spell"
    }
-  },
-  {
-   "type": "say",
-   "text": "ممتاز! قول الجملة بسرعة!",
-   "title": "Well done!",
-   "emoji": "🎉"
   },
   {
    "type": "say",
@@ -575,5 +1111,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

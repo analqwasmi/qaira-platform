@@ -14,36 +14,206 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: الطرح",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: صندوق البرتقال",
+   "shots": [
     {
-     "kind": "title",
-     "text": "قطفُ البرتقال",
-     "say": "في صندوقٍ كبيرٍ خمسُمئةٍ وستٌّ وسبعون برتقالة، بِيعَ منها مئتان وثلاثٌ وأربعون. كم برتقالةً بقيت؟",
-     "emoji": "🍊",
-     "dialect": "jo"
-    },
-    {
-     "kind": "pv",
-     "pv": 576,
-     "say": "أمثّلُ العددَ بالقطع، ثمّ أطرحُ من كلِّ منزلةٍ وحدَها.",
-     "dur": 8.399999999999999,
-     "text": "576 − 243"
-    },
-    {
-     "kind": "col3",
-     "col3": {
-      "a": 576,
-      "b": 243,
-      "op": "-"
+     "set": "shop",
+     "who": "seller",
+     "say": "الصبح كان بالصندوق 576 برتقالة، وبعت 243.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🍊",
+        "t": "576"
+       },
+       {
+        "e": "🛒",
+        "t": "243"
+       }
+      ]
      },
-     "say": "أبدأُ بالآحاد: ستّة ناقص ثلاثة يساوي ثلاثة. ثمّ العشرات: سبعة ناقص أربعة يساوي ثلاثة. ثمّ المئات: خمسة ناقص اثنين يساوي ثلاثة. الناتجُ ثلاثُمئةٍ وثلاثةٌ وثلاثون.",
-     "dur": 10,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-03-sub-01"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "كم برتقالة ضلّ؟ بدّك نساعدك تحسبها؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-03-sub-02"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "يا ريت! بدّي أعرف إذا لازم أطلب صندوق جديد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "think"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-03-sub-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! لنطرح أعداد من تلات منازل، منكتبها عمودياً ومنبدأ بالآحاد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "  576",
+       "− 243",
+       "الآحاد ← العشرات ← المئات"
+      ],
+      "e": "🍊"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-03-sub-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الآحاد: 6 ناقص 3 تلاتة. العشرات: 7 ناقص 4 تلاتة. المئات: 5 ناقص 2 تلاتة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 13,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "col3",
+       "col3": {
+        "a": 576,
+        "b": 243,
+        "op": "-"
+       }
+      },
+      "pal": 0,
+      "title": "576 − 243"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-03-sub-05"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "ضلّ 333 برتقالة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
      "stop": {
-      "id": "g2ma1-sub-v1",
       "type": "choice",
-      "prompt": "576 − 243 = ?",
+      "prompt": "576 − 243 = …",
       "options": [
        {
         "text": "333"
@@ -55,22 +225,41 @@
         "text": "819"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2ma1-sub-f1"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-03-sub-06"
     },
     {
-     "kind": "col3",
-     "col3": {
-      "a": 869,
-      "b": 425,
-      "op": "-"
-     },
-     "say": "ثمانُمئةٍ وتسعةٌ وستّون ناقص أربعِمئةٍ وخمسةٍ وعشرين: تسعة ناقص خمسة أربعة، ستّة ناقص اثنين أربعة، ثمانية ناقص أربعة أربعة: أربعُمئةٍ وأربعةٌ وأربعون.",
-     "dur": 10,
+     "set": "class",
+     "who": "teacher",
+     "say": "وهاي: 869 ناقص 425. 9 ناقص 5، 6 ناقص 2، 8 ناقص 4.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
      "stop": {
-      "id": "g2ma1-sub-v2",
       "type": "choice",
-      "prompt": "869 − 425 = ?",
+      "prompt": "869 − 425 = …",
       "options": [
        {
         "text": "444"
@@ -82,15 +271,231 @@
         "text": "544"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2ma1-sub-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "col3",
+       "col3": {
+        "a": 869,
+        "b": 425,
+        "op": "-"
+       }
+      },
+      "pal": 0,
+      "title": "869 − 425"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-03-sub-07"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! بقي 333 برتقالة.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "كيف بنتأكّد إنّه جوابنا صح؟ منجمع الناتج مع العدد اللي طرحناه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "333 + 243 = 576 ✓"
+      ],
+      "e": "✅"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-03-sub-08"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "رجعنا لـ576! يعني الطرح صح.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-03-sub-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مسألة: بمزرعة 358 جاجة، انباع منها 125. كم جاجة ضلّت؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "358 − 125 = …",
+      "options": [
+       {
+        "text": "233"
+       },
+       {
+        "text": "243"
+       },
+       {
+        "text": "483"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-sub-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "🐔 358 − 125 = ؟"
+      ],
+      "e": "🐔"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-03-sub-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: منطرح الآحاد، ثمّ العشرات، ثمّ المئات. ومنتحقّق بالجمع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "① الآحاد ② العشرات ③ المئات",
+       "أتحقّقُ: الناتج + المطروح = العدد الأوّل"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-03-sub-11"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "عمّو، ضلّ عندك 333 برتقالة. بيكفوا لبكرة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍊",
+      "t": "333"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-03-sub-12"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "شكراً يا أبطال! خدوا برتقالة كل واحد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-03-sub-13"
     }
    ]
   },
@@ -260,15 +665,20 @@
   },
   {
    "type": "say",
-   "text": "في صندوقٍ 576 برتقالة، بِيعَ منها 243. كم برتقالةً بقيت؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🍊"
+   "title": "أطرحُ بالمنازل",
+   "text": "أطرحُ الآحاد، ثمّ العشرات، ثمّ المئات، ثمّ أتحقّقُ بالجمع.",
+   "emoji": "✏️"
   },
   {
-   "type": "say",
-   "text": "لأطرحَ عددين من 3 منازل أكتبُهما عموديّاً، ثمّ أطرحُ الآحاد، ثمّ العشرات، ثمّ المئات.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️"
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الطرح",
+    "a": 687,
+    "b": 254,
+    "op": "-",
+    "id": "g2ma1-sub-p1"
+   }
   },
   {
    "type": "question",
@@ -280,13 +690,6 @@
     "op": "-",
     "id": "g2ma1-sub-learn-1"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أتحقّقُ من صحّةِ ناتجِ الطرح؟ (أجمعُ الناتجَ مع العددِ المطروح)",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "say": "كيف أتحقّقُ من صحّةِ ناتجِ الطرح؟ أجمعُ الناتجَ مع العددِ المطروح، فأحصلُ على العددِ الأوّل."
   },
   {
    "type": "say",
@@ -369,7 +772,8 @@
    "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
    "title": "تَمارينُ إضافِيَّةٌ",
    "emoji": "⭐",
-   "dialect": "jo"
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
   },
   {
    "type": "question",
@@ -389,15 +793,9 @@
     "prompt": "أكمل",
     "answer": 705,
     "expr": "765 − 60 = ?",
-    "id": "g2ma1-sub-ex-2"
+    "id": "g2ma1-sub-ex-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
   },
   {
    "type": "say",
@@ -482,7 +880,8 @@
      "prompt": "أكمل",
      "answer": 320,
      "expr": "590 − 270 = ?",
-     "id": "g2ma1-sub-quiz-3"
+     "id": "g2ma1-sub-quiz-3",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "choice",
@@ -517,13 +916,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أكتبُ لطفلي عددين من ثلاثِ منازلَ بلا إعادةِ تجميع، ويطرحُهما عموديّاً، ثمّ يتحقّقُ بالجمع."
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تطرح أعداد من ثلاث منازل.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

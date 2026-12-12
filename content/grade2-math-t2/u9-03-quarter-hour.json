@@ -13,69 +13,474 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: ربع الساعة",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: موعد الباص",
+   "shots": [
     {
-     "kind": "title",
-     "text": "بطريقتين",
-     "say": "كيف أقرأُ الوقتَ على الساعةِ بطريقتين؟",
-     "emoji": "🕓",
-     "dialect": "jo"
+     "set": "street",
+     "who": "dad",
+     "say": "الباص بيوصل الساعة 4:15.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🚌",
+      "t": "4:15"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-03-quarter-hour-01"
     },
     {
-     "kind": "clock",
-     "clock": {
-      "h": 4,
-      "m": 15,
-      "digital": true
-     },
-     "say": "في ربعِ الساعةِ خمسَ عشرةَ دقيقة. الساعةُ الرابعةُ وخمسَ عشرةَ دقيقة، أو الساعةُ الرابعةُ والربع.",
-     "dur": 5,
-     "text": "4:15 = الرابعة والربع"
+     "set": "street",
+     "who": "girl",
+     "say": "يعني الرابعة والربع؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-03-quarter-hour-02"
     },
     {
-     "kind": "clock",
-     "clock": {
-      "h": 4,
-      "m": 30,
-      "digital": true
-     },
-     "say": "الساعةُ الرابعةُ وثلاثون دقيقة، أو الساعةُ الرابعةُ والنصف.",
-     "dur": 5,
-     "text": "4:30 = الرابعة والنصف"
+     "set": "street",
+     "who": "boy",
+     "say": "ليش ربع؟ شو يعني ربع ساعة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-03-quarter-hour-03"
     },
     {
-     "kind": "clock",
-     "clock": {
-      "h": 4,
-      "m": 45,
-      "digital": true
+     "set": "class",
+     "who": "teacher",
+     "say": "ربع الساعة 15 دقيقة. والساعة كلّها فيها 4 أرباع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 9,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "رُبْعُ السّاعَةِ = 15 دَقيقَةً",
+       "في السّاعَةِ 4 أَرْباعٍ"
+      ],
+      "e": "🕓"
      },
-     "say": "الساعةُ الرابعةُ وخمسٌ وأربعون دقيقة، أو الساعةُ الخامسةُ إلّا ربعاً.",
-     "dur": 5,
-     "text": "4:45 = الخامسة إلا ربعاً",
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-03-quarter-hour-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "4:15: الرابعة وربع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
      "stop": {
-      "id": "g2ma2-quarter-hour-v1",
       "type": "choice",
-      "prompt": "10:15 تعني…",
+      "prompt": "4:15 هِيَ أَيْضاً…",
       "options": [
        {
-        "text": "العاشرة والربع"
+        "text": "الرّابِعَةُ وَالرُّبْعُ"
        },
        {
-        "text": "العاشرة إلا ربعاً"
+        "text": "الرّابِعَةُ وَالنِّصْفُ"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2ma2-qtr-f1"
+     },
+     "prop": {
+      "kind": "tread",
+      "h": 4,
+      "m": 15,
+      "read": "الرّابِعَةُ وَالرُّبْعُ"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-03-quarter-hour-05"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! في الساعة الكاملة أربع أرباع.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "4:30: الرابعة ونصّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "tread",
+      "h": 4,
+      "m": 30,
+      "read": "الرّابِعَةُ وَالنِّصْفُ"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-03-quarter-hour-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "و4:45: لسّا ربع ساعة للخمسة، يعني الخامسة إلّا ربع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "7:45 هِيَ…",
+      "options": [
+       {
+        "text": "الثّامِنَةُ إِلّا رُبْعاً"
+       },
+       {
+        "text": "السّابِعَةُ وَالرُّبْعُ"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-qtr-f2"
+     },
+     "prop": {
+      "kind": "tread",
+      "h": 4,
+      "m": 45,
+      "read": "الْخامِسَةُ إِلّا رُبْعاً",
+      "illa": true
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-03-quarter-hour-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "متل الدائرة اللي مقسومة 4 أرباع: الساعة الكاملة 4 أرباع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "frac",
+       "frac": {
+        "shape": "circle",
+        "parts": 4,
+        "shaded": [
+         0
+        ]
+       },
+       "text": "4 أرباع = ساعة"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-03-quarter-hour-08"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "و11:30 الحادية عشرة والنصّ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-03-quarter-hour-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الساعة 10:15. عقرب الدقائق وين بيأشّر؟ على 3، لأنّ 5، 10، 15.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 9,
+     "stop": {
+      "type": "choice",
+      "prompt": "الْوَقْتُ 10:15. إِلامَ يُشيرُ عَقْرَبُ الدَّقائِقِ؟",
+      "options": [
+       {
+        "text": "3"
+       },
+       {
+        "text": "10"
+       },
+       {
+        "text": "15"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-qtr-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "10:15 ← عَقْرَبُ الدَّقائِقِ عَلى 3"
+      ],
+      "e": "🕙"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-03-quarter-hour-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: 15 دقيقة والربع، 30 والنصّ، 45 إلّا ربع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 10,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "15 دَقيقَةً: وَالرُّبْعُ",
+       "30 دَقيقَةً: وَالنِّصْفُ",
+       "45 دَقيقَةً: إِلّا رُبْعاً"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-03-quarter-hour-11"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "شوفوا الساعة: 4:15. الرابعة والربع!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-03-quarter-hour-12"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "وإجا الباص على الوقت!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-03-quarter-hour-13"
     }
    ]
   },
@@ -245,9 +650,35 @@
   },
   {
    "type": "say",
-   "text": "كيف أقرأُ الوقتَ على الساعةِ المجاورةِ بطريقتين؟",
-   "title": "أَسْتَكْشِفُ",
+   "title": "رُبْعُ السّاعَةِ",
+   "text": "في رُبْعِ السّاعَةِ 15 دَقيقَةً، وَفي السّاعَةِ 4 أَرْباعٍ.",
    "emoji": "🕓"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أَصِلُ الْوَقْتَ بِقِراءَتِهِ",
+    "pairs": [
+     [
+      "9:15",
+      "التّاسِعَةُ وَالرُّبْعُ"
+     ],
+     [
+      "6:30",
+      "السّادِسَةُ وَالنِّصْفُ"
+     ],
+     [
+      "2:45",
+      "الثّالِثَةُ إِلّا رُبْعاً"
+     ],
+     [
+      "12:15",
+      "الثّانِيَةَ عَشْرَةَ وَالرُّبْعُ"
+     ]
+    ],
+    "id": "g2ma2-qtr-p1"
+   }
   },
   {
    "type": "question",
@@ -272,13 +703,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "في ربعِ الساعةِ (quarter hour) 15 دقيقة. 4:15 الرابعةُ والربع، و 4:30 الرابعةُ والنصف، و 4:45 الخامسةُ إلّا ربعاً.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "في ربعِ الساعةِ خمسَ عشرةَ دقيقة. الرابعةُ وخمسَ عشرةَ دقيقة هي الرابعةُ والربع، والرابعةُ وثلاثون دقيقة هي الرابعةُ والنصف، والرابعةُ وخمسٌ وأربعون دقيقة هي الخامسةُ إلّا ربعاً."
-  },
-  {
    "type": "question",
    "q": {
     "type": "match",
@@ -299,13 +723,6 @@
     ],
     "id": "g2ma2-quarter-hour-learn-1"
    }
-  },
-  {
-   "type": "say",
-   "text": "إلى أين يشيرُ عقربُ الدقائقِ عند الساعة 10:15؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "say": "إلى أين يشيرُ عقربُ الدقائقِ عند الساعةِ العاشرةِ والربع؟"
   },
   {
    "type": "say",
@@ -447,7 +864,8 @@
    "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
    "title": "تَمارينُ إضافِيَّةٌ",
    "emoji": "⭐",
-   "dialect": "jo"
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
   },
   {
    "type": "question",
@@ -479,13 +897,6 @@
     "answer": 0,
     "id": "g2ma2-quarter-hour-ex-2"
    }
-  },
-  {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
   },
   {
    "type": "say",
@@ -614,13 +1025,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أضبطُ الساعةَ على أوقاتٍ مختلفةٍ مثل: السابعةِ والربع، أو التاسعةِ إلّا ربعاً، ثمّ أطلبُ إلى طفلي قراءتَها بطريقتين."
-  },
-  {
-   "type": "say",
-   "text": "برافو! الربع والنص وإلا ربع صاروا سهلين.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

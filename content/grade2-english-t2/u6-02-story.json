@@ -9,93 +9,600 @@
  "steps": [
   {
    "type": "say",
-   "text": "أهلاً! فريق المساعدين بيزرعوا حديقة. يلّا نسمع.",
+   "text": "أهلاً! ليان وسامي بيزرعوا حديقة. يلّا نشوف.",
    "title": "Story time",
    "emoji": "🌱"
   },
   {
-   "type": "anim",
-   "title": "Video: The vegetable garden",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: حديقةُ بيتنا",
+   "shots": [
     {
-     "kind": "title",
-     "text": "The vegetable garden",
-     "say": "يلّا نسمع القصّة: Let's listen to the story!",
-     "emoji": "🌱",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "park",
+     "who": "dad",
+     "say": "Let's plant some vegetables!",
+     "cast": [
       {
-       "emoji": "🥕",
-       "text": "carrot"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🫘",
-       "text": "bean"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🍅",
-       "text": "tomato"
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
       }
      ],
-     "say": "شوف! بذور جزر وفاصوليا وبندورة: Look! Carrot, bean and tomato seeds."
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🌱",
+      "t": "Let's plant some vegetables!"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u6-02-story-01"
     },
     {
-     "kind": "title",
-     "text": "Let's plant potatoes",
-     "say": "بحبّ البطاطا بس ما بحبّ البازيلّا، خلّينا نزرع بطاطا: I like potatoes, but I don't like peas. Let's plant potatoes.",
-     "emoji": "🥔",
+     "set": "park",
+     "who": "girl",
+     "say": "Good idea! Look! Carrot, bean and tomato seeds.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🥕",
+        "t": "carrot"
+       },
+       {
+        "e": "🫘",
+        "t": "bean"
+       },
+       {
+        "e": "🍅",
+        "t": "tomato"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u6-02-story-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "ليان بتحبّ كل هالخضرا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "I like tomatoes.",
+        "hl": [
+         "like"
+        ],
+        "m": "أحبُّ البندورة.",
+        "e": "🍅"
+       },
+       {
+        "t": "I like carrots and I like beans, too.",
+        "hl": [
+         "like",
+         "too."
+        ],
+        "m": "أحبُّ الجزرَ وأحبُّ الفاصولياءَ أيضاً.",
+        "e": "🥕"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u6-02-story-03"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "Hey, look. These are peas. I like potatoes, but I don't like peas. Let's plant potatoes.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🥔",
+      "t": "Let's plant potatoes."
+     },
      "stop": {
-      "id": "g2en2-fd2-v1",
       "type": "choice",
-      "prompt": "Let's plant …",
+      "prompt": "Sami doesn't like …",
       "options": [
        {
-        "emoji": "🥔",
+        "text": "peas"
+       },
+       {
         "text": "potatoes"
-       },
-       {
-        "emoji": "🍝",
-        "text": "pasta"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2en2-fd2-s1"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u6-02-story-04"
     },
     {
-     "kind": "title",
-     "text": "Is rice a plant?",
-     "say": "الرزّ نبتة؟ Is rice a plant? Yes, it is. والمعكرونة؟ Is pasta a plant? No, it isn't.",
-     "emoji": "🍚",
+     "set": "park",
+     "who": "dad",
+     "say": "وسامي سأل عن الرزّ والمعكرونة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
      "stop": {
-      "id": "g2en2-fd2-v2",
       "type": "choice",
-      "prompt": "Is pasta a plant?",
+      "prompt": "Who likes pasta?",
       "options": [
        {
-        "text": "No, it isn't."
+        "text": "Sami"
        },
        {
-        "text": "Yes, it is."
+        "text": "Dad"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2en2-fd2-s2"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👨",
+        "t": "OK. And rice, too."
+       },
+       {
+        "e": "👧",
+        "t": "I like rice. Is rice a plant?"
+       },
+       {
+        "e": "👨",
+        "t": "Yes, it is.",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "Is pasta a plant? I like pasta."
+       },
+       {
+        "e": "👨",
+        "t": "No, it isn't, Sami.",
+        "r": true
+       }
+      ],
+      "title": "Is it a plant?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u6-02-story-05"
     },
     {
-     "kind": "title",
-     "text": "Bananas!",
-     "say": "بتحبّ الموز؟ Do you like bananas? Yes, I like bananas. This garden is fun!",
-     "emoji": "🍌"
+     "set": "park",
+     "who": "dad",
+     "say": "بعد كم أسبوع… Wow! Look at this garden! Look at all the vegetables!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🥬",
+      "t": "Look at all the vegetables!"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u6-02-story-06"
     },
     {
-     "kind": "title",
-     "text": "Eat healthy food",
-     "say": "شاطر! كُل أكل صحّي: Eat healthy food!",
-     "emoji": "🥗",
-     "dialect": "jo"
+     "set": "park",
+     "who": "girl",
+     "say": "Oh, no! Have we got water?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u6-02-story-07"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "Look, I've got water!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💧",
+      "t": "I've got water!"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u6-02-story-08"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "I'm hungry.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u6-02-story-09"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "Me, too.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "I'm hungry. — …",
+      "options": [
+       {
+        "text": "Me, too."
+       },
+       {
+        "text": "It's a carrot."
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-fd2-s3"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u6-02-story-10"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "Come with me. Wow! Look! Yum! Do you like bananas?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "hold"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍌",
+      "t": "Do you like bananas?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u6-02-story-11"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "Yes, I like bananas. This garden is fun!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u6-02-story-12"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "والفواكه والخضرا بتقوّينا: التفّاح والجزر والفاصوليا والمي كل يوم. أمّا الكيك والحلو والشيبس، أحياناً بس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "🍟 chips: eat it …",
+      "options": [
+       {
+        "text": "sometimes"
+       },
+       {
+        "text": "every day"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-fd2-s4"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "✅",
+        "t": "Eat it every day"
+       },
+       {
+        "e": "🕐",
+        "t": "Eat it sometimes"
+       }
+      ],
+      "items": [
+       {
+        "e": "🍎",
+        "t": "apples",
+        "b": 0
+       },
+       {
+        "e": "🍰",
+        "t": "cake",
+        "b": 1
+       },
+       {
+        "e": "🥕",
+        "t": "carrots",
+        "b": 0
+       },
+       {
+        "e": "🍬",
+        "t": "sweets",
+        "b": 1
+       },
+       {
+        "e": "🫘",
+        "t": "beans",
+        "b": 0
+       },
+       {
+        "e": "🍟",
+        "t": "chips",
+        "b": 1
+       },
+       {
+        "e": "💧",
+        "t": "water",
+        "b": 0
+       }
+      ],
+      "title": "Eat healthy food"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u6-02-story-13"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "شو رأيكم نخطّط لحديقة خضرا بالمدرسة؟ شو بتزرعوا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🥗",
+      "t": "Eat healthy food."
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u6-02-story-14"
     }
    ]
   },
@@ -264,18 +771,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "1. Let's plant some vegetables! Good idea! Look! Carrot, bean and tomato seeds. I like tomatoes. I like carrots and I like beans, too.\n2. Hey, look. These are peas. I like potatoes, but I don't like peas. Let's plant potatoes.\n3. OK. And rice, too. I like rice. Is rice a plant? Yes, it is. Is pasta a plant? I like pasta. No, it isn't, Sami.\n4. Wow! Look at this garden! Look at all the vegetables! Welcome!",
-   "title": "The vegetable garden (1)",
-   "emoji": "🥕",
-   "say": "اسمع القصّة بالإنجليزي، والصور بتساعدك تفهم: 1. Let's plant some vegetables! Good idea! Look! Carrot, bean and tomato seeds. I like tomatoes. I like carrots and I like beans, too. 2. Hey, look. These are peas. I like potatoes, but I don't like peas. Let's plant potatoes. 3. OK. And rice, too. I like rice. Is rice a plant? Yes, it is. Is pasta a plant? I like pasta. No, it isn't, Sami. 4. Wow! Look at this garden! Look at all the vegetables! Welcome!"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g2en2-fd2-p1",
+    "prompt": "Pasta is a plant.",
+    "answer": false
+   }
   },
   {
-   "type": "say",
-   "text": "6. Oh, no! Have we got water? Look, I've got water!\n7. I'm hungry. Me, too. Come with me.\n8. Wow! Look! Yum! Do you like bananas? Yes, I like bananas. This garden is fun!",
-   "title": "The vegetable garden (2)",
-   "emoji": "🍌",
-   "say": "وكمّلت القصّة: 6. Oh, no! Have we got water? Look, I've got water! 7. I'm hungry. Me, too. Come with me. 8. Wow! Look! Yum! Do you like bananas? Yes, I like bananas. This garden is fun!"
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Do you like bananas? 😋",
+    "options": [
+     {
+      "text": "Yes, I like bananas."
+     },
+     {
+      "text": "No, it isn't."
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-fd2-p2"
+   }
   },
   {
    "type": "question",
@@ -347,12 +866,6 @@
     ],
     "id": "g2en2-fd2-order"
    }
-  },
-  {
-   "type": "say",
-   "text": "العبرة: كُل أكل صحّي، الفواكه والخضار بتقوّينا. بالإنجليزي: Eat healthy food.",
-   "title": "Eat healthy food",
-   "emoji": "🥗"
   },
   {
    "type": "lab",
@@ -440,12 +953,6 @@
   },
   {
    "type": "say",
-   "text": "ممتاز! خطّط لحديقة خضار بمدرستك. شو بتزرع؟",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -458,6 +965,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g2-english-t2-u6-02-story-pop0",
     "rounds": [
+     {
+      "q": "Do you like bananas? 😋",
+      "options": [
+       "Yes, I like bananas.",
+       "No, it isn't."
+      ],
+      "answer": 0
+     },
      {
       "q": "«I like potatoes, but I don't like peas.» What do they plant?",
       "options": [
@@ -487,14 +1002,6 @@
       "options": [
        "vegetables",
        "pasta"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "Eat ___ food.",
-      "options": [
-       "healthy",
-       "too much"
       ],
       "answer": 0
      }
@@ -619,5 +1126,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

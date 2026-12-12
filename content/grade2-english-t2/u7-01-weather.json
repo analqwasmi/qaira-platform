@@ -14,110 +14,553 @@
    "emoji": "🌬️"
   },
   {
-   "type": "anim",
-   "title": "Video: What's the weather like?",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: شبّاكُ الطقس",
+   "shots": [
     {
-     "kind": "title",
-     "text": "It's windy!",
-     "say": "يلّا نتطلّع عالطقس: Let's look at the weather!",
-     "emoji": "🌬️",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "اطّلعوا من الشبّاك! What's the weather like today?",
+     "cast": [
       {
-       "emoji": "☀️",
-       "text": "sunny"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "☁️",
-       "text": "cloudy"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🌧️",
-       "text": "rainy"
-      },
-      {
-       "emoji": "🌬️",
-       "text": "windy"
-      },
-      {
-       "emoji": "🌫️",
-       "text": "foggy"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
-     "say": "sunny مشمس، cloudy غايم، rainy ماطر، windy فيه هوا، foggy ضباب."
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🪟",
+      "t": "What's the weather like today?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u7-01-weather-01"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "كلمات الطقس: sunny مشمس، cloudy غايم، rainy ماطر، windy فيه هوا، و foggy فيه ضباب.",
+     "cast": [
       {
-       "emoji": "⛈️",
-       "text": "stormy"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "❄️",
-       "text": "snowy"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🥵",
-       "text": "hot"
-      },
-      {
-       "emoji": "🥶",
-       "text": "cold"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
-     "say": "stormy عاصف، snowy ثلج، hot شوب، cold برد.",
+     "dur": 16,
      "stop": {
-      "id": "g2en2-wx1-v1",
       "type": "choice",
-      "prompt": "🌧️ It's …",
+      "prompt": "☁️ It's …",
       "options": [
        {
-        "text": "rainy"
+        "text": "cloudy"
        },
        {
-        "text": "windy"
+        "text": "foggy"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2en2-wx1-s1"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "☀️",
+        "w": "sunny",
+        "m": "مشمس"
+       },
+       {
+        "e": "☁️",
+        "w": "cloudy",
+        "m": "غائم"
+       },
+       {
+        "e": "🌧️",
+        "w": "rainy",
+        "m": "ماطر"
+       },
+       {
+        "e": "🌬️",
+        "w": "windy",
+        "m": "عاصف"
+       },
+       {
+        "e": "🌫️",
+        "w": "foggy",
+        "m": "ضبابيّ"
+       }
+      ],
+      "title": "weather (1)"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u7-01-weather-02"
     },
     {
-     "kind": "title",
-     "text": "What's the weather like?",
-     "say": "كيف الطقس؟ What's the weather like? It's cloudy. غايم.",
-     "emoji": "❓",
+     "set": "class",
+     "who": "teacher",
+     "say": "وكمان: stormy فيه عاصفة، snowy فيه ثلج، hot شوب، و cold برد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
      "stop": {
-      "id": "g2en2-wx1-v2",
       "type": "choice",
-      "prompt": "What's the weather like?",
+      "prompt": "🥵 It's …",
       "options": [
        {
-        "text": "It's cloudy."
+        "text": "hot"
        },
        {
-        "text": "I'm six."
+        "text": "cold"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2en2-wx1-s2"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "⛈️",
+        "w": "stormy",
+        "m": "عاصف ومُرعد"
+       },
+       {
+        "e": "❄️",
+        "w": "snowy",
+        "m": "مُثلج"
+       },
+       {
+        "e": "🥵",
+        "w": "hot",
+        "m": "حارّ"
+       },
+       {
+        "e": "🥶",
+        "w": "cold",
+        "m": "بارد"
+       }
+      ],
+      "title": "weather (2)"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u7-01-weather-03"
     },
     {
-     "kind": "title",
-     "text": "It isn't rainy",
-     "say": "شوب ومشمس، ومش غايم ولا فيه هوا: It's hot and it's sunny. It isn't windy or cloudy.",
-     "emoji": "☀️"
+     "set": "class",
+     "who": "girl",
+     "say": "الشجر عم يتحرّك! It's windy!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌬️",
+      "t": "It's windy!"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u7-01-weather-04"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! كيف الطقس اليوم؟ What's the weather like today?",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "منسأل: What's the weather like? والجواب: It's …",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👩‍🏫",
+        "t": "What's the weather like?"
+       },
+       {
+        "e": "👦",
+        "t": "It's cloudy.",
+        "r": true
+       },
+       {
+        "e": "👩‍🏫",
+        "t": "Is it rainy?"
+       },
+       {
+        "e": "👧",
+        "t": "No. It isn't rainy. It's windy.",
+        "r": true
+       }
+      ],
+      "title": "What's the weather like?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u7-01-weather-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ولمّا الطقس مش هيك منقول It isn't.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "🌧️ It's rainy. It ___ sunny.",
+      "options": [
+       {
+        "text": "isn't"
+       },
+       {
+        "text": "is"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-wx1-s3"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "It's hot and it's sunny.",
+        "hl": [
+         "It's"
+        ],
+        "m": "الجوُّ حارٌّ ومشمس.",
+        "e": "☀️"
+       },
+       {
+        "t": "It isn't windy or cloudy.",
+        "hl": [
+         "isn't"
+        ],
+        "m": "ليس عاصفاً ولا غائماً.",
+        "e": "🚫"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u7-01-weather-06"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "وغنّينا أغنية الطقس!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "What's the weather like today? What's the weather like?",
+        "hl": [
+         "weather",
+         "like"
+        ],
+        "e": "🎵"
+       },
+       {
+        "t": "It's hot and it's sunny. It isn't windy or cloudy.",
+        "hl": [
+         "isn't"
+        ],
+        "e": "☀️"
+       }
+      ],
+      "title": "♪ What's the weather like?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u7-01-weather-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "المشمس والشوب بنحسّ فيهم بالحرّ، والثلج والعاصفة والبرد بنحسّ فيهم بالبرد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "❄️ snowy is …",
+      "options": [
+       {
+        "text": "cold"
+       },
+       {
+        "text": "hot"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-wx1-s4"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🥵",
+        "t": "hot"
+       },
+       {
+        "e": "🥶",
+        "t": "cold"
+       }
+      ],
+      "items": [
+       {
+        "e": "☀️",
+        "t": "sunny",
+        "b": 0
+       },
+       {
+        "e": "❄️",
+        "t": "snowy",
+        "b": 1
+       },
+       {
+        "e": "🥵",
+        "t": "hot",
+        "b": 0
+       },
+       {
+        "e": "⛈️",
+        "t": "stormy",
+        "b": 1
+       },
+       {
+        "e": "🥶",
+        "t": "cold",
+        "b": 1
+       }
+      ],
+      "title": "Hot or cold?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u7-01-weather-08"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بالبيت: بابا! What's the weather like?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u7-01-weather-09"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "It's cold and it's rainy. خذوا الشمسيّة بكرة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌧️",
+      "t": "It's cold and rainy."
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u7-01-weather-10"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "It isn't sunny. بكرة منطّلع برّا ومنقول كيف الطقس!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u7-01-weather-11"
     }
    ]
   },
@@ -311,11 +754,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "sunny ☀️   cloudy ☁️   rainy 🌧️   windy 🌬️   foggy 🌫️\nstormy ⛈️   snowy ❄️   hot 🥵   cold 🥶",
-   "title": "New words",
-   "emoji": "📖",
-   "say": "الطقس: sunny مشمس، cloudy غايم، rainy ماطر، windy فيه هوا، foggy فيه ضباب، stormy عاصف، snowy مثلج، hot شوب، cold برد."
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🌫️ What's the weather like?",
+    "options": [
+     {
+      "text": "It's foggy."
+     },
+     {
+      "text": "It's sunny."
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-wx1-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g2en2-wx1-p2",
+    "prompt": "🥶 It's cold. It isn't hot.",
+    "answer": true
+   }
   },
   {
    "type": "question",
@@ -367,13 +829,6 @@
     "answer": 0,
     "id": "g2en2-wx1-stormy"
    }
-  },
-  {
-   "type": "say",
-   "text": "What's the weather like? It's cloudy.\n♪ What's the weather like today? What's the weather like?\nIt's hot and it's sunny. It isn't windy or cloudy. ♪",
-   "title": "What's the weather like?",
-   "emoji": "🎵",
-   "say": "بنسأل: What's the weather like? والجواب: It's cloudy. اسمع الأغنية: What's the weather like? It's cloudy. What's the weather like today? What's the weather like? It's hot and it's sunny. It isn't windy or cloudy."
   },
   {
    "type": "question",
@@ -519,12 +974,6 @@
   },
   {
    "type": "say",
-   "text": "ممتاز! اتطلّع برّا وقول: It's …",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -537,6 +986,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g2-english-t2-u7-01-weather-pop0",
     "rounds": [
+     {
+      "q": "🌫️ What's the weather like?",
+      "options": [
+       "It's foggy.",
+       "It's sunny."
+      ],
+      "answer": 0
+     },
      {
       "q": "🌬️ What's the weather like? It's …",
       "options": [
@@ -566,14 +1023,6 @@
       "options": [
        "isn't",
        "is"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "🌧️ It's …",
-      "options": [
-       "rainy",
-       "sunny"
       ],
       "answer": 0
      }
@@ -606,62 +1055,6 @@
      ]
     ],
     "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g2-english-t2-u7-01-weather-spell2",
-    "lang": "en",
-    "words": [
-     {
-      "w": "sunny",
-      "e": "☀️"
-     },
-     {
-      "w": "cloudy",
-      "e": "☁️"
-     },
-     {
-      "w": "rainy",
-      "e": "🌧️"
-     },
-     {
-      "w": "windy",
-      "e": "🌬️"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g2-english-t2-u7-01-weather-sayit3",
-    "lang": "en",
-    "items": [
-     {
-      "t": "sunny",
-      "e": "☀️"
-     },
-     {
-      "t": "cloudy",
-      "e": "☁️"
-     },
-     {
-      "t": "rainy",
-      "e": "🌧️"
-     },
-     {
-      "t": "windy",
-      "e": "🌬️"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {
@@ -733,5 +1126,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

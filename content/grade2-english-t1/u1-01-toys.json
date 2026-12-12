@@ -13,29 +13,153 @@
    "emoji": "🧸"
   },
   {
-   "type": "anim",
-   "title": "Video: The toy box",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: دكّانُ الألعاب",
+   "shots": [
     {
-     "kind": "title",
-     "text": "The toy box",
-     "say": "شوف صندوق الألعاب الكبير! شو فيه؟ What's in it?",
-     "emoji": "📦",
-     "dialect": "jo"
+     "set": "shop",
+     "who": "seller",
+     "say": "أهلاً وسهلاً! Welcome to the toy shop!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🧸",
+      "t": "the toy shop"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-01-toys-01"
     },
     {
-     "kind": "word",
-     "emoji": "🚗",
-     "text": "car",
-     "say": "شو هاد؟ What's this? It's a car. سيّارة."
+     "set": "shop",
+     "who": "boy",
+     "say": "واو! ألعاب كثير! بس كيف بسأل عن اسم اللعبة بالإنجليزي؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-01-toys-02"
     },
     {
-     "kind": "word",
-     "emoji": "✈️",
-     "text": "plane",
-     "say": "What's this? It's a plane. طيّارة.",
+     "set": "shop",
+     "who": "seller",
+     "say": "منسأل: What's this? يعني شو هاد؟ والجواب: It's a car.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "What's this?",
+        "hl": [
+         "What's",
+         "this?"
+        ],
+        "m": "ما هذا؟",
+        "e": "❓"
+       },
+       {
+        "t": "It's a car.",
+        "hl": [
+         "It's",
+         "a"
+        ],
+        "m": "إنّها سيّارة.",
+        "e": "🚗"
+       },
+       {
+        "t": "It's a plane.",
+        "hl": [
+         "a"
+        ],
+        "m": "إنّها طائرة.",
+        "e": "✈️"
+       }
+      ],
+      "title": "What's this?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-01-toys-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "ألعاب جوّا البيت: car سيّارة، plane طيّارة، puzzle أحجية، yoyo يويو، building set مكعّبات، doll دمية، action figure بطل، robot روبوت، teddy دبدوب، و dinosaur ديناصور.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "dur": 28,
      "stop": {
-      "id": "g2en1-toy1-v1",
       "type": "choice",
       "prompt": "✈️ What's this?",
       "options": [
@@ -46,46 +170,371 @@
         "text": "It's a car."
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2en1-toy1-f1"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🚗",
+        "w": "car",
+        "m": "سيّارة"
+       },
+       {
+        "e": "✈️",
+        "w": "plane",
+        "m": "طائرة"
+       },
+       {
+        "e": "🧩",
+        "w": "puzzle",
+        "m": "أحجية"
+       },
+       {
+        "e": "🪀",
+        "w": "yoyo",
+        "m": "يويو"
+       },
+       {
+        "e": "🧱",
+        "w": "building set",
+        "m": "مكعّباتُ بناء"
+       },
+       {
+        "e": "🪆",
+        "w": "doll",
+        "m": "دمية"
+       },
+       {
+        "e": "🦸",
+        "w": "action figure",
+        "m": "بطلٌ خارق"
+       },
+       {
+        "e": "🤖",
+        "w": "robot",
+        "m": "روبوت"
+       },
+       {
+        "e": "🧸",
+        "w": "teddy",
+        "m": "دبدوب"
+       },
+       {
+        "e": "🦖",
+        "w": "dinosaur",
+        "m": "ديناصور"
+       }
+      ],
+      "title": "inside toys"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-01-toys-04"
     },
     {
-     "kind": "word",
-     "emoji": "🤖",
-     "text": "robot",
-     "say": "What's this? It's a robot. روبوت."
-    },
-    {
-     "kind": "word",
-     "emoji": "🦖",
-     "text": "dinosaur",
-     "say": "وهاد؟ It's a dinosaur! ديناصور! Roar!"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "shop",
+     "who": "girl",
+     "say": "What's this? إشي أخضر وكبير!",
+     "cast": [
       {
-       "emoji": "🧩",
-       "text": "puzzle"
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
       },
       {
-       "emoji": "🪀",
-       "text": "yoyo"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🪆",
-       "text": "doll"
-      },
-      {
-       "emoji": "🧸",
-       "text": "teddy"
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
       }
      ],
-     "say": "كمان ألعاب: Puzzle أحجية، yoyo يويو، doll دمية، teddy دبدوب.",
+     "prop": {
+      "kind": "card",
+      "e": "🦖",
+      "t": "What's this?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-01-toys-05"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "It's a dinosaur! Roar!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "cheer"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🦖",
+      "t": "It's a dinosaur."
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-01-toys-06"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "وهاد البطل؟ It's a action figure?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🦸",
+      "t": "It's a action figure?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-01-toys-07"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "قرّبت! لمّا الكلمة بتبلّش بصوت متل a أو e منقول an: It's an action figure.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
      "stop": {
-      "id": "g2en1-toy1-v2",
       "type": "choice",
-      "prompt": "🧸 is a …",
+      "prompt": "🦸 It's ___ action figure.",
+      "options": [
+       {
+        "text": "an"
+       },
+       {
+        "text": "a"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en1-toy1-f2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "It's a robot.",
+        "hl": [
+         "a"
+        ],
+        "m": "إنّه روبوت.",
+        "e": "🤖"
+       },
+       {
+        "t": "It's an action figure.",
+        "hl": [
+         "an"
+        ],
+        "m": "إنّه بطلٌ خارق.",
+        "e": "🦸"
+       }
+      ],
+      "title": "a / an"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-01-toys-08"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "وعنّا لعبة: The secret workshop! كل لعبة تحت قماشة. خمّنوا: What's this?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "hold"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎁",
+      "t": "What's this?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-01-toys-09"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "سحبت القماشة… It's a robot!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🤖",
+      "t": "It's a robot!"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-01-toys-10"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "ودوري! What's this? It's a yoyo!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🪀",
+      "t": "It's a yoyo!"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "🪀 What's this?",
+      "options": [
+       {
+        "text": "It's a yoyo."
+       },
+       {
+        "text": "It's a puzzle."
+       }
+      ],
+      "answer": 0,
+      "id": "g2en1-toy1-f3"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-01-toys-11"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "أنا بختار teddy، وسامي بيختار building set!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🧸",
+        "t": "teddy"
+       },
+       {
+        "e": "🧱",
+        "t": "building set"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "🧸 It's a …",
       "options": [
        {
         "text": "teddy"
@@ -94,15 +543,11 @@
         "text": "doll"
        }
       ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! يلّا ندوّر على الألعاب بالورشة السرّية.",
-     "emoji": "🎉",
-     "dialect": "jo"
+      "answer": 0,
+      "id": "g2en1-toy1-f4"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u1-01-toys-12"
     }
    ]
   },
@@ -296,11 +741,35 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "car 🚗   plane ✈️   puzzle 🧩   yoyo 🪀   building set 🧱\ndoll 🪆   action figure 🦸   robot 🤖   teddy 🧸   dinosaur 🦖",
-   "title": "Inside toys",
-   "emoji": "🧸",
-   "say": "أسماء الألعاب: car, plane, puzzle, yoyo, building set. doll, action figure, robot, teddy, dinosaur"
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g2en1-toy1-p1",
+    "prompt": "Choose the word.",
+    "sentence": "🤖 It's ___ robot.",
+    "options": [
+     "a",
+     "an"
+    ],
+    "answer": 0
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🧱 What's this?",
+    "options": [
+     {
+      "text": "It's a building set."
+     },
+     {
+      "text": "It's a doll."
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-toy1-p2"
+   }
   },
   {
    "type": "question",
@@ -352,13 +821,6 @@
     "answer": 0,
     "id": "g2en1-toy1-dino"
    }
-  },
-  {
-   "type": "say",
-   "text": "What's this? — It's a robot.\nWhat's this? — It's an action figure.",
-   "title": "What's this?",
-   "emoji": "❓",
-   "say": "بنسأل: What's this? يعني شو هاد؟ والجواب: It's a robot. وإذا الكلمة بتبلّش بصوت زي a أو e منقول an: It's an action figure."
   },
   {
    "type": "question",
@@ -436,12 +898,6 @@
   },
   {
    "type": "say",
-   "text": "ممتاز! فرجي صاحبك لعبة واسأله: What's this?",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -454,6 +910,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g2-english-t1-u1-01-toys-pop0",
     "rounds": [
+     {
+      "q": "🧱 What's this?",
+      "options": [
+       "It's a building set.",
+       "It's a doll."
+      ],
+      "answer": 0
+     },
      {
       "q": "✈️ What's this?",
       "options": [
@@ -485,73 +949,9 @@
        "It's a action figure."
       ],
       "answer": 0
-     },
-     {
-      "q": "🚗 What's this?",
-      "options": [
-       "It's a car.",
-       "It's a kite."
-      ],
-      "answer": 0
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g2-english-t1-u1-01-toys-spell1",
-    "lang": "en",
-    "words": [
-     {
-      "w": "car",
-      "e": "🚗"
-     },
-     {
-      "w": "plane",
-      "e": "✈️"
-     },
-     {
-      "w": "robot",
-      "e": "🤖"
-     },
-     {
-      "w": "dinosaur",
-      "e": "🦖"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g2-english-t1-u1-01-toys-sayit2",
-    "lang": "en",
-    "items": [
-     {
-      "t": "car",
-      "e": "🚗"
-     },
-     {
-      "t": "plane",
-      "e": "✈️"
-     },
-     {
-      "t": "robot",
-      "e": "🤖"
-     },
-     {
-      "t": "dinosaur",
-      "e": "🦖"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {
@@ -623,5 +1023,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

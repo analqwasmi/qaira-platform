@@ -14,74 +14,503 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: الضرب في 4",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: عناقيد البالونات",
+   "shots": [
     {
-     "kind": "title",
-     "text": "الضرب في 4",
-     "say": "ما عددُ البالونات جميعِها؟ في كلِّ مجموعةٍ أربعة.",
-     "emoji": "🎈",
-     "dialect": "jo"
-    },
-    {
-     "kind": "share",
-     "share": {
-      "total": 12,
-      "k": 3,
-      "e": "🟩"
-     },
-     "say": "يمكنني كتابةُ جملةِ الضربِ التي تمثّلُ المجموعَ الكلّيّ: ثلاثة مجموعات، في كلٍّ منها أربعة.",
-     "dur": 5.6,
-     "text": "3 × 4 = 12"
-    },
-    {
-     "kind": "line",
-     "min": 0,
-     "max": 16,
-     "start": 0,
-     "jumps": [
-      4,
-      4,
-      4,
-      4
+     "set": "park",
+     "who": "dad",
+     "say": "جبتلكم بالونات للحفلة: كل عنقود فيه 4 بالونات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
      ],
-     "say": "وعلى خطِّ الأعداد: أربعة قفزات، طولُ كلٍّ منها أربعة، نصلُ إلى ستة عشر.",
-     "dur": 5.6,
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎈",
+      "t": "4 في كُلِّ عُنْقودٍ"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u6-07-times-4-01"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "معنا عنقودين. كم بالونة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎈",
+      "t": "عُنْقودانِ"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u6-07-times-4-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "4 و4… هاي ضرب في 4!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u6-07-times-4-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "اليوم الضرب في 4: منعدّ أربعة أربعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الضَّرْبُ في 4",
+       "4، 8، 12، 16…"
+      ],
+      "e": "🎈"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u6-07-times-4-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "عنقودين، بكل عنقود 4: 2 × 4 = 8.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
      "stop": {
-      "id": "g2ma2-times-4-v1",
-      "type": "number",
-      "prompt": "أكمل",
-      "expr": "5 × 4 = ?",
-      "answer": 20
+      "type": "choice",
+      "prompt": "عُنْقودانِ، في كُلٍّ مِنْهُما 4 بالوناتٍ. 2 × 4 = …",
+      "options": [
+       {
+        "text": "8"
+       },
+       {
+        "text": "6"
+       },
+       {
+        "text": "24"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-t4-f1"
      },
-     "text": "4 × 4 = 16"
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "share",
+       "share": {
+        "total": 8,
+        "k": 2,
+        "e": "🎈"
+       },
+       "text": "2 × 4 = 8"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u6-07-times-4-05"
     },
     {
-     "kind": "chart",
-     "start": 0,
-     "jumps": [
-      4,
-      4,
-      4,
-      4,
-      4,
-      4,
-      4,
-      4,
-      4,
-      4
+     "set": "class",
+     "who": "teacher",
+     "say": "3 مجموعات، بكل وحدة 4: 3 × 4 = 12.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
      ],
-     "say": "هذه حقائقُ الضربِ للعدد أربعة: نعدُّ قفزاً أربعة أربعة.",
-     "dur": 9,
-     "text": "4 8 12 16 20 24 28 32 36 40"
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "share",
+       "share": {
+        "total": 12,
+        "k": 3,
+        "e": "🟦"
+       },
+       "text": "3 × 4 = 12"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u6-07-times-4-06"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! صرت تعرف حقائق الضرب للعدد 4.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "وعلى خطّ الأعداد: 4 قفزات، كل قفزة 4. وصلنا 16.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "line",
+       "min": 0,
+       "max": 16,
+       "start": 0,
+       "jumps": [
+        4,
+        4,
+        4,
+        4
+       ],
+       "text": "4 × 4 = 16"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u6-07-times-4-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "هاي حقائق الضرب في 4، لحدّ 40.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "6 × 4 = …",
+      "options": [
+       {
+        "text": "24"
+       },
+       {
+        "text": "10"
+       },
+       {
+        "text": "20"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-t4-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "1 × 4 = 4 · 2 × 4 = 8 · 3 × 4 = 12",
+       "4 × 4 = 16 · 5 × 4 = 20 · 6 × 4 = 24",
+       "7 × 4 = 28 · 8 × 4 = 32",
+       "9 × 4 = 36 · 10 × 4 = 40"
+      ],
+      "e": "📋"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u6-07-times-4-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مسألة: بالتمثيل بالصور عن لون العيون، كل مثلّث بيعني 4 طلّاب. 3 مثلّثات كم طالب؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "كُلُّ ▲ تَعْني 4 طُلّابٍ. كَمْ طالِباً تُمَثِّلُ 3 مُثَلَّثاتٍ؟",
+      "options": [
+       {
+        "text": "12"
+       },
+       {
+        "text": "3"
+       },
+       {
+        "text": "7"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-t4-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "▲ = 4 طُلّابٍ",
+       "▲ ▲ ▲ = 3 × 4 = 12"
+      ],
+      "e": "👀"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u6-07-times-4-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: الضرب في 4 يعني نعدّ أربعة أربعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "عَدَدُ الْمَجْموعاتِ × 4",
+       "4، 8، 12، 16، 20…"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u6-07-times-4-10"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "بابا! عنقودين × 4 = 8 بالونات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u6-07-times-4-11"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "صح! وإذا جبنا عنقود تالت؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "think"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u6-07-times-4-12"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "بتصير 3 × 4 = 12 بالونة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u6-07-times-4-13"
     }
    ]
   },
@@ -276,9 +705,35 @@
   },
   {
    "type": "say",
-   "text": "ما عددُ البالونات جميعِها؟",
-   "title": "أَسْتَكْشِفُ",
+   "title": "أَضْرِبُ في 4",
+   "text": "أَعُدُّ قَفْزاً أَرْبَعَةً أَرْبَعَةً: 4، 8، 12، 16، 20…",
    "emoji": "🎈"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أَصِلُ كُلَّ مَسْأَلَةٍ بِناتِجِها",
+    "pairs": [
+     [
+      "5 × 4",
+      "20"
+     ],
+     [
+      "7 × 4",
+      "28"
+     ],
+     [
+      "9 × 4",
+      "36"
+     ],
+     [
+      "10 × 4",
+      "40"
+     ]
+    ],
+    "id": "g2ma2-t4-p1"
+   }
   },
   {
    "type": "question",
@@ -292,15 +747,9 @@
      4,
      4
     ],
-    "id": "g2ma2-times-4-explore-1"
+    "id": "g2ma2-times-4-explore-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "يمكنني كتابةُ جملةِ الضربِ التي تمثّلُ المجموعَ الكلّيّ: عددُ المجموعات × العددُ في كلِّ مجموعة = ناتجُ الضرب.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "يمكنني كتابةُ جملةِ الضربِ التي تمثّلُ المجموعَ الكلّيّ: عددُ المجموعات ضرب العددِ في كلِّ مجموعة يساوي ناتجَ الضرب."
   },
   {
    "type": "question",
@@ -315,7 +764,8 @@
      4,
      4
     ],
-    "id": "g2ma2-times-4-learn-1"
+    "id": "g2ma2-times-4-learn-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -346,12 +796,6 @@
   },
   {
    "type": "say",
-   "text": "كيف أجدُ ناتجَ ضربِ عددٍ في 4؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️"
-  },
-  {
-   "type": "say",
    "text": "أكتبُ جملةَ الضربِ المناسبة.",
    "title": "أَتَحَقَّقُ مِنْ فَهْمي",
    "emoji": "✅"
@@ -370,7 +814,8 @@
      4,
      4
     ],
-    "id": "g2ma2-times-4-check-1"
+    "id": "g2ma2-times-4-check-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -385,7 +830,8 @@
      4,
      4
     ],
-    "id": "g2ma2-times-4-check-2"
+    "id": "g2ma2-times-4-check-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -401,7 +847,8 @@
      4,
      4
     ],
-    "id": "g2ma2-times-4-check-3"
+    "id": "g2ma2-times-4-check-3",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -429,7 +876,8 @@
     "prompt": "أكمل",
     "answer": 12,
     "expr": "3 × 4 = ?",
-    "id": "g2ma2-times-4-problem-1"
+    "id": "g2ma2-times-4-problem-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -505,7 +953,8 @@
    "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
    "title": "تَمارينُ إضافِيَّةٌ",
    "emoji": "⭐",
-   "dialect": "jo"
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
   },
   {
    "type": "question",
@@ -533,7 +982,8 @@
      4,
      4
     ],
-    "id": "g2ma2-times-4-ex-2"
+    "id": "g2ma2-times-4-ex-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -543,15 +993,9 @@
     "prompt": "أكمل",
     "answer": 4,
     "expr": "1 × 4 = ?",
-    "id": "g2ma2-times-4-ex-3"
+    "id": "g2ma2-times-4-ex-3",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
   },
   {
    "type": "say",
@@ -619,6 +1063,33 @@
    }
   },
   {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g2-math-t2-u6-07-times-4-memory1",
+    "pairs": [
+     [
+      "5 × 4",
+      "20"
+     ],
+     [
+      "7 × 4",
+      "28"
+     ],
+     [
+      "9 × 4",
+      "36"
+     ],
+     [
+      "10 × 4",
+      "40"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
    "type": "quiz",
    "title": "اختبار الضرب في 4",
    "pass": 60,
@@ -628,14 +1099,16 @@
      "prompt": "أكمل",
      "answer": 8,
      "expr": "2 × 4 = ?",
-     "id": "g2ma2-times-4-quiz-1"
+     "id": "g2ma2-times-4-quiz-1",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "number",
      "prompt": "أكمل",
      "answer": 16,
      "expr": "4 × 4 = ?",
-     "id": "g2ma2-times-4-quiz-2"
+     "id": "g2ma2-times-4-quiz-2",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "number",
@@ -650,7 +1123,8 @@
       4
      ],
      "expr": "5 × 4 = ?",
-     "id": "g2ma2-times-4-quiz-3"
+     "id": "g2ma2-times-4-quiz-3",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "choice",
@@ -694,13 +1168,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أطلبُ إلى طفلي تكوينَ مجموعاتٍ من أشياءَ في كلٍّ منها 4، ثمّ كتابةَ جملةِ الضربِ التي تمثّلُها، وأتسابقُ معه في قولِ حقائقِ الضربِ للعدد 4."
-  },
-  {
-   "type": "say",
-   "text": "برافو! حقائق الضرب للعدد 4 صارت بجيبتك.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

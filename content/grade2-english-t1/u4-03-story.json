@@ -9,42 +9,267 @@
  "steps": [
   {
    "type": "say",
-   "text": "أهلاً! عيلة Tom بتلعب لعبة مع بعض. يلّا نسمع.",
+   "text": "أهلاً! عيلة ليان وسامي بتلعب لعبة مع بعض. يلّا نسمع.",
    "title": "Story time",
    "emoji": "🎲"
   },
   {
-   "type": "anim",
-   "title": "Video: The drawing game",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: مين بالرسمة؟",
+   "shots": [
     {
-     "kind": "title",
-     "text": "At Granny's house",
-     "say": "يوم الجمعة، عيلة Tom عند ستّه: It's Friday. Tom's family is at Granny's house.",
-     "emoji": "🏡",
-     "dialect": "jo"
+     "set": "home",
+     "who": "dad",
+     "say": "It's Friday! كلّنا عند ستّي: The family is at Granny's house.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏠",
+      "t": "Granny's house"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-03-story-01"
     },
     {
-     "kind": "title",
-     "text": "A game!",
-     "say": "يلّا نلعب لعبة رسم: Let's play a game! It's a drawing game.",
-     "emoji": "🎲"
+     "set": "home",
+     "who": "girl",
+     "say": "Let's play a game! It's a drawing game!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✏️",
+      "t": "a drawing game"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-03-story-02"
     },
     {
-     "kind": "title",
-     "text": "Who's this?",
-     "say": "Tom رسم زلمة إله شعر أسود وأنف كبير: He's got black hair and a big nose. Who's this? مين هاد؟",
-     "emoji": "✏️"
-    },
-    {
-     "kind": "title",
-     "text": "It's Grandad!",
-     "say": "طلع سيدو! It's Grandad! وكلّهم ضحكوا.",
-     "emoji": "👴",
+     "set": "home",
+     "who": "mom",
+     "say": "اللعبة: واحد بيرسم حدا من العيلة، والباقي بيخمّنوا: Who's this?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 13,
      "stop": {
-      "id": "g2en1-fam3-v1",
       "type": "choice",
-      "prompt": "Who's in the drawing?",
+      "prompt": "Where is Sami's family?",
+      "options": [
+       {
+        "text": "at Granny's house"
+       },
+       {
+        "text": "at school"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en1-fam3-f1"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Let's play a game!",
+        "hl": [
+         "game!"
+        ],
+        "m": "لنلعبْ لعبة!",
+        "e": "🎲"
+       },
+       {
+        "t": "It's a drawing game.",
+        "hl": [
+         "drawing"
+        ],
+        "m": "إنّها لعبةُ رسم.",
+        "e": "✏️"
+       },
+       {
+        "t": "Who's this?",
+        "hl": [
+         "Who's"
+        ],
+        "m": "مَن هذا؟",
+        "e": "❓"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-03-story-03"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "أنا برسم! I draw a man. He's got black hair and a big nose.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👨",
+      "t": "black hair, a big nose"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-03-story-04"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "Who's this? Is it Uncle Ali?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-03-story-05"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "No! It's Grandad!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👴",
+      "t": "It's Grandad!"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Who's in Sami's drawing?",
       "options": [
        {
         "text": "Grandad"
@@ -53,35 +278,304 @@
         "text": "Uncle Ali"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2en1-fam3-f2"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-03-story-06"
     },
     {
-     "kind": "title",
-     "text": "Grandad's present",
-     "say": "و Nada أعطت سيدها Ramzi صورة العيلة، وانبسط كثير: He's very happy!",
-     "emoji": "🎁",
+     "set": "home",
+     "who": "dad",
+     "say": "Everyone laughs. Grandad laughs too! هههه",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "cheer"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "😂",
+      "t": "Everyone laughs."
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-03-story-07"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "والعبرة: Have fun with your family! العيلة بتونّس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 15,
      "stop": {
-      "id": "g2en1-fam3-v2",
       "type": "choice",
-      "prompt": "Nada's present is …",
+      "prompt": "It's Friday. What can you do with your family?",
       "options": [
        {
-        "text": "a photo"
+        "text": "Play a game together."
        },
        {
-        "text": "a cake"
+        "text": "Sit alone."
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2en1-fam3-f3"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Families are fun.",
+        "hl": [
+         "fun."
+        ],
+        "m": "العائلاتُ ممتعة.",
+        "e": "👨‍👩‍👧‍👦"
+       },
+       {
+        "t": "Let's play together!",
+        "hl": [
+         "together!"
+        ],
+        "m": "لنلعبْ معاً!",
+        "e": "🎲"
+       },
+       {
+        "t": "Have fun with your family!",
+        "hl": [
+         "family!"
+        ],
+        "m": "استمتعْ معَ عائلتك!",
+        "e": "❤️"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-03-story-08"
     },
     {
-     "kind": "title",
-     "text": "Family fun",
-     "say": "العيلة بتونّس: Families are fun!",
-     "emoji": "❤️",
-     "dialect": "jo"
+     "set": "home",
+     "who": "girl",
+     "say": "سيدو، بكتابي قصّة قصيرة اسمها Grandad's present.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📖",
+      "t": "Grandad's present"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-03-story-09"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ليان قرأت القصّة لسيدو.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "🎁 What's Nada's present?",
+      "options": [
+       {
+        "text": "a photo of the family"
+       },
+       {
+        "text": "a kite"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en1-fam3-f4"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Nada visits Grandad Ramzi.",
+        "hl": [
+         "visits"
+        ],
+        "m": "ندى تزورُ جدَّها رمزي.",
+        "e": "👧"
+       },
+       {
+        "t": "She gives him a present: a photo of the family!",
+        "hl": [
+         "present:",
+         "photo"
+        ],
+        "m": "تعطيه هديّة: صورةً للعائلة!",
+        "e": "🖼️"
+       },
+       {
+        "t": "Grandad Ramzi is very happy.",
+        "hl": [
+         "happy."
+        ],
+        "m": "الجدُّ رمزي سعيدٌ جدّاً.",
+        "e": "😊"
+       }
+      ],
+      "title": "Grandad's present"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-03-story-10"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "فكرة حلوة! يلّا نتصوّر كلّنا ونعطي سيدو الصورة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📸",
+      "t": "a family photo"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-03-story-11"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "Grandad is very happy! Families are fun!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-03-story-12"
     }
    ]
   },
@@ -275,34 +769,10 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "1. It's Friday. Tom's family is at Granny's house.\n2. Let's play a game! Who's this? It's a drawing game.\n3. Tom draws a man. He's got black hair and a big nose.\n4. Who's this? Is it Uncle Ali? No! It's Grandad!\n5. Everyone laughs. Grandad laughs too.\n6. Families are fun. Let's play together!",
-   "title": "The game",
-   "emoji": "🎲",
-   "say": "اسمع القصّة بالإنجليزي، والصور بتساعدك تفهم: 1. It's Friday. Tom's family is at Granny's house. 2. Let's play a game! Who's this? It's a drawing game. 3. Tom draws a man. He's got black hair and a big nose. 4. Who's this? Is it Uncle Ali? No! It's Grandad! 5. Everyone laughs. Grandad laughs too. 6. Families are fun. Let's play together!"
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
-    "prompt": "Where is Tom's family?",
-    "options": [
-     {
-      "text": "at Granny's house"
-     },
-     {
-      "text": "at school"
-     }
-    ],
-    "answer": 0,
-    "id": "g2en1-fam3-where"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "choice",
-    "prompt": "Tom draws …",
+    "prompt": "Sami draws …",
     "options": [
      {
       "text": "Grandad"
@@ -312,21 +782,17 @@
      }
     ],
     "answer": 0,
-    "id": "g2en1-fam3-who"
+    "id": "g2en1-fam3-p1"
    }
   },
   {
-   "type": "say",
-   "text": "العبرة: انبسط مع عيلتك والعبوا مع بعض. بالإنجليزي: Have fun with your family!",
-   "title": "Family fun",
-   "emoji": "❤️"
-  },
-  {
-   "type": "say",
-   "text": "Grandad's present 🎁\nNada visits Grandad Ramzi.\nShe gives him a present: a photo of the family!\nGrandad Ramzi is very happy.",
-   "title": "Culture: Grandad's present",
-   "emoji": "🎁",
-   "say": "قصّة قصيرة عن هديّة لسيدو: Grandad's present. Nada visits Grandad Ramzi. She gives him a present: a photo of the family! Grandad Ramzi is very happy."
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g2en1-fam3-p2",
+    "prompt": "Sami's family is at Granny's house.",
+    "answer": true
+   }
   },
   {
    "type": "question",
@@ -352,18 +818,12 @@
     "prompt": "Put the story in order.",
     "items": [
      "The family is at Granny's house.",
-     "Tom draws a man.",
+     "Sami draws a man.",
      "Is it Uncle Ali?",
      "It's Grandad!"
     ],
     "id": "g2en1-fam3-story"
    }
-  },
-  {
-   "type": "say",
-   "text": "ممتاز! العب لعبة مع عيلتك اليوم.",
-   "title": "Well done!",
-   "emoji": "🎉"
   },
   {
    "type": "say",
@@ -380,15 +840,7 @@
     "id": "gm-g2-english-t1-u4-03-story-pop0",
     "rounds": [
      {
-      "q": "Where is Tom's family?",
-      "options": [
-       "at Granny's house",
-       "at school"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "Tom draws …",
+      "q": "Sami draws …",
       "options": [
        "Grandad",
        "his sister"
@@ -416,6 +868,14 @@
       "options": [
        "black",
        "red"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Nada's present is a …",
+      "options": [
+       "photo",
+       "ball"
       ],
       "answer": 0
      }
@@ -492,5 +952,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

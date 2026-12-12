@@ -13,80 +13,563 @@
    "emoji": "🔬"
   },
   {
-   "type": "anim",
-   "title": "Video: My five senses",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: صباحُ الحواسِّ الخمس",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Our senses",
-     "say": "عنّا خمس حواسّ: We have got five senses!",
-     "emoji": "🔬",
-     "dialect": "jo"
+     "set": "home",
+     "who": "mom",
+     "say": "صباح الخير يا علماء! We have got five senses! خمس حواسّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🖐️",
+      "t": "five senses"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u5-02-senses-01"
     },
     {
-     "kind": "word",
-     "emoji": "👀",
-     "text": "sight",
-     "say": "بشوف قوس قزح بعيوني: I see a rainbow with my eyes.",
+     "set": "home",
+     "who": "girl",
+     "say": "Look! قوس قزح من الشبّاك! I see a rainbow with my eyes.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌈",
+      "t": "I see a rainbow."
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u5-02-senses-02"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "Ding dong! الجرس! I hear a bell with my ears.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔔",
+      "t": "I hear a bell."
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u5-02-senses-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "جبتلكم وردة: I smell a flower with my nose. شمّوها!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "hold"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌹",
+      "t": "I smell a flower."
+     },
      "stop": {
-      "id": "g2en1-senses-v1",
       "type": "choice",
-      "prompt": "We see with our …",
+      "prompt": "🌹 I smell a flower with my …",
+      "options": [
+       {
+        "text": "nose"
+       },
+       {
+        "text": "ears"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en1-senses-f1"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u5-02-senses-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "وهاي ليمونة. ذوقوها: I taste a lemon with my tongue.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "hold"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍋",
+      "t": "I taste a lemon."
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u5-02-senses-05"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "Sour! حامضة كثير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "😖",
+      "t": "Sour!"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "🍋 I taste a lemon with my …",
+      "options": [
+       {
+        "text": "tongue"
+       },
+       {
+        "text": "eyes"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en1-senses-f2"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u5-02-senses-06"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وقطّتنا ناعمة: I touch a soft cat with my hands.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐈",
+      "t": "I touch a soft cat."
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u5-02-senses-07"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "الحواسّ الخمسة: sight النظر بالعيون eyes، hearing السمع بالأذنين ears، smell الشمّ بالأنف nose، taste الذوق باللسان tongue، و touch اللمس بالإيدين hands.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "👀 sight: we see with our …",
       "options": [
        {
         "text": "eyes"
        },
        {
-        "text": "nose"
+        "text": "hands"
        }
       ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "word",
-     "emoji": "👂",
-     "text": "hearing",
-     "say": "بسمع الجرس بأذني: I hear a bell with my ears."
-    },
-    {
-     "kind": "word",
-     "emoji": "👃",
-     "text": "smell",
-     "say": "بشمّ الوردة بأنفي: I smell a flower with my nose."
-    },
-    {
-     "kind": "word",
-     "emoji": "👅",
-     "text": "taste",
-     "say": "بذوق الليمون بلساني، حامض! I taste a lemon with my tongue. Sour!",
-     "stop": {
-      "id": "g2en1-senses-v2",
-      "type": "choice",
-      "prompt": "🍋 tastes …",
-      "options": [
+      "answer": 0,
+      "id": "g2en1-senses-f3"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
        {
-        "text": "sour"
+        "e": "👀",
+        "w": "sight",
+        "m": "eyes"
        },
        {
-        "text": "loud"
+        "e": "👂",
+        "w": "hearing",
+        "m": "ears"
+       },
+       {
+        "e": "👃",
+        "w": "smell",
+        "m": "nose"
+       },
+       {
+        "e": "👅",
+        "w": "taste",
+        "m": "tongue"
+       },
+       {
+        "e": "✋",
+        "w": "touch",
+        "m": "hands"
        }
       ],
-      "answer": 0
-     }
+      "title": "our five senses"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u5-02-senses-08"
     },
     {
-     "kind": "word",
-     "emoji": "✋",
-     "text": "touch",
-     "say": "بلمس القطّة الناعمة بإيديّ: I touch a soft cat with my hands."
+     "set": "home",
+     "who": "mom",
+     "say": "يلّا نصنّف: أيّ حاسّة منستعمل؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "👀",
+        "t": "see"
+       },
+       {
+        "e": "👂",
+        "t": "hear"
+       },
+       {
+        "e": "👃",
+        "t": "smell"
+       },
+       {
+        "e": "👅",
+        "t": "taste"
+       },
+       {
+        "e": "✋",
+        "t": "touch"
+       }
+      ],
+      "items": [
+       {
+        "e": "🌈",
+        "t": "rainbow",
+        "b": 0
+       },
+       {
+        "e": "🔔",
+        "t": "bell",
+        "b": 1
+       },
+       {
+        "e": "🌹",
+        "t": "flower",
+        "b": 2
+       },
+       {
+        "e": "🍋",
+        "t": "lemon",
+        "b": 3
+       },
+       {
+        "e": "🐈",
+        "t": "soft cat",
+        "b": 4
+       }
+      ],
+      "title": "my five senses"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u5-02-senses-09"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! يلّا نصنّف الحواسّ.",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "home",
+     "who": "dad",
+     "say": "How many senses have we got?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "How many senses have we got?",
+      "options": [
+       {
+        "text": "five"
+       },
+       {
+        "text": "ten"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en1-senses-f4"
+     },
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u5-02-senses-10"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "Five senses! غمّض عيونك يا سامي: What can you hear?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u5-02-senses-11"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "I hear a bird! وبشمّ ريحة فطور ماما!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u5-02-senses-12"
     }
    ]
   },
@@ -255,11 +738,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "sight 👀 eyes   hearing 👂 ears   smell 👃 nose\ntaste 👅 tongue   touch ✋ hands",
-   "title": "Our five senses",
-   "emoji": "🧠",
-   "say": "الحواسّ: sight النظر بالعيون eyes، hearing السمع بالأذنين ears، smell الشمّ بالأنف nose، taste الذوق باللسان tongue، touch اللمس بالإيدين hands."
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🔔 I hear a bell with my …",
+    "options": [
+     {
+      "text": "ears"
+     },
+     {
+      "text": "nose"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-senses-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g2en1-senses-p2",
+    "prompt": "✋ We touch with our hands.",
+    "answer": true
+   }
   },
   {
    "type": "question",
@@ -452,12 +954,6 @@
   },
   {
    "type": "say",
-   "text": "شاطر يا عالم! غمّض عيونك، شو بتسمع؟ بالإنجليزي: What can you hear?",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -470,6 +966,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g2-english-t1-u5-02-senses-pop0",
     "rounds": [
+     {
+      "q": "🔔 I hear a bell with my …",
+      "options": [
+       "ears",
+       "nose"
+      ],
+      "answer": 0
+     },
      {
       "q": "We see with our …",
       "options": [
@@ -499,14 +1003,6 @@
       "options": [
        "ears",
        "eyes"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "✋ is for …",
-      "options": [
-       "touch",
-       "smell"
       ],
       "answer": 0
      }
@@ -544,57 +1040,34 @@
   {
    "type": "question",
    "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g2-english-t1-u5-02-senses-spell2",
-    "lang": "en",
-    "words": [
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g2-english-t1-u5-02-senses-bins2",
+    "bins": [
      {
-      "w": "sight",
-      "e": "👀"
+      "t": "صح · True",
+      "e": "✅"
      },
      {
-      "w": "hearing",
-      "e": "👂"
-     },
-     {
-      "w": "smell",
-      "e": "👃"
-     },
-     {
-      "w": "taste",
-      "e": "👅"
+      "t": "خطأ · False",
+      "e": "❌"
      }
     ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g2-english-t1-u5-02-senses-sayit3",
-    "lang": "en",
     "items": [
      {
-      "t": "sight",
-      "e": "👀"
+      "t": "✋ We touch with our hands.",
+      "b": 0
      },
      {
-      "t": "hearing",
-      "e": "👂"
+      "t": "We taste with our eyes.",
+      "b": 1
      },
      {
-      "t": "smell",
-      "e": "👃"
-     },
-     {
-      "t": "taste",
-      "e": "👅"
+      "t": "We have got five senses.",
+      "b": 0
      }
     ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
    }
   },
   {
@@ -666,5 +1139,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

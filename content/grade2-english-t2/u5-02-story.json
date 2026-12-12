@@ -9,48 +9,223 @@
  "steps": [
   {
    "type": "say",
-   "text": "أهلاً! فريق المساعدين بمركز إنقاذ الحيوانات. يلّا نسمع القصّة.",
+   "text": "أهلاً! ليان وسامي بمركز إنقاذ الحيوانات. يلّا نشوف القصّة.",
    "title": "Story time",
    "emoji": "🥚"
   },
   {
-   "type": "anim",
-   "title": "Video: The strange eggs",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: مفاجأةُ السلحفاة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "The strange eggs",
-     "say": "يلّا نسمع القصّة: Let's listen to the story!",
-     "emoji": "🥚",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "park",
+     "who": "dad",
+     "say": "Look. Let's help the animals!",
+     "cast": [
       {
-       "emoji": "🦆",
-       "text": "ducks"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🐰",
-       "text": "rabbits"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🐭",
-       "text": "mice"
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
       }
      ],
-     "say": "هدول بطّ، وهدول أرانب صغار، وهدول فيران بيض: These are ducks. These are baby rabbits. They're white mice."
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏥",
+      "t": "Let's help the animals!"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-02-story-01"
     },
     {
-     "kind": "title",
-     "text": "A big spider!",
-     "say": "واو! عنكبوت كبير إله ثمن إجرين: Wow! It's a big spider! It's got eight legs!",
-     "emoji": "🕷️",
+     "set": "park",
+     "who": "girl",
+     "say": "Good idea! Yes! I like animals!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-02-story-02"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "هدول بطّ، وهدول أرانب صغار، صغار كثير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
      "stop": {
-      "id": "g2en2-an2-v1",
       "type": "choice",
-      "prompt": "🕷️ How many legs?",
+      "prompt": "🐰 These are baby …",
+      "options": [
+       {
+        "text": "rabbits"
+       },
+       {
+        "text": "ducks"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-an2-s1"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "These are ducks.",
+        "hl": [
+         "ducks."
+        ],
+        "m": "هذه بطّات.",
+        "e": "🦆"
+       },
+       {
+        "t": "And these are baby rabbits. They're small!",
+        "hl": [
+         "baby",
+         "small!"
+        ],
+        "m": "وهذه أرانبُ صغيرة. إنّها صغيرة!",
+        "e": "🐰"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-02-story-03"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "وبعدين شفنا فيران بيض… وأفاعي! سامي خاف شوي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 16,
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "What are these?"
+       },
+       {
+        "e": "👨",
+        "t": "They're white mice.",
+        "r": true
+       },
+       {
+        "e": "👨",
+        "t": "And these are snakes.",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "Oh!"
+       },
+       {
+        "e": "👧",
+        "t": "It's OK, Sami. Don't worry!"
+       }
+      ],
+      "title": "What are these?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-02-story-04"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "Wow! It's a big spider! It's got eight legs!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🕷️",
+      "t": "eight legs"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "🕷️ How many legs has it got?",
       "options": [
        {
         "text": "eight"
@@ -59,43 +234,382 @@
         "text": "two"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2en2-an2-s2"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-02-story-05"
     },
     {
-     "kind": "title",
-     "text": "Eggs!",
-     "say": "شو هدول؟ بيض! What are these? They're eggs. هو ببغاء صغير؟ Is it a baby parrot? No, it isn't. إله صدفة: It's got a shell.",
-     "emoji": "🥚"
+     "set": "park",
+     "who": "boy",
+     "say": "Look! What are these?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🥚"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-02-story-06"
     },
     {
-     "kind": "title",
-     "text": "A baby tortoise!",
-     "say": "طلع سلحفاة صغيرة! Oh! It's a baby tortoise!",
-     "emoji": "🐢",
+     "set": "park",
+     "who": "dad",
+     "say": "They're eggs. بيض غريب! لازم ندفّيه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "hold"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🥚",
+      "t": "They're eggs."
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-02-story-07"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "Oh, no! قطّة المركز نطّت عالسلّة! Bad cat!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐈",
+      "t": "Bad cat!"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-02-story-08"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "Be careful, Sami. امسك السلّة منيح.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-02-story-09"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "OK. طقّ! البيضة عم تفقس! Is it a baby parrot?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐣",
+      "t": "Is it a baby parrot?"
+     },
      "stop": {
-      "id": "g2en2-an2-v2",
       "type": "choice",
-      "prompt": "What's in the egg?",
+      "prompt": "No feathers. Is it a baby parrot?",
       "options": [
        {
-        "emoji": "🐢",
-        "text": "a tortoise"
+        "text": "No, it isn't."
        },
        {
-        "emoji": "🦜",
-        "text": "a parrot"
+        "text": "Yes, it is."
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2en2-an2-s3"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-02-story-10"
     },
     {
-     "kind": "title",
-     "text": "Take care of animals",
-     "say": "شاطر! اعتني بالحيوانات: Take care of animals!",
-     "emoji": "💚",
-     "dialect": "jo"
+     "set": "park",
+     "who": "dad",
+     "say": "ما إله ريش، بس إله قوقعة: هاي سلحفاة صغيرة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "No, it isn't. Look, no feathers.",
+        "hl": [
+         "no",
+         "feathers."
+        ],
+        "m": "لا. انظرْ، لا يوجدُ ريش.",
+        "e": "🪶"
+       },
+       {
+        "t": "But it's got a shell.",
+        "hl": [
+         "shell."
+        ],
+        "m": "لكنْ عندَها قوقعة.",
+        "e": "🐚"
+       },
+       {
+        "t": "Six eggs. OK, that's good.",
+        "hl": [
+         "Six"
+        ],
+        "m": "ستُّ بيضات. هذا جيّد.",
+        "e": "🥚"
+       },
+       {
+        "t": "It's a baby tortoise!",
+        "hl": [
+         "tortoise!"
+        ],
+        "m": "إنّها سلحفاةٌ صغيرة!",
+        "e": "🐢"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-02-story-11"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "Yes! Now let's go outside and see the mum!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐢",
+      "t": "the mum"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-02-story-12"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "ومنتعلّم: منعطي الحيوانات أكل ومي، ومنمسكها بلطف. وما منشدّ ذنب القطّة، وما منصرّخ عالعصافير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "🐹 You …",
+      "options": [
+       {
+        "text": "hold the hamster gently"
+       },
+       {
+        "text": "shout at the hamster"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-an2-s4"
+     },
+     "prop": {
+      "kind": "fork",
+      "a": "✅ Yes",
+      "b": "❌ No",
+      "items": [
+       {
+        "e": "💧",
+        "t": "Give the cat water.",
+        "k": 0
+       },
+       {
+        "e": "🐈",
+        "t": "Pull the cat's tail.",
+        "k": 1
+       },
+       {
+        "e": "🥕",
+        "t": "Give the rabbit food.",
+        "k": 0
+       },
+       {
+        "e": "🐦",
+        "t": "Shout at the birds.",
+        "k": 1
+       },
+       {
+        "e": "🐹",
+        "t": "Hold the hamster gently.",
+        "k": 0
+       }
+      ],
+      "title": "Take care of animals"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-02-story-13"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "بالبيت رسمت بيضة غريبة. شو في جوّاها؟ ديناصور!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🥚🦖",
+      "t": "a strange egg"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-02-story-14"
     }
    ]
   },
@@ -264,18 +778,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "1. Look. Let's help the animals. Good idea! Yes! I like animals!\n2. These are ducks. And these are baby rabbits. They're small!\n3. What are these? They're white mice. And these are snakes. It's OK, Bo. Don't worry!\n4. Wow! It's a big spider! It's got eight legs!\n5. Look! What are these? They're eggs. Oh dear. Oh, no! Where's Bo? Bad robot! Bad cat!",
-   "title": "The strange eggs (1)",
-   "emoji": "🐣",
-   "say": "اسمع القصّة بالإنجليزي، والصور بتساعدك تفهم: 1. Look. Let's help the animals. Good idea! Yes! I like animals! 2. These are ducks. And these are baby rabbits. They're small! 3. What are these? They're white mice. And these are snakes. It's OK, Bo. Don't worry! 4. Wow! It's a big spider! It's got eight legs! 5. Look! What are these? They're eggs. Oh dear. Oh, no! Where's Bo? Bad robot! Bad cat!"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g2en2-an2-p1",
+    "prompt": "The baby tortoise has got feathers.",
+    "answer": false
+   }
   },
   {
-   "type": "say",
-   "text": "6. Be careful, Sami. OK.\n7. Look! Is it a baby parrot? No, it isn't. Look, no feathers. But it's got a shell.\n8. Six eggs. OK, that's good. Oh! It's a baby tortoise! Yes! Now let's go outside and see the mum!",
-   "title": "The strange eggs (2)",
-   "emoji": "🐢",
-   "say": "وكمّلت القصّة: 6. Be careful, Sami. OK. 7. Look! Is it a baby parrot? No, it isn't. Look, no feathers. But it's got a shell. 8. Six eggs. OK, that's good. Oh! It's a baby tortoise! Yes! Now let's go outside and see the mum!"
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🦆🦆 What are these?",
+    "options": [
+     {
+      "text": "They're ducks."
+     },
+     {
+      "text": "It's a duck."
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-an2-p2"
+   }
   },
   {
    "type": "question",
@@ -362,12 +888,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "العبرة: اعتني بالحيوانات، أعطيها أكل وميّ وخلّيك لطيف معها. بالإنجليزي: Take care of animals.",
-   "title": "Take care of animals",
-   "emoji": "💚"
-  },
-  {
    "type": "lab",
    "kind": "sort",
    "title": "My activity: Take care of animals",
@@ -439,12 +959,6 @@
   },
   {
    "type": "say",
-   "text": "ممتاز! تخيّل بيضة غريبة، شو الحيوان اللي جوّاها؟ ارسمه وفرجيه لأصحابك.",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -457,6 +971,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g2-english-t2-u5-02-story-pop0",
     "rounds": [
+     {
+      "q": "🦆🦆 What are these?",
+      "options": [
+       "They're ducks.",
+       "It's a duck."
+      ],
+      "answer": 0
+     },
      {
       "q": "The baby rabbits are …",
       "options": [
@@ -486,14 +1008,6 @@
       "options": [
        "🐢 baby tortoises",
        "🦜 baby parrots"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "Is it a baby parrot?",
-      "options": [
-       "No, it isn't.",
-       "Yes, it is."
       ],
       "answer": 0
      }
@@ -590,5 +1104,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

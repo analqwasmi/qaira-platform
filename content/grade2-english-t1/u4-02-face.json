@@ -13,88 +13,539 @@
    "emoji": "😊"
   },
   {
-   "type": "anim",
-   "title": "Video: Guess who!",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: بسكويتُ الوجوه",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Guess who!",
-     "say": "يلّا نلعب «مين أنا؟»: Let's play Guess who!",
-     "emoji": "❓",
-     "dialect": "jo"
-    },
-    {
-     "kind": "title",
-     "text": "He's got black hair",
-     "say": "إله شعر أسود وعيون بنّية: He's got black hair and brown eyes. It's my uncle!",
-     "emoji": "👨🏻"
-    },
-    {
-     "kind": "title",
-     "text": "She's got red hair",
-     "say": "إلها شعر أحمر وعيون خضرا: She's got red hair and green eyes. It's Laila!",
-     "emoji": "👩‍🦰",
-     "stop": {
-      "id": "g2en1-fam2-v1",
-      "type": "choice",
-      "prompt": "What colour is Laila's hair?",
-      "options": [
-       {
-        "text": "red"
-       },
-       {
-        "text": "black"
-       }
-      ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "mom",
+     "say": "عملتلكم بسكويت مدوّر، ويلّا نزيّنه وجوه!",
+     "cast": [
       {
-       "emoji": "💇",
-       "text": "hair"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "👀",
-       "text": "eyes"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "👂",
-       "text": "ears"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
       },
       {
-       "emoji": "👃",
-       "text": "nose"
-      },
-      {
-       "emoji": "👄",
-       "text": "mouth"
+       "who": "mom",
+       "x": 1160,
+       "pose": "hold"
       }
      ],
-     "say": "أجزاء الوجه: Hair شعر، eyes عيون، ears أذنين، nose أنف، mouth تمّ.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🍪",
+      "t": "face biscuits"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-02-face-01"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "أجزاء الوجه: hair شعر، eyes عيون، ears أذنين، nose أنف، mouth تمّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
      "stop": {
-      "id": "g2en1-fam2-v2",
       "type": "choice",
-      "prompt": "👃 is …",
+      "prompt": "👄 What's this?",
       "options": [
        {
-        "text": "nose"
+        "text": "mouth"
        },
        {
         "text": "ear"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2en1-fam2-f1"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "💇",
+        "w": "hair",
+        "m": "شعر"
+       },
+       {
+        "e": "👀",
+        "w": "eyes",
+        "m": "عينان"
+       },
+       {
+        "e": "👂",
+        "w": "ears",
+        "m": "أذنان"
+       },
+       {
+        "e": "👃",
+        "w": "nose",
+        "m": "أنف"
+       },
+       {
+        "e": "👄",
+        "w": "mouth",
+        "m": "فم"
+       }
+      ],
+      "title": "my face"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-02-face-02"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! يلّا نعمل وجه.",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "home",
+     "who": "girl",
+     "say": "حطّيت عيون من شوكولاتة: two eyes، وأنف، وتمّ بيضحك!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "👀",
+        "t": "eyes"
+       },
+       {
+        "e": "👃",
+        "t": "nose"
+       },
+       {
+        "e": "👄",
+        "t": "mouth"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-02-face-03"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وأنا بدّي أعمل شعر! شو ألوان الشعر بالإنجليزي؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-02-face-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "ألوان الشعر: fair أشقر، brown بنّي، red أحمر، black أسود.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 13,
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "👱",
+        "w": "fair",
+        "m": "أشقر"
+       },
+       {
+        "e": "🟤",
+        "w": "brown",
+        "m": "بنّيّ"
+       },
+       {
+        "e": "👩‍🦰",
+        "w": "red",
+        "m": "أحمر"
+       },
+       {
+        "e": "⚫",
+        "w": "black",
+        "m": "أسود"
+       }
+      ],
+      "title": "hair"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-02-face-05"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "هاد بسكويت بابا: شعر أسود وعيون بنّية!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👨🏻",
+      "t": "black hair, brown eyes"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-02-face-06"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "للرجل أو الولد منقول He's got، وللمرأة أو البنت منقول She's got.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "👨🏻 Dad: ___ got black hair.",
+      "options": [
+       {
+        "text": "He's"
+       },
+       {
+        "text": "She's"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en1-fam2-f2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "He's got black hair.",
+        "hl": [
+         "He's",
+         "got"
+        ],
+        "m": "لديه شعرٌ أسود.",
+        "e": "👨🏻"
+       },
+       {
+        "t": "He's got brown eyes.",
+        "hl": [
+         "He's",
+         "got"
+        ],
+        "m": "لديه عينانِ بنّيّتان.",
+        "e": "👀"
+       },
+       {
+        "t": "She's got red hair.",
+        "hl": [
+         "She's",
+         "got"
+        ],
+        "m": "لديها شعرٌ أحمر.",
+        "e": "👩‍🦰"
+       },
+       {
+        "t": "She's got green eyes.",
+        "hl": [
+         "She's",
+         "got"
+        ],
+        "m": "لديها عينانِ خضراوان.",
+        "e": "💚"
+       }
+      ],
+      "title": "He's got … / She's got …"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-02-face-07"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وأنا عملت بسكويت خالتو: She's got red hair and green eyes!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👩‍🦰",
+      "t": "She's got red hair."
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-02-face-08"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "Guess who! She's got fair hair and two big ears… Who's this?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "think"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍪",
+      "t": "Guess who!"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "👱‍♀️ She's got … hair.",
+      "options": [
+       {
+        "text": "fair"
+       },
+       {
+        "text": "black"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en1-fam2-f3"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-02-face-09"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "It's our cousin Dana! بسكويتها شعره أشقر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👱‍♀️",
+      "t": "She's got fair hair."
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-02-face-10"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "يمّ! Eyes, ears, nose, mouth… and hair!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-02-face-11"
     }
    ]
   },
@@ -288,11 +739,44 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "hair 💇   eyes 👀   ears 👂   nose 👃   mouth 👄",
-   "title": "My face",
-   "emoji": "😊",
-   "say": "أجزاء الوجه: hair شعر، eyes عيون، ears أذنين، nose أنف، mouth تمّ."
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g2en1-fam2-p1",
+    "prompt": "Choose the word.",
+    "sentence": "👩‍🦰 ___ got red hair.",
+    "options": [
+     "She's",
+     "He's"
+    ],
+    "answer": 0
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "id": "g2en1-fam2-p2",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "eyes",
+      "👀"
+     ],
+     [
+      "ears",
+      "👂"
+     ],
+     [
+      "mouth",
+      "👄"
+     ],
+     [
+      "hair",
+      "💇"
+     ]
+    ]
+   }
   },
   {
    "type": "question",
@@ -327,13 +811,6 @@
     "answer": 0,
     "id": "g2en1-fam2-nose"
    }
-  },
-  {
-   "type": "say",
-   "text": "fair 👱   brown 🟤   red 🔴   black ⚫\nHe's got black hair.\nShe's got red hair.",
-   "title": "He's got … / She's got …",
-   "emoji": "💇",
-   "say": "ألوان الشعر: fair أشقر، brown بنّي، red أحمر، black أسود. وللولد منقول He's got وللبنت She's got. اسمع: fair, brown, red, black. He's got black hair. She's got red hair."
   },
   {
    "type": "question",
@@ -438,12 +915,6 @@
   },
   {
    "type": "say",
-   "text": "ممتاز! اوصف صاحبك: He's got … أو She's got …",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -498,6 +969,33 @@
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g2-english-t1-u4-02-face-memory1",
+    "pairs": [
+     [
+      "eyes",
+      "👀"
+     ],
+     [
+      "ears",
+      "👂"
+     ],
+     [
+      "mouth",
+      "👄"
+     ],
+     [
+      "hair",
+      "💇"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
    }
   },
   {
@@ -569,5 +1067,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

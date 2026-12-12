@@ -14,31 +14,66 @@
    "emoji": "🔤"
   },
   {
-   "type": "anim",
-   "title": "Video: Phonics and animals in Jordan",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: حيواناتُ بلدنا",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Phonics",
-     "say": "يلّا نسمع الأصوات: Let's listen to the sounds!",
-     "emoji": "🔤",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "اليوم منسمع أصوات جديدة، وبعدين منتعرّف على حيوانات من الأردن!",
+     "cast": [
       {
-       "emoji": "🌧️",
-       "text": "rain"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🐒",
-       "text": "tail"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
       }
      ],
-     "say": "صوت ai: rain, tail.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🔤",
+      "t": "ai, bb, rr, ll"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-04-phonics-01"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صوت ai متل rain و tail، و bb متل rabbit، و rr متل parrot، و ll متل shell.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
      "stop": {
-      "id": "g2en2-an4-v1",
       "type": "choice",
       "prompt": "🌧️ rain has got …",
       "options": [
@@ -46,62 +81,544 @@
         "text": "ai"
        },
        {
-        "text": "rr"
+        "text": "ll"
        }
       ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "🐰",
-       "text": "rabbit"
-      },
-      {
-       "emoji": "🦜",
-       "text": "parrot"
-      },
-      {
-       "emoji": "🐚",
-       "text": "shell"
-      }
-     ],
-     "say": "bb: rabbit. rr: parrot. ll: shell."
-    },
-    {
-     "kind": "title",
-     "text": "The oryx",
-     "say": "هاد المها العربي، حيوان الأردن الوطني، إله قرنين: This is an oryx. It's the national animal of Jordan. It's got two horns.",
-     "emoji": "🦌",
-     "stop": {
-      "id": "g2en2-an4-v2",
-      "type": "choice",
-      "prompt": "The oryx has got two …",
-      "options": [
+      "answer": 0,
+      "id": "g2en2-an4-s1"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
        {
-        "text": "horns"
+        "t": "ai: rain, tail",
+        "hl": [
+         "ai:"
+        ],
+        "e": "🌧️"
        },
        {
-        "text": "tails"
+        "t": "bb: rabbit",
+        "hl": [
+         "bb:"
+        ],
+        "e": "🐰"
+       },
+       {
+        "t": "rr: parrot",
+        "hl": [
+         "rr:"
+        ],
+        "e": "🦜"
+       },
+       {
+        "t": "ll: shell",
+        "hl": [
+         "ll:"
+        ],
+        "e": "🐚"
        }
       ],
-      "answer": 0
-     }
+      "title": "phonics"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-04-phonics-02"
     },
     {
-     "kind": "title",
-     "text": "The striped hyena",
-     "say": "والضبع المخطّط إله خطوط سودا، ولازم نحمي هالحيوانات: The striped hyena has got black stripes. We need to take care of these animals.",
-     "emoji": "🐾"
+     "set": "class",
+     "who": "teacher",
+     "say": "يلّا نفرز: rain و tail و snail فيهم ai، و rabbit فيها bb، و parrot و carrot فيهم rr، و shell و ball فيهم ll.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "🥕 carrot has got …",
+      "options": [
+       {
+        "text": "rr"
+       },
+       {
+        "text": "bb"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-an4-s2"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🔤",
+        "t": "ai"
+       },
+       {
+        "e": "🔤",
+        "t": "bb"
+       },
+       {
+        "e": "🔤",
+        "t": "rr"
+       },
+       {
+        "e": "🔤",
+        "t": "ll"
+       }
+      ],
+      "items": [
+       {
+        "e": "🌧️",
+        "t": "rain",
+        "b": 0
+       },
+       {
+        "e": "🐰",
+        "t": "rabbit",
+        "b": 1
+       },
+       {
+        "e": "🦜",
+        "t": "parrot",
+        "b": 2
+       },
+       {
+        "e": "🐚",
+        "t": "shell",
+        "b": 3
+       },
+       {
+        "e": "🐒",
+        "t": "tail",
+        "b": 0
+       },
+       {
+        "e": "🥕",
+        "t": "carrot",
+        "b": 2
+       },
+       {
+        "e": "⚽",
+        "t": "ball",
+        "b": 3
+       },
+       {
+        "e": "🐌",
+        "t": "snail",
+        "b": 0
+       }
+      ],
+      "title": "Which sound?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-04-phonics-03"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! احمِ حيوانات الأردن: Take care of animals in Jordan!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "class",
+     "who": "girl",
+     "say": "وقلنا الأغنية بسرعة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "A parrot and a rabbit in the rain.",
+        "hl": [
+         "parrot",
+         "rabbit",
+         "rain."
+        ],
+        "m": "ببغاءٌ وأرنبٌ تحتَ المطر.",
+        "e": "🌧️"
+       },
+       {
+        "t": "A shell and a tail – what's the name?",
+        "hl": [
+         "shell",
+         "tail"
+        ],
+        "m": "صدفةٌ وذيل، ما الاسم؟",
+        "e": "🐚"
+       }
+      ],
+      "title": "♪ chant"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-04-phonics-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صاحبتكم إيمان بعتتلنا فيديو عن حيوانات بتعيش بالأردن.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "hold"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎥",
+      "t": "a video from Eman"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-04-phonics-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "إيمان عرّفتنا على المها والضبع المخطّط.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 24,
+     "stop": {
+      "type": "choice",
+      "prompt": "The oryx lives in the …",
+      "options": [
+       {
+        "text": "desert"
+       },
+       {
+        "text": "sea"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-an4-s3"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧🏽",
+        "t": "My name's Eman. I'm from Jordan."
+       },
+       {
+        "e": "👧🏽",
+        "t": "This is an oryx. It's the national animal of Jordan."
+       },
+       {
+        "e": "👧🏽",
+        "t": "The oryx is white and brown. It's got two horns. It lives in the desert."
+       },
+       {
+        "e": "👧🏽",
+        "t": "This is a striped hyena. It's got black stripes on its fur."
+       },
+       {
+        "e": "👧🏽",
+        "t": "The striped hyena also lives in Jordan."
+       }
+      ],
+      "title": "Animals in Jordan"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-04-phonics-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "المها حيوان الأردن الوطني: أبيض وبنّي وإله قرنين. والضبع المخطّط على فروه خطوط سودا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "The oryx is …",
+      "options": [
+       {
+        "text": "white and brown"
+       },
+       {
+        "text": "black and red"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-an4-s4"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🦌",
+        "t": "the oryx",
+        "s": "white and brown, two horns"
+       },
+       {
+        "e": "🏜️",
+        "t": "the desert",
+        "s": "the oryx lives here"
+       },
+       {
+        "e": "🐾",
+        "t": "the striped hyena",
+        "s": "black stripes on its fur"
+       }
+      ],
+      "cols": 3,
+      "title": "Animals in Jordan"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-04-phonics-07"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "لازم نعتني فيهم! We need to take care of these animals.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💚",
+      "t": "Take care of these animals."
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-04-phonics-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ومشروعنا: مركز إنقاذ للصفّ. كل واحد بيختار حيوان، بيرسمه، بيكتب عنه، منجمع الحيوانات، وبيعرضه عالصفّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "prop": {
+      "kind": "path",
+      "items": [
+       {
+        "e": "🐾",
+        "t": "Choose an animal."
+       },
+       {
+        "e": "🖍️",
+        "t": "Draw your animal."
+       },
+       {
+        "e": "✍️",
+        "t": "Write: It's a … It's got …"
+       },
+       {
+        "e": "🧩",
+        "t": "Put your animals together."
+       },
+       {
+        "e": "🎤",
+        "t": "Present your animal."
+       }
+      ],
+      "title": "Project: a class rescue centre"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-04-phonics-09"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "It's a rabbit. It's got white fur and a short tail.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐰",
+      "t": "It's a rabbit."
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-04-phonics-10"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "It's a parrot. It's got green feathers and two wings.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🦜",
+      "t": "It's a parrot."
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-04-phonics-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "رائعين! Our class rescue centre!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏥",
+      "t": "Our class rescue centre!"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u5-04-phonics-12"
     }
    ]
   },
@@ -270,11 +787,27 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "ai: rain, tail\nbb: rabbit\nrr: parrot\nll: shell\nA parrot and a rabbit in the rain. A shell and a tail – what's the name?",
-   "title": "Phonics",
-   "emoji": "🔤",
-   "say": "صوت ai زي «إي» طويلة: rain, tail. والحرفين المكرّرين bb و rr و ll بيطلعوا صوت واحد: rabbit, parrot, shell. اسمع الجملة: ai: rain, tail. bb: rabbit. rr: parrot. ll: shell. A parrot and a rabbit in the rain. A shell and a tail – what's the name?"
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g2en2-an4-p1",
+    "prompt": "Complete the word.",
+    "sentence": "🐌 sn___l",
+    "options": [
+     "ai",
+     "rr"
+    ],
+    "answer": 0
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g2en2-an4-p2",
+    "prompt": "The striped hyena lives in Jordan.",
+    "answer": true
+   }
   },
   {
    "type": "lab",
@@ -420,13 +953,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "My name's Eman. I'm from Jordan.\nThis is an oryx. It's the national animal of Jordan. The oryx is white and brown. It's got two horns. It lives in the desert.\nThis is a striped hyena. It's got black stripes on its fur. The striped hyena also lives in Jordan.\nWe need to take care of these animals.",
-   "title": "Animals in Jordan",
-   "emoji": "🇯🇴",
-   "say": "حيوانات من بلدنا: المها العربي حيوان الأردن الوطني، والضبع المخطّط. اسمع: My name's Eman. I'm from Jordan. This is an oryx. It's the national animal of Jordan. The oryx is white and brown. It's got two horns. It lives in the desert. This is a striped hyena. It's got black stripes on its fur. The striped hyena also lives in Jordan. We need to take care of these animals."
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -480,13 +1006,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "Project: Organise a class rescue centre.\n1. Choose an animal. 2. Draw your animal. 3. Write: It's a … It's got …\n4. Put your animals together. 5. Present your animal to the class.",
-   "title": "Project",
-   "emoji": "🎨",
-   "say": "مشروع: نعمل مركز إنقاذ بالصفّ. اسمع الخطوات: Project: Organise a class rescue centre. 1. Choose an animal. 2. Draw your animal. 3. Write: It's a … It's got …. 4. Put your animals together. 5. Present your animal to the class."
-  },
-  {
    "type": "question",
    "q": {
     "type": "order",
@@ -513,12 +1032,6 @@
     "answer": 0,
     "id": "g2en2-an4-fill"
    }
-  },
-  {
-   "type": "say",
-   "text": "رائع! صرت تقول: rain, rabbit, parrot, shell!",
-   "title": "Well done!",
-   "emoji": "🎉"
   },
   {
    "type": "say",
@@ -667,5 +1180,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

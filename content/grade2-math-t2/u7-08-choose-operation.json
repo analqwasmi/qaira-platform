@@ -13,65 +13,521 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: اختيار العملية",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: صحون الضيوف",
+   "shots": [
     {
-     "kind": "title",
-     "text": "كعكات قيس",
-     "say": "معَ قيس خمسَ عشرةَ كعكة، أرادَ توزيعَها في أطباق، في كلٍّ منها ثلاث. كم طبقاً يحتاج؟",
-     "emoji": "🍩",
-     "dialect": "jo"
-    },
-    {
-     "kind": "title",
-     "text": "أفهم",
-     "say": "أفهمُ: المعطياتُ خمسَ عشرةَ كعكة، وفي كلِّ طبقٍ ثلاث. والمطلوبُ عددُ الأطباق.",
-     "emoji": "1️⃣"
-    },
-    {
-     "kind": "title",
-     "text": "أخطّط",
-     "say": "أخطّطُ: هل أضربُ أم أقسم؟ لإيجادِ عددِ الأطباقِ أقسم.",
-     "stop": {
-      "id": "g2ma2-choose-op-v1",
-      "type": "choice",
-      "prompt": "لإيجادِ عددِ الأطباق…",
-      "options": [
+     "set": "home",
+     "who": "dad",
+     "say": "جبت 15 كعكة للضيوف. بدّي بكل صحن 3.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
        {
-        "text": "أقسم"
+        "e": "🍩",
+        "t": "15 كَعْكَةً"
        },
        {
-        "text": "أضرب"
+        "e": "🍽️",
+        "t": "3 في كُلِّ صَحْنٍ"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-08-choose-operation-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "كم صحن بدنا؟ نضرب ولّا نقسم؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-08-choose-operation-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "خلّينا نستعمل الخطوات الأربعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-08-choose-operation-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أفهم: معي 15 كعكة، وبكل صحن 3، وبدّي عدد الصحون. أخطّط: بدّي أوزّع، يعني بقسم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "لِإيجادِ عَدَدِ الْأَطْباقِ…",
+      "options": [
+       {
+        "text": "أَقْسِمُ"
+       },
+       {
+        "text": "أَضْرِبُ"
        }
       ],
-      "answer": 0
+      "answer": 0,
+      "id": "g2ma2-chop-f1"
      },
-     "emoji": "2️⃣"
-    },
-    {
-     "kind": "share",
-     "share": {
-      "total": 15,
-      "k": 5,
-      "e": "🍩"
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أَفْهَمُ: 15 كَعْكَةً، في كُلِّ طَبَقٍ 3",
+       "أُخَطِّطُ: أُوَزِّعُ، فَأَقْسِمُ"
+      ],
+      "e": "🧭"
      },
-     "say": "أحلُّ: خمسةَ عشرَ قسمة ثلاثة يساوي خمسة. يحتاجُ قيسٌ خمسةَ أطباق.",
-     "dur": 6.5,
-     "text": "15 ÷ 3 = 5"
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-08-choose-operation-04"
     },
     {
-     "kind": "title",
-     "text": "أتحقّق",
-     "say": "أتحقّقُ باستعمالِ حقائقِ الضرب: خمسة ضرب ثلاثة يساوي خمسةَ عشر. الحلُّ صحيح!",
-     "emoji": "4️⃣"
+     "set": "class",
+     "who": "teacher",
+     "say": "أحلّ: 15 ÷ 3 = 5 صحون.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "share",
+       "share": {
+        "total": 15,
+        "k": 5,
+        "e": "🍩"
+       },
+       "text": "15 ÷ 3 = 5"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-08-choose-operation-05"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! إذا بدّي أعرف المجموع الكلّي بضرب، وإذا بدّي أوزّع بقسم.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "أتحقّق بالضرب: 5 × 3 = 15. الحلّ صحيح!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أَتَحَقَّقُ: 5 × 3 = 15  ✓"
+      ],
+      "e": "✅"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-08-choose-operation-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "القاعدة: إذا بعرف عدد المجموعات وكم بكل وحدة، بضرب. وإذا بعرف الكلّ وبدّي أوزّع بالتساوي، بقسم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 14,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أَعْرِفُ الْمَجْموعاتِ وَما في كُلٍّ ← أَضْرِبُ",
+       "أُوَزِّعُ الْكُلَّ بِالتَّساوي ← أَقْسِمُ"
+      ],
+      "e": "⚖️"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-08-choose-operation-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ثمن البرّاية 5 قروش. كم ثمن 4 برّايات؟ بعرف المجموعات، فبضرب: 4 × 5 = 20 قرش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 11,
+     "stop": {
+      "type": "choice",
+      "prompt": "ثَمَنُ الْبَرّايَةِ 5 قُروشٍ. كَمْ ثَمَنُ 4 بَرّاياتٍ؟",
+      "options": [
+       {
+        "text": "4 × 5 = 20"
+       },
+       {
+        "text": "20 ÷ 5 = 4"
+       },
+       {
+        "text": "5 + 4 = 9"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-chop-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "4 × 5 = 20 قِرْشاً"
+      ],
+      "e": "✏️"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-08-choose-operation-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "معلّم وزّع 25 طالب، بكل مجموعة 5. كم مجموعة؟ بوزّع، فبقسم: 25 ÷ 5 = 5.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 11,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "25 ÷ 5 = 5 مَجْموعاتٍ"
+      ],
+      "e": "👦"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-08-choose-operation-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "و20 شخص، والسيّارة بتساع 4. كم سيّارة؟ بوزّع، فبقسم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "stop": {
+      "type": "choice",
+      "prompt": "20 شَخْصاً، تَتَّسِعُ السَّيّارَةُ لِـ 4. كَمْ سَيّارَةً يَحْتاجونَ؟",
+      "options": [
+       {
+        "text": "20 ÷ 4 = 5"
+       },
+       {
+        "text": "20 × 4 = 80"
+       },
+       {
+        "text": "20 − 4 = 16"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-chop-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "20 ÷ 4 = 5 سَيّاراتٍ"
+      ],
+      "e": "🚗"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-08-choose-operation-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: منضرب لنلاقي الكلّ، ومنقسم لنوزّع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أَضْرِبُ لِأَجِدَ الْكُلَّ",
+       "أَقْسِمُ لِأُوَزِّعَ"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-08-choose-operation-11"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بابا! 15 ÷ 3 = 5 صحون، وتأكّدنا: 5 × 3 = 15.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-08-choose-operation-12"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "برافو! يلّا نرتّب الصحون للضيوف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "cheer"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u7-08-choose-operation-13"
     }
    ]
   },
@@ -266,9 +722,45 @@
   },
   {
    "type": "say",
-   "text": "معَ قيس 15 كعكة، أرادَ توزيعَها في أطباق، في كلٍّ منها 3. كم طبقاً يحتاج؟ أتّبعُ الخطوات: أفهمُ، أخطّطُ، أحلُّ، أتحقّق.",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🍩"
+   "title": "أَخْتارُ الْعَمَلِيَّةَ",
+   "text": "إِذا عَرَفْتُ عَدَدَ الْمَجْموعاتِ وَما في كُلٍّ مِنْها أَضْرِبُ، وَإِذا وَزَّعْتُ الْكُلَّ بِالتَّساوي أَقْسِمُ.",
+   "emoji": "⚖️"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أَفْرِزُ: ضَرْبٌ أَمْ قِسْمَةٌ؟",
+    "bins": [
+     {
+      "t": "ضَرْبٌ",
+      "e": "✖️"
+     },
+     {
+      "t": "قِسْمَةٌ",
+      "e": "➗"
+     }
+    ],
+    "items": [
+     {
+      "t": "5 أَكْياسٍ، في كُلٍّ 2. كَمْ حَبَّةً؟",
+      "b": 0
+     },
+     {
+      "t": "8 فَطائِرَ لِـ 4 أَطْفالٍ بِالتَّساوي",
+      "b": 1
+     },
+     {
+      "t": "3 صُفوفٍ، في كُلٍّ 4. كَمْ مَقْعَداً؟",
+      "b": 0
+     },
+     {
+      "t": "10 أَقْلامٍ، لِكُلِّ طِفْلٍ 2. كَمْ طِفْلاً؟",
+      "b": 1
+     }
+    ],
+    "id": "g2ma2-chop-p1"
+   }
   },
   {
    "type": "question",
@@ -294,7 +786,8 @@
     "prompt": "أكمل",
     "answer": 5,
     "expr": "15 ÷ 3 = ?",
-    "id": "g2ma2-choose-op-solve-1"
+    "id": "g2ma2-choose-op-solve-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -306,12 +799,6 @@
     "expr": "5 × 3 = ?",
     "id": "g2ma2-choose-op-check-1"
    }
-  },
-  {
-   "type": "say",
-   "text": "أختارُ العمليّةَ المناسبةَ لكلِّ مسألة، ثمّ أحلُّها. إذا عرفتُ عددَ المجموعاتِ والعددَ في كلٍّ منها أضرب؛ وإذا عرفتُ العددَ الكلّيَّ وأردتُ التوزيعَ أقسم.",
-   "title": "أَخْتارُ الْعَمَلِيَّةَ",
-   "emoji": "🧩"
   },
   {
    "type": "question",
@@ -426,7 +913,8 @@
    "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
    "title": "تَمارينُ إضافِيَّةٌ",
    "emoji": "⭐",
-   "dialect": "jo"
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
   },
   {
    "type": "question",
@@ -461,13 +949,6 @@
     "answer": 0,
     "id": "g2ma2-choose-op-ex-2"
    }
-  },
-  {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
   },
   {
    "type": "say",
@@ -582,13 +1063,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أطرحُ على طفلي مسائلَ من السوق والمطبخ، وأطلبُ إليه أن يقولَ أوّلاً: هل نضربُ أم نقسم؟ ثمّ يحلّها."
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تعرف إمتى تضرب وإمتى تقسم.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

@@ -13,50 +13,276 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: الدينار",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: الحصّالتين",
+   "shots": [
     {
-     "kind": "title",
-     "text": "من معه أكثر؟",
-     "say": "في حصّالةِ الأوّلِ دينار، وفي حصّالةِ الثانية مئةُ قرش. من معه أكثر؟",
-     "emoji": "💵",
-     "dialect": "jo"
+     "set": "home",
+     "who": "girl",
+     "say": "بحصّالتي دينار!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "💵",
+      "t": "دينارٌ"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-04-dinar-01"
     },
     {
-     "kind": "coins",
-     "coins": [
-      100
+     "set": "home",
+     "who": "boy",
+     "say": "وأنا بحصّالتي 100 قرش. أنا معي أكتر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
      ],
-     "say": "الدينارُ هو العملةُ الرسميّةُ في المملكةِ الأردنيّةِ الهاشميّة، ويُقسمُ إلى مئةِ قرش.",
-     "dur": 2.6,
-     "text": "1 دينار = 100 قرش"
+     "prop": {
+      "kind": "card",
+      "e": "🪙",
+      "t": "100 قِرْشٍ"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-04-dinar-02"
     },
     {
-     "kind": "coins",
-     "coins": [
-      50,
-      50
+     "set": "home",
+     "who": "dad",
+     "say": "متأكّد؟ بكرا اسأل المعلّمة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "think"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
      ],
-     "say": "يمكنُني أن أمثّلَ الدينارَ بطرائقَ متعدّدة: قطعتان من فئةِ نصفِ الدينار.",
-     "dur": 3.2,
-     "text": "½ + ½ = 1 دينار"
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-04-dinar-03"
     },
     {
-     "kind": "coins",
-     "coins": [
-      25,
-      25,
-      25,
-      25
+     "set": "class",
+     "who": "teacher",
+     "say": "الدينار هو العملة الرسميّة بالأردن، وبيساوي 100 قرش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
      ],
-     "say": "أو أربعُ قطعٍ من فئةِ ربعِ الدينار.",
-     "dur": 4.4,
-     "text": "4 أرباع = 1 دينار",
+     "dur": 10,
      "stop": {
-      "id": "g2ma2-dinar-v1",
       "type": "choice",
-      "prompt": "كم قطعةً من فئةِ 10 قروشٍ تساوي ديناراً؟",
+      "prompt": "مَعَ الْأَوَّلِ دينارٌ، وَمَعَ الثّاني 100 قِرْشٍ. مَنْ مَعَهُ أَكْثَرُ؟",
+      "options": [
+       {
+        "text": "مَعَهُما الْمَبْلَغُ نَفْسُهُ"
+       },
+       {
+        "text": "صاحِبُ الدّينارِ"
+       },
+       {
+        "text": "صاحِبُ الْـ 100 قِرْشٍ"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-din-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "coins",
+       "coins": [
+        100
+       ],
+       "text": "1 دينار = 100 قرش"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-04-dinar-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والدينار نصّين دينار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "coins",
+       "coins": [
+        50,
+        50
+       ],
+       "text": "½ + ½ = 1 دينار"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-04-dinar-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أو 4 أرباع دينار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "coins",
+       "coins": [
+        25,
+        25,
+        25,
+        25
+       ],
+       "text": "4 أرباع = 1 دينار"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-04-dinar-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أو 10 قطع من فئة 10 قروش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "كَمْ قِطْعَةً مِنْ فِئَةِ 10 قُروشٍ تُساوي ديناراً؟",
       "options": [
        {
         "text": "10"
@@ -68,33 +294,263 @@
         "text": "100"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2ma2-din-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "coins",
+       "coins": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+       ],
+       "text": "10 × 10 = 100 قرش"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-04-dinar-07"
     },
     {
-     "kind": "coins",
-     "coins": [
-      10,
-      10,
-      10,
-      10,
-      10,
-      10,
-      10,
-      10,
-      10,
-      10
+     "set": "class",
+     "who": "teacher",
+     "say": "أو 20 قطعة من فئة 5 قروش، أو 100 قطعة من فئة القرش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
      ],
-     "say": "أو عشرُ قطعٍ من فئةِ عشرةِ قروش. أو عشرون قطعةً من فئةِ خمسةِ قروش، أو مئةُ قطعةٍ من فئةِ القرش.",
-     "dur": 8,
-     "text": "10 × 10 = 100 قرش"
+     "cam": "board",
+     "dur": 11,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "20 × 5 قُروشٍ = 100 قِرْشٍ",
+       "100 × 1 قِرْشٍ = 100 قِرْشٍ"
+      ],
+      "e": "🪙"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-04-dinar-08"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! صرت تعرف إنّه الدينار مية قرش.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "مسألة: مع فرح 3 أرباع دينار وقطعة 10 قروش: 25، 50، 75، 85 قرش. شو ناقصها لتصير دينار؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "coins",
+       "coins": [
+        25,
+        25,
+        25,
+        10
+       ],
+       "text": "85 قرشاً"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-04-dinar-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ناقصها 15 قرش: قطعة 10 قروش، وقطعة 5 قروش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 9,
+     "stop": {
+      "type": "choice",
+      "prompt": "مَعَ فَرَحٍ 85 قِرْشاً. ما الَّذي يَنْقُصُها لِيَصيرَ مَعَها دينارٌ؟",
+      "options": [
+       {
+        "text": "15 قِرْشاً"
+       },
+       {
+        "text": "25 قِرْشاً"
+       },
+       {
+        "text": "5 قُروشٍ"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-din-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "85 + 15 = 100",
+       "15 = 10 + 5"
+      ],
+      "e": "➕"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-04-dinar-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: الدينار 100 قرش، ومنقدر نكوّنه بطرق كتير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "1 دينارٌ = 100 قِرْشٍ",
+       "= 2 نِصْفٍ = 4 أَرْباعٍ = 10 × 10 قُروشٍ"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-04-dinar-11"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بابا! طلع معنا نفس المبلغ: الدينار يعني 100 قرش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-04-dinar-12"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "صح! الدينار والـ 100 قرش متساويين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "cheer"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-04-dinar-13"
     }
    ]
   },
@@ -289,9 +745,35 @@
   },
   {
    "type": "say",
-   "text": "في حصّالةِ الأوّلِ دينار، وفي حصّالةِ الثانيةِ 100 قرش. من معه أكثر؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🐷"
+   "title": "الدّينارُ",
+   "text": "الدّينارُ هُوَ الْعُمْلَةُ الرَّسْمِيَّةُ في الْأُرْدُنِّ، وَيُساوي 100 قِرْشٍ.",
+   "emoji": "💵"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أَصِلُ كُلَّ قِطْعَةٍ بِقيمَتِها",
+    "pairs": [
+     [
+      "نِصْفُ دينارٍ",
+      "50 قِرْشاً"
+     ],
+     [
+      "رُبْعُ دينارٍ",
+      "25 قِرْشاً"
+     ],
+     [
+      "دينارٌ",
+      "100 قِرْشٍ"
+     ],
+     [
+      "4 قِطَعٍ مِنْ فِئَةِ 5 قُروشٍ",
+      "20 قِرْشاً"
+     ]
+    ],
+    "id": "g2ma2-din-p1"
+   }
   },
   {
    "type": "question",
@@ -316,13 +798,6 @@
     "say": "من معه أكثر: صاحبُ الدينار، أم صاحبةُ المئةِ قرش؟",
     "id": "g2ma2-dinar-explore-1"
    }
-  },
-  {
-   "type": "say",
-   "text": "الدينارُ (Jordanian dinar JD) هو العملةُ الرسميّةُ في المملكةِ الأردنيّةِ الهاشميّة، ويُقسمُ إلى 100 قرش. ويمكنُني أن أمثّلَ الدينارَ بطرائقَ متعدّدة.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "الدينارُ هو العملةُ الرسميّةُ في المملكةِ الأردنيّةِ الهاشميّة، ويُقسمُ إلى مئةِ قرش. ويمكنُني أن أمثّلَ الدينارَ بطرائقَ متعدّدة."
   },
   {
    "type": "question",
@@ -360,12 +835,6 @@
     "answer": 20,
     "id": "g2ma2-dinar-learn-3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أمثّلُ الدينارَ بأربعِ طرائقَ مختلفةٍ مستعملاً القطعَ النقديّةَ المختلفة؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️"
   },
   {
    "type": "say",
@@ -548,7 +1017,8 @@
    "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
    "title": "تَمارينُ إضافِيَّةٌ",
    "emoji": "⭐",
-   "dialect": "jo"
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
   },
   {
    "type": "question",
@@ -578,13 +1048,6 @@
     ],
     "id": "g2ma2-dinar-ex-2"
    }
-  },
-  {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
   },
   {
    "type": "say",
@@ -631,6 +1094,29 @@
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g2-math-t2-u9-04-dinar-memory1",
+    "pairs": [
+     [
+      "نِصْفُ دينارٍ",
+      "50 قِرْشاً"
+     ],
+     [
+      "رُبْعُ دينارٍ",
+      "25 قِرْشاً"
+     ],
+     [
+      "دينارٌ",
+      "100 قِرْشٍ"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
    }
   },
   {
@@ -694,13 +1180,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أضعُ أمامَ طفلي عدداً من القطعِ النقديّةِ بفئاتٍ مختلفة (خمسة قروش، عشرة قروش، ربع الدينار، نصف الدينار)، وأطلبُ إليه تكوينَ دينارٍ منها بطرائقَ مختلفة."
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تعرف الدينار وأجزاءه.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

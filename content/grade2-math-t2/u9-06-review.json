@@ -13,65 +13,484 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: لعبة الساعات",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: لعبة الساعات",
+   "shots": [
     {
-     "kind": "title",
-     "text": "لعبة الساعات",
-     "say": "لنلعبْ معاً! أحدّدُ ساعةً من ورقةِ اللعب، ويبحثُ زميلي عن ساعةٍ تشيرُ إلى الوقتِ نفسِه. إذا كانتْ إجابتُه صحيحةً يضعُ إشارةً على الساعتين.",
-     "emoji": "🕰️",
-     "dialect": "jo"
+     "set": "home",
+     "who": "mom",
+     "say": "يلّا نلعب لعبة الساعات! بختار ساعة، وإنتو بتدوّروا على نفس الوقت.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🕰️",
+      "t": "لُعْبَةُ السّاعاتِ"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-06-review-01"
     },
     {
-     "kind": "clock",
-     "clock": {
-      "h": 10,
-      "m": 10,
-      "digital": true
+     "set": "home",
+     "who": "girl",
+     "say": "هاي الساعة العاشرة وعشر دقايق.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "clock",
+       "clock": {
+        "h": 10,
+        "m": 10
+       },
+       "text": "10:10"
+      },
+      "pal": 0
      },
-     "say": "هذه الساعةُ تشيرُ إلى العاشرةِ وعشرِ دقائق.",
-     "dur": 5,
-     "text": "10:10"
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-06-review-02"
     },
     {
-     "kind": "clock",
-     "clock": {
-      "h": 8,
-      "m": 50,
-      "digital": true
-     },
-     "say": "وهذه تشيرُ إلى الثامنةِ وخمسين دقيقة.",
-     "dur": 5,
-     "text": "8:50",
+     "set": "home",
+     "who": "boy",
+     "say": "وأنا لقيت التامنة وخمسين دقيقة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 10,
      "stop": {
-      "id": "g2ma2-review-v1",
       "type": "choice",
-      "prompt": "ما الوقت؟",
+      "prompt": "الْعَقْرَبُ الصَّغيرُ قَبْلَ 9، وَالْكَبيرُ عَلى 10. ما الْوَقْتُ؟",
       "options": [
        {
-        "text": "3:30"
+        "text": "8:50"
        },
        {
-        "text": "6:15"
+        "text": "10:40"
        },
        {
-        "text": "6:00"
+        "text": "9:50"
        }
       ],
       "answer": 0,
-      "clock": {
-       "h": 3,
-       "m": 30
-      }
-     }
+      "id": "g2ma2-u9r-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "clock",
+       "clock": {
+        "h": 8,
+        "m": 50
+       },
+       "text": "8:50"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-06-review-03"
     },
     {
-     "kind": "title",
-     "text": "يلّا نلعب!",
-     "say": "يلّا نشوف مين بيغطّي ساعات أكتر!",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "home",
+     "who": "mom",
+     "say": "برافو! لقيتوا الساعتين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-06-review-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منراجع الوحدة. الشهر اللي بعد تشرين الثاني كانون الأوّل، واللي قبل آب تمّوز.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 11,
+     "stop": {
+      "type": "choice",
+      "prompt": "ما الشَّهْرُ التّالي لِتِشْرينَ الثّاني؟",
+      "options": [
+       {
+        "text": "كانونُ الْأَوَّلُ"
+       },
+       {
+        "text": "تِشْرينُ الْأَوَّلُ"
+       },
+       {
+        "text": "كانونُ الثّاني"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-u9r-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "تِشْرينُ الثّاني ← كانونُ الْأَوَّلُ",
+       "تَمّوزُ ← آبُ"
+      ],
+      "e": "📅"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-06-review-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والساعة: هاي الحادية عشرة والربع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "clock",
+       "clock": {
+        "h": 11,
+        "m": 15
+       },
+       "text": "الحادية عشرة والربع"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-06-review-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وهاي 3:30: الثالثة والنصّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "clock",
+       "clock": {
+        "h": 3,
+        "m": 30
+       },
+       "text": "3:30"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-06-review-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والنقود: لين دفعت 4 أرباع، ونصّ دينار، و5 قطع 10 قروش: 100 و50 و50، يعني 200 قرش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "4 أَرْباعٍ، وَنِصْفُ دينارٍ، وَ 5 قِطَعٍ مِنْ فِئَةِ 10 قُروشٍ. كَمْ قِرْشاً؟",
+      "options": [
+       {
+        "text": "200"
+       },
+       {
+        "text": "150"
+       },
+       {
+        "text": "100"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-u9r-f3"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "coins",
+       "coins": [
+        25,
+        25,
+        25,
+        25,
+        50,
+        10,
+        10,
+        10,
+        10,
+        10
+       ],
+       "text": "200 قرش"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-06-review-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: بالسنة 12 شهر، وبالساعة 60 دقيقة، والدينار 100 قرش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 11,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "12 شَهْراً في السَّنَةِ",
+       "60 دَقيقَةً في السّاعَةِ",
+       "1 دينارٌ = 100 قِرْشٍ"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-06-review-09"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "دوري! اخترت ساعة 6:55.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🕰️",
+      "t": "6:55"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-06-review-10"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "لقيتها! السادسة وخمس وخمسين دقيقة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-06-review-11"
     }
    ]
   },
@@ -263,6 +682,21 @@
    ],
    "crew": "b",
    "lang": "ar"
+  },
+  {
+   "type": "say",
+   "title": "لُعْبَةُ السّاعاتِ",
+   "text": "أُحَدِّدُ ساعَةً، وَيَبْحَثُ زَميلي عَنِ الْوَقْتِ نَفْسِهِ.",
+   "emoji": "🕰️"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "في السَّنَةِ 12 شَهْراً، وَفي السّاعَةِ 60 دَقيقَةً، وَالدّينارُ 100 قِرْشٍ.",
+    "answer": true,
+    "id": "g2ma2-u9r-p1"
+   }
   },
   {
    "type": "say",
@@ -543,7 +977,8 @@
     "prompt": "أكمل",
     "answer": 20,
     "expr": "5 × 4 = ?",
-    "id": "g2ma2-review-c1"
+    "id": "g2ma2-review-c1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -553,7 +988,8 @@
     "prompt": "أكمل",
     "answer": 4,
     "expr": "20 ÷ 5 = ?",
-    "id": "g2ma2-review-c2"
+    "id": "g2ma2-review-c2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -563,7 +999,8 @@
     "prompt": "أكمل",
     "answer": 9,
     "expr": "3 × 3 = ?",
-    "id": "g2ma2-review-c3"
+    "id": "g2ma2-review-c3",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -606,13 +1043,6 @@
     ],
     "id": "g2ma2-review-c5"
    }
-  },
-  {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
   },
   {
    "type": "say",
@@ -739,13 +1169,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: نلعبُ «لعبة الساعات» في البيت، ونعرضُ «ساعة الحائط» التي صنعناها، ويضبطُ طفلي عليها أوقاتاً لأقربِ 5 دقائق ولأقربِ ربعِ ساعة."
-  },
-  {
-   "type": "say",
-   "text": "مبروك! خلّصت وحدة الزمن والنقود. إنت بطل!",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

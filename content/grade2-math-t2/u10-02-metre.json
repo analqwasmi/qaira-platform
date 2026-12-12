@@ -14,62 +14,479 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: المتر",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: طول أخوي",
+   "shots": [
     {
-     "kind": "title",
-     "text": "طولُ أختي",
-     "say": "ما الأداةُ التي تستخدمُها سهامُ لقياسِ طولِ أختِها؟",
-     "emoji": "👧",
-     "dialect": "jo"
-    },
-    {
-     "kind": "title",
-     "text": "المتر m",
-     "say": "المترُ من وحداتِ قياسِ الأطوال، ويُستعملُ الرمزُ إم ليدلَّ عليه. أستخدمُ المترَ في قياسِ الأطوالِ الكبيرة.",
-     "emoji": "📐"
-    },
-    {
-     "kind": "measure",
-     "measure": {
-      "kind": "len",
-      "items": [
-       {
-        "e": "🗄️",
-        "v": 5,
-        "t": "1 m"
-       },
-       {
-        "e": "✏️",
-        "v": 1,
-        "t": "15 cm"
-       }
-      ]
+     "set": "home",
+     "who": "girl",
+     "say": "بدّي أقيس طول أخوي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📏",
+      "t": "طولُ أَخي"
      },
-     "say": "طولُ الخزانةِ مترٌ واحدٌ تقريباً، وهو أطولُ بكثيرٍ من القلم. وأستعملُ الشريطَ المتريَّ لقياسِ أطوالِ الأشياءِ بالمتر.",
-     "dur": 5,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-02-metre-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "المسطرة قصيرة كتير عليّ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-02-metre-02"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "جيبي الشريط المتري.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📐",
+      "t": "الشَّريطُ الْمِتْرِيُّ"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-02-metre-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "المتر وحدة لقياس الأطوال الكبيرة، ورمزه m. ومنقيس فيه بالشريط المتري.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 11,
      "stop": {
-      "id": "g2ma2-metre-v1",
       "type": "choice",
-      "prompt": "ما وحدةُ القياسِ المناسبةُ لقياسِ طولِ الغرفة؟",
+      "prompt": "تَقيسُ الْبِنْتُ طولَ أَخيها بِـ…",
       "options": [
        {
-        "text": "المتر m"
+        "text": "الشَّريطِ الْمِتْرِيِّ"
        },
        {
-        "text": "السنتيمتر cm"
+        "text": "الْميزانِ"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2ma2-m-f1"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الْمِتْرُ m",
+       "لِقِياسِ الْأَطْوالِ الْكَبيرَةِ",
+       "بِالشَّريطِ الْمِتْرِيِّ"
+      ],
+      "e": "📐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-02-metre-04"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! الأشياء الكبيرة بنقيسها بالمتر.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "طول الخزانة تقريباً متر واحد، وهي أطول بكتير من القلم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "measure",
+       "measure": {
+        "kind": "len",
+        "items": [
+         {
+          "e": "🗄️",
+          "v": 5,
+          "t": "1 m"
+         },
+         {
+          "e": "✏️",
+          "v": 1,
+          "t": "15 cm"
+         }
+        ]
+       }
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-02-metre-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منختار الوحدة: الأشياء الطويلة، متل السبّورة والباب والملعب، بالمتر. والقصيرة، متل الممحاة والملعقة، بالسنتيمتر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 15,
+     "stop": {
+      "type": "choice",
+      "prompt": "طولُ الْبابِ أَقيسُهُ بِـ…",
+      "options": [
+       {
+        "text": "الْمِتْرِ m"
+       },
+       {
+        "text": "السَّنْتيمِتْرِ cm"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-m-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "m: 🟩 السَّبّورَةُ · 🚪 الْبابُ · ⚽ الْمَلْعَبُ",
+       "cm: 🧽 الْمِمْحاةُ · 🥄 الْمِلْعَقَةُ"
+      ],
+      "e": "⚖️"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-02-metre-06"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "والممحاة بالسنتيمتر، لأنّها صغيرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-02-metre-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أيّ الحبلين أطول: حبل 7 m، ولّا حبل 7 cm؟ المتر أطول بكتير من السنتيمتر، فالـ 7 m أطول.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "أَيُّ الْحَبْلَيْنِ أَطْوَلُ؟",
+      "options": [
+       {
+        "text": "7 m"
+       },
+       {
+        "text": "7 cm"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-m-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "7 m  أَطْوَلُ مِنْ  7 cm"
+      ],
+      "e": "🪢"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-02-metre-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ومنقدّر: الطاولة تقريباً متر، والحافلة المدرسيّة تقريباً 10 متر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 9,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الطّاوِلَةُ ≈ 1 m",
+       "الْحافِلَةُ الْمَدْرَسِيَّةُ ≈ 10 m"
+      ],
+      "e": "🚌"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-02-metre-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: الطويل بالمتر، والقصير بالسنتيمتر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الطَّويلُ بِالْمِتْرِ m",
+       "الْقَصيرُ بِالسَّنْتيمِتْرِ cm"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-02-metre-10"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "قست أخوي بالشريط المتري!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-02-metre-11"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وصرت أطول من الطاولة، والطاولة تقريباً متر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-02-metre-12"
     }
    ]
   },
@@ -264,9 +681,53 @@
   },
   {
    "type": "say",
-   "text": "ما الأداةُ التي تستخدمُها سهامُ لقياسِ طولِ أختِها؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "👧"
+   "title": "الْمِتْرُ",
+   "text": "الْمِتْرُ m لِقِياسِ الْأَطْوالِ الْكَبيرَةِ، وَالسَّنْتيمِتْرُ cm لِلْأَطْوالِ الصَّغيرَةِ.",
+   "emoji": "📐"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أَفْرِزُ: بِالْمِتْرِ أَمْ بِالسَّنْتيمِتْرِ؟",
+    "bins": [
+     {
+      "t": "الْمِتْرُ m",
+      "e": "📐"
+     },
+     {
+      "t": "السَّنْتيمِتْرُ cm",
+      "e": "📏"
+     }
+    ],
+    "items": [
+     {
+      "t": "🚌 الْحافِلَةُ",
+      "b": 0
+     },
+     {
+      "t": "🔑 الْمِفْتاحُ",
+      "b": 1
+     },
+     {
+      "t": "🚪 الْبابُ",
+      "b": 0
+     },
+     {
+      "t": "🖍️ قَلَمُ الشَّمْعِ",
+      "b": 1
+     },
+     {
+      "t": "⚽ الْمَلْعَبُ",
+      "b": 0
+     },
+     {
+      "t": "🥄 الْمِلْعَقَةُ",
+      "b": 1
+     }
+    ],
+    "id": "g2ma2-m-p1"
+   }
   },
   {
    "type": "question",
@@ -288,13 +749,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "المترُ (meter) من وحداتِ قياسِ الأطوال، ويُستعملُ الرمزُ m ليدلَّ عليه. أستخدمُ المترَ في قياسِ الأطوالِ الكبيرة، وأستعملُ الشريطَ المتريَّ لقياسِها.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "المترُ من وحداتِ قياسِ الأطوال. أستخدمُ المترَ في قياسِ الأطوالِ الكبيرة، وأستعملُ الشريطَ المتريَّ لقياسِها."
-  },
-  {
    "type": "question",
    "q": {
     "type": "number",
@@ -313,12 +767,6 @@
     },
     "id": "g2ma2-metre-learn-1"
    }
-  },
-  {
-   "type": "say",
-   "text": "ما وحدةُ القياسِ المناسبةُ لقياسِ طولِ الغرفة؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️"
   },
   {
    "type": "say",
@@ -441,7 +889,8 @@
    "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
    "title": "تَمارينُ إضافِيَّةٌ",
    "emoji": "⭐",
-   "dialect": "jo"
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
   },
   {
    "type": "question",
@@ -481,13 +930,6 @@
     "emoji": "🚌",
     "id": "g2ma2-metre-ex-2"
    }
-  },
-  {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
   },
   {
    "type": "say",
@@ -616,13 +1058,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أطلبُ إلى طفلي تحديدَ وحدةِ القياسِ المناسبةِ لقياسِ طولِ بعضِ الأدواتِ المنزليّة (ثلّاجة، ملعقة، طاولة طعام)، ثمّ قياسَها بالأداةِ المناسبة."
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تعرف المتر.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

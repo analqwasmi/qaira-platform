@@ -13,33 +13,98 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: طرح مضاعفات العشرة والمئة ذهنيا",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: درّاجة ريم",
+   "shots": [
     {
-     "kind": "title",
-     "text": "دراجةٌ جديدة",
-     "say": "جمعت ريمُ خمسَمئةِ دينار، واشترت دراجةً بمئتي دينار. كم ديناراً بقيَ معها؟",
-     "emoji": "🚲",
-     "dialect": "jo"
+     "set": "shop",
+     "who": "girl",
+     "say": "جمعت بالحصّالة 500 دينار من زمان! بدّي درّاجة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🐷",
+      "t": "500"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-01-mental-sub-01"
     },
     {
-     "kind": "pv",
-     "pv": 50,
-     "say": "سبعون ناقص عشرين: سبعُ عشراتٍ ناقص عشرتين تساوي خمسَ عشرات، أي خمسين.",
-     "dur": 4.5,
-     "text": "70 − 20 = 50"
+     "set": "shop",
+     "who": "seller",
+     "say": "هاي الدرّاجة الحمرا بـ200 دينار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚲",
+      "t": "200"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-01-mental-sub-02"
     },
     {
-     "kind": "pv",
-     "pv": 300,
-     "say": "وخمسُمئة ناقص مئتين: خمسُ مئاتٍ ناقص مئتين تساوي ثلاثَ مئات، أي ثلاثَمئة.",
-     "dur": 3.9,
-     "text": "500 − 200 = 300",
+     "set": "shop",
+     "who": "boy",
+     "say": "إذا اشتريتيها، كم بيضلّ معك؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
      "stop": {
-      "id": "g2ma1-mental-sub-v1",
       "type": "choice",
-      "prompt": "500 − 200 = ?",
+      "prompt": "500 − 200 = …",
       "options": [
        {
         "text": "300"
@@ -48,41 +113,394 @@
         "text": "700"
        },
        {
-        "text": "320"
+        "text": "30"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2ma1-mental-sub-explore-1"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-01-mental-sub-03"
     },
     {
-     "kind": "title",
-     "text": "860 − 400",
-     "say": "ثمانُمئةٍ وستّون ناقص أربعِمئة: أطرحُ المئاتِ فقط، ثماني مئاتٍ ناقص أربعِ مئاتٍ أربعُ مئات، فيكونُ الناتجُ أربعَمئةٍ وستّين.",
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! منطرح العشرات والمئات بعقلنا، متل ما منطرح الآحاد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "5 − 2 = 3",
+       "5 مئات − 2 مئات = 3 مئات"
+      ],
+      "e": "🧠"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-01-mental-sub-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "70 ناقص 20: سبع عشرات ناقص عشرتين، بيضلّ خمس عشرات: 50.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "eq",
+       "a": 7,
+       "b": 2,
+       "op": "-",
+       "emoji": "🔟"
+      },
+      "pal": 0,
+      "title": "70 − 20 = 50"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-01-mental-sub-05"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "يعني منطرح 7 ناقص 2، ومنحطّ الصفر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
      "stop": {
-      "id": "g2ma1-mental-sub-v2",
       "type": "choice",
-      "prompt": "860 − 400 = ?",
+      "prompt": "80 − 30 = …",
+      "options": [
+       {
+        "text": "50"
+       },
+       {
+        "text": "110"
+       },
+       {
+        "text": "5"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-msub-f1"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-01-mental-sub-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "و860 ناقص 400؟ منطرح المئات بس: تمان مئات ناقص أربع مئات، أربع مئات. والستّين بتضلّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "860 − 400 = …",
       "options": [
        {
         "text": "460"
        },
        {
-        "text": "420"
+        "text": "820"
        },
        {
-        "text": "856"
+        "text": "400"
        }
       ],
-      "answer": 0
+      "answer": 0,
+      "id": "g2ma1-msub-f2"
      },
-     "emoji": "➖"
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "860 − 400",
+       "8 مئات − 4 مئات = 4 مئات",
+       "= 460"
+      ],
+      "e": "➖"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-01-mental-sub-07"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! ضلّ مع ريم ثلاثمية دينار.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "سؤال: كيف منطرح 900 ناقص 600 بعقلنا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "900 − 600 = ؟"
+      ],
+      "e": "🤔"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-01-mental-sub-08"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "تسع مئات ناقص ستّ مئات: تلات مئات، يعني 300!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-01-mental-sub-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بمكتبة المدرسة 900 كتاب، استعار الطلّاب 400. كم كتاب ضلّ؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "900 − 400 = …",
+      "options": [
+       {
+        "text": "500"
+       },
+       {
+        "text": "1300"
+       },
+       {
+        "text": "400"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-msub-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "📚 900 − 400 = ؟"
+      ],
+      "e": "📚"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-01-mental-sub-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: منطرح العشرات متل الآحاد، والمئات متل الآحاد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "7 عشرات − 2 عشرات = 5 عشرات",
+       "9 مئات − 4 مئات = 5 مئات"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-01-mental-sub-11"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "عمّو، بدّي الدرّاجة. وبيضلّ معي 300 دينار!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚲",
+      "t": "500 − 200 = 300"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-01-mental-sub-12"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "مبروك الدرّاجة! وانتبهي على الطريق.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-01-mental-sub-13"
     }
    ]
   },
@@ -252,26 +670,31 @@
   },
   {
    "type": "say",
-   "text": "جمعت ريمُ 500 دينار، واشترت دراجةً بـ 200 دينار. كم ديناراً بقيَ معها؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🚲"
+   "title": "أطرحُ ذهنيّاً",
+   "text": "أطرحُ العشراتِ أو المئاتِ كما أطرحُ الآحاد.",
+   "emoji": "🧠"
   },
   {
    "type": "question",
    "q": {
     "type": "number",
     "prompt": "أكمل",
+    "expr": "800 − 500 = ?",
     "answer": 300,
-    "expr": "500 − 200 = ?",
-    "id": "g2ma1-mental-sub-explore-1"
+    "id": "g2ma1-msub-p1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
-   "type": "say",
-   "text": "يمكنني طرحُ مضاعفاتِ العشرةِ والمئةِ ذهنيّاً بطرحِ العشراتِ أو المئات: 7 عشرات − 2 عشرات = 5 عشرات، إذن 70 − 20 = 50. و 5 مئات − 2 مئات = 3 مئات، إذن 500 − 200 = 300.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "يمكنني طرحُ مضاعفاتِ العشرةِ والمئةِ ذهنيّاً: سبعُ عشراتٍ ناقص عشرتين تساوي خمسَ عشرات، إذن سبعون ناقص عشرين يساوي خمسين. وخمسُ مئاتٍ ناقص مئتين تساوي ثلاثَ مئات، إذن خمسُمئة ناقص مئتين يساوي ثلاثَمئة."
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "expr": "740 − 300 = ?",
+    "answer": 440,
+    "id": "g2ma1-msub-p2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
   },
   {
    "type": "question",
@@ -280,7 +703,8 @@
     "prompt": "أكمل",
     "answer": 50,
     "expr": "70 − 20 = ?",
-    "id": "g2ma1-mental-sub-learn-1"
+    "id": "g2ma1-mental-sub-learn-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -290,14 +714,9 @@
     "prompt": "أكمل",
     "answer": 500,
     "expr": "700 − 200 = ?",
-    "id": "g2ma1-mental-sub-learn-2"
+    "id": "g2ma1-mental-sub-learn-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أطرحُ 900 − 600 ذهنيّاً؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️"
   },
   {
    "type": "say",
@@ -312,7 +731,8 @@
     "prompt": "أكمل",
     "answer": 50,
     "expr": "80 − 30 = ?",
-    "id": "g2ma1-mental-sub-check-1"
+    "id": "g2ma1-mental-sub-check-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -322,7 +742,8 @@
     "prompt": "أكمل",
     "answer": 500,
     "expr": "800 − 300 = ?",
-    "id": "g2ma1-mental-sub-check-2"
+    "id": "g2ma1-mental-sub-check-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -332,7 +753,8 @@
     "prompt": "أكمل",
     "answer": 30,
     "expr": "90 − 60 = ?",
-    "id": "g2ma1-mental-sub-check-3"
+    "id": "g2ma1-mental-sub-check-3",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -342,7 +764,8 @@
     "prompt": "أكمل",
     "answer": 200,
     "expr": "600 − 400 = ?",
-    "id": "g2ma1-mental-sub-check-4"
+    "id": "g2ma1-mental-sub-check-4",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -352,7 +775,8 @@
     "prompt": "أكمل",
     "answer": 550,
     "expr": "750 − 200 = ?",
-    "id": "g2ma1-mental-sub-check-5"
+    "id": "g2ma1-mental-sub-check-5",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -362,7 +786,8 @@
     "prompt": "أكمل",
     "answer": 330,
     "expr": "380 − 50 = ?",
-    "id": "g2ma1-mental-sub-check-6"
+    "id": "g2ma1-mental-sub-check-6",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -378,7 +803,8 @@
     "prompt": "أكمل",
     "answer": 500,
     "expr": "900 − 400 = ?",
-    "id": "g2ma1-mental-sub-problem-1"
+    "id": "g2ma1-mental-sub-problem-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -386,7 +812,8 @@
    "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
    "title": "تَمارينُ إضافِيَّةٌ",
    "emoji": "⭐",
-   "dialect": "jo"
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
   },
   {
    "type": "question",
@@ -463,13 +890,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -492,7 +912,7 @@
       "answer": 0
      },
      {
-      "q": "500 − 200 = ?",
+      "q": "800 − 500 = ?",
       "options": [
        "299",
        "310",
@@ -502,32 +922,32 @@
       "answer": 2
      },
      {
-      "q": "70 − 20 = ?",
+      "q": "740 − 300 = ?",
       "options": [
-       "50",
-       "51",
-       "49",
-       "60"
+       "440",
+       "441",
+       "439",
+       "450"
       ],
       "answer": 0
      },
      {
-      "q": "700 − 200 = ?",
+      "q": "70 − 20 = ?",
       "options": [
-       "499",
-       "510",
-       "500",
-       "501"
+       "49",
+       "60",
+       "50",
+       "51"
       ],
       "answer": 2
      },
      {
-      "q": "80 − 30 = ?",
+      "q": "700 − 200 = ?",
       "options": [
-       "50",
-       "51",
-       "49",
-       "60"
+       "500",
+       "501",
+       "499",
+       "510"
       ],
       "answer": 0
      }
@@ -568,21 +988,24 @@
      "prompt": "أكمل",
      "answer": 20,
      "expr": "60 − 40 = ?",
-     "id": "g2ma1-mental-sub-quiz-1"
+     "id": "g2ma1-mental-sub-quiz-1",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "number",
      "prompt": "أكمل",
      "answer": 200,
      "expr": "600 − 400 = ?",
-     "id": "g2ma1-mental-sub-quiz-2"
+     "id": "g2ma1-mental-sub-quiz-2",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "number",
      "prompt": "أكمل",
      "answer": 330,
      "expr": "830 − 500 = ?",
-     "id": "g2ma1-mental-sub-quiz-3"
+     "id": "g2ma1-mental-sub-quiz-3",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "choice",
@@ -606,7 +1029,8 @@
      "prompt": "أكمل",
      "answer": 440,
      "expr": "470 − 30 = ?",
-     "id": "g2ma1-mental-sub-quiz-5"
+     "id": "g2ma1-mental-sub-quiz-5",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     }
    ]
   },
@@ -616,13 +1040,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أسألُ طفلي: «معك 500 قرش وصرفتَ 200، كم بقي؟» ويجيبُ ذهنيّاً ويشرحُ كيف فكّر."
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تطرح العشرات والمئات بعقلك.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

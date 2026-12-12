@@ -9,117 +9,742 @@
  "steps": [
   {
    "type": "say",
-   "text": "أهلاً! رجعنا للإنجليزي. يلّا نلعب بألعاب Our Team ونتذكّر اللي تعلّمناه.",
+   "text": "أهلاً! رجعنا للإنجليزي. يلّا نلعب بألعاب ليان وسامي ونتذكّر اللي تعلّمناه.",
    "title": "Hello!",
    "emoji": "👋"
   },
   {
-   "type": "anim",
-   "title": "Video: Hello!",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: وين دمية ليان؟",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Hello!",
-     "say": "أهلاً! يلّا نلعب: Hello! Let's play.",
-     "emoji": "👋",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "girl",
+     "say": "ماما! وين دميتي؟ Where's my doll? شعرها أحمر!",
+     "cast": [
       {
-       "emoji": "🪁",
-       "text": "kite"
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
       },
       {
-       "emoji": "🧸",
-       "text": "teddy"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🦖",
-       "text": "dinosaur"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
-     "say": "الألعاب: Toys: kite طيّارة ورق، teddy دبدوب، dinosaur ديناصور."
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🪆",
+      "t": "Where's my doll?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u0-01-hello-01"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "mom",
+     "say": "يلّا ندوّر بين الألعاب. منتذكّر أساميها بالإنجليزي؟",
+     "cast": [
       {
-       "emoji": "📦",
-       "text": "in"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🔝",
-       "text": "on"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "⬇️",
-       "text": "under"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
       }
      ],
-     "say": "وين الدمية؟ Where's the doll? بالصندوق in the box، على الرفّ on the shelf، تحت الطيّارة under the kite.",
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u0-01-hello-02"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "الألعاب: kite طيّارة ورق، plane طيّارة، yoyo يويو، building set مكعّبات، action figure بطل، teddy دبدوب، doll دمية، و dinosaur ديناصور.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
      "stop": {
-      "id": "g2en2-hello-v1",
       "type": "choice",
-      "prompt": "Where's the doll? It's ___ the box.",
+      "prompt": "🧱 What's this?",
       "options": [
        {
-        "emoji": "📦",
-        "text": "in"
+        "text": "building set"
        },
        {
-        "emoji": "⬇️",
+        "text": "action figure"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-hello-s1"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🪁",
+        "w": "kite",
+        "m": "طائرةٌ ورقيّة"
+       },
+       {
+        "e": "✈️",
+        "w": "plane",
+        "m": "طائرة"
+       },
+       {
+        "e": "🪀",
+        "w": "yoyo",
+        "m": "يويو"
+       },
+       {
+        "e": "🧱",
+        "w": "building set",
+        "m": "مكعّبات"
+       },
+       {
+        "e": "🦸",
+        "w": "action figure",
+        "m": "دميةُ بطل"
+       },
+       {
+        "e": "🧸",
+        "w": "teddy",
+        "m": "دبدوب"
+       },
+       {
+        "e": "🪆",
+        "w": "doll",
+        "m": "دمية"
+       },
+       {
+        "e": "🦖",
+        "w": "dinosaur",
+        "m": "ديناصور"
+       }
+      ],
+      "title": "toys"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u0-01-hello-03"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "شوفي! إشي إله شعر أحمر! It's got red hair. It's under the kite!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🪁",
+      "t": "under the kite"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u0-01-hello-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "in يعني جوّا، on يعني فوق، و under يعني تحت. الدمية تحت الطيّارة، والدبدوب فوق الرفّ، والديناصور جوّا الصندوق.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "🧸 The teddy is ___ the shelf.",
+      "options": [
+       {
+        "text": "on"
+       },
+       {
         "text": "under"
        }
       ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "👦",
-       "text": "brother"
-      },
-      {
-       "emoji": "👧",
-       "text": "sister"
-      },
-      {
-       "emoji": "👴",
-       "text": "grandad"
-      }
-     ],
-     "say": "العيلة: Family: brother أخ، sister أخت، grandad سيدي."
-    },
-    {
-     "kind": "title",
-     "text": "Let's share",
-     "say": "بنستأذن: Can I play with it, please? والجواب: Yes, of course! يعني أكيد.",
-     "emoji": "🤝",
-     "stop": {
-      "id": "g2en2-hello-v2",
-      "type": "choice",
-      "prompt": "Can I play with it?",
-      "options": [
+      "answer": 0,
+      "id": "g2en2-hello-s2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
        {
-        "text": "Yes, of course."
+        "t": "The doll is under the kite.",
+        "hl": [
+         "under"
+        ],
+        "m": "الدميةُ تحتَ الطائرةِ الورقيّة.",
+        "e": "🪆"
        },
        {
-        "text": "It's blue."
+        "t": "The teddy is on the shelf. It's got blue eyes.",
+        "hl": [
+         "on"
+        ],
+        "m": "الدبدوبُ على الرفّ. عيناه زرقاوان.",
+        "e": "🧸"
+       },
+       {
+        "t": "The dinosaur is in the box. It's got black arms.",
+        "hl": [
+         "in"
+        ],
+        "m": "الديناصورُ في الصندوق. ذراعاه سوداوان.",
+        "e": "🦖"
        }
       ],
-      "answer": 0
-     }
+      "title": "in, on, under"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u0-01-hello-05"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! خلّيك مرتّب: Be tidy!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "home",
+     "who": "girl",
+     "say": "لقيتها! شكراً سامي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🪆",
+      "t": "My doll!"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u0-01-hello-06"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وأنا بجهّز مقلمتي للمدرسة: pencil قلم رصاص، pencil case مقلمة، scissors مقص، eraser محّاية، pen قلم حبر، ruler مسطرة، و pencil sharpener برّاية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "📏 What's this?",
+      "options": [
+       {
+        "text": "ruler"
+       },
+       {
+        "text": "pen"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-hello-s3"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "✏️",
+        "w": "pencil",
+        "m": "قلمُ رصاص"
+       },
+       {
+        "e": "👝",
+        "w": "pencil case",
+        "m": "مقلمة"
+       },
+       {
+        "e": "✂️",
+        "w": "scissors",
+        "m": "مقصّ"
+       },
+       {
+        "e": "🧽",
+        "w": "eraser",
+        "m": "ممحاة"
+       },
+       {
+        "e": "🖊️",
+        "w": "pen",
+        "m": "قلمُ حبر"
+       },
+       {
+        "e": "📏",
+        "w": "ruler",
+        "m": "مسطرة"
+       },
+       {
+        "e": "🔧",
+        "w": "pencil sharpener",
+        "m": "مبراة"
+       }
+      ],
+      "title": "classroom objects"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u0-01-hello-07"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "المسطرة جوّا المقلمة، والقلم فوق الطاولة، والمقص تحت الكرسي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "The ruler is in the pencil case.",
+        "hl": [
+         "in"
+        ],
+        "m": "المسطرةُ في المقلمة.",
+        "e": "📏"
+       },
+       {
+        "t": "The pen is on the desk.",
+        "hl": [
+         "on"
+        ],
+        "m": "القلمُ على الطاولة.",
+        "e": "🖊️"
+       },
+       {
+        "t": "The scissors are under the chair.",
+        "hl": [
+         "under"
+        ],
+        "m": "المقصُّ تحتَ الكرسيّ.",
+        "e": "✂️"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u0-01-hello-08"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "وهاي صور العيلة: brother أخ، sister أخت، grandad سيدي، granny ستّي، uncle عمّي، aunt عمّتي، و cousin ابن عمّي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "👦",
+        "w": "brother",
+        "m": "أخ"
+       },
+       {
+        "e": "👧",
+        "w": "sister",
+        "m": "أخت"
+       },
+       {
+        "e": "👴",
+        "w": "grandad",
+        "m": "جدّ"
+       },
+       {
+        "e": "👵",
+        "w": "granny",
+        "m": "جدّة"
+       },
+       {
+        "e": "👨",
+        "w": "uncle",
+        "m": "عمّ"
+       },
+       {
+        "e": "👩",
+        "w": "aunt",
+        "m": "عمّة"
+       },
+       {
+        "e": "🧒",
+        "w": "cousin",
+        "m": "ابنُ العمّ"
+       }
+      ],
+      "title": "family"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u0-01-hello-09"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "ومنسأل: Who's this? مين هاد؟ ومنوصف: He's got للولد، و She's got للبنت، و I've got لحالي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "👴 Who's this?",
+      "options": [
+       {
+        "text": "It's my grandad."
+       },
+       {
+        "text": "It's my sister."
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-hello-s4"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Who's this? It's my uncle.",
+        "hl": [
+         "Who's",
+         "this?"
+        ],
+        "m": "مَن هذا؟ إنّه عمّي.",
+        "e": "👨"
+       },
+       {
+        "t": "He's got blue eyes.",
+        "hl": [
+         "He's",
+         "got"
+        ],
+        "m": "عيناه زرقاوان.",
+        "e": "🔵"
+       },
+       {
+        "t": "She's got green eyes.",
+        "hl": [
+         "She's",
+         "got"
+        ],
+        "m": "عيناها خضراوان.",
+        "e": "🟢"
+       },
+       {
+        "t": "My name is Layan. I've got brown hair.",
+        "hl": [
+         "I've",
+         "got"
+        ],
+        "m": "اسمي ليان. شعري بنّيّ.",
+        "e": "👧"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u0-01-hello-10"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وإجت بنت عمّي هدى، وشافت طيّارتي الورق الجديدة، واستأذنت بأدب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "Is this your kite? ✅",
+      "options": [
+       {
+        "text": "Yes, it is."
+       },
+       {
+        "text": "Thank you!"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-hello-s5"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "🧒",
+        "t": "Excuse me. What's this? Is this your kite?"
+       },
+       {
+        "e": "👦",
+        "t": "Yes, it is. It's my new kite.",
+        "r": true
+       },
+       {
+        "e": "🧒",
+        "t": "Can I play with it, please?"
+       },
+       {
+        "e": "👦",
+        "t": "Yes, of course. Let's play together.",
+        "r": true
+       },
+       {
+        "e": "🧒",
+        "t": "Thank you!"
+       }
+      ],
+      "title": "sharing your toys"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u0-01-hello-11"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "وبعد اللعب، كل لعبة بترجع عالصندوق. Be tidy!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📦",
+      "t": "Be tidy!"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u0-01-hello-12"
     }
    ]
   },
@@ -313,11 +938,27 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "1. Where's my doll? It's got red hair. Red hair! It's under the kite.\n2. Oh! It's a teddy. It's got blue eyes. Two blue eyes! It's on the shelf.\n3. It's got black arms. Two black arms! Oh! It's a dinosaur!\n4. It's Bo! It's in the box! And my doll!",
-   "title": "Where's my doll?",
-   "emoji": "🪆",
-   "say": "اسمع القصّة وركّز وين كل لعبة: 1. Where's my doll? It's got red hair. Red hair! It's under the kite. 2. Oh! It's a teddy. It's got blue eyes. Two blue eyes! It's on the shelf. 3. It's got black arms. Two black arms! Oh! It's a dinosaur! 4. It's Bo! It's in the box! And my doll!"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g2en2-hello-p1",
+    "prompt": "🦖 The dinosaur is in the box.",
+    "answer": true
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g2en2-hello-p2",
+    "prompt": "Complete.",
+    "sentence": "👨 ___ got blue eyes.",
+    "options": [
+     "He's",
+     "She's"
+    ],
+    "answer": 0
+   }
   },
   {
    "type": "question",
@@ -352,13 +993,6 @@
     "answer": 0,
     "id": "g2en2-hello-teddy"
    }
-  },
-  {
-   "type": "say",
-   "text": "Toys: kite, plane, yoyo, building set, action figure, teddy, doll, dinosaur.\nClassroom objects: pencil, pencil case, scissors, eraser, pen, ruler, pencil sharpener.",
-   "title": "Toys and classroom objects",
-   "emoji": "🎒",
-   "say": "نتذكّر الألعاب وأغراض الصفّ: Toys: kite, plane, yoyo, building set, action figure, teddy, doll, dinosaur. Classroom objects: pencil, pencil case, scissors, eraser, pen, ruler, pencil sharpener."
   },
   {
    "type": "question",
@@ -423,7 +1057,7 @@
     "pen": "The pen is on the desk.",
     "scissors": "The scissors are under the chair.",
     "teddy": "The teddy is on the shelf.",
-    "bo": "Bo is in the box.",
+    "bo": "The plane is in the box.",
     "doll": "The doll is under the kite."
    },
    "tasks": [
@@ -484,8 +1118,8 @@
     },
     {
      "id": "bo",
-     "e": "🤖",
-     "t": "Bo is in the box.",
+     "e": "✈️",
+     "t": "The plane is in the box.",
      "bin": "in"
     },
     {
@@ -496,13 +1130,6 @@
     }
    ],
    "caption": true
-  },
-  {
-   "type": "say",
-   "text": "Family: brother, aunt, cousin, sister, grandad, uncle.\nMy name is Huda. I've got brown hair.\nWho's this? It's my uncle. He's got blue eyes.",
-   "title": "Body parts and family",
-   "emoji": "👨‍👩‍👧",
-   "say": "نتذكّر العيلة وكيف نوصف: Family: brother, aunt, cousin, sister, grandad, uncle. My name is Huda. I've got brown hair. Who's this? It's my uncle. He's got blue eyes."
   },
   {
    "type": "question",
@@ -539,13 +1166,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "Excuse me. What's this? Is this your kite?\nYes, it is. It's my new kite.\nCan I play with it, please?\nYes, of course. Let's play together.\nThank you!",
-   "title": "English in action: sharing your toys",
-   "emoji": "🤝",
-   "say": "وكيف نستأذن بأدب، اسمع: Excuse me. What's this? Is this your kite? Yes, it is. It's my new kite. Can I play with it, please? Yes, of course. Let's play together. Thank you!"
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -575,12 +1195,6 @@
     "answer": 0,
     "id": "g2en2-hello-where"
    }
-  },
-  {
-   "type": "say",
-   "text": "برافو! تذكّر: خلّيك مرتّب، رجّع ألعابك عالصندوق. بالإنجليزي: Be tidy!",
-   "title": "Well done!",
-   "emoji": "🎉"
   },
   {
    "type": "say",
@@ -709,5 +1323,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

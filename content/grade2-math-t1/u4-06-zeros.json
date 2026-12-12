@@ -13,42 +13,249 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: الطرح من أعداد فيها أصفار",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: صندوق الدكّانة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "حصّالةُ الدكّان",
-     "say": "في صندوقِ الدكّانِ أربعُمئةِ قرش، دفعَ صاحبُه منها مئةً وسبعةً وعشرين. كم قرشاً بقي؟",
-     "emoji": "🏪",
-     "dialect": "jo"
-    },
-    {
-     "kind": "pv",
-     "pv": 400,
-     "say": "الآحادُ صفر، والعشراتُ صفر! آخذُ مئةً واحدةً وأحوّلُها إلى عشرِ عشرات.",
-     "dur": 4.2,
-     "text": "400"
-    },
-    {
-     "kind": "title",
-     "text": "مئة ← عشر عشرات ← عشرة آحاد",
-     "say": "فتصبحُ المئاتُ ثلاثاً، والعشراتُ عشراً. ثمّ آخذُ عشرةً من العشرات، فتصبحُ العشراتُ تسعاً، والآحادُ عشرة.",
-     "emoji": "🔄"
-    },
-    {
-     "kind": "col3",
-     "col3": {
-      "a": 400,
-      "b": 127,
-      "op": "-"
+     "set": "shop",
+     "who": "seller",
+     "say": "بالصندوق 400 قرش. وبدّي أرجّع للزبون 127 قرش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "💰",
+        "t": "400"
+       },
+       {
+        "e": "🪙",
+        "t": "127"
+       }
+      ]
      },
-     "say": "الآحاد: عشرة ناقص سبعة يساوي ثلاثة. العشرات: تسعة ناقص اثنين يساوي سبعة. المئات: ثلاثة ناقص واحد يساوي اثنين. الناتجُ مئتان وثلاثةٌ وسبعون.",
-     "dur": 10,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-06-zeros-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "الآحاد صفر، والعشرات صفر! من وين بنستلف؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-06-zeros-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "لازم نروح لعند المئات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-06-zeros-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! بـ400 ما في عشرات، فما منقدر ناخد عشرة مباشرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "400 = 4 مئات و 0 عشرات و 0 آحاد",
+       "لا عشراتَ أستلفُ منها!"
+      ],
+      "e": "0️⃣"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-06-zeros-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أوّل: منآخد مية ومنحوّلها لعشر عشرات. بعدين: منآخد عشرة ومنحوّلها لعشر آحاد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 11,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "① 1 مئة ← 10 عشرات",
+       "② 1 عشرة ← 10 آحاد",
+       "المئات 3 · العشرات 9 · الآحاد 10"
+      ],
+      "e": "🔄"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-06-zeros-05"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "يعني صار عنّا 3 مئات، و9 عشرات، و10 آحاد!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
      "stop": {
-      "id": "g2ma1-sub-zeros-v1",
       "type": "choice",
-      "prompt": "400 − 127 = ?",
+      "prompt": "بعدَ إعادةِ التجميعِ في 400: كم عشرةً تصبح؟",
+      "options": [
+       {
+        "text": "9"
+       },
+       {
+        "text": "10"
+       },
+       {
+        "text": "0"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-zero-f1"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-06-zeros-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "10 ناقص 7 تلاتة. 9 ناقص 2 سبعة. 3 ناقص 1 اتنين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 13,
+     "stop": {
+      "type": "choice",
+      "prompt": "400 − 127 = …",
       "options": [
        {
         "text": "273"
@@ -60,42 +267,242 @@
         "text": "383"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2ma1-zero-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "col3",
+       "col3": {
+        "a": 400,
+        "b": 127,
+        "op": "-"
+       }
+      },
+      "pal": 0,
+      "title": "400 − 127"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-06-zeros-07"
     },
     {
-     "kind": "col3",
-     "col3": {
-      "a": 605,
-      "b": 248,
-      "op": "-"
+     "set": "class",
+     "who": "teacher",
+     "say": "وهاي: 605 ناقص 248. العشرات صفر، فمنستلف من المئات أوّل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "col3",
+       "col3": {
+        "a": 605,
+        "b": 248,
+        "op": "-"
+       }
+      },
+      "pal": 0,
+      "title": "605 − 248"
      },
-     "say": "ستُّمئةٍ وخمسة ناقص مئتين وثمانيةٍ وأربعين: العشراتُ صفر، فأبدأُ من المئات. الناتجُ ثلاثُمئةٍ وسبعةٌ وخمسون.",
-     "dur": 10,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-06-zeros-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بابا كان معه 500 دينار، ودفع فاتورة الكهربا 268. كم ضلّ معه؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
      "stop": {
-      "id": "g2ma1-sub-zeros-v2",
       "type": "choice",
-      "prompt": "605 − 248 = ?",
+      "prompt": "500 − 268 = …",
       "options": [
        {
-        "text": "357"
+        "text": "232"
        },
        {
-        "text": "443"
+        "text": "368"
        },
        {
-        "text": "367"
+        "text": "242"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2ma1-zero-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "💡 500 − 268 = ؟"
+      ],
+      "e": "💡"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-06-zeros-09"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! الأصفار ما بتخوّفك بعد اليوم.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "وتحدّي: 1000 ناقص 1؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "1000 − 1 = 999"
+      ],
+      "e": "🧩"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-06-zeros-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: إذا ما في عشرات، منحوّل مية لعشر عشرات، وبعدين عشرة لعشر آحاد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "مئة ← 10 عشرات ← عشرة ← 10 آحاد"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-06-zeros-11"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "عمّو، بيضلّ بالصندوق 273 قرش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💰",
+      "t": "273"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-06-zeros-12"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "حسبتوها أسرع منّي! يعطيكم العافية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-06-zeros-13"
     }
    ]
   },
@@ -265,16 +672,20 @@
   },
   {
    "type": "say",
-   "text": "في صندوقِ الدكّانِ 400 قرش، دُفِعَ منها 127 قرشاً. كم قرشاً بقي؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🏪"
+   "title": "الطرحُ من الأصفار",
+   "text": "أحوّلُ مئةً إلى عشرات، ثمّ عشرةً إلى آحاد.",
+   "emoji": "0️⃣"
   },
   {
-   "type": "say",
-   "text": "إذا كان في العددِ الأوّلِ صفرٌ في منزلةِ العشرات، آخذُ 1 مئة وأحوّلُها إلى 10 عشرات، ثمّ آخذُ 1 عشرة وأحوّلُها إلى 10 آحاد. في الحاسبة: ألمسُ المئاتِ أوّلاً ثمّ العشرات.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "إذا كان في العددِ الأوّلِ صفرٌ في منزلةِ العشرات، آخذُ مئةً واحدةً وأحوّلُها إلى عشرِ عشرات، ثمّ آخذُ عشرةً واحدةً وأحوّلُها إلى عشرةِ آحاد. ألمسُ المئاتِ أوّلاً ثمّ العشرات."
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الطرح",
+    "a": 800,
+    "b": 346,
+    "op": "-",
+    "id": "g2ma1-zero-p1"
+   }
   },
   {
    "type": "question",
@@ -286,12 +697,6 @@
     "op": "-",
     "id": "g2ma1-sub-zeros-learn-1"
    }
-  },
-  {
-   "type": "say",
-   "text": "لماذا لا أستطيعُ أن آخذَ عشرةً مباشرةً من 400؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️"
   },
   {
    "type": "say",
@@ -376,7 +781,8 @@
    "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
    "title": "تَمارينُ إضافِيَّةٌ",
    "emoji": "⭐",
-   "dialect": "jo"
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
   },
   {
    "type": "question",
@@ -396,15 +802,9 @@
     "prompt": "أكمل",
     "answer": 999,
     "expr": "1000 − 1 = ?",
-    "id": "g2ma1-sub-zeros-ex-2"
+    "id": "g2ma1-sub-zeros-ex-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
   },
   {
    "type": "say",
@@ -524,7 +924,8 @@
      "prompt": "أكمل",
      "answer": 199,
      "expr": "200 − 1 = ?",
-     "id": "g2ma1-sub-zeros-quiz-5"
+     "id": "g2ma1-sub-zeros-quiz-5",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     }
    ]
   },
@@ -534,13 +935,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أعطي طفلي 5 أوراقٍ من فئةِ 100 (أو بطاقاتٍ تمثّلُها) ونمثّلُ دفعَ مبلغٍ مثلِ 268، ونرى كيف «نفكُّ» الورقة."
-  },
-  {
-   "type": "say",
-   "text": "برافو! الأصفار صارت سهلة.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

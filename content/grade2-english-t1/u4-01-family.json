@@ -13,102 +13,580 @@
    "emoji": "👨‍👩‍👧‍👦"
   },
   {
-   "type": "anim",
-   "title": "Video: Sami's family photo",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: شجرةُ عائلتي",
+   "shots": [
     {
-     "kind": "title",
-     "text": "A family photo",
-     "say": "شوف! هاي صورة عيلة Sami: This is Sami's family photo.",
-     "emoji": "🖼️",
-     "dialect": "jo"
+     "set": "home",
+     "who": "girl",
+     "say": "المعلّمة طلبت نعمل شجرة العيلة بالإنجليزي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🌳",
+      "t": "my family tree"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-01-family-01"
     },
     {
-     "kind": "word",
-     "emoji": "👴",
-     "text": "grandad",
-     "say": "مين هاد؟ Who's this? It's my grandad. هاد سيدي.",
+     "set": "home",
+     "who": "mom",
+     "say": "يلّا! وهاي صور العيلة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "hold"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🖼️",
+      "t": "family photos"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-01-family-02"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "granny ستّي، grandad سيدي، mum ماما، dad بابا، uncle عمّي أو خالي، aunt عمّتي أو خالتي، brother أخ، sister أخت، me أنا، و cousin ابن العمّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 28,
      "stop": {
-      "id": "g2en1-fam1-v1",
       "type": "choice",
-      "prompt": "👴 Who's this?",
+      "prompt": "👴 is my …",
       "options": [
        {
         "text": "grandad"
        },
        {
-        "text": "uncle"
+        "text": "brother"
        }
       ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "word",
-     "emoji": "👵",
-     "text": "granny",
-     "say": "وهاي؟ Who's this? It's my granny. هاي ستّي."
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "👩",
-       "text": "mum"
-      },
-      {
-       "emoji": "👨",
-       "text": "dad"
-      },
-      {
-       "emoji": "👦",
-       "text": "brother"
-      },
-      {
-       "emoji": "👧",
-       "text": "sister"
-      }
-     ],
-     "say": "Mum ماما، dad بابا، brother أخ، sister أخت."
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "🧔",
-       "text": "uncle"
-      },
-      {
-       "emoji": "👩‍🦱",
-       "text": "aunt"
-      },
-      {
-       "emoji": "🧒",
-       "text": "cousin"
-      }
-     ],
-     "say": "Uncle عمّ، aunt عمّة، cousin ابن العمّ.",
-     "stop": {
-      "id": "g2en1-fam1-v2",
-      "type": "choice",
-      "prompt": "🧒 is my …",
-      "options": [
+      "answer": 0,
+      "id": "g2en1-fam1-f1"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
        {
-        "text": "cousin"
+        "e": "👵",
+        "w": "granny",
+        "m": "جدّة"
        },
        {
-        "text": "granny"
+        "e": "👴",
+        "w": "grandad",
+        "m": "جدّ"
+       },
+       {
+        "e": "👩",
+        "w": "mum",
+        "m": "أمّ"
+       },
+       {
+        "e": "👨",
+        "w": "dad",
+        "m": "أب"
+       },
+       {
+        "e": "🧔",
+        "w": "uncle",
+        "m": "عمّ / خال"
+       },
+       {
+        "e": "👩‍🦱",
+        "w": "aunt",
+        "m": "عمّة / خالة"
+       },
+       {
+        "e": "👦",
+        "w": "brother",
+        "m": "أخ"
+       },
+       {
+        "e": "👧",
+        "w": "sister",
+        "m": "أخت"
+       },
+       {
+        "e": "🙋",
+        "w": "me",
+        "m": "أنا"
+       },
+       {
+        "e": "🧒",
+        "w": "cousin",
+        "m": "ابنُ العمّ"
        }
       ],
-      "answer": 0
-     }
+      "title": "my family"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-01-family-03"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! يلّا نرتّب العيلة.",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "home",
+     "who": "boy",
+     "say": "ليان، Who's this?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👴",
+      "t": "Who's this?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-01-family-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "Who's this? يعني مين هاد؟ والجواب: It's my grandad.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "🧔 Who's this?",
+      "options": [
+       {
+        "text": "It's my uncle."
+       },
+       {
+        "text": "It's my sister."
+       }
+      ],
+      "answer": 0,
+      "id": "g2en1-fam1-f2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Who's this?",
+        "hl": [
+         "Who's"
+        ],
+        "m": "مَن هذا؟",
+        "e": "❓"
+       },
+       {
+        "t": "It's my grandad.",
+        "hl": [
+         "my"
+        ],
+        "m": "إنّه جدّي.",
+        "e": "👴"
+       },
+       {
+        "t": "It's my cousin.",
+        "hl": [
+         "my"
+        ],
+        "m": "إنّه ابنُ عمّي.",
+        "e": "🧒"
+       }
+      ],
+      "title": "Who's this?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-01-family-05"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ليان وسامي بيلعبوا بالصور.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 17,
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "Who's this?",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "It's my granny."
+       },
+       {
+        "e": "👧",
+        "t": "Who's this?",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "It's my aunt."
+       },
+       {
+        "e": "👧",
+        "t": "And who's this?",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "It's me!"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-01-family-06"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "And this is my sister, Layan!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👧",
+      "t": "my sister"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "👧 Layan is Sami's …",
+      "options": [
+       {
+        "text": "sister"
+       },
+       {
+        "text": "brother"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en1-fam1-f3"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-01-family-07"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "بالشجرة: he للرجل والولد، و she للمرأة والبنت.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "👵 granny is …",
+      "options": [
+       {
+        "text": "she"
+       },
+       {
+        "text": "he"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en1-fam1-f4"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "👨",
+        "t": "he"
+       },
+       {
+        "e": "👩",
+        "t": "she"
+       }
+      ],
+      "items": [
+       {
+        "e": "👴",
+        "t": "grandad",
+        "b": 0
+       },
+       {
+        "e": "👵",
+        "t": "granny",
+        "b": 1
+       },
+       {
+        "e": "👨",
+        "t": "dad",
+        "b": 0
+       },
+       {
+        "e": "👩",
+        "t": "mum",
+        "b": 1
+       },
+       {
+        "e": "🧔",
+        "t": "uncle",
+        "b": 0
+       },
+       {
+        "e": "👩‍🦱",
+        "t": "aunt",
+        "b": 1
+       },
+       {
+        "e": "👦",
+        "t": "brother",
+        "b": 0
+       },
+       {
+        "e": "👧",
+        "t": "sister",
+        "b": 1
+       }
+      ],
+      "title": "he or she?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-01-family-08"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "خلصت شجرة العيلة! It's my family!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🌳",
+      "t": "my family"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-01-family-09"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "تاني يوم بالصفّ: Who's this? It's my cousin, Zaid!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🧒",
+      "t": "It's my cousin."
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u4-01-family-10"
     }
    ]
   },
@@ -302,11 +780,61 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "granny 👵   grandad 👴   mum 👩   dad 👨   uncle 🧔\naunt 👩‍🦱   brother 👦   sister 👧   me 🙋   cousin 🧒",
-   "title": "My family",
-   "emoji": "👪",
-   "say": "أفراد العيلة: granny ستّي، grandad سيدي، mum ماما، dad بابا، uncle عمّي أو خالي، aunt عمّتي أو خالتي، brother أخ، sister أخت، me أنا، cousin ابن العمّ."
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "👨 Who's this?",
+    "options": [
+     {
+      "text": "It's my dad."
+     },
+     {
+      "text": "It's my aunt."
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-fam1-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "id": "g2en1-fam1-p2",
+    "prompt": "he or she?",
+    "bins": [
+     {
+      "e": "👨",
+      "t": "he"
+     },
+     {
+      "e": "👩",
+      "t": "she"
+     }
+    ],
+    "items": [
+     {
+      "e": "👦",
+      "t": "brother",
+      "b": 0
+     },
+     {
+      "e": "👧",
+      "t": "sister",
+      "b": 1
+     },
+     {
+      "e": "👴",
+      "t": "grandad",
+      "b": 0
+     },
+     {
+      "e": "👩‍🦱",
+      "t": "aunt",
+      "b": 1
+     }
+    ]
+   }
   },
   {
    "type": "question",
@@ -341,13 +869,6 @@
     "answer": 0,
     "id": "g2en1-fam1-uncle"
    }
-  },
-  {
-   "type": "say",
-   "text": "Who's this? — It's my grandad.\nWho's this? — It's my cousin.",
-   "title": "Who's this?",
-   "emoji": "❓",
-   "say": "بنسأل: Who's this? يعني مين هاد؟ والجواب: It's my grandad. اسمع: Who's this? — It's my grandad. Who's this? — It's my cousin."
   },
   {
    "type": "question",
@@ -484,12 +1005,6 @@
   },
   {
    "type": "say",
-   "text": "ممتاز! ارسم عيلتك وقول: It's my …",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -502,6 +1017,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g2-english-t1-u4-01-family-pop0",
     "rounds": [
+     {
+      "q": "👨 Who's this?",
+      "options": [
+       "It's my dad.",
+       "It's my aunt."
+      ],
+      "answer": 0
+     },
      {
       "q": "👵 Who's this?",
       "options": [
@@ -531,14 +1054,6 @@
       "options": [
        "aunt",
        "uncle"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "👨 He's my …",
-      "options": [
-       "dad",
-       "mum"
       ],
       "answer": 0
      }
@@ -571,46 +1086,6 @@
      ]
     ],
     "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g2-english-t1-u4-01-family-spell2",
-    "lang": "en",
-    "words": [
-     {
-      "w": "grandad",
-      "e": "👴"
-     },
-     {
-      "w": "granny",
-      "e": "👵"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g2-english-t1-u4-01-family-sayit3",
-    "lang": "en",
-    "items": [
-     {
-      "t": "grandad",
-      "e": "👴"
-     },
-     {
-      "t": "granny",
-      "e": "👵"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {
@@ -682,5 +1157,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

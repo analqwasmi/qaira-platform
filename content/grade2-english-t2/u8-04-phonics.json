@@ -14,90 +14,593 @@
    "emoji": "🔤"
   },
   {
-   "type": "anim",
-   "title": "Video: Phonics and unusual homes",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: كتابُ البيوت الغريبة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "oo",
-     "say": "يلّا نسمع صوت oo: Let's listen to oo!",
-     "emoji": "🔤",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "girl",
+     "say": "I'm in my bedroom. I'm reading a book. There's the moon! Look!",
+     "cast": [
       {
-       "emoji": "🌙",
-       "text": "moon"
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
       },
       {
-       "emoji": "🛏️",
-       "text": "bedroom"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "👀",
-       "text": "look"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
       },
       {
-       "emoji": "📕",
-       "text": "book"
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
-     "say": "oo: moon, bedroom, look, book.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🌙",
+      "t": "There's the moon!"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-04-phonics-01"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "سمعتي صوت oo؟ مرّة طويل متل moon و bedroom، ومرّة قصير متل look و book.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
      "stop": {
-      "id": "g2en2-hm4-v1",
       "type": "choice",
-      "prompt": "🌙 moon has got …",
+      "prompt": "📕 book has got …",
       "options": [
        {
-        "text": "oo"
+        "text": "short oo"
        },
        {
-        "text": "or"
+        "text": "long oo"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2en2-hm4-s1"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "long oo: moon, bedroom",
+        "hl": [
+         "moon,",
+         "bedroom"
+        ],
+        "e": "🌙"
+       },
+       {
+        "t": "short oo: look, book",
+        "hl": [
+         "look,",
+         "book"
+        ],
+        "e": "📕"
+       },
+       {
+        "t": "The girl is in the bedroom. She's reading a book.",
+        "hl": [
+         "bedroom.",
+         "book."
+        ],
+        "m": "البنتُ في غرفةِ النوم. إنّها تقرأُ كتاباً.",
+        "e": "👧"
+       }
+      ],
+      "title": "oo"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-04-phonics-02"
     },
     {
-     "kind": "title",
-     "text": "A tent in Wadi Rum",
-     "say": "غرفة نوم بخيمة بوادي رم: This bedroom is in a tent. There are tents in Wadi Rum.",
-     "emoji": "⛺"
+     "set": "home",
+     "who": "mom",
+     "say": "moon و bedroom و food و zoo فيهم oo طويلة، و book و look و cook و foot فيهم oo قصيرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🔤",
+        "t": "long oo"
+       },
+       {
+        "e": "🔤",
+        "t": "short oo"
+       }
+      ],
+      "items": [
+       {
+        "e": "🌙",
+        "t": "moon",
+        "b": 0
+       },
+       {
+        "e": "📕",
+        "t": "book",
+        "b": 1
+       },
+       {
+        "e": "🛏️",
+        "t": "bedroom",
+        "b": 0
+       },
+       {
+        "e": "👀",
+        "t": "look",
+        "b": 1
+       },
+       {
+        "e": "🍲",
+        "t": "food",
+        "b": 0
+       },
+       {
+        "e": "🧑‍🍳",
+        "t": "cook",
+        "b": 1
+       },
+       {
+        "e": "🦁",
+        "t": "zoo",
+        "b": 0
+       },
+       {
+        "e": "🦶",
+        "t": "foot",
+        "b": 1
+       }
+      ],
+      "title": "Long oo or short oo?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-04-phonics-03"
     },
     {
-     "kind": "title",
-     "text": "A cave in Petra",
-     "say": "بيت بكهف بالبترا: This home is in a cave in Petra.",
-     "emoji": "🕳️",
+     "set": "home",
+     "who": "girl",
+     "say": "كتابي عن بيوت غريبة! تعالوا شوفوا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📖",
+      "t": "Unusual homes"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-04-phonics-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "بيوت غريبة: خيمة بوادي رم، بيت فوق شجرة، بيت بمغارة بالبترا، غرفة سفرة على قارب، وبيت بضانا بين الشجر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
      "stop": {
-      "id": "g2en2-hm4-v2",
       "type": "choice",
-      "prompt": "The cave home is in …",
+      "prompt": "⛵ This dining room is on a …",
       "options": [
        {
-        "text": "Petra"
+        "text": "boat"
        },
        {
-        "text": "Dana"
+        "text": "tree"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2en2-hm4-s2"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "⛺",
+        "t": "a tent",
+        "s": "Wadi Rum"
+       },
+       {
+        "e": "🌳",
+        "t": "a tree home",
+        "s": "two chairs"
+       },
+       {
+        "e": "🪨",
+        "t": "a cave",
+        "s": "Petra"
+       },
+       {
+        "e": "⛵",
+        "t": "a boat",
+        "s": "a dining room"
+       },
+       {
+        "e": "🍃",
+        "t": "a house",
+        "s": "Dana, Jordan"
+       }
+      ],
+      "cols": 5,
+      "title": "Unusual homes"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-04-phonics-05"
     },
     {
-     "kind": "title",
-     "text": "Trees and boats",
-     "say": "بيت على شجرة! وغرفة سفرة على قارب! This home is in a tree! This dining room is on a boat!",
-     "emoji": "🌳"
+     "set": "home",
+     "who": "mom",
+     "say": "اقرئيلنا عنهم يا ليان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "🌳 This home is in a …",
+      "options": [
+       {
+        "text": "tree"
+       },
+       {
+        "text": "cave"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-hm4-s3"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "This bedroom is in a tent. Can you see the bed and the lamp?",
+        "hl": [
+         "tent."
+        ],
+        "m": "غرفةُ النومِ هذه في خيمة.",
+        "e": "⛺"
+       },
+       {
+        "t": "This home is in a tree! This is the living room.",
+        "hl": [
+         "tree!"
+        ],
+        "m": "هذا البيتُ فوقَ شجرة!",
+        "e": "🌳"
+       },
+       {
+        "t": "This home is in a cave in Petra. It is the bedroom, too.",
+        "hl": [
+         "cave",
+         "Petra."
+        ],
+        "m": "هذا البيتُ في كهفٍ في البترا.",
+        "e": "🪨"
+       },
+       {
+        "t": "This dining room is on a boat. There's a table and two chairs.",
+        "hl": [
+         "boat."
+        ],
+        "m": "غرفةُ الطعامِ هذه على قارب.",
+        "e": "⛵"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-04-phonics-06"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! يلّا نعمل كتاب الصفّ: Make a class book!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "home",
+     "who": "boy",
+     "say": "وأنا بحبّ بيت ضانا: Look at the trees and leaves! بس بدّي بيت فوق شجرة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍃",
+      "t": "Dana, Jordan"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-04-phonics-07"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "ومشروع الصفّ: كتاب البيوت الغريبة. منختار بيت، منلاقي صور أو منرسم، منكتب، منحكي للصفّ، ومنعمل الكتاب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "prop": {
+      "kind": "path",
+      "items": [
+       {
+        "e": "🏠",
+        "t": "Choose an unusual home."
+       },
+       {
+        "e": "🖍️",
+        "t": "Find photos or draw a picture."
+       },
+       {
+        "e": "✍️",
+        "t": "Write: This is … It's in …"
+       },
+       {
+        "e": "🗣️",
+        "t": "Tell the class."
+       },
+       {
+        "e": "📖",
+        "t": "Make a class book."
+       }
+      ],
+      "title": "Project: a class book"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-04-phonics-08"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وهاي صفحتي بالكتاب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "This is a tent. It's in Wadi Rum.",
+        "hl": [
+         "It's",
+         "in"
+        ],
+        "m": "هذه خيمة. إنّها في وادي رم.",
+        "e": "⛺"
+       },
+       {
+        "t": "This is the bedroom.",
+        "hl": [
+         "bedroom."
+        ],
+        "m": "هذه غرفةُ النوم.",
+        "e": "🛏️"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-04-phonics-09"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "صفحة حلوة! وإنتو، أي بيت غريب عجبكم؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📖",
+      "t": "our class book"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-04-phonics-10"
     }
    ]
   },
@@ -238,11 +741,27 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "oo: moon, bedroom (long oo); look, book (short oo)\nThe girl is in the bedroom. She's reading a book. There's the moon! Look!",
-   "title": "Phonics",
-   "emoji": "🔤",
-   "say": "صوت oo أحياناً طويل «أوو» زي moon و bedroom، وأحياناً قصير زي look و book. اسمع: oo: moon, bedroom (long oo); look, book (short oo). The girl is in the bedroom. She's reading a book. There's the moon! Look!"
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g2en2-hm4-p1",
+    "prompt": "Complete the word.",
+    "sentence": "🌙 m___n",
+    "options": [
+     "oo",
+     "ai"
+    ],
+    "answer": 0
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g2en2-hm4-p2",
+    "prompt": "There are tents in Wadi Rum.",
+    "answer": true
+   }
   },
   {
    "type": "lab",
@@ -336,13 +855,6 @@
    "caption": true
   },
   {
-   "type": "say",
-   "text": "This bedroom is in a tent. There are tents in Wadi Rum. Can you see the bed and the lamp?\nThis home is in a tree! This is the living room. Can you see two chairs?\nThis home is in a cave in Petra. This is the living room. It is the bedroom, too.\nThis dining room is on a boat. There's a table and two chairs.\nThis is a house in Dana, Jordan. Look at the trees and leaves!",
-   "title": "Unusual homes",
-   "emoji": "⛺",
-   "say": "بيوت غريبة، منها بالأردن: خيمة بوادي رم، وكهف بالبترا، وبيت بضانا. اسمع: This bedroom is in a tent. There are tents in Wadi Rum. Can you see the bed and the lamp? This home is in a tree! This is the living room. Can you see two chairs? This home is in a cave in Petra. This is the living room. It is the bedroom, too. This dining room is on a boat. There's a table and two chairs. This is a house in Dana, Jordan. Look at the trees and leaves!"
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -414,19 +926,6 @@
     ],
     "id": "g2en2-hm4-match"
    }
-  },
-  {
-   "type": "say",
-   "text": "Project: Make a class book.\n1. Choose an unusual home in your town or country. 2. Find photos or draw a picture.\n3. Write: This is … It's in … This is the … 4. Tell the class. 5. Make a class book about unusual homes.",
-   "title": "Project",
-   "emoji": "🎨",
-   "say": "مشروع: كتاب الصفّ عن البيوت الغريبة. اسمع الخطوات: Project: Make a class book. 1. Choose an unusual home in your town or country. 2. Find photos or draw a picture. 3. Write: This is … It's in … This is the … 4. Tell the class. 5. Make a class book about unusual homes."
-  },
-  {
-   "type": "say",
-   "text": "رائع! أي بيت غريب عجبك؟",
-   "title": "Well done!",
-   "emoji": "🎉"
   },
   {
    "type": "say",
@@ -578,5 +1077,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

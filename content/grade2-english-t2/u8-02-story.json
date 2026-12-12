@@ -9,79 +9,573 @@
  "steps": [
   {
    "type": "say",
-   "text": "أهلاً! فريق المساعدين لقوا خريطة. معقول كنز؟ يلّا نسمع.",
+   "text": "أهلاً! ليان وسامي لقوا خريطة. معقول كنز؟ يلّا نشوف.",
    "title": "Story time",
    "emoji": "🗺️"
   },
   {
-   "type": "anim",
-   "title": "Video: The hidden treasure",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: كبسولةُ ماما",
+   "shots": [
     {
-     "kind": "title",
-     "text": "The hidden treasure",
-     "say": "يلّا نسمع القصّة: Let's listen to the story!",
-     "emoji": "🗺️",
-     "dialect": "jo"
-    },
-    {
-     "kind": "title",
-     "text": "Is Laila at home?",
-     "say": "Laila بالبيت؟ آه، هي بالصالون: Is Laila at home? Yes, she is. She's in the living room.",
-     "emoji": "🛋️",
-     "stop": {
-      "id": "g2en2-hm2-v1",
-      "type": "choice",
-      "prompt": "Where's Laila?",
-      "options": [
+     "set": "home",
+     "who": "mom",
+     "say": "رنّ الجرس… هاي هدى بنت عمّ ليان وسامي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "chat",
+      "items": [
        {
-        "text": "in the living room"
+        "e": "🧒",
+        "t": "Hello. Is Layan at home?"
        },
        {
-        "text": "in the garage"
-       }
-      ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "title",
-     "text": "A map!",
-     "say": "خريطة! عرفت، كنز! It's a map! I know! It's treasure!",
-     "emoji": "🗺️"
-    },
-    {
-     "kind": "title",
-     "text": "In the garden",
-     "say": "يعني الكنز تحت المرجوحة: So the treasure is under the swing!",
-     "emoji": "🌳"
-    },
-    {
-     "kind": "title",
-     "text": "A time capsule",
-     "say": "طلع مش كنز، طلعت كبسولة زمن فيها أغراض من زمان: It isn't treasure. It's a time capsule! How interesting!",
-     "emoji": "⏳",
-     "stop": {
-      "id": "g2en2-hm2-v2",
-      "type": "choice",
-      "prompt": "What's in the box?",
-      "options": [
-       {
-        "text": "things from the past"
+        "e": "👩",
+        "t": "Yes, she is. She's in the living room.",
+        "r": true
        },
        {
-        "text": "a cat"
+        "e": "🧒",
+        "t": "Thank you."
        }
       ],
-      "answer": 0
-     }
+      "title": "Is Layan at home?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-02-story-01"
     },
     {
-     "kind": "title",
-     "text": "Be curious",
-     "say": "شاطر! خلّيك فضولي: Be curious!",
-     "emoji": "🔍",
-     "dialect": "jo"
+     "set": "home",
+     "who": "boy",
+     "say": "Hi, Huda! Layan? She's in the bedroom. She's tidying up. Come up here!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "wave",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "stop": {
+      "type": "choice",
+      "prompt": "What's Layan doing?",
+      "options": [
+       {
+        "text": "She's tidying up."
+       },
+       {
+        "text": "She's eating."
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-hm2-s1"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-02-story-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "تعالوا شوفوا شو لقيت بالخزانة! It's a map!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🗺️",
+      "t": "It's a map!"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-02-story-03"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "And look at this. صورة قديمة لبنت! Who is she?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🖼️",
+      "t": "Who is she?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-02-story-04"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "I don't know, but she's in my garden! I know! It's treasure! And it's in the garden!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "Where's the treasure?",
+      "options": [
+       {
+        "text": "in the garden"
+       },
+       {
+        "text": "in the kitchen"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-hm2-s2"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-02-story-05"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "Let's find it! What's in this box? يلّا نقرا الخريطة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "hold"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🗺️",
+      "t": "Let's find it!"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-02-story-06"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "الخريطة بتقول: شجرة الليمون، البيت، والكراج… والكنز تحت المرجوحة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "🍋 This is the lemon …",
+      "options": [
+       {
+        "text": "tree"
+       },
+       {
+        "text": "garage"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-hm2-s3"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "This is the lemon tree.",
+        "hl": [
+         "lemon",
+         "tree."
+        ],
+        "m": "هذه شجرةُ الليمون.",
+        "e": "🍋"
+       },
+       {
+        "t": "This is the house… and this is the garage.",
+        "hl": [
+         "house…",
+         "garage."
+        ],
+        "m": "هذا البيت… وهذا المِرْآب.",
+        "e": "🏠"
+       },
+       {
+        "t": "So the treasure is under the swing!",
+        "hl": [
+         "under",
+         "swing!"
+        ],
+        "m": "إذن الكنزُ تحتَ الأرجوحة!",
+        "e": "🛝"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-02-story-07"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "Dad is helping, too! Look!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⛏️"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-02-story-08"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "Oh! It isn't treasure. It's a box with things from the past.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📦",
+      "t": "things from the past"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-02-story-09"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "Yes. It's a time capsule! How interesting! وهاي البنت بالصورة… هي ماما وهي صغيرة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⏳",
+      "t": "a time capsule"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-02-story-10"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "بالكبسولة أشياء من الماضي: صورة قديمة، وقرش قديم، ورسالة قديمة. ومن اليوم منحطّ تابلت ورسمة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "✉️ an old letter is …",
+      "options": [
+       {
+        "text": "from the past"
+       },
+       {
+        "text": "from today"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-hm2-s4"
+     },
+     "prop": {
+      "kind": "then",
+      "a": "from the past",
+      "b": "from today",
+      "title": "Old or new?",
+      "items": [
+       {
+        "e": "🖼️",
+        "t": "an old photo",
+        "k": 0
+       },
+       {
+        "e": "📱",
+        "t": "a tablet",
+        "k": 1
+       },
+       {
+        "e": "🪙",
+        "t": "an old coin",
+        "k": 0
+       },
+       {
+        "e": "🖍️",
+        "t": "my drawing",
+        "k": 1
+       },
+       {
+        "e": "✉️",
+        "t": "an old letter",
+        "k": 0
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-02-story-11"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "صحيح، هاي أنا! خلّيكم فضوليّين واسألوا عن الماضي. Be curious!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🔍",
+      "t": "Be curious."
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-02-story-12"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "يلّا نعمل كبسولة زمن إلنا! شو منحطّ فيها؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⏳",
+      "t": "our time capsule"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-02-story-13"
     }
    ]
   },
@@ -275,24 +769,36 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "1. Hello. Is Laila at home? Yes, she is. She's in the living room. Thank you.\n2. Hi, Sami. Where's Laila? She's in the bedroom. She's tidying up. Come up here!\n3. It's a map! Yes. And look at this. I know! It's treasure!\n4. Who is she? I don't know, but she's in my garden! Yes! And it's in the garden! Let's find it! What's in this box?",
-   "title": "The hidden treasure (1)",
-   "emoji": "📦",
-   "say": "اسمع القصّة بالإنجليزي، والصور بتساعدك تفهم: 1. Hello. Is Laila at home? Yes, she is. She's in the living room. Thank you. 2. Hi, Sami. Where's Laila? She's in the bedroom. She's tidying up. Come up here! 3. It's a map! Yes. And look at this. I know! It's treasure! 4. Who is she? I don't know, but she's in my garden! Yes! And it's in the garden! Let's find it! What's in this box?"
-  },
-  {
-   "type": "say",
-   "text": "6. This is the lemon tree. This is the house… and this is the garage. So the treasure is under the swing!\n7. Bo and Atomic are helping, too. Look!\n8. Oh! It isn't treasure. It's a box with things from the past. Yes. It's a time capsule! How interesting!",
-   "title": "The hidden treasure (2)",
-   "emoji": "⏳",
-   "say": "وكمّلت القصّة: 6. This is the lemon tree. This is the house… and this is the garage. So the treasure is under the swing! 7. Bo and Atomic are helping, too. Look! 8. Oh! It isn't treasure. It's a box with things from the past. Yes. It's a time capsule! How interesting!"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g2en2-hm2-p1",
+    "prompt": "The time capsule is under the swing.",
+    "answer": true
+   }
   },
   {
    "type": "question",
    "q": {
     "type": "choice",
-    "prompt": "Where's Laila in frame 2?",
+    "prompt": "🪙 an old coin is …",
+    "options": [
+     {
+      "text": "from the past"
+     },
+     {
+      "text": "from today"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-hm2-p2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Where's Layan? She's tidying up.",
     "options": [
      {
       "text": "in the bedroom"
@@ -352,12 +858,6 @@
     ],
     "id": "g2en2-hm2-order"
    }
-  },
-  {
-   "type": "say",
-   "text": "العبرة: خلّيك فضولي، اسأل وتعرّف عالماضي. بالإنجليزي: Be curious.",
-   "title": "Be curious",
-   "emoji": "🔍"
   },
   {
    "type": "lab",
@@ -431,12 +931,6 @@
   },
   {
    "type": "say",
-   "text": "ممتاز! اعمل كبسولة زمن، شو بتحطّ فيها؟ احكي لأصحابك.",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -450,7 +944,15 @@
     "id": "gm-g2-english-t2-u8-02-story-pop0",
     "rounds": [
      {
-      "q": "Where's Laila in frame 2?",
+      "q": "🪙 an old coin is …",
+      "options": [
+       "from the past",
+       "from today"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Where's Layan? She's tidying up.",
       "options": [
        "in the bedroom",
        "in the kitchen"
@@ -466,7 +968,7 @@
       "answer": 0
      },
      {
-      "q": "Is Laila at home?",
+      "q": "Is Layan at home?",
       "options": [
        "Yes, she is.",
        "It's a map."
@@ -478,14 +980,6 @@
       "options": [
        "swing",
        "bed"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "Be ___.",
-      "options": [
-       "curious",
-       "sad"
       ],
       "answer": 0
      }
@@ -500,7 +994,7 @@
    "questions": [
     {
      "type": "choice",
-     "prompt": "Is Laila at home?",
+     "prompt": "Is Layan at home?",
      "options": [
       {
        "text": "Yes, she is."
@@ -562,5 +1056,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

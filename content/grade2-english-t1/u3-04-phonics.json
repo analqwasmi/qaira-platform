@@ -13,37 +13,135 @@
    "emoji": "🔤"
   },
   {
-   "type": "anim",
-   "title": "Video: In the park",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: نحلةٌ على الشجرة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "In the park",
-     "say": "يلّا نروح عالحديقة ونتحرّك: Let's go to the park and move!",
-     "emoji": "🏞️",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "park",
+     "who": "dad",
+     "say": "وصلنا الحديقة بالسيّارة! Let's go to the park and move!",
+     "cast": [
       {
-       "emoji": "🦶",
-       "text": "feet"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🦵",
-       "text": "knees"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🌳",
-       "text": "tree"
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
       }
      ],
-     "say": "صوت إي: ee, feet. ee, knees. ee, tree.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🚗",
+      "t": "the car"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u3-04-phonics-01"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "بابا، Look! A bee in the tree! نحلة على الشجرة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🐝",
+        "t": "bee"
+       },
+       {
+        "e": "🌳",
+        "t": "tree"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u3-04-phonics-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "bee و tree… نفس الصوت!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u3-04-phonics-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "صحّ! صوت ee طويل متل «إي»: feet, knees, tree, bee.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 13,
      "stop": {
-      "id": "g2en1-body4-v1",
       "type": "choice",
-      "prompt": "🦶 feet has …",
+      "prompt": "🐝 bee has …",
       "options": [
        {
         "text": "ee"
@@ -52,30 +150,65 @@
         "text": "ar"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2en1-body4-f1"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🦶",
+        "w": "feet",
+        "m": "ee"
+       },
+       {
+        "e": "🦵",
+        "w": "knees",
+        "m": "ee"
+       },
+       {
+        "e": "🌳",
+        "w": "tree",
+        "m": "ee"
+       },
+       {
+        "e": "🐝",
+        "w": "bee",
+        "m": "ee"
+       }
+      ],
+      "title": "ee"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u3-04-phonics-04"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "park",
+     "who": "dad",
+     "say": "وصوت ar متل «آر»: arms, park, car, star.",
+     "cast": [
       {
-       "emoji": "💪",
-       "text": "arms"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🏞️",
-       "text": "park"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "⭐",
-       "text": "star"
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
       }
      ],
-     "say": "صوت آر: ar, arms. ar, park. ar, star.",
+     "dur": 13,
      "stop": {
-      "id": "g2en1-body4-v2",
       "type": "choice",
-      "prompt": "💪 arms has …",
+      "prompt": "🏞️ park has …",
       "options": [
        {
         "text": "ar"
@@ -84,21 +217,339 @@
         "text": "ee"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2en1-body4-f2"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "💪",
+        "w": "arms",
+        "m": "ar"
+       },
+       {
+        "e": "🏞️",
+        "w": "park",
+        "m": "ar"
+       },
+       {
+        "e": "🚗",
+        "w": "car",
+        "m": "ar"
+       },
+       {
+        "e": "⭐",
+        "w": "star",
+        "m": "ar"
+       }
+      ],
+      "title": "ar"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u3-04-phonics-05"
     },
     {
-     "kind": "title",
-     "text": "Tongue twister",
-     "say": "يلّا نقولها ونعمل الحركات: In the park I touch my feet, stretch my arms and bend my knees!",
-     "emoji": "👅"
+     "set": "park",
+     "who": "girl",
+     "say": "سيّارة بابا car، والحديقة park: ar، ar!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🚗",
+        "t": "car"
+       },
+       {
+        "e": "🏞️",
+        "t": "park"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u3-04-phonics-06"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! يلّا نصنّف الأصوات.",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "park",
+     "who": "dad",
+     "say": "يلّا نصنّف: ee ولّا ar؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🐝",
+        "t": "ee"
+       },
+       {
+        "e": "⭐",
+        "t": "ar"
+       }
+      ],
+      "items": [
+       {
+        "e": "🦶",
+        "t": "feet",
+        "b": 0
+       },
+       {
+        "e": "💪",
+        "t": "arms",
+        "b": 1
+       },
+       {
+        "e": "🦵",
+        "t": "knees",
+        "b": 0
+       },
+       {
+        "e": "🏞️",
+        "t": "park",
+        "b": 1
+       },
+       {
+        "e": "🌳",
+        "t": "tree",
+        "b": 0
+       },
+       {
+        "e": "🚗",
+        "t": "car",
+        "b": 1
+       },
+       {
+        "e": "🐝",
+        "t": "bee",
+        "b": 0
+       },
+       {
+        "e": "⭐",
+        "t": "star",
+        "b": 1
+       }
+      ],
+      "title": "ee or ar?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u3-04-phonics-07"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "وهلّق جملة سريعة مع حركات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u3-04-phonics-08"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "In the park I touch my feet, stretch my arms and bend my knees!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "… stretch my arms and bend my …",
+      "options": [
+       {
+        "text": "knees"
+       },
+       {
+        "text": "star"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en1-body4-f3"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "In the park",
+        "hl": [
+         "park"
+        ],
+        "m": "في الحديقة",
+        "e": "🏞️"
+       },
+       {
+        "t": "I touch my feet,",
+        "hl": [
+         "feet,"
+        ],
+        "m": "ألمسُ قدميّ",
+        "e": "🦶"
+       },
+       {
+        "t": "stretch my arms",
+        "hl": [
+         "arms"
+        ],
+        "m": "أمدُّ ذراعيّ",
+        "e": "💪"
+       },
+       {
+        "t": "and bend my knees!",
+        "hl": [
+         "knees!"
+        ],
+        "m": "وأثني ركبتيّ!",
+        "e": "🦵"
+       }
+      ],
+      "title": "tongue twister"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u3-04-phonics-09"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "In the park I touch my feet, stretch my arms and bend my knees!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u3-04-phonics-10"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "صار الليل. Look! A star!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⭐",
+      "t": "a star"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "⭐ A star! What's the sound?",
+      "options": [
+       {
+        "text": "ar"
+       },
+       {
+        "text": "ee"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en1-body4-f4"
+     },
+     "night": "blue",
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u3-04-phonics-11"
     }
    ]
   },
@@ -267,11 +718,53 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "ee: feet 🦶, knees 🦵, tree 🌳, bee 🐝\nar: arms 💪, park 🏞️, car 🚗, star ⭐",
-   "title": "Phonics: ee and ar",
-   "emoji": "🔤",
-   "say": "صوت ee طويل زي «إي»: feet, knees, tree, bee. وصوت ar زي «آر»: arms, park, car, star."
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "id": "g2en1-body4-p1",
+    "prompt": "ee or ar?",
+    "bins": [
+     {
+      "e": "🐝",
+      "t": "ee"
+     },
+     {
+      "e": "⭐",
+      "t": "ar"
+     }
+    ],
+    "items": [
+     {
+      "e": "🦶",
+      "t": "feet",
+      "b": 0
+     },
+     {
+      "e": "🚗",
+      "t": "car",
+      "b": 1
+     },
+     {
+      "e": "🌳",
+      "t": "tree",
+      "b": 0
+     },
+     {
+      "e": "💪",
+      "t": "arms",
+      "b": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g2en1-body4-p2",
+    "prompt": "🦵 knees has the sound ee.",
+    "answer": true
+   }
   },
   {
    "type": "question",
@@ -398,13 +891,6 @@
    ]
   },
   {
-   "type": "say",
-   "text": "In the park I touch my feet, stretch my arms and bend my knees!",
-   "title": "Tongue twister",
-   "emoji": "👅",
-   "say": "جملة سريعة مع حركات، جرّب: In the park I touch my feet, stretch my arms and bend my knees!"
-  },
-  {
    "type": "question",
    "q": {
     "type": "order",
@@ -455,12 +941,6 @@
     ],
     "id": "g2en1-body4-pd"
    }
-  },
-  {
-   "type": "say",
-   "text": "ممتاز! قول الجملة واعمل الحركات.",
-   "title": "Well done!",
-   "emoji": "🎉"
   },
   {
    "type": "say",
@@ -616,5 +1096,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

@@ -13,61 +13,350 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: تقريب الأعداد",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: فاتورة العيد",
+   "shots": [
     {
-     "kind": "title",
-     "text": "كم ديناراً تقريباً؟",
-     "say": "اشترت أسرةُ سليمٍ ملابسَ بمبلغِ مئةٍ وسبعةٍ وأربعين ديناراً. كم ديناراً دفعت تقريباً؟",
-     "emoji": "👕",
-     "dialect": "jo"
+     "set": "shop",
+     "who": "seller",
+     "say": "أواعي العيد كلّها: 147 دينار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "👕",
+      "t": "147 ديناراً"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-07-rounding-01"
     },
     {
-     "kind": "round",
-     "round": {
-      "n": 24,
-      "to": 10
-     },
-     "say": "التقريبُ يُغيّرُ العددَ إلى عددٍ قريبٍ منه يسهلُ التعاملُ معه. أربعةٌ وعشرون: إذا كان رقمُ الآحادِ أقلَّ من خمسة، تتدحرجُ الكرةُ إلى العشرةِ الأصغر: عشرون.",
-     "dur": 6,
-     "text": "24 ≈ 20"
+     "set": "shop",
+     "who": "boy",
+     "say": "بابا سألني: تقريباً قدّيش دفعنا؟ شو يعني تقريباً؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-07-rounding-02"
     },
     {
-     "kind": "round",
-     "round": {
-      "n": 27,
-      "to": 10
+     "set": "shop",
+     "who": "girl",
+     "say": "يعني رقم قريب وسهل، بدون فكّة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-07-rounding-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! التقريب: منغيّر العدد لعدد قريب منه وسهل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "147 ≈ ؟",
+       "≈ تعني تقريباً"
+      ],
+      "e": "⛰️"
      },
-     "say": "وسبعةٌ وعشرون: رقمُ الآحادِ خمسةٌ أو أكثر، فتتدحرجُ الكرةُ إلى العشرةِ الأكبر: ثلاثون.",
-     "dur": 6,
-     "text": "27 ≈ 30",
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-07-rounding-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "لأقرب عشرة منطّلع على الآحاد. 24: الأربعة أقلّ من خمسة، فالكرة بترجع لـ20.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "round",
+       "round": {
+        "n": 24,
+        "to": 10
+       }
+      },
+      "pal": 0,
+      "title": "24 ≈ 20"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-07-rounding-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "و27: السبعة خمسة أو أكتر، فالكرة بتتدحرج لـ30.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "round",
+       "round": {
+        "n": 27,
+        "to": 10
+       }
+      },
+      "pal": 0,
+      "title": "27 ≈ 30"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-07-rounding-06"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "يعني 147: الآحاد سبعة، بتطلع لفوق!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
      "stop": {
-      "id": "g2ma1-rounding-v1",
       "type": "choice",
-      "prompt": "أقرّبُ 27 إلى أقربِ 10",
+      "prompt": "أقرّبُ 147 إلى أقربِ عشرة",
       "options": [
        {
-        "text": "30"
+        "text": "150"
        },
        {
-        "text": "20"
+        "text": "140"
+       },
+       {
+        "text": "100"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2ma1-rounding-explore-1"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-07-rounding-07"
     },
     {
-     "kind": "round",
-     "round": {
-      "n": 347,
-      "to": 100
+     "set": "class",
+     "who": "teacher",
+     "say": "ولأقرب مية منطّلع على العشرات. أقلّ من خمسة لتحت، وخمسة أو أكتر لفوق.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "لأقربِ 10: أنظرُ إلى الآحاد",
+       "لأقربِ 100: أنظرُ إلى العشرات"
+      ],
+      "e": "👀"
      },
-     "say": "وللتقريبِ إلى أقربِ مئةٍ أنظرُ إلى رقمِ العشرات: ثلاثُمئةٍ وسبعةٌ وأربعون، رقمُ عشراتِه أربعة، فتتدحرجُ الكرةُ إلى ثلاثِمئة.",
-     "dur": 6,
-     "text": "347 ≈ 300",
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-07-rounding-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "347: العشرات أربعة، فبنقرّب لـ300.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "round",
+       "round": {
+        "n": 347,
+        "to": 100
+       }
+      },
+      "pal": 0,
+      "title": "347 ≈ 300"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-07-rounding-09"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "و361؟ العشرات ستّة، يعني لفوق!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
      "stop": {
-      "id": "g2ma1-rounding-v2",
       "type": "choice",
       "prompt": "أقرّبُ 361 إلى أقربِ 100",
       "options": [
@@ -76,17 +365,192 @@
        },
        {
         "text": "300"
+       },
+       {
+        "text": "360"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2ma1-rnd-f1"
+     },
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-07-rounding-10"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! أسرة سليم دفعت تقريباً 150 دينار.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "لغز: أيّ أعداد بتتقرّب لـ500 لأقرب مية؟ من 450 لحدّ 549.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ عددٍ يُقرَّبُ إلى 500 لأقربِ مئة؟",
+      "options": [
+       {
+        "text": "462"
+       },
+       {
+        "text": "449"
+       },
+       {
+        "text": "551"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-rnd-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "450 ← 500",
+       "549 ← 500",
+       "551 ← 600"
+      ],
+      "e": "🧩"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-07-rounding-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: أقلّ من 5 منقرّب لتحت، و5 أو أكتر منقرّب لفوق.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "أقرّبُ 645 إلى أقربِ عشرة",
+      "options": [
+       {
+        "text": "650"
+       },
+       {
+        "text": "640"
+       },
+       {
+        "text": "600"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-rnd-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "0 ، 1 ، 2 ، 3 ، 4 ← إلى الأصغر",
+       "5 ، 6 ، 7 ، 8 ، 9 ← إلى الأكبر"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-07-rounding-12"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بابا! دفعنا تقريباً 150 دينار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👕",
+      "t": "147 ≈ 150"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-07-rounding-13"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "مضبوط! وكل عيد وانتو بخير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "cheer"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "at": 520,
+     "cam": "two",
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-07-rounding-14"
     }
    ]
   },
@@ -256,26 +720,29 @@
   },
   {
    "type": "say",
-   "text": "اشترت أسرةُ سليمٍ ملابسَ بمبلغِ 147 ديناراً. كم ديناراً دفعت تقريباً؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "👕"
+   "title": "أقرّب",
+   "text": "أنظرُ إلى المنزلةِ التي على يمينِ منزلةِ التقريب.",
+   "emoji": "⛰️"
   },
   {
    "type": "question",
    "q": {
     "type": "round",
-    "prompt": "أقرّبُ العددَ 147 إلى أقربِ عشرة",
-    "n": 147,
+    "prompt": "أقرّبُ العددَ 735 إلى أقربِ عشرة",
+    "n": 735,
     "to": 10,
-    "id": "g2ma1-rounding-explore-1"
+    "id": "g2ma1-rnd-p1"
    }
   },
   {
-   "type": "say",
-   "text": "أستعملُ التقريبَ (rounding) لتغييرِ العددِ إلى عددٍ قريبٍ منه يسهلُ التعاملُ معه. للتقريبِ إلى أقربِ 10 أنظرُ إلى الآحاد: إذا كان أقلَّ من 5 أقرّبُ إلى العشرةِ الأصغر، وإذا كان 5 أو أكثر أقرّبُ إلى العشرةِ الأكبر. وللتقريبِ إلى أقربِ 100 أنظرُ إلى العشراتِ بالطريقةِ نفسِها.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "أستعملُ التقريبَ لتغييرِ العددِ إلى عددٍ قريبٍ منه يسهلُ التعاملُ معه. للتقريبِ إلى أقربِ عشرة أنظرُ إلى الآحاد: إذا كان أقلَّ من خمسة أقرّبُ إلى العشرةِ الأصغر، وإذا كان خمسةً أو أكثر أقرّبُ إلى العشرةِ الأكبر. وللتقريبِ إلى أقربِ مئة أنظرُ إلى العشراتِ بالطريقةِ نفسِها."
+   "type": "question",
+   "q": {
+    "type": "round",
+    "prompt": "أقرّبُ العددَ 750 إلى أقربِ مئة",
+    "n": 750,
+    "to": 100,
+    "id": "g2ma1-rnd-p2"
+   }
   },
   {
    "type": "question",
@@ -296,12 +763,6 @@
     "to": 100,
     "id": "g2ma1-rounding-learn-2"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أقرّبُ عدداً من 3 منازل إلى أقربِ 100؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️"
   },
   {
    "type": "say",
@@ -436,7 +897,8 @@
    "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
    "title": "تَمارينُ إضافِيَّةٌ",
    "emoji": "⭐",
-   "dialect": "jo"
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
   },
   {
    "type": "question",
@@ -460,13 +922,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -478,7 +933,7 @@
     "type": "saynum",
     "prompt": "أقرأُ العددَ بصوتي",
     "id": "gm-g2-math-t1-u2-07-rounding-saynum0",
-    "n": 147,
+    "n": 192,
     "audio": "/lessons/voice/2d7ddf172b8755.mp3"
    }
   },
@@ -488,7 +943,7 @@
     "type": "saynum",
     "prompt": "أقرأُ العددَ بصوتي",
     "id": "gm-g2-math-t1-u2-07-rounding-saynum1",
-    "n": 192,
+    "n": 250,
     "audio": "/lessons/voice/2d7ddf172b8755.mp3"
    }
   },
@@ -547,13 +1002,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أطلبُ إلى طفلي اختيارَ سلعةٍ سعرُها من ثلاثِ منازل، ثمّ تقريبَ سعرِها إلى أقربِ 10 وأقربِ 100، ونتحدّثُ: لماذا نقرّبُ الأسعار؟"
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تقرّب لأقرب عشرة ومية.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

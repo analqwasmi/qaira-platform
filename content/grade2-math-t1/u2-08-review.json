@@ -13,33 +13,354 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: مراجعة الوحدة: مقارنة الأعداد وترتيبها",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: ألوان الفراشات",
+   "shots": [
     {
-     "kind": "title",
-     "text": "لِنَلْعَبْ مَعاً: ألوانُ الفراشات",
-     "say": "أسحبُ ثلاثَ بطاقاتٍ عليها أعدادٌ من ثلاثِ منازل، وأرتّبُها تصاعديّاً، فإذا كان الترتيبُ صحيحاً ألوّنُ فراشة.",
-     "emoji": "🦋",
-     "dialect": "jo"
-    },
-    {
-     "kind": "title",
-     "text": "نراجع",
-     "say": "نراجعُ المقارنة، والترتيب، والزوجيَّ والفرديّ، والتقريب.",
-     "emoji": "📋"
-    },
-    {
-     "kind": "round",
-     "round": {
-      "n": 365,
-      "to": 10
+     "set": "class",
+     "who": "teacher",
+     "say": "اليوم منلعب «ألوان الفراشات»: بتسحبوا 3 بطاقات، بترتّبوها تصاعدياً، وكل ترتيب صحيح بيلوّن فراشة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 11,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "🦋 ألوانُ الفراشات",
+       "3 بطاقات ← ترتيبٌ تصاعديّ"
+      ],
+      "e": "🦋"
      },
-     "say": "ثلاثُمئةٍ وخمسةٌ وستّون: رقمُ الآحادِ خمسة، فأقرّبُه إلى ثلاثِمئةٍ وسبعين.",
-     "dur": 6,
-     "text": "365 ≈ 370",
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-08-review-01"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "سحبت: 403، 249، 320.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🃏",
+        "t": "403"
+       },
+       {
+        "e": "🃏",
+        "t": "249"
+       },
+       {
+        "e": "🃏",
+        "t": "320"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-08-review-02"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "المئات 2 و3 و4: يعني 249، 320، 403. لوّني فراشتك!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
      "stop": {
-      "id": "g2ma1-review2-v1",
+      "type": "choice",
+      "prompt": "أصغرُ عدد: 403، 249، 320",
+      "options": [
+       {
+        "text": "249"
+       },
+       {
+        "text": "320"
+       },
+       {
+        "text": "403"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-rev2-f1"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-08-review-03"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "دوري: 517، 157، 175. المئات 1 و1 و5…",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🃏",
+        "t": "517"
+       },
+       {
+        "e": "🃏",
+        "t": "157"
+       },
+       {
+        "e": "🃏",
+        "t": "175"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-08-review-04"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "157 و175 نفس المئات، والعشرات 5 أصغر من 7: يعني 157 قبل 175.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-08-review-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو! ومنراجع كمان: الزوجي والفردي من رقم الآحاد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ الأعدادِ فرديّ؟",
+      "options": [
+       {
+        "text": "777"
+       },
+       {
+        "text": "778"
+       },
+       {
+        "text": "780"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-rev2-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "777 ← آحادُه 7",
+       "778 ← آحادُه 8"
+      ],
+      "e": "🔑"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-08-review-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والمقارنة: 709 و790. المئات متساوية، والعشرات 0 و9.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "709 < 790"
+      ],
+      "e": "🐊"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-08-review-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وخطّ الأعداد: 730 بين 700 و800، وهو تالت عشرة بعد 700.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "pl",
+       "pl": {
+        "min": 700,
+        "max": 800,
+        "step": 10,
+        "at": 730
+       }
+      },
+      "pal": 0,
+      "title": "730"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-08-review-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والتقريب: 365، الآحاد خمسة، فبنقرّبه لـ370.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
       "type": "choice",
       "prompt": "أقرّبُ 365 إلى أقربِ 10",
       "options": [
@@ -48,17 +369,96 @@
        },
        {
         "text": "360"
+       },
+       {
+        "text": "300"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2ma1-rev2-f3"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "round",
+       "round": {
+        "n": 365,
+        "to": 10
+       }
+      },
+      "pal": 0,
+      "title": "365 ≈ 370"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-08-review-09"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! أنت جاهز لاختبار نهاية الوحدة.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا الوحدة: العدّ بالقفزات، الزوجي والفردي، قبل وبعد وبين، المقارنة، الترتيب، خطّ الأعداد، والتقريب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 12,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أقارنُ وأرتّبُ منزلةً منزلة",
+       "الآحادُ تحدّدُ الزوجيَّ والفرديّ",
+       "أقرّبُ بالنظرِ إلى المنزلةِ التالية"
+      ],
+      "e": "🏆"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-08-review-10"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "لوّنّا كل الفراشات! وجاهزين للاختبار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🦋",
+      "t": "🦋🦋🦋"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-08-review-11"
     }
    ]
   },
@@ -421,13 +821,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -578,13 +971,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: ألعبُ مع طفلي «ألوانَ الفراشات»: نكتبُ أعداداً من ثلاثِ منازلَ على بطاقات، ونسحبُ ثلاثاً ونرتّبُها تصاعديّاً، وكلُّ ترتيبٍ صحيحٍ نلوّنُ به فراشة."
-  },
-  {
-   "type": "say",
-   "text": "مبروك! خلّصت وحدة مقارنة الأعداد وترتيبها.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

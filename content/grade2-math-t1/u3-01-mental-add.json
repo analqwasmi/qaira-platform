@@ -13,33 +13,103 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: جمع مضاعفات العشرة والمئة ذهنيا",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: محلّ الأجهزة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "فواتيرُ الكهرباء",
-     "say": "سعرُ الثلاجةِ ثلاثُمئةِ دينار، وسعرُ الغسّالةِ مئتا دينار. كم سعرُهما معاً؟",
-     "emoji": "🏪",
-     "dialect": "jo"
+     "set": "shop",
+     "who": "seller",
+     "say": "أهلين! هاي التلّاجة بـ300 دينار، وهاي الغسّالة بـ200.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🧊",
+        "t": "300"
+       },
+       {
+        "e": "🫧",
+        "t": "200"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-01-mental-add-01"
     },
     {
-     "kind": "pv",
-     "pv": 30,
-     "say": "ثلاثون زائد أربعين: ثلاثُ عشراتٍ وأربعُ عشرات تساوي سبعَ عشرات، أي سبعين.",
-     "dur": 3.9,
-     "text": "30 + 40 = 70"
+     "set": "shop",
+     "who": "boy",
+     "say": "بابا بدّه الاتنين. كم سعرهم مع بعض؟ ما معي ورقة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-01-mental-add-02"
     },
     {
-     "kind": "pv",
-     "pv": 700,
-     "say": "وثلاثُمئة زائد أربعِمئة: ثلاثُ مئاتٍ وأربعُ مئات تساوي سبعَ مئات، أي سبعَمئة.",
-     "dur": 5.1,
-     "text": "300 + 400 = 700",
+     "set": "shop",
+     "who": "girl",
+     "say": "مش لازم ورقة، منحسبها بعقلنا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
      "stop": {
-      "id": "g2ma1-mental-add-v1",
       "type": "choice",
-      "prompt": "300 + 200 = ?",
+      "prompt": "300 + 200 = …",
       "options": [
        {
         "text": "500"
@@ -51,17 +121,191 @@
         "text": "320"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2ma1-mental-add-explore-1"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-01-mental-add-03"
     },
     {
-     "kind": "title",
-     "text": "340 + 200",
-     "say": "ثلاثُمئةٍ وأربعون زائد مئتين: أجمعُ المئاتِ فقط، ثلاثُ مئاتٍ ومئتان خمسُ مئات، فيكونُ الناتجُ خمسَمئةٍ وأربعين.",
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! منقدر نجمع العشرات والمئات بعقلنا، متل ما منجمع الآحاد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "3 + 2 = 5",
+       "3 مئات + 2 مئات = 5 مئات"
+      ],
+      "e": "🧠"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-01-mental-add-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "30 زائد 40: تلات عشرات وأربع عشرات، يعني سبع عشرات: 70.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "pv",
+       "pv": 70
+      },
+      "pal": 0,
+      "title": "30 + 40 = 70"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-01-mental-add-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "و300 زائد 400: تلات مئات وأربع مئات، سبع مئات: 700.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "pv",
+       "pv": 700
+      },
+      "pal": 0,
+      "title": "300 + 400 = 700"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-01-mental-add-06"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "سهلة! بنجمع 3 و4، وبنحطّ الأصفار!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
      "stop": {
-      "id": "g2ma1-mental-add-v2",
       "type": "choice",
-      "prompt": "340 + 200 = ?",
+      "prompt": "50 + 20 = …",
+      "options": [
+       {
+        "text": "70"
+       },
+       {
+        "text": "30"
+       },
+       {
+        "text": "700"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-madd-f1"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-01-mental-add-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "و340 زائد 200؟ منجمع المئات بس: تلات مئات ومئتين خمس مئات. والأربعين بتضلّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "340 + 200 = …",
       "options": [
        {
         "text": "540"
@@ -73,16 +317,227 @@
         "text": "342"
        }
       ],
-      "answer": 0
+      "answer": 0,
+      "id": "g2ma1-madd-f2"
      },
-     "emoji": "➕"
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "340 + 200",
+       "3 مئات + 2 مئات = 5 مئات",
+       "= 540"
+      ],
+      "e": "➕"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-01-mental-add-08"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! الثلاجة والغسّالة معاً بخمسمية دينار.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "سؤال: كيف منجمع 500 زائد 300 بعقلنا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "500 + 300 = ؟"
+      ],
+      "e": "🤔"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-01-mental-add-09"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "خمس مئات وتلات مئات: تمان مئات، يعني 800!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-01-mental-add-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أبو سعاد اشترى تلفزيون بـ400 دينار وتلّاجة بـ300. كم دفع؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "400 + 300 = …",
+      "options": [
+       {
+        "text": "700"
+       },
+       {
+        "text": "100"
+       },
+       {
+        "text": "430"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-madd-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "📺 400 + 🧊 300 = ؟"
+      ],
+      "e": "🧾"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-01-mental-add-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: منجمع العشرات متل الآحاد، والمئات متل الآحاد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "3 عشرات + 4 عشرات = 7 عشرات",
+       "3 مئات + 4 مئات = 7 مئات"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-01-mental-add-12"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "عمّو، التلّاجة والغسّالة بـ500 دينار. صح؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧾",
+      "t": "300 + 200 = 500"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-01-mental-add-13"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "صح! حسبتها أسرع من الآلة الحاسبة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-01-mental-add-14"
     }
    ]
   },
@@ -252,26 +707,31 @@
   },
   {
    "type": "say",
-   "text": "سعرُ الثلاجةِ 300 دينار، وسعرُ الغسّالةِ 200 دينار. كم سعرُهما معاً؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🏪"
+   "title": "أجمعُ ذهنيّاً",
+   "text": "أجمعُ العشراتِ أو المئاتِ كما أجمعُ الآحاد.",
+   "emoji": "🧠"
   },
   {
    "type": "question",
    "q": {
     "type": "number",
     "prompt": "أكمل",
-    "answer": 500,
-    "expr": "300 + 200 = ?",
-    "id": "g2ma1-mental-add-explore-1"
+    "expr": "600 + 200 = ?",
+    "answer": 800,
+    "id": "g2ma1-madd-p1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
-   "type": "say",
-   "text": "يمكنني جمعُ مضاعفاتِ العشرةِ والمئةِ ذهنيّاً بجمعِ العشراتِ أو المئات: 3 عشرات + 4 عشرات = 7 عشرات، إذن 30 + 40 = 70. و3 مئات + 4 مئات = 7 مئات، إذن 300 + 400 = 700.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "يمكنني جمعُ مضاعفاتِ العشرةِ والمئةِ ذهنيّاً: ثلاثُ عشراتٍ زائد أربعِ عشرات تساوي سبعَ عشرات، إذن ثلاثون زائد أربعين يساوي سبعين. وثلاثُ مئاتٍ زائد أربعِ مئات تساوي سبعَ مئات، إذن ثلاثُمئة زائد أربعِمئة يساوي سبعَمئة."
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "expr": "520 + 300 = ?",
+    "answer": 820,
+    "id": "g2ma1-madd-p2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
   },
   {
    "type": "question",
@@ -280,7 +740,8 @@
     "prompt": "أكمل",
     "answer": 70,
     "expr": "30 + 40 = ?",
-    "id": "g2ma1-mental-add-learn-1"
+    "id": "g2ma1-mental-add-learn-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -290,14 +751,9 @@
     "prompt": "أكمل",
     "answer": 700,
     "expr": "300 + 400 = ?",
-    "id": "g2ma1-mental-add-learn-2"
+    "id": "g2ma1-mental-add-learn-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أجمعُ 500 + 300 ذهنيّاً؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️"
   },
   {
    "type": "say",
@@ -312,7 +768,8 @@
     "prompt": "أكمل",
     "answer": 70,
     "expr": "50 + 20 = ?",
-    "id": "g2ma1-mental-add-check-1"
+    "id": "g2ma1-mental-add-check-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -322,7 +779,8 @@
     "prompt": "أكمل",
     "answer": 700,
     "expr": "500 + 200 = ?",
-    "id": "g2ma1-mental-add-check-2"
+    "id": "g2ma1-mental-add-check-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -332,7 +790,8 @@
     "prompt": "أكمل",
     "answer": 90,
     "expr": "60 + 30 = ?",
-    "id": "g2ma1-mental-add-check-3"
+    "id": "g2ma1-mental-add-check-3",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -342,7 +801,8 @@
     "prompt": "أكمل",
     "answer": 900,
     "expr": "600 + 300 = ?",
-    "id": "g2ma1-mental-add-check-4"
+    "id": "g2ma1-mental-add-check-4",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -352,7 +812,8 @@
     "prompt": "أكمل",
     "answer": 540,
     "expr": "240 + 300 = ?",
-    "id": "g2ma1-mental-add-check-5"
+    "id": "g2ma1-mental-add-check-5",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -362,7 +823,8 @@
     "prompt": "أكمل",
     "answer": 170,
     "expr": "120 + 50 = ?",
-    "id": "g2ma1-mental-add-check-6"
+    "id": "g2ma1-mental-add-check-6",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -378,7 +840,8 @@
     "prompt": "أكمل",
     "answer": 700,
     "expr": "400 + 300 = ?",
-    "id": "g2ma1-mental-add-problem-1"
+    "id": "g2ma1-mental-add-problem-1",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
    }
   },
   {
@@ -386,7 +849,8 @@
    "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
    "title": "تَمارينُ إضافِيَّةٌ",
    "emoji": "⭐",
-   "dialect": "jo"
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
   },
   {
    "type": "question",
@@ -463,13 +927,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -492,42 +949,42 @@
       "answer": 0
      },
      {
-      "q": "300 + 200 = ?",
+      "q": "600 + 200 = ?",
       "options": [
-       "499",
-       "510",
-       "500",
-       "501"
+       "799",
+       "810",
+       "800",
+       "801"
       ],
       "answer": 2
      },
      {
-      "q": "30 + 40 = ?",
+      "q": "520 + 300 = ?",
       "options": [
-       "70",
-       "71",
-       "69",
-       "80"
+       "820",
+       "821",
+       "819",
+       "830"
       ],
       "answer": 0
      },
      {
-      "q": "300 + 400 = ?",
+      "q": "30 + 40 = ?",
       "options": [
-       "699",
-       "710",
-       "700",
-       "701"
+       "69",
+       "80",
+       "70",
+       "71"
       ],
       "answer": 2
      },
      {
-      "q": "50 + 20 = ?",
+      "q": "300 + 400 = ?",
       "options": [
-       "70",
-       "71",
-       "69",
-       "80"
+       "700",
+       "701",
+       "699",
+       "710"
       ],
       "answer": 0
      }
@@ -568,21 +1025,24 @@
      "prompt": "أكمل",
      "answer": 90,
      "expr": "40 + 50 = ?",
-     "id": "g2ma1-mental-add-quiz-1"
+     "id": "g2ma1-mental-add-quiz-1",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "number",
      "prompt": "أكمل",
      "answer": 900,
      "expr": "400 + 500 = ?",
-     "id": "g2ma1-mental-add-quiz-2"
+     "id": "g2ma1-mental-add-quiz-2",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "number",
      "prompt": "أكمل",
      "answer": 820,
      "expr": "620 + 200 = ?",
-     "id": "g2ma1-mental-add-quiz-3"
+     "id": "g2ma1-mental-add-quiz-3",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     },
     {
      "type": "choice",
@@ -606,7 +1066,8 @@
      "prompt": "أكمل",
      "answer": 290,
      "expr": "250 + 40 = ?",
-     "id": "g2ma1-mental-add-quiz-5"
+     "id": "g2ma1-mental-add-quiz-5",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
     }
    ]
   },
@@ -616,13 +1077,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أطلبُ إلى طفلي أن يجمعَ ذهنيّاً سعرَي أداتين كهربائيّتين بالمئات (مثل 300 و 400)، ويشرحَ كيف فكّر. مشروع الوحدة «فواتيرُ الكهرباء»: نجمعُ قيمَ فاتورتين."
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تجمع العشرات والمئات بعقلك.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

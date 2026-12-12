@@ -14,56 +14,281 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: النقود الورقية",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: العيديّة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "نقود حسن",
-     "say": "ما فئاتُ النقودِ الورقيّةِ التي معَ حسن؟",
-     "emoji": "💵",
-     "dialect": "jo"
+     "set": "home",
+     "who": "dad",
+     "say": "كل عام وإنتو بخير! هاي عيديّتكم: لكل واحد ورقة 5 دنانير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "💵",
+      "t": "JD 5"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-05-banknotes-01"
     },
     {
-     "kind": "coins",
-     "coins": [
-      100,
-      500,
-      1000,
-      2000,
-      5000
+     "set": "home",
+     "who": "girl",
+     "say": "شكراً بابا! وشو في أوراق تانية غير الخمسة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
      ],
-     "say": "فئاتُ النقودِ الورقيّةِ الأردنيّة: دينارٌ واحد، وخمسةُ دنانير، وعشرةُ دنانير، وعشرون ديناراً، وخمسون ديناراً.",
-     "dur": 8,
-     "text": "1 · 5 · 10 · 20 · 50 دينار"
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-05-banknotes-02"
     },
     {
-     "kind": "coins",
-     "coins": [
-      1000,
-      1000,
-      1000,
-      1000,
-      1000
+     "set": "home",
+     "who": "boy",
+     "say": "وكم ورقة متل هاي بتعمل 50 دينار؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
      ],
-     "say": "يمكنُني أن أمثّلَ الخمسينَ ديناراً بطرائقَ مختلفة: خمسُ أوراقٍ من فئةِ عشرةِ دنانير.",
-     "dur": 5.0,
-     "text": "50 دينار"
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-05-banknotes-03"
     },
     {
-     "kind": "coins",
-     "coins": [
-      2000,
-      2000,
-      1000
+     "set": "class",
+     "who": "teacher",
+     "say": "فئات النقود الورقيّة الأردنيّة: دينار، و5، و10، و20، و50 دينار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
      ],
-     "say": "أو ورقتان من فئةِ عشرين ديناراً، وورقةٌ من فئةِ عشرةِ دنانير.",
-     "dur": 3.8,
-     "text": "20 + 20 + 10 = 50",
+     "dur": 12,
      "stop": {
-      "id": "g2ma2-banknotes-v1",
       "type": "choice",
-      "prompt": "كم ورقةً من فئةِ 5 دنانير تساوي 50 ديناراً؟",
+      "prompt": "أَيُّ هذِهِ لَيْسَتْ مِنْ فِئاتِ النُّقودِ الْوَرَقِيَّةِ الْأُرْدُنِيَّةِ؟",
+      "options": [
+       {
+        "text": "JD 30"
+       },
+       {
+        "text": "JD 20"
+       },
+       {
+        "text": "JD 5"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-note-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "coins",
+       "coins": [
+        100,
+        500,
+        1000,
+        2000,
+        5000
+       ],
+       "text": "1 · 5 · 10 · 20 · 50 دينار"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-05-banknotes-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منقدر نعمل 50 دينار بخمس أوراق من فئة 10.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "coins",
+       "coins": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+       ],
+       "text": "5 × 10 = 50"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-05-banknotes-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أو ورقتين 20، وورقة 10.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "coins",
+       "coins": [
+        2000,
+        2000,
+        1000
+       ],
+       "text": "20 + 20 + 10 = 50"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-05-banknotes-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أو 10 أوراق من فئة 5 دنانير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "stop": {
+      "type": "choice",
+      "prompt": "كَمْ وَرَقَةً مِنْ فِئَةِ JD 5 تُساوي JD 50؟",
       "options": [
        {
         "text": "10"
@@ -75,15 +300,237 @@
         "text": "50"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g2ma2-note-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "10 × 5 = 50"
+      ],
+      "e": "💵"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-05-banknotes-07"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! صرت تعرف النقود الورقية الأردنية.",
-     "emoji": "🌟",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "ولنكوّن 40 دينار: 40 ورقة من فئة الدينار، أو 8 من فئة 5، أو 4 من فئة 10، أو 2 من فئة 20.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 13,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "40 × 1 · 8 × 5",
+       "4 × 10 · 2 × 20"
+      ],
+      "e": "4️⃣"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-05-banknotes-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "و75 دينار بأقلّ عدد أوراق: 50 و20 و5، يعني 3 أوراق. وبأكبر عدد: 75 ورقة من فئة الدينار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 14,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "50 + 20 + 5 = 75 ← 3 أَوْراقٍ",
+       "75 × 1 ← 75 وَرَقَةً"
+      ],
+      "e": "🏆"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-05-banknotes-09"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "مصطفى معه 3 أوراق 20 وورقة 10، يعني 70 دينار. والبسكليت بـ 72، ما بيكفّي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "مَعَ مُصْطَفى 3 أَوْراقٍ مِنْ فِئَةِ JD 20 وَوَرَقَةٌ مِنْ فِئَةِ JD 10. كَمْ مَعَهُ؟",
+      "options": [
+       {
+        "text": "JD 70"
+       },
+       {
+        "text": "JD 40"
+       },
+       {
+        "text": "JD 60"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-note-f3"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-05-banknotes-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا فئات النقود الورقيّة الأردنيّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "JD 1 · JD 5 · JD 10",
+       "JD 20 · JD 50"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-05-banknotes-11"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بابا! 10 أوراق متل عيديّتي بيعملوا 50 دينار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-05-banknotes-12"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "صح! بس العيديّة ورقة وحدة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "cheer"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u9-05-banknotes-13"
     }
    ]
   },
@@ -278,9 +725,35 @@
   },
   {
    "type": "say",
-   "text": "ما فئاتُ النقودِ الورقيّةِ التي معَ حسن؟",
-   "title": "أَسْتَكْشِفُ",
+   "title": "النُّقودُ الْوَرَقِيَّةُ",
+   "text": "فِئاتُ النُّقودِ الْوَرَقِيَّةِ الْأُرْدُنِيَّةِ: JD 1، وَ JD 5، وَ JD 10، وَ JD 20، وَ JD 50.",
    "emoji": "💵"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "كَمْ وَرَقَةً أَحْتاجُ؟",
+    "pairs": [
+     [
+      "JD 40 بِأَوْراقِ JD 10",
+      "4"
+     ],
+     [
+      "JD 50 بِأَوْراقِ JD 5",
+      "10"
+     ],
+     [
+      "JD 100 بِأَوْراقِ JD 20",
+      "5"
+     ],
+     [
+      "JD 20 بِأَوْراقِ JD 1",
+      "20"
+     ]
+    ],
+    "id": "g2ma2-note-p1"
+   }
   },
   {
    "type": "question",
@@ -296,13 +769,6 @@
     ],
     "id": "g2ma2-banknotes-explore-1"
    }
-  },
-  {
-   "type": "say",
-   "text": "فئاتُ النقودِ الورقيّةِ الأردنيّة: JD 1، و JD 5، و JD 10، و JD 20، و JD 50. ويمكنُني أن أمثّلَ المبلغَ نفسَه بطرائقَ مختلفة.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "فئاتُ النقودِ الورقيّةِ الأردنيّة: دينارٌ واحد، وخمسةُ دنانير، وعشرةُ دنانير، وعشرون ديناراً، وخمسون ديناراً. ويمكنُني أن أمثّلَ المبلغَ نفسَه بطرائقَ مختلفة."
   },
   {
    "type": "question",
@@ -341,13 +807,6 @@
     ],
     "id": "g2ma2-banknotes-learn-2"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أمثّلُ JD 20 مستعملاً نقوداً ورقيّةً بطريقتين مختلفتين؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "say": "كيف أمثّلُ عشرين ديناراً مستعملاً نقوداً ورقيّةً بطريقتين مختلفتين؟"
   },
   {
    "type": "say",
@@ -514,7 +973,8 @@
    "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
    "title": "تَمارينُ إضافِيَّةٌ",
    "emoji": "⭐",
-   "dialect": "jo"
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
   },
   {
    "type": "question",
@@ -543,13 +1003,6 @@
     "say": "مع مصطفى ثلاثُ أوراقٍ من فئةِ عشرين ديناراً، وورقةٌ من فئةِ عشرةِ دنانير. هل يكفي ما معه لشراءِ درّاجةٍ ثمنُها اثنان وسبعون ديناراً؟",
     "id": "g2ma2-banknotes-ex-2"
    }
-  },
-  {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo"
   },
   {
    "type": "say",
@@ -615,6 +1068,33 @@
    }
   },
   {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g2-math-t2-u9-05-banknotes-memory1",
+    "pairs": [
+     [
+      "JD 40 بِأَوْراقِ JD 10",
+      "4"
+     ],
+     [
+      "JD 50 بِأَوْراقِ JD 5",
+      "10"
+     ],
+     [
+      "JD 100 بِأَوْراقِ JD 20",
+      "5"
+     ],
+     [
+      "JD 20 بِأَوْراقِ JD 1",
+      "20"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
    "type": "quiz",
    "title": "اختبار النقود الورقية",
    "pass": 60,
@@ -672,13 +1152,7 @@
    "title": "نشاط منزلي",
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أصطحبُ طفلي معي إلى السوق، وأطلبُ إليه تحديدَ الأوراقِ النقديّةِ اللازمةِ لدفعِ ثمنِ سلعةٍ بأكثرَ من طريقة."
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تعرف تدفع بالدنانير.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   }
- ]
+ ],
+ "practiced": true
 }

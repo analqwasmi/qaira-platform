@@ -14,114 +14,582 @@
    "emoji": "🏠"
   },
   {
-   "type": "anim",
-   "title": "Video: Who's at home?",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: وين ماما؟",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Who's at home?",
-     "say": "يلّا نتفرّج عالبيت: Let's look at the house!",
-     "emoji": "🏠",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "boy",
+     "say": "Where's my mum? بدّي أفرجيها رسمتي!",
+     "cast": [
       {
-       "emoji": "🏢",
-       "text": "flat"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🏠",
-       "text": "house"
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
       },
       {
-       "emoji": "🚪",
-       "text": "hall"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
       },
       {
-       "emoji": "🍳",
-       "text": "kitchen"
-      },
-      {
-       "emoji": "🛋️",
-       "text": "living room"
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
-     "say": "flat شقّة، house بيت، hall ممرّ، kitchen مطبخ، living room صالون."
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🖍️",
+      "t": "Where's my mum?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-01-home-01"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "girl",
+     "say": "يلّا ندوّر بكل البيت: flat شقّة، house بيت، hall ممرّ، kitchen مطبخ، و living room صالون.",
+     "cast": [
       {
-       "emoji": "🛏️",
-       "text": "bedroom"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🛁",
-       "text": "bathroom"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🌇",
-       "text": "balcony"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
       },
       {
-       "emoji": "🌳",
-       "text": "garden"
-      },
-      {
-       "emoji": "🚗",
-       "text": "garage"
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
-     "say": "bedroom غرفة نوم، bathroom حمّام، balcony برندة، garden حديقة، garage كراج.",
+     "dur": 16,
      "stop": {
-      "id": "g2en2-hm1-v1",
       "type": "choice",
-      "prompt": "🛁 It's the …",
+      "prompt": "🛋️ It's the …",
       "options": [
        {
-        "text": "bathroom"
+        "text": "living room"
        },
        {
         "text": "kitchen"
        }
       ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "title",
-     "text": "Where's my mum?",
-     "say": "وين ماما؟ مش بغرفة النوم، هي بالحديقة: She isn't in the bedroom. She's in the garden.",
-     "emoji": "👩",
-     "stop": {
-      "id": "g2en2-hm1-v2",
-      "type": "choice",
-      "prompt": "Where's mum?",
-      "options": [
+      "answer": 0,
+      "id": "g2en2-hm1-s1"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
        {
-        "text": "She's in the garden."
+        "e": "🏢",
+        "w": "flat",
+        "m": "شقّة"
        },
        {
-        "text": "He's in the garden."
+        "e": "🏠",
+        "w": "house",
+        "m": "بيت"
+       },
+       {
+        "e": "🚪",
+        "w": "hall",
+        "m": "مَمَرّ"
+       },
+       {
+        "e": "🍳",
+        "w": "kitchen",
+        "m": "مطبخ"
+       },
+       {
+        "e": "🛋️",
+        "w": "living room",
+        "m": "غرفةُ الجلوس"
        }
       ],
-      "answer": 0
-     }
+      "title": "home (1)"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-01-home-02"
     },
     {
-     "kind": "title",
-     "text": "Where's my dad?",
-     "say": "وين بابا؟ مش بالمطبخ، هو بالكراج: He isn't in the kitchen. He's in the garage.",
-     "emoji": "👨"
+     "set": "home",
+     "who": "girl",
+     "say": "وكمان: bedroom غرفة نوم، bathroom حمّام، balcony برندة، garden حديقة، و garage كراج.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "🌇 It's the …",
+      "options": [
+       {
+        "text": "balcony"
+       },
+       {
+        "text": "bathroom"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-hm1-s2"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🛏️",
+        "w": "bedroom",
+        "m": "غرفةُ النوم"
+       },
+       {
+        "e": "🛁",
+        "w": "bathroom",
+        "m": "الحمّام"
+       },
+       {
+        "e": "🌇",
+        "w": "balcony",
+        "m": "شرفة"
+       },
+       {
+        "e": "🌳",
+        "w": "garden",
+        "m": "حديقة"
+       },
+       {
+        "e": "🚗",
+        "w": "garage",
+        "m": "مِرْآب"
+       }
+      ],
+      "title": "home (2)"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-01-home-03"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! وينك إنت؟ Where are you?",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "home",
+     "who": "boy",
+     "say": "She isn't in the kitchen!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍳",
+      "t": "She isn't in the kitchen."
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-01-home-04"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "لمّا مش موجودة منقول She isn't in. وانتبهوا: على البرندة on the balcony.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "🛁 She ___ in the bathroom.",
+      "options": [
+       {
+        "text": "isn't"
+       },
+       {
+        "text": "is"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-hm1-s3"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "She isn't in the bedroom.",
+        "hl": [
+         "isn't"
+        ],
+        "m": "ليست في غرفةِ النوم.",
+        "e": "🛏️"
+       },
+       {
+        "t": "She isn't in the bathroom.",
+        "hl": [
+         "isn't"
+        ],
+        "m": "ليست في الحمّام.",
+        "e": "🛁"
+       },
+       {
+        "t": "She isn't on the balcony.",
+        "hl": [
+         "isn't",
+         "on"
+        ],
+        "m": "ليست على الشرفة.",
+        "e": "🌇"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-01-home-05"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "Where is she? Can you see?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-01-home-06"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "Yes! She's in the garden!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌳",
+      "t": "She's in the garden!"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-01-home-07"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "للبنت منقول She's، وللولد He's: وين بابا؟ He's in the garage.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "👩 Where's Mum? ___ in the garden.",
+      "options": [
+       {
+        "text": "She's"
+       },
+       {
+        "text": "He's"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en2-hm1-s4"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Where's my mum? She's in the garden.",
+        "hl": [
+         "Where's",
+         "She's",
+         "in"
+        ],
+        "m": "أين أمّي؟ إنّها في الحديقة.",
+        "e": "👩"
+       },
+       {
+        "t": "Where's my dad? He's in the garage. He isn't in the bedroom.",
+        "hl": [
+         "Where's",
+         "He's",
+         "isn't"
+        ],
+        "m": "أين أبي؟ إنّه في المِرْآب. ليسَ في غرفةِ النوم.",
+        "e": "👨"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-01-home-08"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وغنّينا أغنية: وين ماما؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 18,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Where's my mum? She isn't in the bedroom.",
+        "hl": [
+         "isn't"
+        ],
+        "e": "🛏️"
+       },
+       {
+        "t": "She isn't in the bathroom. She isn't on the balcony.",
+        "hl": [
+         "isn't"
+        ],
+        "e": "🛁"
+       },
+       {
+        "t": "Where is she? Can you see? Yes. She's in the garden.",
+        "hl": [
+         "She's"
+        ],
+        "e": "🌳"
+       }
+      ],
+      "title": "♪ Where's my mum?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-01-home-09"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "أنا هون! شو هالرسمة الحلوة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "cheer"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🖼️"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-01-home-10"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "It's our house! كل الغرف فيه!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏠",
+      "t": "It's our house!"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t2-u8-01-home-11"
     }
    ]
   },
@@ -315,11 +783,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "flat 🏢   house 🏠   hall   kitchen 🍳   living room 🛋️\nbedroom 🛏️   bathroom 🛁   balcony   garden 🌳   garage 🚗",
-   "title": "New words",
-   "emoji": "📖",
-   "say": "أجزاء البيت: flat شقّة، house بيت، hall ممرّ، kitchen مطبخ، living room صالون، bedroom غرفة نوم، bathroom حمّام، balcony برندة، garden حديقة، garage كراج."
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "👨 Where's Dad?",
+    "options": [
+     {
+      "text": "He's in the garage."
+     },
+     {
+      "text": "She's in the garage."
+     }
+    ],
+    "answer": 0,
+    "id": "g2en2-hm1-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g2en2-hm1-p2",
+    "prompt": "🛁 We have a bath in the bathroom.",
+    "answer": true
+   }
   },
   {
    "type": "question",
@@ -373,13 +860,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "Where's my dad? He's in the garden. He isn't in the bedroom.\n♪ Where's my mum? She isn't in the bedroom. She isn't in the bathroom. She isn't on the balcony.\nWhere is she? Can you see? Yes. She's in the garden. ♪",
-   "title": "Where's …? He's in … / She isn't in …",
-   "emoji": "🎵",
-   "say": "بنسأل: Where's my dad? والجواب: He's in the garden. وللبنت: She's in … اسمع الأغنية: Where's my dad? He's in the garden. He isn't in the bedroom. Where's my mum? She isn't in the bedroom. She isn't in the bathroom. She isn't on the balcony. Where is she? Can you see? Yes. She's in the garden."
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -417,7 +897,7 @@
    "type": "lab",
    "kind": "rooms",
    "title": "My activity: Who's at home?",
-   "say": "Laila's family are at home. Open each door. Where are they? What are they doing?",
+   "say": "This family is at home. Open each door. Where are they? What are they doing?",
    "msgs": {
     "kitchen": "Mum is in the kitchen. She's laying the table.",
     "bedroom": "Asma's in her bedroom. She's making the bed.",
@@ -548,12 +1028,6 @@
   },
   {
    "type": "say",
-   "text": "ممتاز! اسأل صاحبك: Where's your mum?",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -566,6 +1040,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g2-english-t2-u8-01-home-pop0",
     "rounds": [
+     {
+      "q": "👨 Where's Dad?",
+      "options": [
+       "He's in the garage.",
+       "She's in the garage."
+      ],
+      "answer": 0
+     },
      {
       "q": "🍳 Where is it? It's the …",
       "options": [
@@ -595,14 +1077,6 @@
       "options": [
        "He's",
        "She's"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "She ___ in the kitchen. She's in the garden.",
-      "options": [
-       "isn't",
-       "is"
       ],
       "answer": 0
      }
@@ -635,60 +1109,6 @@
      ]
     ],
     "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g2-english-t2-u8-01-home-spell2",
-    "lang": "en",
-    "words": [
-     {
-      "w": "flat",
-      "e": "🏢"
-     },
-     {
-      "w": "house",
-      "e": "🏠"
-     },
-     {
-      "w": "hall"
-     },
-     {
-      "w": "kitchen",
-      "e": "🍳"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g2-english-t2-u8-01-home-sayit3",
-    "lang": "en",
-    "items": [
-     {
-      "t": "flat",
-      "e": "🏢"
-     },
-     {
-      "t": "house",
-      "e": "🏠"
-     },
-     {
-      "t": "hall"
-     },
-     {
-      "t": "kitchen",
-      "e": "🍳"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {
@@ -760,5 +1180,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }
