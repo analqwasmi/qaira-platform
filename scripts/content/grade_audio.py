@@ -284,7 +284,7 @@ secs = lambda t: len(t.split()) / 2.2 + 0.6           # about how long a line ta
 mins = lambda L: round(sum(secs(r["text"]) for r in L) / 60)
 all_rows = [r for s in SUB for r in rows[s]]
 for r in all_rows: r["uses"] = USES.get(r["to"], 1)
-lessons = {(s, r["term"], r["lesson"]) for s in SUB for r in rows[s]}
+lessons = {(s, r["term"], r["unit"], r["lesson"]) for s in SUB for r in rows[s]}
 cnt = lambda L, st: sum(1 for r in L if r["st"] == st)
 
 ws = wb.active; ws.title = "اقرأني أوّلاً"; RTL(ws); ws.column_dimensions["A"].width = 130
@@ -339,7 +339,7 @@ for s in SUB:
     for t in (1, 2):
         L = [r for r in rows[s] if r["term"] == TERM[t]]
         if not L: continue
-        nl = len({r["lesson"] for r in L})
+        nl = len({(r["unit"], r["lesson"]) for r in L})
         data.append([SUB[s], TERM[t], nl, sum(r["part"] == "فيديو الدرس" for r in L), sum(r["part"] == "من حياتنا العملية" for r in L),
                      sum(r["part"] == "البطاقات والتمارين" for r in L), len(L), cnt(L, "مسجّل"), cnt(L, "صوت آلي مؤقّت"), cnt(L, "مطلوب") + cnt(L, "أعِد التسجيل (تغيّر النصّ)"), mins(L)])
 data.append(["المجموع", "", len(lessons), sum(r[3] for r in data), sum(r[4] for r in data), sum(r[5] for r in data), sum(r[6] for r in data),
