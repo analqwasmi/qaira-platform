@@ -542,28 +542,33 @@
   },
   {
    "type": "life",
-   "title": "نشيد بالطابور",
+   "title": "نشيد لابن خالتي",
    "shots": [
     {
-     "set": "class",
-     "who": "teacher",
-     "say": "الصبح بالطابور رح نغنّي نشيد مدرستي. مين جاهز؟",
+     "set": "home",
+     "who": "mom",
+     "say": "ابن خالتكم بلّش الروضة وخايف. شو بتغنّوله؟",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
@@ -572,131 +577,151 @@
      "id": "lf-g1-arabic-t2-u6-06-nasheed-01"
     },
     {
-     "set": "class",
-     "who": "girl",
-     "say": "أنا حافظته! بغنّيه بصوت واضح.",
-     "cast": [
-      {
-       "who": "girl",
-       "x": 260,
-       "pose": "cheer",
-       "flip": true
-      },
-      {
-       "who": "boy",
-       "x": 410,
-       "pose": "idle",
-       "flip": true
-      },
-      {
-       "who": "teacher",
-       "x": 1450,
-       "pose": "idle"
-      }
-     ],
-     "cam": "two",
-     "at": 375.0,
-     "dialect": "jo",
-     "id": "lf-g1-arabic-t2-u6-06-nasheed-02"
-    },
-    {
-     "set": "class",
+     "set": "home",
      "who": "boy",
-     "say": "وأنا بوقف منتصب وبصفّق على الإيقاع.",
+     "say": "نشيد مدرستي! حتى يحبّ المدرسة.",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "👏",
-      "t": "نصفّقُ معاً"
+      "e": "🏫",
+      "t": "مَدْرَسَتي"
      },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u6-06-nasheed-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وبحكيله: بالمدرسة في أصحاب وقصص وألعاب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
      "dialect": "jo",
      "id": "lf-g1-arabic-t2-u6-06-nasheed-03"
     },
     {
-     "set": "class",
-     "who": "teacher",
-     "say": "عن شو بيحكي النشيد؟",
+     "set": "home",
+     "who": "mom",
+     "say": "شو بنحسّ لمّا نروح عالمدرسة؟",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "عن ماذا يتحدّثُ النشيد؟",
+      "prompt": "بماذا نشعرُ ونحنُ نذهبُ إلى المدرسة؟",
       "options": [
        {
-        "text": "عن المدرسة"
+        "text": "بالفرح"
        },
        {
-        "text": "عن البحر"
+        "text": "بالملل"
        }
       ],
       "answer": 0,
       "id": "life-g1-arabict2-u6-06-nasheed-1"
      },
      "cam": "two",
-     "at": 1330,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g1-arabic-t2-u6-06-nasheed-04"
     },
     {
-     "set": "class",
-     "who": "teacher",
-     "say": "أحلى طابور! مدرستنا بيتنا الثاني.",
+     "set": "home",
+     "who": "dad",
+     "say": "صار بدّه يروح بكرة من الصبح!",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "cheer",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "cheer",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 1330,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g1-arabic-t2-u6-06-nasheed-05"
     }

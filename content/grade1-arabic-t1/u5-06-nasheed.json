@@ -583,34 +583,29 @@
   },
   {
    "type": "life",
-   "title": "لعبة بطّوطة",
+   "title": "عند طبيب الأسنان",
    "shots": [
     {
-     "set": "home",
-     "who": "girl",
-     "say": "بطّوطة لعبتي الصفرا، بتقعد جنبي دايماً!",
+     "set": "street",
+     "who": "dad",
+     "say": "استنّينا كتير عند طبيب الأسنان. جنى، ليش جايبة بطّوطة؟",
      "cast": [
       {
        "who": "girl",
-       "x": 420,
+       "x": 470,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "boy",
-       "x": 570,
+       "x": 610,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "dad",
-       "x": 960,
-       "pose": "idle"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
-       "pose": "idle"
+       "x": 1000,
+       "pose": "point"
       }
      ],
      "cam": "wide",
@@ -618,151 +613,131 @@
      "id": "lf-g1-arabic-t1-u5-06-nasheed-01"
     },
     {
-     "set": "home",
-     "who": "mom",
-     "say": "وبعد اللعب وين بتحطّيها؟",
+     "set": "street",
+     "who": "boy",
+     "say": "جنى خايفة شوي، فجابت لعبتها معها.",
      "cast": [
       {
        "who": "girl",
-       "x": 420,
+       "x": 470,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "boy",
-       "x": 570,
+       "x": 610,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "dad",
-       "x": 960,
-       "pose": "idle"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
-       "pose": "think"
-      }
-     ],
-     "cam": "two",
-     "at": 1040,
-     "dialect": "jo",
-     "id": "lf-g1-arabic-t1-u5-06-nasheed-02"
-    },
-    {
-     "set": "home",
-     "who": "girl",
-     "say": "بالصندوق، عشان ما تضيع. ومنغنّي نشيدها.",
-     "cast": [
-      {
-       "who": "girl",
-       "x": 420,
-       "pose": "idle",
-       "flip": false
-      },
-      {
-       "who": "boy",
-       "x": 570,
-       "pose": "idle",
-       "flip": false
-      },
-      {
-       "who": "dad",
-       "x": 960,
-       "pose": "idle"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
+       "x": 1000,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
       "e": "🦆",
-      "t": "بطّوطة"
+      "t": "لُعْبَتي بَطّوطَة"
      },
      "dialect": "jo",
-     "id": "lf-g1-arabic-t1-u5-06-nasheed-03"
+     "id": "lf-g1-arabic-t1-u5-06-nasheed-02"
     },
     {
-     "set": "home",
-     "who": "boy",
-     "say": "وأنا برتّب ألعابي كمان.",
+     "set": "street",
+     "who": "girl",
+     "say": "وبغنّيلها نشيد بطّوطة، فبرتاح أنا وهي!",
      "cast": [
       {
        "who": "girl",
-       "x": 420,
-       "pose": "idle",
+       "x": 470,
+       "pose": "point",
        "flip": false
       },
       {
        "who": "boy",
-       "x": 570,
+       "x": 610,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "dad",
-       "x": 960,
+       "x": 1000,
        "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u5-06-nasheed-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "شو اسم اللعبة بالنشيد؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "who": "mom",
-       "x": 1160,
-       "pose": "idle"
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "أين نضعُ ألعابَنا بعدَ اللعب؟",
+      "prompt": "ما اسمُ اللعبةِ في النشيد؟",
       "options": [
        {
-        "text": "في الصندوق"
+        "text": "بطّوطة"
        },
        {
-        "text": "على الأرض"
+        "text": "دبدوب"
        }
       ],
       "answer": 0,
       "id": "life-g1-arabict1-u5-06-nasheed-1"
      },
      "cam": "two",
-     "at": 535.0,
+     "at": 880,
      "dialect": "jo",
      "id": "lf-g1-arabic-t1-u5-06-nasheed-04"
     },
     {
-     "set": "home",
+     "set": "street",
      "who": "dad",
-     "say": "غرفة مرتّبة!",
+     "say": "برافو! هلّق إجا دورك عند الطبيب.",
      "cast": [
       {
        "who": "girl",
-       "x": 420,
+       "x": 470,
        "pose": "cheer",
        "flip": false
       },
       {
        "who": "boy",
-       "x": 570,
+       "x": 610,
        "pose": "cheer",
        "flip": false
       },
       {
        "who": "dad",
-       "x": 960,
+       "x": 1000,
        "pose": "point"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
-       "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 840,
+     "at": 880,
      "dialect": "jo",
      "id": "lf-g1-arabic-t1-u5-06-nasheed-05"
     }

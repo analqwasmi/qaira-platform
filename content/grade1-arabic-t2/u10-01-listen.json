@@ -780,12 +780,12 @@
   },
   {
    "type": "life",
-   "title": "نشجّع منتخبنا",
+   "title": "مسابقة السباحة",
    "shots": [
     {
-     "set": "home",
+     "set": "park",
      "who": "dad",
-     "say": "الليلة مباراة منتخبنا! البسوا قمصان النشامى.",
+     "say": "المدرّب بدّه يحكي عن مسابقة السباحة. طلّعوا عليه وهو بيحكي.",
      "cast": [
       {
        "who": "girl",
@@ -801,13 +801,8 @@
       },
       {
        "who": "dad",
-       "x": 960,
+       "x": 1000,
        "pose": "point"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
-       "pose": "idle"
       }
      ],
      "cam": "wide",
@@ -815,9 +810,9 @@
      "id": "lf-g1-arabic-t2-u10-01-listen-01"
     },
     {
-     "set": "home",
+     "set": "park",
      "who": "boy",
-     "say": "يلّا يا نشامى! بنشجّع بروح رياضيّة.",
+     "say": "حكى: المسابقة يوم الخميس، بالمسبح الكبير.",
      "cast": [
       {
        "who": "girl",
@@ -828,65 +823,55 @@
       {
        "who": "boy",
        "x": 570,
-       "pose": "cheer",
+       "pose": "idle",
        "flip": false
       },
       {
        "who": "dad",
-       "x": 960,
+       "x": 1000,
        "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏊",
+      "t": "مَتى؟ أَيْن؟"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u10-01-listen-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "وحكى: في عشر فرق! وما قاطعته.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
       },
       {
-       "who": "mom",
-       "x": 1160,
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
        "pose": "idle"
       }
      ],
      "cam": "two",
      "at": 535.0,
      "dialect": "jo",
-     "id": "lf-g1-arabic-t2-u10-01-listen-02"
-    },
-    {
-     "set": "home",
-     "who": "girl",
-     "say": "وإذا خسرنا، منسلّم على الفريق الثاني.",
-     "cast": [
-      {
-       "who": "girl",
-       "x": 420,
-       "pose": "idle",
-       "flip": false
-      },
-      {
-       "who": "boy",
-       "x": 570,
-       "pose": "idle",
-       "flip": false
-      },
-      {
-       "who": "dad",
-       "x": 960,
-       "pose": "idle"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
-       "pose": "idle"
-      }
-     ],
-     "prop": {
-      "kind": "card",
-      "e": "⚽",
-      "t": "الروحُ الرياضيّة"
-     },
-     "dialect": "jo",
      "id": "lf-g1-arabic-t2-u10-01-listen-03"
     },
     {
-     "set": "home",
+     "set": "park",
      "who": "dad",
-     "say": "شو يعني روح رياضيّة؟",
+     "say": "وين المسابقة؟",
      "cast": [
       {
        "who": "girl",
@@ -902,38 +887,33 @@
       },
       {
        "who": "dad",
-       "x": 960,
+       "x": 1000,
        "pose": "point"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
-       "pose": "idle"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "الروحُ الرياضيّةُ أن:",
+      "prompt": "أينَ المسابقة؟",
       "options": [
        {
-        "text": "نحترمَ الفريقَ الآخر"
+        "text": "في المسبحِ الكبير"
        },
        {
-        "text": "نغضبَ إذا خسرنا"
+        "text": "في الملعب"
        }
       ],
       "answer": 0,
       "id": "life-g1-arabict2-u10-01-listen-1"
      },
      "cam": "two",
-     "at": 840,
+     "at": 880,
      "dialect": "jo",
      "id": "lf-g1-arabic-t2-u10-01-listen-04"
     },
     {
-     "set": "home",
-     "who": "mom",
-     "say": "جوووول! عاش النشامى!",
+     "set": "park",
+     "who": "dad",
+     "say": "سمعتوا كل التفاصيل!",
      "cast": [
       {
        "who": "girl",
@@ -949,17 +929,12 @@
       },
       {
        "who": "dad",
-       "x": 960,
-       "pose": "idle"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
+       "x": 1000,
        "pose": "point"
       }
      ],
      "cam": "two",
-     "at": 1040,
+     "at": 880,
      "dialect": "jo",
      "id": "lf-g1-arabic-t2-u10-01-listen-05"
     }

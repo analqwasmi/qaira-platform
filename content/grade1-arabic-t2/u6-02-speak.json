@@ -689,28 +689,33 @@
   },
   {
    "type": "life",
-   "title": "أوّل يوم لجارنا الجديد",
+   "title": "سهرة الحكايات",
    "shots": [
     {
-     "set": "street",
-     "who": "dad",
-     "say": "شايفين الولد اللي واقف لحاله؟ هاد جارنا الجديد، أوّل يوم إله بالمدرسة.",
+     "set": "home",
+     "who": "mom",
+     "say": "كل واحد يحكي أحلى إشي صار معه اليوم. بالدور!",
      "cast": [
       {
        "who": "girl",
-       "x": 470,
+       "x": 420,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "boy",
-       "x": 610,
+       "x": 570,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
@@ -719,131 +724,151 @@
      "id": "lf-g1-arabic-t2-u6-02-speak-01"
     },
     {
-     "set": "street",
+     "set": "home",
      "who": "boy",
-     "say": "مرحبا! أنا يزن. بتحبّ تمشي معنا؟",
+     "say": "أنا شفت قطّة صغيرة… (بصوت واطي) كانت خايفة!",
      "cast": [
       {
        "who": "girl",
-       "x": 470,
+       "x": 420,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "boy",
-       "x": 610,
-       "pose": "wave",
+       "x": 570,
+       "pose": "idle",
        "flip": false
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
        "pose": "idle"
-      }
-     ],
-     "cam": "two",
-     "at": 580.0,
-     "dialect": "jo",
-     "id": "lf-g1-arabic-t2-u6-02-speak-02"
-    },
-    {
-     "set": "street",
-     "who": "girl",
-     "say": "بنفرجيك وين الصفّ ووين المكتبة ووين الملعب.",
-     "cast": [
-      {
-       "who": "girl",
-       "x": 470,
-       "pose": "idle",
-       "flip": false
       },
       {
-       "who": "boy",
-       "x": 610,
-       "pose": "idle",
-       "flip": false
-      },
-      {
-       "who": "dad",
-       "x": 1000,
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "🏫",
-      "t": "أهلاً بك في مدرستنا"
+      "e": "🎙️",
+      "t": "أُلَوِّنُ صَوْتي"
      },
      "dialect": "jo",
-     "id": "lf-g1-arabic-t2-u6-02-speak-03"
+     "id": "lf-g1-arabic-t2-u6-02-speak-02"
     },
     {
-     "set": "street",
-     "who": "dad",
-     "say": "كيف بنساعد الطالب الجديد؟",
+     "set": "home",
+     "who": "girl",
+     "say": "استنّيت دوري. وبعدين (بفرح): أنا زرعت بذرة بالمدرسة!",
      "cast": [
       {
        "who": "girl",
-       "x": 470,
-       "pose": "idle",
+       "x": 420,
+       "pose": "point",
        "flip": false
       },
       {
        "who": "boy",
-       "x": 610,
+       "x": 570,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u6-02-speak-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "شو منعمل لحتى يجي دورنا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "كيفَ نساعدُ الطالبَ الجديد؟",
+      "prompt": "ماذا نفعلُ حتّى يأتيَ دورُنا؟",
       "options": [
        {
-        "text": "نتركُه وحدَه"
+        "text": "ننتظرُ بهدوء"
        },
        {
-        "text": "نرحّبُ به ونرافقُه"
+        "text": "نقاطعُ المتحدّث"
        }
       ],
-      "answer": 1,
+      "answer": 0,
       "id": "life-g1-arabict2-u6-02-speak-1"
      },
      "cam": "two",
-     "at": 880,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g1-arabic-t2-u6-02-speak-04"
     },
     {
-     "set": "street",
-     "who": "boy",
-     "say": "صار عنّا صاحب جديد!",
+     "set": "home",
+     "who": "dad",
+     "say": "حكيكم حلو، وصوتكم بيحكي القصّة!",
      "cast": [
       {
        "who": "girl",
-       "x": 470,
+       "x": 420,
        "pose": "cheer",
        "flip": false
       },
       {
        "who": "boy",
-       "x": 610,
+       "x": 570,
        "pose": "cheer",
        "flip": false
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 580.0,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g1-arabic-t2-u6-02-speak-05"
     }

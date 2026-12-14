@@ -594,12 +594,12 @@
   },
   {
    "type": "life",
-   "title": "يوم بالمزرعة",
+   "title": "سلطة الحاكورة",
    "shots": [
     {
-     "set": "park",
-     "who": "dad",
-     "say": "عمّو المزارع زرع خضرا وربّى حيوانات. يلّا نساعده!",
+     "set": "home",
+     "who": "mom",
+     "say": "قطفنا من الحاكورة. يلّا نعمل سلطة.",
      "cast": [
       {
        "who": "girl",
@@ -615,7 +615,12 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
@@ -624,9 +629,9 @@
      "id": "lf-g1-science-t1-u2-05-review-01"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "boy",
-     "say": "بسقي الشتلات، والجذور بتشرب المي.",
+     "say": "الجزرة جذر، والخسّة أوراق!",
      "cast": [
       {
        "who": "girl",
@@ -642,22 +647,27 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "🧑‍🌾",
-      "t": "المزارع"
+      "e": "🥗",
+      "t": "أَجْزاءُ النَّبات"
      },
      "dialect": "jo",
      "id": "lf-g1-science-t1-u2-05-review-02"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "girl",
-     "say": "وأنا بحطّ للدجاج أكل ومي.",
+     "say": "والمزارع تعب ليزرعها، فما منرمي الأكل.",
      "cast": [
       {
        "who": "girl",
@@ -673,7 +683,12 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
@@ -683,9 +698,9 @@
      "id": "lf-g1-science-t1-u2-05-review-03"
     },
     {
-     "set": "park",
-     "who": "dad",
-     "say": "شو بيحتاج النبات والحيوان كلهم؟",
+     "set": "home",
+     "who": "mom",
+     "say": "شو بناكل من الجزرة؟",
      "cast": [
       {
        "who": "girl",
@@ -701,33 +716,38 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "ماذا يحتاجُ النباتُ والحيوانُ معاً؟",
+      "prompt": "أيُّ جزءٍ نأكلُ من الجزرة؟",
       "options": [
        {
-        "text": "الماء"
+        "text": "الجذر"
        },
        {
-        "text": "الكهرباء"
+        "text": "الزهرة"
        }
       ],
       "answer": 0,
       "id": "life-g1-sciencet1-u2-05-review-1"
      },
      "cam": "two",
-     "at": 880,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g1-science-t1-u2-05-review-04"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "dad",
-     "say": "يعطيكم العافية يا مزارعين!",
+     "say": "سلطة طيّبة، شكراً للمزارعين!",
      "cast": [
       {
        "who": "girl",
@@ -743,12 +763,17 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 880,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g1-science-t1-u2-05-review-05"
     }

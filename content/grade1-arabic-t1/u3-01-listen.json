@@ -628,28 +628,33 @@
   },
   {
    "type": "life",
-   "title": "نظافة الحارة",
+   "title": "سيدو عالسمّاعة",
    "shots": [
     {
-     "set": "street",
-     "who": "dad",
-     "say": "يوم الجمعة الجيران بنظّفوا الحارة. يلّا نساعد!",
+     "set": "home",
+     "who": "mom",
+     "say": "سيدو عالتلفون، بدّه يحكيلكم شو صار معه بالسوق. اسمعوه للآخر!",
      "cast": [
       {
        "who": "girl",
-       "x": 470,
+       "x": 420,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "boy",
-       "x": 610,
+       "x": 570,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
@@ -658,134 +663,151 @@
      "id": "lf-g1-arabic-t1-u3-01-listen-01"
     },
     {
-     "set": "street",
+     "set": "home",
      "who": "boy",
-     "say": "أنا بلمّ الأوراق عن الرصيف.",
+     "say": "سكتت وسمعت: سيدو اشترى بطّيخة كبيرة الصبح.",
      "cast": [
       {
        "who": "girl",
-       "x": 470,
+       "x": 420,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "boy",
-       "x": 610,
+       "x": 570,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "🧹",
-      "t": "ننظّفُ الشارع"
+      "e": "📞",
+      "t": "أُنْصِتُ وَلا أُقاطِع"
      },
      "dialect": "jo",
      "id": "lf-g1-arabic-t1-u3-01-listen-02"
     },
     {
-     "set": "street",
+     "set": "home",
      "who": "girl",
-     "say": "وأنا بحطّ القناني بحاوية التدوير.",
+     "say": "وما قاطعته! ولمّا خلّص سألته: مين حملها معك؟",
      "cast": [
       {
        "who": "girl",
-       "x": 470,
-       "pose": "idle",
+       "x": 420,
+       "pose": "point",
        "flip": false
       },
       {
        "who": "boy",
-       "x": 610,
+       "x": 570,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
-     "prop": {
-      "kind": "card",
-      "e": "♻️",
-      "t": "حاوية"
-     },
+     "cam": "two",
+     "at": 535.0,
      "dialect": "jo",
      "id": "lf-g1-arabic-t1-u3-01-listen-03"
     },
     {
-     "set": "street",
-     "who": "dad",
-     "say": "الحارة النظيفة بتفرّح الكل.",
+     "set": "home",
+     "who": "mom",
+     "say": "شو منعمل وسيدو بيحكي؟",
      "cast": [
       {
        "who": "girl",
-       "x": 470,
+       "x": 420,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "boy",
-       "x": 610,
+       "x": 570,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "أين نضعُ القمامة؟",
+      "prompt": "ماذا نفعلُ عندما يتحدّثُ غيرُنا؟",
       "options": [
        {
-        "text": "في الحاوية"
+        "text": "نُنصتُ حتّى ينتهي"
        },
        {
-        "text": "على الرصيف"
+        "text": "نتكلّمُ معه في الوقتِ نفسِه"
        }
       ],
       "answer": 0,
       "id": "life-g1-arabict1-u3-01-listen-1"
      },
      "cam": "two",
-     "at": 880,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g1-arabic-t1-u3-01-listen-04"
     },
     {
-     "set": "street",
-     "who": "girl",
-     "say": "صارت الحارة بتلمع!",
+     "set": "home",
+     "who": "dad",
+     "say": "سيدو انبسط إنّكم سمعتوه للآخر!",
      "cast": [
       {
        "who": "girl",
-       "x": 470,
+       "x": 420,
        "pose": "cheer",
        "flip": false
       },
       {
        "who": "boy",
-       "x": 610,
+       "x": 570,
        "pose": "cheer",
        "flip": false
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 580.0,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g1-arabic-t1-u3-01-listen-05"
     }

@@ -890,12 +890,12 @@
   },
   {
    "type": "life",
-   "title": "عيد ميلاد جنى",
+   "title": "البطّة الضايعة",
    "shots": [
     {
-     "set": "home",
-     "who": "mom",
-     "say": "اليوم عيد ميلاد جنى! إجوا الأهل والأصحاب.",
+     "set": "park",
+     "who": "dad",
+     "say": "حارس الحديقة بدّه يحكيلنا شو صار مع البطّة الصغيرة. ما حدا يقاطعه!",
      "cast": [
       {
        "who": "girl",
@@ -911,12 +911,7 @@
       },
       {
        "who": "dad",
-       "x": 960,
-       "pose": "idle"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
+       "x": 1000,
        "pose": "point"
       }
      ],
@@ -925,9 +920,9 @@
      "id": "lf-g1-arabic-t1-u5-01-listen-01"
     },
     {
-     "set": "home",
+     "set": "park",
      "who": "boy",
-     "say": "جبتلها هديّة ملفوفة بورق ملوّن.",
+     "say": "سمعت: البطّة ضاعت الصبح، والحارس لقاها المسا.",
      "cast": [
       {
        "who": "girl",
@@ -943,32 +938,27 @@
       },
       {
        "who": "dad",
-       "x": 960,
-       "pose": "idle"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
+       "x": 1000,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "🎁",
-      "t": "هديّة"
+      "e": "🦆",
+      "t": "مَتى؟ ماذا؟"
      },
      "dialect": "jo",
      "id": "lf-g1-arabic-t1-u5-01-listen-02"
     },
     {
-     "set": "home",
+     "set": "park",
      "who": "girl",
-     "say": "شكراً يا يزن! بدي أطفي الشمع وأتمنّى أمنية.",
+     "say": "وما قاطعته. استنّيت لخلّص، وسألت: شو أكلت؟",
      "cast": [
       {
        "who": "girl",
        "x": 420,
-       "pose": "idle",
+       "pose": "point",
        "flip": false
       },
       {
@@ -979,27 +969,19 @@
       },
       {
        "who": "dad",
-       "x": 960,
-       "pose": "idle"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
+       "x": 1000,
        "pose": "idle"
       }
      ],
-     "prop": {
-      "kind": "card",
-      "e": "🎂",
-      "t": "كلُّ عامٍ وأنتِ بخير"
-     },
+     "cam": "two",
+     "at": 535.0,
      "dialect": "jo",
      "id": "lf-g1-arabic-t1-u5-01-listen-03"
     },
     {
-     "set": "home",
+     "set": "park",
      "who": "dad",
-     "say": "شو بنقول لصاحب العيد؟",
+     "say": "إمتى لقى الحارس البطّة؟",
      "cast": [
       {
        "who": "girl",
@@ -1015,38 +997,33 @@
       },
       {
        "who": "dad",
-       "x": 960,
+       "x": 1000,
        "pose": "point"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
-       "pose": "idle"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "ماذا نقولُ في عيدِ الميلاد؟",
+      "prompt": "متى وجدَ الحارسُ البطّة؟",
       "options": [
        {
-        "text": "كلُّ عامٍ وأنتَ بخير"
+        "text": "في المساء"
        },
        {
-        "text": "معَ السلامة"
+        "text": "في الصباح"
        }
       ],
       "answer": 0,
       "id": "life-g1-arabict1-u5-01-listen-1"
      },
      "cam": "two",
-     "at": 840,
+     "at": 880,
      "dialect": "jo",
      "id": "lf-g1-arabic-t1-u5-01-listen-04"
     },
     {
-     "set": "home",
-     "who": "mom",
-     "say": "كل عام وانتِ بخير يا جنى!",
+     "set": "park",
+     "who": "dad",
+     "say": "سمعتوا للآخر، وعرفتوا الجواب!",
      "cast": [
       {
        "who": "girl",
@@ -1062,17 +1039,12 @@
       },
       {
        "who": "dad",
-       "x": 960,
-       "pose": "idle"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
+       "x": 1000,
        "pose": "point"
       }
      ],
      "cam": "two",
-     "at": 1040,
+     "at": 880,
      "dialect": "jo",
      "id": "lf-g1-arabic-t1-u5-01-listen-05"
     }

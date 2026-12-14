@@ -626,12 +626,12 @@
   },
   {
    "type": "life",
-   "title": "محلّ الألعاب",
+   "title": "مشوار الجمعة",
    "shots": [
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "أهلاً! عنّا قطار، ودمية، وطابة، وألعاب تركيب.",
+     "set": "home",
+     "who": "dad",
+     "say": "يوم الجمعة مشوار! كل واحد يحكي رأيه بهدوء.",
      "cast": [
       {
        "who": "girl",
@@ -646,9 +646,14 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "wide",
@@ -656,9 +661,9 @@
      "id": "lf-g1-arabic-t1-u5-02-speak-01"
     },
     {
-     "set": "shop",
-     "who": "girl",
-     "say": "بدنا لعبة نلعبها مع بعض، مش كل واحد لحاله.",
+     "set": "home",
+     "who": "boy",
+     "say": "أنا بدّي البحر! والموج بيعمل هيك… (بيحرّك إيديه)",
      "cast": [
       {
        "who": "girl",
@@ -673,39 +678,49 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "🧩",
-      "t": "لعبة تركيب"
+      "e": "🌊",
+      "t": "أُعَبِّرُ بِيَدَيَّ"
      },
      "dialect": "jo",
      "id": "lf-g1-arabic-t1-u5-02-speak-02"
     },
     {
-     "set": "shop",
-     "who": "boy",
-     "say": "لعبة التركيب! بنبني فيها بيت.",
+     "set": "home",
+     "who": "girl",
+     "say": "وأنا بدّي الجبل، عالي هيك! وما رفعت صوتي.",
      "cast": [
       {
        "who": "girl",
        "x": 420,
-       "pose": "idle",
+       "pose": "point",
        "flip": false
       },
       {
        "who": "boy",
        "x": 570,
-       "pose": "cheer",
+       "pose": "idle",
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
@@ -715,9 +730,9 @@
      "id": "lf-g1-arabic-t1-u5-02-speak-03"
     },
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "اختيار حلو!",
+     "set": "home",
+     "who": "dad",
+     "say": "كيف منحكي واحنا مختلفين بالرأي؟",
      "cast": [
       {
        "who": "girl",
@@ -732,34 +747,39 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "لماذا اختارَ الأخوانِ لعبةَ التركيب؟",
+      "prompt": "كيفَ نتحاورُ عندما نختلف؟",
       "options": [
        {
-        "text": "ليلعبا معاً"
+        "text": "بهدوءٍ ودونَ صراخ"
        },
        {
-        "text": "لأنّها صغيرة"
+        "text": "بصوتٍ عالٍ"
        }
       ],
       "answer": 0,
       "id": "life-g1-arabict1-u5-02-speak-1"
      },
      "cam": "two",
-     "at": 1180,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g1-arabic-t1-u5-02-speak-04"
     },
     {
-     "set": "shop",
-     "who": "girl",
-     "say": "شكراً عمّو!",
+     "set": "home",
+     "who": "mom",
+     "say": "بنروح البحر الصبح، والجبل المسا!",
      "cast": [
       {
        "who": "girl",
@@ -774,13 +794,18 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
        "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
       }
      ],
      "cam": "two",
-     "at": 535.0,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g1-arabic-t1-u5-02-speak-05"
     }

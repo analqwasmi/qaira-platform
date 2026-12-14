@@ -585,33 +585,28 @@
   },
   {
    "type": "life",
-   "title": "شنطة المدرسة",
+   "title": "رسالة من وادي رم",
    "shots": [
     {
-     "set": "home",
-     "who": "mom",
-     "say": "شو حطّيتي بالشنطة؟",
+     "set": "street",
+     "who": "dad",
+     "say": "يلّا نبعت رسالة لعمّو عن رحلة وادي رم.",
      "cast": [
       {
        "who": "girl",
-       "x": 420,
+       "x": 470,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "boy",
-       "x": 570,
+       "x": 610,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "dad",
-       "x": 960,
-       "pose": "idle"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
+       "x": 1000,
        "pose": "point"
       }
      ],
@@ -620,162 +615,131 @@
      "id": "lf-g1-arabic-t1-u4-07-tanwin-fath-01"
     },
     {
-     "set": "home",
-     "who": "girl",
-     "say": "حطّيت ورقًا. آخرها فتحتين: ورقن.",
+     "set": "street",
+     "who": "boy",
+     "say": "كتبت: رأيتُ جَمَلًا. آخرها فتحتين وألف، بنقراها جملَن.",
      "cast": [
       {
        "who": "girl",
-       "x": 420,
+       "x": 470,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "boy",
-       "x": 570,
+       "x": 610,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "dad",
-       "x": 960,
-       "pose": "idle"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
+       "x": 1000,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "📄",
-      "t": "وَرَقًا"
+      "e": "🐪",
+      "t": "رَأَيْتُ جَمَلًا"
      },
      "dialect": "jo",
      "id": "lf-g1-arabic-t1-u4-07-tanwin-fath-02"
     },
     {
-     "set": "home",
-     "who": "boy",
-     "say": "وأنا أخذتُ قلمًا وكتابًا.",
+     "set": "street",
+     "who": "girl",
+     "say": "والألف ما بتنلفظ! وكتبت كمان: أكلنا خبزًا.",
      "cast": [
       {
        "who": "girl",
-       "x": 420,
-       "pose": "idle",
+       "x": 470,
+       "pose": "point",
        "flip": false
       },
       {
        "who": "boy",
-       "x": 570,
+       "x": 610,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "dad",
-       "x": 960,
-       "pose": "idle"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
+       "x": 1000,
        "pose": "idle"
       }
      ],
-     "prop": {
-      "kind": "card",
-      "items": [
-       {
-        "e": "✏️",
-        "t": "قَلَمًا"
-       },
-       {
-        "e": "📕",
-        "t": "كِتَابًا"
-       }
-      ]
-     },
+     "cam": "two",
+     "at": 580.0,
      "dialect": "jo",
      "id": "lf-g1-arabic-t1-u4-07-tanwin-fath-03"
     },
     {
-     "set": "home",
-     "who": "mom",
-     "say": "هاد تنوين الفتح.",
+     "set": "street",
+     "who": "dad",
+     "say": "كيف منقرا جملًا؟",
      "cast": [
       {
        "who": "girl",
-       "x": 420,
+       "x": 470,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "boy",
-       "x": 570,
+       "x": 610,
        "pose": "idle",
        "flip": false
       },
       {
        "who": "dad",
-       "x": 960,
-       "pose": "idle"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
+       "x": 1000,
        "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "كيف نقرأُ «قَلَمًا»؟",
+      "prompt": "كيفَ نقرأُ «جَمَلًا»؟",
       "options": [
        {
-        "text": "قَلَمَن"
+        "text": "جَمَلَن"
        },
        {
-        "text": "قَلَمُن"
+        "text": "جَمَلا بمدِّ الألف"
        }
       ],
       "answer": 0,
       "id": "life-g1-arabict1-u4-07-tanwin-fath-1"
      },
      "cam": "two",
-     "at": 1040,
+     "at": 880,
      "dialect": "jo",
      "id": "lf-g1-arabic-t1-u4-07-tanwin-fath-04"
     },
     {
-     "set": "home",
+     "set": "street",
      "who": "dad",
-     "say": "الشنطة جاهزة!",
+     "say": "عمّو رح ينبسط برسالتكم!",
      "cast": [
       {
        "who": "girl",
-       "x": 420,
+       "x": 470,
        "pose": "cheer",
        "flip": false
       },
       {
        "who": "boy",
-       "x": 570,
+       "x": 610,
        "pose": "cheer",
        "flip": false
       },
       {
        "who": "dad",
-       "x": 960,
+       "x": 1000,
        "pose": "point"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
-       "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 840,
+     "at": 880,
      "dialect": "jo",
      "id": "lf-g1-arabic-t1-u4-07-tanwin-fath-05"
     }

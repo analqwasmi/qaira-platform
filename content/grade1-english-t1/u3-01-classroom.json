@@ -540,28 +540,33 @@
   },
   {
    "type": "life",
-   "title": "جولة بالصفّ",
+   "title": "مدرسة بالبيت",
    "shots": [
     {
-     "set": "class",
-     "who": "teacher",
-     "say": "What's this? شو هاد؟",
+     "set": "home",
+     "who": "mom",
+     "say": "جنى صارت معلّمة، ويزن طالب!",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
@@ -570,131 +575,151 @@
      "id": "lf-g1-english-t1-u3-01-classroom-01"
     },
     {
-     "set": "class",
+     "set": "home",
      "who": "boy",
-     "say": "It's a door!",
+     "say": "What's this? … It's a whiteboard!",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "🚪",
-      "t": "It's a door."
+      "e": "⬜",
+      "t": "whiteboard"
      },
      "dialect": "jo",
      "id": "lf-g1-english-t1-u3-01-classroom-02"
     },
     {
-     "set": "class",
+     "set": "home",
      "who": "girl",
-     "say": "And it's a window! وهاد whiteboard.",
+     "say": "I'm the teacher! وهاي window، وهاد door.",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "point",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 375.0,
+     "at": 535.0,
      "dialect": "jo",
      "id": "lf-g1-english-t1-u3-01-classroom-03"
     },
     {
-     "set": "class",
-     "who": "teacher",
-     "say": "شو يعني window؟",
+     "set": "home",
+     "who": "mom",
+     "say": "شو يعني door؟",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "What is a window?",
+      "prompt": "What is a door?",
       "options": [
        {
-        "text": "شبّاك"
+        "text": "باب"
        },
        {
-        "text": "باب"
+        "text": "شبّاك"
        }
       ],
       "answer": 0,
       "id": "life-g1-englisht1-u3-01-classroom-1"
      },
      "cam": "two",
-     "at": 1330,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g1-english-t1-u3-01-classroom-04"
     },
     {
-     "set": "class",
-     "who": "teacher",
-     "say": "Well done! أحسنتم.",
+     "set": "home",
+     "who": "dad",
+     "say": "أحلى صفّ بالبيت!",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "cheer",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "cheer",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 1330,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g1-english-t1-u3-01-classroom-05"
     }
