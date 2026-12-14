@@ -15,60 +15,482 @@
    "audio": "/lessons/1-math/g1t1/m1022.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: خصائص عملية الجمع",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: ملصقاتُ الدفترين",
+   "shots": [
     {
-     "kind": "title",
-     "text": "أسرار الجمع",
-     "say": "يلّا نتفرّج! سرّان مهمّان في الجمع.",
-     "emoji": "🫧",
-     "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m1023.mp3"
-    },
-    {
-     "kind": "train",
-     "a": 3,
-     "b": 6,
-     "say": "ثلاثة زائد ستّة يساوي تسعة.",
-     "dur": 4,
-     "text": "3 + 6 = 9",
-     "audio": "/lessons/1-math/g1t1/m1024.mp3"
-    },
-    {
-     "kind": "train",
-     "a": 6,
-     "b": 3,
-     "say": "ستّة زائد ثلاثة يساوي تسعة أيضاً! عندما أجمعُ عددين بأيِّ ترتيب، فإنّ الناتجَ لا يتغيّر.",
-     "dur": 5.699999999999999,
-     "stop": {
-      "id": "g1ma1-addprops-v1",
-      "type": "number",
-      "prompt": "إذا كان 2 + 7 = 9 ، فإنّ:",
-      "answer": 9,
-      "expr": "7 + 2 = ?",
-      "audio": "/lessons/1-math/g1t1/m1028.mp3"
+     "set": "home",
+     "who": "girl",
+     "say": "بدفتري أربع ملصقات، وبدفتر سامي سبعة. كم معنا مع بعض؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "📒",
+        "t": "4"
+       },
+       {
+        "e": "📘",
+        "t": "7"
+       }
+      ]
      },
-     "text": "6 + 3 = 9",
-     "audio": "/lessons/1-math/g1t1/m1025.mp3"
-    },
-    {
-     "kind": "eq",
-     "a": 5,
-     "op": "+",
-     "b": 0,
-     "emoji": "🎲",
-     "say": "خمسة زائد صفر يساوي خمسة. عندما أجمعُ صفراً مع عدد، فإنّ الناتجَ هو العددُ نفسُه.",
-     "dur": 5,
-     "audio": "/lessons/1-math/g1t1/m1026.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! عرفت أسرار الجمع.",
-     "emoji": "🌟",
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m1027.mp3"
+     "id": "fm-g1-math-t1-u3-06-properties-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "أربعة وسبعة: أحدعش. بس إذا بلّشنا بدفتري؟ سبعة وأربعة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-02"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "وأنا دفتري ما فيه ولا ملصق! شو بيصير إذا جمعناه معكم؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📓",
+      "t": "0"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! اليوم منكتشف سرّين من أسرار الجمع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "خَصائِصُ الْجَمْعِ"
+      ],
+      "e": "🔐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تلاتة زائد ستّة بيساوي تسعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 5,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "train",
+       "a": 3,
+       "b": 6,
+       "text": "3 + 6 = 9"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وستّة زائد تلاتة بيساوي تسعة كمان! لمّا نجمع عددين بأي ترتيب، الناتج ما بيتغيّر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 7.5,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "train",
+       "a": 6,
+       "b": 3,
+       "text": "6 + 3 = 9"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-06"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "يعني أربعة وسبعة، وسبعة وأربعة، نفس الشي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "3 + 9 = 12 ، إذن 9 + 3 = ؟",
+      "options": [
+       {
+        "text": "12"
+       },
+       {
+        "text": "11"
+       },
+       {
+        "text": "6"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-prop-f1"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "إذا بنعرف ستّة زائد تمانية أربعطعش، بنعرف فوراً إنّه تمانية زائد ستّة أربعطعش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "6 + 8 = 14",
+       "8 + 6 = 14"
+      ],
+      "e": "🔄"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والسرّ التاني: خمسة زائد صفر بيساوي خمسة. لمّا نجمع صفر مع عدد، الناتج هو العدد نفسه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 7.5,
+     "stop": {
+      "type": "choice",
+      "prompt": "8 + 0 = ؟",
+      "options": [
+       {
+        "text": "8"
+       },
+       {
+        "text": "0"
+       },
+       {
+        "text": "80"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-prop-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "eq",
+       "a": 5,
+       "b": 0,
+       "op": "+",
+       "emoji": "🎲"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "لغز: مع بنت ستّ ألوان، ومع أخوها تمانية. منحلّه بطريقتين: ستّة زائد تمانية، أو تمانية زائد ستّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ جملةٍ ناتجُها مثلُ 2 + 7؟",
+      "options": [
+       {
+        "text": "7 + 2"
+       },
+       {
+        "text": "7 + 7"
+       },
+       {
+        "text": "2 + 2"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-prop-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "6 + 8 = 14",
+       "8 + 6 = 14"
+      ],
+      "e": "🖍️"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-10"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "يعني لو بدّلنا الدفاتر، بيضلّوا أحدعش ملصق.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-11"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "وأحدعش زائد صفر تبعي، بيضلّ أحدعش. بس هاتوا ملصق إلي كمان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "cheer"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-12"
     }
    ]
   },
@@ -271,13 +693,6 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "كيف أجدُ مجموعَ 3 + 9 و 9 + 3 ؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🔎",
-   "audio": "/lessons/1-math/g1t1/m1029.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "number",
@@ -298,14 +713,6 @@
     "id": "g1ma1-addprops-explore-2",
     "audio": "/lessons/1-math/g1t1/m1017.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "الجمعُ بأيِّ ترتيب: عندما أجمعُ عددين بأيِّ ترتيب، فإنّ الناتجَ لا يتغيّر: 3 + 6 = 9 و 6 + 3 = 9 .  الجمعُ مع الصفر: عندما أجمعُ صفراً مع عدد، فإنّ الناتجَ هو العددُ نفسُه: 0 + 3 = 3 ، 5 + 0 = 5",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "عندما أجمعُ عددين بأيِّ ترتيب، فإنّ الناتجَ لا يتغيّر. وعندما أجمعُ صفراً مع عدد، فإنّ الناتجَ هو العددُ نفسُه.",
-   "audio": "/lessons/1-math/g1t1/m1031.mp3"
   },
   {
    "type": "question",
@@ -343,14 +750,6 @@
     "id": "g1ma1-addprops-learn-3",
     "audio": "/lessons/1-math/g1t1/m1034.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أستفيدُ من ناتجِ جمعِ 6 + 8 في إيجادِ ناتجِ 8 + 6 ؟ الناتجُ نفسُه: 14",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "say": "كيف أستفيدُ من ستّة زائد ثمانية في إيجادِ ثمانية زائد ستّة؟ الناتجُ نفسُه: أربعةَ عشر.",
-   "audio": "/lessons/1-math/g1t1/m1035.mp3"
   },
   {
    "type": "say",
@@ -573,14 +972,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0031.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -766,14 +1157,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: اطلب إلى طفلك ذكر عددين ضمن العدد 10، ثمّ كتابة جملتَي جمع لهما بترتيبين مختلفين.",
    "audio": "/lessons/1-math/g1t1/m1063.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تعرف أسرار الجمع.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m1064.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

@@ -14,45 +14,457 @@
    "audio": "/lessons/1-math/g1t1/m0353.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: تمثيل الأعداد ضمن منزلتين",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: دفاترُ الصفّ",
+   "shots": [
     {
-     "kind": "title",
-     "text": "نبني الأعداد",
-     "say": "يلّا نتفرّج! رح نبني العدد ثلاثة وسبعين.",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0354.mp3"
-    },
-    {
-     "kind": "blocks",
-     "n": 73,
-     "say": "الرقمُ سبعة يمثّلُ عددَ العشرات: سبعةُ أعمدة. والرقمُ ثلاثة يمثّلُ عددَ الآحاد: ثلاثةُ مكعّبات.",
-     "dur": 10.3,
-     "audio": "/lessons/1-math/g1t1/m0355.mp3"
-    },
-    {
-     "kind": "blocks",
-     "n": 36,
-     "say": "وهذا ستّةٌ وثلاثون: ثلاثُ عشرات، وستّةُ آحاد.",
-     "dur": 6.6,
-     "stop": {
-      "id": "g1ma1-model-v1",
-      "type": "blocks",
-      "prompt": "كوِّن العدد 49",
-      "target": 49,
-      "audio": "/lessons/1-math/g1t1/m0358.mp3"
+     "set": "shop",
+     "who": "seller",
+     "say": "الدفاتر عندي برزم، كل رزمة فيها عشر دفاتر. وفي دفاتر لحالها كمان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "📚",
+        "t": "10"
+       },
+       {
+        "e": "📓",
+        "t": "1"
+       }
+      ]
      },
-     "audio": "/lessons/1-math/g1t1/m0356.mp3"
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-03-modeling-01"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو يا مهندس!",
-     "emoji": "🌟",
+     "set": "shop",
+     "who": "boy",
+     "say": "المعلّمة بدها ستّة وتلاتين دفتر للصفّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📓",
+      "t": "36"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0357.mp3"
+     "id": "fm-g1-math-t1-u1-03-modeling-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "كم رزمة منوخد؟ وكم دفتر لحاله؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-03-modeling-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! اليوم منبني الأعداد بالمكعّبات: الأعمدة للعشرات، والمكعّبات الصغيرة للآحاد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "تَمْثيلُ الْأَعْدادِ"
+      ],
+      "e": "🧱"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-03-modeling-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "العدد ستّة وتلاتين: الرقم تلاتة بيحكيلنا كم عمود، والرقم ستّة كم مكعّب صغير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 7.5,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "blocks",
+       "n": 36
+      },
+      "pal": 0,
+      "title": "36"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-03-modeling-05"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "يعني تلات رزم، وستّ دفاتر لحالهم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كم عموداً نحتاجُ لتمثيلِ 36؟",
+      "options": [
+       {
+        "text": "3"
+       },
+       {
+        "text": "6"
+       },
+       {
+        "text": "36"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-model-f1"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-03-modeling-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وهلّق منبني تلاتة وسبعين: سبع أعمدة، وتلات مكعّبات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 8.5,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "blocks",
+       "n": 73
+      },
+      "pal": 0,
+      "title": "73"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-03-modeling-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بالعدد 73: الرقم 7 بيمثّل العشرات، والرقم 3 بيمثّل الآحاد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "كيف نمثّلُ العدد 49؟",
+      "options": [
+       {
+        "text": "4 أعمدة و 9 مكعّبات"
+       },
+       {
+        "text": "9 أعمدة و 4 مكعّبات"
+       },
+       {
+        "text": "4 مكعّبات فقط"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-model-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "73",
+       "7 عَشَراتٍ ، 3 آحادٍ"
+      ],
+      "e": "🏗️"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-03-modeling-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "واحد مثّل اتنين وتلاتين بعمودين وتلات مكعّبات. شو رأيكم؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "32 ؟",
+       "عَمودانِ وَ 3 مُكَعَّباتٍ"
+      ],
+      "e": "🔎"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-03-modeling-09"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "غلط! عمودين وتلات مكعّبات هم تلاتة وعشرين. الاتنين وتلاتين بدها تلات أعمدة ومكعّبين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ نموذجٍ يمثّلُ 32؟",
+      "options": [
+       {
+        "text": "3 أعمدة ومكعّبان"
+       },
+       {
+        "text": "عمودان و 3 مكعّبات"
+       },
+       {
+        "text": "3 أعمدة و 3 مكعّبات"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-model-f3"
+     },
+     "cam": "close",
+     "at": 410,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-03-modeling-10"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "تفضّلوا: تلات رزم، وستّ دفاتر لحالهم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "📚",
+        "t": "3"
+       },
+       {
+        "e": "📓",
+        "t": "6"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-03-modeling-11"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "تلاتين وستّة: ستّة وتلاتين دفتر بالزبط!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-03-modeling-12"
     }
    ]
   },
@@ -252,14 +664,6 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "ما عددُ الآحادِ وعددُ العشراتِ التي سأستعملُها لتمثيلِ العدد 36 ؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🔎",
-   "say": "ما عددُ الآحادِ وعددُ العشراتِ التي سأستعملُها لتمثيلِ العددِ ستّةٍ وثلاثين؟",
-   "audio": "/lessons/1-math/g1t1/m0359.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "blocks",
@@ -270,14 +674,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "أستعملُ المكعّباتِ لتمثيلِ العدد 73 ؛ إذ يمثّلُ الرقمُ 3 عددَ الآحاد، ويمثّلُ الرقمُ 7 عددَ العشرات.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "أستعملُ المكعّباتِ لتمثيلِ العددِ ثلاثةٍ وسبعين؛ إذ يمثّلُ الرقمُ ثلاثة عددَ الآحاد، ويمثّلُ الرقمُ سبعة عددَ العشرات.",
-   "audio": "/lessons/1-math/g1t1/m0361.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "blocks",
@@ -286,14 +682,6 @@
     "id": "g1ma1-model-learn-1",
     "audio": "/lessons/1-math/g1t1/m0362.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أستعملُ النماذجَ لتمثيلِ العدد 49 ؟ أربعةُ أعمدة، وتسعةُ مكعّبات.",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "say": "كيف أستعملُ النماذجَ لتمثيلِ العددِ تسعةٍ وأربعين؟ أربعةُ أعمدة، وتسعةُ مكعّبات.",
-   "audio": "/lessons/1-math/g1t1/m0363.mp3"
   },
   {
    "type": "question",
@@ -527,14 +915,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0031.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -648,14 +1028,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: اطلب إلى طفلك تعيين عدد العشرات وعدد الآحاد في مجموعة أزرار عددها 28 زرّاً، ثمّ كتابة العدد.",
    "audio": "/lessons/1-math/g1t1/m0392.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو يا مهندس! صرت تبني أيّ عدد من منزلتين.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0393.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

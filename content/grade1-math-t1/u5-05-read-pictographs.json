@@ -14,59 +14,448 @@
    "audio": "/lessons/1-math/g1t1/m1546.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: تفسير البيانات الممثّلة بالصور",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: حيوانُ الصفّ",
+   "shots": [
     {
-     "kind": "title",
-     "text": "نقرأ التمثيل",
-     "say": "يلّا نتفرّج! أقرأُ البياناتِ الممثّلةَ بالصور، ثمّ أُفسّرُها.",
-     "emoji": "🔍",
+     "set": "class",
+     "who": "teacher",
+     "say": "بدنا نربّي حيوان بالصفّ! كل واحد يرفع إيده للحيوان اللي بيحبّه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m1547.mp3"
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-01"
     },
     {
-     "kind": "pict",
-     "chart": {
-      "title": "الرياضة المفضّلة",
-      "rows": [
+     "set": "class",
+     "who": "girl",
+     "say": "أنا بدّي أرنب!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐰",
+      "t": "؟"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-02"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "وأنا سمكة! خلّينا نشوف مين بيربح.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐟",
+      "t": "؟"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! اليوم منقرا البيانات الممثّلة بالصور، ومنفهم شو بتحكيلنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "قِراءَةُ التَّمْثيلِ بِالصُّوَرِ"
+      ],
+      "e": "🔍"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "هاد تمثيل الرياضة المفضّلة. منعدّ الصور بكل صفّ: كرة القدم ستّة، والسلّة تلاتة، والتنس أربعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 11,
+     "stop": {
+      "type": "choice",
+      "prompt": "كم شخصاً يفضّلُ التنس؟",
+      "options": [
        {
-        "e": "⚽",
-        "t": "كرة القدم",
-        "n": 6
+        "text": "4"
        },
        {
-        "e": "🏀",
-        "t": "كرة السلّة",
-        "n": 3
+        "text": "3"
        },
        {
-        "e": "🎾",
-        "t": "التنس",
-        "n": 4
+        "text": "6"
        }
       ],
-      "sym": "🙂"
+      "answer": 0,
+      "id": "g1ma1-rpic-f1"
      },
-     "say": "الرياضةُ التي يفضّلُها أكبرُ عددٍ من الأشخاصِ هي كرةُ القدم. وعددُ الذين يفضّلون التنسَ أربعة. وأقلُّ رياضةٍ تفضيلاً هي كرةُ السلّة.",
-     "dur": 9.2,
-     "stop": {
-      "id": "g1ma1-readpicto-v1",
-      "type": "number",
-      "prompt": "كم يزيد محبّو كرة القدم على محبّي كرة السلّة؟",
-      "answer": 3,
-      "expr": "6 - 3 = ?",
-      "audio": "/lessons/1-math/g1t1/m1550.mp3"
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "pict",
+       "chart": {
+        "title": "الرياضة المفضّلة",
+        "rows": [
+         {
+          "e": "⚽",
+          "t": "كرة القدم",
+          "n": 6
+         },
+         {
+          "e": "🏀",
+          "t": "كرة السلّة",
+          "n": 3
+         },
+         {
+          "e": "🎾",
+          "t": "التنس",
+          "n": 4
+         }
+        ],
+        "sym": "🙂"
+       }
+      },
+      "pal": 0
      },
-     "audio": "/lessons/1-math/g1t1/m1548.mp3"
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-05"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! صرت تفسّر البيانات.",
-     "emoji": "🌟",
+     "set": "class",
+     "who": "girl",
+     "say": "كرة القدم إلها أكتر صور، يعني هي الأكثر تفضيلاً!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كم يزيدُ محبّو كرةِ القدم على محبّي كرةِ السلّة؟",
+      "options": [
+       {
+        "text": "3"
+       },
+       {
+        "text": "2"
+       },
+       {
+        "text": "9"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-rpic-f2"
+     },
+     "cam": "two",
+     "at": 375.0,
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m1549.mp3"
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "كيف منقرا التمثيل؟ منعدّ الصور بكل صفّ، ومنتطّلع على المفتاح، وبعدين منقارن.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "① أَعُدُّ الصُّوَرَ",
+       "② أَقْرَأُ الْمِفْتاحَ",
+       "③ أُقارِنُ"
+      ],
+      "e": "🔑"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "لعبة: الجواب هو «الأرنب». شو ممكن يكون السؤال؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "في التمثيل: 🐰 5 ، 🐟 3 ، 🐦 2 . أيُّ سؤالٍ جوابُه «الأرنب»؟",
+      "options": [
+       {
+        "text": "ما الحيوانُ الأكثرُ تفضيلاً؟"
+       },
+       {
+        "text": "ما الحيوانُ الأقلُّ تفضيلاً؟"
+       },
+       {
+        "text": "كم شخصاً يفضّلُ السمكة؟"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-rpic-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الْجَوابُ: الْأَرْنَبُ 🐰",
+       "السُّؤالُ: ؟"
+      ],
+      "e": "❓"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وهاد تمثيل صفّنا: الأرنب ستّة، والسمكة خمسة، والعصفور تلاتة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 9,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "pict",
+       "chart": {
+        "title": "حيوانُ الصفّ",
+        "rows": [
+         {
+          "e": "🐰",
+          "t": "الأرنب",
+          "n": 6
+         },
+         {
+          "e": "🐟",
+          "t": "السمكة",
+          "n": 5
+         },
+         {
+          "e": "🐦",
+          "t": "العصفور",
+          "n": 3
+         }
+        ],
+        "sym": "✋",
+        "key": "المفتاح: كلّ ✋ يمثّل طالباً"
+       }
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-09"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "الأرنب ربح بفرق صوت واحد عن السمكة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 410,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بنجيب أرنب، ومنحطّ جنبه حوض سمك صغير. هيك كلّنا مبسوطين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-11"
     }
    ]
   },
@@ -219,14 +608,6 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "كم شخصاً يفضّلُ السوسنةَ السوداء؟ 🪻",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🔎",
-   "say": "كم شخصاً يفضّلُ السوسنةَ السوداء، زهرةَ الأردنِّ الوطنيّة؟",
-   "audio": "/lessons/1-math/g1t1/m1551.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "number",
@@ -256,13 +637,6 @@
     "id": "g1ma1-readpicto-explore-1",
     "audio": "/lessons/1-math/g1t1/m1552.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "أقرأُ البياناتِ الممثّلةَ بالصور، ثمّ أُفسّرُها: الرياضةُ التي يفضّلُها أكبرُ عددٍ هي كرةُ القدم، وعددُ الذين يفضّلون التنسَ 4 أشخاص، وأقلُّ رياضةٍ تفضيلاً هي كرةُ السلّة.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "audio": "/lessons/1-math/g1t1/m1553.mp3"
   },
   {
    "type": "question",
@@ -390,13 +764,6 @@
     "id": "g1ma1-readpicto-learn-3",
     "audio": "/lessons/1-math/g1t1/m1559.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أقرأُ البياناتِ الممثّلةَ بالصور؟ أعدُّ الصورَ في كلِّ صفّ، وأنتبهُ إلى المفتاح.",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "audio": "/lessons/1-math/g1t1/m1560.mp3"
   },
   {
    "type": "say",
@@ -728,14 +1095,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0031.mp3"
-  },
-  {
    "type": "quiz",
    "title": "اختبار تفسير البيانات",
    "pass": 60,
@@ -851,14 +1210,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أعطِ طفلك مجموعة كبيرة من أقلام التلوين، واطلب إليه تحديد عدد الأقلام المتوافرة لديه من كلّ لون، ثمّ تمثيلها بالصور، وطرح سؤال عنها.",
    "audio": "/lessons/1-math/g1t1/m1586.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تقرأ الصور وتفسّرها.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m1587.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

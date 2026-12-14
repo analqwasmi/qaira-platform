@@ -14,80 +14,419 @@
    "audio": "/lessons/1-math/g1t1/m1516.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: تمثيل البيانات بالصور",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: طيورُ الحديقة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "التمثيل بالصور",
-     "say": "يلّا نتفرّج! أُمثّلُ البياناتِ بالصور.",
-     "emoji": "🖼️",
+     "set": "park",
+     "who": "dad",
+     "say": "يلّا نعدّ الطيور اللي منشوفها بالحديقة اليوم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m1517.mp3"
+     "id": "fm-g1-math-t1-u5-04-pictographs-01"
     },
     {
-     "kind": "pict",
-     "chart": {
-      "title": "اللون المفضّل",
-      "rows": [
+     "set": "park",
+     "who": "girl",
+     "say": "حمام… حمام… عصفور… كمان حمامة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
        {
-        "e": "🖍️",
-        "t": "الأحمر",
-        "n": 7
+        "e": "🕊️",
+        "t": "3"
        },
        {
-        "e": "🟡",
-        "t": "الأصفر",
-        "n": 5
-       },
-       {
-        "e": "🔵",
-        "t": "الأزرق",
-        "n": 4
+        "e": "🐦",
+        "t": "1"
        }
-      ],
-      "sym": "❤️",
-      "key": "المفتاح: كلّ ❤️ يمثّل شخصاً"
+      ]
      },
-     "say": "في التمثيلِ بالصور، كلُّ قلبٍ يمثّلُ شخصاً. سبعةُ أشخاصٍ يفضّلون الأحمر، وخمسةٌ الأصفر، وأربعةٌ الأزرق.",
-     "dur": 9.8,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-04-pictographs-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "رح أرسم كل طير بشوفه على الورقة، حتّى ما ننسى.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-04-pictographs-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! اليوم منمثّل البيانات بالصور: كل صورة بتمثّل واحد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "التَّمْثيلُ بِالصُّوَرِ"
+      ],
+      "e": "🖼️"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-04-pictographs-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "سألنا الناس عن لونهم المفضّل. كل قلب بيمثّل شخص: سبعة بيحبّوا الأحمر، وخمسة الأصفر، وأربعة الأزرق.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 11,
      "stop": {
-      "id": "g1ma1-pictos-v1",
       "type": "choice",
-      "prompt": "ما اللون الذي يفضّله أكبر عدد؟",
+      "prompt": "ما اللونُ الذي يفضّلُه أكبرُ عدد؟",
       "options": [
        {
-        "text": "الأحمر",
-        "audio": "/lessons/1-math/g1t1/m1522.mp3"
+        "text": "الأحمر"
        },
        {
-        "text": "الأصفر",
-        "audio": "/lessons/1-math/g1t1/m1523.mp3"
+        "text": "الأصفر"
        },
        {
-        "text": "الأزرق",
-        "audio": "/lessons/1-math/g1t1/m1524.mp3"
+        "text": "الأزرق"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-math/g1t1/m1521.mp3"
+      "id": "g1ma1-picto-f1"
      },
-     "audio": "/lessons/1-math/g1t1/m1518.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "المفتاح",
-     "say": "أقرأُ المفتاحَ دائماً: كلُّ صورةٍ تمثّلُ شخصاً واحداً.",
-     "emoji": "🔑",
-     "audio": "/lessons/1-math/g1t1/m1519.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! صرت ترسم البيانات بالصور.",
-     "emoji": "🌟",
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "pict",
+       "chart": {
+        "title": "اللون المفضّل",
+        "rows": [
+         {
+          "e": "🖍️",
+          "t": "الأحمر",
+          "n": 7
+         },
+         {
+          "e": "🟡",
+          "t": "الأصفر",
+          "n": 5
+         },
+         {
+          "e": "🔵",
+          "t": "الأزرق",
+          "n": 4
+         }
+        ],
+        "sym": "❤️",
+        "key": "المفتاح: كلّ ❤️ يمثّل شخصاً"
+       }
+      },
+      "pal": 0
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m1520.mp3"
+     "id": "fm-g1-math-t1-u5-04-pictographs-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تحت التمثيل في المفتاح. المفتاح بيحكيلنا شو بتمثّل كل صورة. منقراه دايماً!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "🔑 الْمِفْتاحُ: كُلُّ ❤️ يُمَثِّلُ شَخْصًا"
+      ],
+      "e": "🔑"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-04-pictographs-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بجدول الطقس، كل غيمة بتمثّل يوم ماطر. تلات غيوم يعني تلات أيّام ماطرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "في الجدولِ 4 غيوم 🌧️، وكلُّ غيمةٍ يومٌ ماطر. كم يوماً ماطراً؟",
+      "options": [
+       {
+        "text": "4"
+       },
+       {
+        "text": "1"
+       },
+       {
+        "text": "5"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-picto-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "🌧️ 🌧️ 🌧️",
+       "كُلُّ 🌧️ يَوْمٌ ماطِرٌ"
+      ],
+      "e": "☁️"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-04-pictographs-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "كيف منرسم التمثيل؟ منعدّ أوّل، وبعدين منرسم صورة لكل واحد، ومنكتب المفتاح.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "أحبّ 3 أشخاصٍ التفاح 🍎. كم صورةً أرسم؟",
+      "options": [
+       {
+        "text": "3"
+       },
+       {
+        "text": "1"
+       },
+       {
+        "text": "4"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-picto-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "① أَعُدُّ",
+       "② أَرْسُمُ صورَةً لِكُلِّ واحِدٍ",
+       "③ أَكْتُبُ الْمِفْتاحَ"
+      ],
+      "e": "✏️"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-04-pictographs-08"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "رسمتهم: خمس حمامات، وتلات عصافير، وغراب واحد. وكتبت: كل صورة طير واحد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🕊️",
+        "t": "5"
+       },
+       {
+        "e": "🐦",
+        "t": "3"
+       },
+       {
+        "e": "🐦‍⬛",
+        "t": "1"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-04-pictographs-09"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "تمثيل رائع! والحمام هو الأكتر بحديقتنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-04-pictographs-10"
     }
    ]
   },
@@ -292,13 +631,6 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "ماذا تعني الغيومُ في الجدول؟ كلُّ غيمةٍ تمثّلُ يوماً ماطراً.",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🔎",
-   "audio": "/lessons/1-math/g1t1/m1525.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "number",
@@ -334,13 +666,6 @@
     "id": "g1ma1-pictos-explore-1",
     "audio": "/lessons/1-math/g1t1/m1526.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "أُمثّلُ البياناتِ بالصور (pictographs): أرسمُ صورةً لكلِّ شخص، وأكتبُ المفتاح.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "audio": "/lessons/1-math/g1t1/m1527.mp3"
   },
   {
    "type": "question",
@@ -401,13 +726,6 @@
     "id": "g1ma1-pictos-learn-2",
     "audio": "/lessons/1-math/g1t1/m1529.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أُمثّلُ البياناتِ بالصور؟ أعدُّ، ثمّ أرسمُ صورةً لكلِّ واحد.",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "audio": "/lessons/1-math/g1t1/m1530.mp3"
   },
   {
    "type": "say",
@@ -579,14 +897,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0031.mp3"
-  },
-  {
    "type": "quiz",
    "title": "اختبار التمثيل بالصور",
    "pass": 60,
@@ -680,14 +990,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: اطلب إلى طفلك تمثيل وجبة الطعام المفضّلة لأفراد الأسرة باستعمال الصور.",
    "audio": "/lessons/1-math/g1t1/m1545.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت ترسم البيانات بالصور.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m1520.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

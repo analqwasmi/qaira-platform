@@ -14,97 +14,427 @@
    "audio": "/lessons/1-math/g1t1/m1599.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: مراجعة معالجة البيانات",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: فطورُ المدرسة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "مراجعة الوحدة 5",
-     "say": "يلّا نراجع معالجة البيانات!",
-     "emoji": "🎬",
+     "set": "class",
+     "who": "teacher",
+     "say": "يا ولاد، طلّعوا علب الفطور. اليوم منصنّف ومنعدّ قبل اختبار الوحدة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m1600.mp3"
+     "id": "fm-g1-math-t1-u5-07-unit-test-01"
     },
     {
-     "kind": "sort",
-     "sort": {
+     "set": "class",
+     "who": "girl",
+     "say": "سندويشتي مقصوصة مثلّثات! وسندويشة سامي مربّعات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
       "items": [
        {
-        "shape": "triangle",
-        "color": "#2fbf5b",
-        "size": "m"
+        "e": "🥪",
+        "t": "🔺"
        },
        {
-        "shape": "square",
-        "color": "#8e44ad",
-        "size": "m"
-       },
-       {
-        "shape": "triangle",
-        "color": "#e63946",
-        "size": "m"
-       },
-       {
-        "shape": "hexagon",
-        "color": "#38b6ff",
-        "size": "m"
-       },
-       {
-        "shape": "triangle",
-        "color": "#ffc61a",
-        "size": "m"
+        "e": "🍞",
+        "t": "🟥"
        }
-      ],
-      "answer": [
-       0,
-       2,
-       4
-      ],
-      "sample": {
-       "shape": "triangle",
-       "color": "#2f6fde",
-       "size": "m"
-      }
+      ]
      },
-     "say": "التصنيفُ بحسبِ الشكل: المثلّثات.",
-     "dur": 5.8,
-     "audio": "/lessons/1-math/g1t1/m1601.mp3"
-    },
-    {
-     "kind": "pict",
-     "chart": {
-      "title": "اللحم المفضّل",
-      "rows": [
-       {
-        "e": "🐟",
-        "t": "السمك",
-        "n": 7
-       },
-       {
-        "e": "🍗",
-        "t": "الدجاج",
-        "n": 9
-       },
-       {
-        "e": "🥩",
-        "t": "الغنم",
-        "n": 5
-       }
-      ],
-      "sym": "🧍",
-      "key": "المفتاح: كلّ 🧍 يمثّل طالباً"
-     },
-     "say": "التمثيلُ بالصور: الدجاجُ هو الأكثرُ تفضيلاً.",
-     "dur": 10.8,
-     "audio": "/lessons/1-math/g1t1/m1602.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "جاهز؟",
-     "say": "يلّا على الاختبار!",
-     "emoji": "💪",
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0583.mp3"
+     "id": "fm-g1-math-t1-u5-07-unit-test-02"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "منعمل جدول للسندويشات المفضّلة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-07-unit-test-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أوّل إشي التصنيف حسب الشكل: النموذج مثلّث، فمنحوّط كل المثلّثات، شو ما كان لونها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 7.5,
+     "stop": {
+      "type": "choice",
+      "prompt": "نصنّفُ بحسبِ الشكل. أيُّها مع المثلّث 🔺؟",
+      "options": [
+       {
+        "text": "🔻"
+       },
+       {
+        "text": "🟥"
+       },
+       {
+        "text": "🔵"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-rev5-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "sort",
+       "sort": {
+        "items": [
+         {
+          "shape": "triangle",
+          "color": "#2fbf5b",
+          "size": "m"
+         },
+         {
+          "shape": "square",
+          "color": "#8e44ad",
+          "size": "m"
+         },
+         {
+          "shape": "triangle",
+          "color": "#e63946",
+          "size": "m"
+         },
+         {
+          "shape": "hexagon",
+          "color": "#38b6ff",
+          "size": "m"
+         },
+         {
+          "shape": "triangle",
+          "color": "#ffc61a",
+          "size": "m"
+         }
+        ],
+        "answer": [
+         0,
+         2,
+         4
+        ],
+        "sample": {
+         "shape": "triangle",
+         "color": "#2f6fde",
+         "size": "m"
+        }
+       }
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-07-unit-test-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وهاد تمثيل بالصور: كل شخص بيمثّل طالب. الدجاج تسعة، والسمك سبعة، والغنم خمسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "ما الأكثرُ تفضيلاً؟",
+      "options": [
+       {
+        "text": "الدجاج"
+       },
+       {
+        "text": "السمك"
+       },
+       {
+        "text": "الغنم"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-rev5-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "pict",
+       "chart": {
+        "title": "اللحم المفضّل",
+        "rows": [
+         {
+          "e": "🐟",
+          "t": "السمك",
+          "n": 7
+         },
+         {
+          "e": "🍗",
+          "t": "الدجاج",
+          "n": 9
+         },
+         {
+          "e": "🥩",
+          "t": "الغنم",
+          "n": 5
+         }
+        ],
+        "sym": "🧍",
+        "key": "المفتاح: كلّ 🧍 يمثّل طالباً"
+       }
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-07-unit-test-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ومنقارن: الدجاج تسعة والغنم خمسة. تسعة ناقص خمسة أربعة، يعني الدجاج أكتر بأربعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "كم يزيدُ السمكُ (7) على الغنم (5)؟",
+      "options": [
+       {
+        "text": "2"
+       },
+       {
+        "text": "12"
+       },
+       {
+        "text": "3"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-rev5-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "9 − 5 = 4"
+      ],
+      "e": "⚖️"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-07-unit-test-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وجدول صفّنا: لبنة سبعة، وزعتر ستّة، وجبنة أربعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 9,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "pict",
+       "chart": {
+        "title": "السندويشةُ المفضّلة",
+        "rows": [
+         {
+          "e": "🥛",
+          "t": "لبنة",
+          "n": 7
+         },
+         {
+          "e": "🌿",
+          "t": "زعتر",
+          "n": 6
+         },
+         {
+          "e": "🧀",
+          "t": "جبنة",
+          "n": 4
+         }
+        ],
+        "sym": "🙂",
+        "key": "المفتاح: كلّ 🙂 يمثّل طالباً"
+       }
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-07-unit-test-07"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "اللبنة ربحت! وأنا من محبّين الزعتر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-07-unit-test-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو! صنّفنا، وعدّينا، ورسمنا، وقرأنا. صرتوا جاهزين للاختبار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-07-unit-test-09"
     }
    ]
   },
@@ -896,14 +1226,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: مشروع الوحدة «الفصول الأربعة»: اسألا 20 شخصاً عن الفصل الذي يفضّلونه، ونظّما البيانات في جدول، ثمّ مثّلاها بالصور، وحدّدا الفصل الأكثر تفضيلاً والأقلّ.",
    "audio": "/lessons/1-math/g1t1/m1626.mp3"
-  },
-  {
-   "type": "say",
-   "text": "مبروك! أنهيت كتاب الرياضيات للفصل الأول كاملاً! 🏆",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m1627.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

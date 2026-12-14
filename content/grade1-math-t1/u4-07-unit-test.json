@@ -14,50 +14,363 @@
    "audio": "/lessons/1-math/g1t1/m1377.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: مراجعة الطرح",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: مكتبةُ الصفّ",
+   "shots": [
     {
-     "kind": "title",
-     "text": "مراجعة الوحدة 4",
-     "say": "يلّا نراجع الطرح!",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m1378.mp3"
-    },
-    {
-     "kind": "line",
-     "min": 5,
-     "max": 20,
-     "start": 16,
-     "jumps": [
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
+     "set": "class",
+     "who": "teacher",
+     "say": "بمكتبة صفّنا ستّطعش قصّة، واستعار الطلّاب منها سبعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
      ],
-     "say": "على خطِّ الأعداد: ستّةَ عشرَ ناقص سبعة يساوي تسعة.",
-     "dur": 8,
-     "text": "16 - 7 = 9",
-     "audio": "/lessons/1-math/g1t1/m1379.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "7 + 9 = 16",
-     "say": "الحقائقُ المترابطة: سبعة وتسعة وستّةَ عشر.",
-     "emoji": "🔺",
-     "audio": "/lessons/1-math/g1t1/m1380.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "جاهز؟",
-     "say": "يلّا على الاختبار!",
-     "emoji": "💪",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📚",
+      "t": "16"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0583.mp3"
+     "id": "fm-g1-math-t1-u4-07-unit-test-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "كم قصّة ضلّت على الرفّ؟ وبكرا اختبار الطرح!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-07-unit-test-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "على خطّ الأعداد: منبلّش من ستّطعش، ومنرجع سبع قفزات: تسعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 9,
+     "stop": {
+      "type": "choice",
+      "prompt": "16 − 7 = ؟",
+      "options": [
+       {
+        "text": "9"
+       },
+       {
+        "text": "8"
+       },
+       {
+        "text": "10"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-rev4-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "line",
+       "min": 5,
+       "max": 20,
+       "start": 16,
+       "jumps": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+       ],
+       "text": "16 − 7 = 9"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-07-unit-test-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وبالضِّعف: سبعة وسبعة أربعطعش، يعني أربعطعش ناقص سبعة سبعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "7 + 7 = 14",
+       "14 − 7 = 7"
+      ],
+      "e": "🪞"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-07-unit-test-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وبإيجاد العشرة: تلاتطعش ناقص خمسة. تلاتطعش ناقص تلاتة عشرة، وعشرة ناقص اتنين تمانية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "13 − 5 = ؟",
+      "options": [
+       {
+        "text": "8"
+       },
+       {
+        "text": "7"
+       },
+       {
+        "text": "9"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-rev4-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "13 − 3 = 10",
+       "10 − 2 = 8"
+      ],
+      "e": "🔟"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-07-unit-test-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والحقائق المترابطة للأعداد سبعة وتسعة وستّطعش: سبعة وتسعة، وتسعة وسبعة، وستّطعش ناقص سبعة، وستّطعش ناقص تسعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "7 + 9 = 16   9 + 7 = 16",
+       "16 − 7 = 9   16 − 9 = 7"
+      ],
+      "e": "🔗"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-07-unit-test-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والعدد المفقود: تسعة زائد فراغ بيساوي ستّطعش. منطرح: ستّطعش ناقص تسعة، سبعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "9 + ؟ = 16",
+      "options": [
+       {
+        "text": "7"
+       },
+       {
+        "text": "6"
+       },
+       {
+        "text": "25"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-rev4-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "9 + ؟ = 16"
+      ],
+      "e": "🔍"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-07-unit-test-07"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ضلّ تسع قصص على الرفّ. وأنا بدّي أستعير وحدة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📚",
+      "t": "9"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-07-unit-test-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تفضّلي. هلّق صاروا تمانية: تسعة ناقص واحد. بالتوفيق بالاختبار!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-07-unit-test-09"
     }
    ]
   },
@@ -637,14 +950,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: مشروع الوحدة «منزل الحقائق المترابطة»: ارسما معاً منزلاً على ورقة، واكتبا في سقفه ثلاثة أعداد، ثمّ اكتبا في نوافذه جملتَي جمع وجملتَي طرح تربط بينها.",
    "audio": "/lessons/1-math/g1t1/m1409.mp3"
-  },
-  {
-   "type": "say",
-   "text": "مبروك! أنهيت وحدة الطرح. الوحدة الجاية: معالجة البيانات! 📊",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m1410.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

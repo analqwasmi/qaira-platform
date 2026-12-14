@@ -14,49 +14,472 @@
    "audio": "/lessons/1-math/g1t1/m0912.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: الضعف مضافاً إليه 1",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: حوضُ السمك",
+   "shots": [
     {
-     "kind": "title",
-     "text": "الضِّعف + 1",
-     "say": "يلّا نتفرّج! عددان متتاليان: ثلاثة وأربعة.",
-     "emoji": "🐱",
-     "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0913.mp3"
-    },
-    {
-     "kind": "train",
-     "a": 3,
-     "b": 4,
-     "say": "أربعة هي ثلاثة وزيادة واحد. إذن ثلاثة زائد أربعة يساوي ثلاثة زائد ثلاثة زائد واحد.",
-     "dur": 5.1,
-     "text": "3 + 4 = 3 + 3 + 1",
-     "audio": "/lessons/1-math/g1t1/m0914.mp3"
-    },
-    {
-     "kind": "train",
-     "a": 3,
-     "b": 4,
-     "say": "ضِعفُ الثلاثة ستّة، وزيادةُ واحدٍ تصبحُ سبعة.",
-     "dur": 5.1,
-     "stop": {
-      "id": "g1ma1-nearDouble-v1",
-      "type": "number",
-      "prompt": "5 + 6 = 5 + 5 + 1 = ?",
-      "answer": 11,
-      "audio": "/lessons/1-math/g1t1/m0917.mp3"
+     "set": "home",
+     "who": "boy",
+     "say": "بالحوض خمس سمكات حمر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🐟",
+      "t": "5"
      },
-     "text": "6 + 1 = 7",
-     "audio": "/lessons/1-math/g1t1/m0915.mp3"
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-03-near-doubles-01"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! الضعف وزيادة واحد.",
-     "emoji": "🌟",
+     "set": "home",
+     "who": "dad",
+     "say": "وجبتلكم ستّ سمكات برتقاني من السوق!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "cheer"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐠",
+      "t": "6"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0916.mp3"
+     "id": "fm-g1-math-t1-u3-03-near-doubles-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "خمسة وستّة… كم صاروا؟ بنعرف خمسة وخمسة، بس هاي مش نفس العدد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-03-near-doubles-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! اليوم منتعلّم طريقة الضِّعف مضاف إله واحد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الضِّعْفُ مُضافًا إِلَيْهِ 1"
+      ],
+      "e": "➕"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-03-near-doubles-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تلاتة زائد أربعة: الأربعة هي تلاتة وزيادة واحد. يعني تلاتة زائد تلاتة زائد واحد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 7,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "train",
+       "a": 3,
+       "b": 4,
+       "text": "3 + 4 = 3 + 3 + 1"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-03-near-doubles-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ضِعف التلاتة ستّة، ومنزيد واحد بيصير سبعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 6,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "train",
+       "a": 3,
+       "b": 4,
+       "text": "6 + 1 = 7"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-03-near-doubles-06"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "يعني منلاقي الضِّعف، ومنزيد واحد!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "3 + 4 = 3 + 3 + 1 = ؟",
+      "options": [
+       {
+        "text": "7"
+       },
+       {
+        "text": "6"
+       },
+       {
+        "text": "8"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-near-f1"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-03-near-doubles-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "متى منستعمل هالطريقة؟ لمّا يكون عدد أكبر من التاني بواحد بس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "4 + 5 ، 6 + 7 ، 8 + 9"
+      ],
+      "e": "💡"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-03-near-doubles-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "إذا بنعرف إنّه سبعة زائد سبعة أربعطعش، فتمانية زائد سبعة بتطلع خمسطعش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "6 + 6 = 12 ، إذن 6 + 7 = ؟",
+      "options": [
+       {
+        "text": "13"
+       },
+       {
+        "text": "12"
+       },
+       {
+        "text": "14"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-near-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "7 + 7 = 14",
+       "8 + 7 = 14 + 1 = 15"
+      ],
+      "e": "🔢"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-03-near-doubles-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "لغز: عملنا أربع فطاير، وبعدين خمسة كمان. كم فطيرة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "4 + 5 = ؟",
+      "options": [
+       {
+        "text": "9"
+       },
+       {
+        "text": "8"
+       },
+       {
+        "text": "10"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-near-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "4 + 5 = 4 + 4 + 1"
+      ],
+      "e": "🥧"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-03-near-doubles-10"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "خمسة زائد ستّة: ضِعف الخمسة عشرة، وزيادة واحد: أحدعش!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐟",
+      "t": "11"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-03-near-doubles-11"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "صح! أحدعش سمكة بالحوض. يلّا نطعمهم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "cheer"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-03-near-doubles-12"
     }
    ]
   },
@@ -253,13 +676,6 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "كم قطّاً في كلِّ سلّة؟ 🐱🐱🐱 و 🐱🐱🐱🐱 . ما عددُ القطط جميعِها؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🔎",
-   "audio": "/lessons/1-math/g1t1/m0918.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "number",
@@ -274,14 +690,6 @@
     "id": "g1ma1-nearDouble-explore-1",
     "audio": "/lessons/1-math/g1t1/m0919.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "إذا زادَ أحدُ العددين بمقدارِ 1 عن العددِ الآخرِ في جملةِ جمع، فيمكنني إيجادُ ناتجِ الجمعِ باستعمالِ الضِّعفِ مضافاً إليه 1 .  3 + 4 = 3 + 3 + 1 = 6 + 1 = 7",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "إذا زادَ أحدُ العددين واحداً عن الآخر، أجدُ الناتجَ بالضِّعفِ مضافاً إليه واحد. ثلاثة زائد أربعة، يساوي ثلاثة زائد ثلاثة زائد واحد، يساوي سبعة.",
-   "audio": "/lessons/1-math/g1t1/m0920.mp3"
   },
   {
    "type": "question",
@@ -312,14 +720,6 @@
     "id": "g1ma1-nearDouble-learn-2",
     "audio": "/lessons/1-math/g1t1/m0922.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أستفيدُ من ناتجِ جمعِ 7 + 7 في إيجادِ ناتجِ 8 + 7 ؟ 7 + 7 = 14 ، وزيادةُ واحد: 15",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "say": "كيف أستفيدُ من سبعة زائد سبعة في إيجادِ ثمانية زائد سبعة؟ سبعة زائد سبعة أربعةَ عشر، وزيادةُ واحدٍ خمسةَ عشر.",
-   "audio": "/lessons/1-math/g1t1/m0923.mp3"
   },
   {
    "type": "question",
@@ -544,14 +944,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0031.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -700,14 +1092,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: ضع أمام طفلك مجموعتين من المكعّبات (4 و 5 مثلاً)، واطلب إليه إيجاد مجموعهما مستعملاً الضِّعف مضافاً إليه 1.",
    "audio": "/lessons/1-math/g1t1/m0948.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو! حيلة الضِّعف وزيادة واحد صارت إلك.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0949.mp3"
   }
- ]
+ ],
+ "practiced": true
 }
