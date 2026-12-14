@@ -14,55 +14,362 @@
    "audio": "/lessons/1-math/g1t2/n0186.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: مراجعة الجمع ضمن منزلتين",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: معرضُ الكتب",
+   "shots": [
     {
-     "kind": "title",
-     "text": "مراجعة الوحدة 6",
-     "say": "يلّا نراجع الوحدة السادسة!",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0187.mp3"
-    },
-    {
-     "kind": "blocks",
-     "n": 60,
-     "say": "خمسون زائد عشرة يساوي ستّين: نجمعُ العشرات.",
-     "dur": 9.0,
-     "audio": "/lessons/1-math/g1t2/n0188.mp3"
-    },
-    {
-     "kind": "line",
-     "min": 52,
-     "max": 55,
-     "start": 52,
-     "jumps": [
-      1,
-      1,
-      1
+     "set": "class",
+     "who": "teacher",
+     "say": "يا ولاد، بكرا معرض الكتب بالمدرسة! وقبله منراجع الوحدة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
      ],
-     "say": "اثنان وخمسون زائد ثلاثة: نعدُّ ثلاثةَ آحاد. خمسةٌ وخمسون.",
-     "dur": 4.7,
-     "audio": "/lessons/1-math/g1t2/n0189.mp3"
-    },
-    {
-     "kind": "col",
-     "a": 82,
-     "b": 16,
-     "op": "+",
-     "say": "اثنان وثمانون زائد ستّةَ عشر: الآحادُ ثمانية، والعشراتُ تسعة. ثمانيةٌ وتسعون.",
-     "dur": 8,
-     "text": "98",
-     "audio": "/lessons/1-math/g1t2/n0190.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "جاهز؟",
-     "say": "يلّا على الاختبار!",
-     "emoji": "💪",
+     "cam": "wide",
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0191.mp3"
+     "id": "fm-g1-math-t2-u6-06-unit-test-01"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "عنّا خمسين كتاب، ووصلت رزمة فيها عشرة كمان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "📚",
+        "t": "50"
+       },
+       {
+        "e": "📦",
+        "t": "10"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u6-06-unit-test-02"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "وأنا عملت اتنين وخمسين فاصل كتب، وبدّي أعمل تلاتة كمان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔖",
+      "t": "52"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u6-06-unit-test-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "خمسين زائد عشرة: منجمع العشرات. خمس عشرات وعشرة وحدة: ستّ عشرات، ستّين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 8,
+     "stop": {
+      "type": "choice",
+      "prompt": "50 + 10 = ؟",
+      "options": [
+       {
+        "text": "60"
+       },
+       {
+        "text": "51"
+       },
+       {
+        "text": "15"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-rev6-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "blocks",
+       "n": 60
+      },
+      "pal": 0,
+      "title": "50 + 10 = 60"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u6-06-unit-test-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "اتنين وخمسين زائد تلاتة: منعدّ تلات آحاد براسنا: تلاتة وخمسين، أربعة وخمسين، خمسة وخمسين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 7,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "line",
+       "min": 52,
+       "max": 55,
+       "start": 52,
+       "jumps": [
+        1,
+        1,
+        1
+       ],
+       "text": "52 + 3 = 55"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u6-06-unit-test-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وتنين وتمانين زائد ستّطعش بجدول المنازل: الآحاد تمانية، والعشرات تسعة: تمانية وتسعين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "82 + 16 = ؟",
+      "options": [
+       {
+        "text": "98"
+       },
+       {
+        "text": "89"
+       },
+       {
+        "text": "66"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-rev6-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "col",
+       "a": 82,
+       "b": 16,
+       "op": "+",
+       "text": "98"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u6-06-unit-test-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والتخمين والتحقّق: مع صفّين سبعين كتاب، وصفّ معه أربعين. بخمّن تلاتين: أربعين زائد تلاتين سبعين. صح!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "40 + ؟ = 70",
+      "options": [
+       {
+        "text": "30"
+       },
+       {
+        "text": "40"
+       },
+       {
+        "text": "110"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-rev6-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "40 + ؟ = 70"
+      ],
+      "e": "🕵️"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u6-06-unit-test-07"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "صار عنّا ستّين كتاب، وخمسة وخمسين فاصل!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u6-06-unit-test-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وهيك معرضنا جاهز، وإنتو جاهزين للاختبار. بالتوفيق!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u6-06-unit-test-09"
     }
    ]
   },
@@ -645,14 +952,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: ضع أمام طفلك مجموعتين من الأزرار (8 و7)، واطلب إليه جمعهما وكتابة جملة الجمع، ثمّ كرّرا ذلك بأعداد أخرى.",
    "audio": "/lessons/1-math/g1t2/n0220.mp3"
-  },
-  {
-   "type": "say",
-   "text": "مبروك! أنهيت وحدة الجمع. الوحدة الجاية: الطرح! ➖",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n0221.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

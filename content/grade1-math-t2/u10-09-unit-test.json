@@ -14,58 +14,406 @@
    "audio": "/lessons/1-math/g1t2/n1044.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: مراجعة الزمن والنقود",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: مشاويرُ السبت",
+   "shots": [
     {
-     "kind": "title",
-     "text": "مراجعة الوحدة 10",
-     "say": "يلّا نراجع الوحدة العاشرة!",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n1045.mp3"
-    },
-    {
-     "kind": "clock",
-     "clock": {
-      "h": 4,
-      "m": 0
-     },
-     "say": "الساعةُ الرابعة: العقربُ الطويلُ على اثني عشر.",
-     "dur": 5,
-     "text": "04:00",
-     "audio": "/lessons/1-math/g1t2/n1046.mp3"
-    },
-    {
-     "kind": "clock",
-     "clock": {
-      "h": 4,
-      "m": 30
-     },
-     "say": "الساعةُ الرابعةُ والنصف: العقربُ الطويلُ على ستّة.",
-     "dur": 5,
-     "text": "04:30",
-     "audio": "/lessons/1-math/g1t2/n1047.mp3"
-    },
-    {
-     "kind": "coins",
-     "coins": [
-      50,
-      25,
-      10
+     "set": "street",
+     "who": "dad",
+     "say": "اليوم السبت، أوّل يوم بالأسبوع، وعنّا مشاوير كتير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
      ],
-     "say": "نصفُ دينارٍ وربعُ دينارٍ وعشرةُ قروش: خمسةٌ وثمانون قرشاً.",
-     "dur": 3.8,
-     "text": "85",
-     "audio": "/lessons/1-math/g1t2/n1048.mp3"
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🗓️",
+      "t": "السَّبْتُ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-09-unit-test-01"
     },
     {
-     "kind": "title",
-     "text": "جاهز؟",
-     "say": "يلّا على الاختبار!",
-     "emoji": "💪",
+     "set": "street",
+     "who": "girl",
+     "say": "يعني بكرا الأحد، ومبارح كان الجمعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0191.mp3"
+     "id": "fm-g1-math-t2-u10-09-unit-test-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يلّا نراجع: الأسبوع سبع أيام، منبلّش بالسبت ومنخلّص بالجمعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "stop": {
+      "type": "choice",
+      "prompt": "إذا كانَ اليومُ الخميس، فما يومُ غدٍ؟",
+      "options": [
+       {
+        "text": "الجمعة"
+       },
+       {
+        "text": "الأربعاء"
+       },
+       {
+        "text": "السبت"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-rev10-f1"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "7 أَيّامٍ",
+       "السَّبْتُ … الْجُمُعَةُ"
+      ],
+      "e": "🗓️"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-09-unit-test-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "الصبح الحلّاق، والظهر الغدا عند ستّكم، والمسا الحديقة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🌅",
+        "t": "صَباحًا"
+       },
+       {
+        "e": "☀️",
+        "t": "ظُهْرًا"
+       },
+       {
+        "e": "🌙",
+        "t": "مَساءً"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-09-unit-test-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الحلّاق بيفتح الساعة تسعة: الطويل على اتنعش، والقصير على تسعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 6,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "clock",
+       "clock": {
+        "h": 9,
+        "m": 0
+       },
+       "text": "09:00"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-09-unit-test-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وقصّ الشعر بياخد نص ساعة: الطويل بيوصل الستّة، والقصير بين التسعة والعشرة. تسعة ونص.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 8,
+     "stop": {
+      "type": "choice",
+      "prompt": "بدأنا الساعةَ التاسعة، وانتهينا بعدَ نصفِ ساعة. متى انتهينا؟",
+      "options": [
+       {
+        "text": "التاسعة والنصف"
+       },
+       {
+        "text": "العاشرة"
+       },
+       {
+        "text": "الثامنة والنصف"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-rev10-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "clock",
+       "clock": {
+        "h": 9,
+        "m": 30
+       },
+       "text": "09:30"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-09-unit-test-06"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "كيس الكعك بخمسة وسبعين قرش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🥯",
+      "t": "75"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-09-unit-test-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منعدّ من الأكبر: نص دينار خمسين، وعشرة ستّين، وعشرة سبعين، وخمسة خمسة وسبعين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 9,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "coins",
+       "coins": [
+        50,
+        10,
+        10,
+        5
+       ],
+       "text": "75"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-09-unit-test-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ولو معي ربعين دينار وعشرة بس؟ ستّين أصغر من خمسة وسبعين: ما بتكفّي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "معكَ ربعا دينارٍ و 10 قروش. هل تكفي لشراءِ كيسٍ بـ 75 قرشًا؟",
+      "options": [
+       {
+        "text": "لا تكفي"
+       },
+       {
+        "text": "تكفي"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-rev10-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "60 < 75"
+      ],
+      "e": "🪙"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-09-unit-test-09"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "خلصت مشاوير السبت، وإحنا جاهزين للاختبار!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-09-unit-test-10"
     }
    ]
   },
@@ -681,14 +1029,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: العبا معاً لعبة «الدكّانة» بالقطع النقديّة الأردنيّة الحقيقيّة، واسأل طفلك عن الوقت على ساعة البيت في أوقات مختلفة من اليوم.",
    "audio": "/lessons/1-math/g1t2/n1064.mp3"
-  },
-  {
-   "type": "say",
-   "text": "مبروك! أنهيت وحدة الزمن والنقود. الوحدة الجاية والأخيرة: القياس! 📏",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n1065.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

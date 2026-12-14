@@ -14,62 +14,520 @@
    "audio": "/lessons/1-math/g1t2/n0809.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: ترتيب الأعمال اليوميّة",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: يومُ القطّ مشمش",
+   "shots": [
     {
-     "kind": "title",
-     "text": "متى أذهبُ إلى المدرسة؟",
-     "say": "متى أذهبُ إلى المدرسة؟ في الصباح!",
-     "emoji": "🎒",
+     "set": "home",
+     "who": "girl",
+     "say": "بدّي أعرف شو بيعمل قطّنا مشمش طول اليوم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🐱",
+      "t": "مشمش"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0810.mp3"
+     "id": "fm-g1-math-t2-u10-02-daily-order-01"
     },
     {
-     "kind": "title",
-     "text": "صباحاً",
-     "say": "أستيقظُ صباحاً، وأغسلُ وجهي، وأتناولُ الفطور، وأذهبُ إلى المدرسة.",
-     "emoji": "🌅",
-     "audio": "/lessons/1-math/g1t2/n0811.mp3"
+     "set": "home",
+     "who": "mom",
+     "say": "الصبح بيصحى بدري، وأوّل إشي بياكل فطوره.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌅",
+      "t": "صَباحًا"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-02-daily-order-02"
     },
     {
-     "kind": "title",
-     "text": "ظهراً",
-     "say": "أعودُ من المدرسةِ ظهراً، وأتناولُ الغداء.",
+     "set": "home",
+     "who": "boy",
+     "say": "وبالظهر بينام بالشمس على البلكونة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "☀️",
+      "t": "ظُهْرًا"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-02-daily-order-03"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وبالمسا بيلعب بالطابة، وبعدين بينام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌙",
+      "t": "مَساءً"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-02-daily-order-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! وإحنا كمان، كل شغلة إلها وقت: الصبح، أو الظهر، أو المسا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
      "stop": {
-      "id": "g1ma2-daily-v1",
       "type": "choice",
-      "prompt": "متى نتناولُ الغداء؟",
+      "prompt": "متى نرى القمرَ والنجوم؟",
       "options": [
        {
-        "text": "ظهراً",
-        "audio": "/lessons/1-math/g1t2/n0816.mp3"
+        "text": "مساءً"
        },
        {
-        "text": "مساءً",
-        "audio": "/lessons/1-math/g1t2/n0817.mp3"
+        "text": "ظهرًا"
+       },
+       {
+        "text": "صباحًا"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-math/g1t2/n0815.mp3"
+      "id": "g1ma2-daily-f1"
      },
-     "emoji": "☀️",
-     "audio": "/lessons/1-math/g1t2/n0812.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "مساءً",
-     "say": "وفي المساءِ أقرأُ قصّةً، ثمّ أنام.",
-     "emoji": "🌙",
-     "audio": "/lessons/1-math/g1t2/n0813.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! صباحاً، ظهراً، مساءً.",
-     "emoji": "🌟",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "صَباحًا 🌅  ظُهْرًا ☀️  مَساءً 🌙"
+      ],
+      "e": "🕰️"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0814.mp3"
+     "id": "fm-g1-math-t2-u10-02-daily-order-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الصبح: بنصحى، بنغسّل وجهنا، بنفطر، وبنروح على المدرسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "صَباحًا 🌅",
+       "أَسْتَيْقِظُ ، أَغْسِلُ وَجْهي ، أُفْطِرُ",
+       "أَذْهَبُ إِلى الْمَدْرَسَةِ"
+      ],
+      "e": "🌅"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-02-daily-order-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الظهر: بنرجع من المدرسة، وبنتغدّى.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 6,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "ظُهْرًا ☀️",
+       "أَعودُ مِنَ الْمَدْرَسَةِ ، أَتَغَدّى"
+      ],
+      "e": "☀️"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-02-daily-order-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والمسا: بنقرا قصّة، وبعدين بننام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 6,
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ عملٍ نقومُ به مساءً؟",
+      "options": [
+       {
+        "text": "النوم"
+       },
+       {
+        "text": "الذهاب إلى المدرسة"
+       },
+       {
+        "text": "الفطور"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-daily-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "مَساءً 🌙",
+       "أَقْرَأُ قِصَّةً ، ثُمَّ أَنامُ"
+      ],
+      "e": "🌙"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-02-daily-order-08"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "أنا الصبح أوّل ما أصحى: بغسّل وجهي، وبنظّف سناني، وبلبس المريول.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🪥",
+      "t": "3"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-02-daily-order-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والترتيب مهم: ما منفطر قبل ما نصحى! منرتّب الأعمال حسب ما بتصير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا يأتي أوّلًا؟",
+      "options": [
+       {
+        "text": "أستيقظُ"
+       },
+       {
+        "text": "أتناولُ الفطور"
+       },
+       {
+        "text": "أذهبُ إلى المدرسة"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-daily-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أُرَتِّبُ الْأَعْمالَ بِحَسَبِ حُدوثِها"
+      ],
+      "e": "🔢"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-02-daily-order-10"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "قبل المدرسة بفطر، وبعد المدرسة بتغدّى!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🍳",
+        "t": "قَبْلَ"
+       },
+       {
+        "e": "🍲",
+        "t": "بَعْدَ"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-02-daily-order-11"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "مشمش نام! يعني صار مسا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐱",
+      "t": "🌙"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-02-daily-order-12"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "وإنتو كمان: قصّة، وعلى النوم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-02-daily-order-13"
     }
    ]
   },
@@ -290,13 +748,6 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "متى أذهبُ إلى المدرسة؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🎒",
-   "audio": "/lessons/1-math/g1t2/n0818.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -322,13 +773,6 @@
     "id": "g1ma2-daily-explore-1",
     "audio": "/lessons/1-math/g1t2/n0819.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "أقومُ بأعمالي اليوميّةِ بحسبِ الوقتِ المناسب: صباحاً، أو ظهراً، أو مساءً.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "audio": "/lessons/1-math/g1t2/n0821.mp3"
   },
   {
    "type": "question",
@@ -375,13 +819,6 @@
     "id": "g1ma2-daily-learn-2",
     "audio": "/lessons/1-math/g1t2/n0823.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "أذكرُ ثلاثةَ أعمالٍ أقومُ بها صباحاً بعدَ الاستيقاظِ من النوم.",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "audio": "/lessons/1-math/g1t2/n0824.mp3"
   },
   {
    "type": "say",
@@ -536,14 +973,6 @@
     "id": "g1ma2-daily-ex-2",
     "audio": "/lessons/1-math/g1t2/n0835.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n0030.mp3"
   },
   {
    "type": "say",
@@ -709,14 +1138,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: اطلب إلى طفلك ذكر 3 أعمال يجب القيام بها قبل الذهاب إلى النوم ليلاً، وترتيبها.",
    "audio": "/lessons/1-math/g1t2/n0842.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو! رتّبت أعمالك اليوميّة.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n0843.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

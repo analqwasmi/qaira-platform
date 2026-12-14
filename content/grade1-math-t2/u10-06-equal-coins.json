@@ -14,75 +14,396 @@
    "audio": "/lessons/1-math/g1t2/n0953.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: القطع النقديّة المتساوية",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: عصيرُ القصب",
+   "shots": [
     {
-     "kind": "title",
-     "text": "أيّ المجموعتين أكثر؟",
-     "say": "أيُّ المجموعتين تحوي مبلغاً أكبرَ من النقود؟ لنعدَّ ونرى!",
-     "emoji": "🤔",
+     "set": "shop",
+     "who": "seller",
+     "say": "كاسة عصير القصب بستّين قرش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🥤",
+      "t": "60"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0954.mp3"
+     "id": "fm-g1-math-t2-u10-06-equal-coins-01"
     },
     {
-     "kind": "coins",
-     "coins": [
-      10,
-      10,
-      10,
-      10,
-      10,
-      10
+     "set": "shop",
+     "who": "boy",
+     "say": "معي ستّ قطع عشرة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
      ],
-     "say": "ستُّ قطعٍ من فئةِ العشرةِ قروش: عشرة، عشرون، ثلاثون، أربعون، خمسون، ستّون قرشاً.",
+     "prop": {
+      "kind": "card",
+      "e": "🪙",
+      "t": "6 قِطَعٍ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-06-equal-coins-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "وأنا معي ربعين دينار وعشرة قروش. مين معه أكتر؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🪙",
+      "t": "25 + 25 + 10"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-06-equal-coins-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منعدّ قطع العشرة: عشرة، عشرين، تلاتين، أربعين، خمسين، ستّين قرش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 9,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "coins",
+       "coins": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+       ],
+       "text": "60"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-06-equal-coins-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وهون: خمسة وعشرين، خمسين، ستّين قرش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
      "dur": 7,
-     "text": "60 قرشاً",
-     "audio": "/lessons/1-math/g1t2/n0955.mp3"
-    },
-    {
-     "kind": "coins",
-     "coins": [
-      25,
-      25,
-      10
-     ],
-     "say": "وهنا ربعا دينارٍ وعشرةُ قروش: خمسةٌ وعشرون، خمسون، ستّون قرشاً.",
-     "dur": 6,
-     "text": "60 قرشاً",
      "stop": {
-      "id": "g1ma2-equalcoins-v1",
       "type": "choice",
-      "prompt": "هل المبلغان متساويان؟",
+      "prompt": "أيُّ المجموعتين فيها مبلغٌ أكبر؟",
       "options": [
        {
-        "text": "نعم، كلاهما 60",
-        "audio": "/lessons/1-math/g1t2/n0960.mp3"
+        "text": "متساويتان"
        },
        {
-        "text": "لا",
-        "audio": "/lessons/1-math/g1t2/n0620.mp3"
+        "text": "ستُّ قطعٍ من فئة 10"
+       },
+       {
+        "text": "ربعا دينارٍ و 10 قروش"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-math/g1t2/n0959.mp3"
+      "id": "g1ma2-eqc-f1"
      },
-     "audio": "/lessons/1-math/g1t2/n0956.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "60 = 60",
-     "say": "يمكنُني تمثيلُ المبلغِ نفسِه من النقودِ بأكثرَ من طريقة.",
-     "emoji": "💡",
-     "audio": "/lessons/1-math/g1t2/n0957.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! نفس المبلغ بطرق مختلفة.",
-     "emoji": "🌟",
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "coins",
+       "coins": [
+        25,
+        25,
+        10
+       ],
+       "text": "60"
+      },
+      "pal": 0
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0958.mp3"
+     "id": "fm-g1-math-t2-u10-06-equal-coins-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يعني نفس المبلغ ممكن نعمله بأكتر من طريقة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "60 = 60"
+      ],
+      "e": "💡"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-06-equal-coins-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "كيف بنعمل خمسين قرش بطريقتين؟ قطعة نص دينار لحالها، أو ربعين دينار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ مجموعةٍ تساوي نصفَ دينار؟",
+      "options": [
+       {
+        "text": "25 + 25"
+       },
+       {
+        "text": "25 + 10"
+       },
+       {
+        "text": "10 + 10 + 10"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-eqc-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "50",
+       "25 + 25 = 50"
+      ],
+      "e": "🪙"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-06-equal-coins-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ومين معه أكتر: نص دينار وخمسة قروش، ولّا أربع قطع عشرة وتلات قطع خمسة؟ الأولى خمسة وخمسين، والتانية أربعين وخمسطعش: خمسة وخمسين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 11,
+     "stop": {
+      "type": "choice",
+      "prompt": "نصفُ دينارٍ و 5 قروش، أم 4 قطعٍ من فئة 10 و 3 قطعٍ من فئة 5. أيُّهما أكثر؟",
+      "options": [
+       {
+        "text": "متساويان"
+       },
+       {
+        "text": "نصفُ الدينارِ و 5"
+       },
+       {
+        "text": "القطعُ السبع"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-eqc-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "50 + 5 = 55",
+       "40 + 15 = 55"
+      ],
+      "e": "⚖️"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-06-equal-coins-08"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "إنتو التنين معكم ستّين. كل واحد إله كاسة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-06-equal-coins-09"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "نفس المبلغ، بس بقطع مختلفة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-06-equal-coins-10"
     }
    ]
   },
@@ -279,13 +600,6 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "أيُّ المجموعتين تحوي مبلغاً أكبرَ من النقود؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🔎",
-   "audio": "/lessons/1-math/g1t2/n0961.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -311,14 +625,6 @@
     "id": "g1ma2-equalcoins-explore-1",
     "audio": "/lessons/1-math/g1t2/n0962.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "يمكنُني تمثيلُ المبلغِ نفسِه من النقودِ بأكثرَ من طريقة: 60 قرشاً = 6 قطع من فئة 10، أو 60 قرشاً = ربع دينار وربع دينار و10 قروش.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "يمكنُني تمثيلُ المبلغِ نفسِه من النقودِ بأكثرَ من طريقة: ستّون قرشاً تساوي ستَّ قطعٍ من فئةِ العشرة، أو ربعَي دينارٍ وعشرةَ قروش.",
-   "audio": "/lessons/1-math/g1t2/n0965.mp3"
   },
   {
    "type": "question",
@@ -352,14 +658,6 @@
     "id": "g1ma2-equalcoins-learn-2",
     "audio": "/lessons/1-math/g1t2/n0946.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أمثّلُ 50 قرشاً بطريقتين مختلفتين؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "say": "كيف أمثّلُ خمسين قرشاً بطريقتين مختلفتين؟",
-   "audio": "/lessons/1-math/g1t2/n0966.mp3"
   },
   {
    "type": "say",
@@ -586,14 +884,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n0030.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -710,14 +1000,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: اطلب إلى طفلك استعمال القطع النقديّة لتمثيل 85 قرشاً بثلاث طرائق مختلفة.",
    "audio": "/lessons/1-math/g1t2/n0988.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تكوّن المبلغ بأكثر من طريقة.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n0989.mp3"
   }
- ]
+ ],
+ "practiced": true
 }
