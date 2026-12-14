@@ -678,12 +678,12 @@
   },
   {
    "type": "life",
-   "title": "زراعة مع العيلة",
+   "title": "بعد الغدا",
    "shots": [
     {
-     "set": "park",
-     "who": "dad",
-     "say": "كلنا منزرع اليوم!",
+     "set": "home",
+     "who": "mom",
+     "say": "خلص الغدا! مين بيساعد بالجلي؟",
      "cast": [
       {
        "who": "girl",
@@ -699,7 +699,12 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
@@ -708,9 +713,9 @@
      "id": "lf-g3-arabic-t1-u3-05-lang-01"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "boy",
-     "say": "أنا أزرعُ، وأنتِ تزرعين.",
+     "say": "أنا أغسلُ الصحونَ، وأنتِ تنشّفين!",
      "cast": [
       {
        "who": "girl",
@@ -726,22 +731,27 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "🌱",
-      "t": "أزرع · تزرعين"
+      "e": "🍽️",
+      "t": "أغسلُ · تنشّفين"
      },
      "dialect": "jo",
      "id": "lf-g3-arabic-t1-u3-05-lang-02"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "girl",
-     "say": "وهما يزرعان، ونحن نزرعُ!",
+     "say": "وبابا وماما يرتّبانِ المطبخ!",
      "cast": [
       {
        "who": "girl",
@@ -757,7 +767,12 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
@@ -767,9 +782,9 @@
      "id": "lf-g3-arabic-t1-u3-05-lang-03"
     },
     {
-     "set": "park",
-     "who": "dad",
-     "say": "أنتِ ...؟",
+     "set": "home",
+     "who": "mom",
+     "say": "بابا وماما ...؟",
      "cast": [
       {
        "who": "girl",
@@ -785,33 +800,38 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "أنتِ (تزرع)",
+      "prompt": "هما (يرتّب)",
       "options": [
        {
-        "text": "تزرعين"
+        "text": "يرتّبان"
        },
        {
-        "text": "يزرعون"
+        "text": "ترتّبين"
        }
       ],
       "answer": 0,
       "id": "life-g3-arabict1-u3-05-lang-1"
      },
      "cam": "two",
-     "at": 880,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g3-arabic-t1-u3-05-lang-04"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "dad",
-     "say": "حديقة حلوة!",
+     "say": "نحنُ نتعاونُ دائماً!",
      "cast": [
       {
        "who": "girl",
@@ -827,12 +847,17 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 880,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g3-arabic-t1-u3-05-lang-05"
     }

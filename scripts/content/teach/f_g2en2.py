@@ -680,7 +680,7 @@ F(T + "u9-01-club.json", "من النادي للشاطئ", [
 # (protect nature, the song; protects or hurts nature), Hijri New Year (family, meals, prayers, kindness, the song);
 # the three projects.
 F(T + "u9-02-festivals.json", "تقويمُ الصفّ", [
-    S("class", "teacher", "عالتقويم في تلات أيّام مميّزة! يلّا نحتفل فيهم.", p="teacher:point", cam="wide", card=("📅", "three special days")),
+    S("class", "teacher", "عالتقويم في تلات أيّام مميّزة! يلّا نحتفل فيهم.", p="teacher:point", cam="wide", card=("🗓️", "three special days")),
     W("teacher", "أوّل يوم: World Braille Day. كلماته: touch نلمس، read نقرأ، play نلعب، write نكتب، sign لافتة، dots نقاط، book كتاب، و game لعبة.",
       [("☝️", "touch", "ألمس"), ("📖", "read", "أقرأ"), ("🎲", "play", "ألعب"), ("✍️", "write", "أكتب"), ("🪧", "sign", "لافتة"), ("⠿", "dots", "نقاط"), ("📕", "book", "كتاب"), ("🧩", "game", "لعبة")],
       title="World Braille Day", dur=22,

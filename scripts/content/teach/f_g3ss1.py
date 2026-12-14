@@ -21,9 +21,10 @@ def ev(*items):
     return [dict(y=y, e=e, t=t) for y, e, t in items]
 
 
-def gp(greet, add=()):
-    """social practice (sp) whose opening card greets with our own story instead of the book's"""
-    base = sp(add=add)
+def gp(greet, add=(), drop=()):
+    """social practice (sp) whose opening card greets with our own story instead of the book's; `drop` removes the
+    book's questions about its own story"""
+    base = sp(add=add, drop=drop)
 
     def fn(steps):
         out = base(steps)

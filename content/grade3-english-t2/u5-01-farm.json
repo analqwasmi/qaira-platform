@@ -644,12 +644,12 @@
   },
   {
    "type": "life",
-   "title": "مزرعة جدّي",
+   "title": "كتاب المزرعة",
    "shots": [
     {
-     "set": "park",
-     "who": "dad",
-     "say": "Let's go to the farm!",
+     "set": "home",
+     "who": "mom",
+     "say": "قبل النوم، يلّا نقرأ كتاب المزرعة!",
      "cast": [
       {
        "who": "girl",
@@ -665,7 +665,12 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
@@ -674,9 +679,9 @@
      "id": "lf-g3-english-t2-u5-01-farm-01"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "boy",
-     "say": "A cow and a donkey!",
+     "say": "It's a duck! Quack, quack!",
      "cast": [
       {
        "who": "girl",
@@ -692,22 +697,27 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "🐄",
-      "t": "cow · donkey"
+      "e": "🦆",
+      "t": "a duck"
      },
      "dialect": "jo",
      "id": "lf-g3-english-t2-u5-01-farm-02"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "girl",
-     "say": "And chickens and ducks!",
+     "say": "And it's a goat!",
      "cast": [
       {
        "who": "girl",
@@ -723,7 +733,12 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
@@ -733,9 +748,9 @@
      "id": "lf-g3-english-t2-u5-01-farm-03"
     },
     {
-     "set": "park",
-     "who": "dad",
-     "say": "شو يعني donkey؟",
+     "set": "home",
+     "who": "mom",
+     "say": "شو يعني goat؟",
      "cast": [
       {
        "who": "girl",
@@ -751,33 +766,38 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "What is a donkey?",
+      "prompt": "What is a goat?",
       "options": [
        {
-        "text": "حمار"
+        "text": "عنزة"
        },
        {
-        "text": "بقرة"
+        "text": "بطّة"
        }
       ],
       "answer": 0,
       "id": "life-g3-englisht2-u5-01-farm-1"
      },
      "cam": "two",
-     "at": 880,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g3-english-t2-u5-01-farm-04"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "dad",
-     "say": "مزرعة حلوة!",
+     "say": "تصبحوا على خير!",
      "cast": [
       {
        "who": "girl",
@@ -793,12 +813,17 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 880,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g3-english-t2-u5-01-farm-05"
     }

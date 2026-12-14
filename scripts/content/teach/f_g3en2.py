@@ -18,7 +18,7 @@ T = "grade3-english-t2/"
 # day from getting up to bed, the park with her friends (tennis, roller skating, skateboarding), he plays / she plays,
 # «Does he …? Yes, he does.», «What do you like doing?», her weekend clothes and what the twins want to be.
 F(T + "u0-01-day.json", "بوستر يوم الجمعة", [
-    S("class", "teacher", "أهلاً فيكم من جديد! اليوم كل واحد بيحكيلنا عن يومه المفضّل. What's your favourite day?", p="teacher:wave", cam="wide", card=("📅", "What's your favourite day?")),
+    S("class", "teacher", "أهلاً فيكم من جديد! اليوم كل واحد بيحكيلنا عن يومه المفضّل. What's your favourite day?", p="teacher:wave", cam="wide", card=("🗓️", "What's your favourite day?")),
     S("class", "girl", "My favourite day is Friday! عملت بوستر عن يوم الجمعة تبعي.", p="girl:hold", card=("🖼️", "My favourite day is Friday!")),
     W("teacher", "خلّونا نتذكّر كلمات اليوم: get up بنصحى، have breakfast بنفطر، go to school بنروح عالمدرسة، have lunch بنتغدّى، go home بنروّح، do my homework بعمل واجبي، have dinner بنتعشّى، watch TV بنحضر تلفزيون، و go to bed بننام.",
       [("⏰", "get up", "أستيقظ"), ("🥣", "have breakfast", "أتناولُ الفطور"), ("🏫", "go to school", "أذهبُ إلى المدرسة"), ("🍽️", "have lunch", "أتناولُ الغداء"),
@@ -61,7 +61,7 @@ F(T + "u0-01-day.json", "بوستر يوم الجمعة", [
 ], practice=ep(add=[
     fill("g3en2-day-p1", "Sami ___ football on Saturday.", ["plays", "play"], prompt="Choose the word."),
     tf("g3en2-day-p2", "Layan's favourite day is Friday.", True),
-    say_en("g3en2-day-p3", "قلْ عن يومِك المفضّل", [("📅", "My favourite day is Friday."), ("⏰", "I get up at 7 o'clock.")]),
+    say_en("g3en2-day-p3", "قلْ عن يومِك المفضّل", [("🗓️", "My favourite day is Friday."), ("⏰", "I get up at 7 o'clock.")]),
 ], drop=["g3en2-day-tom", "g3en2-day-atomic"]))
 
 

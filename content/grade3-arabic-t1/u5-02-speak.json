@@ -294,7 +294,7 @@
         "s": "كانَ يحصدُ، كانَ ينقلُ"
        },
        {
-        "e": "📅",
+        "e": "🗓️",
         "t": "الحاضر",
         "s": "يحصدُ، ينقلُ"
        }
@@ -711,24 +711,29 @@
   },
   {
    "type": "life",
-   "title": "من المنجل للحصّادة",
+   "title": "من الطابون للفرن",
    "shots": [
     {
-     "set": "road",
-     "who": "dad",
-     "say": "زمان جدّي كان يحصد القمح بالمنجل.",
-     "riders": [
+     "set": "shop",
+     "who": "seller",
+     "say": "هاد فرن آلي، بيخبز ألف رغيف بالساعة!",
+     "cast": [
       {
-       "who": "dad",
-       "seat": 0
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
        "who": "boy",
-       "seat": 1
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "who": "girl",
-       "seat": 2
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
       }
      ],
      "cam": "wide",
@@ -736,108 +741,131 @@
      "id": "lf-g3-arabic-t1-u5-02-speak-01"
     },
     {
-     "set": "road",
+     "set": "shop",
      "who": "boy",
-     "say": "وهلّق الحصّادة بتحصد بسرعة!",
-     "riders": [
+     "say": "وستّي زمان كانت تخبز عالطابون بإيدها!",
+     "cast": [
       {
-       "who": "dad",
-       "seat": 0
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
        "who": "boy",
-       "seat": 1
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "who": "girl",
-       "seat": 2
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "🌾",
-      "t": "تطوّر الزراعة"
+      "e": "🫓",
+      "t": "قديمٌ وحديث"
      },
      "dialect": "jo",
      "id": "lf-g3-arabic-t1-u5-02-speak-02"
     },
     {
-     "set": "road",
+     "set": "shop",
      "who": "girl",
-     "say": "والريّ بالتنقيط بيوفّر المي.",
-     "riders": [
+     "say": "الآلات وفّرت الوقت والتعب.",
+     "cast": [
       {
-       "who": "dad",
-       "seat": 0
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
       },
       {
        "who": "boy",
-       "seat": 1
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "who": "girl",
-       "seat": 2
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
       }
      ],
-     "cam": "wide",
+     "cam": "two",
+     "at": 535.0,
      "dialect": "jo",
      "id": "lf-g3-arabic-t1-u5-02-speak-03"
     },
     {
-     "set": "road",
-     "who": "dad",
-     "say": "شو بيوفّر المي بالزراعة؟",
-     "riders": [
+     "set": "shop",
+     "who": "seller",
+     "say": "شو وفّرت الآلات الحديثة؟",
+     "cast": [
       {
-       "who": "dad",
-       "seat": 0
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
        "who": "boy",
-       "seat": 1
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "who": "girl",
-       "seat": 2
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "ما الذي يوفّرُ الماءَ في الزراعة؟",
+      "prompt": "ماذا وفّرتِ الآلاتُ الحديثة؟",
       "options": [
        {
-        "text": "الريُّ بالتنقيط"
+        "text": "الوقتَ والجهد"
        },
        {
-        "text": "الغمر"
+        "text": "لا شيء"
        }
       ],
       "answer": 0,
       "id": "life-g3-arabict1-u5-02-speak-1"
      },
      "cam": "two",
+     "at": 1180,
      "dialect": "jo",
      "id": "lf-g3-arabic-t1-u5-02-speak-04"
     },
     {
-     "set": "road",
-     "who": "dad",
-     "say": "الزراعة تطوّرت!",
-     "riders": [
+     "set": "shop",
+     "who": "seller",
+     "say": "خبز سخن للكل!",
+     "cast": [
       {
-       "who": "dad",
-       "seat": 0
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
       },
       {
        "who": "boy",
-       "seat": 1
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
       },
       {
-       "who": "girl",
-       "seat": 2
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
       }
      ],
-     "cam": "wide",
+     "cam": "two",
+     "at": 1180,
      "dialect": "jo",
      "id": "lf-g3-arabic-t1-u5-02-speak-05"
     }

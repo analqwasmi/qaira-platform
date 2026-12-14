@@ -606,7 +606,7 @@ F(T + "u8-03-irregular.json", "رسالةٌ لستّي", [
        ("12th", "twelfth", "الثاني عشر"), ("20th", "twentieth", "العشرون"), ("21st", "twenty-first", "الحادي والعشرون")], title="ordinal numbers", dur=24, set="home",
       stop=Q("2nd = ?", ["second", "two"], 0, id="g4en2-cb3-s5")),
     SN("teacher", "التاريخ: بنسأل When's your birthday? ومنكتب 12th March، بس منقول the 12th of March.",
-       [("When's your birthday?", ["When's"], "متى عيدُ ميلادك؟", "🎂"), ("My birthday is on the 12th of March.", ["the", "12th", "of"], "عيدُ ميلادي في الثاني عشرَ من آذار.", "📅"),
+       [("When's your birthday?", ["When's"], "متى عيدُ ميلادك؟", "🎂"), ("My birthday is on the 12th of March.", ["the", "12th", "of"], "عيدُ ميلادي في الثاني عشرَ من آذار.", "🗓️"),
         ("We write 12th March. We say the 12th of March.", ["write", "say"], "نكتبُ ... ونقولُ ...", "✍️")], dur=18, set="home",
        stop=Q("21st = ?", ["twenty-first", "twenty-one"], 0, id="g4en2-cb3-s6")),
     S("home", "mom", "ستّكم ردّت: I'll come on the 12th of March with a big cake!", p="mom:cheer", cam="wide", card=("🎂", "Granny's reply")),

@@ -86,6 +86,7 @@ export type LifeShot = {
   dur?: number; stop?: Question;
   night?: "dark" | "candle" | "blue";                             // the lights are off: all dark, a candle's glow, or moonlight
   crew?: Crew;                                                    // filled in from the film: which cast plays it
+  keep?: Extract<LifeProp, { kind: "board" }>;                     // class shot with nothing of its own: the board still shows its last writing
 };
 export type LifeStep = { type: "life"; title: string; shots: LifeShot[]; lang?: "ar" | "en"; crew?: Crew };
 /** the lesson film: the whole lesson explained as one story (same engine, shown first as «فيديو الدرس») */
@@ -93,6 +94,15 @@ export type FilmStep = { type: "film"; title: string; shots: LifeShot[]; lang?: 
 
 const words = (t: string) => t.split(/\s+/).filter(Boolean);
 const minTime = (s: LifeShot) => s.dur ?? Math.max(3.2, 1.4 + words(s.say).length * 0.48);
+/** In the classroom the smart board is never blank: a shot with nothing of its own shows what the teacher last wrote,
+ *  or, before that, the lesson's name. */
+export function keepBoard(shots: LifeShot[], title: string): LifeShot[] {
+  let last: Extract<LifeProp, { kind: "board" }> = { kind: "board", e: "📚", lines: [title.replace(/^(من حياتنا العملية|Real Life|فيديو الدرس|Lesson video):?\s*/, "")] };
+  return shots.map((x) => {
+    if (x.prop?.kind === "board") { last = x.prop; return x; }
+    return x.set === "class" && !x.prop ? { ...x, keep: last } : x;
+  });
+}
 const PITCH: Record<Who, number> = { dad: 0.78, seller: 0.85, teacher: 1.05, mom: 1.08, boy: 1.35, girl: 1.5 };
 
 /** The subtitle of a shot. A long explanation is shown a sentence or two at a time, in step with the voice (by its
@@ -229,7 +239,7 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
 }
 
 export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep | FilmStep; onNext: () => void; record: (q: Question, ok: boolean) => void; unlocked?: boolean }) {
-  const shots = s.crew ? s.shots.map((x) => ({ ...x, crew: s.crew })) : s.shots;
+  const shots = keepBoard(s.crew ? s.shots.map((x) => ({ ...x, crew: s.crew })) : s.shots, s.title);
   const [k, setK] = useState(0);
   const [state, setState] = useState<"idle" | "play" | "pause" | "stop" | "end">("idle");
   const [talking, setTalking] = useState(false);
@@ -363,7 +373,7 @@ export function ShotStill({ s, t, main }: { s: LifeShot; t: number; main?: boole
   return (
     <div className="lf relative aspect-video overflow-clip rounded-[28px] bg-black" dir="rtl" style={{ containerType: "size" }}>
       <div className="absolute inset-0" style={{ ...camStyle(s, dur), transform: "var(--lf-b)", transformOrigin: "50% 50%" }}>
-        <Frame s={s} t={t} talking={false} dur={dur} />{s.prop?.kind === "card" && <CardText p={s.prop} />}{s.prop?.kind === "board" && s.set === "class" && <BoardLines p={s.prop} />}{s.prop?.kind === "math" && <MathOver p={s.prop} />}
+        <Frame s={s} t={t} talking={false} dur={dur} />{s.prop?.kind === "card" && <CardText p={s.prop} />}{s.prop?.kind === "board" && s.set === "class" && <BoardLines p={s.prop} />}{s.keep && <BoardLines p={s.keep} still />}{s.prop?.kind === "math" && <MathOver p={s.prop} />}
       </div>
       <div className="pointer-events-none absolute inset-x-0 top-0 z-[5] h-[7cqh] bg-black" />
       <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[5] h-[7cqh] bg-black" />
@@ -397,7 +407,7 @@ const WHO_COLOR: Record<Who, string> = { teacher: "#c9b6ff", dad: "#8fb8de", mom
 
 function Clocked({ s, talking, paused, dur }: { s: LifeShot; talking: boolean; paused: boolean; dur: number }) {
   const t = useClock(!paused);
-  return <><Frame s={s} t={t} talking={talking} dur={dur} />{s.prop?.kind === "card" && <CardText p={s.prop} />}{s.prop?.kind === "board" && s.set === "class" && <BoardLines p={s.prop} />}{s.prop?.kind === "math" && <MathOver p={s.prop} />}</>;
+  return <><Frame s={s} t={t} talking={talking} dur={dur} />{s.prop?.kind === "card" && <CardText p={s.prop} />}{s.prop?.kind === "board" && s.set === "class" && <BoardLines p={s.prop} />}{s.keep && <BoardLines p={s.keep} still />}{s.prop?.kind === "math" && <MathOver p={s.prop} />}</>;
 }
 
 function CardText({ p }: { p: Extract<LifeProp, { kind: "card" }> }) {
@@ -446,15 +456,15 @@ function CardText({ p }: { p: Extract<LifeProp, { kind: "card" }> }) {
 
 /** the classroom smart board (606, 126, 708 × 418 on the class set): each line is written in turn */
 // a board line with no Arabic is laid out left to right, except a numbered step (① 7 × 2 = 14), which reads with the board
-function BoardLines({ p }: { p: Extract<LifeProp, { kind: "board" }> }) {
+function BoardLines({ p, still = false }: { p: Extract<LifeProp, { kind: "board" }>; still?: boolean }) {
   const n = p.lines.length, long = Math.max(...p.lines.map((l) => l.length));
   const fs = 418 * (n <= 2 && long < 18 ? 0.15 : n <= 3 && long < 26 ? 0.11 : n <= 4 && long < 34 ? 0.085 : 0.068);
   return (
     <Over x={606} y={126} w={708} h={418}>
       <div className="flex h-full w-full flex-col items-center justify-center gap-[3%] px-[5%] text-center" style={{ color: "#1d2b5c" }}>
-        {p.e && <span className="lf-pop" style={{ fontSize: u(418 * (n > 2 ? 0.16 : 0.24)), lineHeight: 1 }}>{p.e}</span>}
+        {p.e && <span className={still ? "" : "lf-pop"} style={{ fontSize: u(418 * (n > 2 ? 0.16 : 0.24)), lineHeight: 1 }}>{p.e}</span>}
         {p.lines.map((l, i) => (
-          <span key={i} className="lf-write kv-font block font-extrabold leading-tight" dir={/[\u0600-\u06FF\u2460-\u2473]/.test(l) ? undefined : "ltr"}
+          <span key={i} className={`${still ? "" : "lf-write "}kv-font block font-extrabold leading-tight`} dir={/[\u0600-\u06FF\u2460-\u2473]/.test(l) ? undefined : "ltr"}
             style={{ fontSize: u(fs), animationDelay: `${0.4 + i * 0.9}s`, color: p.hl && l.includes(p.hl) ? "#c2410c" : undefined }}><Mixed text={l} /></span>
         ))}
       </div>

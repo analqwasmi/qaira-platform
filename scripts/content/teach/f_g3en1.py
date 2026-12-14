@@ -124,16 +124,16 @@ F(T + "u1-01-routines.json", "فيديو يومِ سامي", [
          [("⏰", "get up"), ("🥣", "have breakfast"), ("🏫", "go to school"), ("🏠", "go home"), ("📚", "do homework"), ("🛏️", "go to bed")], title="in order", dur=20,
          stop=Q("What do you do first?", ["get up", "have dinner"], 0, id="g3en1-rt1-f2")),
     S("home", "girl", "ووقت العشا صوّرني: I have dinner with my family. وبعدين I go to bed.", p="girl:hold"),
-    S("home", "dad", "بكرا الجمعة، ما في مدرسة! شو رح تصوّر يا سامي؟", p="dad:point", card=("📅", "Friday")),
+    S("home", "dad", "بكرا الجمعة، ما في مدرسة! شو رح تصوّر يا سامي؟", p="dad:point", card=("🗓️", "Friday")),
     SN("dad", "في أغنية عن الجمعة: It's Friday today. I don't go to school today.",
-       [("It's Friday today. I don't go to school today.", ["don't"], "اليومُ الجمعة. لا أذهبُ إلى المدرسةِ اليوم.", "📅"),
+       [("It's Friday today. I don't go to school today.", ["don't"], "اليومُ الجمعة. لا أذهبُ إلى المدرسةِ اليوم.", "🗓️"),
         ("I have breakfast and I play. This is my day!", ["play."], "أتناولُ الفطورَ وألعب. هذا يومي!", "🥣"),
         ("We don't have art lessons today.", ["don't"], "ليس لدينا حصّةُ فنٍّ اليوم.", "🎨"), ("We have dinner and we play. This is my day!", ["have"], "نتناولُ العشاءَ ونلعب. هذا يومي!", "🍽️")],
        title="♪ It's Friday today", dur=22, set="home"),
     SN("teacher", "لمّا ما بنعمل الشي، منحطّ don't قبل الفعل: I play ألعب، I don't play ما بلعب. و We have lunch، We don't have lunch.",
        [("I play with my friends.", ["play"], "ألعبُ معَ أصدقائي.", "⚽"), ("I don't play with my friends.", ["don't"], "لا ألعبُ معَ أصدقائي.", "🚫"),
         ("We have lunch.", ["have"], "نتناولُ الغداء.", "🍛"), ("We don't have lunch.", ["don't"], "لا نتناولُ الغداء.", "🚫")], title="I / We don't …", dur=20,
-       stop=Q("📅 It's Friday. We ___ go to school.", ["don't", "do"], 0, id="g3en1-rt1-f3")),
+       stop=Q("🗓️ It's Friday. We ___ go to school.", ["don't", "do"], 0, id="g3en1-rt1-f3")),
     S("home", "boy", "يوم الجمعة: I don't go to school. I play with my friends!", p="boy:cheer", cam="wide"),
     S("home", "mom", "وبتعرفوا؟ ببريطانيا في ناس بتسمّي العشا dinner، وناس بتسمّيه supper.", p="mom:point", card=("🍽️", "dinner = supper"),
       stop=Q("🍽️ In the UK, some people call dinner …", ["supper", "breakfast"], 0, id="g3en1-rt1-f4")),
@@ -149,7 +149,7 @@ F(T + "u1-01-routines.json", "فيديو يومِ سامي", [
 # Mishmish jumps on the paint table: what a mess! Everyone tidies up together, blue and yellow make green, and the
 # cat is colourful. Sami paints a picture of her.
 F(T + "u1-02-story.json", "مشمش الملوّنة", [
-    S("park", "dad", "اليوم سبت، يعني It's Saturday! You don't go to school today.", p="dad:point", cam="wide", card=("📅", "It's Saturday!")),
+    S("park", "dad", "اليوم سبت، يعني It's Saturday! You don't go to school today.", p="dad:point", cam="wide", card=("🗓️", "It's Saturday!")),
     SN("dad", "برنامج اليوم: First, you play tennis. Then, we have lunch in the park. After that, you have an art lesson!",
        [("First, you play tennis.", ["First"], "أوّلاً، تلعبون التنس.", "🎾"), ("Then, we have lunch in the park.", ["Then"], "ثمّ نتغدّى في الحديقة.", "🧺"),
         ("After that, you have an art lesson!", ["After", "that"], "بعدَ ذلك، لديكم حصّةُ فنّ!", "🎨")], title="Saturday", dur=18, set="park"),

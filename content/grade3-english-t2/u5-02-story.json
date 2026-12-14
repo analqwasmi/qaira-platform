@@ -646,12 +646,12 @@
   },
   {
    "type": "life",
-   "title": "انتبهي يا جنى!",
+   "title": "وين ابن عمّكم؟",
    "shots": [
     {
-     "set": "park",
-     "who": "dad",
-     "say": "Watch out! في جاجة قدّامك!",
+     "set": "home",
+     "who": "mom",
+     "say": "وين ابن عمّكم سليم؟ Is he sleeping?",
      "cast": [
       {
        "who": "girl",
@@ -667,7 +667,12 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
@@ -676,9 +681,9 @@
      "id": "lf-g3-english-t2-u5-02-story-01"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "boy",
-     "say": "I'm feeding the chickens!",
+     "say": "No, he isn't! He's watering the flowers!",
      "cast": [
       {
        "who": "girl",
@@ -694,22 +699,27 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "🐔",
-      "t": "Watch out!"
+      "e": "🌷",
+      "t": "Is he...? No, he isn't."
      },
      "dialect": "jo",
      "id": "lf-g3-english-t2-u5-02-story-02"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "girl",
-     "say": "Oh! Sorry, chicken!",
+     "say": "And Uncle is washing the car!",
      "cast": [
       {
        "who": "girl",
@@ -725,7 +735,12 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
@@ -735,9 +750,9 @@
      "id": "lf-g3-english-t2-u5-02-story-03"
     },
     {
-     "set": "park",
-     "who": "dad",
-     "say": "شو يعني Watch out؟",
+     "set": "home",
+     "who": "mom",
+     "say": "Is he sleeping? شو الجواب؟",
      "cast": [
       {
        "who": "girl",
@@ -753,33 +768,38 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "What does Watch out mean?",
+      "prompt": "Is he sleeping?",
       "options": [
        {
-        "text": "انتبه"
+        "text": "No, he isn't."
        },
        {
-        "text": "تعال"
+        "text": "Yes, she is."
        }
       ],
       "answer": 0,
       "id": "life-g3-englisht2-u5-02-story-1"
      },
      "cam": "two",
-     "at": 880,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g3-english-t2-u5-02-story-04"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "dad",
-     "say": "مزرعة مليانة مغامرات!",
+     "say": "عيلة شغّيلة!",
      "cast": [
       {
        "who": "girl",
@@ -795,12 +815,17 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 880,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g3-english-t2-u5-02-story-05"
     }

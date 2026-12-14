@@ -633,12 +633,12 @@
   },
   {
    "type": "life",
-   "title": "مقهى الحديقة",
+   "title": "شو في بالثلّاجة؟",
    "shots": [
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "I'm hungry! شو بدكم؟",
+     "set": "home",
+     "who": "mom",
+     "say": "قبل السوق: Is there any milk?",
      "cast": [
       {
        "who": "girl",
@@ -653,8 +653,13 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
@@ -663,9 +668,9 @@
      "id": "lf-g3-english-t2-u8-03-food-01"
     },
     {
-     "set": "shop",
+     "set": "home",
      "who": "boy",
-     "say": "A burger, please!",
+     "say": "No, there isn't! لازم نشتري.",
      "cast": [
       {
        "who": "girl",
@@ -680,23 +685,28 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "🍔",
-      "t": "a burger, please"
+      "e": "🥛",
+      "t": "Is there any milk?"
      },
      "dialect": "jo",
      "id": "lf-g3-english-t2-u8-03-food-02"
     },
     {
-     "set": "shop",
+     "set": "home",
      "who": "girl",
-     "say": "A coconut juice, please!",
+     "say": "Are there any grapes? Yes, there are!",
      "cast": [
       {
        "who": "girl",
@@ -711,8 +721,13 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
@@ -722,9 +737,9 @@
      "id": "lf-g3-english-t2-u8-03-food-03"
     },
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "شو منقول لمّا نطلب بأدب؟",
+     "set": "home",
+     "who": "mom",
+     "say": "Is there any milk? لو خالص، شو الجواب؟",
      "cast": [
       {
        "who": "girl",
@@ -739,34 +754,39 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "What do we add to be polite?",
+      "prompt": "Is there any milk? (none)",
       "options": [
        {
-        "text": "please"
+        "text": "No, there isn't."
        },
        {
-        "text": "no"
+        "text": "Yes, there are."
        }
       ],
       "answer": 0,
       "id": "life-g3-englisht2-u8-03-food-1"
      },
      "cam": "two",
-     "at": 1180,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g3-english-t2-u8-03-food-04"
     },
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "تفضّلوا!",
+     "set": "home",
+     "who": "dad",
+     "say": "يلّا عالسوبرماركت!",
      "cast": [
       {
        "who": "girl",
@@ -781,13 +801,18 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 1180,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g3-english-t2-u8-03-food-05"
     }

@@ -551,12 +551,12 @@
   },
   {
    "type": "life",
-   "title": "الخريطة الممزّعة",
+   "title": "القطعة الضايعة",
    "shots": [
     {
-     "set": "park",
+     "set": "home",
      "who": "dad",
-     "say": "شنطتي قديمة، وطاحت الخريطة!",
+     "say": "ضاعت آخر قطعة بالبزل! What can we do?",
      "cast": [
       {
        "who": "girl",
@@ -572,8 +572,13 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "wide",
@@ -581,9 +586,9 @@
      "id": "lf-g3-english-t2-u6-02-story-01"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "boy",
-     "say": "The map is old and torn!",
+     "say": "Let's look under the sofa!",
      "cast": [
       {
        "who": "girl",
@@ -599,22 +604,27 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "🗺️",
-      "t": "old map"
+      "e": "🧩",
+      "t": "What can we do?"
      },
      "dialect": "jo",
      "id": "lf-g3-english-t2-u6-02-story-02"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "girl",
-     "say": "Let's find the way!",
+     "say": "Here it is! لقيتها!",
      "cast": [
       {
        "who": "girl",
@@ -630,7 +640,12 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
@@ -640,9 +655,9 @@
      "id": "lf-g3-english-t2-u6-02-story-03"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "dad",
-     "say": "شو يعني old؟",
+     "say": "شو يعني What can we do؟",
      "cast": [
       {
        "who": "girl",
@@ -658,33 +673,38 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "What does old mean?",
+      "prompt": "What does What can we do mean?",
       "options": [
        {
-        "text": "قديم"
+        "text": "شو منقدر نعمل؟"
        },
        {
-        "text": "جديد"
+        "text": "وين رحنا؟"
        }
       ],
       "answer": 0,
       "id": "life-g3-englisht2-u6-02-story-1"
      },
      "cam": "two",
-     "at": 880,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g3-english-t2-u6-02-story-04"
     },
     {
-     "set": "park",
-     "who": "dad",
-     "say": "لقينا الطريق!",
+     "set": "home",
+     "who": "mom",
+     "say": "Well done, everyone!",
      "cast": [
       {
        "who": "girl",
@@ -700,12 +720,17 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "cam": "two",
-     "at": 880,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g3-english-t2-u6-02-story-05"
     }

@@ -730,7 +730,7 @@ F(T + "u9-01-club.json", "حوضُ السمك", [
 # Layan's class calendar of special days: World Environment Day (5th of June), World Friendship Day, Flag Day in
 # Jordan (16th of April). What we do on each; Layan's favourite.
 F(T + "u9-02-festivals.json", "تقويمُ الصفّ", [
-    S("class", "teacher", "اليوم منعلّق تقويم الأيّام المميّزة على حيط الصف.", p="teacher:point", cam="wide", card=("📅", "special days")),
+    S("class", "teacher", "اليوم منعلّق تقويم الأيّام المميّزة على حيط الصف.", p="teacher:point", cam="wide", card=("🗓️", "special days")),
     I("teacher", "عنّا ثلاث أيّام مميّزة: Flag Day يوم العلم بالأردن بـ 16 نيسان، World Environment Day يوم البيئة العالمي بـ 5 حزيران، و World Friendship Day يوم الصداقة العالمي.", "tline",
       ev=[dict(y="16th April", e="🇯🇴", t="Flag Day"), dict(y="5th June", e="🌍", t="World Environment Day"), dict(y="30th July", e="🤝", t="World Friendship Day")], dur=18),
     CARDS("teacher", "يوم البيئة: منفكّر كيف نساعد عالمنا: نروح عالمدرسة بالبسكليت، ونعيد التدوير، وناخد أكياس معنا عالسوق، ونستعمل قنّينة معدن، ونقلّل البلاستيك.",

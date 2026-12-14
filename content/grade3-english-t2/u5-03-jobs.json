@@ -618,12 +618,12 @@
   },
   {
    "type": "life",
-   "title": "شغل المزرعة",
+   "title": "ضيوف جايين",
    "shots": [
     {
-     "set": "park",
-     "who": "dad",
-     "say": "There's no time to play!",
+     "set": "home",
+     "who": "mom",
+     "say": "ضيوف جايين! There's no time to play!",
      "cast": [
       {
        "who": "girl",
@@ -639,7 +639,12 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
@@ -648,9 +653,9 @@
      "id": "lf-g3-english-t2-u5-03-jobs-01"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "boy",
-     "say": "I collect the eggs!",
+     "say": "I feed the cat!",
      "cast": [
       {
        "who": "girl",
@@ -666,22 +671,27 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "🥚",
-      "t": "collect the eggs"
+      "e": "🐱",
+      "t": "feed the cat"
      },
      "dialect": "jo",
      "id": "lf-g3-english-t2-u5-03-jobs-02"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "girl",
-     "say": "I milk the cows!",
+     "say": "And I clean the bird cage!",
      "cast": [
       {
        "who": "girl",
@@ -697,7 +707,12 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
@@ -707,9 +722,9 @@
      "id": "lf-g3-english-t2-u5-03-jobs-03"
     },
     {
-     "set": "park",
-     "who": "dad",
-     "say": "شو يعني collect؟",
+     "set": "home",
+     "who": "mom",
+     "say": "شو يعني clean the cage؟",
      "cast": [
       {
        "who": "girl",
@@ -725,31 +740,36 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "What does collect mean?",
+      "prompt": "What does clean the cage mean?",
       "options": [
        {
-        "text": "يجمع"
+        "text": "ننظّف القفص"
        },
        {
-        "text": "يأكل"
+        "text": "نحلب البقر"
        }
       ],
       "answer": 0,
       "id": "life-g3-englisht2-u5-03-jobs-1"
      },
      "cam": "two",
-     "at": 880,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g3-english-t2-u5-03-jobs-04"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "dad",
      "say": "يعطيكم العافية!",
      "cast": [
@@ -767,12 +787,17 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 880,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g3-english-t2-u5-03-jobs-05"
     }
