@@ -653,12 +653,12 @@
   },
   {
    "type": "life",
-   "title": "مكتبة القرطاسيّة",
+   "title": "ترتيب المطبخ",
    "shots": [
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "أهلاً! شو بدكم للمدرسة؟",
+     "set": "home",
+     "who": "mom",
+     "say": "ساعدوني نرتّب المطبخ!",
      "cast": [
       {
        "who": "girl",
@@ -673,8 +673,13 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
@@ -683,9 +688,9 @@
      "id": "lf-g3-english-t1-u0-01-school-01"
     },
     {
-     "set": "shop",
+     "set": "home",
      "who": "boy",
-     "say": "This pen, please! وهاي الدفاتر: these notebooks!",
+     "say": "This is a cup, and these are spoons!",
      "cast": [
       {
        "who": "girl",
@@ -700,23 +705,28 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "✏️",
-      "t": "this · these"
+      "e": "🥄",
+      "t": "this · these · that · those"
      },
      "dialect": "jo",
      "id": "lf-g3-english-t1-u0-01-school-02"
     },
     {
-     "set": "shop",
+     "set": "home",
      "who": "girl",
-     "say": "And that bag, please! هديك الشنطة البعيدة.",
+     "say": "And that is a big pan! وفوق الرفّ: those are plates.",
      "cast": [
       {
        "who": "girl",
@@ -731,8 +741,13 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
@@ -742,9 +757,9 @@
      "id": "lf-g3-english-t1-u0-01-school-03"
     },
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "للشي البعيد منقول...؟",
+     "set": "home",
+     "who": "mom",
+     "say": "للأشياء البعيدة الكثيرة منقول؟",
      "cast": [
       {
        "who": "girl",
@@ -759,34 +774,39 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "Far away: this or that?",
+      "prompt": "Far away and many: these or those?",
       "options": [
        {
-        "text": "that"
+        "text": "those"
        },
        {
-        "text": "this"
+        "text": "these"
        }
       ],
       "answer": 0,
       "id": "life-g3-englisht1-u0-01-school-1"
      },
      "cam": "two",
-     "at": 1180,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g3-english-t1-u0-01-school-04"
     },
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "تفضّلوا! سنة موفّقة!",
+     "set": "home",
+     "who": "dad",
+     "say": "مطبخ مرتّب! Thank you!",
      "cast": [
       {
        "who": "girl",
@@ -801,13 +821,18 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 1180,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g3-english-t1-u0-01-school-05"
     }

@@ -14,12 +14,12 @@ T = "grade2-english-t1/"
 
 
 # ================================================================== unit 0
-# ------------------------------------------------------------------ u0-01 hello: «أوّلُ يومٍ في الصفِّ الثاني»
-# The twins' first day in Grade 2. The teacher shows the friends of the English book, how to ask for a name and an
+# ------------------------------------------------------------------ u0-01 hello: «أصحابُ الكتابِ الجديد»
+# The new English book arrives in class. The teacher shows the friends of the English book, how to ask for a name and an
 # age; Layan meets a new girl, Dana; the class counts from one to ten and Sami counts his apples for the break.
-F(T + "u0-01-hello.json", "أوّلُ يومٍ في الصفِّ الثاني", [
-    S("class", "teacher", "Hello, everyone! It's a new school year! أهلاً فيكم بالصفّ الثاني.", p="teacher:wave", cam="wide", card=("🏫", "Hello!")),
-    S("class", "boy", "Hello, Miss! أنا وليان صرنا بالصفّ الثاني!", p="boy:cheer"),
+F(T + "u0-01-hello.json", "أصحابُ الكتابِ الجديد", [
+    S("class", "teacher", "Hello, everyone! وصل كتاب الإنجليزي الجديد، وفيه أصحاب جداد رح نتعرّف عليهم.", p="teacher:wave", cam="wide", card=("📗", "Hello!")),
+    S("class", "boy", "Hello, Miss! يلّا نفتحه! مين أوّل واحد فيه؟", p="boy:cheer"),
     CARDS("teacher", "وبكتاب الإنجليزي في أصحاب جداد: الببغاء Polly، و Bo، و Tom، و Laila، و Sami.",
           [("🦜", "Polly", "the parrot"), ("🧒", "Bo"), ("👦", "Tom"), ("👧", "Laila"), ("🧑", "Sami")], cols=5, title="our book friends", dur=14,
           stop=Q("🦜 Who is Polly?", ["a parrot", "a teacher"], 0, id="g2en1-hello-f1")),

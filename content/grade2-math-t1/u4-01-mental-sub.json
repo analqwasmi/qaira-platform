@@ -506,12 +506,12 @@
   },
   {
    "type": "life",
-   "title": "الدرّاجة",
+   "title": "كيس الطحين",
    "shots": [
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "معك 500 دينار، والدرّاجة 200.",
+     "set": "home",
+     "who": "mom",
+     "say": "معنا 900 غرام طحين، استعملنا 400 للكعك.",
      "cast": [
       {
        "who": "girl",
@@ -526,8 +526,13 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
@@ -536,9 +541,9 @@
      "id": "lf-g2-math-t1-u4-01-mental-sub-01"
     },
     {
-     "set": "shop",
+     "set": "home",
      "who": "boy",
-     "say": "5 مئات ناقص 2 مئات: 3 مئات!",
+     "say": "9 مئات ناقص 4 مئات: 5 مئات!",
      "cast": [
       {
        "who": "girl",
@@ -553,23 +558,28 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "🚲",
-      "t": "500 − 200 = 300"
+      "e": "🌾",
+      "t": "900 − 400 = 500"
      },
      "dialect": "jo",
      "id": "lf-g2-math-t1-u4-01-mental-sub-02"
     },
     {
-     "set": "shop",
+     "set": "home",
      "who": "girl",
-     "say": "بيضلّ معنا 300!",
+     "say": "ضلّ 500 غرام للخبز!",
      "cast": [
       {
        "who": "girl",
@@ -584,8 +594,13 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
@@ -595,9 +610,9 @@
      "id": "lf-g2-math-t1-u4-01-mental-sub-03"
     },
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "500 − 200 = ؟",
+     "set": "home",
+     "who": "mom",
+     "say": "800 − 300 = ؟",
      "cast": [
       {
        "who": "girl",
@@ -612,34 +627,39 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "500 − 200",
+      "prompt": "800 − 300",
       "options": [
        {
-        "text": "300"
+        "text": "500"
        },
        {
-        "text": "700"
+        "text": "1100"
        }
       ],
       "answer": 0,
       "id": "life-g2-matht1-u4-01-mental-sub-1"
      },
      "cam": "two",
-     "at": 1180,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g2-math-t1-u4-01-mental-sub-04"
     },
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "مبروك الدرّاجة!",
+     "set": "home",
+     "who": "dad",
+     "say": "مطبخ منظّم!",
      "cast": [
       {
        "who": "girl",
@@ -654,13 +674,18 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 1180,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g2-math-t1-u4-01-mental-sub-05"
     }

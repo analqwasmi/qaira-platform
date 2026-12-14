@@ -735,24 +735,34 @@
   },
   {
    "type": "life",
-   "title": "مدن بلدي",
+   "title": "بزل الأردنّ",
    "shots": [
     {
-     "set": "road",
+     "set": "home",
      "who": "dad",
-     "say": "اليوم منلفّ على مدن الأردن.",
-     "riders": [
+     "say": "جبتلكم بزل خريطة الأردنّ!",
+     "cast": [
       {
-       "who": "dad",
-       "seat": 0
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
        "who": "boy",
-       "seat": 1
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "who": "girl",
-       "seat": 2
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "wide",
@@ -760,108 +770,151 @@
      "id": "lf-g2-arabic-t2-u6-02-speak-01"
     },
     {
-     "set": "road",
+     "set": "home",
      "who": "boy",
-     "say": "بإربد أمّ قيس، بتطلّ على بحيرة طبريّا.",
-     "riders": [
+     "say": "هاي قطعة إربد بالشمال، وفيها أمّ قيس!",
+     "cast": [
       {
-       "who": "dad",
-       "seat": 0
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
        "who": "boy",
-       "seat": 1
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "who": "girl",
-       "seat": 2
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "🏛️",
-      "t": "مدن الأردن"
+      "e": "🧩",
+      "t": "محافظاتُ الأردنّ"
      },
      "dialect": "jo",
      "id": "lf-g2-arabic-t2-u6-02-speak-02"
     },
     {
-     "set": "road",
+     "set": "home",
      "who": "girl",
-     "say": "وبجرش المدرّج الكبير، وبالكرك القلعة.",
-     "riders": [
+     "say": "وهاي الكرك بقلعتها، وجرش بمدرّجها.",
+     "cast": [
       {
-       "who": "dad",
-       "seat": 0
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
       },
       {
        "who": "boy",
-       "seat": 1
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "who": "girl",
-       "seat": 2
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
-     "cam": "wide",
+     "cam": "two",
+     "at": 535.0,
      "dialect": "jo",
      "id": "lf-g2-arabic-t2-u6-02-speak-03"
     },
     {
-     "set": "road",
+     "set": "home",
      "who": "dad",
-     "say": "وين قلعة الكرك؟",
-     "riders": [
+     "say": "كم محافظة بالأردنّ؟",
+     "cast": [
       {
-       "who": "dad",
-       "seat": 0
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
        "who": "boy",
-       "seat": 1
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "who": "girl",
-       "seat": 2
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "أينَ القلعة؟",
+      "prompt": "كم محافظةً في الأردنّ؟",
       "options": [
        {
-        "text": "في الكرك"
+        "text": "اثنتا عشرة"
        },
        {
-        "text": "في العقبة"
+        "text": "خمس"
        }
       ],
       "answer": 0,
       "id": "life-g2-arabict2-u6-02-speak-1"
      },
      "cam": "two",
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g2-arabic-t2-u6-02-speak-04"
     },
     {
-     "set": "road",
-     "who": "dad",
-     "say": "بلدنا حلو!",
-     "riders": [
+     "set": "home",
+     "who": "mom",
+     "say": "صارت الخريطة كاملة!",
+     "cast": [
       {
-       "who": "dad",
-       "seat": 0
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
       },
       {
        "who": "boy",
-       "seat": 1
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
       },
       {
-       "who": "girl",
-       "seat": 2
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
       }
      ],
-     "cam": "wide",
+     "cam": "two",
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g2-arabic-t2-u6-02-speak-05"
     }

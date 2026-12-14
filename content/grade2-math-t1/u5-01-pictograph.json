@@ -490,28 +490,33 @@
   },
   {
    "type": "life",
-   "title": "الفاكهة المفضّلة",
+   "title": "زوّار الشبّاك",
    "shots": [
     {
-     "set": "class",
-     "who": "teacher",
-     "say": "شو فاكهتكم المفضّلة؟ كل صورة عن طالب.",
+     "set": "home",
+     "who": "mom",
+     "say": "عدّينا العصافير اللي إجت عالشبّاك، وحطّينا صورة لكل عصفور.",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
@@ -520,25 +525,30 @@
      "id": "lf-g2-math-t1-u5-01-pictograph-01"
     },
     {
-     "set": "class",
+     "set": "home",
      "who": "boy",
-     "say": "🍎🍎🍎🍎 للتفّاح!",
+     "say": "السبت 🐦🐦🐦، والأحد 🐦.",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
@@ -546,16 +556,16 @@
       "kind": "card",
       "items": [
        {
-        "e": "🍎",
-        "t": "4"
+        "e": "🐦",
+        "t": "السبت 3"
        },
        {
-        "e": "🍌",
-        "t": "2"
+        "e": "🐦",
+        "t": "الأحد 1"
        },
        {
-        "e": "🍇",
-        "t": "3"
+        "e": "🐦",
+        "t": "الاثنين 4"
        }
       ]
      },
@@ -563,100 +573,115 @@
      "id": "lf-g2-math-t1-u5-01-pictograph-02"
     },
     {
-     "set": "class",
+     "set": "home",
      "who": "girl",
-     "say": "والموز 2، والعنب 3.",
+     "say": "والاثنين 🐦🐦🐦🐦: أكثر يوم!",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "point",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 375.0,
+     "at": 535.0,
      "dialect": "jo",
      "id": "lf-g2-math-t1-u5-01-pictograph-03"
     },
     {
-     "set": "class",
-     "who": "teacher",
-     "say": "شو الفاكهة الأكثر؟",
+     "set": "home",
+     "who": "mom",
+     "say": "بأيّ يوم إجت عصافير أكثر؟",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "الفاكهةُ الأكثرُ اختياراً",
+      "prompt": "اليومُ الأكثرُ عصافير",
       "options": [
        {
-        "text": "التفّاح"
+        "text": "الاثنين"
        },
        {
-        "text": "الموز"
+        "text": "الأحد"
        }
       ],
       "answer": 0,
       "id": "life-g2-matht1-u5-01-pictograph-1"
      },
      "cam": "two",
-     "at": 1330,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g2-math-t1-u5-01-pictograph-04"
     },
     {
-     "set": "class",
-     "who": "teacher",
-     "say": "التفّاح ربح!",
+     "set": "home",
+     "who": "dad",
+     "say": "العصافير صحابنا!",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "cheer",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "cheer",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 1330,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g2-math-t1-u5-01-pictograph-05"
     }

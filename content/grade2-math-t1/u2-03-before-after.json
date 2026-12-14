@@ -510,12 +510,12 @@
   },
   {
    "type": "life",
-   "title": "علبة الفراولة",
+   "title": "صفحات القصّة",
    "shots": [
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "بالعلبة 124 حبّة فراولة.",
+     "set": "home",
+     "who": "mom",
+     "say": "وين وصلتوا بالقصّة؟",
      "cast": [
       {
        "who": "girl",
@@ -530,8 +530,13 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
@@ -540,9 +545,9 @@
      "id": "lf-g2-math-t1-u2-03-before-after-01"
     },
     {
-     "set": "shop",
+     "set": "home",
      "who": "boy",
-     "say": "إذا زدنا حبّة بتصير 125!",
+     "say": "أنا بالصفحة 209، والصفحة اللي بعدها 210!",
      "cast": [
       {
        "who": "girl",
@@ -557,23 +562,28 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "🍓",
-      "t": "124 ← 125"
+      "e": "📖",
+      "t": "209 ← 210"
      },
      "dialect": "jo",
      "id": "lf-g2-math-t1-u2-03-before-after-02"
     },
     {
-     "set": "shop",
+     "set": "home",
      "who": "girl",
-     "say": "وإذا أكلنا حبّة بتصير 123!",
+     "say": "وأنا رجعت للصفحة اللي قبلها: 208.",
      "cast": [
       {
        "who": "girl",
@@ -588,8 +598,13 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
@@ -599,9 +614,9 @@
      "id": "lf-g2-math-t1-u2-03-before-after-03"
     },
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "شو العدد اللي بعد 124؟",
+     "set": "home",
+     "who": "mom",
+     "say": "شو العدد اللي قبل 300؟",
      "cast": [
       {
        "who": "girl",
@@ -616,34 +631,39 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "العددُ التالي لـ 124",
+      "prompt": "العددُ السابقُ لـ 300",
       "options": [
        {
-        "text": "125"
+        "text": "299"
        },
        {
-        "text": "123"
+        "text": "301"
        }
       ],
       "answer": 0,
       "id": "life-g2-matht1-u2-03-before-after-1"
      },
      "cam": "two",
-     "at": 1180,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g2-math-t1-u2-03-before-after-04"
     },
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "تفضّلوا، فراولة طازة!",
+     "set": "home",
+     "who": "dad",
+     "say": "قراءة ممتعة!",
      "cast": [
       {
        "who": "girl",
@@ -658,13 +678,18 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 1180,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g2-math-t1-u2-03-before-after-05"
     }

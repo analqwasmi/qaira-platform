@@ -470,12 +470,12 @@
   },
   {
    "type": "life",
-   "title": "شنطة وقصّة",
+   "title": "كرتونة البيض",
    "shots": [
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "معك 200 دينار: شنطة بـ 75 وقصّة بـ 25.",
+     "set": "home",
+     "who": "mom",
+     "say": "كان بالكرتونة 30 بيضة. استعملنا 12 للكيك، واشترينا 18 جداد.",
      "cast": [
       {
        "who": "girl",
@@ -490,8 +490,13 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
@@ -500,9 +505,9 @@
      "id": "lf-g2-math-t1-u4-07-multi-step-01"
     },
     {
-     "set": "shop",
+     "set": "home",
      "who": "boy",
-     "say": "75 + 25 = 100.",
+     "say": "أوّل خطوة: 30 − 12 = 18.",
      "cast": [
       {
        "who": "girl",
@@ -517,23 +522,28 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "🛍️",
+      "e": "🥚",
       "t": "خطوتين"
      },
      "dialect": "jo",
      "id": "lf-g2-math-t1-u4-07-multi-step-02"
     },
     {
-     "set": "shop",
+     "set": "home",
      "who": "girl",
-     "say": "وبعدين 200 − 100 = 100 ضلّوا معنا!",
+     "say": "وبعدين 18 + 18 = 36 بيضة!",
      "cast": [
       {
        "who": "girl",
@@ -548,8 +558,13 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
@@ -559,9 +574,9 @@
      "id": "lf-g2-math-t1-u4-07-multi-step-03"
     },
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "كم ضلّ معها؟",
+     "set": "home",
+     "who": "mom",
+     "say": "كم بيضة صار عنّا؟",
      "cast": [
       {
        "who": "girl",
@@ -576,33 +591,38 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "كم بقيَ معها؟",
+      "prompt": "كم بيضةً أصبحَ لدينا؟",
       "options": [
        {
-        "text": "100"
+        "text": "36"
        },
        {
-        "text": "125"
+        "text": "18"
        }
       ],
       "answer": 0,
       "id": "life-g2-matht1-u4-07-multi-step-1"
      },
      "cam": "two",
-     "at": 1180,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g2-math-t1-u4-07-multi-step-04"
     },
     {
-     "set": "shop",
-     "who": "seller",
+     "set": "home",
+     "who": "dad",
      "say": "حسبتوها بخطوتين!",
      "cast": [
       {
@@ -618,13 +638,18 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 1180,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g2-math-t1-u4-07-multi-step-05"
     }

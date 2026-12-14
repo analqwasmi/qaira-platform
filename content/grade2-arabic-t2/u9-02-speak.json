@@ -513,12 +513,12 @@
   },
   {
    "type": "life",
-   "title": "النادي",
+   "title": "مباراة النشامى",
    "shots": [
     {
-     "set": "park",
+     "set": "home",
      "who": "dad",
-     "say": "شو رياضتكم المفضّلة؟",
+     "say": "يلّا، مباراة النشامى بلّشت!",
      "cast": [
       {
        "who": "girl",
@@ -534,8 +534,13 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "wide",
@@ -543,9 +548,9 @@
      "id": "lf-g2-arabic-t2-u9-02-speak-01"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "boy",
-     "say": "كرة القدم!",
+     "say": "كرة القدم رياضة جماعيّة: فريق كامل بيلعب مع بعض.",
      "cast": [
       {
        "who": "girl",
@@ -561,22 +566,35 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "⚽",
-      "t": "رياضات"
+      "items": [
+       {
+        "e": "⚽",
+        "t": "رياضةٌ جماعيّة"
+       },
+       {
+        "e": "🥋",
+        "t": "رياضةٌ فرديّة"
+       }
+      ]
      },
      "dialect": "jo",
      "id": "lf-g2-arabic-t2-u9-02-speak-02"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "girl",
-     "say": "وأنا السباحة وكرة السلّة!",
+     "say": "وأنا بحبّ التايكواندو: رياضة فرديّة، بلعبها لحالي.",
      "cast": [
       {
        "who": "girl",
@@ -592,7 +610,12 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
@@ -602,9 +625,9 @@
      "id": "lf-g2-arabic-t2-u9-02-speak-03"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "dad",
-     "say": "شو فايدة الرياضة؟",
+     "say": "التايكواندو رياضة شو؟",
      "cast": [
       {
        "who": "girl",
@@ -620,33 +643,38 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "ما فائدةُ الرياضة؟",
+      "prompt": "التايكواندو رياضةٌ...",
       "options": [
        {
-        "text": "تقوّي الجسم"
+        "text": "فرديّة"
        },
        {
-        "text": "تتعبُ فقط"
+        "text": "جماعيّة"
        }
       ],
       "answer": 0,
       "id": "life-g2-arabict2-u9-02-speak-1"
      },
      "cam": "two",
-     "at": 880,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g2-arabic-t2-u9-02-speak-04"
     },
     {
-     "set": "park",
-     "who": "dad",
-     "say": "يلّا نلعب!",
+     "set": "home",
+     "who": "mom",
+     "say": "يلّا النشامى!",
      "cast": [
       {
        "who": "girl",
@@ -662,12 +690,17 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "cam": "two",
-     "at": 880,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g2-arabic-t2-u9-02-speak-05"
     }

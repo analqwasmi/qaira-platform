@@ -533,12 +533,12 @@
   },
   {
    "type": "life",
-   "title": "كعك بالأطباق",
+   "title": "صناديق التفّاح",
    "shots": [
     {
-     "set": "home",
-     "who": "dad",
-     "say": "15 كعكة، بكل طبق 5. كم طبق؟",
+     "set": "shop",
+     "who": "seller",
+     "say": "عندي 4 صناديق، بكل صندوق 5 تفّاحات.",
      "cast": [
       {
        "who": "girl",
@@ -553,14 +553,9 @@
        "flip": false
       },
       {
-       "who": "dad",
-       "x": 960,
+       "who": "seller",
+       "x": 1300,
        "pose": "point"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
-       "pose": "idle"
       }
      ],
      "cam": "wide",
@@ -568,9 +563,9 @@
      "id": "lf-g2-math-t2-u7-08-choose-operation-01"
     },
     {
-     "set": "home",
+     "set": "shop",
      "who": "boy",
-     "say": "هاي قسمة: 15 ÷ 5 = 3!",
+     "say": "كم تفّاحة كلّها؟ هاي ضرب: 4 × 5 = 20!",
      "cast": [
       {
        "who": "girl",
@@ -585,28 +580,23 @@
        "flip": false
       },
       {
-       "who": "dad",
-       "x": 960,
-       "pose": "idle"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
+       "who": "seller",
+       "x": 1300,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
       "e": "🤔",
-      "t": "÷ ولّا ×؟"
+      "t": "× ولّا ÷؟"
      },
      "dialect": "jo",
      "id": "lf-g2-math-t2-u7-08-choose-operation-02"
     },
     {
-     "set": "home",
+     "set": "shop",
      "who": "girl",
-     "say": "ولو 3 أطباق بكل واحد 5، كان ضرب: 15.",
+     "say": "وإذا بدنا نوزّع 20 تفّاحة على 4 صناديق: قسمة!",
      "cast": [
       {
        "who": "girl",
@@ -621,13 +611,8 @@
        "flip": false
       },
       {
-       "who": "dad",
-       "x": 960,
-       "pose": "idle"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
+       "who": "seller",
+       "x": 1300,
        "pose": "idle"
       }
      ],
@@ -637,9 +622,9 @@
      "id": "lf-g2-math-t2-u7-08-choose-operation-03"
     },
     {
-     "set": "home",
-     "who": "dad",
-     "say": "أيّ عمليّة لتوزيع بالتساوي؟",
+     "set": "shop",
+     "who": "seller",
+     "say": "أيّ عمليّة لنعرف مجموع مجموعات متساوية؟",
      "cast": [
       {
        "who": "girl",
@@ -654,38 +639,33 @@
        "flip": false
       },
       {
-       "who": "dad",
-       "x": 960,
+       "who": "seller",
+       "x": 1300,
        "pose": "point"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
-       "pose": "idle"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "التوزيعُ بالتساوي",
+      "prompt": "إيجادُ مجموعِ مجموعاتٍ متساوية",
       "options": [
        {
-        "text": "القسمة"
+        "text": "الضرب"
        },
        {
-        "text": "الجمع"
+        "text": "القسمة"
        }
       ],
       "answer": 0,
       "id": "life-g2-matht2-u7-08-choose-operation-1"
      },
      "cam": "two",
-     "at": 840,
+     "at": 1180,
      "dialect": "jo",
      "id": "lf-g2-math-t2-u7-08-choose-operation-04"
     },
     {
-     "set": "home",
-     "who": "mom",
+     "set": "shop",
+     "who": "seller",
      "say": "اخترتوا صح!",
      "cast": [
       {
@@ -701,18 +681,13 @@
        "flip": false
       },
       {
-       "who": "dad",
-       "x": 960,
-       "pose": "idle"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
+       "who": "seller",
+       "x": 1300,
        "pose": "point"
       }
      ],
      "cam": "two",
-     "at": 1040,
+     "at": 1180,
      "dialect": "jo",
      "id": "lf-g2-math-t2-u7-08-choose-operation-05"
     }

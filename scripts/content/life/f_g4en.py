@@ -87,7 +87,7 @@ T(B + "u6-02-story.json", "فيضان بالساحة", "street", "dad", "Oh no! 
   "Be careful! The water is deep!", ("🌊", "flood"), "Let's go home safely.",
   ("شو يعني flood؟", "What is a flood?"), ["فيضان", "ثلج"], 0, "وصلنا بأمان!")
 T(B + "u6-03-was.json", "وين كنت مبارح؟", "home", "mom", "Where were you yesterday?",
-  "I was at the park!", ("📅", "I was..."), "I was at Granny's house!",
+  "I was at the park!", ("🗓️", "I was..."), "I was at Granny's house!",
   ("شو يعني I was؟", "What does I was mean?"), ["كنت", "رح أكون"], 0, "يوم حلو!")
 T(B + "u6-04-buildings.json", "بنايات تاريخيّة", "street", "dad", "Historic buildings can be old!",
   "The Citadel is very old!", ("🏰", "historic"), "It's on a hill in Amman.",

@@ -546,12 +546,12 @@
   },
   {
    "type": "life",
-   "title": "البيتزا",
+   "title": "برتقالة وكعكة",
    "shots": [
     {
      "set": "home",
-     "who": "dad",
-     "say": "قسمنا البيتزا لأربع قطع متساوية.",
+     "who": "mom",
+     "say": "قسمت البرتقالة لجزئين متطابقين.",
      "cast": [
       {
        "who": "girl",
@@ -568,12 +568,12 @@
       {
        "who": "dad",
        "x": 960,
-       "pose": "point"
+       "pose": "idle"
       },
       {
        "who": "mom",
        "x": 1160,
-       "pose": "idle"
+       "pose": "point"
       }
      ],
      "cam": "wide",
@@ -583,7 +583,7 @@
     {
      "set": "home",
      "who": "boy",
-     "say": "أخدت قطعة: ربع البيتزا!",
+     "say": "أخدت جزء: نصّ البرتقالة! ½",
      "cast": [
       {
        "who": "girl",
@@ -610,8 +610,8 @@
      ],
      "prop": {
       "kind": "card",
-      "e": "🍕",
-      "t": "¼"
+      "e": "🍊",
+      "t": "½ · ⅓"
      },
      "dialect": "jo",
      "id": "lf-g2-math-t2-u8-01-unit-fraction-02"
@@ -619,7 +619,7 @@
     {
      "set": "home",
      "who": "girl",
-     "say": "وأنا قطعة كمان: ربع!",
+     "say": "وأنا قسمت الكعكة لـ 3: أخدت ثلث! ⅓",
      "cast": [
       {
        "who": "girl",
@@ -651,8 +651,8 @@
     },
     {
      "set": "home",
-     "who": "dad",
-     "say": "قطعة من أربع شو بنسمّيها؟",
+     "who": "mom",
+     "say": "جزء من 3 أجزاء متطابقة شو بنسمّيه؟",
      "cast": [
       {
        "who": "girl",
@@ -669,36 +669,36 @@
       {
        "who": "dad",
        "x": 960,
-       "pose": "point"
+       "pose": "idle"
       },
       {
        "who": "mom",
        "x": 1160,
-       "pose": "idle"
+       "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "جزءٌ واحد من 4",
+      "prompt": "جزءٌ واحد من 3",
       "options": [
        {
-        "text": "ربع"
+        "text": "⅓"
        },
        {
-        "text": "نصف"
+        "text": "½"
        }
       ],
       "answer": 0,
       "id": "life-g2-matht2-u8-01-unit-fraction-1"
      },
      "cam": "two",
-     "at": 840,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g2-math-t2-u8-01-unit-fraction-04"
     },
     {
      "set": "home",
-     "who": "mom",
+     "who": "dad",
      "say": "صحّتين!",
      "cast": [
       {
@@ -716,16 +716,16 @@
       {
        "who": "dad",
        "x": 960,
-       "pose": "idle"
+       "pose": "point"
       },
       {
        "who": "mom",
        "x": 1160,
-       "pose": "point"
+       "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 1040,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g2-math-t2-u8-01-unit-fraction-05"
     }

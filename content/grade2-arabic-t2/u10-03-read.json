@@ -856,28 +856,33 @@
   },
   {
    "type": "life",
-   "title": "الكذبة الصغيرة",
+   "title": "طلب صاحبي",
    "shots": [
     {
-     "set": "class",
-     "who": "teacher",
-     "say": "صاحبكم بيضحك ويقول: في حريق! وما في إشي.",
+     "set": "home",
+     "who": "mom",
+     "say": "صاحبك اتّصل؟ شو بدّه؟",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
@@ -886,131 +891,151 @@
      "id": "lf-g2-arabic-t2-u10-03-read-01"
     },
     {
-     "set": "class",
+     "set": "home",
      "who": "boy",
-     "say": "هاي مزحة غلط، ما رح حدا يصدّقه بعدين.",
+     "say": "بدّه أقول للأستاذ بكرا إنّه مريض، وهو مش مريض!",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "🐺",
-      "t": "الصبيّ والذئب"
+      "e": "🙅",
+      "t": "لا أكذبُ ولو لأجلِ صديق"
      },
      "dialect": "jo",
      "id": "lf-g2-arabic-t2-u10-03-read-02"
     },
     {
-     "set": "class",
+     "set": "home",
      "who": "girl",
-     "say": "زي الصبي والذيب.",
+     "say": "لا يا يزن، الكذب غلط حتى لو عشان صاحبك.",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "point",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 375.0,
+     "at": 535.0,
      "dialect": "jo",
      "id": "lf-g2-arabic-t2-u10-03-read-03"
     },
     {
-     "set": "class",
-     "who": "teacher",
-     "say": "ليش الكذب غلط؟",
+     "set": "home",
+     "who": "mom",
+     "say": "شو لازم يقول يزن لصاحبه؟",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "لماذا الكذبُ خطأ؟",
+      "prompt": "ماذا يقولُ يزنُ لصاحبِه؟",
       "options": [
        {
-        "text": "لأنَّ الناسَ لا يصدّقونَنا"
+        "text": "لن أكذبَ، قلِ الحقيقة"
        },
        {
-        "text": "لأنّه مضحك"
+        "text": "حسناً، سأكذبُ لأجلِك"
        }
       ],
       "answer": 0,
       "id": "life-g2-arabict2-u10-03-read-1"
      },
      "cam": "two",
-     "at": 1330,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g2-arabic-t2-u10-03-read-04"
     },
     {
-     "set": "class",
-     "who": "teacher",
-     "say": "دايماً منحكي الصدق!",
+     "set": "home",
+     "who": "dad",
+     "say": "الصاحب الحقيقي بيدلّ على الصدق!",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "cheer",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "cheer",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 1330,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g2-arabic-t2-u10-03-read-05"
     }

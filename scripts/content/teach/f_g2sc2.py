@@ -344,17 +344,17 @@ F("grade2-science-t2/u6-03-energy.json", "القاربُ الشراعيّ", [
 ]))
 
 
-# ------------------------------------------------------------------ u6-04 review: «حرارةُ سامي»
-# Sami feels hot and Mum takes his temperature: 39 degrees. The doctor explains what temperature is, the thermometer and
-# the Celsius degree, and the normal 37. Back in class the twins review matter: condensation on the pot lid and the
+# ------------------------------------------------------------------ u6-04 review: «ميزانُ البلكونة»
+# Sami finds the air thermometer on the balcony: 25 degrees. Mum shows the body thermometer and the normal 37, and on
+# the street the pharmacy thermometer explains what temperature is and the Celsius degree. Back in class the twins review matter: condensation on the pot lid and the
 # window, heavy cubes, a balloon full of air, summer heat and the forms of energy. The performance task: watch the
 # kitchen for changes of state.
-F("grade2-science-t2/u6-04-review.json", "حرارةُ سامي", [
-    S("home", "boy", "ماما، راسي سخن وتعبان…", p="boy:think", cam="wide"),
-    S("home", "mom", "خلّيني أقيس حرارتك بميزان الحرارة… تسعة وتلاتين!", p="mom:hold", card=("🌡️", "٣٩ درجةَ سيلسيوس")),
-    S("home", "dad", "الحرارة الطبيعيّة للجسم سبعة وتلاتين. لمّا ترتفع عنها، ممكن يكون الجسم مريض. يلّا على الدكتور.", p="dad:point",
+F("grade2-science-t2/u6-04-review.json", "ميزانُ البلكونة", [
+    S("home", "boy", "بابا، شو هالأداة المعلّقة عالبلكونة؟ فيها خطّ أحمر بيطلع وبينزل!", p="boy:point", cam="wide"),
+    S("home", "dad", "هاد ميزان حرارة الهوا. اليوم بيقول خمسة وعشرين: جوّ لطيف.", p="dad:hold", card=("🌡️", "٢٥ درجةَ سيلسيوس")),
+    S("home", "mom", "وعنّا بالخزانة ميزان لحرارة الجسم. الحرارة الطبيعيّة للجسم سبعة وتلاتين، ولمّا ترتفع عنها ممكن يكون الجسم مريض.", p="mom:point",
       stop=Q("ما درجةُ حرارةِ جسمِ الإنسانِ الطبيعيّة؟", ["37 درجةَ سيلسيوس", "39 درجةَ سيلسيوس", "100 درجةِ سيلسيوس"], 0, id="g2sc2-rv6-f1")),
-    S("street", "dad", "الدكتور قال: درجة الحرارة بتقيس قدّيش الشي بارد أو سخن، ووحدتها درجة سيلسيوس.", p="dad:point", cam="wide"),
+    S("street", "dad", "وشوفوا ميزان الحرارة على باب الصيدليّة! درجة الحرارة بتقيس قدّيش الشي بارد أو سخن، ووحدتها درجة سيلسيوس.", p="dad:point", cam="wide"),
     I("dad", "وفي موازين حرارة كتير: واحد بيقيس حرارة الهوا وبيساعدنا نعرف الطقس، وواحد بيقيس حرارة الجسم.", "cards", set="street",
       items=[ET("🌤️", "حرارةُ الهواء", s="لمعرفةِ حالةِ الطقس"), ET("🤒", "حرارةُ الجسم", s="الطبيعيّة 37 درجةَ سيلسيوس")], cols=2, title="مقاييسُ درجةِ الحرارة", dur=13,
       stop=Q("ما وحدةُ قياسِ درجةِ الحرارة؟", ["درجةُ سيلسيوس", "المتر", "الكيلوغرام"], 0, id="g2sc2-rv6-f2")),
@@ -372,7 +372,7 @@ F("grade2-science-t2/u6-04-review.json", "حرارةُ سامي", [
       cols=4, title="المادّةُ والطاقة", dur=15,
       stop=Q("أيُّ هذه الموادِّ موصلةٌ للحرارة؟", ["الألمنيوم", "البلاستيك", "الخشب"], 0, id="g2sc2-rv6-f4")),
     # home: performance task
-    S("home", "boy", "صرت منيح! هلّق بدّي أراقب ماما وبابا وهمّ بيطبخوا الغدا.", p="boy:cheer", cam="wide"),
+    S("home", "boy", "هلّق بدّي أراقب ماما وبابا وهمّ بيطبخوا الغدا، وأدوّر على تحوّلات المادّة!", p="boy:cheer", cam="wide"),
     S("home", "girl", "الزبدة انصهرت، والمي تبخّرت، والمكعّبات تجمّدت، والغطا عليه نقط تكاثف. رح نكتبهم بورقة!", p="girl:hold",
       card=[("🧈", "انصهار"), ("💨", "تبخّر"), ("🧊", "تجمّد"), ("💧", "تكاثف")]),
 ], practice=sp(add=[

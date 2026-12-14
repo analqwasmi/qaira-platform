@@ -558,12 +558,12 @@
   },
   {
    "type": "life",
-   "title": "رفّ البقالة",
+   "title": "صندوق الألعاب",
    "shots": [
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "شوفوا الرفّ: علبة فول، طابة، كرتونة.",
+     "set": "home",
+     "who": "mom",
+     "say": "رتّبوا الألعاب حسب أشكالها!",
      "cast": [
       {
        "who": "girl",
@@ -578,8 +578,13 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
@@ -588,9 +593,9 @@
      "id": "lf-g2-math-t2-u8-03-solids-01"
     },
     {
-     "set": "shop",
+     "set": "home",
      "who": "boy",
-     "say": "علبة الفول أسطوانة!",
+     "say": "الطابة كرة، والمكعّبات مكعّبات!",
      "cast": [
       {
        "who": "girl",
@@ -605,23 +610,28 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "🥫",
-      "t": "أسطوانة"
+      "e": "🧸",
+      "t": "كرة · مكعّب · أسطوانة · مخروط"
      },
      "dialect": "jo",
      "id": "lf-g2-math-t2-u8-03-solids-02"
     },
     {
-     "set": "shop",
+     "set": "home",
      "who": "girl",
-     "say": "والطابة كرة، والكرتونة متوازي مستطيلات.",
+     "say": "وقبّعة الحفلة مخروط، وعلبة الألوان أسطوانة!",
      "cast": [
       {
        "who": "girl",
@@ -636,8 +646,13 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
@@ -647,9 +662,9 @@
      "id": "lf-g2-math-t2-u8-03-solids-03"
     },
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "شو شكل الطابة؟",
+     "set": "home",
+     "who": "mom",
+     "say": "شو شكل قبّعة الحفلة؟",
      "cast": [
       {
        "who": "girl",
@@ -664,34 +679,39 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "ما شكلُ الكرة؟",
+      "prompt": "ما شكلُ قبّعةِ الحفلة؟",
       "options": [
        {
-        "text": "كرة"
+        "text": "مخروط"
        },
        {
-        "text": "مكعّب"
+        "text": "كرة"
        }
       ],
       "answer": 0,
       "id": "life-g2-matht2-u8-03-solids-1"
      },
      "cam": "two",
-     "at": 1180,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g2-math-t2-u8-03-solids-04"
     },
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "مجسّمات بكل مكان!",
+     "set": "home",
+     "who": "dad",
+     "say": "صندوق مرتّب!",
      "cast": [
       {
        "who": "girl",
@@ -706,13 +726,18 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 1180,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g2-math-t2-u8-03-solids-05"
     }

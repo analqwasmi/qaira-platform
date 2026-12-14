@@ -479,12 +479,12 @@
   },
   {
    "type": "life",
-   "title": "عمر الأخوين",
+   "title": "عصير وكعكة",
    "shots": [
     {
-     "set": "home",
-     "who": "dad",
-     "say": "مجموع عمري وعمر جنى 13، وأنا أكبر بسنة.",
+     "set": "shop",
+     "who": "seller",
+     "say": "عصير وكعكة بـ 9 قروش، والكعكة أغلى بـ 3.",
      "cast": [
       {
        "who": "girl",
@@ -499,14 +499,9 @@
        "flip": false
       },
       {
-       "who": "dad",
-       "x": 960,
+       "who": "seller",
+       "x": 1300,
        "pose": "point"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
-       "pose": "idle"
       }
      ],
      "cam": "wide",
@@ -514,9 +509,9 @@
      "id": "lf-g2-math-t1-u3-07-guess-check-01"
     },
     {
-     "set": "home",
+     "set": "shop",
      "who": "boy",
-     "say": "بجرّب: 6 و7! 6+7=13، والفرق 1.",
+     "say": "بجرّب 4 و5: الفرق 1، ما زبطت!",
      "cast": [
       {
        "who": "girl",
@@ -531,13 +526,8 @@
        "flip": false
       },
       {
-       "who": "dad",
-       "x": 960,
-       "pose": "idle"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
+       "who": "seller",
+       "x": 1300,
        "pose": "idle"
       }
      ],
@@ -550,9 +540,9 @@
      "id": "lf-g2-math-t1-u3-07-guess-check-02"
     },
     {
-     "set": "home",
+     "set": "shop",
      "who": "girl",
-     "say": "صحّ! يزن 7 وجنى 6.",
+     "say": "بجرّب 3 و6: 3+6=9، والفرق 3. زبطت!",
      "cast": [
       {
        "who": "girl",
@@ -567,13 +557,8 @@
        "flip": false
       },
       {
-       "who": "dad",
-       "x": 960,
-       "pose": "idle"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
+       "who": "seller",
+       "x": 1300,
        "pose": "idle"
       }
      ],
@@ -583,9 +568,9 @@
      "id": "lf-g2-math-t1-u3-07-guess-check-03"
     },
     {
-     "set": "home",
-     "who": "dad",
-     "say": "شو عمر يزن؟",
+     "set": "shop",
+     "who": "seller",
+     "say": "كم سعر الكعكة؟",
      "cast": [
       {
        "who": "girl",
@@ -600,39 +585,34 @@
        "flip": false
       },
       {
-       "who": "dad",
-       "x": 960,
+       "who": "seller",
+       "x": 1300,
        "pose": "point"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
-       "pose": "idle"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "عمرُ الأخِ الكبير",
+      "prompt": "سعرُ الكعكة",
       "options": [
        {
-        "text": "7"
+        "text": "6"
        },
        {
-        "text": "6"
+        "text": "3"
        }
       ],
       "answer": 0,
       "id": "life-g2-matht1-u3-07-guess-check-1"
      },
      "cam": "two",
-     "at": 840,
+     "at": 1180,
      "dialect": "jo",
      "id": "lf-g2-math-t1-u3-07-guess-check-04"
     },
     {
-     "set": "home",
-     "who": "mom",
-     "say": "التخمين والتحقّق بيوصّل!",
+     "set": "shop",
+     "who": "seller",
+     "say": "حسبتوها صح!",
      "cast": [
       {
        "who": "girl",
@@ -647,18 +627,13 @@
        "flip": false
       },
       {
-       "who": "dad",
-       "x": 960,
-       "pose": "idle"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
+       "who": "seller",
+       "x": 1300,
        "pose": "point"
       }
      ],
      "cam": "two",
-     "at": 1040,
+     "at": 1180,
      "dialect": "jo",
      "id": "lf-g2-math-t1-u3-07-guess-check-05"
     }

@@ -579,19 +579,19 @@ F(T + "u4-01-listen.json", "أذنٌ تسمعُ", [
 
 
 # ------------------------------------------------------------------ u4-02 speaking: «ماذا نصيرُ؟»
-# Jobs day in class: Sami says the pilot is the best job and Layan says the doctor, and they start to shout. The
-# teacher shows how to stay calm and answer well when we disagree, and that every job serves people and builds the
+# At home after a TV programme about jobs, Sami says the pilot is the best job and Layan says the doctor, and they
+# start to shout. Dad calms them; next day the teacher shows how to stay calm and answer well when we disagree, and that every job serves people and builds the
 # homeland; then another family with a son called Sami (in Fusha), confident speaking with attentive listening,
 # and a title.
 TR = txt("u4-02-speak.json", "أَعْبِّرُ شَفَوِيًّا")[0]
 F(T + "u4-02-speak.json", "ماذا نصيرُ؟", [
-    S("class", "teacher", "اليوم يوم المهن! الطبيب، والطبّاخ، والمهندس، والمعلّمة، والطيّار... مين بيحكيلنا عن مهنة بيحبّها؟", cam="wide"),
-    S("class", "boy", "الطيّار أحسن مهنة بالدنيا! بيطير فوق الغيوم!", p="boy:cheer", card=("✈️", "الطَّيَّارُ")),
-    S("class", "girl", "لا! الطبيبة أحسن! هي اللي بتعالج الناس! إنت ما بتفهم!", p="girl:point", card=("🩺", "الطَّبِيبَةُ")),
-    S("class", "teacher", "شوي شوي! من آداب الحوار: منلتزم الهدوء، ولمّا تختلف آراؤنا منحسن الردّ. ليان، احكيها بأدب.", p="teacher:point",
+    S("home", "dad", "خلص البرنامج عن المهن: الطبيب، والطبّاخ، والمهندس، والمعلّمة، والطيّار... إنتو شو بتحبّوا تصيروا؟", cam="wide"),
+    S("home", "boy", "الطيّار أحسن مهنة بالدنيا! بيطير فوق الغيوم!", p="boy:cheer", card=("✈️", "الطَّيَّارُ")),
+    S("home", "girl", "لا! الطبيبة أحسن! هي اللي بتعالج الناس! إنت ما بتفهم!", p="girl:point", card=("🩺", "الطَّبِيبَةُ")),
+    S("home", "dad", "شوي شوي! من آداب الحوار: منلتزم الهدوء، ولمّا تختلف آراؤنا منحسن الردّ. ليان، احكيها بأدب.", p="dad:point",
       stop=Q("إذا اختلفَ رأيي عن رأيِ زميلي:", ["ألتزمُ الهدوءَ وأُحسنُ الردّ", "أرفعُ صوتي عليه"], 0, id="g2ar1-s4-f-calm")),
-    S("class", "girl", "أنا بحترم رأيك يا سامي، بس أنا بحبّ الطبيبة لأنّها بتعالج المرضى.", p="girl:point"),
-    CARDS("teacher", "والحلو إنّه كل المهن مهمّة: كل مهنة بتخدم الناس، وبتبني الوطن.",
+    S("home", "girl", "أنا بحترم رأيك يا سامي، بس أنا بحبّ الطبيبة لأنّها بتعالج المرضى.", p="girl:point"),
+    CARDS("teacher", "تاني يوم بالصفّ حكيتولي شو صار. والحلو إنّه كل المهن مهمّة: كل مهنة بتخدم الناس، وبتبني الوطن.",
           [("🩺", "الطبيب"), ("🧑‍🍳", "الطبّاخ"), ("👷", "المهندس"), ("👩‍🏫", "المعلّمة"), ("✈️", "الطيّار")], title="كلُّ مهنةٍ تخدمُ الناس", cols=5, dur=10,
           stop=Q("أيُّ المهنِ تخدمُ الناسَ وتبني الوطن؟", ["كلُّ المهن", "مهنةُ الطيّارِ فقط"], 0, id="g2ar1-s4-f-all")),
     S("class", "teacher", "اسمعوا عن عيلة، ابنها اسمه سامي متلك!", p="teacher:point"),

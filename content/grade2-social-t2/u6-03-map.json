@@ -555,24 +555,29 @@
   },
   {
    "type": "life",
-   "title": "الخريطة بالرحلة",
+   "title": "خريطة لطالب جديد",
    "shots": [
     {
-     "set": "road",
-     "who": "dad",
-     "say": "ضعنا! وين الطريق؟",
-     "riders": [
+     "set": "class",
+     "who": "teacher",
+     "say": "عنّا طالب جديد! يلّا نرسمله خريطة المدرسة.",
+     "cast": [
       {
-       "who": "dad",
-       "seat": 0
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
        "who": "boy",
-       "seat": 1
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "who": "girl",
-       "seat": 2
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
      "cam": "wide",
@@ -580,108 +585,131 @@
      "id": "lf-g2-social-t2-u6-03-map-01"
     },
     {
-     "set": "road",
+     "set": "class",
      "who": "boy",
-     "say": "نفتح الخريطة: الشمال لفوق.",
-     "riders": [
+     "say": "بكتب العنوان: خريطة مدرستي.",
+     "cast": [
       {
-       "who": "dad",
-       "seat": 0
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
        "who": "boy",
-       "seat": 1
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "who": "girl",
-       "seat": 2
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
       "e": "🗺️",
-      "t": "مفتاح الخريطة"
+      "t": "العنوانُ والمفتاح"
      },
      "dialect": "jo",
      "id": "lf-g2-social-t2-u6-03-map-02"
     },
     {
-     "set": "road",
+     "set": "class",
      "who": "girl",
-     "say": "والمفتاح بيقلّنا: الأزرق مي، والأخضر زرع.",
-     "riders": [
+     "say": "وبعمل مفتاح: الأخضر للملعب، والأزرق للمكتبة.",
+     "cast": [
       {
-       "who": "dad",
-       "seat": 0
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
       },
       {
        "who": "boy",
-       "seat": 1
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "who": "girl",
-       "seat": 2
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
       }
      ],
-     "cam": "wide",
+     "cam": "two",
+     "at": 375.0,
      "dialect": "jo",
      "id": "lf-g2-social-t2-u6-03-map-03"
     },
     {
-     "set": "road",
-     "who": "dad",
-     "say": "شو بيساعدنا نقرأ الخريطة؟",
-     "riders": [
+     "set": "class",
+     "who": "teacher",
+     "say": "شو بيوضّح ألوان الخريطة؟",
+     "cast": [
       {
-       "who": "dad",
-       "seat": 0
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
        "who": "boy",
-       "seat": 1
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "who": "girl",
-       "seat": 2
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "ما الذي يساعدُنا على قراءةِ الخريطة؟",
+      "prompt": "ما الذي يوضّحُ ألوانَ الخريطة؟",
       "options": [
        {
-        "text": "مفتاحُ الخريطة"
+        "text": "المفتاح"
        },
        {
-        "text": "لونُ الورقة"
+        "text": "العنوان"
        }
       ],
       "answer": 0,
       "id": "life-g2-socialt2-u6-03-map-1"
      },
      "cam": "two",
+     "at": 1330,
      "dialect": "jo",
      "id": "lf-g2-social-t2-u6-03-map-04"
     },
     {
-     "set": "road",
-     "who": "dad",
-     "say": "لقينا الطريق!",
-     "riders": [
+     "set": "class",
+     "who": "teacher",
+     "say": "صار يعرف كل مكان!",
+     "cast": [
       {
-       "who": "dad",
-       "seat": 0
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
       },
       {
        "who": "boy",
-       "seat": 1
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
       },
       {
-       "who": "girl",
-       "seat": 2
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
-     "cam": "wide",
+     "cam": "two",
+     "at": 1330,
      "dialect": "jo",
      "id": "lf-g2-social-t2-u6-03-map-05"
     }

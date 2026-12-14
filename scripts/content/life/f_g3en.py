@@ -4,9 +4,9 @@ from lib import T
 A = "grade3-english-t1/"
 B = "grade3-english-t2/"
 
-T(A + "u0-01-school.json", "مكتبة القرطاسيّة", "shop", "seller", "أهلاً! شو بدكم للمدرسة؟",
-  "This pen, please! وهاي الدفاتر: these notebooks!", ("✏️", "this · these"), "And that bag, please! هديك الشنطة البعيدة.",
-  ("للشي البعيد منقول...؟", "Far away: this or that?"), ["that", "this"], 0, "تفضّلوا! سنة موفّقة!")
+T(A + "u0-01-school.json", "ترتيب المطبخ", "home", "mom", "ساعدوني نرتّب المطبخ!",
+  "This is a cup, and these are spoons!", ("🥄", "this · these · that · those"), "And that is a big pan! وفوق الرفّ: those are plates.",
+  ("للأشياء البعيدة الكثيرة منقول؟", "Far away and many: these or those?"), ["those", "these"], 0, "مطبخ مرتّب! Thank you!")
 T(A + "u0-02-numbers.json", "عدّ الدرج", "home", "dad", "يلّا نعدّ الدرج لفوق!",
   "Eleven, twelve, thirteen...", ("🔢", "11 → 20"), "Nineteen, twenty! وصلنا!",
   ("شو يعني twenty؟", "What is twenty?"), ["20", "12"], 0, "رياضة وعدّ!")
@@ -79,9 +79,9 @@ T(B + "u5-01-farm.json", "كتاب المزرعة", "home", "mom", "قبل ال�
 T(B + "u5-02-story.json", "وين ابن عمّكم؟", "home", "mom", "وين ابن عمّكم سليم؟ Is he sleeping?",
   "No, he isn't! He's watering the flowers!", ("🌷", "Is he...? No, he isn't."), "And Uncle is washing the car!",
   ("Is he sleeping? شو الجواب؟", "Is he sleeping?"), ["No, he isn't.", "Yes, she is."], 0, "عيلة شغّيلة!")
-T(B + "u5-03-jobs.json", "ضيوف جايين", "home", "mom", "ضيوف جايين! There's no time to play!",
-  "I feed the cat!", ("🐱", "feed the cat"), "And I clean the bird cage!",
-  ("شو يعني clean the cage؟", "What does clean the cage mean?"), ["ننظّف القفص", "نحلب البقر"], 0, "يعطيكم العافية!")
+T(B + "u5-03-jobs.json", "فيديو من المزرعة", "home", "mom", "سيدكم بعتلنا فيديو من المزرعة!",
+  "Are they milking the cows? Yes, they are!", ("🐄", "Are they ...ing?"), "Are they feeding the hens? No, they aren't. They're collecting the eggs!",
+  ("كيف منجاوب بلا؟", "How do we say لا، مش عم يعملوا هيك؟"), ["No, they aren't.", "Yes, they are."], 0, "سلّمولنا على سيدي!")
 T(B + "u5-04-phonics.json", "عيد ميلاد ستّي", "home", "mom", "شو هالصوت الحلو؟",
   "We're singing! Happy birthday, Granny!", ("🎤", "singing"), "And this is a ring for Granny!",
   ("شو يعني singing؟", "What does singing mean?"), ["عم نغنّي", "عم نقفز"], 0, "الله يخلّيلنا ستّكم!")

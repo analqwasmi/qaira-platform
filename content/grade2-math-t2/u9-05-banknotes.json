@@ -536,12 +536,12 @@
   },
   {
    "type": "life",
-   "title": "مصاري العيد",
+   "title": "حساب السوق",
    "shots": [
     {
-     "set": "home",
-     "who": "dad",
-     "say": "عيديّتك: ورقة 5 وورقة 10 دنانير.",
+     "set": "shop",
+     "who": "seller",
+     "say": "الحساب 20 دينار.",
      "cast": [
       {
        "who": "girl",
@@ -556,14 +556,9 @@
        "flip": false
       },
       {
-       "who": "dad",
-       "x": 960,
+       "who": "seller",
+       "x": 1300,
        "pose": "point"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
-       "pose": "idle"
       }
      ],
      "cam": "wide",
@@ -571,9 +566,9 @@
      "id": "lf-g2-math-t2-u9-05-banknotes-01"
     },
     {
-     "set": "home",
+     "set": "shop",
      "who": "boy",
-     "say": "5 + 10 = 15 دينار!",
+     "say": "معي ورقة 10 وورقتين 5: 10 + 5 + 5 = 20!",
      "cast": [
       {
        "who": "girl",
@@ -588,28 +583,23 @@
        "flip": false
       },
       {
-       "who": "dad",
-       "x": 960,
-       "pose": "idle"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
+       "who": "seller",
+       "x": 1300,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
       "e": "💵",
-      "t": "5 + 10 = 15"
+      "t": "10 + 5 + 5 = 20"
      },
      "dialect": "jo",
      "id": "lf-g2-math-t2-u9-05-banknotes-02"
     },
     {
-     "set": "home",
+     "set": "shop",
      "who": "girl",
-     "say": "والأوراق: 1، 5، 10، 20، 50.",
+     "say": "أو ورقة 20 وحدة!",
      "cast": [
       {
        "who": "girl",
@@ -624,13 +614,8 @@
        "flip": false
       },
       {
-       "who": "dad",
-       "x": 960,
-       "pose": "idle"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
+       "who": "seller",
+       "x": 1300,
        "pose": "idle"
       }
      ],
@@ -640,9 +625,9 @@
      "id": "lf-g2-math-t2-u9-05-banknotes-03"
     },
     {
-     "set": "home",
-     "who": "dad",
-     "say": "ورقة 10 وورقة 5 كم؟",
+     "set": "shop",
+     "who": "seller",
+     "say": "ورقتين 10 كم دينار؟",
      "cast": [
       {
        "who": "girl",
@@ -657,39 +642,34 @@
        "flip": false
       },
       {
-       "who": "dad",
-       "x": 960,
+       "who": "seller",
+       "x": 1300,
        "pose": "point"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
-       "pose": "idle"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "10 + 5",
+      "prompt": "10 + 10",
       "options": [
        {
-        "text": "15"
+        "text": "20"
        },
        {
-        "text": "50"
+        "text": "100"
        }
       ],
       "answer": 0,
       "id": "life-g2-matht2-u9-05-banknotes-1"
      },
      "cam": "two",
-     "at": 840,
+     "at": 1180,
      "dialect": "jo",
      "id": "lf-g2-math-t2-u9-05-banknotes-04"
     },
     {
-     "set": "home",
-     "who": "mom",
-     "say": "عيد مبارك!",
+     "set": "shop",
+     "who": "seller",
+     "say": "شكراً، تفضّلوا!",
      "cast": [
       {
        "who": "girl",
@@ -704,18 +684,13 @@
        "flip": false
       },
       {
-       "who": "dad",
-       "x": 960,
-       "pose": "idle"
-      },
-      {
-       "who": "mom",
-       "x": 1160,
+       "who": "seller",
+       "x": 1300,
        "pose": "point"
       }
      ],
      "cam": "two",
-     "at": 1040,
+     "at": 1180,
      "dialect": "jo",
      "id": "lf-g2-math-t2-u9-05-banknotes-05"
     }

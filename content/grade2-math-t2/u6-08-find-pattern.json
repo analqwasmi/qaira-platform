@@ -556,12 +556,12 @@
   },
   {
    "type": "life",
-   "title": "طابور الكشّافة",
+   "title": "عقد الخرز",
    "shots": [
     {
-     "set": "park",
-     "who": "dad",
-     "say": "الكشّافة: صفّ 2، صفّ 4، صفّ 6...",
+     "set": "home",
+     "who": "mom",
+     "say": "بنعمل عقد خرز: كل مرّة بنزيد 3 خرزات.",
      "cast": [
       {
        "who": "girl",
@@ -577,7 +577,12 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
@@ -586,9 +591,9 @@
      "id": "lf-g2-math-t2-u6-08-find-pattern-01"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "boy",
-     "say": "بيزيد 2 كل مرّة!",
+     "say": "3، 6، 9... بيزيد 3 كل مرّة، يعني الجاي 12!",
      "cast": [
       {
        "who": "girl",
@@ -604,22 +609,27 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "🔢",
-      "t": "2، 4، 6، ؟"
+      "e": "📿",
+      "t": "3، 6، 9، ؟"
      },
      "dialect": "jo",
      "id": "lf-g2-math-t2-u6-08-find-pattern-02"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "girl",
-     "say": "يعني الجاي 8!",
+     "say": "وبعدها 15!",
      "cast": [
       {
        "who": "girl",
@@ -635,7 +645,12 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
@@ -645,9 +660,9 @@
      "id": "lf-g2-math-t2-u6-08-find-pattern-03"
     },
     {
-     "set": "park",
-     "who": "dad",
-     "say": "شو بعد 2، 4، 6؟",
+     "set": "home",
+     "who": "mom",
+     "say": "شو بعد 5، 10، 15؟",
      "cast": [
       {
        "who": "girl",
@@ -663,33 +678,38 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "2، 4، 6، ...",
+      "prompt": "5، 10، 15، ...",
       "options": [
        {
-        "text": "8"
+        "text": "20"
        },
        {
-        "text": "7"
+        "text": "16"
        }
       ],
       "answer": 0,
       "id": "life-g2-matht2-u6-08-find-pattern-1"
      },
      "cam": "two",
-     "at": 880,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g2-math-t2-u6-08-find-pattern-04"
     },
     {
-     "set": "park",
+     "set": "home",
      "who": "dad",
-     "say": "لقيتوا النمط!",
+     "say": "عقد حلو!",
      "cast": [
       {
        "who": "girl",
@@ -705,12 +725,17 @@
       },
       {
        "who": "dad",
-       "x": 1000,
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 880,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g2-math-t2-u6-08-find-pattern-05"
     }

@@ -741,29 +741,34 @@
   },
   {
    "type": "life",
-   "title": "الكرة الأرضيّة",
+   "title": "بطاقات من بعيد",
    "shots": [
     {
-     "set": "class",
-     "who": "teacher",
-     "say": "شوفوا الصور: ثلج، صحرا، غابة!",
+     "set": "home",
+     "who": "dad",
+     "say": "وصلونا بطاقات بريديّة من قرايبنا المسافرين!",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "wide",
@@ -771,93 +776,116 @@
      "id": "lf-g2-arabic-t1-u2-02-speak-01"
     },
     {
-     "set": "class",
+     "set": "home",
      "who": "boy",
-     "say": "بالقطب الدبّ الأبيض بيعيش بالثلج.",
+     "say": "عمّي بالصحرا: رمل، وشمس حامية، وجمال!",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "🐻‍❄️",
-      "t": "القطب المتجمّد"
+      "items": [
+       {
+        "e": "🏜️",
+        "t": "الصحراء"
+       },
+       {
+        "e": "🌲",
+        "t": "الغابة"
+       }
+      ]
      },
      "dialect": "jo",
      "id": "lf-g2-arabic-t1-u2-02-speak-02"
     },
     {
-     "set": "class",
+     "set": "home",
      "who": "girl",
-     "say": "وبالصحرا الجمل، وبالغابة القرود.",
+     "say": "وخالتي بالغابة: شجر عالي، ومطر كثير.",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "point",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 375.0,
+     "at": 535.0,
      "dialect": "jo",
      "id": "lf-g2-arabic-t1-u2-02-speak-03"
     },
     {
-     "set": "class",
-     "who": "teacher",
-     "say": "وين بيعيش الدبّ القطبي؟",
+     "set": "home",
+     "who": "dad",
+     "say": "وين الشجر العالي والمطر الكثير؟",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "أينَ يعيشُ الدبُّ القطبيّ؟",
+      "prompt": "أينَ الأشجارُ العاليةُ والأمطارُ الكثيرة؟",
       "options": [
        {
-        "text": "في القطبِ المتجمّد"
+        "text": "في الغابة"
        },
        {
         "text": "في الصحراء"
@@ -867,35 +895,40 @@
       "id": "life-g2-arabict1-u2-02-speak-1"
      },
      "cam": "two",
-     "at": 1330,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g2-arabic-t1-u2-02-speak-04"
     },
     {
-     "set": "class",
-     "who": "teacher",
-     "say": "كوكبنا مليان بيئات!",
+     "set": "home",
+     "who": "mom",
+     "say": "بدنا نكتبلهم بطاقات كمان!",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "cheer",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "cheer",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "cam": "two",
-     "at": 1330,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g2-arabic-t1-u2-02-speak-05"
     }

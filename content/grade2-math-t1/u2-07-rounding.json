@@ -556,29 +556,24 @@
   },
   {
    "type": "life",
-   "title": "فاتورة الأواعي",
+   "title": "عدّاد السيّارة",
    "shots": [
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "الحساب 147 دينار.",
-     "cast": [
+     "set": "road",
+     "who": "dad",
+     "say": "العدّاد بيقول: مشينا اليوم 234 كيلومتر.",
+     "riders": [
       {
-       "who": "girl",
-       "x": 420,
-       "pose": "idle",
-       "flip": false
+       "who": "dad",
+       "seat": 0
       },
       {
        "who": "boy",
-       "x": 570,
-       "pose": "idle",
-       "flip": false
+       "seat": 1
       },
       {
-       "who": "seller",
-       "x": 1300,
-       "pose": "point"
+       "who": "girl",
+       "seat": 2
       }
      ],
      "cam": "wide",
@@ -586,131 +581,108 @@
      "id": "lf-g2-math-t1-u2-07-rounding-01"
     },
     {
-     "set": "shop",
+     "set": "road",
      "who": "boy",
-     "say": "تقريباً 150، لأنه 7 آحاد أكثر من 5!",
-     "cast": [
+     "say": "تقريباً 230، لأنّ 4 آحاد أقلّ من 5!",
+     "riders": [
       {
-       "who": "girl",
-       "x": 420,
-       "pose": "idle",
-       "flip": false
+       "who": "dad",
+       "seat": 0
       },
       {
        "who": "boy",
-       "x": 570,
-       "pose": "idle",
-       "flip": false
+       "seat": 1
       },
       {
-       "who": "seller",
-       "x": 1300,
-       "pose": "idle"
+       "who": "girl",
+       "seat": 2
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "🧾",
-      "t": "147 ≈ 150"
+      "e": "🚗",
+      "t": "234 ≈ 230"
      },
      "dialect": "jo",
      "id": "lf-g2-math-t1-u2-07-rounding-02"
     },
     {
-     "set": "shop",
+     "set": "road",
      "who": "girl",
-     "say": "وتقريباً لأقرب مئة: 100.",
-     "cast": [
+     "say": "ولأقرب مئة: 200.",
+     "riders": [
       {
-       "who": "girl",
-       "x": 420,
-       "pose": "point",
-       "flip": false
+       "who": "dad",
+       "seat": 0
       },
       {
        "who": "boy",
-       "x": 570,
-       "pose": "idle",
-       "flip": false
+       "seat": 1
       },
       {
-       "who": "seller",
-       "x": 1300,
-       "pose": "idle"
+       "who": "girl",
+       "seat": 2
       }
      ],
-     "cam": "two",
-     "at": 535.0,
+     "cam": "wide",
      "dialect": "jo",
      "id": "lf-g2-math-t1-u2-07-rounding-03"
     },
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "147 لأقرب عشرة؟",
-     "cast": [
+     "set": "road",
+     "who": "dad",
+     "say": "234 لأقرب عشرة؟",
+     "riders": [
       {
-       "who": "girl",
-       "x": 420,
-       "pose": "idle",
-       "flip": false
+       "who": "dad",
+       "seat": 0
       },
       {
        "who": "boy",
-       "x": 570,
-       "pose": "idle",
-       "flip": false
+       "seat": 1
       },
       {
-       "who": "seller",
-       "x": 1300,
-       "pose": "point"
+       "who": "girl",
+       "seat": 2
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "تقريبُ 147 لأقربِ عشرة",
+      "prompt": "تقريبُ 234 لأقربِ عشرة",
       "options": [
        {
-        "text": "150"
+        "text": "230"
        },
        {
-        "text": "140"
+        "text": "240"
        }
       ],
       "answer": 0,
       "id": "life-g2-matht1-u2-07-rounding-1"
      },
      "cam": "two",
-     "at": 1180,
      "dialect": "jo",
      "id": "lf-g2-math-t1-u2-07-rounding-04"
     },
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "معنا مصاري بتكفّي!",
-     "cast": [
+     "set": "road",
+     "who": "dad",
+     "say": "رحلة طويلة!",
+     "riders": [
       {
-       "who": "girl",
-       "x": 420,
-       "pose": "cheer",
-       "flip": false
+       "who": "dad",
+       "seat": 0
       },
       {
        "who": "boy",
-       "x": 570,
-       "pose": "cheer",
-       "flip": false
+       "seat": 1
       },
       {
-       "who": "seller",
-       "x": 1300,
-       "pose": "point"
+       "who": "girl",
+       "seat": 2
       }
      ],
-     "cam": "two",
-     "at": 1180,
+     "cam": "wide",
      "dialect": "jo",
      "id": "lf-g2-math-t1-u2-07-rounding-05"
     }

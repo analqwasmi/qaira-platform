@@ -479,12 +479,12 @@
   },
   {
    "type": "life",
-   "title": "نجمات النرد",
+   "title": "لوحة المهام",
    "shots": [
     {
      "set": "home",
-     "who": "dad",
-     "say": "كل ما ترمي النرد، ارسم نجمات بعدد النقاط.",
+     "who": "mom",
+     "say": "لوحة المهام: كل ما حدا يساعد، منحطّله ✓.",
      "cast": [
       {
        "who": "girl",
@@ -501,12 +501,12 @@
       {
        "who": "dad",
        "x": 960,
-       "pose": "point"
+       "pose": "idle"
       },
       {
        "who": "mom",
        "x": 1160,
-       "pose": "idle"
+       "pose": "point"
       }
      ],
      "cam": "wide",
@@ -516,7 +516,7 @@
     {
      "set": "home",
      "who": "boy",
-     "say": "طلعلي 5: ★★★★★",
+     "say": "أنا عندي 5 إشارات!",
      "cast": [
       {
        "who": "girl",
@@ -543,8 +543,16 @@
      ],
      "prop": {
       "kind": "card",
-      "e": "⭐",
-      "t": "5"
+      "items": [
+       {
+        "e": "👦",
+        "t": "5"
+       },
+       {
+        "e": "👧",
+        "t": "7"
+       }
+      ]
      },
      "dialect": "jo",
      "id": "lf-g2-math-t1-u5-05-review-02"
@@ -552,7 +560,7 @@
     {
      "set": "home",
      "who": "girl",
-     "say": "وأنا 3: ★★★. معك أكثر بـ 2!",
+     "say": "وأنا عندي 7!",
      "cast": [
       {
        "who": "girl",
@@ -584,8 +592,8 @@
     },
     {
      "set": "home",
-     "who": "dad",
-     "say": "5 أكثر من 3 بكم؟",
+     "who": "mom",
+     "say": "جنى ساعدت أكثر من يزن بكم؟",
      "cast": [
       {
        "who": "girl",
@@ -602,37 +610,37 @@
       {
        "who": "dad",
        "x": 960,
-       "pose": "point"
+       "pose": "idle"
       },
       {
        "who": "mom",
        "x": 1160,
-       "pose": "idle"
+       "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "5 − 3",
+      "prompt": "7 − 5",
       "options": [
        {
         "text": "2"
        },
        {
-        "text": "8"
+        "text": "12"
        }
       ],
       "answer": 0,
       "id": "life-g2-matht1-u5-05-review-1"
      },
      "cam": "two",
-     "at": 840,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g2-math-t1-u5-05-review-04"
     },
     {
      "set": "home",
-     "who": "mom",
-     "say": "لعبة حلوة!",
+     "who": "dad",
+     "say": "شكراً يا حبايبي!",
      "cast": [
       {
        "who": "girl",
@@ -649,16 +657,16 @@
       {
        "who": "dad",
        "x": 960,
-       "pose": "idle"
+       "pose": "point"
       },
       {
        "who": "mom",
        "x": 1160,
-       "pose": "point"
+       "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 1040,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g2-math-t1-u5-05-review-05"
     }
