@@ -9,125 +9,538 @@
  "steps": [
   {
    "type": "say",
-   "text": "يا هلا! خلّصنا آخر وحدة! يلّا نراجع كل اشي عن كوكبنا الجميل.",
+   "text": "يا هلا! آخر مراجعة بالكتاب: مسابقة الكوكب. يلّا نراجع كل اشي عن كوكبنا الجميل!",
    "title": "مُرَاجَعَةُ الْوَحْدَةِ",
    "emoji": "🏆",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0739.mp3"
+   "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: مراجعة كوكبنا الجميل",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: مسابقةُ الكوكب",
+   "shots": [
     {
-     "kind": "title",
-     "text": "كوكبنا الجميل",
-     "say": "يلّا نراجع الوحدة!",
-     "emoji": "🎬",
+     "set": "class",
+     "who": "teacher",
+     "say": "مسابقة الكوكب! أنا بسأل، وإنتو بتجاوبوا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🌍",
+      "t": "مسابقةُ الكوكب"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-social/g1t2/j0243.mp3"
+     "id": "fm-g1-social-t2-u6-05-review-01"
     },
     {
-     "kind": "title",
-     "text": "كرتي الأرضيّة",
-     "say": "الكرةُ الأرضيّةُ كرويّةُ الشكل، فيها يابسةٌ وماء، ويحيطُ بها الهواء.",
-     "emoji": "🌍",
-     "stop": {
-      "id": "g1ss2-review6-v1",
-      "type": "choice",
-      "prompt": "تتكوّنُ الأرضُ من:",
-      "options": [
+     "set": "class",
+     "who": "boy",
+     "say": "الأرض كرويّة! فيها يابسة ومي، والهوا بيحيط فيها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
        {
-        "text": "الْيَابِسَةِ وَالْمَاءِ",
-        "audio": "/lessons/1-social/g1t2/j0557.mp3"
+        "e": "🏜️",
+        "t": "يابسة"
        },
        {
-        "text": "الزُّجَاجِ",
-        "audio": "/lessons/1-social/g1t2/j0745.mp3"
+        "e": "🌊",
+        "t": "ماء"
+       },
+       {
+        "e": "🌬️",
+        "t": "هواء"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "الذي يحيطُ بكرتِنا الأرضيّة:",
+      "options": [
+       {
+        "text": "الصخر"
+       },
+       {
+        "text": "الهواء"
+       }
+      ],
+      "answer": 1,
+      "id": "g1ss2-review6-f1"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-05-review-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "والمي والهوا ضروريّين للحياة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💧",
+      "t": "الماءُ والهواءُ ضروريّانِ للحياة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-05-review-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وأشكال سطح الأرض: الجبل متل عجلون، والسهل متل إربد، والوادي متل رم، والنهر متل اليرموك، والبحر متل خليج العقبة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 28,
+     "stop": {
+      "type": "choice",
+      "prompt": "سهولُ إربدَ أرضٌ:",
+      "options": [
+       {
+        "text": "واسعةٌ منبسطة"
+       },
+       {
+        "text": "منخفضةٌ بينَ جبلين"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-social/g1t2/j0744.mp3"
+      "id": "g1ss2-review6-f2"
      },
-     "audio": "/lessons/1-social/g1t2/j0740.mp3"
+     "prop": {
+      "kind": "land",
+      "hl": [
+       "mount",
+       "plain",
+       "valley",
+       "river",
+       "sea"
+      ],
+      "ex": {
+       "mount": "جبالُ عجلون",
+       "plain": "سهولُ إربد",
+       "valley": "وادي رم",
+       "river": "نهرُ اليرموك",
+       "sea": "خليجُ العقبة"
+      }
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-05-review-04"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "وببيئتنا: عناصر حيّة بتنمو، وعناصر غير حيّة.",
+     "cast": [
       {
-       "emoji": "⛰️",
-       "text": "جَبَلٌ"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🌾",
-       "text": "سَهْلٌ"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🏜️",
-       "text": "وَادٍ"
-      },
-      {
-       "emoji": "🏞️",
-       "text": "نَهْرٌ"
-      },
-      {
-       "emoji": "🌊",
-       "text": "بَحْرٌ"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
-     "say": "أشكالُ سطحِ الأرض.",
-     "audio": "/lessons/1-social/g1t2/j0741.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "بيئتي",
-     "say": "أحافظُ على بيئتي لتبقى جميلة.",
-     "emoji": "♻️",
+     "dur": 18,
      "stop": {
-      "id": "g1ss2-review6-v2",
       "type": "choice",
-      "prompt": "أحافظُ على بيئتي:",
+      "prompt": "الزهرةُ تنمو وتكبر، فهي عنصرٌ:",
       "options": [
        {
-        "text": "بِوَضْعِ النُّفَايَاتِ فِي السَّلَّةِ",
-        "audio": "/lessons/1-social/g1t2/j0747.mp3"
+        "text": "غيرُ حيّ"
        },
        {
-        "text": "بِرَمْيِهَا عَلَى الْأَرْضِ",
-        "audio": "/lessons/1-social/g1t2/j0748.mp3"
+        "text": "حيّ"
        }
       ],
-      "answer": 0,
-      "audio": "/lessons/1-social/g1t2/j0746.mp3"
+      "answer": 1,
+      "id": "g1ss2-review6-f3"
      },
-     "audio": "/lessons/1-social/g1t2/j0742.mp3"
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🌱",
+        "t": "عناصرُ حيّة"
+       },
+       {
+        "e": "🪨",
+        "t": "عناصرُ غيرُ حيّة"
+       }
+      ],
+      "items": [
+       {
+        "e": "🐑",
+        "t": "الخروف",
+        "b": 0
+       },
+       {
+        "e": "🪨",
+        "t": "الحجر",
+        "b": 1
+       },
+       {
+        "e": "🌻",
+        "t": "الزهرة",
+        "b": 0
+       },
+       {
+        "e": "💧",
+        "t": "الماء",
+        "b": 1
+       },
+       {
+        "e": "🌳",
+        "t": "الشجرة",
+        "b": 0
+       },
+       {
+        "e": "☀️",
+        "t": "الشمس",
+        "b": 1
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-05-review-05"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "boy",
+     "say": "ومنحافظ عالبيئة: منزرع شجر، وما منشعل نار بالغابة.",
+     "cast": [
       {
-       "emoji": "☀️",
-       "text": "صَافٍ"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🌧️",
-       "text": "مَاطِرٌ"
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
       },
       {
-       "emoji": "❄️",
-       "text": "بَارِدٌ"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
       }
      ],
-     "say": "ونراقبُ الطقسَ كلَّ يوم.",
-     "audio": "/lessons/1-social/g1t2/j0743.mp3"
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🌱",
+        "t": "أزرعُ شجرة"
+       },
+       {
+        "e": "🚫",
+        "t": "لا أُشعلُ النارَ في الغابة"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-05-review-06"
     },
     {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "يلّا نحلّ أسئلة المراجعة!",
-     "emoji": "👏",
+     "set": "class",
+     "who": "girl",
+     "say": "ومنحطّ النفايات بالسلّة، مش عالشاطئ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🗑️",
+      "t": "أضعُ النفاياتِ في السلّة"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-social/g1t2/j0248.mp3"
+     "id": "fm-g1-social-t2-u6-05-review-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والطقس حالة الجوّ بمدّة قصيرة. وبنراقبه كل يوم: صافي، وماطر، وغائم، وحارّ، وبارد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "لا غيومَ في السماء. الطقس:",
+      "options": [
+       {
+        "text": "ماطر"
+       },
+       {
+        "text": "صافٍ"
+       }
+      ],
+      "answer": 1,
+      "id": "g1ss2-review6-f4"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🌞",
+        "t": "صافٍ"
+       },
+       {
+        "e": "🌧️",
+        "t": "ماطر"
+       },
+       {
+        "e": "☁️",
+        "t": "غائم"
+       },
+       {
+        "e": "🥵",
+        "t": "حارّ"
+       },
+       {
+        "e": "🥶",
+        "t": "بارد"
+       }
+      ],
+      "cols": 5,
+      "title": "الطقسُ من حولِنا"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-05-review-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وهاي كلمات وحدتنا بالإنجليزي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 13,
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "⛰️",
+        "t": "جبل",
+        "s": "Mountain"
+       },
+       {
+        "e": "🏞️",
+        "t": "نهر",
+        "s": "River"
+       },
+       {
+        "e": "🌳",
+        "t": "بيئة",
+        "s": "Environment"
+       },
+       {
+        "e": "🌤️",
+        "t": "الطقس",
+        "s": "Weather"
+       }
+      ],
+      "cols": 4,
+      "title": "كلماتُ الوحدة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-05-review-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ملخّص وحدتنا: الأرض كرويّة فيها يابسة ومي وهوا، وإلها أشكال كتير. وبنحافظ على بيئتنا، وبنراقب الطقس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الأرضُ كرويّة: يابسةٌ وماءٌ، ويحيطُ بها الهواء",
+       "الجبلُ والسهلُ والوادي والنهرُ والبحر",
+       "أحافظُ على بيئتي، والطقسُ حالةُ الجوِّ في مدّةٍ قصيرة"
+      ],
+      "e": "🌍"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-05-review-10"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "فزنا كلّنا! وخلّصنا كتاب الفصل التاني!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎉",
+      "t": "أحسنتم يا أبطالَ الكوكب"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-05-review-11"
     }
    ]
   },
@@ -296,11 +709,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "تعلّمتُ في هذه الوحدة:\nالكرةُ الأرضيّةُ كرويّةُ الشكل، وتتكوّنُ من اليابسةِ والماء، ويحيطُ بها الهواء.\nأشكالُ سطحِ الأرض: الجبل، والسهل، والوادي، والنهر، والبحر.\nفي بيئتي عناصرُ حيّةٌ وغيرُ حيّة، وأحافظُ عليها.\nالطقسُ حالةُ الجوِّ خلالَ مدّةٍ قصيرة.",
-   "title": "مَاذَا تَعَلَّمْتُ؟",
-   "emoji": "📋",
-   "audio": "/lessons/1-social/g1t2/j0749.mp3"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1ss2-review6-p1",
+    "prompt": "مياهُ البحرِ مالحة.",
+    "answer": true
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ عملٍ يُحزنُ الأرض؟",
+    "options": [
+     {
+      "text": "دخانُ المصانع"
+     },
+     {
+      "text": "زراعةُ الأشجار"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-review6-p2"
+   }
   },
   {
    "type": "lab",
@@ -532,14 +964,6 @@
   },
   {
    "type": "say",
-   "text": "برافو يا بطل! خلّصت كتاب الدراسات الاجتماعيّة للفصل الثاني كلّه!",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🏆",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0766.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -552,6 +976,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g1-social-t2-u6-05-review-pop0",
     "rounds": [
+     {
+      "q": "أيُّ عملٍ يُحزنُ الأرض؟",
+      "options": [
+       "دخانُ المصانع",
+       "زراعةُ الأشجار"
+      ],
+      "answer": 0
+     },
      {
       "q": "ما شكلُ الكرةِ الأرضيّة؟",
       "options": [
@@ -581,14 +1013,6 @@
       "options": [
        "الْهَوَاءُ",
        "الْبَحْرُ"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "مثالٌ على وادٍ في الأردنّ:",
-      "options": [
-       "وَادِي رَمٍّ",
-       "سُهُولُ إِرْبِدَ"
       ],
       "answer": 0
      }
@@ -621,6 +1045,39 @@
      ]
     ],
     "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-social-t2-u6-05-review-bins2",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "مياهُ البحرِ مالحة.",
+      "b": 0
+     },
+     {
+      "t": "رميُ النفاياتِ على الشاطئِ يحافظُ على البيئة",
+      "b": 1
+     },
+     {
+      "t": "الماءُ والهواءُ ضروريّانِ للحياة",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
    }
   },
   {
@@ -705,5 +1162,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

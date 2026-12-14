@@ -10,101 +10,522 @@
  "steps": [
   {
    "type": "say",
-   "text": "أهلاً! Our Team بمدينة الملاهي. يلّا نسمع القصّة.",
+   "text": "أهلاً! ليان وسامي بمدينة الملاهي. يلّا نشوف القصّة.",
    "title": "Story time",
    "emoji": "🎡"
   },
   {
-   "type": "anim",
-   "title": "Video: The funny train",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: قطارُ الملاهي",
+   "shots": [
     {
-     "kind": "title",
-     "text": "The fun fair",
-     "say": "Our Team بمدينة الملاهي: Our Team are at the fun fair!",
-     "emoji": "🎡",
-     "dialect": "jo"
+     "set": "park",
+     "who": "dad",
+     "say": "وصلنا مدينة الملاهي! We're at the fun fair!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎡",
+      "t": "the fun fair"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u5-02-story-01"
     },
     {
-     "kind": "title",
-     "text": "A funny train",
-     "say": "شوف القطار المضحك! Look! A funny train with big red faces. إله وجوه حمرا كبيرة.",
-     "emoji": "🚂"
+     "set": "park",
+     "who": "boy",
+     "say": "Look! A funny train!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚂",
+      "t": "A funny train!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u5-02-story-02"
     },
     {
-     "kind": "title",
-     "text": "Be safe",
-     "say": "لازم نقعد ونمسك منيح: Sit down and hold on tight. Be safe!",
-     "emoji": "🛡️",
+     "set": "park",
+     "who": "girl",
+     "say": "The train has got big red faces and big eyes! ههه!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "😀",
+        "t": "big red faces"
+       },
+       {
+        "e": "👀",
+        "t": "big eyes"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u5-02-story-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "يلّا نركب. Sit down and hold on tight! اقعدوا وامسكوا منيح.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🙌",
+      "t": "Sit down and hold on tight!"
+     },
      "stop": {
-      "id": "g1en2-body2-v1",
       "type": "choice",
       "prompt": "Be safe! Sit down and …",
       "options": [
        {
-        "text": "hold on tight",
-        "audio": "/lessons/1-english/g1t2/e0093.mp3"
+        "text": "hold on tight"
        },
        {
-        "text": "jump up",
-        "audio": "/lessons/1-english/g1t2/e0094.mp3"
+        "text": "jump up"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-english/g1t2/e0092.mp3"
-     }
+      "id": "g1en2-body2-f1"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u5-02-story-04"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "park",
+     "who": "boy",
+     "say": "We hold on tight. We are safe! The train goes round and round. Wheee!",
+     "cast": [
       {
-       "emoji": "😀",
-       "text": "face"
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
       },
       {
-       "emoji": "🦶",
-       "text": "feet"
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
       },
       {
-       "emoji": "💇",
-       "text": "hair"
-      },
-      {
-       "emoji": "🙌",
-       "text": "hands"
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
       }
      ],
-     "say": "كلمات جديدة: Face وجه، feet أقدام، hair شعر، hands إيدين.",
+     "prop": {
+      "kind": "card",
+      "e": "🔄",
+      "t": "Wheee!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u5-02-story-05"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "Look! A cat and a dog! بدهم يركبوا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🐱",
+        "t": "a cat"
+       },
+       {
+        "e": "🐶",
+        "t": "a dog"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u5-02-story-06"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "No animals on the train! وهاي العبرة: Be safe!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚫🐾",
+      "t": "No animals on the train!"
+     },
      "stop": {
-      "id": "g1en2-body2-v2",
+      "type": "choice",
+      "prompt": "How are the children safe?",
+      "options": [
+       {
+        "text": "They hold on tight."
+       },
+       {
+        "text": "They stand up."
+       }
+      ],
+      "answer": 0,
+      "id": "g1en2-body2-f2"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u5-02-story-07"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "ووجوه القطار علّمتنا كلمات: face وجه، feet أقدام، hair شعر، و hands إيدين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
       "type": "choice",
       "prompt": "🙌 What are these?",
       "options": [
        {
-        "text": "hands",
-        "audio": "/lessons/1-english/g1t2/e0097.mp3"
+        "text": "hands"
        },
        {
-        "text": "feet",
-        "audio": "/lessons/1-english/g1t2/e0098.mp3"
+        "text": "feet"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-english/g1t2/e0096.mp3"
-     }
+      "id": "g1en2-body2-f3"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "😀",
+        "w": "face",
+        "m": "وجه"
+       },
+       {
+        "e": "🦶",
+        "w": "feet",
+        "m": "قدمان"
+       },
+       {
+        "e": "💇",
+        "w": "hair",
+        "m": "شعر"
+       },
+       {
+        "e": "🙌",
+        "w": "hands",
+        "m": "يدان"
+       }
+      ],
+      "title": "new words"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u5-02-story-08"
     },
     {
-     "kind": "title",
-     "text": "He hasn't got …",
-     "say": "ههه، هاد ما إله شعر: He hasn't got hair!",
-     "emoji": "👨‍🦲"
+     "set": "park",
+     "who": "boy",
+     "say": "بابا، وجه القطار ما إله شعر! He hasn't got hair!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚂",
+      "t": "He hasn't got hair!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u5-02-story-09"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! Well done! يلّا نغنّي.",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "park",
+     "who": "dad",
+     "say": "لمّا ما يكون عنده إشي منقول hasn't got.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "👨‍🦲 He ___ got hair.",
+      "options": [
+       {
+        "text": "hasn't"
+       },
+       {
+        "text": "has"
+       }
+      ],
+      "answer": 0,
+      "id": "g1en2-body2-f4"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "He hasn't got hair.",
+        "hl": [
+         "hasn't",
+         "got"
+        ],
+        "m": "ليس لديه شعر.",
+        "e": "👨‍🦲"
+       },
+       {
+        "t": "She hasn't got a hat.",
+        "hl": [
+         "hasn't",
+         "got"
+        ],
+        "m": "ليس لديها قبّعة.",
+        "e": "🚫🎩"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u5-02-story-10"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "وغنّينا ونحرّك جسمنا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 16,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Head and body, arms and legs, I can move them all!",
+        "hl": [
+         "Head",
+         "body,",
+         "arms",
+         "legs,"
+        ],
+        "e": "🕺"
+       },
+       {
+        "t": "Face and hair, hands and feet, I can move them all!",
+        "hl": [
+         "Face",
+         "hair,",
+         "hands",
+         "feet,"
+        ],
+        "e": "👏"
+       }
+      ],
+      "title": "♪ I can move them all!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u5-02-story-11"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "Clap your hands and stamp your feet! أحلى رحلة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "👏",
+      "t": "Clap your hands!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u5-02-story-12"
     }
    ]
   },
@@ -273,17 +694,39 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "1. Our Team are at the fun fair. Look! A funny train!\n2. The train has got big red faces and big eyes.\n3. The children sit down in the train.\n4. They hold on tight. They are safe!\n5. The train goes round and round. Wheee!\n6. Look! A cat and a dog. No animals on the train!",
-   "title": "The funny train",
-   "emoji": "🚂",
-   "say": "اسمع القصّة بالإنجليزي، والصور بتساعدك تفهم: 1. Our Team are at the fun fair. Look! A funny train! 2. The train has got big red faces and big eyes. 3. The children sit down in the train. 4. They hold on tight. They are safe! 5. The train goes round and round. Wheee! 6. Look! A cat and a dog. No animals on the train!"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1en2-body2-p1",
+    "prompt": "Animals can go on the train.",
+    "answer": false
+   }
   },
   {
    "type": "question",
    "q": {
     "type": "choice",
-    "prompt": "Where are Our Team?",
+    "prompt": "🦶 What are these?",
+    "options": [
+     {
+      "text": "feet",
+      "audio": "/lessons/1-english/g1t2/e0098.mp3"
+     },
+     {
+      "text": "hands",
+      "audio": "/lessons/1-english/g1t2/e0097.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-body2-p2",
+    "audio": "/lessons/1-english/g1t2/e0125.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Where are Layan and Sami?",
     "options": [
      {
       "emoji": "🎡",
@@ -297,8 +740,7 @@
      }
     ],
     "answer": 0,
-    "id": "g1en2-body2-where",
-    "audio": "/lessons/1-english/g1t2/e0107.mp3"
+    "id": "g1en2-body2-where"
    }
   },
   {
@@ -320,19 +762,6 @@
     "id": "g1en2-body2-safe",
     "audio": "/lessons/1-english/g1t2/e0110.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "العبرة: خلّيك بأمان، اقعد وامسك منيح. بالإنجليزي: Be safe!",
-   "title": "Be safe",
-   "emoji": "🛡️"
-  },
-  {
-   "type": "say",
-   "text": "face 😀   feet 🦶   hair 💇   hands 🙌\nHe hasn't got hair. She hasn't got a hat.",
-   "title": "New words",
-   "emoji": "📖",
-   "say": "كلمات جديدة: face وجه، feet أقدام، hair شعر، hands إيدين. ولما ما يكون إله شي بنقول: He hasn't got hair."
   },
   {
    "type": "question",
@@ -461,19 +890,6 @@
   },
   {
    "type": "say",
-   "text": "♪ Head and body, arms and legs, I can move them all!\nFace and hair, hands and feet, I can move them all! ♪",
-   "title": "Listen and sing",
-   "emoji": "🎵",
-   "say": "يلّا نغنّي ونحرّك جسمنا: Head and body, arms and legs, I can move them all! Face and hair, hands and feet, I can move them all!"
-  },
-  {
-   "type": "say",
-   "text": "برافو! صفّق بإيديك ودبّ بإجريك: Clap your hands and stamp your feet!",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -487,7 +903,15 @@
     "id": "gm-g1-english-t2-u5-02-story-pop0",
     "rounds": [
      {
-      "q": "Where are Our Team?",
+      "q": "🦶 What are these?",
+      "options": [
+       "feet",
+       "hands"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Where are Layan and Sami?",
       "options": [
        "🎡 at the fun fair",
        "🏫 at school"
@@ -515,14 +939,6 @@
       "options": [
        "feet",
        "hands"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "🙌 What's this?",
-      "options": [
-       "hands",
-       "hair"
       ],
       "answer": 0
      }
@@ -560,54 +976,18 @@
   {
    "type": "question",
    "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g1-english-t2-u5-02-story-spell2",
-    "lang": "en",
-    "words": [
-     {
-      "w": "face",
-      "e": "😀"
-     },
-     {
-      "w": "feet",
-      "e": "🦶"
-     },
-     {
-      "w": "hair",
-      "e": "💇"
-     },
-     {
-      "w": "hands",
-      "e": "🙌"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
     "type": "sayit",
     "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g1-english-t2-u5-02-story-sayit3",
+    "id": "gm-g1-english-t2-u5-02-story-sayit2",
     "lang": "en",
     "items": [
      {
-      "t": "face",
-      "e": "😀"
+      "t": "at the fun fair",
+      "e": "🎡"
      },
      {
-      "t": "feet",
-      "e": "🦶"
-     },
-     {
-      "t": "hair",
-      "e": "💇"
-     },
-     {
-      "t": "hands",
-      "e": "🙌"
+      "t": "at school",
+      "e": "🏫"
      }
     ],
     "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
@@ -695,5 +1075,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

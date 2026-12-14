@@ -13,51 +13,99 @@
    "emoji": "🎒"
   },
   {
-   "type": "anim",
-   "title": "Video: My school bag",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: شنطةُ أوّلِ يوم",
+   "shots": [
     {
-     "kind": "title",
-     "text": "My school bag",
-     "say": "يلّا نفتح شنطة المدرسة ونشوف: What's in my school bag?",
-     "emoji": "🎒",
-     "dialect": "jo"
+     "set": "shop",
+     "who": "seller",
+     "say": "أهلاً! بدكم أغراض المدرسة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏪",
+      "t": "school things"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-01-bag-01"
     },
     {
-     "kind": "word",
-     "emoji": "🖊️",
-     "text": "pen",
-     "say": "عندي قلم، بالإنجليزي: I've got a pen.",
+     "set": "shop",
+     "who": "boy",
+     "say": "آه! بدّي شنطة: a bag!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎒",
+      "t": "a bag"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-01-bag-02"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "bag شنطة، pen قلم، ruler مسطرة، و eraser محّاية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "dur": 13,
      "stop": {
-      "id": "g1en1-bag1-v1",
       "type": "choice",
-      "prompt": "🖊️ What's this?",
-      "options": [
-       {
-        "text": "pen"
-       },
-       {
-        "text": "ruler"
-       }
-      ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "word",
-     "emoji": "📏",
-     "text": "ruler",
-     "say": "وعندي مسطرة: I've got a ruler."
-    },
-    {
-     "kind": "word",
-     "emoji": "🧽",
-     "text": "eraser",
-     "say": "وعندي محّاية: I've got an eraser.",
-     "stop": {
-      "id": "g1en1-bag1-v2",
-      "type": "choice",
-      "prompt": "🧽 What's this?",
+      "prompt": "🧽 It's an …",
       "options": [
        {
         "text": "eraser"
@@ -66,21 +114,526 @@
         "text": "bag"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g1en1-bag1-f1"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🎒",
+        "w": "bag",
+        "m": "حقيبة"
+       },
+       {
+        "e": "🖊️",
+        "w": "pen",
+        "m": "قلم"
+       },
+       {
+        "e": "📏",
+        "w": "ruler",
+        "m": "مسطرة"
+       },
+       {
+        "e": "🧽",
+        "w": "eraser",
+        "m": "ممحاة"
+       }
+      ],
+      "title": "school things"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-01-bag-03"
     },
     {
-     "kind": "title",
-     "text": "Ready!",
-     "say": "هيك صارت الشنطة جاهزة: My school bag is ready for school!",
-     "emoji": "🎒"
+     "set": "shop",
+     "who": "girl",
+     "say": "وأنا بدّي pen و ruler و eraser. Thank you!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🖊️",
+        "t": "pen"
+       },
+       {
+        "e": "📏",
+        "t": "ruler"
+       },
+       {
+        "e": "🧽",
+        "t": "eraser"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-01-bag-04"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! يلّا نرتّب الشنطة.",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "home",
+     "who": "girl",
+     "say": "يلّا نعبّي الشنطة! What's in my school bag?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎒",
+      "t": "What's in my school bag?"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-01-bag-05"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "I've got a pen! و I've got a ruler!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🖊️",
+        "t": "a pen"
+       },
+       {
+        "e": "📏",
+        "t": "a ruler"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-01-bag-06"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "I've got يعني عندي: I've got a pen. I've got a ruler.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "📏 I've got a …",
+      "options": [
+       {
+        "text": "ruler"
+       },
+       {
+        "text": "bag"
+       }
+      ],
+      "answer": 0,
+      "id": "g1en1-bag1-f2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "I've got a pen.",
+        "hl": [
+         "I've",
+         "got"
+        ],
+        "m": "عندي قلم.",
+        "e": "🖊️"
+       },
+       {
+        "t": "I've got a ruler.",
+        "hl": [
+         "I've",
+         "got"
+        ],
+        "m": "عندي مسطرة.",
+        "e": "📏"
+       }
+      ],
+      "title": "I've got …"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-01-bag-07"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وأنا: I've got an eraser!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧽",
+      "t": "I've got an eraser."
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-01-bag-08"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "انتبهوا: منقول an eraser، مش a eraser.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 9,
+     "stop": {
+      "type": "choice",
+      "prompt": "🧽 I've got ___ eraser.",
+      "options": [
+       {
+        "text": "an"
+       },
+       {
+        "text": "a"
+       }
+      ],
+      "answer": 0,
+      "id": "g1en1-bag1-f3"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "I've got an eraser.",
+        "hl": [
+         "an"
+        ],
+        "m": "عندي ممحاة.",
+        "e": "🧽"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-01-bag-09"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وبدّي أحطّ الطابة والدبدوب كمان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "⚽",
+        "t": "ball"
+       },
+       {
+        "e": "🧸",
+        "t": "teddy"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-01-bag-10"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "لا يا حبيبي! A ball is a toy. الألعاب بتضلّ بالبيت: Toys stay at home!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏠",
+      "t": "Toys stay at home!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-01-bag-11"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "شو بنحطّ بالشنطة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "🧸 The teddy …",
+      "options": [
+       {
+        "text": "stays at home"
+       },
+       {
+        "text": "goes to school"
+       }
+      ],
+      "answer": 0,
+      "id": "g1en1-bag1-f4"
+     },
+     "prop": {
+      "kind": "fork",
+      "a": "school bag 🎒",
+      "b": "stay at home 🏠",
+      "items": [
+       {
+        "e": "🖊️",
+        "t": "pen",
+        "k": 0
+       },
+       {
+        "e": "⚽",
+        "t": "ball",
+        "k": 1
+       },
+       {
+        "e": "📏",
+        "t": "ruler",
+        "k": 0
+       },
+       {
+        "e": "🧸",
+        "t": "teddy",
+        "k": 1
+       },
+       {
+        "e": "🧽",
+        "t": "eraser",
+        "k": 0
+       },
+       {
+        "e": "✏️",
+        "t": "pencil",
+        "k": 0
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-01-bag-12"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "My school bag is ready for school!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎒",
+      "t": "ready for school!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-01-bag-13"
     }
    ]
   },
@@ -282,11 +835,58 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "pen 🖊️   eraser 🧽   ruler 📏   bag 🎒",
-   "title": "New words",
-   "emoji": "📖",
-   "say": "أغراض الشنطة: pen يعني قلم حبر، eraser يعني محّاية، ruler يعني مسطرة، bag يعني شنطة."
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g1en1-bag1-p1",
+    "prompt": "Choose the word.",
+    "sentence": "🧽 I've got ___ eraser.",
+    "options": [
+     "an",
+     "a"
+    ],
+    "answer": 0
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "id": "g1en1-bag1-p2",
+    "prompt": "School bag or home?",
+    "bins": [
+     {
+      "e": "🎒",
+      "t": "school bag"
+     },
+     {
+      "e": "🏠",
+      "t": "home"
+     }
+    ],
+    "items": [
+     {
+      "e": "🖊️",
+      "t": "pen",
+      "b": 0
+     },
+     {
+      "e": "⚽",
+      "t": "ball",
+      "b": 1
+     },
+     {
+      "e": "📏",
+      "t": "ruler",
+      "b": 0
+     },
+     {
+      "e": "🧸",
+      "t": "teddy",
+      "b": 1
+     }
+    ]
+   }
   },
   {
    "type": "question",
@@ -338,13 +938,6 @@
     "answer": 0,
     "id": "g1en1-bag1-bag"
    }
-  },
-  {
-   "type": "say",
-   "text": "I've got a pen.\nI've got a ruler.\nI've got an eraser.",
-   "title": "I've got …",
-   "emoji": "🎒",
-   "say": "لما بدّي أقول عندي شي، بقول: I've got. اسمع: I've got a pen. I've got a ruler. I've got an eraser."
   },
   {
    "type": "question",
@@ -424,12 +1017,6 @@
   },
   {
    "type": "say",
-   "text": "ممتاز! قول لصاحبك: I've got a pen! يعني عندي قلم.",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -484,62 +1071,6 @@
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g1-english-t1-u2-01-bag-spell1",
-    "lang": "en",
-    "words": [
-     {
-      "w": "pen",
-      "e": "🖊️"
-     },
-     {
-      "w": "ruler",
-      "e": "📏"
-     },
-     {
-      "w": "eraser",
-      "e": "🧽"
-     },
-     {
-      "w": "bag",
-      "e": "🎒"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g1-english-t1-u2-01-bag-sayit2",
-    "lang": "en",
-    "items": [
-     {
-      "t": "pen",
-      "e": "🖊️"
-     },
-     {
-      "t": "ruler",
-      "e": "📏"
-     },
-     {
-      "t": "eraser",
-      "e": "🧽"
-     },
-     {
-      "t": "bag",
-      "e": "🎒"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {
@@ -611,5 +1142,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

@@ -9,125 +9,584 @@
  "steps": [
   {
    "type": "say",
-   "text": "يا هلا! خلّصنا وحدة «موقعي ومكاني». يلّا نراجع الجهات ووسائل النقل والسلع والخدمات.",
+   "text": "يا هلا! مسابقة خريطة بالصفّ. يلّا نراجع الجهات ووسائل النقل والسلع والخدمات!",
    "title": "مُرَاجَعَةُ الْوَحْدَةِ",
    "emoji": "🏆",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0478.mp3"
+   "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: مراجعة موقعي ومكاني",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: مسابقةُ الخريطة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "موقعي ومكاني",
-     "say": "يلّا نراجع الوحدة!",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-social/g1t2/j0243.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "مسابقة مراجعة وحدة «موقعي ومكاني»! مين بيعرف الجهات؟",
+     "cast": [
       {
-       "emoji": "⬆️",
-       "text": "شَمَالٌ"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "⬇️",
-       "text": "جَنُوبٌ"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "➡️",
-       "text": "شَرْقٌ"
-      },
-      {
-       "emoji": "⬅️",
-       "text": "غَرْبٌ"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
       }
      ],
-     "say": "الجهاتُ الأربعُ الرئيسة.",
-     "stop": {
-      "id": "g1ss2-review5-v1",
-      "type": "choice",
-      "prompt": "كم عددُ الجهاتِ الرئيسة؟",
-      "options": [
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🗺️",
+      "t": "مسابقةُ الخريطة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-04-review-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "أنا! أربعة: الشمال، والجنوب، والشرق، والغرب!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
        {
-        "text": "٤",
-        "audio": "/lessons/1-social/g1t2/j0315.mp3"
+        "e": "⬆️",
+        "t": "الشمال"
        },
        {
-        "text": "٣",
-        "audio": "/lessons/1-social/g1t2/j0483.mp3"
+        "e": "⬇️",
+        "t": "الجنوب"
+       },
+       {
+        "e": "➡️",
+        "t": "الشرق"
+       },
+       {
+        "e": "⬅️",
+        "t": "الغرب"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "عددُ الجهاتِ الرئيسة:",
+      "options": [
+       {
+        "text": "ثلاث"
+       },
+       {
+        "text": "أربع"
+       }
+      ],
+      "answer": 1,
+      "id": "g1ss2-review5-f1"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-04-review-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "والشمس بتشرق من الشرق، وبتغيب بالغرب. والجنوب عكس الشمال.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🌅",
+        "t": "تُشرقُ من الشرق"
+       },
+       {
+        "e": "🌇",
+        "t": "تغيبُ في الغرب"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-04-review-03"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "والبوصلة بتساعدنا نعرف الجهات بدقّة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧭",
+      "t": "البوصلةُ تساعدُنا على معرفةِ الجهات"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-04-review-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وعالخريطة: سوريا بتحدّ الأردن من الشمال، والعراق من الشرق، والسعوديّة من الجنوب، وفلسطين من الغرب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "تحدُّ الأردنَّ من الجنوب:",
+      "options": [
+       {
+        "text": "السعوديّة"
+       },
+       {
+        "text": "سوريا"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-social/g1t2/j0314.mp3"
+      "id": "g1ss2-review5-f2"
      },
-     "audio": "/lessons/1-social/g1t2/j0479.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "حدود وطني",
-     "say": "تحدُّ الأردنَّ سوريا شمالاً، والعراقُ شرقاً، والسعوديّةُ جنوباً، وفلسطينُ غرباً.",
-     "emoji": "🇯🇴",
-     "audio": "/lessons/1-social/g1t2/j0480.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "🐪",
-       "text": "قَدِيمًا"
-      },
-      {
-       "emoji": "✈️",
-       "text": "حَدِيثًا"
-      }
-     ],
-     "say": "وسائلُ النقلِ تطوّرتْ عبرَ الزمن.",
-     "stop": {
-      "id": "g1ss2-review5-v2",
-      "type": "choice",
-      "prompt": "الطائرةُ من وسائلِ النقل:",
-      "options": [
+     "prop": {
+      "kind": "jmap",
+      "pol": true,
+      "title": "حدودُ وطني الأردنّ",
+      "pins": [
        {
-        "text": "حَدِيثًا",
-        "audio": "/lessons/1-social/g1t2/j0368.mp3"
+        "lon": 36.0,
+        "lat": 32.6,
+        "e": "⬆️",
+        "t": "الشمال: سوريا",
+        "c": "#2563eb",
+        "dy": -10
        },
        {
-        "text": "قَدِيمًا",
-        "audio": "/lessons/1-social/g1t2/j0367.mp3"
+        "lon": 38.7,
+        "lat": 32.1,
+        "e": "➡️",
+        "t": "الشرق: العراق",
+        "c": "#16a34a"
+       },
+       {
+        "lon": 37.0,
+        "lat": 29.95,
+        "e": "⬇️",
+        "t": "الجنوب: السعوديّة",
+        "c": "#b45309"
+       },
+       {
+        "lon": 35.6,
+        "lat": 31.85,
+        "e": "⬅️",
+        "t": "الغرب: فلسطين",
+        "c": "#7c3aed",
+        "dx": -40
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-04-review-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ووسائل النقل تطوّرت: من الجمل والحصان والحمار والسفينة، للسيّارة والحافلة والقطار السريع والطيّارة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "القطارُ السريعُ من وسائلِ النقل:",
+      "options": [
+       {
+        "text": "حديثاً"
+       },
+       {
+        "text": "قديماً"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-social/g1t2/j0369.mp3"
+      "id": "g1ss2-review5-f3"
      },
-     "audio": "/lessons/1-social/g1t2/j0481.mp3"
+     "prop": {
+      "kind": "thennow",
+      "rows": [
+       {
+        "a": {
+         "e": "🐪",
+         "t": "الجمل"
+        },
+        "b": {
+         "e": "🚗",
+         "t": "السيّارة"
+        }
+       },
+       {
+        "a": {
+         "e": "🐎",
+         "t": "الحصان"
+        },
+        "b": {
+         "e": "🚌",
+         "t": "الحافلة"
+        }
+       },
+       {
+        "a": {
+         "e": "🫏",
+         "t": "الحمار"
+        },
+        "b": {
+         "e": "🚄",
+         "t": "القطارُ السريع"
+        }
+       },
+       {
+        "a": {
+         "e": "⛵",
+         "t": "السفينةُ الشراعيّة"
+        },
+        "b": {
+         "e": "✈️",
+         "t": "الطائرة"
+        }
+       }
+      ],
+      "title": "وسائلُ النقلِ قديماً وحديثاً"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-04-review-06"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "girl",
+     "say": "وبتنقل الناس والبضائع، وبتوفّر الوقت والجهد.",
+     "cast": [
       {
-       "emoji": "🛒",
-       "text": "سِلَعٌ"
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
       },
       {
-       "emoji": "🏛️",
-       "text": "خِدْمَاتٌ"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
       }
      ],
-     "say": "السلعُ نحتاجُ إليها، والخدماتُ تقدّمُها الدولة.",
-     "audio": "/lessons/1-social/g1t2/j0482.mp3"
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "📦",
+        "t": "تنقلُ الناسَ والبضائع"
+       },
+       {
+        "e": "⏱️",
+        "t": "توفّرُ الوقتَ والجهد"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-04-review-07"
     },
     {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "يلّا نحلّ أسئلة المراجعة!",
-     "emoji": "👏",
+     "set": "class",
+     "who": "teacher",
+     "say": "والسلع منحتاجها، والخدمات بتقدّمها الدولة. يلّا نفرز!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "التفّاحُ والخيار:",
+      "options": [
+       {
+        "text": "خدمات"
+       },
+       {
+        "text": "سلع"
+       }
+      ],
+      "answer": 1,
+      "id": "g1ss2-review5-f4"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🛒",
+        "t": "سلع"
+       },
+       {
+        "e": "🏛️",
+        "t": "خدمات"
+       }
+      ],
+      "items": [
+       {
+        "e": "🍎",
+        "t": "الفواكهُ والخضراوات",
+        "b": 0
+       },
+       {
+        "e": "👮",
+        "t": "رجلُ الأمن",
+        "b": 1
+       },
+       {
+        "e": "🏥",
+        "t": "المستشفى",
+        "b": 1
+       },
+       {
+        "e": "🧸",
+        "t": "ألعابُ الأطفال",
+        "b": 0
+       },
+       {
+        "e": "💡",
+        "t": "الكهرباء",
+        "b": 1
+       },
+       {
+        "e": "🥖",
+        "t": "المخبوزات",
+        "b": 0
+       }
+      ]
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-social/g1t2/j0248.mp3"
+     "id": "fm-g1-social-t2-u5-04-review-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وهاي كلمات وحدتنا بالإنجليزي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 13,
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "⬆️",
+        "t": "شمال",
+        "s": "North"
+       },
+       {
+        "e": "➡️",
+        "t": "شرق",
+        "s": "East"
+       },
+       {
+        "e": "🛒",
+        "t": "السلع",
+        "s": "Goods"
+       },
+       {
+        "e": "🏛️",
+        "t": "الخدمات",
+        "s": "Services"
+       }
+      ],
+      "cols": 4,
+      "title": "كلماتُ الوحدة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-04-review-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ملخّص وحدتنا: الجهات أربعة، ووسائل النقل قديماً وحديثاً، والسلع والخدمات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الجهاتُ الرئيسة: الشمالُ والجنوبُ والشرقُ والغرب",
+       "وسائلُ النقلِ قديماً وحديثاً",
+       "السلعُ نحتاجُها، والخدماتُ تقدّمُها الدولة"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-04-review-10"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "فزنا كلّنا! صرنا أبطال الخرايط!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-04-review-11"
     }
    ]
   },
@@ -321,11 +780,31 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "تعلّمتُ في هذه الوحدة:\nالجهاتُ الأربعُ الرئيسة: الشمال، والجنوب، والشرق، والغرب.\nوسائلُ النقلِ قديماً وحديثاً.\nالسلعُ والخدمات.",
-   "title": "مَاذَا تَعَلَّمْتُ؟",
-   "emoji": "📋",
-   "audio": "/lessons/1-social/g1t2/j0484.mp3"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1ss2-review5-p1",
+    "prompt": "تحدُّ العراقُ الأردنَّ من الشرق.",
+    "answer": true
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "الجملُ من وسائلِ النقل:",
+    "options": [
+     {
+      "text": "قديماً"
+     },
+     {
+      "text": "حديثاً"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-review5-p2",
+    "audio": "/lessons/1-social/g1t2/j0366.mp3"
+   }
   },
   {
    "type": "lab",
@@ -645,14 +1124,6 @@
   },
   {
    "type": "say",
-   "text": "برافو عليك! إنت بطل الخرائط والمواقع.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🏆",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0501.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -665,6 +1136,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g1-social-t2-u5-04-review-pop0",
     "rounds": [
+     {
+      "q": "الجملُ من وسائلِ النقل:",
+      "options": [
+       "قديماً",
+       "حديثاً"
+      ],
+      "answer": 0
+     },
      {
       "q": "الجهةُ التي تُشرقُ منها الشمس:",
       "options": [
@@ -694,14 +1173,6 @@
       "options": [
        "خِدْمَةً أَمْنِيَّةً",
        "سِلْعَةً"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "الفواكهُ والخضراوات:",
-      "options": [
-       "سِلَعٌ",
-       "خِدْمَاتٌ"
       ],
       "answer": 0
      }
@@ -734,6 +1205,39 @@
      ]
     ],
     "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-social-t2-u5-04-review-bins2",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "تحدُّ العراقُ الأردنَّ من الشرق.",
+      "b": 0
+     },
+     {
+      "t": "عددُ الجهاتِ الرئيسةِ ثلاث",
+      "b": 1
+     },
+     {
+      "t": "البوصلةُ تساعدُنا على معرفةِ الجهات",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
    }
   },
   {
@@ -818,5 +1322,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

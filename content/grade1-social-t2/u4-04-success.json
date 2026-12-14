@@ -9,107 +9,658 @@
  "steps": [
   {
    "type": "say",
-   "text": "يا هلا! هاي سلمى لابسة روب التخرّج وفرحانة كتير لأنها نجحت. بدّك تكون ناجح متلها؟ يلّا نعرف كيف!",
+   "text": "يا هلا! سلمى لابسة روب التخرّج وفرحانة كتير. يلّا نعرف سرّ نجاحها!",
    "title": "كَيْ أَنْجَحَ",
    "emoji": "🎓",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0186.mp3"
+   "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: كي أنجح",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: تخرّجُ سلمى",
+   "shots": [
     {
-     "kind": "title",
-     "text": "كي أنجح",
-     "say": "يلّا نعرف سرّ النجاح!",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-social/g1t2/j0187.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "أضع هدفاً",
-     "say": "كي ننجحَ نضعُ أهدافاً، ونعملُ بجدٍّ لتحقيقِها.",
-     "emoji": "🎯",
-     "stop": {
-      "id": "g1ss2-success-v1",
-      "type": "choice",
-      "prompt": "كي أنجحَ:",
-      "options": [
-       {
-        "text": "أَضَعُ هَدَفًا",
-        "audio": "/lessons/1-social/g1t2/j0194.mp3"
-       },
-       {
-        "text": "أَنْسَى أَهْدَافِي",
-        "audio": "/lessons/1-social/g1t2/j0195.mp3"
-       }
-      ],
-      "answer": 0,
-      "audio": "/lessons/1-social/g1t2/j0193.mp3"
-     },
-     "audio": "/lessons/1-social/g1t2/j0188.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "mom",
+     "say": "شوفوا صورة بنت خالتكم سلمى، لابسة روب التخرّج!",
+     "cast": [
       {
-       "emoji": "📚",
-       "text": "أَقْرَأُ"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "⏰",
-       "text": "أُنَظِّمُ وَقْتِي"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🙋",
-       "text": "أُشَارِكُ"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "hold"
       }
      ],
-     "say": "أقرأُ، وأنظّمُ وقتي، وأشاركُ في الأنشطة.",
-     "audio": "/lessons/1-social/g1t2/j0189.mp3"
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎓",
+      "t": "سلمى في حفلِ تخرّجِها"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-04-success-01"
     },
     {
-     "kind": "title",
-     "text": "أنمّي مواهبي",
-     "say": "أشاركُ في الأنشطةِ الفنّيّةِ والمسابقاتِ الرياضيّة.",
-     "emoji": "🏅",
+     "set": "home",
+     "who": "girl",
+     "say": "شكلها مبسوطة كتير! ليش يا ماما؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
      "stop": {
-      "id": "g1ss2-success-v2",
       "type": "choice",
-      "prompt": "أيُّ عملٍ يحقّقُ النجاح؟",
+      "prompt": "لماذا سلمى سعيدة؟",
       "options": [
        {
-        "emoji": "📚",
-        "text": "الْقِرَاءَةُ",
-        "audio": "/lessons/1-social/g1t2/j0197.mp3"
+        "text": "لأنّها نجحت"
        },
        {
-        "emoji": "😴",
-        "text": "النَّوْمُ فِي الصَّفِّ",
-        "audio": "/lessons/1-social/g1t2/j0198.mp3"
+        "text": "لأنّها نامت"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-social/g1t2/j0196.mp3"
+      "id": "g1ss2-success-f1"
      },
-     "audio": "/lessons/1-social/g1t2/j0190.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "النجاح",
-     "say": "بالجدِّ والإخلاصِ أحقّقُ النجاح.",
-     "emoji": "🎓",
-     "audio": "/lessons/1-social/g1t2/j0191.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "يلّا نمشي بطريق النجاح!",
-     "emoji": "👏",
+     "cam": "two",
+     "at": 535.0,
      "dialect": "jo",
-     "audio": "/lessons/1-social/g1t2/j0192.mp3"
+     "id": "fm-g1-social-t2-u4-04-success-02"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "لأنّها نجحت! حطّت هدف، واشتغلت بجدّ لتحقّقه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🎯",
+        "t": "الهدف: Aim"
+       },
+       {
+        "e": "🏆",
+        "t": "النجاح: Success"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-04-success-03"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "أنا هدفي أصير طيّار!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✈️",
+      "t": "هدفُ سامي: أن يصبحَ طيّاراً"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-04-success-04"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وأنا بدّي أصير دكتورة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🩺",
+      "t": "هدفُ ليان: أن تصبحَ طبيبة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-04-success-05"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "كي ننجح: منقرأ قصص مفيدة، ومننظّم وقتنا، ومنكون نشيطين، ومنسمع منيح للمعلّم، ومنشارك بالأنشطة الفنّيّة والمسابقات الرياضيّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "كي أنجح:",
+      "options": [
+       {
+        "text": "أنسى هدفي"
+       },
+       {
+        "text": "أعملُ بجدٍّ لتحقيقِ هدفي"
+       }
+      ],
+      "answer": 1,
+      "id": "g1ss2-success-f2"
+     },
+     "prop": {
+      "kind": "hub",
+      "c": {
+       "e": "🏆",
+       "t": "كيف أكونُ ناجحاً؟"
+      },
+      "items": [
+       {
+        "e": "📚",
+        "t": "أقرأُ قصصاً مفيدةً وقيّمة"
+       },
+       {
+        "e": "⏰",
+        "t": "أنظّمُ وقتي"
+       },
+       {
+        "e": "🙋",
+        "t": "أكونُ نشيطاً"
+       },
+       {
+        "e": "👂",
+        "t": "أستمعُ جيّداً لمعلّمي"
+       },
+       {
+        "e": "🎨",
+        "t": "أشاركُ في الأنشطةِ الفنّيّة"
+       },
+       {
+        "e": "🏅",
+        "t": "أشاركُ في المسابقاتِ الرياضيّة"
+       }
+      ],
+      "title": "كي أنجحَ أضعُ هدفاً، وأعملُ بجدٍّ لتحقيقِه"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-04-success-06"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "مِس، بدّي أشارك بمسابقة الرسم، وبسباق الجري!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🎨",
+        "t": "نشاطٌ فنّيّ"
+       },
+       {
+        "e": "🏃",
+        "t": "مسابقةٌ رياضيّة"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-04-success-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو يا سامي! هيك بتنمّي مواهبك.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-04-success-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شوفوا: منقرأ، ومننظّم وقتنا، ومنكون نشيطين، ومنتعلّم ومنجرّب باهتمام. بس ما بننام بالصفّ، وما منحضر تلفزيون طول اليوم، وما منلعب بالطيّارة الورق وقت الدرس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "زميلي يلعبُ بطائرةٍ ورقيّةٍ وقتَ الدرس. هذا:",
+      "options": [
+       {
+        "text": "لا يحقّقُ النجاح"
+       },
+       {
+        "text": "يحقّقُ النجاح"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ss2-success-f3"
+     },
+     "prop": {
+      "kind": "do",
+      "items": [
+       {
+        "e": "📚",
+        "t": "أقرأُ قصصاً مفيدة",
+        "ok": true
+       },
+       {
+        "e": "🙋",
+        "t": "أكونُ نشيطاً في الصفّ",
+        "ok": true
+       },
+       {
+        "e": "🧪",
+        "t": "أتعلّمُ وأجرّبُ باهتمام",
+        "ok": true
+       },
+       {
+        "e": "😴",
+        "t": "أنامُ في الصفّ",
+        "ok": false
+       },
+       {
+        "e": "📺",
+        "t": "أشاهدُ التلفازَ طوالَ اليوم",
+        "ok": false
+       },
+       {
+        "e": "🪁",
+        "t": "ألعبُ بالطائرةِ الورقيّةِ وقتَ الدرس",
+        "ok": false
+       }
+      ],
+      "title": "طريقُ النجاح",
+      "cols": 3
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-04-success-09"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وأنا بقرأ قصّة مفيدة كل يوم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📖",
+      "t": "أقرأُ قصّةً مفيدةً كلَّ يوم"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-04-success-10"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "ماما، رح أطفي التلفزيون وأدرس، عشان أنجح بالشهادة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📜",
+      "t": "أدرسُ بجدٍّ لأنجحَ في الشهادة"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "سامي يريدُ النجاحَ في الشهادة، فهو:",
+      "options": [
+       {
+        "text": "يدرسُ بجدّ"
+       },
+       {
+        "text": "يشاهدُ التلفازَ وقتَ الدراسة"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ss2-success-f4"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-04-success-11"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "صحّ! النجاح بدّه شغل وجدّ وإخلاص.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "cheer"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💪",
+      "t": "بالجدِّ والإخلاصِ أحقّقُ النجاح"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-04-success-12"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ونشاطنا: برسم شو بدّي أصير لمّا أكبر، وبحكي لأهلي عن حلمي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🖍️",
+      "t": "أرسمُ ما أحبُّ أن أكونَ عندما أكبر"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-04-success-13"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ملخّص درسنا: كي ننجح، منحطّ هدف، ومنشتغل بجدّ وإخلاص لنحقّقه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "كي أنجحَ: أضعُ هدفاً، وأعملُ بجدٍّ لتحقيقِه",
+       "أقرأُ، وأنظّمُ وقتي، وأشاركُ في الأنشطة",
+       "أنا إنسانٌ ناجح"
+      ],
+      "e": "🏆"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-04-success-14"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "أنا إنسانٌ ناجح!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-04-success-15"
     }
    ]
   },
@@ -303,11 +854,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "كي ننجحَ في حياتِنا علينا أن نضعَ أهدافاً، ونعملَ بجدٍّ لتحقيقِها.\nالهدف: Aim    النجاح: Success",
-   "title": "الْفِكْرَةُ الرَّئِيسَةُ",
-   "emoji": "🎯",
-   "audio": "/lessons/1-social/g1t2/j0199.mp3"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1ss2-success-p1",
+    "prompt": "أنامُ في الصفِّ كي أنجح.",
+    "answer": false
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أريدُ أن أكونَ طبيباً عندما أكبر، فأنا:",
+    "options": [
+     {
+      "text": "أدرسُ بجدّ"
+     },
+     {
+      "text": "أتركُ دروسي"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-success-p2"
+   }
   },
   {
    "type": "question",
@@ -352,13 +922,6 @@
     "id": "g1ss2-success-what",
     "audio": "/lessons/1-social/g1t2/j0203.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف سأكونُ ناجحاً في حياتي؟\nأقرأُ قصصاً مفيدةً وقيّمة.\nأنظّمُ وقتي.\nأكونُ نشيطاً، وأستمعُ جيّداً لمعلّمي.\nأشاركُ في الأنشطةِ الفنّيّة.\nأشاركُ في المسابقاتِ الرياضيّة.",
-   "title": "أُفَكِّرُ",
-   "emoji": "🌟",
-   "audio": "/lessons/1-social/g1t2/j0206.mp3"
   },
   {
    "type": "lab",
@@ -464,13 +1027,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "كي ننجح، لا بدَّ أن نعملَ بجدٍّ وإخلاص.",
-   "title": "أَسْتَنْتِجُ",
-   "emoji": "💪",
-   "audio": "/lessons/1-social/g1t2/j0216.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -567,22 +1123,6 @@
   },
   {
    "type": "say",
-   "text": "نشاط مع أهلك: ارسم شو بتحبّ تكون لمّا تكبر: طبيب؟ معلّم؟ مهندسة؟ احكيلهم عن حلمك!",
-   "title": "نَشَاطٌ مَنْزِلِيٌّ",
-   "emoji": "🏠",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0228.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو يا ناجح! بالجدّ والتعب رح تحقّق كل أحلامك.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🏆",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0229.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -595,6 +1135,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g1-social-t2-u4-04-success-pop0",
     "rounds": [
+     {
+      "q": "أريدُ أن أكونَ طبيباً عندما أكبر، فأنا:",
+      "options": [
+       "أدرسُ بجدّ",
+       "أتركُ دروسي"
+      ],
+      "answer": 0
+     },
      {
       "q": "كي ننجحَ نضعُ:",
       "options": [
@@ -629,6 +1177,39 @@
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-social-t2-u4-04-success-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "النجاحُ يحتاجُ إلى عملٍ وجِدّ",
+      "b": 0
+     },
+     {
+      "t": "مشاهدةُ التلفازِ طوالَ اليومِ تقودُ إلى النجاح",
+      "b": 1
+     },
+     {
+      "t": "أنامُ في الصفِّ كي أنجح.",
+      "b": 1
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
    }
   },
   {
@@ -713,5 +1294,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

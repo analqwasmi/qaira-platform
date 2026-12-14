@@ -15,74 +15,585 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: سورة الفاتحة (١–٤)",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: شكراً يا ربّ",
+   "shots": [
     {
-     "kind": "title",
-     "text": "سورة الفاتحة",
-     "say": "يلّا نتعرّف على سورة الفاتحة!",
-     "emoji": "🎬",
-     "dialect": "jo"
+     "set": "home",
+     "who": "boy",
+     "say": "ماما، الأكل كتير طيّب!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🍲",
+      "t": "شكراً يا ربّ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-03-fatiha-1-01"
     },
     {
-     "kind": "title",
-     "text": "أوّلُ سورة",
-     "say": "سورةُ الفاتحةِ أوّلُ سورةٍ في المصحف، نقرؤُها في كلِّ ركعة.",
-     "emoji": "🥇"
+     "set": "home",
+     "who": "dad",
+     "say": "طيب مين أعطانا هالنعمة؟ شو منقول؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-03-fatiha-1-02"
     },
     {
-     "kind": "title",
-     "text": "الحمدُ لله",
-     "say": "الحمدُ: الشكرُ للهِ تعالى على نِعَمِه الكثيرة.",
-     "emoji": "😊",
+     "set": "home",
+     "who": "girl",
+     "say": "الحمد لله! يعني شكراً لله.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🤲",
+      "t": "الحمدُ: الشكرُ للهِ تعالى"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-03-fatiha-1-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "صح. وفي سورة فيها الحمد لله، منقرأها بكل ركعة: سورة الفاتحة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "cheer"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-03-fatiha-1-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "سورة الفاتحة أوّل سورة بالمصحف. سمّيت هيك لأنّ القرآن افتُتح فيها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
      "stop": {
-      "id": "g1is1-fatiha1-v1",
       "type": "choice",
-      "prompt": "معنى «الحمد»:",
+      "prompt": "أيُّ سورةٍ هي أوّلُ سورةٍ في المصحف؟",
       "options": [
        {
-        "text": "الشُّكْرُ لِلَّهِ"
+        "text": "الفاتحة"
        },
        {
-        "text": "اللَّعِبُ"
+        "text": "العصر"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g1is1-fatiha1-f1"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "سورةُ الفاتحة: أوّلُ سورةٍ في المصحف",
+       "افتُتحَ بها القرآنُ الكريم"
+      ],
+      "e": "📖"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-03-fatiha-1-05"
     },
     {
-     "kind": "title",
-     "text": "ربُّ العالمين",
-     "say": "العالمين: جميعُ المخلوقات، واللهُ خالقُها ومالكُها.",
-     "emoji": "🌍"
+     "set": "class",
+     "who": "teacher",
+     "say": "أوّل آية فيها البسملة. والرحمن والرحيم اسمين من أسماء الله الحسنى.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "mushaf",
+      "name": "الفاتحة",
+      "ayahs": [
+       {
+        "n": 1,
+        "t": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"
+       }
+      ],
+      "words": [],
+      "info": [
+       [
+        "1️⃣",
+        "البسملةُ أوّلُ آيةٍ في الفاتحة"
+       ],
+       [
+        "💚",
+        "الرحمنُ والرحيمُ من أسماءِ اللهِ الحسنى"
+       ]
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-03-fatiha-1-06"
     },
     {
-     "kind": "title",
-     "text": "يومُ الدين",
-     "say": "يومُ الدين: يومُ القيامة.",
-     "emoji": "⚖️",
+     "set": "class",
+     "who": "teacher",
+     "say": "الحمد: الشكر لله. والعالمين: كل المخلوقات، والله خالقها ومالكها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
      "stop": {
-      "id": "g1is1-fatiha1-v2",
       "type": "choice",
-      "prompt": "معنى «يوم الدين»:",
+      "prompt": "معنى «العالمين»:",
       "options": [
        {
-        "text": "يَوْمُ الْقِيَامَةِ"
+        "text": "جميعُ المخلوقات"
        },
        {
-        "text": "يَوْمُ الْعِيدِ"
+        "text": "الناسُ فقط"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g1is1-fatiha1-f2"
+     },
+     "prop": {
+      "kind": "mushaf",
+      "name": "الفاتحة",
+      "ayahs": [
+       {
+        "n": 2,
+        "t": "ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ"
+       }
+      ],
+      "words": [
+       {
+        "w": "ٱلۡحَمۡدُ",
+        "m": "الشّكرُ للهِ تعالى",
+        "n": 2
+       },
+       {
+        "w": "ٱلۡعَٰلَمِينَ",
+        "m": "جميعُ المخلوقات",
+        "n": 2
+       }
+      ],
+      "info": []
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-03-fatiha-1-07"
     },
     {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "برافو! يلّا نسمع الآيات ونردّدها.",
-     "emoji": "👏",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "الله خلق الكون وكل اللي فيه: الإنسان، والحيوان، والنبات، والجماد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 9,
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🧒",
+        "t": "الإنسان"
+       },
+       {
+        "e": "🐄",
+        "t": "الحيوان"
+       },
+       {
+        "e": "🌳",
+        "t": "النبات"
+       },
+       {
+        "e": "🪨",
+        "t": "الجماد"
+       }
+      ],
+      "cols": 4,
+      "title": "اللهُ خالقُ الكون"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-03-fatiha-1-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والله رحمن رحيم: بيرحم كل مخلوقاته. وهو مالك كل إشي، ومالك يوم الدين، يعني يوم القيامة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 11,
+     "stop": {
+      "type": "choice",
+      "prompt": "معنى «يومِ الدين»:",
+      "options": [
+       {
+        "text": "يومُ القيامة"
+       },
+       {
+        "text": "يومُ الجمعة"
+       }
+      ],
+      "answer": 0,
+      "id": "g1is1-fatiha1-f3"
+     },
+     "prop": {
+      "kind": "mushaf",
+      "name": "الفاتحة",
+      "ayahs": [
+       {
+        "n": 3,
+        "t": "ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"
+       },
+       {
+        "n": 4,
+        "t": "مَٰلِكِ يَوۡمِ ٱلدِّينِ"
+       }
+      ],
+      "words": [
+       {
+        "w": "يَوۡمِ ٱلدِّينِ",
+        "m": "يومُ القيامة",
+        "n": 4
+       }
+      ],
+      "info": []
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-03-fatiha-1-09"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "مِس، ولمّا ينزل المطر شو منقول؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-03-fatiha-1-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منقول الحمد لله! منشكر الله دايماً على نعمه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌧️",
+      "t": "نشكرُ اللهَ على نعمةِ المطر"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-03-fatiha-1-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وانتبهوا: الصلاة ما بتصحّ إلّا بقراءة الفاتحة بكل ركعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "لا تصحُّ الصلاةُ إلّا بقراءةِ الفاتحة",
+       "نقرؤُها في كلِّ ركعة"
+      ],
+      "e": "🧎"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-03-fatiha-1-12"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "بابا، رح أحفظ أوّل أربع آيات من الفاتحة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📖",
+      "t": "أحفظُ سورةَ الفاتحة (١–٤)"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-03-fatiha-1-13"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "الله يحفظك. وكل ما نشوف نعمة، منقول: الحمد لله.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "cheer"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-03-fatiha-1-14"
     }
    ]
   },
@@ -276,16 +787,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "أشكرُ اللهَ تعالى مالكَ كلِّ شيءٍ على نِعَمِه الكثيرة، ورحمتِه بخلقِه.",
-   "title": "الْفِكْرَةُ الرَّئِيسَةُ",
-   "emoji": "💡"
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "الرحمنُ والرحيمُ…",
+    "options": [
+     {
+      "text": "اسمانِ من أسماءِ اللهِ الحسنى"
+     },
+     {
+      "text": "اسمانِ لسورتين"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is1-fatiha1-p1"
+   }
   },
   {
-   "type": "say",
-   "text": "سورةُ الفاتحةِ أوّلُ سورةٍ في ترتيبِ المصحفِ الشريف، وسُمّيتْ بذلك لأنّ القرآنَ الكريمَ افتُتحَ بها.",
-   "title": "أَوَّلُ سُورَةٍ",
-   "emoji": "🥇"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1is1-fatiha1-p2",
+    "prompt": "البسملةُ أوّلُ آيةٍ في سورةِ الفاتحة",
+    "answer": true
+   }
   },
   {
    "type": "quran",
@@ -318,12 +843,6 @@
    "bismillah": false
   },
   {
-   "type": "say",
-   "text": "الْحَمْدُ: الشّكرُ للهِ تعالى.\nالْعَالَمِينَ: جميعُ المخلوقات.\nيَوْمِ الدِّينِ: يومُ القيامة.",
-   "title": "الْمُفْرَدَاتُ وَالتَّرَاكِيبُ",
-   "emoji": "📚"
-  },
-  {
    "type": "question",
    "q": {
     "type": "match",
@@ -346,12 +865,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "يقرأُ المسلمُ البسملةَ عندَ بدايةِ قراءةِ القرآنِ الكريم. والبسملةُ أوّلُ آيةٍ من آياتِ سورةِ الفاتحة. والرحمنُ والرحيمُ اسمانِ من أسماءِ اللهِ تعالى الحسنى.",
-   "title": "الْبَسْمَلَةُ",
-   "emoji": "🤲"
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -370,12 +883,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "نشكرُ اللهَ تعالى دائماً على نِعَمِه بقول: الحمدُ لله. واللهُ تعالى خالقُ الكونِ وما فيه من إنسانٍ وحيوانٍ ونباتٍ وجماد.",
-   "title": "نَحْمَدُ اللهَ",
-   "emoji": "😊"
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -391,12 +898,6 @@
     "answer": 0,
     "id": "g1is1-fatiha1-rain"
    }
-  },
-  {
-   "type": "say",
-   "text": "اللهُ تعالى يرحمُ مخلوقاتِه جميعَها، وهو مالكُ كلِّ شيء. ولا تصحُّ الصلاةُ إلّا بقراءةِ سورةِ الفاتحةِ في كلِّ ركعة.",
-   "title": "اللهُ الرَّحْمَنُ الرَّحِيمُ",
-   "emoji": "🌧️"
   },
   {
    "type": "question",
@@ -612,19 +1113,6 @@
   },
   {
    "type": "say",
-   "text": "أحمدُ اللهَ تعالى دائماً على نِعَمِه، وأؤمنُ بأنّ اللهَ تعالى خالقُ كلِّ شيءٍ ومالكُه.",
-   "title": "أَسْمُو بِقِيَمِي",
-   "emoji": "🏆"
-  },
-  {
-   "type": "say",
-   "text": "برافو عليك! حفظت أوّل أربع آيات من سورة الفاتحة. الدرس الجاي بنكمّلها!",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -735,5 +1223,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

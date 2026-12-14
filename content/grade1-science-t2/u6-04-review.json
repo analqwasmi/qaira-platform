@@ -16,106 +16,509 @@
    "audio": "/lessons/1-science/g1t2/s0619.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: مراجعة المادّة في عالمنا",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: شنطةُ ماما الجلد",
+   "shots": [
     {
-     "kind": "title",
-     "text": "كيف تُصنَع الحقائب؟",
-     "say": "يلّا نشوف كيف بتنصنع الشنطة ونراجع الوحدة!",
-     "emoji": "🎬",
+     "set": "home",
+     "who": "girl",
+     "say": "ماما، شنطتك الجديدة حلوة! من شو معمولة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "👜",
+      "t": "حقيبةٌ جلديّة"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-science/g1t2/s0620.mp3"
+     "id": "fm-g1-science-t2-u6-04-review-01"
     },
     {
-     "kind": "title",
-     "text": "جلد طبيعيّ",
-     "say": "تُجهَّزُ الجلودُ من الحيواناتِ مثلَ الأبقار.",
-     "emoji": "🐄",
-     "audio": "/lessons/1-science/g1t2/s0621.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "القصّ والخياطة",
-     "say": "يقصُّ العمّالُ الجلد، ثمّ يخيطونَه بالآلة، فتصبحُ حقيبةً جاهزة.",
-     "emoji": "✂️",
+     "set": "home",
+     "who": "mom",
+     "say": "من الجلد. بيجهّزوا جلود البقر، بيقصّها العمّال، بتخيّطها الماكينة، وبتصير شنطة جاهزة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
      "stop": {
-      "id": "g1sc2-review6-v1",
       "type": "choice",
-      "prompt": "ماذا يفعلُ العمّالُ بالجلد؟",
+      "prompt": "من أينَ يأتي جلدُ الحقيبة؟",
       "options": [
        {
-        "text": "يَقُصُّونَهُ وَيَخِيطُونَهُ",
-        "audio": "/lessons/1-science/g1t2/s0626.mp3"
+        "text": "من الأبقار"
        },
        {
-        "text": "يَطْبُخُونَهُ",
-        "audio": "/lessons/1-science/g1t2/s0627.mp3"
+        "text": "من الرمل"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-science/g1t2/s0625.mp3"
+      "id": "g1sc2-rv6-f1"
      },
-     "audio": "/lessons/1-science/g1t2/s0622.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "🧱",
-       "text": "صُلْبَةٌ"
-      },
-      {
-       "emoji": "🧃",
-       "text": "سَائِلَةٌ"
-      },
-      {
-       "emoji": "🎈",
-       "text": "غَازِيَّةٌ"
-      }
-     ],
-     "say": "حالاتُ المادّة: صلبة، وسائلة، وغازيّة.",
-     "stop": {
-      "id": "g1sc2-review6-v2",
-      "type": "choice",
-      "prompt": "الحليبُ مادّة:",
-      "options": [
+     "prop": {
+      "kind": "cards",
+      "items": [
        {
-        "text": "سَائِلَةٌ",
-        "audio": "/lessons/1-science/g1t2/s0581.mp3"
+        "e": "🐄",
+        "t": "جلودُ الأبقار",
+        "s": "تُجهَّز"
        },
        {
-        "text": "غَازِيَّةٌ",
-        "audio": "/lessons/1-science/g1t2/s0584.mp3"
+        "e": "✂️",
+        "t": "يقصُّها العمّال"
+       },
+       {
+        "e": "🧵",
+        "t": "تخيطُها الآلة"
+       },
+       {
+        "e": "👜",
+        "t": "حقيبةٌ جاهزة"
+       }
+      ],
+      "cols": 4,
+      "title": "كيفَ تُصنعُ الحقيبةُ الجلديّة؟"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u6-04-review-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "نراجع: المواد طبيعيّة أو مصنّعة. والمادّة صلبة، أو سائلة، أو غازيّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "مراجعةُ الوحدة",
+       "طبيعيّةٌ أو مصنّعة",
+       "صلبةٌ · سائلةٌ · غازيّة"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u6-04-review-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "جذوع الشجر مادّة طبيعيّة. والمي سائلة. وبالون الهوا الساخن فيه غاز. والمظلّة ما بينفذ منها المي، والمنديل الورقي بيمتصّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 17,
+     "stop": {
+      "type": "choice",
+      "prompt": "نستخدمُ المناديلَ الورقيّةَ لأنّها…",
+      "options": [
+       {
+        "text": "تمتصُّ السوائل"
+       },
+       {
+        "text": "لا ينفذُ منها الماء"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-science/g1t2/s0628.mp3"
+      "id": "g1sc2-rv6-f2"
      },
-     "audio": "/lessons/1-science/g1t2/s0623.mp3"
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🪵",
+        "t": "جذوعُ الأشجار",
+        "s": "مادّةٌ طبيعيّة"
+       },
+       {
+        "e": "💧",
+        "t": "الماء",
+        "s": "سائل"
+       },
+       {
+        "e": "🎈",
+        "t": "منطادُ الهواءِ الساخن",
+        "s": "فيه غاز"
+       },
+       {
+        "e": "☂️",
+        "t": "المظلّة",
+        "s": "لا ينفذُ منها الماء"
+       },
+       {
+        "e": "🧻",
+        "t": "المناديلُ الورقيّة",
+        "s": "تمتصُّ السوائل"
+       }
+      ],
+      "cols": 3
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u6-04-review-04"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "المخدّة والريش ناعمين، وورق الزجاج خشن. والقلم صلب قاسي، بس المعجون وبلوزة القطن طريّين.",
+     "cast": [
       {
-       "emoji": "🌳",
-       "text": "طَبِيعِيَّةٌ"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🏭",
-       "text": "صِنَاعِيَّةٌ"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
-     "say": "والموادُّ طبيعيّةٌ أو صناعيّة.",
-     "audio": "/lessons/1-science/g1t2/s0624.mp3"
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "ملمسُ ورقِ الزجاج…",
+      "options": [
+       {
+        "text": "خشن"
+       },
+       {
+        "text": "ناعم"
+       }
+      ],
+      "answer": 0,
+      "id": "g1sc2-rv6-f3"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🪶",
+        "t": "ناعم / طريّ"
+       },
+       {
+        "e": "🪨",
+        "t": "خشن / قاسٍ"
+       }
+      ],
+      "items": [
+       {
+        "e": "🛏️",
+        "t": "الوسادة",
+        "b": 0
+       },
+       {
+        "e": "🪶",
+        "t": "الريشة",
+        "b": 0
+       },
+       {
+        "e": "📜",
+        "t": "ورقُ الزجاج",
+        "b": 1
+       },
+       {
+        "e": "✏️",
+        "t": "قلمُ الرصاص",
+        "b": 1
+       },
+       {
+        "e": "🟣",
+        "t": "المعجون",
+        "b": 0
+       },
+       {
+        "e": "👕",
+        "t": "قميصُ القطن",
+        "b": 0
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u6-04-review-05"
     },
     {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "برافو! يلّا نحلّ أسئلة المراجعة.",
-     "emoji": "👏",
+     "set": "class",
+     "who": "boy",
+     "say": "والمي والشامبو بيتغيّر شكلهم، حسب الإناء!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "💧",
+        "t": "ماء"
+       },
+       {
+        "e": "🧴",
+        "t": "شامبو"
+       }
+      ]
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-science/g1t2/s0128.mp3"
+     "id": "fm-g1-science-t2-u6-04-review-06"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "والبالون بيكبر لمّا ننفخ فيه هوا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "الماءُ والشامبو يتغيّرُ شكلُهما لأنّهما…",
+      "options": [
+       {
+        "text": "سائلان"
+       },
+       {
+        "text": "صلبان"
+       }
+      ],
+      "answer": 0,
+      "id": "g1sc2-rv6-f4"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u6-04-review-07"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "يلّا اجمعوا أغراض من البيت: بلاستيك، وخشب، وحديد، وزجاج.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🥤",
+        "t": "بلاستيك"
+       },
+       {
+        "e": "🪵",
+        "t": "خشب"
+       },
+       {
+        "e": "🔩",
+        "t": "حديد"
+       },
+       {
+        "e": "🪟",
+        "t": "زجاج"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u6-04-review-08"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "رح أصنّفهم، وبكرا بقارن مع صحابي بالصف!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u6-04-review-09"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وشنطة ماما: مادّة مصنّعة من مادّة طبيعيّة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u6-04-review-10"
     }
    ]
   },
@@ -284,11 +687,18 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "تتغيّرُ الموادُّ الطبيعيّةُ بعدَ تصنيعِها؛ فالحقيبةُ قد يكونُ مصدرُها من الحيواناتِ مثلَ الأبقار. وتمرُّ صناعةُ الحقائبِ بمراحلَ متتالية: حيثُ تُجهَّزُ الجلودُ مسبقاً، ثمّ يقصُّ العمّالُ الجلد، ومن ثَمَّ يستخدمونَ الآلةَ لخياطةِ الجلدِ لتصبحَ حقيبةً جاهزةً للاستخدام.",
-   "title": "الْإِثْرَاءُ وَالتَّوَسُّعُ",
-   "emoji": "🐄",
-   "audio": "/lessons/1-science/g1t2/s0629.mp3"
+   "type": "question",
+   "q": {
+    "type": "order",
+    "id": "g1sc2-rv6-p1",
+    "prompt": "رتّبْ مراحلَ صنعِ الحقيبةِ الجلديّة",
+    "items": [
+     "🐄 تجهيزُ جلودِ الأبقار",
+     "✂️ يقصُّها العمّال",
+     "🧵 تخيطُها الآلة",
+     "👜 حقيبةٌ جاهزة"
+    ]
+   }
   },
   {
    "type": "question",
@@ -583,22 +993,6 @@
   },
   {
    "type": "say",
-   "text": "نشاط مع أهلك: اجمعوا أشياء مصنوعة من بلاستيك وخشب وحديد وزجاج، وصنّفوها حسب المادّة، وقارن نتائجك مع زملائك.",
-   "title": "تَقْوِيمُ الْأَدَاءِ: الْأَشْيَاءُ الْمُخْتَلِفَةُ",
-   "emoji": "♻️",
-   "dialect": "jo",
-   "audio": "/lessons/1-science/g1t2/s0665.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو عليك! خلّصت كتاب العلوم للفصل الثاني كلّه. إنت عالِم حقيقي!",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🏆",
-   "dialect": "jo",
-   "audio": "/lessons/1-science/g1t2/s0666.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -768,5 +1162,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

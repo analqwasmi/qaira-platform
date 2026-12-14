@@ -16,90 +16,610 @@
    "audio": "/lessons/1-arabic/g1t2/b1797.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: أنتَ وأنتِ",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: لعبةُ المهن",
+   "shots": [
     {
-     "kind": "title",
-     "text": "أنتَ وأنتِ",
-     "say": "يلّا نتعرّف على أنتَ وأنتِ!",
-     "emoji": "🎬",
+     "set": "home",
+     "who": "girl",
+     "say": "يلّا نلعب لعبة المهن! أنا مذيعة، وإنت مهندس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🎙️",
+        "t": "مُذِيعَةٌ"
+       },
+       {
+        "e": "👷",
+        "t": "مُهَنْدِسٌ"
+       }
+      ]
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-arabic/g1t2/b1798.mp3"
+     "id": "fm-g1-arabic-t2-u9-06-language-01"
     },
     {
-     "kind": "word",
-     "emoji": "👦",
-     "text": "أَنْتَ",
-     "say": "أنتَ: للولد. التاءُ مفتوحة.",
-     "hl": "تَ",
-     "audio": "/lessons/1-arabic/g1t2/b1799.mp3"
+     "set": "home",
+     "who": "boy",
+     "say": "أَنْتَ مُذِيعَةٌ نَشِيطَةٌ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dialect": "fu",
+     "cam": "two",
+     "at": 535.0,
+     "id": "fm-g1-arabic-t2-u9-06-language-02"
     },
     {
-     "kind": "word",
-     "emoji": "👧",
-     "text": "أَنْتِ",
-     "say": "أنتِ: للبنت. التاءُ مكسورة.",
-     "hl": "تِ",
+     "set": "home",
+     "who": "girl",
+     "say": "لا يا سامي! أنا بنت، بتقلّي: أنتِ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u9-06-language-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "صح. مع الولد منقول «أنتَ» بفتحة عالتاء، ومع البنت «أنتِ» بكسرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u9-06-language-04"
+    },
+    {
+     "set": "home",
+     "say": "أَنْتَ نَشِيطٌ. أَنْتِ نَشِيطَةٌ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 5,
      "stop": {
-      "id": "g1ar2-lang9-v1",
       "type": "choice",
       "prompt": "ما حركةُ التاء في «أَنْتِ»؟",
       "options": [
        {
-        "text": "الْكَسْرَةُ",
-        "audio": "/lessons/1-arabic/g1t2/b1805.mp3"
+        "text": "الكسرة"
        },
        {
-        "text": "الْفَتْحَةُ",
-        "audio": "/lessons/1-arabic/g1t2/b1806.mp3"
+        "text": "الفتحة"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-arabic/g1t2/b1804.mp3"
+      "id": "g1ar2-u9-06-f1"
      },
-     "audio": "/lessons/1-arabic/g1t2/b1800.mp3"
+     "prop": {
+      "kind": "tale",
+      "bg": "school",
+      "items": [
+       {
+        "e": "👦",
+        "x": 600,
+        "y": 600,
+        "s": 100,
+        "m": "bounce",
+        "a": 0.02,
+        "n": "أَنْتَ"
+       },
+       {
+        "e": "🏃",
+        "x": 760,
+        "y": 620,
+        "s": 70,
+        "m": "pop",
+        "a": 0.1
+       },
+       {
+        "e": "👧",
+        "x": 1000,
+        "y": 600,
+        "s": 100,
+        "m": "bounce",
+        "a": 0.5,
+        "n": "أَنْتِ"
+       },
+       {
+        "e": "🏃‍♀️",
+        "x": 1160,
+        "y": 620,
+        "s": 70,
+        "m": "pop",
+        "a": 0.55
+       }
+      ],
+      "cap": "أنتَ، أنتِ"
+     },
+     "dialect": "fu",
+     "id": "fm-g1-arabic-t2-u9-06-language-05"
     },
     {
-     "kind": "word",
-     "emoji": "🏃",
-     "text": "أَنْتَ نَشِيطٌ",
-     "say": "أنتَ نشيطٌ.",
-     "hl": "أَنْتَ",
-     "audio": "/lessons/1-arabic/g1t2/b1801.mp3"
-    },
-    {
-     "kind": "word",
-     "emoji": "🏃‍♀️",
-     "text": "أَنْتِ نَشِيطَةٌ",
-     "say": "أنتِ نشيطةٌ.",
-     "hl": "أَنْتِ",
+     "set": "home",
+     "who": "mom",
+     "say": "ومع البنت الكلمة بتاخد تاء مربوطة: أنتَ نشيطٌ، أنتِ نشيطةٌ. أنتَ قويٌّ، أنتِ قويّةٌ. أنتَ مريضٌ، أنتِ مريضةٌ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
      "stop": {
-      "id": "g1ar2-lang9-v2",
       "type": "choice",
-      "prompt": "أَنْتِ ___",
+      "prompt": "أَنْتَ قَوِيٌّ. أَنْتِ ___",
       "options": [
        {
-        "text": "نَشِيطَةٌ",
-        "audio": "/lessons/1-arabic/g1t2/b1808.mp3"
+        "text": "قَوِيَّةٌ"
        },
        {
-        "text": "نَشِيطٌ",
-        "audio": "/lessons/1-arabic/g1t2/b1809.mp3"
+        "text": "قَوِيٌّ"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-arabic/g1t2/b1807.mp3"
+      "id": "g1ar2-u9-06-f2"
      },
-     "audio": "/lessons/1-arabic/g1t2/b1802.mp3"
+     "prop": {
+      "kind": "conj",
+      "rows": [
+       {
+        "p": "أَنْتَ",
+        "v": "نَشِيطٌ",
+        "e": "👦"
+       },
+       {
+        "p": "أَنْتِ",
+        "v": "نَشِيطَةٌ",
+        "end": "ةٌ",
+        "e": "👧"
+       },
+       {
+        "p": "أَنْتَ",
+        "v": "قَوِيٌّ",
+        "e": "👦"
+       },
+       {
+        "p": "أَنْتِ",
+        "v": "قَوِيَّةٌ",
+        "end": "ةٌ",
+        "e": "👧"
+       },
+       {
+        "p": "أَنْتَ",
+        "v": "مَرِيضٌ",
+        "e": "👦"
+       },
+       {
+        "p": "أَنْتِ",
+        "v": "مَرِيضَةٌ",
+        "end": "ةٌ",
+        "e": "👧"
+       }
+      ],
+      "title": "أنتَ، أنتِ"
+     },
+     "dialect": "jo",
+     "dur": 14,
+     "id": "fm-g1-arabic-t2-u9-06-language-06"
     },
     {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "برافو! يلّا نحكي جمل فيها أنتَ وأنتِ.",
-     "emoji": "👏",
+     "set": "home",
+     "who": "girl",
+     "say": "يلّا أفرز: مهندس بارع، ونجّار ماهر، وذكي مع «أنتَ». ومذيعة نشيطة، وممرّضة مخلصة، ومهذّبة مع «أنتِ».",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "___ سعيدةٌ.",
+      "options": [
+       {
+        "text": "أنتِ"
+       },
+       {
+        "text": "أنتَ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar2-u9-06-f3"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "👦",
+        "t": "أَنْتَ"
+       },
+       {
+        "e": "👧",
+        "t": "أَنْتِ"
+       }
+      ],
+      "items": [
+       {
+        "e": "👷",
+        "t": "مُهَنْدِسٌ بَارِعٌ",
+        "b": 0
+       },
+       {
+        "e": "🪚",
+        "t": "نَجَّارٌ مَاهِرٌ",
+        "b": 0
+       },
+       {
+        "e": "🧠",
+        "t": "ذَكِيٌّ",
+        "b": 0
+       },
+       {
+        "e": "🎙️",
+        "t": "مُذِيعَةٌ نَشِيطَةٌ",
+        "b": 1
+       },
+       {
+        "e": "👩‍⚕️",
+        "t": "مُمَرِّضَةٌ مُخْلِصَةٌ",
+        "b": 1
+       },
+       {
+        "e": "🎀",
+        "t": "مُهَذَّبَةٌ",
+        "b": 1
+       }
+      ],
+      "title": "أنتَ أم أنتِ؟"
+     },
+     "dur": 13,
      "dialect": "jo",
-     "audio": "/lessons/1-arabic/g1t2/b1803.mp3"
+     "id": "fm-g1-arabic-t2-u9-06-language-07"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "أَنْتِ مُذِيعَةٌ نَشِيطَةٌ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dialect": "fu",
+     "cam": "two",
+     "at": 535.0,
+     "id": "fm-g1-arabic-t2-u9-06-language-08"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وَأَنْتَ مُهَنْدِسٌ بَارِعٌ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dialect": "fu",
+     "cam": "two",
+     "at": 535.0,
+     "id": "fm-g1-arabic-t2-u9-06-language-09"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "هلّق لعبة الاتّجاهات: راشد بدّه يوصل لمكان. مشى خطوتين نحو اليمين، وبعدين خطوتين نحو الأعلى.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u9-06-language-10"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "خطوتين يمين، وخطوتين لفوق... ووصل! والعكس: ضدّ اليمين اليسار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ضدُّ اليمين:",
+      "options": [
+       {
+        "text": "اليسار"
+       },
+       {
+        "text": "الأعلى"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar2-u9-06-f4"
+     },
+     "prop": {
+      "kind": "path",
+      "items": [
+       {
+        "e": "➡️",
+        "t": "خُطْوَتَيْنِ نَحْوَ الْيَمِينِ"
+       },
+       {
+        "e": "⬆️",
+        "t": "خُطْوَتَيْنِ نَحْوَ الْأَعْلَى"
+       },
+       {
+        "e": "🏁",
+        "t": "وَصَلَ رَاشِدٌ"
+       }
+      ],
+      "title": "هيّا نلعب: أينَ وصلَ راشد؟"
+     },
+     "dur": 10,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u9-06-language-11"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "برافو! أنتَ بطل يا سامي، وأنتِ بطلة يا ليان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u9-06-language-12"
     }
    ]
   },
@@ -271,12 +791,27 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "أَنْتَ نَشِيطٌ.     أَنْتِ نَشِيطَةٌ.",
-   "title": "أَنْتَ ، أَنْتِ",
-   "emoji": "🏃",
-   "say": "أنتَ نشيطٌ. أنتِ نشيطةٌ.",
-   "audio": "/lessons/1-arabic/g1t2/b1810.mp3"
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "id": "g1ar2-u9-06-say",
+    "prompt": "أمدحُ صديقي وصديقتي",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "أَنْتَ عَازِفٌ مَاهِرٌ.",
+      "e": "🎵"
+     },
+     {
+      "t": "أَنْتِ رَسَّامَةٌ مُبْدِعَةٌ.",
+      "e": "🎨"
+     },
+     {
+      "t": "أَنْتِ نَشِيطَةٌ.",
+      "e": "🏃"
+     }
+    ]
+   }
   },
   {
    "type": "question",
@@ -468,22 +1003,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "هلّق دورك: احكِ جمل مع صحابك فيها «أنتَ» و«أنتِ». مثلاً: أنتَ عازف ماهر، أنتِ رسّامة مبدعة.",
-   "title": "أُعَبِّرُ شَفَوِيًّا",
-   "emoji": "🗣️",
-   "dialect": "jo",
-   "audio": "/lessons/1-arabic/g1t2/b1825.mp3"
-  },
-  {
-   "type": "say",
-   "text": "يلّا نلعب! راشد بدّه يوصل لمكان. اسمع التعليمات واعرف وين وصل.",
-   "title": "هَيَّا نَلْعَبُ",
-   "emoji": "🧭",
-   "dialect": "jo",
-   "audio": "/lessons/1-arabic/g1t2/b1826.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -544,14 +1063,6 @@
     "id": "g1ar2-lang9-dir-3",
     "audio": "/lessons/1-arabic/g1t2/b1829.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "برافو عليك! صرت تحكي مع صحابك بـ«أنتَ» و«أنتِ» صحّ.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-arabic/g1t2/b1832.mp3"
   },
   {
    "type": "say",
@@ -647,14 +1158,6 @@
      {
       "t": "أَنْتِ",
       "e": "👧"
-     },
-     {
-      "t": "أَنْتَ نَشِيطٌ",
-      "e": "🏃"
-     },
-     {
-      "t": "أَنْتِ نَشِيطَةٌ",
-      "e": "🏃‍♀️"
      }
     ],
     "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
@@ -725,5 +1228,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

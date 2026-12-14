@@ -15,80 +15,511 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: كتابي القرآن الكريم",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: صندوقُ الكنز",
+   "shots": [
     {
-     "kind": "title",
-     "text": "كتابي القرآن",
-     "say": "يلّا نتعرّف على أغلى كتاب!",
-     "emoji": "🎬",
-     "dialect": "jo"
-    },
-    {
-     "kind": "title",
-     "text": "كتابُ الله",
-     "say": "القرآنُ الكريمُ كتابُ اللهِ تعالى، أنزلَهُ على سيّدِنا محمّدٍ ﷺ.",
-     "emoji": "📖",
-     "stop": {
-      "id": "g1is1-quran-v1",
-      "type": "choice",
-      "prompt": "القرآنُ الكريمُ هو…",
-      "options": [
-       {
-        "text": "كِتَابُ اللهِ"
-       },
-       {
-        "text": "كِتَابُ رَسْمٍ"
-       }
-      ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "title",
-     "text": "عشرُ حسنات",
-     "say": "مَن قرأَ حرفاً من القرآنِ الكريمِ فله عشرُ حسنات.",
-     "emoji": "⭐"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "boy",
+     "say": "لقيت صندوق الكنز اللي خبّاه بابا! يلّا نفتحه!",
+     "cast": [
       {
-       "emoji": "📖",
-       "text": "أَقْرَؤُهُ"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🧠",
-       "text": "أَتَعَلَّمُهُ"
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
       },
       {
-       "emoji": "📚",
-       "text": "أَضَعُهُ فِي مَكَانٍ نَظِيفٍ"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
-     "say": "أحافظُ على القرآنِ الكريم.",
-     "stop": {
-      "id": "g1is1-quran-v2",
-      "type": "choice",
-      "prompt": "أين أضعُ المصحف؟",
-      "options": [
-       {
-        "text": "فِي مَكَانٍ نَظِيفٍ"
-       },
-       {
-        "text": "عَلَى الْأَرْضِ"
-       }
-      ],
-      "answer": 0
-     }
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🧰",
+      "t": "صندوقُ الكنز"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-01-quran-01"
     },
     {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "برافو! يلّا نكمّل الدرس.",
-     "emoji": "👏",
-     "dialect": "jo"
+     "set": "home",
+     "who": "girl",
+     "say": "جوّاته… مصحف!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📗",
+      "t": "المصحفُ الشريف"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-01-quran-02"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "هاد أغلى كتاب بالدنيا: القرآن الكريم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-01-quran-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "القرآن الكريم كتاب الله تعالى، أنزله على سيّدنا محمّد صلّى الله عليه وسلّم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "stop": {
+      "type": "choice",
+      "prompt": "على مَن أنزلَ اللهُ تعالى القرآنَ الكريم؟",
+      "options": [
+       {
+        "text": "سيّدِنا محمّدٍ ﷺ"
+       },
+       {
+        "text": "معلّمِ المدرسة"
+       }
+      ],
+      "answer": 0,
+      "id": "g1is1-quran-f1"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "القرآنُ الكريمُ كتابُ اللهِ تعالى",
+       "أنزلَه على سيّدِنا محمّدٍ ﷺ"
+      ],
+      "e": "📖"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-01-quran-04"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "مِس، ليش منقرأ القرآن؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-01-quran-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "لنتعلّم ديننا، ولنرضي الله وناخد الثواب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 8,
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🕌",
+        "t": "أتعلّمُ ديني"
+       },
+       {
+        "e": "💚",
+        "t": "رضا اللهِ تعالى"
+       },
+       {
+        "e": "🎁",
+        "t": "الثواب"
+       }
+      ],
+      "cols": 3,
+      "title": "لماذا أقرأُ القرآن؟"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-01-quran-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وكل حرف منقرأه من القرآن، إلنا فيه عشر حسنات! كلمة قلم فيها تلات حروف، يعني تلاتين حسنة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "مَن قرأَ حرفاً من القرآنِ الكريمِ فله…",
+      "options": [
+       {
+        "text": "عشرُ حسنات"
+       },
+       {
+        "text": "ثلاثُ حسنات"
+       }
+      ],
+      "answer": 0,
+      "id": "g1is1-quran-f2"
+     },
+     "prop": {
+      "kind": "hasanat"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-01-quran-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وكيف منحافظ عليه؟ منقرأه، ومنتعلّم تلاوته، ومنعمل باللي فيه. وما منكتب فيه، ومنحطّه بمكان نظيف ومناسب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 13,
+     "stop": {
+      "type": "choice",
+      "prompt": "أينَ أضعُ المصحف؟",
+      "options": [
+       {
+        "text": "في مكانٍ نظيفٍ ومناسب"
+       },
+       {
+        "text": "على الأرض"
+       }
+      ],
+      "answer": 0,
+      "id": "g1is1-quran-f3"
+     },
+     "prop": {
+      "kind": "do",
+      "items": [
+       {
+        "e": "📖",
+        "t": "أقرأُ القرآنَ كلَّ يوم",
+        "ok": true
+       },
+       {
+        "e": "🖍️",
+        "t": "أكتبُ وألوّنُ في المصحف",
+        "ok": false
+       },
+       {
+        "e": "📚",
+        "t": "أضعُه على رفٍّ نظيف",
+        "ok": true
+       },
+       {
+        "e": "🗑️",
+        "t": "أتركُه على الأرض",
+        "ok": false
+       }
+      ],
+      "cols": 2,
+      "title": "أحافظُ على مصحفي"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-01-quran-08"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "مِس، وأنا بسمع القرآن من برنامج عالتلفون!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-01-quran-09"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "وأنا رح أتعلّم أقرأه صحّ مع المِس!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👩‍🏫",
+      "t": "أتعلّمُ تلاوتَه"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-01-quran-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "حلو كتير! ويلّا نقول الدعاء: اللهمّ اجعل القرآن ربيع قلوبنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🤲",
+      "t": "اللّهمَّ اجعلِ القرآنَ ربيعَ قلوبِنا"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-01-quran-11"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بابا، حطّينا المصحف على رفّ نظيف وعالي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📚",
+      "t": "مكانٌ نظيفٌ ومناسب"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-01-quran-12"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "برافو! وكل يوم منقرأ منه شوي، ولو آية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "cheer"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💚",
+      "t": "أحبُّ القرآنَ وأحافظُ عليه"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u2-01-quran-13"
     }
    ]
   },
@@ -282,16 +713,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "القرآنُ الكريمُ كتابُ اللهِ تعالى، علينا أن نتعلّمَه، ونقرأَه، ونحافظَ عليه.",
-   "title": "الْفِكْرَةُ الرَّئِيسَةُ",
-   "emoji": "💡"
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أقرأُ القرآنَ الكريمَ لأتعلّمَ…",
+    "options": [
+     {
+      "text": "ديني"
+     },
+     {
+      "text": "اللعب"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is1-quran-p1"
+   }
   },
   {
-   "type": "say",
-   "text": "القرآنُ الكريمُ هو كتابُ اللهِ تعالى، أنزلَهُ اللهُ تعالى على سيّدِنا محمّدٍ ﷺ.",
-   "title": "أَوَّلًا: مَا الْقُرْآنُ الْكَرِيمُ؟",
-   "emoji": "📖"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1is1-quran-p2",
+    "prompt": "أكتبُ اسمي على صفحاتِ المصحف",
+    "answer": false
+   }
   },
   {
    "type": "question",
@@ -328,12 +773,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "أقرأُ القرآنَ الكريمَ لأتعلّمَ ديني، وأحصلَ على رضا اللهِ تعالى وثوابِه. ومَن قرأَ حرفاً من القرآنِ الكريمِ فله عشرُ حسنات.",
-   "title": "لِمَاذَا أَقْرَأُ الْقُرْآنَ؟",
-   "emoji": "⭐"
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -349,12 +788,6 @@
     "answer": 0,
     "id": "g1is1-quran-reward"
    }
-  },
-  {
-   "type": "say",
-   "text": "أحافظُ على القرآنِ الكريمِ بأنْ أقرأَه، وأتعلّمَ تلاوتَه، وأعملَ بما جاءَ فيه. ولا أكتبُ فيه؛ احتراماً له، وأضعُه في مكانٍ نظيفٍ ومناسب.",
-   "title": "ثَانِيًا: أُحَافِظُ عَلَى الْقُرْآنِ",
-   "emoji": "🤲"
   },
   {
    "type": "lab",
@@ -447,19 +880,6 @@
   },
   {
    "type": "say",
-   "text": "أؤمنُ بأنّ القرآنَ الكريمَ كتابُ اللهِ تعالى، وأحبُّ القرآنَ الكريمَ وأحافظُ عليه.",
-   "title": "أَسْمُو بِقِيَمِي",
-   "emoji": "🏆"
-  },
-  {
-   "type": "say",
-   "text": "برافو عليك! القرآن كنزك. اقرأ منه كل يوم ولو آية!",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -472,6 +892,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g1-islamic-t1-u2-01-quran-pop0",
     "rounds": [
+     {
+      "q": "أقرأُ القرآنَ الكريمَ لأتعلّمَ…",
+      "options": [
+       "ديني",
+       "اللعب"
+      ],
+      "answer": 0
+     },
      {
       "q": "القرآنُ الكريمُ هو…",
       "options": [
@@ -503,17 +931,42 @@
        "الْعُلُومِ"
       ],
       "answer": 0
-     },
-     {
-      "q": "نزلَ القرآنُ الكريمُ على…",
-      "options": [
-       "سَيِّدِنَا مُحَمَّدٍ ﷺ",
-       "أَحْمَدَ"
-      ],
-      "answer": 0
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-islamic-t1-u2-01-quran-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "أقرأُ القرآنَ لأحصلَ على رضا اللهِ تعالى",
+      "b": 0
+     },
+     {
+      "t": "أكتبُ وألوّنُ في المصحف",
+      "b": 1
+     },
+     {
+      "t": "أكتبُ اسمي على صفحاتِ المصحف",
+      "b": 1
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
    }
   },
   {
@@ -577,5 +1030,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

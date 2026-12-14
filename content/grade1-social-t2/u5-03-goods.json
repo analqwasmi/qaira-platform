@@ -9,117 +9,667 @@
  "steps": [
   {
    "type": "say",
-   "text": "يا هلا! هاي الطفلة مريضة، والطبيبة عم تعتني فيها بالمستشفى. المستشفى خدمة! يلّا نتعرّف على السلع والخدمات.",
+   "text": "يا هلا! ليان مريضة وراحت عالمستشفى. يلّا نتعرّف على السلع والخدمات!",
    "title": "السِّلَعُ وَالْخِدْمَاتُ",
    "emoji": "🏥",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0417.mp3"
+   "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: السلع والخدمات",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: ليانُ مريضة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "السلع والخدمات",
-     "say": "يلّا نتعرّف على السلع والخدمات!",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-social/g1t2/j0418.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "mom",
+     "say": "ليان حرارتها عالية. يلّا عالمستشفى.",
+     "cast": [
       {
-       "emoji": "🥕",
-       "text": "خُضْرَاوَاتٌ"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "💊",
-       "text": "أَدْوِيَةٌ"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🧸",
-       "text": "أَلْعَابٌ"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
       }
      ],
-     "say": "السلعُ أشياءُ نحتاجُ إليها، وتكونُ مفيدةً لنا.",
-     "stop": {
-      "id": "g1ss2-goods-v1",
-      "type": "choice",
-      "prompt": "الأدويةُ:",
-      "options": [
-       {
-        "text": "سِلَعٌ",
-        "audio": "/lessons/1-social/g1t2/j0425.mp3"
-       },
-       {
-        "text": "خِدْمَاتٌ",
-        "audio": "/lessons/1-social/g1t2/j0426.mp3"
-       }
-      ],
-      "answer": 0,
-      "audio": "/lessons/1-social/g1t2/j0424.mp3"
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🤒",
+      "t": "ليانُ مريضة"
      },
-     "audio": "/lessons/1-social/g1t2/j0419.mp3"
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-03-goods-01"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "girl",
+     "say": "ماما، مين رح يعالجني؟",
+     "cast": [
       {
-       "emoji": "🏫",
-       "text": "تَعْلِيمِيَّةٌ"
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
       },
       {
-       "emoji": "🏥",
-       "text": "صِحِّيَّةٌ"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "👮",
-       "text": "أَمْنِيَّةٌ"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
-     "say": "والخدماتُ تقدّمُها الدولةُ لتسهيلِ حياتِنا.",
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-03-goods-02"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "الدكتورة بالمستشفى. والمستشفى خدمة صحّيّة، بتقدّمها الدولة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏥",
+      "t": "المستشفى: خدمةٌ صحّيّة"
+     },
      "stop": {
-      "id": "g1ss2-goods-v2",
       "type": "choice",
       "prompt": "المستشفى:",
       "options": [
        {
-        "text": "خِدْمَةٌ صِحِّيَّةٌ",
-        "audio": "/lessons/1-social/g1t2/j0428.mp3"
+        "text": "سلعةٌ نشتريها"
        },
        {
-        "text": "سِلْعَةٌ",
-        "audio": "/lessons/1-social/g1t2/j0429.mp3"
+        "text": "خدمةٌ صحّيّة"
+       }
+      ],
+      "answer": 1,
+      "id": "g1ss2-goods-f1"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-03-goods-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "الحمدلله صرتِ أحسن. هلّق منروح عالدكّان، منشتري دوا وأكل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "wave"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-03-goods-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "أهلاً! عنّا خضرا وفواكه، وخبز، وحليب، وألعاب، ودوا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-03-goods-05"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "هدول اسمهم سلع: أشياء منحتاجها، وبتكون مفيدة إلنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🛒",
+        "t": "السلع: Goods"
+       },
+       {
+        "e": "✅",
+        "t": "أشياءُ نحتاجُ إليها، ومفيدةٌ لنا"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "الخبزُ والحليب:",
+      "options": [
+       {
+        "text": "سلع"
+       },
+       {
+        "text": "خدمات"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-social/g1t2/j0427.mp3"
+      "id": "g1ss2-goods-f2"
      },
-     "audio": "/lessons/1-social/g1t2/j0420.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "الكهرباء والمواصلات",
-     "say": "ومن الخدماتِ الكهرباءُ والطرقُ والمواصلات.",
-     "emoji": "💡",
-     "audio": "/lessons/1-social/g1t2/j0421.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "وطني",
-     "say": "وطني الأردنُّ يوفّرُ لنا السلعَ والخدمات.",
-     "emoji": "🇯🇴",
-     "audio": "/lessons/1-social/g1t2/j0422.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "يلّا نصنّف!",
-     "emoji": "👏",
      "dialect": "jo",
-     "audio": "/lessons/1-social/g1t2/j0423.mp3"
+     "id": "fm-g1-social-t2-u5-03-goods-06"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "من السلع بوطنّا الأردن: الخضرا والفواكه، وألعاب الأطفال، والأدوية، والأجهزة الإلكترونيّة، والمخبوزات، والمواد الغذائيّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "dur": 17,
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🥕",
+        "t": "الخضراواتُ والفواكه"
+       },
+       {
+        "e": "🧸",
+        "t": "ألعابُ الأطفال"
+       },
+       {
+        "e": "💊",
+        "t": "الأدوية"
+       },
+       {
+        "e": "📱",
+        "t": "الأجهزةُ الإلكترونيّة"
+       },
+       {
+        "e": "🥖",
+        "t": "المخبوزات"
+       },
+       {
+        "e": "🍚",
+        "t": "الموادُّ الغذائيّة"
+       }
+      ],
+      "cols": 3,
+      "title": "من السلعِ في وطني الأردنّ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-03-goods-07"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "والحليب والأكل منحتاجهم كل يوم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🥛",
+      "t": "سلعٌ نستهلكُها كلَّ يوم"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-03-goods-08"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "والخدمات: هي اللي بتقدّمها الدولة للمواطنين، لتسهّل حياتهم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🏛️",
+        "t": "الخدمات: Services"
+       },
+       {
+        "e": "🤝",
+        "t": "تقدّمُها الدولةُ للمواطنينَ لتسهيلِ حياتِهم"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "تقدّمُ الخدماتِ للمواطنين:",
+      "options": [
+       {
+        "text": "البقالة"
+       },
+       {
+        "text": "الدولة"
+       }
+      ],
+      "answer": 1,
+      "id": "g1ss2-goods-f3"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-03-goods-09"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "ووطني الأردن بيوفّرلنا خدمات كتير: تعليميّة، وصحّيّة، وأمنيّة، والكهربا، وترفيهيّة، والمواصلات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
+     "prop": {
+      "kind": "hub",
+      "c": {
+       "e": "🇯🇴",
+       "t": "خدماتٌ يوفّرُها وطني"
+      },
+      "items": [
+       {
+        "e": "🏫",
+        "t": "تعليميّة",
+        "s": "المدرسة"
+       },
+       {
+        "e": "🚑",
+        "t": "صحّيّة",
+        "s": "المستشفى والإسعاف"
+       },
+       {
+        "e": "👮",
+        "t": "أمنيّة",
+        "s": "رجلُ الأمن"
+       },
+       {
+        "e": "💡",
+        "t": "الكهرباء"
+       },
+       {
+        "e": "🎡",
+        "t": "ترفيهيّة",
+        "s": "مدينةُ الألعاب"
+       },
+       {
+        "e": "🛣️",
+        "t": "المواصلات",
+        "s": "الطرقُ والجسور"
+       }
+      ],
+      "title": "الخدماتُ في وطني الأردنّ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-03-goods-10"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "يعني مدرستي خدمة تعليميّة، والكهربا خدمة كمان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-03-goods-11"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "يلّا نفرز: سلعة ولّا خدمة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "سيّارةُ الإسعاف:",
+      "options": [
+       {
+        "text": "خدمةٌ صحّيّة"
+       },
+       {
+        "text": "سلعةٌ نأكلُها"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ss2-goods-f4"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🛒",
+        "t": "سلع"
+       },
+       {
+        "e": "🏛️",
+        "t": "خدمات"
+       }
+      ],
+      "items": [
+       {
+        "e": "🥖",
+        "t": "المخبوزات",
+        "b": 0
+       },
+       {
+        "e": "🏫",
+        "t": "المدرسة",
+        "b": 1
+       },
+       {
+        "e": "💊",
+        "t": "الأدوية",
+        "b": 0
+       },
+       {
+        "e": "🚑",
+        "t": "سيّارةُ الإسعاف",
+        "b": 1
+       },
+       {
+        "e": "🧸",
+        "t": "ألعابُ الأطفال",
+        "b": 0
+       },
+       {
+        "e": "💡",
+        "t": "الكهرباء",
+        "b": 1
+       },
+       {
+        "e": "👮",
+        "t": "رجلُ الأمن",
+        "b": 1
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-03-goods-12"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ونشاطنا: بجمع صور تلات سلع وتلات خدمات من حيّنا، وبلزقها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🖼️",
+      "t": "٣ سلعٍ و٣ خدماتٍ من حيّي"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-03-goods-13"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ملخّص درسنا: السلع أشياء منحتاجها ومفيدة إلنا. والخدمات بتقدّمها الدولة لتسهّل حياتنا. ووطني الأردن بيوفّرلنا الاتنين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "السلع: أشياءُ نحتاجُ إليها، ومفيدةٌ لنا",
+       "الخدمات: تقدّمُها الدولةُ لتسهيلِ حياتِنا",
+       "وطني الأردنُّ يوفّرُ لنا السلعَ والخدمات"
+      ],
+      "e": "🛒"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-03-goods-14"
     }
    ]
   },
@@ -288,11 +838,31 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "يحتاجُ الإنسانُ إلى كثيرٍ من الأشياءِ في حياتِه.\nالسلع: Goods    الخدمات: Services",
-   "title": "الْفِكْرَةُ الرَّئِيسَةُ",
-   "emoji": "💡",
-   "audio": "/lessons/1-social/g1t2/j0430.mp3"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1ss2-goods-p1",
+    "prompt": "المدرسةُ خدمةٌ تعليميّة.",
+    "answer": true,
+    "audio": "/lessons/1-social/g1t2/j0443.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ألعابُ الأطفال:",
+    "options": [
+     {
+      "text": "سلع"
+     },
+     {
+      "text": "خدمات"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-goods-p2"
+   }
   },
   {
    "type": "question",
@@ -315,27 +885,6 @@
     "id": "g1ss2-goods-where",
     "audio": "/lessons/1-social/g1t2/j0431.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "السلع: الأشياءُ التي يحتاجُ إليها الإنسانُ وتكونُ مفيدةً له.\nالخدمات: ما تقدّمُه الدولةُ للمواطنينَ لتسهيلِ حياتِهم.",
-   "title": "أَسْتَنْتِجُ",
-   "emoji": "📋",
-   "audio": "/lessons/1-social/g1t2/j0434.mp3"
-  },
-  {
-   "type": "say",
-   "text": "من السلعِ في وطني الأردنّ: الخضراواتُ والفواكه، وألعابُ الأطفال، والأدوية، والأجهزةُ الإلكترونيّة، والمخبوزات، والموادُّ الغذائيّة.",
-   "title": "السِّلَعُ",
-   "emoji": "🛒",
-   "audio": "/lessons/1-social/g1t2/j0435.mp3"
-  },
-  {
-   "type": "say",
-   "text": "ومن الخدماتِ التي يوفّرُها وطني الأردنّ: الخدماتُ التعليميّة، والصحّيّة، والأمنيّة، والكهرباء، والترفيهيّة، والمواصلات.",
-   "title": "الْخِدْمَاتُ",
-   "emoji": "🏛️",
-   "audio": "/lessons/1-social/g1t2/j0436.mp3"
   },
   {
    "type": "lab",
@@ -577,22 +1126,6 @@
   },
   {
    "type": "say",
-   "text": "نشاط مع أهلك: اجمع صور ٣ سلع و٣ خدمات موجودة بالحيّ اللي ساكن فيه، والزقها.",
-   "title": "نَشَاطٌ مَنْزِلِيٌّ",
-   "emoji": "🏠",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0465.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو عليك! صرت تفرّق بين السلع والخدمات.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0466.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -605,6 +1138,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g1-social-t2-u5-03-goods-pop0",
     "rounds": [
+     {
+      "q": "ألعابُ الأطفال:",
+      "options": [
+       "سلع",
+       "خدمات"
+      ],
+      "answer": 0
+     },
      {
       "q": "إلى أين ذهبتِ الطفلةُ المريضة؟",
       "options": [
@@ -636,17 +1177,42 @@
        "خِدْمَةٌ"
       ],
       "answer": 0
-     },
-     {
-      "q": "المدرسةُ:",
-      "options": [
-       "خِدْمَةٌ تَعْلِيمِيَّةٌ",
-       "سِلْعَةٌ"
-      ],
-      "answer": 0
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-social-t2-u5-03-goods-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "المدرسةُ خدمةٌ تعليميّة.",
+      "b": 0
+     },
+     {
+      "t": "الكهرباءُ خدمةٌ تقدّمُها الدولة",
+      "b": 0
+     },
+     {
+      "t": "الأدويةُ من السلع",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
    }
   },
   {
@@ -731,5 +1297,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

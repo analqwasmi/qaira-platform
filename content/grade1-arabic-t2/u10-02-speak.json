@@ -16,88 +16,657 @@
    "audio": "/lessons/1-arabic/g1t2/b1901.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: رياضتي المفضّلة",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: نقاشٌ هادئ",
+   "shots": [
     {
-     "kind": "title",
-     "text": "رياضتي المفضّلة",
-     "say": "يلّا نتفرّج على زيد بطل السلّة!",
-     "emoji": "🎬",
+     "set": "class",
+     "who": "teacher",
+     "say": "شوفوا الصورة: ولاد بيلعبوا بكرة وسلّة. شو اسم هاي الرياضة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏀",
+      "t": "مَا اسْمُ الرِّيَاضَةِ؟"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-arabic/g1t2/b1902.mp3"
+     "id": "fm-g1-arabic-t2-u10-02-speak-01"
     },
     {
-     "kind": "title",
-     "text": "التدريب",
-     "say": "يَتَدَرَّبُ زَيْدٌ كُلَّ يَوْمٍ عَلَى رَمْيِ الْكُرَةِ فِي السَّلَّةِ.",
-     "emoji": "🏀",
+     "set": "class",
+     "who": "girl",
+     "say": "كرة السلّة! هاي رياضتي المفضّلة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u10-02-speak-02"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "لأ! كرة القدم أحلى! كرة القدم! كرة القدم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 410,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u10-02-speak-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شوي شوي! بالنقاش منضلّ هاديين، ما منصرّخ وما منعمل فوضى.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
      "stop": {
-      "id": "g1ar2-speak10-v1",
+      "type": "choice",
+      "prompt": "في أثناءِ المناقشة:",
+      "options": [
+       {
+        "text": "ألتزمُ الهدوء"
+       },
+       {
+        "text": "أصرخُ بصوتٍ عالٍ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar2-u10-02-f1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u10-02-speak-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يَتَدَرَّبُ زَيْدٌ كُلَّ يَوْمٍ عَلَى رَمْيِ الْكُرَةِ فِي السَّلَّةِ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 8,
+     "stop": {
       "type": "choice",
       "prompt": "على ماذا يتدرّبُ زيد؟",
       "options": [
        {
-        "emoji": "🏀",
-        "text": "كُرَةِ السَّلَّةِ",
-        "audio": "/lessons/1-arabic/g1t2/b1909.mp3"
+        "text": "رمي الكرةِ في السلّة"
        },
        {
-        "emoji": "🎾",
-        "text": "التِّنِسِ",
-        "audio": "/lessons/1-arabic/g1t2/b1910.mp3"
+        "text": "ركوبِ الدرّاجة"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-arabic/g1t2/b1908.mp3"
+      "id": "g1ar2-u10-02-f2"
      },
-     "audio": "/lessons/1-arabic/g1t2/b1903.mp3"
+     "prop": {
+      "kind": "tale",
+      "bg": "school",
+      "items": [
+       {
+        "e": "👦",
+        "x": 600,
+        "y": 600,
+        "s": 90,
+        "m": "pop",
+        "n": "زيد"
+       },
+       {
+        "e": "🏀",
+        "x": 680,
+        "y": 520,
+        "s": 60,
+        "m": "fly",
+        "a": 0.2,
+        "to": [
+         1100,
+         330
+        ]
+       },
+       {
+        "e": "⭕",
+        "x": 1120,
+        "y": 330,
+        "s": 90,
+        "m": "pop",
+        "a": 0.05,
+        "n": "السلّة"
+       },
+       {
+        "e": "📅",
+        "x": 450,
+        "y": 380,
+        "s": 60,
+        "m": "pop",
+        "a": 0.6,
+        "n": "كلَّ يوم"
+       }
+      ],
+      "cap": "الصُّورَةُ ١"
+     },
+     "dialect": "fu",
+     "id": "fm-g1-arabic-t2-u10-02-speak-05"
     },
     {
-     "kind": "title",
-     "text": "التجهيز",
+     "set": "class",
+     "who": "teacher",
      "say": "فِي غُرْفَتِهِ، يُجَهِّزُ زَيْدٌ لِبَاسَهُ الرِّيَاضِيَّ وَكُرَتَهُ لِلْمُبَارَاةِ.",
-     "emoji": "🛏️",
-     "audio": "/lessons/1-arabic/g1t2/b1904.mp3"
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 8,
+     "prop": {
+      "kind": "tale",
+      "bg": "room",
+      "items": [
+       {
+        "e": "👦",
+        "x": 600,
+        "y": 620,
+        "s": 90,
+        "m": "pop",
+        "n": "زيد"
+       },
+       {
+        "e": "👕",
+        "x": 850,
+        "y": 560,
+        "s": 80,
+        "m": "pop",
+        "a": 0.3,
+        "n": "لباسُه الرياضيّ"
+       },
+       {
+        "e": "🏀",
+        "x": 1000,
+        "y": 600,
+        "s": 60,
+        "m": "pop",
+        "a": 0.5,
+        "n": "كرتُه"
+       }
+      ],
+      "cap": "الصُّورَةُ ٢"
+     },
+     "dialect": "fu",
+     "id": "fm-g1-arabic-t2-u10-02-speak-06"
     },
     {
-     "kind": "title",
-     "text": "المباراة",
+     "set": "class",
+     "who": "teacher",
      "say": "يَلْعَبُ زَيْدٌ مَعَ فَرِيقِهِ مُبَارَاةً قَوِيَّةً فِي الْمَلْعَبِ.",
-     "emoji": "👟",
-     "audio": "/lessons/1-arabic/g1t2/b1905.mp3"
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 8,
+     "prop": {
+      "kind": "tale",
+      "bg": "school",
+      "items": [
+       {
+        "e": "👥",
+        "x": 500,
+        "y": 600,
+        "s": 90,
+        "m": "bounce",
+        "a": 0.02,
+        "n": "فريقُه"
+       },
+       {
+        "e": "👦",
+        "x": 750,
+        "y": 600,
+        "s": 85,
+        "m": "walk",
+        "a": 0.1,
+        "to": [
+         950,
+         600
+        ],
+        "n": "زيد"
+       },
+       {
+        "e": "🏀",
+        "x": 900,
+        "y": 500,
+        "s": 55,
+        "m": "bounce",
+        "a": 0.2
+       },
+       {
+        "e": "💪",
+        "x": 1150,
+        "y": 450,
+        "s": 60,
+        "m": "pop",
+        "a": 0.6,
+        "n": "مباراةٌ قويّة"
+       }
+      ],
+      "cap": "الصُّورَةُ ٣"
+     },
+     "dialect": "fu",
+     "id": "fm-g1-arabic-t2-u10-02-speak-07"
     },
     {
-     "kind": "title",
-     "text": "الفوز",
+     "set": "class",
+     "who": "teacher",
      "say": "يَفُوزُ الْفَرِيقُ، فَيَحْتَفِلُ اللَّاعِبُونَ بِالْفَوْزِ فَرِحِينَ.",
-     "emoji": "🏆",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 7,
      "stop": {
-      "id": "g1ar2-speak10-v2",
       "type": "choice",
-      "prompt": "ماذا فعلَ اللاعبونَ بعدَ الفوز؟",
+      "prompt": "لماذا فازَ فريقُ زيد؟",
       "options": [
        {
-        "text": "احْتَفَلُوا",
-        "audio": "/lessons/1-arabic/g1t2/b1912.mp3"
+        "text": "لأنّه تدرّبَ جيّداً"
        },
        {
-        "text": "بَكَوْا",
-        "audio": "/lessons/1-arabic/g1t2/b1913.mp3"
+        "text": "لأنّه نام"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-arabic/g1t2/b1911.mp3"
+      "id": "g1ar2-u10-02-f3"
      },
-     "audio": "/lessons/1-arabic/g1t2/b1906.mp3"
+     "prop": {
+      "kind": "tale",
+      "bg": "school",
+      "items": [
+       {
+        "e": "🏆",
+        "x": 800,
+        "y": 420,
+        "s": 110,
+        "m": "grow",
+        "a": 0.05,
+        "n": "الفوز"
+       },
+       {
+        "e": "👥",
+        "x": 550,
+        "y": 610,
+        "s": 90,
+        "m": "bounce",
+        "a": 0.3
+       },
+       {
+        "e": "👦",
+        "x": 800,
+        "y": 610,
+        "s": 85,
+        "m": "bounce",
+        "a": 0.32
+       },
+       {
+        "e": "👥",
+        "x": 1050,
+        "y": 610,
+        "s": 90,
+        "m": "bounce",
+        "a": 0.34
+       },
+       {
+        "e": "🎉",
+        "x": 1150,
+        "y": 320,
+        "s": 70,
+        "m": "pop",
+        "a": 0.6,
+        "n": "فرحين"
+       }
+      ],
+      "cap": "الصُّورَةُ ٤"
+     },
+     "dialect": "fu",
+     "id": "fm-g1-arabic-t2-u10-02-speak-08"
     },
     {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "برافو! هلّق احكِ عن رياضتك المفضّلة.",
-     "emoji": "👏",
+     "set": "class",
+     "who": "girl",
+     "say": "بالترتيب: تدرّب كل يوم، وجهّز لباسه، ولعب المباراة، واحتفلوا بالفوز. وعنوانها: بطل السلّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "path",
+      "items": [
+       {
+        "e": "🏀",
+        "t": "التَّدْرِيبُ كُلَّ يَوْمٍ"
+       },
+       {
+        "e": "👕",
+        "t": "تَجْهِيزُ اللِّبَاسِ"
+       },
+       {
+        "e": "💪",
+        "t": "الْمُبَارَاةُ"
+       },
+       {
+        "e": "🏆",
+        "t": "الِاحْتِفَالُ بِالْفَوْزِ"
+       }
+      ],
+      "title": "بَطَلُ السَّلَّةِ"
+     },
+     "dur": 12,
      "dialect": "jo",
-     "audio": "/lessons/1-arabic/g1t2/b1907.mp3"
+     "id": "fm-g1-arabic-t2-u10-02-speak-09"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "زيدتدرّبكلّيوموجهّزلباسهولعبوفازواحتفلوا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "dur": 3.5,
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u10-02-speak-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "سامي، حكيت بسرعة كثير! منحكي بسرعة مناسبة: مش كثير بسرعة، ومش كثير ببطء، هيك الكل بيفهمنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كيف أتحدّثُ أمامَ زملائي؟",
+      "options": [
+       {
+        "text": "بسرعةٍ مناسبة"
+       },
+       {
+        "text": "بسرعةٍ كبيرةٍ جدّاً"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar2-u10-02-f4"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🐇",
+        "t": "سَرِيعٌ جِدًّا",
+        "s": "لا يفهمُنا أحد"
+       },
+       {
+        "e": "🐢",
+        "t": "بَطِيءٌ جِدًّا",
+        "s": "يملُّ السامعون"
+       },
+       {
+        "e": "🙂",
+        "t": "سُرْعَةٌ مُنَاسِبَةٌ",
+        "s": "يَفْهَمُنَا الْجَمِيعُ"
+       }
+      ],
+      "title": "أتحدّثُ بسرعةٍ مناسبة"
+     },
+     "dur": 13,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u10-02-speak-11"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "رياضتي المفضّلة... كرة القدم. بحبّها... لأنّها بتقوّي جسمي... وبلعبها مع صحابي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 410,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u10-02-speak-12"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو سامي! حكيت بهدوء وبسرعة مناسبة. والرياضة بتخلّي جسمنا قوي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "الرياضةُ تجعلُ الجسمَ:",
+      "options": [
+       {
+        "text": "قويّاً"
+       },
+       {
+        "text": "ضعيفاً"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar2-u10-02-f5"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u10-02-speak-13"
     }
    ]
   },
@@ -279,6 +848,29 @@
   {
    "type": "question",
    "q": {
+    "type": "sayit",
+    "id": "g1ar2-u10-02-say",
+    "prompt": "أحكي القصّةَ بسرعةٍ مناسبة",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "يَتَدَرَّبُ زَيْدٌ كُلَّ يَوْمٍ عَلَى رَمْيِ الْكُرَةِ فِي السَّلَّةِ.",
+      "e": "🏀"
+     },
+     {
+      "t": "يُجَهِّزُ زَيْدٌ لِبَاسَهُ الرِّيَاضِيَّ وَكُرَتَهُ.",
+      "e": "👕"
+     },
+     {
+      "t": "يَفُوزُ الْفَرِيقُ، فَيَحْتَفِلُ اللَّاعِبُونَ.",
+      "e": "🏆"
+     }
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
     "type": "choice",
     "prompt": "ما اسمُ الرياضةِ في الصورة؟",
     "options": [
@@ -304,14 +896,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "بالنقاش بنضلّ هاديين، ما بنصرّخ وما بنعمل فوضى.",
-   "title": "أَلْتَزِمُ الْهُدُوءَ",
-   "emoji": "🤫",
-   "dialect": "jo",
-   "audio": "/lessons/1-arabic/g1t2/b1918.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "truefalse",
@@ -320,42 +904,6 @@
     "id": "g1ar2-speak10-manners",
     "audio": "/lessons/1-arabic/g1t2/b1919.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "لمّا نحكي، ما بنحكي كثير بسرعة ولا كثير ببطء. سرعة مناسبة بتخلّي الكل يفهمنا.",
-   "title": "أَتَحَدَّثُ بِسُرْعَةٍ مُنَاسِبَةٍ",
-   "emoji": "⏱️",
-   "dialect": "jo",
-   "audio": "/lessons/1-arabic/g1t2/b1920.mp3"
-  },
-  {
-   "type": "say",
-   "text": "يَتَدَرَّبُ زَيْدٌ كُلَّ يَوْمٍ عَلَى رَمْيِ الْكُرَةِ فِي السَّلَّةِ.",
-   "title": "الصُّورَةُ الْأُولَى",
-   "emoji": "🏀",
-   "audio": "/lessons/1-arabic/g1t2/b1903.mp3"
-  },
-  {
-   "type": "say",
-   "text": "فِي غُرْفَتِهِ، يُجَهِّزُ زَيْدٌ لِبَاسَهُ الرِّيَاضِيَّ وَكُرَتَهُ لِلْمُبَارَاةِ.",
-   "title": "الصُّورَةُ الثَّانِيَةُ",
-   "emoji": "🛏️",
-   "audio": "/lessons/1-arabic/g1t2/b1904.mp3"
-  },
-  {
-   "type": "say",
-   "text": "يَلْعَبُ زَيْدٌ مَعَ فَرِيقِهِ مُبَارَاةً قَوِيَّةً فِي الْمَلْعَبِ.",
-   "title": "الصُّورَةُ الثَّالِثَةُ",
-   "emoji": "👟",
-   "audio": "/lessons/1-arabic/g1t2/b1905.mp3"
-  },
-  {
-   "type": "say",
-   "text": "يَفُوزُ الْفَرِيقُ، فَيَحْتَفِلُ اللَّاعِبُونَ بِالْفَوْزِ فَرِحِينَ.",
-   "title": "الصُّورَةُ الرَّابِعَةُ",
-   "emoji": "🏆",
-   "audio": "/lessons/1-arabic/g1t2/b1906.mp3"
   },
   {
    "type": "question",
@@ -484,22 +1032,6 @@
   },
   {
    "type": "say",
-   "text": "هلّق دورك: احكِ قصّة زيد بالصور الأربع بسرعة مناسبة. وبعدين احكِ عن رياضتك المفضّلة: شو هي؟ وليش بتحبّها؟",
-   "title": "أُكَوِّنُ قِصَّةً",
-   "emoji": "🗣️",
-   "dialect": "jo",
-   "audio": "/lessons/1-arabic/g1t2/b1937.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو عليك! حكيت بهدوء وبسرعة مناسبة.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-arabic/g1t2/b1938.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -616,5 +1148,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

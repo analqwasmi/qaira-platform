@@ -15,74 +15,497 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: حاجات النباتات",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: نبتةُ الخزانة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "حاجات النباتات",
-     "say": "يلّا نشوف شو بيحتاج النبات!",
-     "emoji": "🎬",
-     "dialect": "jo"
-    },
-    {
-     "kind": "title",
-     "text": "الضوء",
-     "say": "يساعدُ الضوءُ أوراقَ النباتاتِ على صنعِ غذائِها.",
-     "emoji": "☀️",
-     "stop": {
-      "id": "g1sc1-plantneeds-v1",
-      "type": "choice",
-      "prompt": "ماذا يساعدُ الأوراقَ على صنعِ الغذاء؟",
-      "options": [
+     "set": "home",
+     "who": "girl",
+     "say": "حطّينا نبتتين متل بعض: وحدة جنب الشبّاك، ووحدة جوّا الخزانة المعتمة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
        {
-        "text": "الضَّوْءُ"
+        "e": "🪴",
+        "t": "قربَ النافذة"
        },
        {
-        "text": "الظَّلَامُ"
+        "e": "📦",
+        "t": "في الخزانةِ المظلمة"
        }
-      ],
-      "answer": 0
-     }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-02-plant-needs-01"
     },
     {
-     "kind": "title",
-     "text": "الماء",
-     "say": "تحتاجُ النباتاتُ إلى الماءِ لصنعِ غذائِها ونقلِه.",
-     "emoji": "💧"
+     "set": "home",
+     "who": "boy",
+     "say": "وأنا بسقيهم التنتين كل يوم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-02-plant-needs-02"
     },
     {
-     "kind": "title",
-     "text": "التربة",
-     "say": "والتربةُ مكانٌ تعيشُ فيه معظمُ النباتات، وتنمو فيه الجذور.",
-     "emoji": "🟫",
-     "stop": {
-      "id": "g1sc1-plantneeds-v2",
-      "type": "choice",
-      "prompt": "أين تنمو الجذور؟",
-      "options": [
+     "set": "home",
+     "who": "mom",
+     "say": "مرق أسبوع… افتحوا الخزانة وشوفوا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
        {
-        "text": "فِي التُّرْبَةِ"
+        "e": "🌿",
+        "t": "نبتةُ الضوءِ خضراء"
        },
        {
-        "text": "فِي الْمَاءِ فَقَطْ"
+        "e": "🥀",
+        "t": "نبتةُ الظلامِ صفراءُ ذابلة"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "لماذا اصفرّتِ النبتةُ التي في الخزانة؟",
+      "options": [
+       {
+        "text": "لأنَّ الضوءَ لم يصلْها"
+       },
+       {
+        "text": "لأنَّها شربتْ ماءً كثيراً"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g1sc1-pnd-f1"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-02-plant-needs-03"
     },
     {
-     "kind": "title",
-     "text": "الهواء",
-     "say": "وتحتاجُ إلى الهواءِ للتنفّسِ وصنعِ غذائِها.",
-     "emoji": "🌬️"
+     "set": "class",
+     "who": "teacher",
+     "say": "النباتات بتحتاج مي، وهوا، وضوّ، وتربة، لتعيش وتنمو.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "حاجاتُ النباتات",
+       "الماءُ · الهواءُ · الضوءُ · التربة",
+       "لكي تعيشَ وتنمو"
+      ],
+      "e": "🌱"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-02-plant-needs-04"
     },
     {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "برافو! يلّا نجرّب بالمختبر.",
-     "emoji": "👏",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "الضوّ بيساعد الأوراق تصنع أكلها. والمي بتحتاجها لتصنع أكلها، وتنقله لكل أجزائها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "☀️",
+        "t": "الضوء",
+        "s": "يساعدُ الأوراقَ على صنعِ الغذاء"
+       },
+       {
+        "e": "💧",
+        "t": "الماء",
+        "s": "لصنعِ الغذاءِ ونقلِه\nإلى جميعِ الأجزاء"
+       }
+      ],
+      "cols": 2
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-02-plant-needs-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والتربة: المكان اللي بتعيش فيه معظم النباتات، وبتنمو فيه الجذور. والهوا: بتحتاجه لتتنفّس وتصنع أكلها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 13,
+     "stop": {
+      "type": "choice",
+      "prompt": "لماذا يحتاجُ النباتُ إلى الهواء؟",
+      "options": [
+       {
+        "text": "ليتنفّسَ ويصنعَ غذاءَه"
+       },
+       {
+        "text": "ليصبحَ أصفر"
+       }
+      ],
+      "answer": 0,
+      "id": "g1sc1-pnd-f2"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🟫",
+        "t": "التربة",
+        "s": "تعيشُ فيها معظمُ النباتات\nوتنمو فيها الجذور"
+       },
+       {
+        "e": "🌬️",
+        "t": "الهواء",
+        "s": "للتنفّسِ وصنعِ الغذاء"
+       }
+      ],
+      "cols": 2
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-02-plant-needs-06"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "مس، يعني النبتة ما بتاكل متلنا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-02-plant-needs-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "لا. النبات بيصنع أكله بنفسه، بالضوّ والمي والهوا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "النباتُ يصنعُ غذاءَه بنفسِه",
+       "بالضوءِ والماءِ والهواء"
+      ],
+      "e": "🍃"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-02-plant-needs-08"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وإذا نسينا نسقيها؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-02-plant-needs-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بتذبل وبتموت. وهيك كمان إذا ما وصلها ضوّ أو هوا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "نسيَ سامي سقيَ نبتتِه أسبوعين. ماذا يحدثُ لها؟",
+      "options": [
+       {
+        "text": "تذبلُ وتموت"
+       },
+       {
+        "text": "تُثمرُ أكثر"
+       }
+      ],
+      "answer": 0,
+      "id": "g1sc1-pnd-f3"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-02-plant-needs-10"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "يلّا: اختاروا نبتة بحديقة البيت، وارسموا كيف بتاخد كل اللي بتحتاجه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-02-plant-needs-11"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "رح أرسم شمس، وغيمة مطر، وتربة، وهوا… وأورجيها لصحابي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "☀️",
+        "t": "ضوء"
+       },
+       {
+        "e": "🌧️",
+        "t": "ماء"
+       },
+       {
+        "e": "🟫",
+        "t": "تربة"
+       },
+       {
+        "e": "🌬️",
+        "t": "هواء"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-02-plant-needs-12"
     }
    ]
   },
@@ -276,16 +699,35 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "تحتاجُ النباتاتُ إلى الماء، والهواء، والضوء، والتربة؛ لكي تعيش، وتنمو. ويساعدُ الضوءُ أوراقَ النباتاتِ على صنعِ غذائِها.",
-   "title": "مَا حَاجَاتُ النَّبَاتَاتِ؟",
-   "emoji": "☀️"
+   "type": "question",
+   "q": {
+    "type": "match",
+    "id": "g1sc1-pnd-p1",
+    "prompt": "صِلْ كلَّ حاجةٍ بفائدتِها للنبات",
+    "pairs": [
+     [
+      "☀️ الضوء",
+      "يساعدُ الأوراقَ على صنعِ الغذاء"
+     ],
+     [
+      "🟫 التربة",
+      "تنمو فيها الجذور"
+     ],
+     [
+      "🌬️ الهواء",
+      "للتنفّس"
+     ]
+    ]
+   }
   },
   {
-   "type": "say",
-   "text": "تحتاجُ النباتاتُ إلى الماءِ لصنعِ غذائِها، ونقلِه إلى جميعِ أجزائِها. وتحتاجُ إلى التربة، وهي المكانُ الذي تعيشُ فيه معظمُ النباتات، وتنمو فيه الجذور. وتحتاجُ إلى الهواءِ للتنفّس، وصنعِ غذائِها.",
-   "title": "الْمَاءُ وَالتُّرْبَةُ وَالْهَوَاءُ",
-   "emoji": "💧"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1sc1-pnd-p2",
+    "prompt": "النباتُ يصنعُ غذاءَه بنفسِه",
+    "answer": true
+   }
   },
   {
    "type": "lab",
@@ -401,20 +843,6 @@
   },
   {
    "type": "say",
-   "text": "نشاط فنّي: اختار نبتة بحديقة بيتك، وارسم كيف بتاخد كل اللي بتحتاجه لتعيش، وشارك صحابك.",
-   "title": "الْعُلُومُ مَعَ الْفَنِّ",
-   "emoji": "🖍️",
-   "dialect": "jo"
-  },
-  {
-   "type": "say",
-   "text": "برافو عليك! صرت تعرف إنّ النبات بيحتاج ماء وهواء وضوء وتربة.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -469,6 +897,39 @@
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-science-t1-u2-02-plant-needs-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "النباتُ يصنعُ غذاءَه بنفسِه",
+      "b": 0
+     },
+     {
+      "t": "النباتاتُ تعيشُ بلا ماء",
+      "b": 1
+     },
+     {
+      "t": "تحتاجُ النباتاتُ إلى الهواء",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
    }
   },
   {
@@ -532,5 +993,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

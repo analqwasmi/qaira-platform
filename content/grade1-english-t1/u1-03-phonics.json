@@ -14,37 +14,68 @@
    "emoji": "🔤"
   },
   {
-   "type": "anim",
-   "title": "Video: Ss Dd Cc Aa",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: صيّادو الأصوات",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Phonics",
-     "say": "يلّا نسمع أصوات الحروف بالإنجليزي، وكل صوت إله كلمات بتبلّش فيه.",
-     "emoji": "🔤",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "اليوم منسمع أصوات أربع حروف: s و d و c و a.",
+     "cast": [
       {
-       "emoji": "☀️",
-       "text": "sun"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "6️⃣",
-       "text": "six"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🎤",
-       "text": "sing"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
-     "say": "حرف S صوته سسس: s, s, sun. s, s, six. s, s, sing.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🔤",
+      "t": "Ss  Dd  Cc  Aa"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-03-phonics-01"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "حرف S صوته سسس: s, s, sun. s, s, six. s, s, sing. s, s, sister.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
      "stop": {
-      "id": "g1en1-ph1-v1",
       "type": "choice",
-      "prompt": "☀️ sun starts with …",
+      "prompt": "🎤 sing starts with …",
       "options": [
        {
         "text": "s"
@@ -53,66 +84,365 @@
         "text": "d"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g1en1-ph1-f1"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "☀️",
+        "w": "sun",
+        "m": "s"
+       },
+       {
+        "e": "6️⃣",
+        "w": "six",
+        "m": "s"
+       },
+       {
+        "e": "🎤",
+        "w": "sing",
+        "m": "s"
+       },
+       {
+        "e": "👧",
+        "w": "sister",
+        "m": "s"
+       }
+      ],
+      "title": "Ss"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-03-phonics-02"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "boy",
+     "say": "ليان sister إلي! s, s, sister!",
+     "cast": [
       {
-       "emoji": "👨",
-       "text": "dad"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🪆",
-       "text": "doll"
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
       },
       {
-       "emoji": "🦆",
-       "text": "duck"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
       }
      ],
-     "say": "حرف D صوته د: d, d, dad. d, d, doll. d, d, duck."
+     "prop": {
+      "kind": "card",
+      "e": "👧",
+      "t": "sister"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-03-phonics-03"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "حرف D صوته د: d, d, dad. d, d, dig. d, d, doll. d, d, duck.",
+     "cast": [
       {
-       "emoji": "🐱",
-       "text": "cat"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🧢",
-       "text": "cap"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "☕",
-       "text": "cup"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
-     "say": "حرف C صوته ك: c, c, cat. c, c, cap. c, c, cup."
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "🍎",
-       "text": "apple"
-      },
-      {
-       "emoji": "🐜",
-       "text": "ant"
-      },
-      {
-       "emoji": "➡️",
-       "text": "arrow"
-      }
-     ],
-     "say": "حرف A صوته آ: a, a, apple. a, a, ant. a, a, arrow.",
+     "dur": 14,
      "stop": {
-      "id": "g1en1-ph1-v2",
       "type": "choice",
-      "prompt": "🍎 apple starts with …",
+      "prompt": "🪆 doll starts with …",
+      "options": [
+       {
+        "text": "d"
+       },
+       {
+        "text": "s"
+       }
+      ],
+      "answer": 0,
+      "id": "g1en1-ph1-f2"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "👨",
+        "w": "dad",
+        "m": "d"
+       },
+       {
+        "e": "⛏️",
+        "w": "dig",
+        "m": "d"
+       },
+       {
+        "e": "🪆",
+        "w": "doll",
+        "m": "d"
+       },
+       {
+        "e": "🦆",
+        "w": "duck",
+        "m": "d"
+       }
+      ],
+      "title": "Dd"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-03-phonics-04"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وبابا dad! d, d, dad!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👨",
+      "t": "dad"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-03-phonics-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يلّا نسمع أوّل صوت: s ولّا d؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🐍",
+        "t": "s"
+       },
+       {
+        "e": "🦆",
+        "t": "d"
+       }
+      ],
+      "items": [
+       {
+        "e": "☀️",
+        "t": "sun",
+        "b": 0
+       },
+       {
+        "e": "⛏️",
+        "t": "dig",
+        "b": 1
+       },
+       {
+        "e": "6️⃣",
+        "t": "six",
+        "b": 0
+       },
+       {
+        "e": "🪆",
+        "t": "doll",
+        "b": 1
+       },
+       {
+        "e": "👧",
+        "t": "sister",
+        "b": 0
+       },
+       {
+        "e": "👨",
+        "t": "dad",
+        "b": 1
+       }
+      ],
+      "title": "s or d?"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-03-phonics-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "حرف C صوته ك: c, c, cat. c, c, cap. c, c, cup. c, c, cut.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "☕ cup starts with …",
+      "options": [
+       {
+        "text": "c"
+       },
+       {
+        "text": "a"
+       }
+      ],
+      "answer": 0,
+      "id": "g1en1-ph1-f3"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🐱",
+        "w": "cat",
+        "m": "c"
+       },
+       {
+        "e": "🧢",
+        "w": "cap",
+        "m": "c"
+       },
+       {
+        "e": "☕",
+        "w": "cup",
+        "m": "c"
+       },
+       {
+        "e": "✂️",
+        "w": "cut",
+        "m": "c"
+       }
+      ],
+      "title": "Cc"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-03-phonics-07"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "c, c, cat! متل القطّة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐱",
+      "t": "cat"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-03-phonics-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "حرف A صوته آ: a, a, apple. a, a, ant. a, a, arrow. و a, a, Ann من Our Team!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "➡️ arrow starts with …",
       "options": [
        {
         "text": "a"
@@ -121,15 +451,199 @@
         "text": "c"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g1en1-ph1-f4"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🍎",
+        "w": "apple",
+        "m": "a"
+       },
+       {
+        "e": "🐜",
+        "w": "ant",
+        "m": "a"
+       },
+       {
+        "e": "➡️",
+        "w": "arrow",
+        "m": "a"
+       },
+       {
+        "e": "👧🏼",
+        "w": "Ann",
+        "m": "a"
+       }
+      ],
+      "title": "Aa"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-03-phonics-09"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! هلأ يلّا نرتّب الكلمات حسب أوّل صوت فيها.",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "class",
+     "who": "girl",
+     "say": "a, a, apple! معي تفّاحة للفرصة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍎",
+      "t": "apple"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-03-phonics-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وهلّق: c ولّا a؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🐱",
+        "t": "c"
+       },
+       {
+        "e": "🍎",
+        "t": "a"
+       }
+      ],
+      "items": [
+       {
+        "e": "🧢",
+        "t": "cap",
+        "b": 0
+       },
+       {
+        "e": "🐜",
+        "t": "ant",
+        "b": 1
+       },
+       {
+        "e": "✂️",
+        "t": "cut",
+        "b": 0
+       },
+       {
+        "e": "➡️",
+        "t": "arrow",
+        "b": 1
+       },
+       {
+        "e": "☕",
+        "t": "cup",
+        "b": 0
+       },
+       {
+        "e": "👧🏼",
+        "t": "Ann",
+        "b": 1
+       }
+      ],
+      "title": "c or a?"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-03-phonics-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ومنكتب كلمة sun: s, u, n. Sun!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "☀️",
+      "t": "s · u · n"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-03-phonics-12"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "s, d, c, a! صرنا صيّادين أصوات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-03-phonics-13"
     }
    ]
   },
@@ -323,11 +837,53 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "Ss: sing, sister, six, sun\nDd: dad, dig, doll, duck",
-   "title": "Ss  Dd",
-   "emoji": "🔤",
-   "say": "حرف S بيطلع صوته سسس، زي: sing, sister, six, sun. وحرف D صوته د، زي: dad, dig, doll, duck."
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "id": "g1en1-ph1-p1",
+    "prompt": "s or d?",
+    "bins": [
+     {
+      "e": "🐍",
+      "t": "s"
+     },
+     {
+      "e": "🦆",
+      "t": "d"
+     }
+    ],
+    "items": [
+     {
+      "e": "👧",
+      "t": "sister",
+      "b": 0
+     },
+     {
+      "e": "⛏️",
+      "t": "dig",
+      "b": 1
+     },
+     {
+      "e": "🎤",
+      "t": "sing",
+      "b": 0
+     },
+     {
+      "e": "🪆",
+      "t": "doll",
+      "b": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1en1-ph1-p2",
+    "prompt": "✂️ cut starts with c.",
+    "answer": true
+   }
   },
   {
    "type": "question",
@@ -438,13 +994,6 @@
      "bin": "d"
     }
    ]
-  },
-  {
-   "type": "say",
-   "text": "Cc: cap, cat, cup, cut\nAa: Ann, ant, apple, arrow",
-   "title": "Cc  Aa",
-   "emoji": "🔤",
-   "say": "حرف C صوته ك، زي: cap, cat, cup, cut. وحرف A صوته آ، زي: Ann, ant, apple, arrow."
   },
   {
    "type": "question",
@@ -568,12 +1117,6 @@
     ],
     "id": "g1en1-ph1-spell"
    }
-  },
-  {
-   "type": "say",
-   "text": "ممتاز! صرت تعرف أصوات s و d و c و a.",
-   "title": "Well done!",
-   "emoji": "🎉"
   },
   {
    "type": "say",
@@ -702,5 +1245,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

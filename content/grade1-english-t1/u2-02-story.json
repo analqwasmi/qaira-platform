@@ -10,95 +10,546 @@
  "steps": [
   {
    "type": "say",
-   "text": "أهلاً! Lama رايحة على المدرسة. يلّا نسمع شو صار مع شنطتها.",
+   "text": "أهلاً! ليان رايحة على المدرسة. يلّا نشوف شو صار مع شنطتها.",
    "title": "Story time",
    "emoji": "🏫"
   },
   {
-   "type": "anim",
-   "title": "Video: Lama's bag",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: شنطةُ ليان تحتَ الشجرة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Lama goes to school",
-     "say": "Lama راحت على المدرسة ومعها شنطتها: Lama goes to school with her bag.",
-     "emoji": "🏫",
-     "dialect": "jo"
+     "set": "street",
+     "who": "dad",
+     "say": "يلّا عالمدرسة! Layan goes to school with her bag.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎒",
+      "t": "Layan's bag"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-02-story-01"
     },
     {
-     "kind": "title",
-     "text": "Under the tree",
-     "say": "Oh no! حطّت شنطتها تحت الشجرة ونسيتها: She puts her bag under the tree.",
-     "emoji": "🌳",
+     "set": "park",
+     "who": "girl",
+     "say": "بالفرصة لعبت بحديقة المدرسة، وحطّيت شنطتي تحت الشجرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🌳",
+      "t": "under the tree"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-02-story-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "ليان، رنّ الجرس! يلّا عالصفّ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      }
+     ],
      "stop": {
-      "id": "g1en1-bag2-v1",
       "type": "choice",
-      "prompt": "Where is the bag?",
+      "prompt": "🌳 Layan puts her bag …",
       "options": [
        {
         "text": "under the tree"
        },
        {
-        "text": "in the class"
+        "text": "on the chair"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g1en1-bag2-f1"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-02-story-03"
     },
     {
-     "kind": "title",
-     "text": "I haven't got …",
-     "say": "بالصفّ ما لقت أغراضها، قالت: I haven't got a pencil. I haven't got a book! يعني ما معي قلم ولا كتاب.",
-     "emoji": "😟"
-    },
-    {
-     "kind": "title",
-     "text": "Here's my bag!",
-     "say": "ركضت عالشجرة ولقتها: Here's my bag! والعبرة: Look after your things!",
-     "emoji": "🏃‍♀️"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "Open your bags, please! افتحوا شناطكم.",
+     "cast": [
       {
-       "emoji": "✏️",
-       "text": "pencil"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "👝",
-       "text": "pencil case"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "📕",
-       "text": "book"
-      },
-      {
-       "emoji": "🖍️",
-       "text": "crayon"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
-     "say": "الكلمات الجديدة: Pencil قلم رصاص، pencil case مقلمة، book كتاب، crayon ألوان.",
-     "stop": {
-      "id": "g1en1-bag2-v2",
-      "type": "choice",
-      "prompt": "🖍️ What's this?",
-      "options": [
-       {
-        "text": "crayon"
-       },
-       {
-        "text": "pencil"
-       }
-      ],
-      "answer": 0
-     }
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎒",
+      "t": "Open your bags, please!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-02-story-04"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! Well done! يلّا نغنّي.",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "class",
+     "who": "girl",
+     "say": "Oh no! شنطتي مش معي! I haven't got a pencil. I haven't got a book!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "✏️",
+        "t": "I haven't got a pencil."
+       },
+       {
+        "e": "📕",
+        "t": "I haven't got a book!"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-02-story-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "I haven't got يعني ما عندي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "🚫📕 I ___ got a book.",
+      "options": [
+       {
+        "text": "haven't"
+       },
+       {
+        "text": "have"
+       }
+      ],
+      "answer": 0,
+      "id": "g1en1-bag2-f2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "I've got a pencil.",
+        "hl": [
+         "I've"
+        ],
+        "m": "عندي قلمُ رصاص.",
+        "e": "✏️"
+       },
+       {
+        "t": "I haven't got a pencil.",
+        "hl": [
+         "haven't"
+        ],
+        "m": "ليس عندي قلمُ رصاص.",
+        "e": "🚫"
+       }
+      ],
+      "title": "I haven't got …"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-02-story-06"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "ركضت عالشجرة… Here's my bag!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎒",
+      "t": "Here's my bag!"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Layan runs to …",
+      "options": [
+       {
+        "text": "the tree"
+       },
+       {
+        "text": "the door"
+       }
+      ],
+      "answer": 0,
+      "id": "g1en1-bag2-f3"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-02-story-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والعبرة: انتبه على أغراضك وخلّي شنطتك معك.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 9,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Look after your things!",
+        "hl": [
+         "Look",
+         "after"
+        ],
+        "m": "حافظْ على أغراضِك!",
+        "e": "🎒"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-02-story-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وبشنطة ليان: pencil قلم رصاص، pencil case مقلمة، book كتاب، crayon ألوان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "📕 It's a …",
+      "options": [
+       {
+        "text": "book"
+       },
+       {
+        "text": "crayon"
+       }
+      ],
+      "answer": 0,
+      "id": "g1en1-bag2-f4"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "✏️",
+        "w": "pencil",
+        "m": "قلمُ رصاص"
+       },
+       {
+        "e": "👝",
+        "w": "pencil case",
+        "m": "مقلمة"
+       },
+       {
+        "e": "📕",
+        "w": "book",
+        "m": "كتاب"
+       },
+       {
+        "e": "🖍️",
+        "w": "crayon",
+        "m": "قلمُ تلوين"
+       }
+      ],
+      "title": "new words"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-02-story-09"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "وأنا: I haven't got a crayon! ليان، معك؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🖍️",
+      "t": "I haven't got a crayon."
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-02-story-10"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "Yes! Here you are, Sami.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🖍️",
+      "t": "Here you are!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-02-story-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يلّا نغنّي أغنية الشنطة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Pencil, pencil case, book and crayon,",
+        "hl": [
+         "Pencil,",
+         "book",
+         "crayon,"
+        ],
+        "e": "✏️"
+       },
+       {
+        "t": "in my school bag, in my school bag!",
+        "hl": [
+         "school",
+         "bag!"
+        ],
+        "e": "🎒"
+       },
+       {
+        "t": "I've got a pencil, I've got a book,",
+        "hl": [
+         "I've",
+         "got"
+        ],
+        "e": "📕"
+       },
+       {
+        "t": "look in my school bag!",
+        "hl": [
+         "look"
+        ],
+        "e": "👀"
+       }
+      ],
+      "title": "♪ My school bag"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-02-story-12"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "شنطتي معي دايماً! Look after your things!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u2-02-story-13"
     }
    ]
   },
@@ -267,17 +718,33 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "1. Lama goes to school with her bag.\n2. She plays in the garden. Oh no! She puts her bag under the tree.\n3. In class: Open your bags, please!\n4. Lama hasn't got her bag. I haven't got a pencil. I haven't got a book!\n5. Lama runs to the tree. Here's my bag!",
-   "title": "Lama's bag",
-   "emoji": "🎒",
-   "say": "اسمع القصّة بالإنجليزي، والصور بتساعدك تفهم: 1. Lama goes to school with her bag. 2. She plays in the garden. Oh no! She puts her bag under the tree. 3. In class: Open your bags, please! 4. Lama hasn't got her bag. I haven't got a pencil. I haven't got a book! 5. Lama runs to the tree. Here's my bag!"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1en1-bag2-p1",
+    "prompt": "Layan puts her bag under the tree.",
+    "answer": true
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "id": "g1en1-bag2-p2",
+    "prompt": "Put the story in order.",
+    "items": [
+     "🎒 Layan goes to school.",
+     "🌳 Her bag is under the tree.",
+     "😟 I haven't got a pencil!",
+     "🏃 Here's my bag!"
+    ]
+   }
   },
   {
    "type": "question",
    "q": {
     "type": "choice",
-    "prompt": "Where is Lama's bag?",
+    "prompt": "Where is Layan's bag?",
     "options": [
      {
       "emoji": "🌳",
@@ -296,7 +763,7 @@
    "type": "question",
    "q": {
     "type": "choice",
-    "prompt": "In class, Lama hasn't got …",
+    "prompt": "In class, Layan hasn't got …",
     "options": [
      {
       "text": "a pencil"
@@ -308,19 +775,6 @@
     "answer": 0,
     "id": "g1en1-bag2-nopencil"
    }
-  },
-  {
-   "type": "say",
-   "text": "العبرة: انتبه على أغراضك وخلّي شنطتك معك. بالإنجليزي: Look after your things!",
-   "title": "Look after your things",
-   "emoji": "🎒"
-  },
-  {
-   "type": "say",
-   "text": "pencil ✏️   pencil case 👝   book 📕   crayon 🖍️\nI haven't got a crayon.",
-   "title": "New words",
-   "emoji": "📖",
-   "say": "كلمات جديدة: pencil قلم رصاص، pencil case مقلمة، book كتاب، crayon ألوان شمع. ولما ما يكون عندي شي بقول: I haven't got a crayon."
   },
   {
    "type": "question",
@@ -418,19 +872,6 @@
   },
   {
    "type": "say",
-   "text": "♪ Pencil, pencil case, book and crayon, in my school bag, in my school bag!\nI've got a pencil, I've got a book, look in my school bag! ♪",
-   "title": "Listen and sing",
-   "emoji": "🎵",
-   "say": "يلّا نغنّي أغنية الشنطة: Pencil, pencil case, book and crayon, in my school bag, in my school bag! I've got a pencil, I've got a book, look in my school bag!"
-  },
-  {
-   "type": "say",
-   "text": "برافو! انتبه على أغراضك دايماً.",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -444,7 +885,7 @@
     "id": "gm-g1-english-t1-u2-02-story-pop0",
     "rounds": [
      {
-      "q": "Where is Lama's bag?",
+      "q": "Where is Layan's bag?",
       "options": [
        "🌳 under the tree",
        "🏫 in the class"
@@ -452,7 +893,7 @@
       "answer": 0
      },
      {
-      "q": "In class, Lama hasn't got …",
+      "q": "In class, Layan hasn't got …",
       "options": [
        "a pencil",
        "a friend"
@@ -517,50 +958,18 @@
   {
    "type": "question",
    "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g1-english-t1-u2-02-story-spell2",
-    "lang": "en",
-    "words": [
-     {
-      "w": "pencil",
-      "e": "✏️"
-     },
-     {
-      "w": "book",
-      "e": "📕"
-     },
-     {
-      "w": "crayon",
-      "e": "🖍️"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
     "type": "sayit",
     "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g1-english-t1-u2-02-story-sayit3",
+    "id": "gm-g1-english-t1-u2-02-story-sayit2",
     "lang": "en",
     "items": [
      {
-      "t": "pencil",
-      "e": "✏️"
+      "t": "under the tree",
+      "e": "🌳"
      },
      {
-      "t": "book",
-      "e": "📕"
-     },
-     {
-      "t": "crayon",
-      "e": "🖍️"
-     },
-     {
-      "t": "pencil case",
-      "e": "👝"
+      "t": "in the class",
+      "e": "🏫"
      }
     ],
     "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
@@ -629,11 +1038,12 @@
     },
     {
      "type": "truefalse",
-     "prompt": "Lama runs to the tree.",
+     "prompt": "Layan runs to the tree.",
      "answer": true,
      "id": "g1en1-bag2-quiz-5"
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

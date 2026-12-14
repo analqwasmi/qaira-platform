@@ -9,111 +9,622 @@
  "steps": [
   {
    "type": "say",
-   "text": "أهلاً من جديد! رجعنا للإنجليزي، يلّا نسلّم على Our Team مرّة ثانية.",
+   "text": "أهلاً من جديد! رجعنا للإنجليزي، يلّا نسلّم على ليان وسامي وصحابهم الجداد.",
    "title": "Welcome!",
    "emoji": "👋"
   },
   {
-   "type": "anim",
-   "title": "Video: Who's this?",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: صحابُنا الجداد",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Welcome!",
-     "say": "يلّا نسلّم على Our Team: Hello!",
-     "emoji": "👋",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "أهلاً يا حلوين! رجعنا عالمدرسة. Welcome back!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "👋",
+      "t": "Welcome back!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u0-01-welcome-01"
     },
     {
-     "kind": "title",
-     "text": "Malek",
-     "say": "Malek بيقول: Hi! My name's Malek. This is my sister. يعني هاي أختي.",
-     "emoji": "👦"
+     "set": "class",
+     "who": "girl",
+     "say": "مِس، في ولاد جداد بصفّنا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u0-01-welcome-02"
     },
     {
-     "kind": "title",
-     "text": "Hala",
-     "say": "و Hala بتقول: Hello! My name's Hala. I'm five. يعني عمري خمس سنين.",
-     "emoji": "👧",
+     "set": "class",
+     "who": "teacher",
+     "say": "كل واحد بيعرّف عن حاله: Hi! My name's يعني اسمي، و I'm five يعني عمري خمسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
      "stop": {
-      "id": "g1en2-welcome-v1",
       "type": "choice",
       "prompt": "Who is five?",
       "options": [
        {
-        "emoji": "👧",
-        "text": "Hala",
-        "audio": "/lessons/1-english/g1t2/e0006.mp3"
+        "text": "Hala"
        },
        {
-        "emoji": "👦",
-        "text": "Malek",
-        "audio": "/lessons/1-english/g1t2/e0007.mp3"
+        "text": "Bill"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-english/g1t2/e0005.mp3"
-     }
+      "id": "g1en2-welcome-f1"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "Hi! My name's Malek. This is my sister."
+       },
+       {
+        "e": "👧",
+        "t": "Hello! My name's Hala. I'm five."
+       },
+       {
+        "e": "👱‍♀️",
+        "t": "Hello! My name's Ann. This is my brother."
+       },
+       {
+        "e": "🧒",
+        "t": "Hi! My name's Bill. I'm six."
+       }
+      ],
+      "title": "Who's this?"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u0-01-welcome-03"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "This is my sister يعني هاي أختي، و This is my brother يعني هاد أخوي.",
+     "cast": [
       {
-       "emoji": "🎒",
-       "text": "bag"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "📕",
-       "text": "book"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "✏️",
-       "text": "pencil"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
-     "say": "نتذكّر أغراض الصفّ: Classroom objects: bag, book, pencil."
+     "dur": 12,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "This is my sister.",
+        "hl": [
+         "sister."
+        ],
+        "m": "هذه أختي.",
+        "e": "👧"
+       },
+       {
+        "t": "This is my brother.",
+        "hl": [
+         "brother."
+        ],
+        "m": "هذا أخي.",
+        "e": "👦"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u0-01-welcome-04"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "boy",
+     "say": "وأنا: Hi! My name's Sami. I'm six. This is my sister, Layan!",
+     "cast": [
       {
-       "emoji": "⚽",
-       "text": "ball"
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
       },
       {
-       "emoji": "🚗",
-       "text": "car"
+       "who": "boy",
+       "x": 410,
+       "pose": "wave",
+       "flip": true
       },
       {
-       "emoji": "🤖",
-       "text": "robot"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
       }
      ],
-     "say": "ونتذكّر الألعاب: Toys: ball, car, robot.",
+     "prop": {
+      "kind": "card",
+      "e": "👦👧",
+      "t": "This is my sister."
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u0-01-welcome-05"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "Hello! My name's Layan. I'm six, too.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "wave",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
      "stop": {
-      "id": "g1en2-welcome-v2",
+      "type": "choice",
+      "prompt": "Bill is …",
+      "options": [
+       {
+        "text": "six"
+       },
+       {
+        "text": "five"
+       }
+      ],
+      "answer": 0,
+      "id": "g1en2-welcome-f2"
+     },
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u0-01-welcome-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "خلّينا نتذكّر أغراض الصفّ: bag شنطة، book كتاب، crayon ألوان، eraser محّاية، pen قلم حبر، pencil قلم رصاص، pencil case مقلمة، و ruler مسطرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "📏 What's this?",
+      "options": [
+       {
+        "text": "ruler"
+       },
+       {
+        "text": "pen"
+       }
+      ],
+      "answer": 0,
+      "id": "g1en2-welcome-f3"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🎒",
+        "w": "bag",
+        "m": "حقيبة"
+       },
+       {
+        "e": "📕",
+        "w": "book",
+        "m": "كتاب"
+       },
+       {
+        "e": "🖍️",
+        "w": "crayon",
+        "m": "قلمُ تلوين"
+       },
+       {
+        "e": "🧽",
+        "w": "eraser",
+        "m": "ممحاة"
+       },
+       {
+        "e": "🖊️",
+        "w": "pen",
+        "m": "قلمُ حبر"
+       },
+       {
+        "e": "✏️",
+        "w": "pencil",
+        "m": "قلمُ رصاص"
+       },
+       {
+        "e": "👝",
+        "w": "pencil case",
+        "m": "مقلمة"
+       },
+       {
+        "e": "📏",
+        "w": "ruler",
+        "m": "مسطرة"
+       }
+      ],
+      "title": "classroom objects"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u0-01-welcome-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والألعاب: ball طابة، car سيّارة، doll دمية، plane طيّارة، robot روبوت، teddy دبدوب، train قطار، و yoyo يويو.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "stop": {
       "type": "choice",
       "prompt": "🤖 What's this?",
       "options": [
        {
-        "text": "robot",
-        "audio": "/lessons/1-english/g1t2/e0011.mp3"
+        "text": "robot"
        },
        {
-        "text": "car",
-        "audio": "/lessons/1-english/g1t2/e0012.mp3"
+        "text": "car"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-english/g1t2/e0010.mp3"
-     }
+      "id": "g1en2-welcome-f4"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "⚽",
+        "w": "ball",
+        "m": "كرة"
+       },
+       {
+        "e": "🚗",
+        "w": "car",
+        "m": "سيّارة"
+       },
+       {
+        "e": "🪆",
+        "w": "doll",
+        "m": "دمية"
+       },
+       {
+        "e": "✈️",
+        "w": "plane",
+        "m": "طائرة"
+       },
+       {
+        "e": "🤖",
+        "w": "robot",
+        "m": "روبوت"
+       },
+       {
+        "e": "🧸",
+        "w": "teddy",
+        "m": "دبدوب"
+       },
+       {
+        "e": "🚂",
+        "w": "train",
+        "m": "قطار"
+       },
+       {
+        "e": "🪀",
+        "w": "yoyo",
+        "m": "يويو"
+       }
+      ],
+      "title": "toys"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u0-01-welcome-08"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! Well done! يلّا نلعب.",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "class",
+     "who": "boy",
+     "say": "مِس! بشنطتي في طابة! I've got a ball.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⚽",
+      "t": "I've got a ball."
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u0-01-welcome-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "I've got يعني عندي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "I've got a ball.",
+        "hl": [
+         "I've",
+         "got"
+        ],
+        "m": "عندي كرة.",
+        "e": "⚽"
+       },
+       {
+        "t": "I've got a pencil.",
+        "hl": [
+         "I've",
+         "got"
+        ],
+        "m": "عندي قلمُ رصاص.",
+        "e": "✏️"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u0-01-welcome-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الكتاب والقلم والمسطرة أغراض صفّ، والطابة والروبوت واليويو والدمية ألعاب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🎒",
+        "t": "Classroom objects"
+       },
+       {
+        "e": "🧸",
+        "t": "Toys"
+       }
+      ],
+      "items": [
+       {
+        "e": "📕",
+        "t": "book",
+        "b": 0
+       },
+       {
+        "e": "⚽",
+        "t": "ball",
+        "b": 1
+       },
+       {
+        "e": "✏️",
+        "t": "pencil",
+        "b": 0
+       },
+       {
+        "e": "🤖",
+        "t": "robot",
+        "b": 1
+       },
+       {
+        "e": "📏",
+        "t": "ruler",
+        "b": 0
+       },
+       {
+        "e": "🪀",
+        "t": "yoyo",
+        "b": 1
+       },
+       {
+        "e": "🪆",
+        "t": "doll",
+        "b": 1
+       }
+      ],
+      "title": "School or toys?"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u0-01-welcome-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو! صرنا كلنا صحاب. Well done!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎉",
+      "t": "Well done!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u0-01-welcome-12"
     }
    ]
   },
@@ -282,11 +793,28 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "Hi! My name's Malek. This is my sister.\nHello! My name's Hala. I'm five.\nHello! My name's Ann. This is my brother.\nHi! My name's Bill. I'm six.",
-   "title": "Who's this?",
-   "emoji": "🧒",
-   "say": "كل واحد بيعرّف عن حاله بالإنجليزي. اسمع: Hi! My name's Malek. This is my sister. Hello! My name's Hala. I'm five. Hello! My name's Ann. This is my brother. Hi! My name's Bill. I'm six."
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1en2-welcome-p1",
+    "prompt": "⚽ A ball is a toy.",
+    "answer": true
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g1en2-welcome-p2",
+    "prompt": "Complete.",
+    "sentence": "This is my ___. 👧",
+    "options": [
+     "sister",
+     "brother"
+    ],
+    "answer": 0,
+    "audio": "/lessons/1-english/g1t2/e0049.mp3"
+   }
   },
   {
    "type": "question",
@@ -368,13 +896,6 @@
      ]
     ]
    }
-  },
-  {
-   "type": "say",
-   "text": "Classroom objects: bag, book, crayon, eraser, pen, pencil, pencil case, ruler.\nToys: ball, car, doll, plane, robot, teddy, train, yoyo.",
-   "title": "Classroom objects and toys",
-   "emoji": "🎒",
-   "say": "نتذكّر أغراض الصفّ: bag, book, crayon, eraser, pen, pencil, pencil case, ruler. والألعاب: ball, car, doll, plane, robot, teddy, train, yoyo."
   },
   {
    "type": "question",
@@ -592,12 +1113,6 @@
   },
   {
    "type": "say",
-   "text": "برافو! هلأ عرّف عن حالك لصاحبك: Hi! My name's … I'm six.",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -799,5 +1314,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }
