@@ -10,101 +10,489 @@
  "steps": [
   {
    "type": "say",
-   "text": "أهلاً! Our Team بيتجهّزوا لحفلة بالمدرسة. يلّا نسمع.",
+   "text": "أهلاً! ليان وسامي بيتجهّزوا لحفلة بالمدرسة. يلّا نشوف.",
    "title": "Story time",
    "emoji": "🎭"
   },
   {
-   "type": "anim",
-   "title": "Video: The blue jacket",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: عرضُ المدرسة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "The show",
-     "say": "المعلّمة بتقول: Get ready for the show! Be on time! يعني تجهّزوا وخلّيكم عالوقت.",
-     "emoji": "🎭",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "Get ready for the show! Be on time! تجهّزوا وخلّيكم عالوقت.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "⏰",
+      "t": "Be on time!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u6-02-story-01"
     },
     {
-     "kind": "title",
-     "text": "Where's my jacket?",
-     "say": "Malek بيدوّر وبيسأل: Where's my blue jacket? وين جاكيتي الأزرق؟",
-     "emoji": "🧥"
+     "set": "class",
+     "who": "boy",
+     "say": "Oh no! Where's my blue jacket?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧥",
+      "t": "Where's my blue jacket?"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u6-02-story-02"
     },
     {
-     "kind": "title",
-     "text": "It's on the chair",
-     "say": "شوف! Look! It's on the chair! طلع على الكرسي.",
-     "emoji": "🪑",
+     "set": "class",
+     "who": "girl",
+     "say": "Is it in the box?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📦",
+      "t": "Is it in the box?"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u6-02-story-03"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "No! مش بالصندوق!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
      "stop": {
-      "id": "g1en2-cl2-v1",
       "type": "choice",
-      "prompt": "Where's the jacket?",
+      "prompt": "What can't Sami find?",
       "options": [
        {
-        "text": "on the chair",
-        "audio": "/lessons/1-english/g1t2/e0223.mp3"
+        "text": "his blue jacket"
        },
        {
-        "text": "in the box",
-        "audio": "/lessons/1-english/g1t2/e0224.mp3"
+        "text": "his boots"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-english/g1t2/e0222.mp3"
-     }
+      "id": "g1en2-cl2-f1"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u6-02-story-04"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "girl",
+     "say": "Look! It's on the chair!",
+     "cast": [
       {
-       "emoji": "🥾",
-       "text": "boots"
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
       },
       {
-       "emoji": "👗",
-       "text": "dress"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "👖",
-       "text": "jeans"
-      },
-      {
-       "emoji": "🧦",
-       "text": "socks"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
       }
      ],
-     "say": "كلمات جديدة: Boots جزمة، dress فستان، jeans جينز، socks كلسات.",
+     "prop": {
+      "kind": "card",
+      "e": "🪑",
+      "t": "It's on the chair!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u6-02-story-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "Sami is wearing his blue jacket. They are all on time! Be on time!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⏰",
+      "t": "They are all on time!"
+     },
      "stop": {
-      "id": "g1en2-cl2-v2",
+      "type": "choice",
+      "prompt": "Where is the jacket?",
+      "options": [
+       {
+        "text": "It's on the chair."
+       },
+       {
+        "text": "It's in the box."
+       }
+      ],
+      "answer": 0,
+      "id": "g1en2-cl2-f2"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u6-02-story-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ولبس العرض فيه كلمات جديدة: boots جزمة، dress فستان، jeans جينز، و socks كلسات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
       "type": "choice",
       "prompt": "🧦 What are these?",
       "options": [
        {
-        "text": "socks",
-        "audio": "/lessons/1-english/g1t2/e0227.mp3"
+        "text": "socks"
        },
        {
-        "text": "boots",
-        "audio": "/lessons/1-english/g1t2/e0228.mp3"
+        "text": "boots"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-english/g1t2/e0226.mp3"
-     }
+      "id": "g1en2-cl2-f3"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🥾",
+        "w": "boots",
+        "m": "حذاءٌ طويل"
+       },
+       {
+        "e": "👗",
+        "w": "dress",
+        "m": "فستان"
+       },
+       {
+        "e": "👖",
+        "w": "jeans",
+        "m": "بنطالُ جينز"
+       },
+       {
+        "e": "🧦",
+        "w": "socks",
+        "m": "جوارب"
+       }
+      ],
+      "title": "new words"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u6-02-story-07"
     },
     {
-     "kind": "title",
-     "text": "How are you?",
-     "say": "لما حدا يسألك: How are you? يعني كيفك؟ بتجاوب: I'm fine, thank you.",
-     "emoji": "😊"
+     "set": "class",
+     "who": "teacher",
+     "say": "قبل العرض سألت المعلّمة: How are you? يعني كيفكم؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "How are you?",
+      "options": [
+       {
+        "text": "I'm fine, thank you."
+       },
+       {
+        "text": "It's on the bed."
+       }
+      ],
+      "answer": 0,
+      "id": "g1en2-cl2-f4"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👩‍🏫",
+        "t": "How are you?"
+       },
+       {
+        "e": "👧",
+        "t": "I'm fine, thank you.",
+        "r": true
+       },
+       {
+        "e": "👩‍🏫",
+        "t": "How are you, Sami?"
+       },
+       {
+        "e": "👦",
+        "t": "I'm fine, thank you.",
+        "r": true
+       }
+      ],
+      "title": "How are you?"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u6-02-story-08"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! Well done! يلّا نغنّي.",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "ولمّا نحكي شو لابسين منقول I'm wearing.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "I'm wearing jeans.",
+        "hl": [
+         "I'm",
+         "wearing"
+        ],
+        "m": "أنا ألبسُ الجينز.",
+        "e": "👖"
+       },
+       {
+        "t": "I'm wearing a dress.",
+        "hl": [
+         "I'm",
+         "wearing"
+        ],
+        "m": "أنا ألبسُ فستاناً.",
+        "e": "👗"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u6-02-story-09"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وبالعرض غنّينا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "How are you? I'm fine, thank you!",
+        "hl": [
+         "How",
+         "fine,"
+        ],
+        "e": "🎵"
+       },
+       {
+        "t": "I'm wearing my boots and my blue jacket too!",
+        "hl": [
+         "wearing",
+         "boots",
+         "jacket"
+        ],
+        "e": "🥾"
+       }
+      ],
+      "title": "♪ How are you?"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u6-02-story-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو! كلكم إجيتوا عالوقت. Be on time!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎭",
+      "t": "Be on time!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u6-02-story-11"
     }
    ]
   },
@@ -273,17 +661,37 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "1. The teacher says: Get ready for the show! Be on time!\n2. Where's my blue jacket? asks Malek.\n3. Is it in the box? No!\n4. Look! It's on the chair!\n5. Malek is wearing his blue jacket. They are all on time!",
-   "title": "The blue jacket",
-   "emoji": "🧥",
-   "say": "اسمع القصّة بالإنجليزي، والصور بتساعدك تفهم: 1. The teacher says: Get ready for the show! Be on time! 2. Where's my blue jacket? asks Malek. 3. Is it in the box? No! 4. Look! It's on the chair! 5. Malek is wearing his blue jacket. They are all on time!"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1en2-cl2-p1",
+    "prompt": "🥾 These are boots.",
+    "answer": true
+   }
   },
   {
    "type": "question",
    "q": {
     "type": "choice",
-    "prompt": "What can't Malek find?",
+    "prompt": "👗 I'm wearing a …",
+    "options": [
+     {
+      "text": "dress",
+      "audio": "/lessons/1-english/g1t2/e0244.mp3"
+     },
+     {
+      "text": "sock"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-cl2-p2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What can't Sami find?",
     "options": [
      {
       "emoji": "🧥",
@@ -297,8 +705,7 @@
      }
     ],
     "answer": 0,
-    "id": "g1en2-cl2-lost",
-    "audio": "/lessons/1-english/g1t2/e0235.mp3"
+    "id": "g1en2-cl2-lost"
    }
   },
   {
@@ -320,19 +727,6 @@
     "id": "g1en2-cl2-found",
     "audio": "/lessons/1-english/g1t2/e0238.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "العبرة: خلّيك عالوقت وتجهّز بكّير. بالإنجليزي: Be on time!",
-   "title": "Be on time",
-   "emoji": "⏰"
-  },
-  {
-   "type": "say",
-   "text": "boots 🥾   dress 👗   jeans 👖   socks 🧦\nHow are you? I'm fine, thank you.\nI'm wearing jeans.",
-   "title": "New words",
-   "emoji": "📖",
-   "say": "كلمات جديدة: boots جزمة، dress فستان، jeans جينز، socks كلسات. ولما حدا يسألنا: How are you? منقول: I'm fine, thank you. ولما نحكي شو لابسين منقول: I'm wearing jeans."
   },
   {
    "type": "question",
@@ -436,19 +830,6 @@
   },
   {
    "type": "say",
-   "text": "♪ How are you? I'm fine, thank you! I'm wearing my boots and my blue jacket too! ♪",
-   "title": "Listen and sing",
-   "emoji": "🎵",
-   "say": "يلّا نغنّي: How are you? I'm fine, thank you! I'm wearing my boots and my blue jacket too!"
-  },
-  {
-   "type": "say",
-   "text": "برافو! شو لابس اليوم؟ قول: I'm wearing …",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -462,7 +843,15 @@
     "id": "gm-g1-english-t2-u6-02-story-pop0",
     "rounds": [
      {
-      "q": "What can't Malek find?",
+      "q": "👗 I'm wearing a …",
+      "options": [
+       "dress",
+       "sock"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What can't Sami find?",
       "options": [
        "🧥 his blue jacket",
        "🥾 his boots"
@@ -492,14 +881,6 @@
        "jeans"
       ],
       "answer": 0
-     },
-     {
-      "q": "🧦 What's this?",
-      "options": [
-       "socks",
-       "boots"
-      ],
-      "answer": 0
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
@@ -508,54 +889,18 @@
   {
    "type": "question",
    "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g1-english-t2-u6-02-story-spell1",
-    "lang": "en",
-    "words": [
-     {
-      "w": "boots",
-      "e": "🥾"
-     },
-     {
-      "w": "dress",
-      "e": "👗"
-     },
-     {
-      "w": "jeans",
-      "e": "👖"
-     },
-     {
-      "w": "socks",
-      "e": "🧦"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
     "type": "sayit",
     "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g1-english-t2-u6-02-story-sayit2",
+    "id": "gm-g1-english-t2-u6-02-story-sayit1",
     "lang": "en",
     "items": [
      {
-      "t": "boots",
+      "t": "his blue jacket",
+      "e": "🧥"
+     },
+     {
+      "t": "his boots",
       "e": "🥾"
-     },
-     {
-      "t": "dress",
-      "e": "👗"
-     },
-     {
-      "t": "jeans",
-      "e": "👖"
-     },
-     {
-      "t": "socks",
-      "e": "🧦"
      }
     ],
     "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
@@ -643,5 +988,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

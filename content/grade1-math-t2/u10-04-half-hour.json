@@ -14,75 +14,479 @@
    "audio": "/lessons/1-math/g1t2/n0884.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: الوقت بنصف الساعة",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: مشوار المدرسة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "متى بدأتْ لميس الرسم؟",
-     "say": "في أيِّ وقتٍ بدأتْ لميسُ الرسم؟ لننظرْ إلى الساعة.",
-     "emoji": "🎨",
+     "set": "street",
+     "who": "dad",
+     "say": "الساعة سبعة. يلّا نمشي عالمدرسة! بنوصل بعد نصّ ساعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎒",
+      "t": "07:00"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0885.mp3"
+     "id": "fm-g1-math-t2-u10-04-half-hour-01"
     },
     {
-     "kind": "clock",
-     "clock": {
-      "h": 2,
-      "m": 30
-     },
-     "say": "يُشيرُ عقربُ الدقائقِ إلى العددِ ستّة: هذا يعني نصفَ ساعة. ويقعُ عقربُ الساعاتِ في منتصفِ المسافةِ بينَ العددين اثنين وثلاثة.",
-     "dur": 8,
-     "text": "02:30",
-     "audio": "/lessons/1-math/g1t2/n0886.mp3"
+     "set": "street",
+     "who": "boy",
+     "say": "بعد نصّ ساعة؟ كيف بتصير الساعة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-04-half-hour-02"
     },
     {
-     "kind": "clock",
-     "clock": {
-      "h": 2,
-      "m": 30,
-      "digital": true
-     },
-     "say": "الوقتُ: الساعةُ الثانيةُ والنصف.",
-     "dur": 5,
-     "text": "02:30",
+     "set": "class",
+     "who": "teacher",
+     "say": "لمّا العقرب الطويل ينزل على 6، يعني مرق نصّ ساعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
      "stop": {
-      "id": "g1ma2-halfhour-v1",
       "type": "choice",
-      "prompt": "إلى أين يُشيرُ عقربُ الدقائقِ عند النصف؟",
+      "prompt": "إِلى أَيْنَ يُشيرُ عَقْرَبُ الدَّقائِقِ عِنْدَ النِّصْفِ؟",
       "options": [
        {
-        "text": "6",
-        "audio": "/lessons/1-math/g1t2/n0767.mp3"
+        "text": "6"
        },
        {
-        "text": "12",
-        "audio": "/lessons/1-math/g1t2/n0891.mp3"
+        "text": "12"
+       },
+       {
+        "text": "3"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-math/g1t2/n0890.mp3"
+      "id": "g1ma2-u10-04-half-hour-f1"
      },
-     "audio": "/lessons/1-math/g1t2/n0887.mp3"
-    },
-    {
-     "kind": "clock",
-     "clock": {
-      "h": 7,
-      "m": 30
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "clock",
+       "clock": {
+        "h": 2,
+        "m": 30
+       },
+       "text": "نصف ساعة"
+      },
+      "pal": 0
      },
-     "say": "وهذه: الساعةُ السابعةُ والنصف.",
-     "dur": 5,
-     "text": "07:30",
-     "audio": "/lessons/1-math/g1t2/n0888.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! صرت تقرأ النصف ساعة.",
-     "emoji": "🌟",
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0889.mp3"
+     "id": "fm-g1-math-t2-u10-04-half-hour-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والقصير بالنصّ بين 2 و3. الساعة: الثانية والنصف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "clock",
+       "clock": {
+        "h": 2,
+        "m": 30,
+        "digital": true
+       },
+       "text": "02:30"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-04-half-hour-04"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "يعني القصير ما بيوقف على رقم، بيكون بين رقمين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-04-half-hour-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وهاي: الطويل على 6، والقصير بين 7 و8. السابعة والنصف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "الطَّويلُ عَلى 6، وَالْقَصيرُ بَيْنَ 7 وَ 8. كَمِ السّاعَةُ؟",
+      "options": [
+       {
+        "text": "السّابِعَةُ وَالنِّصْفُ"
+       },
+       {
+        "text": "السّابِعَةُ"
+       },
+       {
+        "text": "السّادِسَةُ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-u10-04-half-hour-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "clock",
+       "clock": {
+        "h": 7,
+        "m": 30
+       },
+       "text": "07:30"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-04-half-hour-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والساعة 1:30: الطويل على 6، والقصير بين 1 و2.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 9,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "01:30",
+       "الطَّويلُ عَلى 6 · الْقَصيرُ بَيْنَ 1 وَ 2"
+      ],
+      "e": "🕜"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-04-half-hour-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ماهر طلع عالمدرسة الساعة سبعة، ووصل بعد نصّ ساعة. إيمتى وصل؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "انْطَلَقَ ماهِرٌ السّاعَةَ السّابِعَةَ، وَوَصَلَ بَعْدَ نِصْفِ ساعَةٍ. مَتى وَصَلَ؟",
+      "options": [
+       {
+        "text": "السّابِعَةَ وَالنِّصْفَ"
+       },
+       {
+        "text": "الثّامِنَةَ"
+       },
+       {
+        "text": "السّادِسَةَ وَالنِّصْفَ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-u10-04-half-hour-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "انْطَلَقَ: 7:00",
+       "بَعْدَ نِصْفِ ساعَةٍ ← 7:30"
+      ],
+      "e": "🚶"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-04-half-hour-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وهاي الساعة العاشرة والنصف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "clock",
+       "clock": {
+        "h": 10,
+        "m": 30
+       },
+       "text": "10:30"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-04-half-hour-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: الطويل على 6 يعني: والنصف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الطَّويلُ عَلى 6 ← وَالنِّصْفُ",
+       "الْقَصيرُ بَيْنَ عَدَدَيْنِ"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-04-half-hour-10"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "وصلنا! شوفوا ساعة المدرسة: الطويل على 6.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "clock",
+       "clock": {
+        "h": 7,
+        "m": 30
+       },
+       "text": "07:30"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-04-half-hour-11"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "الساعة سبعة ونصّ! متل ماهر بالزبط.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-04-half-hour-12"
     }
    ]
   },
@@ -252,10 +656,35 @@
   },
   {
    "type": "say",
-   "text": "في أيِّ وقتٍ بدأتْ لميسُ الرسم؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🎨",
-   "audio": "/lessons/1-math/g1t2/n0892.mp3"
+   "title": "نِصْفُ السّاعَةِ",
+   "text": "عَقْرَبُ الدَّقائِقِ عَلى 6 يَعْني «وَالنِّصْفُ»، وَعَقْرَبُ السّاعاتِ بَيْنَ عَدَدَيْنِ.",
+   "emoji": "🕜"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أَصِلُ الْوَقْتَ بِقِراءَتِهِ",
+    "pairs": [
+     [
+      "02:30",
+      "الثّانِيَةُ وَالنِّصْفُ"
+     ],
+     [
+      "07:30",
+      "السّابِعَةُ وَالنِّصْفُ"
+     ],
+     [
+      "04:00",
+      "الرّابِعَةُ"
+     ],
+     [
+      "10:30",
+      "الْعاشِرَةُ وَالنِّصْفُ"
+     ]
+    ],
+    "id": "g1ma2-u10-04-half-hour-p1"
+   }
   },
   {
    "type": "question",
@@ -284,14 +713,6 @@
     "id": "g1ma2-halfhour-explore-1",
     "audio": "/lessons/1-math/g1t2/n0850.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "يُشيرُ عقربُ الدقائقِ إلى العددِ 6: ما يعني نصفَ ساعة. ويقعُ عقربُ الساعاتِ في منتصفِ المسافةِ بينَ العددين 2 و 3. الوقت: الساعة الثانية والنصف 02:30",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "يُشيرُ عقربُ الدقائقِ إلى العددِ ستّة، ما يعني نصفَ ساعة. ويقعُ عقربُ الساعاتِ في منتصفِ المسافةِ بينَ العددين اثنين وثلاثة. الوقت: الساعةُ الثانيةُ والنصف.",
-   "audio": "/lessons/1-math/g1t2/n0894.mp3"
   },
   {
    "type": "question",
@@ -332,14 +753,6 @@
     "id": "g1ma2-halfhour-learn-2",
     "audio": "/lessons/1-math/g1t2/n0897.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "إلى أين يُشيرُ عقربُ الدقائقِ وعقربُ الساعاتِ عندَ الساعةِ 1:30 ؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "say": "إلى أين يُشيرُ عقربُ الدقائقِ وعقربُ الساعاتِ عندَ الساعةِ الواحدةِ والنصف؟",
-   "audio": "/lessons/1-math/g1t2/n0898.mp3"
   },
   {
    "type": "say",
@@ -499,11 +912,37 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n0030.mp3"
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-math-t2-u10-04-half-hour-memory0",
+    "pairs": [
+     [
+      "02:30",
+      "الثّانِيَةُ وَالنِّصْفُ"
+     ],
+     [
+      "07:30",
+      "السّابِعَةُ وَالنِّصْفُ"
+     ],
+     [
+      "04:00",
+      "الرّابِعَةُ"
+     ],
+     [
+      "10:30",
+      "الْعاشِرَةُ وَالنِّصْفُ"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
   },
   {
    "type": "quiz",
@@ -591,14 +1030,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أعطِ طفلك ساعة ذات عقارب، واطلب إليه تحريك عقربيها لتُشير إلى الساعة العاشرة والنصف.",
    "audio": "/lessons/1-math/g1t2/n0915.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تقرأ النصف ساعة.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n0889.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

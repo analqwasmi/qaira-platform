@@ -14,79 +14,498 @@
    "audio": "/lessons/1-math/g1t2/n0844.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: الوقت بالساعات الكاملة",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: ساعة الواجب",
+   "shots": [
     {
-     "kind": "title",
-     "text": "متى بدأ باسم حلّ واجباته؟",
-     "say": "متى بدأ باسمُ حلَّ واجباتِه المدرسيّة؟ لننظرْ إلى الساعة!",
-     "emoji": "⏰",
+     "set": "home",
+     "who": "mom",
+     "say": "الواجب الساعة أربعة. شوفوا ساعة الحيط.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "⏰",
+      "t": "ساعَةُ الْحائِطِ"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0845.mp3"
+     "id": "fm-g1-math-t2-u10-03-oclock-01"
     },
     {
-     "kind": "clock",
-     "clock": {
-      "h": 7,
-      "m": 0
-     },
-     "say": "هذه ساعةٌ ذاتُ عقارب. عقربُ الدقائقِ هو الأطول، وعقربُ الساعاتِ هو الأقصر، ويدلُّ على الساعة.",
-     "dur": 5,
-     "text": "عقرب الدقائق أطول",
-     "audio": "/lessons/1-math/g1t2/n0846.mp3"
+     "set": "home",
+     "who": "girl",
+     "say": "الساعة إلها عقربين: واحد طويل وواحد قصير. كيف بنقراها؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-03-oclock-02"
     },
     {
-     "kind": "clock",
-     "clock": {
-      "h": 7,
-      "m": 0,
-      "digital": true
-     },
-     "say": "عندما يُشيرُ عقربُ الدقائقِ إلى العدد اثني عشر، وعقربُ الساعاتِ إلى العدد سبعة، تكونُ الساعةُ السابعة.",
-     "dur": 5,
-     "text": "07:00",
+     "set": "class",
+     "who": "teacher",
+     "say": "العقرب الطويل عقرب الدقائق. والقصير عقرب الساعات: بيدلّ على الساعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
      "stop": {
-      "id": "g1ma2-oclock-v1",
       "type": "choice",
-      "prompt": "كم الساعة؟",
+      "prompt": "أَيُّ الْعَقْرَبَيْنِ أَطْوَلُ؟",
       "options": [
        {
-        "text": "السابعة",
-        "audio": "/lessons/1-math/g1t2/n0851.mp3"
+        "text": "عَقْرَبُ الدَّقائِقِ"
        },
        {
-        "text": "الثانية عشرة",
-        "audio": "/lessons/1-math/g1t2/n0852.mp3"
+        "text": "عَقْرَبُ السّاعاتِ"
        }
       ],
       "answer": 0,
-      "clock": {
-       "h": 7,
-       "m": 0
+      "id": "g1ma2-u10-03-oclock-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "clock",
+       "clock": {
+        "h": 7,
+        "m": 0
+       },
+       "text": "عقرب الدقائق أطول"
       },
-      "audio": "/lessons/1-math/g1t2/n0850.mp3"
+      "pal": 0
      },
-     "audio": "/lessons/1-math/g1t2/n0847.mp3"
-    },
-    {
-     "kind": "clock",
-     "clock": {
-      "h": 3,
-      "m": 0
-     },
-     "say": "وهنا: عقربُ الدقائقِ على اثني عشر، وعقربُ الساعاتِ على ثلاثة. الساعةُ الثالثة.",
-     "dur": 5,
-     "text": "03:00",
-     "audio": "/lessons/1-math/g1t2/n0848.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! صرت تقرأ الساعة.",
-     "emoji": "🌟",
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0849.mp3"
+     "id": "fm-g1-math-t2-u10-03-oclock-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الطويل على 12، والقصير على 7: الساعة السابعة. وبالساعة الرقميّة: 07:00.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 11,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "clock",
+       "clock": {
+        "h": 7,
+        "m": 0,
+        "digital": true
+       },
+       "text": "07:00"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-03-oclock-04"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "يعني لمّا الطويل على 12، بنقرا القصير بس!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-03-oclock-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وهون: الطويل على 12، والقصير على 3. كم الساعة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "الطَّويلُ عَلى 12، وَالْقَصيرُ عَلى 3. كَمِ السّاعَةُ؟",
+      "options": [
+       {
+        "text": "الثّالِثَةُ"
+       },
+       {
+        "text": "الثّانِيَةَ عَشْرَةَ"
+       },
+       {
+        "text": "التّاسِعَةُ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-u10-03-oclock-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "clock",
+       "clock": {
+        "h": 3,
+        "m": 0
+       },
+       "text": "03:00"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-03-oclock-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والساعة اتنين: الطويل على 12، والقصير على 2.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "السّاعَةُ الثّانِيَةُ",
+       "الطَّويلُ عَلى 12 · الْقَصيرُ عَلى 2"
+      ],
+      "e": "🕑"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-03-oclock-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "خالد بدّه يرسم الساعة تسعة. حطّ الطويل على 9، والقصير على 12. غلط!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 11,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "clock",
+       "clock": {
+        "h": 12,
+        "m": 45
+       },
+       "text": "✗"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-03-oclock-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بدّل العقربين. الصحّ: القصير على 9، والطويل على 12.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "عِنْدَ السّاعَةِ التّاسِعَةِ، أَيْنَ عَقْرَبُ السّاعاتِ الْقَصيرُ؟",
+      "options": [
+       {
+        "text": "عَلى 9"
+       },
+       {
+        "text": "عَلى 12"
+       },
+       {
+        "text": "عَلى 3"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-u10-03-oclock-f3"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "clock",
+       "clock": {
+        "h": 9,
+        "m": 0
+       },
+       "text": "09:00 ✓"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-03-oclock-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: بالساعة الكاملة، الطويل دايماً على 12.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "السّاعَةُ الْكامِلَةُ:",
+       "الطَّويلُ عَلى 12، وَالْقَصيرُ عَلى السّاعَةِ"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-03-oclock-10"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "ماما! الطويل على 12، والقصير على 4: الساعة أربعة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "clock",
+       "clock": {
+        "h": 4,
+        "m": 0
+       },
+       "text": "04:00"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-03-oclock-11"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "صحّ! يلّا عالواجب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-03-oclock-12"
     }
    ]
   },
@@ -284,10 +703,35 @@
   },
   {
    "type": "say",
-   "text": "متى بدأ باسمُ حلَّ واجباتِه المدرسيّة؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "📚",
-   "audio": "/lessons/1-math/g1t2/n0853.mp3"
+   "title": "السّاعَةُ الْكامِلَةُ",
+   "text": "عَقْرَبُ الدَّقائِقِ الطَّويلُ عَلى 12، وَعَقْرَبُ السّاعاتِ الْقَصيرُ يَدُلُّ عَلى السّاعَةِ.",
+   "emoji": "⏰"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أَصِلُ الْوَقْتَ بِقِراءَتِهِ",
+    "pairs": [
+     [
+      "01:00",
+      "الْواحِدَةُ"
+     ],
+     [
+      "05:00",
+      "الْخامِسَةُ"
+     ],
+     [
+      "08:00",
+      "الثّامِنَةُ"
+     ],
+     [
+      "11:00",
+      "الْحادِيَةَ عَشْرَةَ"
+     ]
+    ],
+    "id": "g1ma2-u10-03-oclock-p1"
+   }
   },
   {
    "type": "question",
@@ -316,13 +760,6 @@
     "id": "g1ma2-oclock-explore-1",
     "audio": "/lessons/1-math/g1t2/n0850.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "يُشيرُ الوقتُ في الساعةِ ذاتِ العقارب، والساعةِ الرقميّة، إلى الساعةِ السابعة. عقربُ الدقائقِ هو الأطول، ويدلُّ على الدقائق. عقربُ الساعاتِ هو الأقصر، ويدلُّ على الساعة.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "audio": "/lessons/1-math/g1t2/n0856.mp3"
   },
   {
    "type": "question",
@@ -372,13 +809,6 @@
     "id": "g1ma2-oclock-learn-2",
     "audio": "/lessons/1-math/g1t2/n0860.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "إلى أين يُشيرُ عقربُ الدقائقِ وعقربُ الساعاتِ عندَ الساعةِ الثانية؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "audio": "/lessons/1-math/g1t2/n0863.mp3"
   },
   {
    "type": "say",
@@ -558,11 +988,37 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n0030.mp3"
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-math-t2-u10-03-oclock-memory0",
+    "pairs": [
+     [
+      "01:00",
+      "الْواحِدَةُ"
+     ],
+     [
+      "05:00",
+      "الْخامِسَةُ"
+     ],
+     [
+      "08:00",
+      "الثّامِنَةُ"
+     ],
+     [
+      "11:00",
+      "الْحادِيَةَ عَشْرَةَ"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
   },
   {
    "type": "quiz",
@@ -646,14 +1102,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أعطِ طفلك ساعة ذات عقارب، واطلب إليه تحريك عقربيها لتُشير إلى الساعة الحادية عشرة.",
    "audio": "/lessons/1-math/g1t2/n0882.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تقرأ الساعات الكاملة.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n0883.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

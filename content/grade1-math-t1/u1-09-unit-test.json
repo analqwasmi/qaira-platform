@@ -14,57 +14,485 @@
    "audio": "/lessons/1-math/g1t1/m0577.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: مراجعة الأعداد ضمن منزلتين",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: عدد اليوم",
+   "shots": [
     {
-     "kind": "title",
-     "text": "مراجعة الوحدة 1",
-     "say": "يلّا نراجع الوحدة الأولى!",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0578.mp3"
-    },
-    {
-     "kind": "blocks",
-     "n": 54,
-     "say": "أربعةٌ وخمسون: خمسُ عشرات، وأربعةُ آحاد.",
-     "dur": 8.4,
-     "audio": "/lessons/1-math/g1t1/m0579.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "54 = 50 + 4",
-     "say": "الصورةُ التحليليّة: خمسون زائد أربعة.",
-     "emoji": "➕",
-     "audio": "/lessons/1-math/g1t1/m0580.mp3"
-    },
-    {
-     "kind": "frame",
-     "n": 7,
-     "say": "سبعة عددٌ فرديّ، يبقى واحدٌ بلا زوج.",
-     "dur": 4.65,
-     "text": "7 فردي",
-     "audio": "/lessons/1-math/g1t1/m0581.mp3"
-    },
-    {
-     "kind": "chart",
-     "start": 65,
-     "jumps": [
-      -10
+     "set": "home",
+     "who": "dad",
+     "say": "يلّا نلعب «عدد اليوم»! بختار عدد، وانتو بتحكولي كل إشي عنه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
      ],
-     "say": "العددُ الذي يقلُّ عشرةً عن خمسةٍ وستّين: خمسةٌ وخمسون.",
-     "dur": 3.1,
-     "text": "55",
-     "audio": "/lessons/1-math/g1t1/m0582.mp3"
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎯",
+      "t": "عَدَدُ الْيَوْمِ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-09-unit-test-01"
     },
     {
-     "kind": "title",
-     "text": "جاهز؟",
-     "say": "يلّا على الاختبار!",
-     "emoji": "💪",
+     "set": "home",
+     "who": "dad",
+     "say": "عدد اليوم: أربعة وخمسين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎯",
+      "t": "54"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0583.mp3"
+     "id": "fm-g1-math-t1-u1-09-unit-test-02"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "54: خمس أعمدة عشرات، وأربع مكعّبات آحاد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 7,
+     "stop": {
+      "type": "choice",
+      "prompt": "كم عشرةً في 54؟",
+      "options": [
+       {
+        "text": "5"
+       },
+       {
+        "text": "4"
+       },
+       {
+        "text": "50"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u1-09-unit-test-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "blocks",
+       "n": 54
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-09-unit-test-03"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ومنكتبه: 54 = 50 + 4.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "➕",
+      "t": "54 = 50 + 4"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-09-unit-test-04"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "و54 زوجي، لأنّ آخره أربعة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "العدد 54:",
+      "options": [
+       {
+        "text": "زوجيّ"
+       },
+       {
+        "text": "فرديّ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u1-09-unit-test-f2"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-09-unit-test-05"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "وعلى لوحة الأعداد: تحت 54 منلاقي 64. بيزيد عشرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 7,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "chart",
+       "start": 54,
+       "jumps": [
+        10
+       ],
+       "text": "54 + 10 = 64"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-09-unit-test-06"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "وبالعشرات: عشرة، عشرين، تلاتين… لحدّ تسعين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔢",
+      "t": "10 ، 20 ، 30 … 90"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-09-unit-test-07"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "عدد جديد: 37. اقرأوه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎯",
+      "t": "37"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-09-unit-test-08"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "الآحاد أوّل: سبعة وتلاتين. والتلاتة قيمتها تلاتين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ما قيمةُ الرقمِ 3 في 37؟",
+      "options": [
+       {
+        "text": "30"
+       },
+       {
+        "text": "3"
+       },
+       {
+        "text": "7"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u1-09-unit-test-f3"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-09-unit-test-09"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "و37 فردي، بيضلّ واحد بلا جوز.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-09-unit-test-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو! بالوحدة الأولى تعلّمنا: العشرات والآحاد، والقيمة المنزلية، والقراءة، والزوجي والفردي، ولوحة الأعداد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dur": 13,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "10 آحادٍ = عَشَرَةٌ",
+       "54 = 50 + 4",
+       "أَقْرَأُ الْآحادَ ثُمَّ الْعَشَراتِ"
+      ],
+      "e": "🏆"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-09-unit-test-11"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "جاهزين لاختبار نهاية الوحدة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-09-unit-test-12"
     }
    ]
   },
@@ -673,14 +1101,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: مشروع الوحدة «لوحة الطرق الأربعة»: قسّما لوحة كرتون إلى 4 أقسام (العدد، المكعّبات، العشرات والآحاد، الصورة التحليلية)، واختارا عدداً من 10 إلى 99 ومثّلاه بالطرق الأربعة.",
    "audio": "/lessons/1-math/g1t1/m0603.mp3"
-  },
-  {
-   "type": "say",
-   "text": "مبروك! أنهيت الوحدة الأولى: الأعداد ضمن منزلتين. الوحدة الجاية: مقارنة الأعداد وترتيبها!",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0604.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

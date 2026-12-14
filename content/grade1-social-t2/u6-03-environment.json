@@ -9,103 +9,630 @@
  "steps": [
   {
    "type": "say",
-   "text": "يا هلا! شوف هالمزرعة الحلوة: شجر، دجاج، خضرة، وبير مي. هاي بيئتنا! يلّا نتعلّم كيف نحافظ عليها.",
+   "text": "يا هلا! ليان وسامي بمزرعة سيدو: شجر ودجاج وبير مي. يلّا نتعلّم نحافظ على بيئتنا!",
    "title": "بِيئَتِي الْجَمِيلَةُ",
    "emoji": "🌳",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0629.mp3"
+   "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: بيئتي الجميلة",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: مزرعةُ سيدي",
+   "shots": [
     {
-     "kind": "title",
-     "text": "بيئتي الجميلة",
-     "say": "يلّا نتعرّف على بيئتنا!",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-social/g1t2/j0630.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "park",
+     "who": "dad",
+     "say": "وصلنا مزرعة سيدو! شوفوا: شجر، ودجاج، وورد، وبير مي.",
+     "cast": [
       {
-       "emoji": "🌳",
-       "text": "حَيٌّ"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🪨",
-       "text": "غَيْرُ حَيٍّ"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "wave"
       }
      ],
-     "say": "في بيئتي عناصرُ حيّةٌ وعناصرُ غيرُ حيّة.",
-     "stop": {
-      "id": "g1ss2-env-v1",
-      "type": "choice",
-      "prompt": "الدجاجةُ عنصرٌ:",
-      "options": [
-       {
-        "text": "حَيٌّ",
-        "audio": "/lessons/1-social/g1t2/j0637.mp3"
-       },
-       {
-        "text": "غَيْرُ حَيٍّ",
-        "audio": "/lessons/1-social/g1t2/j0638.mp3"
-       }
-      ],
-      "answer": 0,
-      "audio": "/lessons/1-social/g1t2/j0636.mp3"
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏡",
+      "t": "مزرعةُ سيدي"
      },
-     "audio": "/lessons/1-social/g1t2/j0631.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "النظافة",
-     "say": "أضعُ النفاياتِ في أماكنِها المخصّصة.",
-     "emoji": "🗑️",
-     "stop": {
-      "id": "g1ss2-env-v2",
-      "type": "choice",
-      "prompt": "أين أضعُ النفايات؟",
-      "options": [
-       {
-        "emoji": "🗑️",
-        "text": "فِي السَّلَّةِ",
-        "audio": "/lessons/1-social/g1t2/j0640.mp3"
-       },
-       {
-        "emoji": "🌳",
-        "text": "تَحْتَ الشَّجَرَةِ",
-        "audio": "/lessons/1-social/g1t2/j0641.mp3"
-       }
-      ],
-      "answer": 0,
-      "audio": "/lessons/1-social/g1t2/j0639.mp3"
-     },
-     "audio": "/lessons/1-social/g1t2/j0632.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "الماء",
-     "say": "أحافظُ على الماءِ ولا أهدرُه.",
-     "emoji": "🚰",
-     "audio": "/lessons/1-social/g1t2/j0633.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "المحميّات",
-     "say": "وطني يحمي الحيواناتِ في المحميّاتِ الطبيعيّة.",
-     "emoji": "🦌",
-     "audio": "/lessons/1-social/g1t2/j0634.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "المحافظة على البيئة مسؤوليّتنا جميعاً!",
-     "emoji": "👏",
      "dialect": "jo",
-     "audio": "/lessons/1-social/g1t2/j0635.mp3"
+     "id": "fm-g1-social-t2-u6-03-environment-01"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "الصوص صار جاجة كبيرة! والشجرة كمان طوّلت!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐔",
+      "t": "الدجاجةُ تنمو وتكبر"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-03-environment-02"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "هاي بيئتنا. فيها عناصر حيّة بتنمو وبتكبر، وعناصر غير حيّة ما بتنمو.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🌳",
+        "t": "البيئة: Environment"
+       },
+       {
+        "e": "🌱",
+        "t": "عناصرُ حيّة: تنمو وتكبر"
+       },
+       {
+        "e": "🪨",
+        "t": "عناصرُ غيرُ حيّة: لا تنمو"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-03-environment-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "الشجرة والجاجة والوردة وإحنا: عناصر حيّة. والصخرة والمي والشمس والدلو: عناصر غير حيّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "الدلوُ عنصرٌ:",
+      "options": [
+       {
+        "text": "حيّ"
+       },
+       {
+        "text": "غيرُ حيّ"
+       }
+      ],
+      "answer": 1,
+      "id": "g1ss2-env-f1"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🌱",
+        "t": "عناصرُ حيّة"
+       },
+       {
+        "e": "🪨",
+        "t": "عناصرُ غيرُ حيّة"
+       }
+      ],
+      "items": [
+       {
+        "e": "🌳",
+        "t": "الشجرة",
+        "b": 0
+       },
+       {
+        "e": "🪨",
+        "t": "الصخرة",
+        "b": 1
+       },
+       {
+        "e": "🐔",
+        "t": "الدجاجة",
+        "b": 0
+       },
+       {
+        "e": "💧",
+        "t": "الماء",
+        "b": 1
+       },
+       {
+        "e": "🌻",
+        "t": "الزهرة",
+        "b": 0
+       },
+       {
+        "e": "☀️",
+        "t": "الشمس",
+        "b": 1
+       },
+       {
+        "e": "👧",
+        "t": "الطفلة",
+        "b": 0
+       },
+       {
+        "e": "🪣",
+        "t": "الدلو",
+        "b": 1
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-03-environment-04"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "يا حرام! في علبة مرميّة تحت الشجرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🥫",
+      "t": "نفاياتٌ تحتَ الشجرة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-03-environment-05"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "رح أحطّها بالحاوية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🗑️",
+      "t": "أضعُ النفاياتِ في أماكنِها المخصّصة"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "أينَ أضعُ العلبة؟",
+      "options": [
+       {
+        "text": "في الحاوية"
+       },
+       {
+        "text": "تحتَ الشجرة"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ss2-env-f2"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-03-environment-06"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "بابا! المي عم تتسرّب من الحنفيّة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚰",
+      "t": "أُبلّغُ والدي عن تسرّبِ المياه"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-03-environment-07"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "شاطرة إنّك خبّرتيني. هلّق بسكّرها بإحكام. ومنحافظ عالمي، وما منهدرها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "hold"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔧",
+      "t": "أُغلقُ صنبورَ الماءِ بإحكام"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-03-environment-08"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "وهيك منحافظ على بيئتنا: منحطّ النفايات بمكانها، ومنشارك بالحملة الوطنيّة للنظافة، ومنحافظ عالنظافة بالرحلات. بس ما منرمي علب من شبّاك السيّارة، وما منقطف ورد الحديقة العامّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 24,
+     "stop": {
+      "type": "choice",
+      "prompt": "أزهارُ الحديقةِ العامّة:",
+      "options": [
+       {
+        "text": "أقطفُها"
+       },
+       {
+        "text": "أتركُها جميلةً للجميع"
+       }
+      ],
+      "answer": 1,
+      "id": "g1ss2-env-f3"
+     },
+     "prop": {
+      "kind": "do",
+      "items": [
+       {
+        "e": "🗑️",
+        "t": "أضعُ النفاياتِ في مكانِها",
+        "ok": true
+       },
+       {
+        "e": "🤝",
+        "t": "أشاركُ في الحملةِ الوطنيّةِ للنظافة",
+        "ok": true
+       },
+       {
+        "e": "🧺",
+        "t": "أحافظُ على النظافةِ في الرحلات",
+        "ok": true
+       },
+       {
+        "e": "🚰",
+        "t": "أبلّغُ والدي عن تسرّبِ المياه",
+        "ok": true
+       },
+       {
+        "e": "🚗",
+        "t": "أرمي العلبةَ من نافذةِ السيّارة",
+        "ok": false
+       },
+       {
+        "e": "🌷",
+        "t": "أقطفُ الأزهارَ من الحديقةِ العامّة",
+        "ok": false
+       }
+      ],
+      "title": "أحافظُ على بيئتي",
+      "cols": 3
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-03-environment-09"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "ووطني الأردن بيحمي البيئة: بالمحميّات الطبيعيّة ممنوع الصيد، وعالشواطئ ممنوع نرمي نفايات، والأشجار الحرجيّة المعمّرة ممنوع نقطعها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 17,
+     "stop": {
+      "type": "choice",
+      "prompt": "الصيدُ في المحميّاتِ الطبيعيّة:",
+      "options": [
+       {
+        "text": "ممنوع"
+       },
+       {
+        "text": "مسموح"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ss2-env-f4"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🦌",
+        "t": "المحميّاتُ الطبيعيّة",
+        "s": "يُمنعُ فيها الصيد"
+       },
+       {
+        "e": "🏖️",
+        "t": "الشواطئ",
+        "s": "يُمنعُ رميُ النفاياتِ فيها"
+       },
+       {
+        "e": "🌲",
+        "t": "الأشجارُ الحرجيّةُ المعمّرة",
+        "s": "يُمنعُ قطعُها"
+       }
+      ],
+      "cols": 3,
+      "title": "وطني يحمي البيئة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-03-environment-10"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "المحافظة عالبيئة مسؤوليّتنا كلّنا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🤝",
+      "t": "المحافظةُ على البيئةِ مسؤوليّتُنا جميعاً"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-03-environment-11"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "ومحافظتي على بيئتي عنوان انتمائي لوطني.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🇯🇴",
+      "t": "محافظتي على بيئتي عنوانُ انتمائي لوطني"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-03-environment-12"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "ونشاطنا: منكتب عبارة عاللوحة، متل: «بيئتي نظيفة، أنا بحميها».",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "hold"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🪧",
+      "t": "بيئتي نظيفة، أنا أحميها"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-03-environment-13"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ملخّص درسنا: ببيئتي عناصر حيّة وغير حيّة. بحافظ عليها، ووطني بيحميها. والمحافظة عليها مسؤوليّتنا كلّنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "في بيئتي عناصرُ حيّةٌ وعناصرُ غيرُ حيّة",
+       "أضعُ النفاياتِ في مكانِها، وأحافظُ على الماء",
+       "المحافظةُ على البيئةِ مسؤوليّتُنا جميعاً"
+      ],
+      "e": "🌳"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-03-environment-14"
     }
    ]
   },
@@ -274,11 +801,31 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "يعيشُ الإنسانُ في بيئةٍ جميلة، يجبُ المحافظةُ عليها.\nبيئة: Environment",
-   "title": "الْفِكْرَةُ الرَّئِيسَةُ",
-   "emoji": "💡",
-   "audio": "/lessons/1-social/g1t2/j0642.mp3"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1ss2-env-p1",
+    "prompt": "الشجرةُ عنصرٌ حيٌّ ينمو ويكبر.",
+    "answer": true,
+    "audio": "/lessons/1-social/g1t2/j0648.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "رأيتُ ماءً يتسرّبُ في الحديقةِ العامّة. أنا:",
+    "options": [
+     {
+      "text": "أُبلّغُ والدي"
+     },
+     {
+      "text": "أتركُه"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-env-p2"
+   }
   },
   {
    "type": "question",
@@ -301,13 +848,6 @@
     "id": "g1ss2-env-grow",
     "audio": "/lessons/1-social/g1t2/j0643.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "توجدُ في بيئتي عناصرُ حيّة، وعناصرُ غيرُ حيّة.",
-   "title": "أَسْتَنْتِجُ",
-   "emoji": "🌱",
-   "audio": "/lessons/1-social/g1t2/j0646.mp3"
   },
   {
    "type": "lab",
@@ -413,13 +953,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "كيف أحافظُ على بيئتي لتبقى جميلة؟\nأضعُ النفاياتِ في أماكنِها المخصّصة.\nأشاركُ في الأعمالِ التطوّعيّةِ لخدمةِ مجتمعي ومدرستي.\nأحافظُ على نظافةِ بيئتي في الرحلات.\nأبلّغُ والدي عن أيِّ تسرّبٍ للمياهِ في الأماكنِ العامّة.",
-   "title": "أُفَكِّرُ",
-   "emoji": "♻️",
-   "audio": "/lessons/1-social/g1t2/j0656.mp3"
-  },
-  {
    "type": "lab",
    "kind": "sort",
    "title": "نشاطي: أحافظُ على بيئتي",
@@ -523,13 +1056,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "دورُ وطني الأردنِّ في حمايةِ البيئة: المحميّاتُ الطبيعيّةُ يُمنعُ فيها الصيد، والشواطئُ يُمنعُ رميُ النفاياتِ فيها، والأشجارُ الحرجيّةُ المعمّرةُ يُمنعُ قطعُها.",
-   "title": "وَطَنِي يَحْمِي الْبِيئَةَ",
-   "emoji": "🇯🇴",
-   "audio": "/lessons/1-social/g1t2/j0666.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -568,13 +1094,6 @@
     "id": "g1ss2-env-beach",
     "audio": "/lessons/1-social/g1t2/j0670.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "المحافظةُ على البيئةِ مسؤوليّتُنا جميعاً.",
-   "title": "أَسْتَنْتِجُ",
-   "emoji": "🤝",
-   "audio": "/lessons/1-social/g1t2/j0673.mp3"
   },
   {
    "type": "question",
@@ -619,22 +1138,6 @@
   },
   {
    "type": "say",
-   "text": "نشاط مع أهلك: اكتبوا عبارة إرشاديّة للحفاظ على البيئة على اللوحة، مثل: «بيئتي نظيفة، أنا بحميها».",
-   "title": "نَشَاطٌ مَنْزِلِيٌّ",
-   "emoji": "🏠",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0679.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو يا حارس البيئة! بلدنا أحلى فيك.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0680.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -647,6 +1150,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g1-social-t2-u6-03-environment-pop0",
     "rounds": [
+     {
+      "q": "رأيتُ ماءً يتسرّبُ في الحديقةِ العامّة. أنا:",
+      "options": [
+       "أُبلّغُ والدي",
+       "أتركُه"
+      ],
+      "answer": 0
+     },
      {
       "q": "🦌 في المحميّاتِ الطبيعيّة:",
       "options": [
@@ -765,5 +1276,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

@@ -9,117 +9,571 @@
  "steps": [
   {
    "type": "say",
-   "text": "يا هلا! كيف كان جدّ جدّك يسافر؟ عالجمل! وإحنا اليوم بنسافر بالطيّارة. يلّا نتعرّف على وسائل النقل.",
+   "text": "يا هلا! ليان وسامي بالطريق لعند ستّهم بإربد. يلّا نتعرّف على وسائل النقل!",
    "title": "وَسَائِلُ النَّقْلِ",
    "emoji": "🚌",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0359.mp3"
+   "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: وسائل النقل",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: الطريقُ إلى إربد",
+   "shots": [
     {
-     "kind": "title",
-     "text": "وسائل النقل",
-     "say": "يلّا نسافر مع وسائل النقل!",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-social/g1t2/j0360.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "road",
+     "who": "dad",
+     "say": "يلّا عإربد، عند ستّكم!",
+     "riders": [
       {
-       "emoji": "🐪",
-       "text": "الْجَمَلُ"
+       "who": "dad",
+       "seat": 0
       },
       {
-       "emoji": "🐎",
-       "text": "الْحِصَانُ"
+       "who": "boy",
+       "seat": 1
       },
       {
-       "emoji": "⛵",
-       "text": "السَّفِينَةُ"
+       "who": "girl",
+       "seat": 2
       }
      ],
-     "say": "قديماً تنقّلَ الناسُ على الجمالِ والخيولِ والسفن.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🚗",
+      "t": "رحلةٌ إلى بيتِ ستّي"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-02-transport-01"
+    },
+    {
+     "set": "road",
+     "who": "girl",
+     "say": "بابا، زمان كيف كانوا الناس يروحوا من مكان لمكان؟",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "two",
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-02-transport-02"
+    },
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "عالجمال، والخيل، والحمير. وبالبحر بالسفن الشراعيّة. وبعدين صار في القطار البخاري.",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🐪",
+        "t": "الجمل"
+       },
+       {
+        "e": "🐎",
+        "t": "الحصان"
+       },
+       {
+        "e": "🫏",
+        "t": "الحمار"
+       }
+      ]
+     },
      "stop": {
-      "id": "g1ss2-transport-v1",
       "type": "choice",
       "prompt": "الجملُ من وسائلِ النقل:",
       "options": [
        {
-        "text": "قَدِيمًا",
-        "audio": "/lessons/1-social/g1t2/j0367.mp3"
+        "text": "قديماً"
        },
        {
-        "text": "حَدِيثًا",
-        "audio": "/lessons/1-social/g1t2/j0368.mp3"
+        "text": "حديثاً"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-social/g1t2/j0366.mp3"
+      "id": "g1ss2-transport-f1"
      },
-     "audio": "/lessons/1-social/g1t2/j0361.mp3"
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-02-transport-03"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "road",
+     "who": "dad",
+     "say": "ووسائل النقل تطوّرت مع الزمن: الجمل صار بداله السيّارة، والحصان الحافلة، والسفينة الشراعيّة صار بدالها الباخرة، والقطار البخاري صار قطار سريع.",
+     "riders": [
       {
-       "emoji": "🚗",
-       "text": "السَّيَّارَةُ"
+       "who": "dad",
+       "seat": 0
       },
       {
-       "emoji": "🚌",
-       "text": "الْحَافِلَةُ"
+       "who": "boy",
+       "seat": 1
       },
       {
-       "emoji": "✈️",
-       "text": "الطَّائِرَةُ"
+       "who": "girl",
+       "seat": 2
       }
      ],
-     "say": "وحديثاً نتنقّلُ بالسيّارةِ والحافلةِ والطائرة.",
+     "dur": 20,
+     "prop": {
+      "kind": "thennow",
+      "rows": [
+       {
+        "a": {
+         "e": "🐪",
+         "t": "الجمل"
+        },
+        "b": {
+         "e": "🚗",
+         "t": "السيّارة"
+        }
+       },
+       {
+        "a": {
+         "e": "🐎",
+         "t": "الحصان"
+        },
+        "b": {
+         "e": "🚌",
+         "t": "الحافلة"
+        }
+       },
+       {
+        "a": {
+         "e": "⛵",
+         "t": "السفينةُ الشراعيّة"
+        },
+        "b": {
+         "e": "🛳️",
+         "t": "الباخرة"
+        }
+       },
+       {
+        "a": {
+         "e": "🚂",
+         "t": "القطارُ البخاريّ"
+        },
+        "b": {
+         "e": "🚄",
+         "t": "القطارُ السريع"
+        }
+       }
+      ],
+      "title": "تطوّرتْ وسائلُ النقلِ عبرَ الزمن"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-02-transport-04"
+    },
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "واليوم عنّا: السيّارة، والحافلة، والشاحنة، والطيّارة، والقطار، والباخرة، والدرّاجة الناريّة.",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "dur": 15,
      "stop": {
-      "id": "g1ss2-transport-v2",
       "type": "choice",
       "prompt": "الطائرةُ من وسائلِ النقل:",
       "options": [
        {
-        "text": "حَدِيثًا",
-        "audio": "/lessons/1-social/g1t2/j0368.mp3"
+        "text": "قديماً"
        },
        {
-        "text": "قَدِيمًا",
-        "audio": "/lessons/1-social/g1t2/j0367.mp3"
+        "text": "حديثاً"
+       }
+      ],
+      "answer": 1,
+      "id": "g1ss2-transport-f2"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🚗",
+        "t": "السيّارة"
+       },
+       {
+        "e": "🚌",
+        "t": "الحافلة"
+       },
+       {
+        "e": "🚚",
+        "t": "الشاحنة"
+       },
+       {
+        "e": "✈️",
+        "t": "الطائرة"
+       },
+       {
+        "e": "🚄",
+        "t": "القطار"
+       },
+       {
+        "e": "🛳️",
+        "t": "الباخرة"
+       },
+       {
+        "e": "🏍️",
+        "t": "الدرّاجةُ الناريّة"
+       }
+      ],
+      "cols": 4,
+      "title": "وسائلُ النقلِ حديثاً"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-02-transport-05"
+    },
+    {
+     "set": "road",
+     "who": "boy",
+     "say": "شوفوا الشاحنة! محمّلة صناديق!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚚",
+      "t": "الشاحنةُ تنقلُ البضائعَ على الطريق"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-02-transport-06"
+    },
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "صحّ. وسائل النقل بتنقل الناس والبضائع من مكان لمكان.",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "👨‍👩‍👧‍👦",
+        "t": "تنقلُ الناس"
+       },
+       {
+        "e": "📦",
+        "t": "وتنقلُ البضائع"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "تنقلُ وسائلُ النقلِ:",
+      "options": [
+       {
+        "text": "الناسَ فقط"
+       },
+       {
+        "text": "الناسَ والبضائع"
+       }
+      ],
+      "answer": 1,
+      "id": "g1ss2-transport-f3"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-02-transport-07"
+    },
+    {
+     "set": "road",
+     "who": "girl",
+     "say": "وبالسيّارة منوصل أسرع بكتير من الجمل!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "two",
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-02-transport-08"
+    },
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "عشان هيك هي مهمّة: بتوفّر علينا الوقت والجهد.",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "⏱️",
+        "t": "توفّرُ الوقت"
+       },
+       {
+        "e": "💪",
+        "t": "وتوفّرُ الجهد"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "وسائلُ النقلِ مهمّةٌ لأنّها:",
+      "options": [
+       {
+        "text": "توفّرُ الوقتَ والجهد"
+       },
+       {
+        "text": "تُتعبُنا أكثر"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-social/g1t2/j0369.mp3"
+      "id": "g1ss2-transport-f4"
      },
-     "audio": "/lessons/1-social/g1t2/j0362.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "الناس والبضائع",
-     "say": "وسائلُ النقلِ تنقلُ الناسَ والبضائعَ من مكانٍ إلى آخر.",
-     "emoji": "📦",
-     "audio": "/lessons/1-social/g1t2/j0363.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "توفّر الوقت",
-     "say": "وسائلُ النقلِ توفّرُ الوقتَ والجهد.",
-     "emoji": "⏱️",
-     "audio": "/lessons/1-social/g1t2/j0364.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "يلّا نصنّف وسائل النقل!",
-     "emoji": "👏",
      "dialect": "jo",
-     "audio": "/lessons/1-social/g1t2/j0365.mp3"
+     "id": "fm-g1-social-t2-u5-02-transport-09"
+    },
+    {
+     "set": "road",
+     "who": "boy",
+     "say": "وبالبحر منسافر بالباخرة، وبالجوّ بالطيّارة!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🚗",
+        "t": "برّاً: السيّارة"
+       },
+       {
+        "e": "🛳️",
+        "t": "بحراً: الباخرة"
+       },
+       {
+        "e": "✈️",
+        "t": "جوّاً: الطائرة"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-02-transport-10"
+    },
+    {
+     "set": "road",
+     "who": "girl",
+     "say": "برّاً بحراً جوّاً، كلّ المسافات تخطّت، حجماً شكلاً نوعاً، فكثيراً تختصر الوقت!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎵",
+      "t": "نشيدُ المواصلات"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-02-transport-11"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "أهلاً! وصلتوا عند ستّكم بسرعة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏠",
+      "t": "وصلنا إلى بيتِ ستّي في إربد"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-02-transport-12"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "ونشاطنا بالبيت: بوصّل النقاط من واحد لواحد وتلاتين، وبكتشف وسيلة النقل، وبلوّنها!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✏️",
+      "t": "أصلُ النقاطَ من ١ إلى ٣١"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-02-transport-13"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ملخّص درسنا: وسائل النقل تطوّرت من قديم لحديث. بتنقل الناس والبضائع، وبتوفّر الوقت والجهد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "النقل: Transportation",
+       "قديماً: الجملُ والحصانُ والحمارُ والسفينة · حديثاً: السيّارةُ والحافلةُ والطائرة",
+       "تنقلُ الناسَ والبضائع، وتوفّرُ الوقتَ والجهد"
+      ],
+      "e": "🚗"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u5-02-transport-14"
     }
    ]
   },
@@ -268,11 +722,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "استعملَ الإنسانُ وسائلَ النقلِ منذُ القِدَم؛ للانتقالِ من مكانٍ إلى آخر، وتطوّرتْ هذه الوسائلُ عبرَ الزمن.\nالنقل: Transportation",
-   "title": "الْفِكْرَةُ الرَّئِيسَةُ",
-   "emoji": "💡",
-   "audio": "/lessons/1-social/g1t2/j0370.mp3"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1ss2-transport-p1",
+    "prompt": "الحمارُ من وسائلِ النقلِ حديثاً.",
+    "answer": false
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "وسيلةُ نقلٍ تطيرُ في الجوّ:",
+    "options": [
+     {
+      "text": "الطائرة"
+     },
+     {
+      "text": "الشاحنة"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-transport-p2"
+   }
   },
   {
    "type": "question",
@@ -295,27 +768,6 @@
     "id": "g1ss2-transport-how",
     "audio": "/lessons/1-social/g1t2/j0371.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "وسائلُ النقلِ تنقلُ الناسَ والبضائعَ من مكانٍ إلى آخر.",
-   "title": "أَسْتَنْتِجُ",
-   "emoji": "📦",
-   "audio": "/lessons/1-social/g1t2/j0363.mp3"
-  },
-  {
-   "type": "say",
-   "text": "وسائلُ النقلِ قديماً: الجملُ، والحصانُ، والحمارُ، والسفينةُ، والقطار.",
-   "title": "وَسَائِلُ النَّقْلِ قَدِيمًا",
-   "emoji": "🐪",
-   "audio": "/lessons/1-social/g1t2/j0374.mp3"
-  },
-  {
-   "type": "say",
-   "text": "وسائلُ النقلِ حديثاً: السيّارةُ، والحافلةُ، والشاحنةُ، والطائرةُ، والقطارُ، والباخرةُ، والدرّاجةُ الناريّة.",
-   "title": "وَسَائِلُ النَّقْلِ حَدِيثًا",
-   "emoji": "✈️",
-   "audio": "/lessons/1-social/g1t2/j0375.mp3"
   },
   {
    "type": "lab",
@@ -571,30 +1023,6 @@
   },
   {
    "type": "say",
-   "text": "ردّد نشيد المواصلات: برّاً بحراً جوّاً، كلّ المسافات تخطّت، حجماً شكلاً نوعاً، فكثيراً تختصر الوقت!",
-   "title": "أُرَدِّدُ",
-   "emoji": "🎵",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0404.mp3"
-  },
-  {
-   "type": "say",
-   "text": "نشاط مع أهلك: وصّل النقاط من ١ لـ ٣١ واكتشف وسيلة النقل، ولوّنها.",
-   "title": "نَشَاطٌ مَنْزِلِيٌّ",
-   "emoji": "🏠",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0405.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو عليك! صرت تعرف وسائل النقل قديماً وحديثاً.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0406.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -607,6 +1035,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g1-social-t2-u5-02-transport-pop0",
     "rounds": [
+     {
+      "q": "وسيلةُ نقلٍ تطيرُ في الجوّ:",
+      "options": [
+       "الطائرة",
+       "الشاحنة"
+      ],
+      "answer": 0
+     },
      {
       "q": "كيف ننتقلُ من مكانٍ إلى آخر؟",
       "options": [
@@ -637,14 +1073,6 @@
       "options": [
        "الْجَمَلُ",
        "الطَّائِرَةُ"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "من وسائلِ النقلِ حديثاً:",
-      "options": [
-       "الْحَافِلَةُ",
-       "الْحِمَارُ"
       ],
       "answer": 0
      }
@@ -761,5 +1189,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

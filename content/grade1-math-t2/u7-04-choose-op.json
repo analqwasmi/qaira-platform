@@ -14,65 +14,560 @@
    "audio": "/lessons/1-math/g1t2/n0334.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: اختيار العمليّة",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: موقف السيّارات",
+   "shots": [
     {
-     "kind": "title",
-     "text": "76 وردة",
-     "say": "في حديقةِ سامر ستٌّ وسبعون وردةً حمراءَ وصفراء. إذا كانَ عددُ الورودِ الحمراءِ اثنتين وأربعين، فكم وردةً صفراءَ في الحديقة؟",
-     "emoji": "🌹",
+     "set": "street",
+     "who": "dad",
+     "say": "شوفوا الموقف: فيه 32 سيّارة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🚗",
+      "t": "32"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0335.mp3"
+     "id": "fm-g1-math-t2-u7-04-choose-op-01"
     },
     {
-     "kind": "title",
-     "text": "نجمع أم نطرح؟",
-     "say": "نعرفُ الكلَّ ونعرفُ جزءاً منه، ونريدُ الجزءَ الآخر. إذن نطرح.",
-     "stop": {
-      "id": "g1ma2-chooseop-v1",
-      "type": "choice",
-      "prompt": "ماذا أختار؟",
-      "options": [
+     "set": "street",
+     "who": "boy",
+     "say": "وهلّق دخلت 15 سيّارة كمان! كم صاروا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚙",
+      "t": "15"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u7-04-choose-op-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "وعلى الشجرة 28 عصفور، طار منهم 12. منجمع ولّا منطرح؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
        {
-        "text": "طرح ➖",
-        "audio": "/lessons/1-math/g1t2/n0341.mp3"
+        "e": "🐦",
+        "t": "28"
        },
        {
-        "text": "جمع ➕",
-        "audio": "/lessons/1-math/g1t2/n0342.mp3"
+        "e": "🕊️",
+        "t": "12"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u7-04-choose-op-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "اليوم نختار العمليّة: نقرأ المسألة منيح، ونقرّر: نجمع ولّا نطرح؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 9,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "اخْتِيارُ الْعَمَلِيَّةِ",
+       "➕ أَمْ ➖ ؟"
+      ],
+      "e": "🤔"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u7-04-choose-op-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "إذا اجتمعت مجموعتين مع بعض، منجمع. وإذا راح جزء، أو بدنا الباقي، منطرح.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 11,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "تَجْتَمِعُ مَجْموعَتانِ ← أَجْمَعُ ➕",
+       "يَذْهَبُ جُزْءٌ أَوْ أَبْحَثُ عَنِ الْباقي ← أَطْرَحُ ➖"
+      ],
+      "e": "⚖️"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u7-04-choose-op-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بحديقة سامر 76 وردة حمرا وصفرا، منها 42 حمرا. كم وردة صفرا؟ منعرف الكلّ ومنعرف جزء، وبدنا الجزء التاني.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا أَخْتارُ؟",
+      "options": [
+       {
+        "text": "طَرْحٌ ➖"
+       },
+       {
+        "text": "جَمْعٌ ➕"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-math/g1t2/n0340.mp3"
+      "id": "g1ma2-u7-04-choose-op-f1"
      },
-     "emoji": "❓",
-     "audio": "/lessons/1-math/g1t2/n0336.mp3"
-    },
-    {
-     "kind": "col",
-     "a": 76,
-     "b": 42,
-     "op": "-",
-     "say": "ستّة ناقص اثنين يساوي أربعة، وسبعة ناقص أربعة يساوي ثلاثة. في الحديقةِ أربعٌ وثلاثون وردةً صفراء.",
-     "dur": 8,
-     "text": "34",
-     "audio": "/lessons/1-math/g1t2/n0337.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "جمع ➕ / طرح ➖",
-     "say": "إذا اجتمعتْ مجموعتانِ معاً نجمع. وإذا ذهبَ جزءٌ أو بحثنا عن الباقي نطرح.",
-     "emoji": "💡",
-     "audio": "/lessons/1-math/g1t2/n0338.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! صرت تختار العمليّة الصحّ.",
-     "emoji": "🌟",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "76 وَرْدَةً، مِنْها 42 حَمْراءُ",
+       "كَمْ وَرْدَةً صَفْراءَ؟"
+      ],
+      "e": "🌹"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0339.mp3"
+     "id": "fm-g1-math-t2-u7-04-choose-op-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منطرح: 6 − 2 = 4، و7 − 4 = 3. بالحديقة 34 وردة صفرا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 11,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "col",
+       "a": 76,
+       "b": 42,
+       "op": "-"
+      },
+      "pal": 0,
+      "title": "🌹 76 − 42"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u7-04-choose-op-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والخطوات: أفهم، أخطّط، أحلّ، أتحقّق. ومنتحقّق: 34 + 42 = 76.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 10,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أَفْهَمُ · أُخَطِّطُ · أَحُلُّ · أَتَحَقَّقُ",
+       "34 + 42 = 76 ✓"
+      ],
+      "e": "🧭"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u7-04-choose-op-08"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "والسيّارات: 32 ودخلت 15. اجتمعوا، يعني منجمع!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "في الْمَوْقِفِ 32 سَيّارَةً، وَدَخَلَتْ 15. أَخْتارُ…",
+      "options": [
+       {
+        "text": "جَمْعٌ ➕"
+       },
+       {
+        "text": "طَرْحٌ ➖"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-u7-04-choose-op-f2"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u7-04-choose-op-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "32 + 15: 2 + 5 = 7، و3 + 1 = 4. صاروا 47 سيّارة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 11,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "col",
+       "a": 32,
+       "b": 15,
+       "op": "+"
+      },
+      "pal": 0,
+      "title": "🚗 32 + 15"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u7-04-choose-op-10"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "والعصافير طار منهم، يعني راح جزء: منطرح. 28 − 12 = 16.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "28 − 12 = …",
+      "options": [
+       {
+        "text": "16"
+       },
+       {
+        "text": "40"
+       },
+       {
+        "text": "14"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-u7-04-choose-op-f3"
+     },
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u7-04-choose-op-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ومحلّ ألعاب فيه 89 لعبة، باع منها وضلّ 40. كم لعبة باع؟ منطرح.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 9,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "89 − 40 = 49"
+      ],
+      "e": "🧸"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u7-04-choose-op-12"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: منجمع لمّا تجتمع المجموعات، ومنطرح لنلاقي الباقي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أَجْمَعُ: تَجْتَمِعُ الْمَجْموعاتُ",
+       "أَطْرَحُ: أَجِدُ الْباقي"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u7-04-choose-op-13"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "بابا! صار بالموقف 47 سيّارة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚗",
+      "t": "47"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u7-04-choose-op-14"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "والعصافير ضلّ منهم 16. اخترتوا العمليّة الصحّ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u7-04-choose-op-15"
     }
    ]
   },
@@ -245,19 +740,45 @@
   },
   {
    "type": "say",
-   "text": "في حديقةِ سامر 76 وردةً حمراءَ وصفراء. إذا كانَ عددُ الورودِ الحمراءِ 42 وردة، فكم وردةً صفراءَ في الحديقة؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🌹",
-   "say": "في حديقةِ سامر ستٌّ وسبعون وردةً حمراءَ وصفراء. إذا كانَ عددُ الورودِ الحمراءِ اثنتين وأربعين، فكم وردةً صفراء؟",
-   "audio": "/lessons/1-math/g1t2/n0343.mp3"
+   "title": "أَخْتارُ الْعَمَلِيَّةَ",
+   "text": "إِذا اجْتَمَعَتْ مَجْموعَتانِ أَجْمَعُ، وَإِذا ذَهَبَ جُزْءٌ أَوْ بَحَثْتُ عَنِ الْباقي أَطْرَحُ.",
+   "emoji": "⚖️"
   },
   {
-   "type": "say",
-   "text": "أتّبعُ الخطواتِ الأربع: ١) أفهمُ: أضعُ خطّاً تحتَ المعطيات، وأحوّطُ المطلوب. ٢) أخطّطُ: هل أجمعُ أم أطرح؟ ٣) أحلّ. ٤) أتحقّقُ بالنماذج.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "أتّبعُ أربعَ خطوات: أفهمُ المعطياتِ والمطلوب، ثمّ أخطّطُ وأختارُ العمليّة، ثمّ أحلّ، ثمّ أتحقّق.",
-   "audio": "/lessons/1-math/g1t2/n0344.mp3"
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أَفْرِزُ: جَمْعٌ أَمْ طَرْحٌ؟",
+    "bins": [
+     {
+      "t": "جَمْعٌ",
+      "e": "➕"
+     },
+     {
+      "t": "طَرْحٌ",
+      "e": "➖"
+     }
+    ],
+    "items": [
+     {
+      "t": "في الصَّفِّ 24 طالِباً، وَدَخَلَ 5",
+      "b": 0
+     },
+     {
+      "t": "مَعي 45 بالونَةً، طارَتْ مِنْها 20",
+      "b": 1
+     },
+     {
+      "t": "في السَّلَّةِ 31 تُفّاحَةً، أَكَلْنا 10",
+      "b": 1
+     },
+     {
+      "t": "قَرَأْتُ 12 صَفْحَةً، ثُمَّ 13 صَفْحَةً",
+      "b": 0
+     }
+    ],
+    "id": "g1ma2-u7-04-choose-op-p1"
+   }
   },
   {
    "type": "question",
@@ -504,14 +1025,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n0030.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -635,14 +1148,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: اقرأ لطفلك مسائل من الحياة اليوميّة (في السوق، في البيت)، واطلب إليه أن يقرّر: هل نجمع أم نطرح؟ ولماذا؟",
    "audio": "/lessons/1-math/g1t2/n0363.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو! قرأت المسألة واخترت العمليّة الصحّ.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n0364.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

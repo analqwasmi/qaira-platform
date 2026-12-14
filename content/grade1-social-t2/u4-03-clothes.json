@@ -9,105 +9,619 @@
  "steps": [
   {
    "type": "say",
-   "text": "يا هلا! شوف هالعيلة راحت عالسوق تشتري ملابس جديدة. ليش لازم تكون ملابسنا نظيفة ومرتّبة؟ يلّا نعرف!",
+   "text": "يا هلا! دخل الشتا، وليان وسامي بسوق الملابس. يلّا نتعلّم آداب اللباس!",
    "title": "مَلَابِسِي",
    "emoji": "👕",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0122.mp3"
+   "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: ملابسي النظيفة والمرتّبة",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: سوقُ الملابس",
+   "shots": [
     {
-     "kind": "title",
-     "text": "ملابسي",
-     "say": "يلّا نتعلّم آداب اللباس!",
-     "emoji": "🎬",
+     "set": "shop",
+     "who": "seller",
+     "say": "أهلاً وسهلاً! عنّا أواعي شتويّة جديدة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🛍️",
+      "t": "سوقُ الملابس"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-social/g1t2/j0123.mp3"
+     "id": "fm-g1-social-t2-u4-03-clothes-01"
     },
     {
-     "kind": "title",
-     "text": "نظيفة ومرتّبة",
-     "say": "أرتدي ملابسَ نظيفةً ومرتّبة، وأحافظُ على مظهري.",
-     "emoji": "✨",
-     "audio": "/lessons/1-social/g1t2/j0124.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "أرتّب ملابسي",
-     "say": "أرتّبُ ملابسي في مكانِها المناسب.",
-     "emoji": "🗄️",
+     "set": "shop",
+     "who": "girl",
+     "say": "دخل الشتا، وجينا نشتري أواعي تقيلة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧥",
+      "t": "في الشتاءِ نرتدي ملابسَ ثقيلة"
+     },
      "stop": {
-      "id": "g1ss2-clothes-v1",
       "type": "choice",
-      "prompt": "أين أضعُ ملابسي؟",
+      "prompt": "في الشتاءِ نشتري ملابسَ:",
       "options": [
        {
-        "text": "فِي الْخِزَانَةِ",
-        "audio": "/lessons/1-social/g1t2/j0130.mp3"
+        "text": "خفيفة"
        },
        {
-        "text": "عَلَى الْأَرْضِ",
-        "audio": "/lessons/1-social/g1t2/j0131.mp3"
+        "text": "ثقيلة"
+       }
+      ],
+      "answer": 1,
+      "id": "g1ss2-clothes-f1"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-03-clothes-02"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "أوف! قميصي صار عليه شوكولاتة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍫",
+      "t": "قميصٌ متّسخٌ بالشوكولاتة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-03-clothes-03"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "لازم تكون أواعينا نظيفة ومرتّبة يا سامي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "👕",
+        "t": "ملابس: Clothes"
+       },
+       {
+        "e": "🧼",
+        "t": "نظيفة: Clean"
+       },
+       {
+        "e": "👔",
+        "t": "مرتّبة: Tidy"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-03-clothes-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "رجعنا. الأواعي الوسخة بسلّة الغسيل، والنظيفة منرتّبها بالخزانة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🗄️",
+      "t": "أرتّبُ ملابسي في مكانِها المناسب"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "أينَ أضعُ ملابسي النظيفة؟",
+      "options": [
+       {
+        "text": "في الخزانة"
+       },
+       {
+        "text": "على الأرض"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-social/g1t2/j0129.mp3"
+      "id": "g1ss2-clothes-f2"
      },
-     "audio": "/lessons/1-social/g1t2/j0125.mp3"
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-03-clothes-05"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "mom",
+     "say": "ومن آداب اللباس: بختار اللي بيناسبني، وبحرص على نظافة أواعيي، وبتضلّ مرتّبة، وبرتّبها بمكانها. هيك بهتمّ بمظهري.",
+     "cast": [
       {
-       "emoji": "🛏️",
-       "text": "النَّوْمُ"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "⚽",
-       "text": "الرِّيَاضَةُ"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "👔",
-       "text": "الْحَفَلَاتُ"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
       }
      ],
-     "say": "لكلِّ مناسبةٍ ملابسُها: ملابسُ النوم، وملابسُ الرياضة، والملابسُ الرسميّة.",
-     "audio": "/lessons/1-social/g1t2/j0126.mp3"
+     "dur": 18,
+     "prop": {
+      "kind": "hub",
+      "c": {
+       "e": "👕",
+       "t": "آدابُ اللباس"
+      },
+      "items": [
+       {
+        "e": "🧍",
+        "t": "أختارُ ما يناسبُني"
+       },
+       {
+        "e": "🧼",
+        "t": "أحرصُ على نظافةِ ملابسي"
+       },
+       {
+        "e": "✨",
+        "t": "ملابسي مرتّبةٌ ونظيفةٌ دائماً"
+       },
+       {
+        "e": "🗄️",
+        "t": "أرتّبُها في مكانِها"
+       }
+      ],
+      "title": "ملابسي النظيفةُ المرتّبةُ جزءٌ من اهتمامي بمظهري"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-03-clothes-06"
     },
     {
-     "kind": "title",
-     "text": "زيّنا التراثيّ",
-     "say": "الثوبُ المطرّزُ والشماغُ الأحمرُ من زيِّنا التراثيِّ الأردنيّ.",
-     "emoji": "🇯🇴",
+     "set": "home",
+     "who": "dad",
+     "say": "ولكل مناسبة أواعيها: أواعي النوم، وأواعي الرياضة، والأواعي الرسميّة للحفلات، والزيّ المدرسي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 16,
      "stop": {
-      "id": "g1ss2-clothes-v2",
+      "type": "choice",
+      "prompt": "قبلَ النومِ ألبسُ:",
+      "options": [
+       {
+        "text": "البيجامة"
+       },
+       {
+        "text": "بدلةً وربطةَ عنق"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ss2-clothes-f3"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🛏️",
+        "t": "ملابسُ النوم",
+        "s": "بيجامةٌ ناعمة"
+       },
+       {
+        "e": "⚽",
+        "t": "ملابسُ الرياضة",
+        "s": "بدلةٌ وحذاءٌ رياضيّ"
+       },
+       {
+        "e": "👔",
+        "t": "ملابسُ رسميّة",
+        "s": "للحفلات"
+       },
+       {
+        "e": "🏫",
+        "t": "الزيُّ المدرسيّ",
+        "s": "مريولُ المدرسة"
+       }
+      ],
+      "cols": 4,
+      "title": "لكلِّ مناسبةٍ ملابسُها"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-03-clothes-07"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وبالمدرسة بنلتزم بالزيّ المدرسي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎽",
+      "t": "ألتزمُ بالزيِّ المدرسيّ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-03-clothes-08"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وبحفلة تخرّج صاحبي، بلبس أواعي مرتّبة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎓",
+      "t": "ملابسُ مرتّبةٌ للحفلة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-03-clothes-09"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "وهاد زيّنا التراثي الأردني: الثوب المطرّز، والشماغ الأحمر. منلبسه بعيد الاستقلال.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
       "type": "choice",
       "prompt": "الشماغُ الأحمرُ من الزيِّ:",
       "options": [
        {
-        "text": "التُّرَاثِيِّ الْأُرْدُنِّيِّ",
-        "audio": "/lessons/1-social/g1t2/j0133.mp3"
+        "text": "الرياضيّ"
        },
        {
-        "text": "الرِّيَاضِيِّ",
-        "audio": "/lessons/1-social/g1t2/j0134.mp3"
+        "text": "التراثيِّ الأردنيّ"
        }
       ],
-      "answer": 0,
-      "audio": "/lessons/1-social/g1t2/j0132.mp3"
+      "answer": 1,
+      "id": "g1ss2-clothes-f4"
      },
-     "audio": "/lessons/1-social/g1t2/j0127.mp3"
+     "prop": {
+      "kind": "dress"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-03-clothes-10"
     },
     {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "يلّا نرتّب خزانة الملابس!",
-     "emoji": "👏",
+     "set": "home",
+     "who": "dad",
+     "say": "ولكل دولة زيّ تقليدي خاصّ فيها: متل الكويت، وكوريا، والهند.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🇰🇼",
+        "t": "الكويت"
+       },
+       {
+        "e": "🇰🇷",
+        "t": "كوريا"
+       },
+       {
+        "e": "🇮🇳",
+        "t": "الهند"
+       }
+      ]
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-social/g1t2/j0128.mp3"
+     "id": "fm-g1-social-t2-u4-03-clothes-11"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ونشاطنا بالبيت: بدوّر على صورة لزيّ تراثي أردني، وبلزقها بالإطار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🖼️",
+      "t": "صورةُ زيٍّ تراثيٍّ أردنيّ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-03-clothes-12"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ملخّص درسنا: أواعيي نظيفة ومرتّبة، وبحطّها بمكانها. ولكل مناسبة أواعيها. وزيّنا التراثي: الثوب المطرّز والشماغ الأحمر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "ملابسي نظيفةٌ ومرتّبة، وأهتمُّ بمظهري",
+       "لكلِّ مناسبةٍ ملابسُها",
+       "زيُّنا التراثيّ: الثوبُ المطرّزُ والشماغُ الأحمر"
+      ],
+      "e": "👕"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-03-clothes-13"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "وهاد قميصي، صار نظيف!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👕",
+      "t": "قميصٌ نظيفٌ ومرتّب"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-03-clothes-14"
     }
    ]
   },
@@ -301,11 +815,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "أرتدي ملابسَ نظيفةً ومرتّبة، وأحافظُ على مظهري الخارجيّ.\nملابس: Clothes    نظيفة: Clean    مرتّبة: Tidy",
-   "title": "الْفِكْرَةُ الرَّئِيسَةُ",
-   "emoji": "✨",
-   "audio": "/lessons/1-social/g1t2/j0135.mp3"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1ss2-clothes-p1",
+    "prompt": "ملابسي المتّسخةُ أضعُها في سلّةِ الغسيل.",
+    "answer": true
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "في حصّةِ الرياضةِ ألبسُ:",
+    "options": [
+     {
+      "text": "ملابسَ الرياضة"
+     },
+     {
+      "text": "ملابسَ النوم"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-clothes-p2"
+   }
   },
   {
    "type": "question",
@@ -326,27 +859,6 @@
     "id": "g1ss2-clothes-why",
     "audio": "/lessons/1-social/g1t2/j0136.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "ارتداءُ الملابسِ النظيفةِ والمرتّبةِ جزءٌ من الاهتمامِ بمظهرِنا الخارجيّ.",
-   "title": "أَسْتَنْتِجُ",
-   "emoji": "🪞",
-   "audio": "/lessons/1-social/g1t2/j0139.mp3"
-  },
-  {
-   "type": "say",
-   "text": "من آدابِ اللباس:\nأختارُ ما يناسبُني من الملابس.\nأحرصُ على نظافةِ ملابسي.\nملابسي مرتّبةٌ ونظيفةٌ دائماً.\nأرتّبُ ملابسي في مكانِها المناسب.",
-   "title": "آدَابُ اللِّبَاسِ",
-   "emoji": "👚",
-   "audio": "/lessons/1-social/g1t2/j0140.mp3"
-  },
-  {
-   "type": "say",
-   "text": "لكلِّ دولةٍ زيٌّ تقليديٌّ خاصٌّ بها: في الأردنِّ الثوبُ المطرّزُ والشماغُ الأحمر، وللكويتِ وكوريا والهندِ أزياءٌ خاصّةٌ بها.",
-   "title": "الزِّيُّ التُّرَاثِيُّ",
-   "emoji": "🇯🇴",
-   "audio": "/lessons/1-social/g1t2/j0141.mp3"
   },
   {
    "type": "lab",
@@ -614,22 +1126,6 @@
   },
   {
    "type": "say",
-   "text": "نشاط مع أهلك: دوّر على صورة لزيّ تراثيّ أردنيّ للنساء أو الرجال، والزقها بالإطار.",
-   "title": "نَشَاطٌ مَنْزِلِيٌّ",
-   "emoji": "🏠",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0172.mp3"
-  },
-  {
-   "type": "say",
-   "text": "ما شاء الله عليك! شكلك مرتّب ونظيف دايماً.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0173.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -642,6 +1138,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g1-social-t2-u4-03-clothes-pop0",
     "rounds": [
+     {
+      "q": "في حصّةِ الرياضةِ ألبسُ:",
+      "options": [
+       "ملابسَ الرياضة",
+       "ملابسَ النوم"
+      ],
+      "answer": 0
+     },
      {
       "q": "دخلَ فصلُ الشتاء، فذهبَ إبراهيمُ مع والديهِ لشراء:",
       "options": [
@@ -760,5 +1264,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

@@ -8,85 +8,491 @@
  "steps": [
   {
    "type": "say",
-   "text": "أهلاً! Meg رايحة على المدرسة. يلّا نتعلّم إشارات الطريق بالإنجليزي عشان نكون بأمان.",
+   "text": "أهلاً! ليان وسامي رايحين على المدرسة. يلّا نتعلّم إشارات الطريق بالإنجليزي عشان نكون بأمان.",
    "title": "Learning Club",
    "emoji": "🚸"
   },
   {
-   "type": "anim",
-   "title": "Video: Road signs",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: عالطريق للمدرسة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Road signs",
-     "say": "يلّا نتعلّم إشارات الطريق.",
-     "emoji": "🚸",
-     "dialect": "jo"
+     "set": "street",
+     "who": "dad",
+     "say": "يلّا عالمدرسة مشي! بس لازم نعرف إشارات الطريق.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🚸",
+      "t": "Road signs"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u9-01-signs-01"
     },
     {
-     "kind": "title",
-     "text": "Stop!",
-     "say": "وقّف واتطلّع يمين وشمال: Stop! Look left and right.",
-     "emoji": "🛑",
+     "set": "street",
+     "who": "dad",
+     "say": "أوّل إشي: Stop! Look left and right. وقّفوا واطّلعوا يمين وشمال.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🛑",
+      "t": "Stop! Look left and right."
+     },
      "stop": {
-      "id": "g1en2-signs-v1",
       "type": "choice",
       "prompt": "🛑 means …",
       "options": [
        {
-        "text": "Stop!",
-        "audio": "/lessons/1-english/g1t2/e0584.mp3"
+        "text": "Stop!"
        },
        {
-        "text": "Walk!",
-        "audio": "/lessons/1-english/g1t2/e0585.mp3"
+        "text": "Walk!"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-english/g1t2/e0583.mp3"
-     }
+      "id": "g1en2-signs-f1"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u9-01-signs-02"
     },
     {
-     "kind": "title",
-     "text": "Wait!",
-     "say": "استنّى الإشارة الخضرا: Wait for the green light.",
-     "emoji": "✋"
+     "set": "street",
+     "who": "girl",
+     "say": "الإشارة حمرا! Wait for the green light.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔴",
+      "t": "Wait!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u9-01-signs-03"
     },
     {
-     "kind": "title",
-     "text": "Walk!",
-     "say": "الإشارة خضرا، هلأ امشي: Green light. Walk!",
-     "emoji": "🚶"
-    },
-    {
-     "kind": "title",
-     "text": "Cross here!",
-     "say": "بنقطع من ممرّ المشاة: Cross here, at the zebra crossing.",
-     "emoji": "🦓",
+     "set": "street",
+     "who": "boy",
+     "say": "صارت خضرا! Green light. Walk!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🟢",
+      "t": "Walk!"
+     },
      "stop": {
-      "id": "g1en2-signs-v2",
+      "type": "choice",
+      "prompt": "🟢 The light is green. You …",
+      "options": [
+       {
+        "text": "walk"
+       },
+       {
+        "text": "stop"
+       }
+      ],
+      "answer": 0,
+      "id": "g1en2-signs-f2"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u9-01-signs-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "ومنقطع من هون بس: Cross here, at the zebra crossing.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🦓",
+      "t": "Cross here!"
+     },
+     "stop": {
       "type": "choice",
       "prompt": "Where do you cross?",
       "options": [
        {
-        "text": "Cross here! 🦓",
-        "audio": "/lessons/1-english/g1t2/e0590.mp3"
+        "text": "Cross here! 🦓"
        },
        {
-        "text": "Anywhere!",
-        "audio": "/lessons/1-english/g1t2/e0591.mp3"
+        "text": "Anywhere!"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-english/g1t2/e0589.mp3"
-     }
+      "id": "g1en2-signs-f3"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u9-01-signs-05"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! خلّيك بأمان: Be safe!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "street",
+     "who": "dad",
+     "say": "إشارات الطريق: Stop وقّف، Wait استنّى، Walk امشي، Cross here اقطع من هون، No people ممنوع الناس، و No animals ممنوع الحيوانات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🛑",
+        "w": "Stop!",
+        "m": "قِفْ"
+       },
+       {
+        "e": "✋",
+        "w": "Wait!",
+        "m": "انتظرْ"
+       },
+       {
+        "e": "🚶",
+        "w": "Walk!",
+        "m": "امشِ"
+       },
+       {
+        "e": "🦓",
+        "w": "Cross here!",
+        "m": "اعبرْ من هنا"
+       },
+       {
+        "e": "🚷",
+        "w": "No people!",
+        "m": "ممنوعٌ مرورُ الناس"
+       },
+       {
+        "e": "🚫🐕",
+        "w": "No animals!",
+        "m": "ممنوعٌ دخولُ الحيوانات"
+       }
+      ],
+      "title": "road signs"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u9-01-signs-06"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "بابا، شو هاي الإشارة؟ 🚷",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚷",
+      "t": "No people!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u9-01-signs-07"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "No people! يعني ما منمشي من هون.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "🚷 means …",
+      "options": [
+       {
+        "text": "No people!"
+       },
+       {
+        "text": "No animals!"
+       }
+      ],
+      "answer": 0,
+      "id": "g1en2-signs-f4"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u9-01-signs-08"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "يلّا نفرز: منمشي ولّا منوقّف؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🟢",
+        "t": "Go!"
+       },
+       {
+        "e": "🔴",
+        "t": "Stop!"
+       }
+      ],
+      "items": [
+       {
+        "e": "🚶",
+        "t": "Walk!",
+        "b": 0
+       },
+       {
+        "e": "🛑",
+        "t": "Stop!",
+        "b": 1
+       },
+       {
+        "e": "🦓",
+        "t": "Cross here!",
+        "b": 0
+       },
+       {
+        "e": "✋",
+        "t": "Wait!",
+        "b": 1
+       },
+       {
+        "e": "🚷",
+        "t": "No people!",
+        "b": 1
+       },
+       {
+        "e": "🐕‍🦺",
+        "t": "No animals!",
+        "b": 1
+       }
+      ],
+      "title": "Go or stop?"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u9-01-signs-09"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "Red means stop، و green means walk!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🔴",
+        "t": "stop"
+       },
+       {
+        "e": "🟢",
+        "t": "walk"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u9-01-signs-10"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "وصلنا بأمان! Be safe!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏫",
+      "t": "Be safe!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u9-01-signs-11"
     }
    ]
   },
@@ -255,11 +661,32 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "Stop! 🛑\nWait! ✋\nWalk! 🚶\nCross here! 🦓\nNo people! 🚷\nNo animals! 🚫🐕",
-   "title": "Road signs",
-   "emoji": "🚦",
-   "say": "إشارات الطريق: Stop! يعني وقّف. Wait! يعني استنّى. Walk! يعني امشي. Cross here! يعني اقطع من هون. No people! ممنوع الناس. No animals! ممنوع الحيوانات."
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1en2-signs-p1",
+    "prompt": "🔴 The light is red. You stop.",
+    "answer": true
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "✋ means …",
+    "options": [
+     {
+      "text": "Wait!",
+      "audio": "/lessons/1-english/g1t2/e0607.mp3"
+     },
+     {
+      "text": "Walk!",
+      "audio": "/lessons/1-english/g1t2/e0585.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-signs-p2"
+   }
   },
   {
    "type": "question",
@@ -465,12 +892,6 @@
   },
   {
    "type": "say",
-   "text": "برافو! دايماً اتطلّع يمين وشمال قبل ما تقطع. Be safe!",
-   "title": "Well done!",
-   "emoji": "🏆"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -483,6 +904,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g1-english-t2-u9-01-signs-pop0",
     "rounds": [
+     {
+      "q": "✋ means …",
+      "options": [
+       "Wait!",
+       "Walk!"
+      ],
+      "answer": 0
+     },
      {
       "q": "🔴 The light is red. You …",
       "options": [
@@ -512,14 +941,6 @@
       "options": [
        "Stop!",
        "Walk!"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "🚶 means …",
-      "options": [
-       "Walk!",
-       "Wait!"
       ],
       "answer": 0
      }
@@ -552,6 +973,39 @@
      ]
     ],
     "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-english-t2-u9-01-signs-bins2",
+    "bins": [
+     {
+      "t": "صح · True",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ · False",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "🔴 The light is red. You stop.",
+      "b": 0
+     },
+     {
+      "t": "🔴 Red means walk.",
+      "b": 1
+     },
+     {
+      "t": "Wait for the green light.",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
    }
   },
   {
@@ -636,5 +1090,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

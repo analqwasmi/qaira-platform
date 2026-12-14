@@ -14,64 +14,513 @@
    "audio": "/lessons/1-math/g1t2/n0990.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: استعمال القطع النقديّة",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: دكّانة الألعاب",
+   "shots": [
     {
-     "kind": "title",
-     "text": "لعبة بـ 85 قرشاً",
-     "say": "ما القطعُ النقديّةُ اللازمةُ لشراءِ اللعبةِ التي ثمنُها خمسةٌ وثمانون قرشاً؟",
-     "emoji": "🚀",
-     "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0991.mp3"
-    },
-    {
-     "kind": "coins",
-     "coins": [
-      25,
-      25,
-      10,
-      10,
-      10,
-      10,
-      5
+     "set": "shop",
+     "who": "seller",
+     "say": "أهلين! الصاروخ بـ 85 قرش، والدمية بـ 90.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
      ],
-     "say": "أجدُ مجموعَ القطع لشراءِ الدميةِ التي ثمنُها تسعون قرشاً: خمسةٌ وعشرون، خمسون، ستّون، سبعون، ثمانون، تسعون، خمسةٌ وتسعون.",
-     "dur": 9,
-     "text": "95 قرشاً",
-     "audio": "/lessons/1-math/g1t2/n0992.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "95 > 90",
-     "say": "خمسةٌ وتسعون أكبرُ من تسعين. إذن، القطعُ النقديّةُ تكفي لشراءِ الدمية!",
-     "stop": {
-      "id": "g1ma2-usecoins-v1",
-      "type": "choice",
-      "prompt": "معي 40 قرشاً، والكرة بـ 45. هل تكفي؟",
-      "options": [
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
        {
-        "text": "لا تكفي 🙁",
-        "audio": "/lessons/1-math/g1t2/n0996.mp3"
+        "e": "🚀",
+        "t": "85"
        },
        {
-        "text": "تكفي 🙂",
-        "audio": "/lessons/1-math/g1t2/n0997.mp3"
+        "e": "🪆",
+        "t": "90"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-07-use-coins-01"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "بدّي الدمية. بس مصرياتي بتكفّي؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-07-use-coins-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منجمع القطع: 25، 50، 60، 70، 80، 90، 95 قرش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "coins",
+       "coins": [
+        25,
+        25,
+        10,
+        10,
+        10,
+        10,
+        5
+       ],
+       "text": "95 قرشاً"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-07-use-coins-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "95 أكبر من 90. يعني المصاري بتكفّي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "stop": {
+      "type": "choice",
+      "prompt": "مَعي 95 قِرْشاً، وَالدُّمْيَةُ بِـ 90. هَلْ تَكْفي؟",
+      "options": [
+       {
+        "text": "تَكْفي 🙂"
+       },
+       {
+        "text": "لا تَكْفي 🙁"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-math/g1t2/n0995.mp3"
+      "id": "g1ma2-u10-07-use-coins-f1"
      },
-     "emoji": "🪆",
-     "audio": "/lessons/1-math/g1t2/n0993.mp3"
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "95 > 90",
+       "الْقِطَعُ تَكْفي 🙂"
+      ],
+      "e": "🪆"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-07-use-coins-04"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! صرت تعرف إذا مصاريك بتكفّي.",
-     "emoji": "🌟",
+     "set": "class",
+     "who": "boy",
+     "say": "ومعي 40 قرش، والطابة بـ 45.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⚽",
+      "t": "45"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0994.mp3"
+     "id": "fm-g1-math-t2-u10-07-use-coins-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "40 أصغر من 45. ما بتكفّي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "stop": {
+      "type": "choice",
+      "prompt": "مَعي 40 قِرْشاً، وَالْكُرَةُ بِـ 45. هَلْ تَكْفي؟",
+      "options": [
+       {
+        "text": "لا تَكْفي 🙁"
+       },
+       {
+        "text": "تَكْفي 🙂"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-u10-07-use-coins-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "40 < 45",
+       "لا تَكْفي 🙁"
+      ],
+      "e": "⚽"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-07-use-coins-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "معي نصّ دينار، والعصير بـ 35: بيكفّي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "coins",
+       "coins": [
+        50
+       ],
+       "text": "50 > 35 🙂"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-07-use-coins-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ومعي ربع دينار، والسندويشة بـ 30.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "مَعي رُبْعُ دينارٍ، وَالشَّطيرَةُ بِـ 30. هَلْ يَكْفي؟",
+      "options": [
+       {
+        "text": "لا يَكْفي 🙁"
+       },
+       {
+        "text": "يَكْفي 🙂"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-u10-07-use-coins-f3"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "coins",
+       "coins": [
+        25
+       ],
+       "text": "25 < 30"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-07-use-coins-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وقصّة المزرعة بـ 95: نصّ دينار، وربع، وعشرة، وعشرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 11,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "coins",
+       "coins": [
+        50,
+        25,
+        10,
+        10
+       ],
+       "text": "50 + 25 + 10 + 10 = 95"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-07-use-coins-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: منجمع القطع، ومنقارن المجموع بالثمن.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أَجْمَعُ الْقِطَعَ",
+       "أُقارِنُ الْمَجْموعَ بِالثَّمَنِ"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-07-use-coins-10"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "عمّو، بدّي الصاروخ: 50، و25، و10.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "coins",
+       "coins": [
+        50,
+        25,
+        10
+       ],
+       "text": "85"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-07-use-coins-11"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "85 بالزبط! تفضّل الصاروخ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-07-use-coins-12"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "وأنا مصرياتي كفّت للدمية!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-07-use-coins-13"
     }
    ]
   },
@@ -260,11 +709,45 @@
   },
   {
    "type": "say",
-   "text": "ما القطعُ النقديّةُ اللازمةُ لشراءِ اللعبةِ التي ثمنُها 85 قرشاً؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🚀",
-   "say": "ما القطعُ النقديّةُ اللازمةُ لشراءِ اللعبةِ التي ثمنُها خمسةٌ وثمانون قرشاً؟",
-   "audio": "/lessons/1-math/g1t2/n0998.mp3"
+   "title": "هَلْ تَكْفي؟",
+   "text": "أَجْمَعُ الْقِطَعَ النَّقْدِيَّةَ، ثُمَّ أُقارِنُ الْمَجْموعَ بِالثَّمَنِ.",
+   "emoji": "🛒"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أَفْرِزُ: هَلْ يَكْفي الْمَبْلَغُ؟",
+    "bins": [
+     {
+      "t": "يَكْفي",
+      "e": "🙂"
+     },
+     {
+      "t": "لا يَكْفي",
+      "e": "🙁"
+     }
+    ],
+    "items": [
+     {
+      "t": "مَعي 50، وَالثَّمَنُ 35",
+      "b": 0
+     },
+     {
+      "t": "مَعي 25، وَالثَّمَنُ 30",
+      "b": 1
+     },
+     {
+      "t": "مَعي 95، وَالثَّمَنُ 90",
+      "b": 0
+     },
+     {
+      "t": "مَعي 40، وَالثَّمَنُ 45",
+      "b": 1
+     }
+    ],
+    "id": "g1ma2-u10-07-use-coins-p1"
+   }
   },
   {
    "type": "question",
@@ -282,14 +765,6 @@
     "id": "g1ma2-usecoins-explore-1",
     "audio": "/lessons/1-math/g1t2/n0999.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "أجدُ مجموعَ القطعِ النقديّة لتحديدِ إذا كانتْ تكفي لشراءِ اللعبةِ أم لا: مجموعُ القطعِ 95 قرشاً، 95 > 90، إذن القطعُ النقديّةُ تكفي لشراءِ الدمية.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "أجدُ مجموعَ القطعِ النقديّة لتحديدِ إذا كانتْ تكفي لشراءِ الدميةِ التي ثمنُها تسعون قرشاً: المجموعُ خمسةٌ وتسعون، وهو أكبرُ من تسعين، إذن القطعُ تكفي.",
-   "audio": "/lessons/1-math/g1t2/n1000.mp3"
   },
   {
    "type": "question",
@@ -330,14 +805,6 @@
     "id": "g1ma2-usecoins-learn-2",
     "audio": "/lessons/1-math/g1t2/n1002.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أحدّدُ إذا كانتِ القطعُ النقديّةُ التي معي تكفي لشراءِ دفترٍ سعرُه 45 قرشاً؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "say": "كيف أحدّدُ إذا كانتِ القطعُ النقديّةُ التي معي تكفي لشراءِ دفترٍ سعرُه خمسةٌ وأربعون قرشاً؟",
-   "audio": "/lessons/1-math/g1t2/n1003.mp3"
   },
   {
    "type": "say",
@@ -621,14 +1088,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n0030.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -760,14 +1219,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: ضع أمام طفلك عدّة قطع نقديّة مختلفة، واطلب إليه تحديد إذا كانت تكفي لشراء شيء ثمنه 90 قرشاً.",
    "audio": "/lessons/1-math/g1t2/n1024.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو يا مشتري شاطر!",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n1025.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

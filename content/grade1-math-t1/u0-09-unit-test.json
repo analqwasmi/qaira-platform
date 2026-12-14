@@ -15,81 +15,551 @@
    "audio": "/lessons/1-math/g1t1/m0272.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: مراجعة الأعداد حتى 10",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: لعبة الكنز",
+   "shots": [
     {
-     "kind": "title",
-     "text": "مراجعة الوحدة",
-     "say": "يلّا نراجع كل اللي تعلّمناه بالوحدة!",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0273.mp3"
-    },
-    {
-     "kind": "pos",
-     "emoji": "🦉",
-     "where": "above",
-     "prop": "box",
-     "text": "فَوْقَ",
-     "say": "البومةُ فوقَ الصندوق.",
-     "audio": "/lessons/1-math/g1t1/m0003.mp3"
-    },
-    {
-     "kind": "frame",
-     "n": 10,
-     "say": "إطارُ العشرة ممتلئ: عشرة.",
-     "dur": 6.0,
-     "emoji": "🍓",
-     "audio": "/lessons/1-math/g1t1/m0274.mp3"
-    },
-    {
-     "kind": "line",
-     "min": 0,
-     "max": 10,
-     "start": 0,
-     "jumps": [
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1
-     ],
-     "say": "من صفر إلى عشرة.",
-     "dur": 8,
-     "audio": "/lessons/1-math/g1t1/m0275.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "mom",
+     "say": "عملتلكم لعبة كنز! كل ورقة فيها سؤال من وحدة الأعداد.",
+     "cast": [
       {
-       "emoji": "🥇",
-       "text": "الأوّل"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🥈",
-       "text": "الثاني"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🥉",
-       "text": "الثالث"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
       }
      ],
-     "say": "الأوّل، الثاني، الثالث.",
-     "audio": "/lessons/1-math/g1t1/m0207.mp3"
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🗺️",
+      "t": "لُعْبَةُ الْكَنْزِ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-09-unit-test-01"
     },
     {
-     "kind": "title",
-     "text": "جاهز؟",
-     "say": "جاهز للاختبار؟ يلّا!",
-     "emoji": "💪",
+     "set": "home",
+     "who": "girl",
+     "say": "الورقة الأولى: وين الهديّة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📜",
+      "t": "فوقَ أم تحتَ؟"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0276.mp3"
+     "id": "fm-g1-math-t1-u0-09-unit-test-02"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "شوفوا: الهديّة تحت الطاولة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 6,
+     "stop": {
+      "type": "choice",
+      "prompt": "أينَ الهديّة؟",
+      "options": [
+       {
+        "text": "تحتَ الطاولة"
+       },
+       {
+        "text": "فوقَ الطاولة"
+       },
+       {
+        "text": "خلفَ الطاولة"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u0-09-unit-test-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "pos",
+       "emoji": "🎁",
+       "where": "under",
+       "prop": "table",
+       "text": "تَحْتَ"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-09-unit-test-03"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "الورقة التانية: عدّوا النجوم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📜",
+      "t": "كم نجمة؟"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-09-unit-test-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "عدّوا معي النجوم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 6,
+     "stop": {
+      "type": "choice",
+      "prompt": "كم نجمة؟",
+      "options": [
+       {
+        "text": "7"
+       },
+       {
+        "text": "6"
+       },
+       {
+        "text": "8"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u0-09-unit-test-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "count",
+       "n": 7,
+       "emoji": "⭐"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-09-unit-test-05"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "التالتة: علبة فاضية! يعني فيها… صفر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📦",
+      "t": "0"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-09-unit-test-06"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "وهاد إطار العشرة مليان: عشر فراولات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 6,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "frame",
+       "n": 10,
+       "emoji": "🍓"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-09-unit-test-07"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "الرابعة: مين التاني بالسباق؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🏁",
+        "t": "النهاية"
+       },
+       {
+        "e": "🐢",
+        "t": "؟"
+       },
+       {
+        "e": "🐇",
+        "t": "؟"
+       },
+       {
+        "e": "🐌",
+        "t": "؟"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "🏁 🐢 🐇 🐌 — ما ترتيبُ الأرنب؟",
+      "options": [
+       {
+        "text": "الثاني"
+       },
+       {
+        "text": "الأوّل"
+       },
+       {
+        "text": "الثالث"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u0-09-unit-test-f3"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-09-unit-test-08"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "والخامسة: في عدد ضايع بالصفّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 6,
+     "stop": {
+      "type": "choice",
+      "prompt": "4 ، 5 ، ؟ ، 7 ، 8",
+      "options": [
+       {
+        "text": "6"
+       },
+       {
+        "text": "3"
+       },
+       {
+        "text": "9"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u0-09-unit-test-f4"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "seq",
+       "seq": {
+        "seq": [
+         4,
+         5,
+         6,
+         7,
+         8
+        ],
+        "hide": [
+         2
+        ]
+       }
+      },
+      "pal": 0,
+      "title": "أَجِدُ الْعَدَدَ الْمَفْقودَ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-09-unit-test-09"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "لقينا الكنز! كتاب قصص جديد!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎁",
+      "t": "📚"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-09-unit-test-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو! بالوحدة التمهيدية تعلّمنا: المواقع، والأعداد من صفر لعشرة، والعدّ الترتيبي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dur": 12,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "فَوْقَ · تَحْتَ · أَمامَ · خَلْفَ · يَمينَ · يَسارَ",
+       "0 ، 1 ، 2 … 10",
+       "الْأَوَّلُ … الْعاشِرُ"
+      ],
+      "e": "🏆"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-09-unit-test-11"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "وجاهزين للاختبار!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-09-unit-test-12"
     }
    ]
   },
@@ -652,14 +1122,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أعطِ طفلك حفنة من حبوب الفاصولياء لا تزيد على 10 حبّات، واطلب إليه أن يعدّها ويقرأ العدد ويكتبه. كرّر النشاط بأعداد أخرى. ومشروع الوحدة: اصنعا معاً «أخطبوط الأعداد» من طبقٍ ورقيّ وخيوطٍ وخرز.",
    "audio": "/lessons/1-math/g1t1/m0284.mp3"
-  },
-  {
-   "type": "say",
-   "text": "مبروك! أنهيت الوحدة التمهيدية: الأعداد حتى 10. الوحدة الجاية: الأعداد ضمن منزلتين!",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0285.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

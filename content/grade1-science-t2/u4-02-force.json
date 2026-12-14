@@ -16,101 +16,531 @@
    "audio": "/lessons/1-science/g1t2/s0067.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: تأثير القوّة",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: ترتيبُ الغرفة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "تأثير القوّة",
-     "say": "يلّا نشوف شو بتعمل القوّة!",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-science/g1t2/s0068.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "القوّة تحرّك",
-     "say": "القوّةُ تجعلُ الشيءَ الساكنَ يتحرّك، مثلَ ضربِ الكرة.",
-     "emoji": "⚽",
-     "audio": "/lessons/1-science/g1t2/s0069.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "القوّة توقف",
-     "say": "والقوّةُ توقفُ الشيءَ المتحرّك، مثلَ حارسِ المرمى حينَ يُمسكُ الكرة.",
-     "emoji": "🧤",
-     "audio": "/lessons/1-science/g1t2/s0070.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "دفعٌ وسحب",
-     "say": "قوّةُ الدفعِ تحرّكُ الشيءَ بعيداً عنّا، وقوّةُ السحبِ تحرّكُه قريباً منّا.",
-     "emoji": "🛷",
-     "stop": {
-      "id": "g1sc2-force-v1",
-      "type": "choice",
-      "prompt": "أفتحُ الدرجَ نحوي. ما نوعُ القوّة؟",
-      "options": [
-       {
-        "text": "سَحْبٌ",
-        "audio": "/lessons/1-science/g1t2/s0075.mp3"
-       },
-       {
-        "text": "دَفْعٌ",
-        "audio": "/lessons/1-science/g1t2/s0076.mp3"
-       }
-      ],
-      "answer": 0,
-      "audio": "/lessons/1-science/g1t2/s0074.mp3"
-     },
-     "audio": "/lessons/1-science/g1t2/s0071.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "قطبا المغناطيس",
-     "say": "للمغناطيسِ قطبان: الشماليُّ والجنوبيّ.",
-     "emoji": "🧲",
-     "audio": "/lessons/1-science/g1t2/s0072.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "mom",
+     "say": "يلّا رتّبوا غرفتكم!",
+     "cast": [
       {
-       "emoji": "🤝",
-       "text": "تَجَاذُبٌ"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "↔️",
-       "text": "تَنَافُرٌ"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
       }
      ],
-     "say": "الأقطابُ المختلفةُ تتجاذب، والأقطابُ المتشابهةُ تتنافر.",
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-02-force-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بدفش الصندوق لتحت التخت!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📦",
+      "t": "أدفعُ الصندوق"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-02-force-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وأنا بسحب الجارور لعندي، وبحطّ فيه الألعاب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🗄️",
+      "t": "أسحبُ الدُّرج"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-02-force-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "القوّة بتحرّك الأشياء الساكنة، وبتوقّف المتحرّكة أو بتبطّئها، وبتغيّر اتّجاهها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "ماذا تفعلُ القوّة؟",
+       "تحرّكُ الساكن · توقفُ المتحرّكَ أو تبطّئُه",
+       "تغيّرُ اتّجاهَ حركتِه"
+      ],
+      "e": "💪"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-02-force-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "اللاعب بيشوط الكرة فبتتحرّك. وحارس المرمى بيوقّفها. وبمقود البسكليت بنغيّر الاتّجاه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 13,
      "stop": {
-      "id": "g1sc2-force-v2",
       "type": "choice",
-      "prompt": "القطبانِ المختلفان…",
+      "prompt": "ماذا يفعلُ حارسُ المرمى بالكرة؟",
       "options": [
        {
-        "text": "يَتَجَاذَبَانِ",
-        "audio": "/lessons/1-science/g1t2/s0078.mp3"
+        "text": "يوقفُها"
        },
        {
-        "text": "يَتَنَافَرَانِ",
-        "audio": "/lessons/1-science/g1t2/s0079.mp3"
+        "text": "يجعلُها أسرع"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-science/g1t2/s0077.mp3"
+      "id": "g1sc2-frc-f1"
      },
-     "audio": "/lessons/1-science/g1t2/s0073.mp3"
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "⚽",
+        "t": "ركلُ الكرة",
+        "s": "تتحرّك"
+       },
+       {
+        "e": "🧤",
+        "t": "حارسُ المرمى",
+        "s": "يوقفُ الكرة"
+       },
+       {
+        "e": "🚲",
+        "t": "مقودُ الدرّاجة",
+        "s": "يغيّرُ الاتّجاه"
+       }
+      ],
+      "cols": 3
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-02-force-05"
     },
     {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "برافو! يلّا نجرّب بالمختبر.",
-     "emoji": "👏",
+     "set": "class",
+     "who": "teacher",
+     "say": "في نوعين من القوّة: الدفع، بيبعّد الشي عنّا. والسحب، بيقرّب الشي إلنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الدفعُ والسحب",
+       "الدفع: يُبعدُ الشيءَ عنّي",
+       "السحب: يقرّبُ الشيءَ إليّ"
+      ],
+      "e": "↔️"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-science/g1t2/s0007.mp3"
+     "id": "fm-g1-science-t2-u4-02-force-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يلّا نصنّف: دفع ولّا سحب؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 15,
+     "stop": {
+      "type": "choice",
+      "prompt": "سحبتْ ليانُ الدُّرجَ إليها. هذه قوّة…",
+      "options": [
+       {
+        "text": "سحب"
+       },
+       {
+        "text": "دفع"
+       }
+      ],
+      "answer": 0,
+      "id": "g1sc2-frc-f2"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "👐",
+        "t": "دفع"
+       },
+       {
+        "e": "🤲",
+        "t": "سحب"
+       }
+      ],
+      "items": [
+       {
+        "e": "♿",
+        "t": "دفعُ كرسيٍّ متحرّك",
+        "b": 0
+       },
+       {
+        "e": "🎒",
+        "t": "جرُّ حقيبة",
+        "b": 1
+       },
+       {
+        "e": "🚪",
+        "t": "فتحُ بابٍ نحوي",
+        "b": 1
+       },
+       {
+        "e": "🚗",
+        "t": "دفعُ سيّارةٍ معطّلة",
+        "b": 0
+       },
+       {
+        "e": "📦",
+        "t": "إبعادُ صندوق",
+        "b": 0
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-02-force-07"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "مس، لمّا بدفش الكرة بقوّة، بتروح أبعد!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-02-force-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الدفعة القويّة بتخلّي الشي يتحرّك أسرع وأبعد من الدفعة الخفيفة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "💨",
+        "t": "دفعٌ قويّ",
+        "s": "أسرعُ وأبعد"
+       },
+       {
+        "e": "🐢",
+        "t": "دفعٌ خفيف",
+        "s": "أبطأُ وأقرب"
+       }
+      ],
+      "cols": 2
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-02-force-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والمغناطيس إله قطبين: شمالي وجنوبي. القطبين المختلفين بيتجاذبوا، يعني سحب. والمتشابهين بيتنافروا، يعني دفع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 17,
+     "stop": {
+      "type": "choice",
+      "prompt": "قرّبتُ قطباً شماليّاً من قطبٍ شماليّ. ماذا يحدث؟",
+      "options": [
+       {
+        "text": "يتنافران"
+       },
+       {
+        "text": "يتجاذبان"
+       }
+      ],
+      "answer": 0,
+      "id": "g1sc2-frc-f3"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🧲",
+        "t": "قطبان",
+        "s": "شماليّ (ش) · جنوبيّ (ج)"
+       },
+       {
+        "e": "🤝",
+        "t": "ش ← ج",
+        "s": "مختلفان: يتجاذبان (سحب)"
+       },
+       {
+        "e": "🙅",
+        "t": "ش ← ش",
+        "s": "متشابهان: يتنافران (دفع)"
+       }
+      ],
+      "cols": 3,
+      "title": "المغناطيس"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-02-force-10"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "رح أقصّ شكل وأكتب عليه اسمي، وألزق عليه مغناطيس صغير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🧲",
+      "t": "اسمي ومغناطيسٌ صغير"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-02-force-11"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "ونلزقه على طاولة الحديد! المغناطيس بيسحبها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-02-force-12"
     }
    ]
   },
@@ -279,11 +709,53 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "القوّةُ تجعلُ الشيءَ الساكنَ يتحرّك، وتوقفُ الشيءَ المتحرّك، أو تقلّلُ من سرعتِه. ويمكنُ للقوّةِ تغييرُ اتّجاهِ حركةِ الأشياء.",
-   "title": "مَا الْقُوَّةُ؟",
-   "emoji": "💪",
-   "audio": "/lessons/1-science/g1t2/s0080.mp3"
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "id": "g1sc2-frc-p1",
+    "prompt": "دفعٌ أم سحب؟",
+    "bins": [
+     {
+      "e": "👐",
+      "t": "دفع"
+     },
+     {
+      "e": "🤲",
+      "t": "سحب"
+     }
+    ],
+    "items": [
+     {
+      "e": "📦",
+      "t": "أدفعُ الصندوقَ تحتَ السرير",
+      "b": 0
+     },
+     {
+      "e": "🗄️",
+      "t": "أفتحُ الدُّرجَ نحوي",
+      "b": 1
+     },
+     {
+      "e": "🎒",
+      "t": "أجرُّ حقيبتي",
+      "b": 1
+     },
+     {
+      "e": "♿",
+      "t": "أدفعُ الكرسيَّ المتحرّك",
+      "b": 0
+     }
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1sc2-frc-p2",
+    "prompt": "القطبانِ المختلفانِ في المغناطيسِ يتجاذبان",
+    "answer": true
+   }
   },
   {
    "type": "question",
@@ -344,13 +816,6 @@
     "id": "g1sc2-force-bike",
     "audio": "/lessons/1-science/g1t2/s0085.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "قوّةُ الدفع: تحرّكُ الشيءَ بعيداً عنّا.\nقوّةُ السحب: تحرّكُ الشيءَ قريباً منّا.",
-   "title": "قُوَّةُ الدَّفْعِ وَقُوَّةُ السَّحْبِ",
-   "emoji": "🛷",
-   "audio": "/lessons/1-science/g1t2/s0088.mp3"
   },
   {
    "type": "lab",
@@ -490,20 +955,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "للمغناطيسِ طرفان، كلٌّ منهما يُسمّى قطباً: القطبُ الشماليُّ (N)، والقطبُ الجنوبيُّ (S).",
-   "title": "الْمِغْنَاطِيسُ",
-   "emoji": "🧲",
-   "audio": "/lessons/1-science/g1t2/s0101.mp3"
-  },
-  {
-   "type": "say",
-   "text": "قوّةُ التنافر: قوّةٌ تدفعُ الأقطابَ المتشابهةَ فتُبعدُها عن بعضِها.\nقوّةُ التجاذب: قوّةٌ تسحبُ الأقطابَ المختلفةَ نحوَ بعضِها فتقتربُ من بعضِها.",
-   "title": "التَّجَاذُبُ وَالتَّنَافُرُ",
-   "emoji": "↔️",
-   "audio": "/lessons/1-science/g1t2/s0102.mp3"
-  },
-  {
    "type": "lab",
    "kind": "magnet",
    "title": "مختبري: المغناطيس",
@@ -584,22 +1035,6 @@
   },
   {
    "type": "say",
-   "text": "نشاط مع أهلك: ارسم شكل حلو، قصّه، واكتب عليه اسمك، والزق وراه مغناطيس صغير، وحطّه على مقعد حديد!",
-   "title": "الْعُلُومُ مَعَ الْفَنِّ",
-   "emoji": "🎨",
-   "dialect": "jo",
-   "audio": "/lessons/1-science/g1t2/s0109.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو يا بطل! صرت تعرف الدفع والسحب والتجاذب والتنافر.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-science/g1t2/s0110.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -654,6 +1089,39 @@
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-science-t2-u4-02-force-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "القطبانِ المختلفانِ في المغناطيسِ يتجاذبان",
+      "b": 0
+     },
+     {
+      "t": "القوّةُ يمكنُ أن توقفَ الشيءَ المتحرّك",
+      "b": 0
+     },
+     {
+      "t": "قوّةُ التجاذبِ بين المغناطيسين قوّةُ سحب",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
    }
   },
   {
@@ -738,5 +1206,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

@@ -15,60 +15,528 @@
    "audio": "/lessons/1-math/g1t1/m1022.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: خصائص عملية الجمع",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: القلول",
+   "shots": [
     {
-     "kind": "title",
-     "text": "أسرار الجمع",
-     "say": "يلّا نتفرّج! سرّان مهمّان في الجمع.",
-     "emoji": "🫧",
-     "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m1023.mp3"
-    },
-    {
-     "kind": "train",
-     "a": 3,
-     "b": 6,
-     "say": "ثلاثة زائد ستّة يساوي تسعة.",
-     "dur": 4,
-     "text": "3 + 6 = 9",
-     "audio": "/lessons/1-math/g1t1/m1024.mp3"
-    },
-    {
-     "kind": "train",
-     "a": 6,
-     "b": 3,
-     "say": "ستّة زائد ثلاثة يساوي تسعة أيضاً! عندما أجمعُ عددين بأيِّ ترتيب، فإنّ الناتجَ لا يتغيّر.",
-     "dur": 5.699999999999999,
-     "stop": {
-      "id": "g1ma1-addprops-v1",
-      "type": "number",
-      "prompt": "إذا كان 2 + 7 = 9 ، فإنّ:",
-      "answer": 9,
-      "expr": "7 + 2 = ?",
-      "audio": "/lessons/1-math/g1t1/m1028.mp3"
+     "set": "park",
+     "who": "boy",
+     "say": "معي 3 قلول، وليان معها 9. عدّيت 3 + 9: صاروا 12!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🔵",
+        "t": "3"
+       },
+       {
+        "e": "🔴",
+        "t": "9"
+       }
+      ]
      },
-     "text": "6 + 3 = 9",
-     "audio": "/lessons/1-math/g1t1/m1025.mp3"
-    },
-    {
-     "kind": "eq",
-     "a": 5,
-     "op": "+",
-     "b": 0,
-     "emoji": "🎲",
-     "say": "خمسة زائد صفر يساوي خمسة. عندما أجمعُ صفراً مع عدد، فإنّ الناتجَ هو العددُ نفسُه.",
-     "dur": 5,
-     "audio": "/lessons/1-math/g1t1/m1026.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! عرفت أسرار الجمع.",
-     "emoji": "🌟",
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m1027.mp3"
+     "id": "fm-g1-math-t1-u3-06-properties-01"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "وأنا عدّيت 9 + 3: كمان 12! مين فينا صح؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-02"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "بكرة المعلّمة بتحكيلكم السرّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! سرّ أوّل: ترتيب الأعداد بالجمع ما بيغيّر الناتج.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 9,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "3 + 9 = 12",
+       "9 + 3 = 12"
+      ],
+      "e": "🫧"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تلاتة وستّة: تسعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "train",
+       "a": 3,
+       "b": 6,
+       "text": "3 + 6 = 9"
+      },
+      "pal": 0,
+      "title": "3 + 6"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وستّة وتلاتة: كمان تسعة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "إِذا كانَ 2 + 7 = 9، فَإِنَّ 7 + 2 = …",
+      "options": [
+       {
+        "text": "9"
+       },
+       {
+        "text": "7"
+       },
+       {
+        "text": "2"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u3-06-properties-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "train",
+       "a": 6,
+       "b": 3,
+       "text": "6 + 3 = 9"
+      },
+      "pal": 0,
+      "title": "6 + 3"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-06"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "يعني 6 + 8 و8 + 6 نفس الناتج: 14!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "سرّ تاني: لمّا نجمع صفر مع عدد، الناتج هو العدد نفسه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 10,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "5 + 0 = 5",
+       "0 + 3 = 3"
+      ],
+      "e": "0️⃣"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "خمس حجارة نرد، وزدنا صفر: ضلّوا خمسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "0 + 9 = …",
+      "options": [
+       {
+        "text": "9"
+       },
+       {
+        "text": "0"
+       },
+       {
+        "text": "10"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u3-06-properties-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "eq",
+       "a": 5,
+       "b": 0,
+       "op": "+",
+       "emoji": "🎲"
+      },
+      "pal": 0,
+      "title": "5 + 0 = 5"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مسألة: مع ليلى 6 أقلام، ومع أخوها 8. كم قلم معهم؟ حلّوها بطريقتين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 11,
+     "stop": {
+      "type": "choice",
+      "prompt": "6 + 8 = 8 + …",
+      "options": [
+       {
+        "text": "6"
+       },
+       {
+        "text": "8"
+       },
+       {
+        "text": "14"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u3-06-properties-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "✏️ 6 + 8 = ؟",
+       "✏️ 8 + 6 = ؟"
+      ],
+      "e": "✏️"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-10"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "بالطريقتين 14!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 410,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا السرّين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أَجْمَعُ بِأَيِّ تَرْتيبٍ: النّاتِجُ لا يَتَغَيَّرُ",
+       "الْعَدَدُ + 0 = الْعَدَدُ نَفْسُهُ"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-12"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "بابا، أنا وسامي كنّا صح: 3 + 9 = 9 + 3.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔁",
+      "t": "3 + 9 = 9 + 3"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-13"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "برافو! الترتيب ما بيغيّر الناتج.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-06-properties-14"
     }
    ]
   },
@@ -272,10 +740,29 @@
   },
   {
    "type": "say",
-   "text": "كيف أجدُ مجموعَ 3 + 9 و 9 + 3 ؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🔎",
-   "audio": "/lessons/1-math/g1t1/m1029.mp3"
+   "title": "سِرّانِ في الْجَمْعِ",
+   "text": "التَّرْتيبُ لا يُغَيِّرُ النّاتِجَ، وَالصِّفْرُ لا يُغَيِّرُ الْعَدَدَ.",
+   "emoji": "🫧"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أُكْمِلُ",
+    "expr": "4 + 9 = 9 + ?",
+    "answer": 4,
+    "id": "g1ma1-u3-06-properties-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أُكْمِلُ",
+    "expr": "0 + 12 = ?",
+    "answer": 12,
+    "id": "g1ma1-u3-06-properties-p2"
+   }
   },
   {
    "type": "question",
@@ -298,14 +785,6 @@
     "id": "g1ma1-addprops-explore-2",
     "audio": "/lessons/1-math/g1t1/m1017.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "الجمعُ بأيِّ ترتيب: عندما أجمعُ عددين بأيِّ ترتيب، فإنّ الناتجَ لا يتغيّر: 3 + 6 = 9 و 6 + 3 = 9 .  الجمعُ مع الصفر: عندما أجمعُ صفراً مع عدد، فإنّ الناتجَ هو العددُ نفسُه: 0 + 3 = 3 ، 5 + 0 = 5",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "عندما أجمعُ عددين بأيِّ ترتيب، فإنّ الناتجَ لا يتغيّر. وعندما أجمعُ صفراً مع عدد، فإنّ الناتجَ هو العددُ نفسُه.",
-   "audio": "/lessons/1-math/g1t1/m1031.mp3"
   },
   {
    "type": "question",
@@ -343,14 +822,6 @@
     "id": "g1ma1-addprops-learn-3",
     "audio": "/lessons/1-math/g1t1/m1034.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أستفيدُ من ناتجِ جمعِ 6 + 8 في إيجادِ ناتجِ 8 + 6 ؟ الناتجُ نفسُه: 14",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "say": "كيف أستفيدُ من ستّة زائد ثمانية في إيجادِ ثمانية زائد ستّة؟ الناتجُ نفسُه: أربعةَ عشر.",
-   "audio": "/lessons/1-math/g1t1/m1035.mp3"
   },
   {
    "type": "say",
@@ -573,14 +1044,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0031.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -603,6 +1066,25 @@
       "answer": 0
      },
      {
+      "q": "أُكْمِلُ  4 + 9 = 9 + ?",
+      "options": [
+       "3",
+       "4",
+       "5"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "أُكْمِلُ  0 + 12 = ?",
+      "options": [
+       "12",
+       "13",
+       "11",
+       "22"
+      ],
+      "answer": 0
+     },
+     {
       "q": "3 + 9 = ?",
       "options": [
        "11",
@@ -621,24 +1103,6 @@
        "22"
       ],
       "answer": 0
-     },
-     {
-      "q": "0 + 3 = ?",
-      "options": [
-       "3",
-       "4",
-       "2"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "5 + 0 = ?",
-      "options": [
-       "4",
-       "5",
-       "6"
-      ],
-      "answer": 1
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
@@ -766,14 +1230,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: اطلب إلى طفلك ذكر عددين ضمن العدد 10، ثمّ كتابة جملتَي جمع لهما بترتيبين مختلفين.",
    "audio": "/lessons/1-math/g1t1/m1063.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تعرف أسرار الجمع.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m1064.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

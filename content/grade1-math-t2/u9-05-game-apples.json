@@ -14,31 +14,521 @@
    "audio": "/lessons/1-math/g1t2/n0744.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: تفّاحات الكسور",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: تفّاحات الكسور",
+   "shots": [
     {
-     "kind": "title",
-     "text": "تفّاحات الكسور",
-     "say": "أسحبُ بطاقة، وأختارُ التفّاحةَ المناسبةَ للتعبيرِ عن الكسرِ الذي تحملُه البطاقة، ثمّ ألوّنُ لأعبّرَ عن الكسرِ المطلوب.",
-     "emoji": "🃏",
+     "set": "class",
+     "who": "teacher",
+     "say": "اليوم منلعب لعبة: تفّاحات الكسور!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "لِنَلْعَبْ مَعاً",
+       "تُفّاحاتُ الْكُسورِ 🍎"
+      ],
+      "e": "🃏"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0745.mp3"
+     "id": "fm-g1-math-t2-u9-05-game-apples-01"
     },
     {
-     "kind": "title",
-     "text": "الفائز",
-     "say": "أستمرُّ أنا وزميلي في اللعبِ حتى نسحبَ البطاقاتِ جميعَها. الفائزُ مَن يُكملُ أوّلاً تمثيلَ الكسورِ بصورةٍ صحيحة.",
-     "emoji": "🏆",
-     "audio": "/lessons/1-math/g1t2/n0746.mp3"
+     "set": "class",
+     "who": "teacher",
+     "say": "بتسحب بطاقة، بتختار التفّاحة المناسبة، وبتلوّن الكسر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 9,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "1. أَسْحَبُ بِطاقَةً 🃏",
+       "2. أَخْتارُ التُّفّاحَةَ 🍎",
+       "3. أُلَوِّنُ الْكَسْرَ 🖍️"
+      ],
+      "e": "📋"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-05-game-apples-02"
     },
     {
-     "kind": "title",
-     "text": "يلّا نلعب!",
-     "say": "يلّا نلعب!",
-     "emoji": "🏁",
+     "set": "class",
+     "who": "girl",
+     "say": "سحبت بطاقة: نصف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🃏",
+      "t": "½"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0168.mp3"
+     "id": "fm-g1-math-t2-u9-05-game-apples-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "النصف: بنختار تفّاحة مقسومة جزأين متطابقين، وبنلوّن جزء.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "الْبِطاقَةُ ½. أَيَّ تُفّاحَةٍ أَخْتارُ؟",
+      "options": [
+       {
+        "text": "الْمَقْسومَةَ جُزْأَيْنِ مُتَطابِقَيْنِ"
+       },
+       {
+        "text": "الْمَقْسومَةَ 4 أَجْزاءٍ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-u9-05-game-apples-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "frac",
+       "frac": {
+        "shape": "circle",
+        "parts": 2,
+        "shaded": [
+         0
+        ]
+       },
+       "text": "½"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-05-game-apples-04"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "وأنا سحبت: ربع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🃏",
+      "t": "¼"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-05-game-apples-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الربع: تفّاحة مقسومة 4 أجزاء متطابقة، وبنلوّن جزء واحد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "كَمْ جُزْءاً أُلَوِّنُ لِأُمَثِّلَ ¼؟",
+      "options": [
+       {
+        "text": "جُزْءاً واحِداً مِنْ 4"
+       },
+       {
+        "text": "جُزْأَيْنِ مِنْ 4"
+       },
+       {
+        "text": "4 أَجْزاءٍ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-u9-05-game-apples-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "frac",
+       "frac": {
+        "shape": "circle",
+        "parts": 4,
+        "shaded": [
+         0
+        ]
+       },
+       "text": "¼"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-05-game-apples-06"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "لوّنت جزأين من أربعة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍎",
+      "t": "2 مِنْ 4"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-05-game-apples-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "انتبهي! جزأين من أربعة مش ربع. الربع جزء واحد بس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "هَلْ جُزْءانِ مِنْ 4 يُمَثِّلانِ الرُّبْعَ؟",
+      "options": [
+       {
+        "text": "لا"
+       },
+       {
+        "text": "نَعَمْ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-u9-05-game-apples-f3"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "frac",
+       "frac": {
+        "shape": "rect",
+        "parts": 4,
+        "shaded": [
+         0
+        ]
+       },
+       "text": "¼"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-05-game-apples-08"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "صحّحت: لوّنت جزء واحد بس من الأربعة. هيك صار ربع!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍎",
+      "t": "¼"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-05-game-apples-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منكمّل أنا وزميلي لحدّ ما نسحب كل البطاقات. واللي بيخلّص أوّل صحّ، بيفوز.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 11,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "نَسْحَبُ الْبِطاقاتِ جَميعَها",
+       "يَفوزُ مَنْ يُكْمِلُ أَوَّلاً بِصورَةٍ صَحيحَةٍ 🏆"
+      ],
+      "e": "🏁"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-05-game-apples-10"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "ماما! قصّينا تفّاحات من ورق، ومنلعب بالبيت!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🃏",
+        "t": "½"
+       },
+       {
+        "e": "🃏",
+        "t": "¼"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-05-game-apples-11"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "يلّا! وأنا بشوف مين بيلوّن صحّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-05-game-apples-12"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "خلصت البطاقات، وكل الكسور صحّ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-05-game-apples-13"
     }
    ]
   },
@@ -441,14 +931,7 @@
     "id": "g1ma2-apples-set-4",
     "audio": "/lessons/1-math/g1t2/n0755.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "أكملتَ كلَّ التفّاحات! برافو عليك.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🏆",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n0756.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

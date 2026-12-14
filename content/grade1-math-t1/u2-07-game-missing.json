@@ -14,31 +14,447 @@
    "audio": "/lessons/1-math/g1t1/m0801.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: العدد المفقود",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: العدد المفقود",
+   "shots": [
     {
-     "kind": "title",
-     "text": "العدد المفقود",
-     "say": "نضعُ القرصين عند البداية، ونسحبُ بطاقة، ونتحرّكُ بحسبِ العددِ عليها.",
-     "emoji": "🎲",
+     "set": "class",
+     "who": "teacher",
+     "say": "اليوم منلعب «العدد المفقود»! منحطّ القرصين عند البداية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "❓ الْعَدَدُ الْمَفْقودُ",
+       "🏁 الْبِدايَةُ"
+      ],
+      "e": "🎲"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0802.mp3"
+     "id": "fm-g1-math-t1-u2-07-game-missing-01"
     },
     {
-     "kind": "title",
-     "text": "اكتب العدد المفقود",
-     "say": "في كلِّ مربّعٍ عددٌ مفقود. نكتبُه، ثمّ يتحقّقُ زميلي من إجابتي.",
-     "emoji": "❓",
-     "audio": "/lessons/1-math/g1t1/m0803.mp3"
+     "set": "class",
+     "who": "teacher",
+     "say": "منسحب بطاقة، ومنتحرّك بعددها. وبالمربّع في عدد مفقود: منكتبه، وزميلنا بيتأكّد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 10,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "① أَسْحَبُ بِطاقَةً",
+       "② أَتَحَرَّكُ",
+       "③ أَكْتُبُ الْعَدَدَ الْمَفْقودَ"
+      ],
+      "e": "🎴"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u2-07-game-missing-02"
     },
     {
-     "kind": "title",
-     "text": "يلّا نلعب!",
-     "say": "يلّا نلعب!",
-     "emoji": "🏁",
+     "set": "class",
+     "who": "girl",
+     "say": "سحبت تلاتة: واحد، اتنين، تلاتة. المربّع: 46، 47، ؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🟦",
+      "t": "46 ، 47 ، ؟"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0257.mp3"
+     "id": "fm-g1-math-t1-u2-07-game-missing-03"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "العدد التالي: تمانية وأربعين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "46 ، 47 ، ؟",
+      "options": [
+       {
+        "text": "48"
+       },
+       {
+        "text": "45"
+       },
+       {
+        "text": "49"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u2-07-game-missing-f1"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u2-07-game-missing-04"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "دوري: سحبت اتنين. المربّع: 22، 24، ؟، 28.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🟩",
+      "t": "22 ، 24 ، ؟ ، 28"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u2-07-game-missing-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "هاد عدّ قفزي بالاتنين: 22، 24، 26، 28.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 7,
+     "stop": {
+      "type": "choice",
+      "prompt": "22 ، 24 ، ؟ ، 28",
+      "options": [
+       {
+        "text": "26"
+       },
+       {
+        "text": "25"
+       },
+       {
+        "text": "27"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u2-07-game-missing-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "line",
+       "min": 20,
+       "max": 30,
+       "start": 22,
+       "jumps": [
+        2,
+        2,
+        2
+       ],
+       "text": "22 ، 24 ، 26 ، 28"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u2-07-game-missing-06"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "مربّعي: 50، 55، ؟، 65.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🟨",
+      "t": "50 ، 55 ، ؟ ، 65"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u2-07-game-missing-07"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "بالخمسات: ستّين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "50 ، 55 ، ؟ ، 65",
+      "options": [
+       {
+        "text": "60"
+       },
+       {
+        "text": "56"
+       },
+       {
+        "text": "70"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u2-07-game-missing-f3"
+     },
+     "cam": "close",
+     "at": 410,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u2-07-game-missing-08"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "والأخير: 73، ؟، 71… لورا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🟥",
+      "t": "73 ، ؟ ، 71"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u2-07-game-missing-09"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "تنازلي: اتنين وسبعين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u2-07-game-missing-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شاطرين! شوفوا كيف بتتغيّر الأعداد: واحد واحد، أو اتنين، أو خمسة، لقدّام أو لورا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 11,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "+1 · +2 · +5 · +10",
+       "تَصاعُدِيّاً أَوْ تَنازُلِيّاً"
+      ],
+      "e": "🏁"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u2-07-game-missing-11"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وصلت النهاية أوّل!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u2-07-game-missing-12"
     }
    ]
   },
@@ -389,14 +805,7 @@
     "id": "g1ma1-missinggame-step-10",
     "audio": "/lessons/1-math/g1t1/m0813.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "وصلتَ إلى النهاية! برافو عليك.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🏆",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0814.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

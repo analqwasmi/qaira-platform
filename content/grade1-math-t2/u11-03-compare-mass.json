@@ -14,86 +14,555 @@
    "audio": "/lessons/1-math/g1t2/n1138.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: مقارنة الكتل",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: تفّاحة ولّا فراولة؟",
+   "shots": [
     {
-     "kind": "title",
-     "text": "أيّهما أثقل؟",
-     "say": "أيُّهما أثقل: التفّاحةُ أم حبّةُ الفراولة؟ كيف أحدّدُ ذلك؟",
-     "emoji": "🍎",
-     "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n1139.mp3"
-    },
-    {
-     "kind": "measure",
-     "measure": {
-      "kind": "mass",
+     "set": "shop",
+     "who": "seller",
+     "say": "أهلين! عندي تفّاح وفراولة طازة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
       "items": [
-       {
-        "e": "🍓",
-        "v": 1
-       },
        {
         "e": "🍎",
-        "v": 4
+        "t": ""
+       },
+       {
+        "e": "🍓",
+        "t": ""
        }
       ]
      },
-     "say": "أضعُهما في كفّتي الميزان. الكفّةُ التي تنزلُ فيها الأثقل. التفّاحةُ أثقلُ من الفراولة.",
-     "dur": 6,
-     "audio": "/lessons/1-math/g1t2/n1140.mp3"
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-03-compare-mass-01"
     },
     {
-     "kind": "measure",
-     "measure": {
-      "kind": "mass",
-      "items": [
-       {
-        "e": "📕",
-        "v": 6
-       },
-       {
-        "e": "🖍️",
-        "v": 2
-       }
-      ]
+     "set": "shop",
+     "who": "girl",
+     "say": "مين أتقل: التفّاحة ولّا حبّة الفراولة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-03-compare-mass-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منقارن الكتل: الأثقل والأخفّ. منستعمل الميزان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الْأَثْقَلُ · الْأَخَفُّ",
+       "⚖️ الْميزانُ"
+      ],
+      "e": "⚖️"
      },
-     "say": "علبةُ الألوانِ أخفُّ من الكتاب. الكتابُ هو الأثقل.",
-     "dur": 6,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-03-compare-mass-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منحطّهم بكفّتين الميزان. الكفّة اللي بتنزل فيها الأثقل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 11,
      "stop": {
-      "id": "g1ma2-mass-v1",
       "type": "choice",
-      "prompt": "أيّهما أثقل؟",
+      "prompt": "نَزَلَتْ كَفَّةُ التُّفّاحَةِ. أَيُّهُما أَثْقَلُ؟",
       "options": [
        {
-        "text": "الكتاب 📕",
-        "audio": "/lessons/1-math/g1t2/n1145.mp3"
+        "text": "التُّفّاحَةُ"
        },
        {
-        "text": "علبة الألوان 🖍️",
-        "audio": "/lessons/1-math/g1t2/n1146.mp3"
+        "text": "الْفَراوِلَةُ"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-math/g1t2/n1144.mp3"
+      "id": "g1ma2-u11-03-compare-mass-f1"
      },
-     "audio": "/lessons/1-math/g1t2/n1141.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "الأثقل: الكتاب\nالأخفّ: القلم",
-     "say": "إذن: الأثقلُ هو الكتاب، والأخفُّ هو قلمُ الرصاص.",
-     "emoji": "💡",
-     "audio": "/lessons/1-math/g1t2/n1142.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! صرت تقارن الكتل.",
-     "emoji": "🌟",
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "measure",
+       "measure": {
+        "kind": "mass",
+        "items": [
+         {
+          "e": "🍓",
+          "v": 1
+         },
+         {
+          "e": "🍎",
+          "v": 4
+         }
+        ]
+       }
+      },
+      "pal": 0
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n1143.mp3"
+     "id": "fm-g1-math-t2-u11-03-compare-mass-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والكتاب وعلبة الألوان: علبة الألوان أخفّ من الكتاب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "measure",
+       "measure": {
+        "kind": "mass",
+        "items": [
+         {
+          "e": "📕",
+          "v": 6
+         },
+         {
+          "e": "🖍️",
+          "v": 2
+         }
+        ]
+       }
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-03-compare-mass-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وعلبة الألوان أثقل من القلم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "measure",
+       "measure": {
+        "kind": "mass",
+        "items": [
+         {
+          "e": "🖍️",
+          "v": 3
+         },
+         {
+          "e": "✏️",
+          "v": 1
+         }
+        ]
+       }
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-03-compare-mass-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يعني الأثقل الكتاب، والأخفّ القلم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "stop": {
+      "type": "choice",
+      "prompt": "ما الْأَخَفُّ؟",
+      "options": [
+       {
+        "text": "الْقَلَمُ"
+       },
+       {
+        "text": "الْكِتابُ"
+       },
+       {
+        "text": "عُلْبَةُ الْأَلْوانِ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-u11-03-compare-mass-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الْأَثْقَلُ: الْكِتابُ 📕",
+       "الْأَخَفُّ: الْقَلَمُ ✏️"
+      ],
+      "e": "📚"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-03-compare-mass-07"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "منرتّبهم من الأثقل للأخفّ: الكتاب، علبة الألوان، القلم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-03-compare-mass-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "رهام قالت: البالون أثقل من كرة التنس لأنّه أكبر. شوفوا الميزان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 11,
+     "stop": {
+      "type": "choice",
+      "prompt": "أَيُّهُما أَثْقَلُ؟",
+      "options": [
+       {
+        "text": "كُرَةُ التِّنْسِ"
+       },
+       {
+        "text": "الْبالونُ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-u11-03-compare-mass-f3"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "measure",
+       "measure": {
+        "kind": "mass",
+        "items": [
+         {
+          "e": "🎈",
+          "v": 1
+         },
+         {
+          "e": "🎾",
+          "v": 3
+         }
+        ]
+       }
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-03-compare-mass-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الشي الكبير مش دايماً أثقل!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الْكَبيرُ لَيْسَ دائِماً أَثْقَلَ"
+      ],
+      "e": "🎈"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-03-compare-mass-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: الكفّة اللي بتنزل فيها الأثقل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الْكَفَّةُ الَّتي تَنْزِلُ ← الْأَثْقَلُ",
+       "الْكَفَّةُ الَّتي تَرْتَفِعُ ← الْأَخَفُّ"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-03-compare-mass-11"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "تعالوا نشوف على ميزاني: البطّيخة والكرزة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "measure",
+       "measure": {
+        "kind": "mass",
+        "items": [
+         {
+          "e": "🍒",
+          "v": 1
+         },
+         {
+          "e": "🍉",
+          "v": 6
+         }
+        ]
+       }
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-03-compare-mass-12"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "كفّة البطّيخة نزلت: البطّيخة أثقل!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-03-compare-mass-13"
     }
    ]
   },
@@ -235,10 +704,22 @@
   },
   {
    "type": "say",
-   "text": "أيُّهما أثقل: التفّاحةُ أم حبّةُ الفراولة؟ كيف أحدّدُ ذلك؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🍎",
-   "audio": "/lessons/1-math/g1t2/n1147.mp3"
+   "title": "الْأَثْقَلُ وَالْأَخَفُّ",
+   "text": "الْكَفَّةُ الَّتي تَنْزِلُ فيها الْأَثْقَلُ، وَالْكَفَّةُ الَّتي تَرْتَفِعُ فيها الْأَخَفُّ.",
+   "emoji": "⚖️"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رَتِّبْ مِنَ الْأَخَفِّ إِلى الْأَثْقَلِ",
+    "items": [
+     "🍒 الْكَرَزَةُ",
+     "🍎 التُّفّاحَةُ",
+     "🍉 الْبَطّيخَةُ"
+    ],
+    "id": "g1ma2-u11-03-compare-mass-p1"
+   }
   },
   {
    "type": "question",
@@ -274,13 +755,6 @@
     "id": "g1ma2-mass-explore-1",
     "audio": "/lessons/1-math/g1t2/n1148.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "يمكنُني المقارنةُ بينَ كتلِ الأشياءِ وترتيبُها: علبةُ الألوانِ أخفُّ من الكتاب، وأثقلُ من قلمِ الرصاص. إذن، الأثقلُ هو الكتاب، والأخفُّ هو قلمُ الرصاص.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "audio": "/lessons/1-math/g1t2/n1151.mp3"
   },
   {
    "type": "question",
@@ -328,13 +802,6 @@
     "id": "g1ma2-mass-learn-2",
     "audio": "/lessons/1-math/g1t2/n1155.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أرتّبُ الأشياءَ بحسبِ كتلِها؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "audio": "/lessons/1-math/g1t2/n1156.mp3"
   },
   {
    "type": "say",
@@ -598,14 +1065,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n0030.mp3"
-  },
-  {
    "type": "quiz",
    "title": "اختبار مقارنة الكتل",
    "pass": 60,
@@ -683,14 +1142,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: ضع أمام طفلك 3 أشياء من المنزل، واطلب إليه حملها وترتيبها من الأخفّ إلى الأثقل.",
    "audio": "/lessons/1-math/g1t2/n1177.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تعرف الأثقل والأخفّ.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n1178.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

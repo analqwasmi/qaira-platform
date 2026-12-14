@@ -16,112 +16,530 @@
    "audio": "/lessons/1-science/g1t2/s0001.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: الموقع والحركة",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: الطيّارةُ الورقيّة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "الموقع والحركة",
-     "say": "يلّا نتفرّج ونكتشف كيف بتتحرّك الأشياء!",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-science/g1t2/s0002.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "park",
+     "who": "boy",
+     "say": "شوفي طيّارتي الورق! عم تطلع لفوق… وتنزل لتحت!",
+     "cast": [
       {
-       "emoji": "⬆️",
-       "text": "فَوْقَ"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "⬇️",
-       "text": "تَحْتَ"
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
       },
       {
-       "emoji": "↔️",
-       "text": "بِجَانِبِ"
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
       }
      ],
-     "say": "نحدّدُ موقعَ الشيءِ بكلماتٍ مثل: فوق، وتحت، وبجانب، وأمام، وخلف.",
-     "audio": "/lessons/1-science/g1t2/s0003.mp3"
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🪁",
+      "t": "طائرةٌ ورقيّة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-01-motion-01"
     },
     {
-     "kind": "title",
-     "text": "الحركة",
-     "say": "الحركةُ تغييرُ موقعِ الشيء، مثلَ الأطفالِ الذين يركضون.",
-     "emoji": "🏃",
-     "stop": {
-      "id": "g1sc2-motion-v1",
-      "type": "choice",
-      "prompt": "أيُّهما متحرّك؟",
-      "options": [
+     "set": "park",
+     "who": "girl",
+     "say": "وأنا واقفة جنب بابا، ما تحرّكت.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "wave",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-01-motion-02"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "الطيّارة متحرّكة، وإنتِ ساكنة. بكرا بتعرفوا الفرق بالصف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-01-motion-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الأشياء من حولنا يا ساكنة يا متحرّكة، بسبب قوّة بتأثّر فيها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الحركةُ والقوّة",
+       "الأشياءُ ساكنةٌ أو متحرّكة",
+       "بسببِ قوّةٍ تؤثّرُ فيها"
+      ],
+      "e": "🏃"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-01-motion-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الموقع: مكان الشي بالنسبة لشي تاني. وبنوصفه بكلمات: أمام، خلف، فوق، تحت، بجانب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "cards",
+      "items": [
        {
-        "emoji": "🏃",
-        "text": "طِفْلٌ يَرْكُضُ",
-        "audio": "/lessons/1-science/g1t2/s0009.mp3"
+        "e": "⬅️",
+        "t": "أمام"
        },
        {
-        "emoji": "🪑",
-        "text": "كُرْسِيٌّ",
-        "audio": "/lessons/1-science/g1t2/s0010.mp3"
+        "e": "➡️",
+        "t": "خلف"
+       },
+       {
+        "e": "⬆️",
+        "t": "فوق"
+       },
+       {
+        "e": "⬇️",
+        "t": "تحت"
+       },
+       {
+        "e": "↔️",
+        "t": "بجانب"
+       }
+      ],
+      "cols": 5,
+      "title": "الموقع: مكانُ الشيءِ بالنسبةِ إلى شيءٍ آخر"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-01-motion-05"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "الشنطة تحت الطاولة، وسامي قاعد جنبي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أينَ يجلسُ سامي؟",
+      "options": [
+       {
+        "text": "بجانبِ ليان"
+       },
+       {
+        "text": "فوقَ الطاولة"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-science/g1t2/s0008.mp3"
+      "id": "g1sc2-mot-f1"
      },
-     "audio": "/lessons/1-science/g1t2/s0004.mp3"
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-01-motion-06"
     },
     {
-     "kind": "title",
-     "text": "السكون",
-     "say": "السكونُ ثباتُ الشيءِ في موقعِه، مثلَ الكتبِ على الطاولة.",
-     "emoji": "📚",
-     "audio": "/lessons/1-science/g1t2/s0005.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "الحركة: تغيّر موقع الجسم. والسكون: إنّه يضلّ الجسم بموقعه مع مرور الوقت.",
+     "cast": [
       {
-       "emoji": "➡️",
-       "text": "مُسْتَقِيمٌ"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "〰️",
-       "text": "مُتَعَرِّجٌ"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🔄",
-       "text": "دَائِرِيٌّ"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
-     "say": "تتحرّكُ الأشياءُ في خطٍّ مستقيم، أو متعرّج، أو دائريّ.",
+     "cam": "board",
      "stop": {
-      "id": "g1sc2-motion-v2",
       "type": "choice",
-      "prompt": "كيف تتحرّكُ السيّارةُ في الدوّار؟",
+      "prompt": "الطائرةُ الورقيّةُ تغيّرُ موقعَها. إنّها…",
       "options": [
        {
-        "text": "دَائِرِيٌّ",
-        "audio": "/lessons/1-science/g1t2/s0012.mp3"
+        "text": "متحرّكة"
        },
        {
-        "text": "مُتَعَرِّجٌ",
-        "audio": "/lessons/1-science/g1t2/s0013.mp3"
+        "text": "ساكنة"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-science/g1t2/s0011.mp3"
+      "id": "g1sc2-mot-f2"
      },
-     "audio": "/lessons/1-science/g1t2/s0006.mp3"
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الحركة: تغيّرُ موقعِ الجسم",
+       "السكون: بقاءُ الجسمِ في موقعِه مع مرورِ الوقت"
+      ],
+      "e": "🛑"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-01-motion-07"
     },
     {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "برافو! يلّا نجرّب بالمختبر.",
-     "emoji": "👏",
+     "set": "class",
+     "who": "teacher",
+     "say": "يلّا نصنّف: متحرّك ولّا ساكن؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🏃",
+        "t": "متحرّك"
+       },
+       {
+        "e": "🛑",
+        "t": "ساكن"
+       }
+      ],
+      "items": [
+       {
+        "e": "🚗",
+        "t": "سيّارةٌ تسيرُ في الشارع",
+        "b": 0
+       },
+       {
+        "e": "🪑",
+        "t": "كرسيٌّ في الصف",
+        "b": 1
+       },
+       {
+        "e": "🐦",
+        "t": "عصفورٌ يطير",
+        "b": 0
+       },
+       {
+        "e": "🏠",
+        "t": "بيت",
+        "b": 1
+       },
+       {
+        "e": "🪁",
+        "t": "طائرةٌ ورقيّةٌ تطير",
+        "b": 0
+       }
+      ]
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-science/g1t2/s0007.mp3"
+     "id": "fm-g1-science-t2-u4-01-motion-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والأشياء بتتحرّك بمسارات: مستقيم متل السيّارة بالشارع، ومتعرّج متل الكرة بالمتاهة والزحليقة المتعرّجة، ودائري متل الدوّار، ورايح جاي متل المرجوحة، ولفوق ولتحت.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 19,
+     "stop": {
+      "type": "choice",
+      "prompt": "الأرجوحةُ تتحرّكُ في مسار…",
+      "options": [
+       {
+        "text": "ذهاباً وإياباً"
+       },
+       {
+        "text": "دائريّ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1sc2-mot-f3"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "➡️",
+        "t": "مستقيم",
+        "s": "سيّارةٌ في الشارع"
+       },
+       {
+        "e": "〰️",
+        "t": "متعرّج",
+        "s": "كرةٌ في متاهة\nزحليقةٌ متعرّجة"
+       },
+       {
+        "e": "🔄",
+        "t": "دائريّ",
+        "s": "الدوّار"
+       },
+       {
+        "e": "↔️",
+        "t": "ذهاباً وإياباً",
+        "s": "الأرجوحة"
+       },
+       {
+        "e": "↕️",
+        "t": "إلى أعلى وإلى أسفل",
+        "s": "الطائرةُ الورقيّة"
+       }
+      ],
+      "cols": 3,
+      "title": "مساراتُ الحركة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-01-motion-09"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "ومشان أنا أتحرّك… بدّي قوّة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 410,
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-01-motion-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صح! جسمك بيحتاج قوّة ليتحرّك.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💪",
+      "t": "يحتاجُ جسمي إلى قوّةٍ ليتحرّك"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-01-motion-11"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "سامي، احكيلي: وين موقعك؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-01-motion-12"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "أنا خلف بابا، وأمام الشجرة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u4-01-motion-13"
     }
    ]
   },
@@ -290,18 +708,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "الأشياءُ حولَنا قد تكونُ ساكنة، وقد تكونُ متحرّكة؛ بسببِ تأثيرِ قوّةٍ فيها.",
-   "title": "الْفِكْرَةُ الْعَامَّةُ",
-   "emoji": "💡",
-   "audio": "/lessons/1-science/g1t2/s0014.mp3"
-  },
-  {
-   "type": "say",
-   "text": "الموقعُ: مكانُ وجودِ شيءٍ بالنسبةِ إلى شيءٍ آخر.\nولتحديدِ مكانِ الشيءِ نستخدمُ كلماتٍ مثل: أمام، خلف، فوق، تحت، بجانب.",
-   "title": "مَا الْمَوْقِعُ؟",
-   "emoji": "📍",
-   "audio": "/lessons/1-science/g1t2/s0015.mp3"
+   "type": "question",
+   "q": {
+    "type": "match",
+    "id": "g1sc2-mot-p1",
+    "prompt": "صِلْ كلَّ شيءٍ بمسارِ حركتِه",
+    "pairs": [
+     [
+      "🚗 سيّارةٌ في الشارع",
+      "مستقيم"
+     ],
+     [
+      "🎠 الدوّار",
+      "دائريّ"
+     ],
+     [
+      "🛝 أرجوحة",
+      "ذهاباً وإياباً"
+     ],
+     [
+      "🌀 زحليقةٌ متعرّجة",
+      "متعرّج"
+     ]
+    ]
+   }
   },
   {
    "type": "question",
@@ -368,13 +798,6 @@
     "id": "g1sc2-motion-pos-3",
     "audio": "/lessons/1-science/g1t2/s0022.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "الحركةُ: تغييرُ موقعِ الشيء.\nالسكونُ: ثباتُ الشيءِ في موقعِه بمرورِ الوقت.",
-   "title": "الْحَرَكَةُ وَالسُّكُونُ",
-   "emoji": "🦌",
-   "audio": "/lessons/1-science/g1t2/s0024.mp3"
   },
   {
    "type": "question",
@@ -448,13 +871,6 @@
      ]
     ]
    }
-  },
-  {
-   "type": "say",
-   "text": "تتحرّكُ الأشياءُ بأشكالٍ مختلفة: في خطٍّ مستقيم، أو متعرّج، أو دائريّ، أو إلى الأمامِ والخلف، أو الأعلى والأسفل.",
-   "title": "كَيْفَ تَتَحَرَّكُ الْأَشْيَاءُ؟",
-   "emoji": "〰️",
-   "audio": "/lessons/1-science/g1t2/s0035.mp3"
   },
   {
    "type": "lab",
@@ -582,22 +998,6 @@
   },
   {
    "type": "say",
-   "text": "شو موقعك بالصف؟ احكيه لزميلك: أنا قاعد جنب… وقدّام…",
-   "title": "أُحَدِّدُ مَوْقِعِي",
-   "emoji": "🗣️",
-   "dialect": "jo",
-   "audio": "/lessons/1-science/g1t2/s0054.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو يا عالِم! صرت تعرف الموقع والحركة والسكون.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-science/g1t2/s0055.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -652,6 +1052,33 @@
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-science-t2-u4-01-motion-memory1",
+    "pairs": [
+     [
+      "🚗 سيّارةٌ في الشارع",
+      "مستقيم"
+     ],
+     [
+      "🎠 الدوّار",
+      "دائريّ"
+     ],
+     [
+      "🛝 أرجوحة",
+      "ذهاباً وإياباً"
+     ],
+     [
+      "🌀 زحليقةٌ متعرّجة",
+      "متعرّج"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
    }
   },
   {
@@ -736,5 +1163,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

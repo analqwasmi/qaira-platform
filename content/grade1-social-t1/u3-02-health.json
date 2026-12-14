@@ -9,86 +9,536 @@
  "steps": [
   {
    "type": "say",
-   "text": "يا هلا! إذا مرضت، لوين بتروح؟ ومين بيعالجك؟ صحّتك غالية، يلّا نعرف كيف نهتمّ فيها.",
+   "text": "يا هلا! خالد مريض اليوم. يلّا نتعلّم كيف نهتمّ بصحّتنا!",
    "title": "أَهْتَمُّ بِصِحَّتِي",
    "emoji": "🩺",
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: أهتمّ بصحّتي",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: خالدٌ مريض",
+   "shots": [
     {
-     "kind": "title",
-     "text": "صحّتي",
-     "say": "يلّا نتعلّم كيف نهتمّ بصحّتنا!",
-     "emoji": "🎬",
-     "dialect": "jo"
-    },
-    {
-     "kind": "title",
-     "text": "المستشفى",
-     "say": "إذا مرضتُ أذهبُ إلى المستشفى، فيعالجُني الطبيب.",
-     "emoji": "🏥",
-     "stop": {
-      "id": "g1ss1-health-v1",
-      "type": "choice",
-      "prompt": "مَن يعالجُني؟",
-      "options": [
-       {
-        "text": "الطَّبِيبُ"
-       },
-       {
-        "text": "الْبَائِعُ"
-       }
-      ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "boy",
+     "say": "ماما، راسي بيوجعني، وحرارتي عالية.",
+     "cast": [
       {
-       "emoji": "🍎",
-       "text": "طَعَامٌ صِحِّيٌّ"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🪥",
-       "text": "أَسْنَانٌ نَظِيفَةٌ"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🏃",
-       "text": "رِيَاضَةٌ"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
-     "say": "من واجبي الاهتمامُ بصحّتي.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🤒",
+      "t": "خالدٌ مريض"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u3-02-health-01"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "يلّا عالمركز الصحّي. الرعاية الصحّيّة حقّ لكل طفل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏥",
+      "t": "الرعايةُ الصحّيّةُ حقٌّ لكلِّ طفل"
+     },
      "stop": {
-      "id": "g1ss1-health-v2",
       "type": "choice",
-      "prompt": "من واجبي:",
+      "prompt": "الرعايةُ الصحّيّةُ للطفل:",
       "options": [
        {
-        "text": "الِاهْتِمَامُ بِصِحَّتِي"
+        "text": "حقٌّ من حقوقِه"
        },
        {
-        "text": "السَّهَرُ"
+        "text": "ليست مهمّة"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g1ss1-health-f1"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u3-02-health-02"
     },
     {
-     "kind": "title",
-     "text": "حقّي",
-     "say": "الرعايةُ الصحّيّةُ حقٌّ لكلِّ طفل.",
-     "emoji": "💚"
+     "set": "home",
+     "who": "girl",
+     "say": "مين رح يعالج خالد؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u3-02-health-03"
     },
     {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "برافو! يلّا نكمّل الدرس.",
-     "emoji": "👏",
-     "dialect": "jo"
+     "set": "home",
+     "who": "mom",
+     "say": "لمّا نمرض منروح عالمستشفى أو المركز الصحّي. الطبيب بيعالجنا، والممرّض بيساعده.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "مَن يعالجُنا حينَ نمرض؟",
+      "options": [
+       {
+        "text": "الطبيب"
+       },
+       {
+        "text": "البائع"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ss1-health-f2"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "👨‍⚕️",
+        "t": "الطبيب",
+        "s": "يعالجُنا"
+       },
+       {
+        "e": "👩‍⚕️",
+        "t": "الممرّض",
+        "s": "يساعدُ الطبيب"
+       },
+       {
+        "e": "🏥",
+        "t": "المستشفى والمركزُ الصحّيّ",
+        "s": "نذهبُ إليهما حينَ نمرض"
+       }
+      ],
+      "cols": 3,
+      "title": "مَن يعالجُني حينَ أمرض؟"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u3-02-health-04"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "ولو ما في مستشفيات؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u3-02-health-05"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "ما رح يكون في حدا يعالجنا! عشان هيك المستشفيات مهمّة كتير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "❗",
+      "t": "بلا مستشفياتٍ لا أحدَ يعالجُنا"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u3-02-health-06"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "وإنت كمان عليك واجبات، عشان تضلّ صحّتك منيحة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u3-02-health-07"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "بناكل أكل صحّي، وبننظّف أسناننا، وبنغسل إيدينا، وبنلعب رياضة، وبننام بكّير، وبناخد المطاعيم. بس ما بناكل حلويات طول الوقت، وما بنسهر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "لأحافظَ على صحّتي:",
+      "options": [
+       {
+        "text": "أنامُ مبكّراً"
+       },
+       {
+        "text": "أسهرُ كثيراً"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ss1-health-f3"
+     },
+     "prop": {
+      "kind": "do",
+      "items": [
+       {
+        "e": "🥗",
+        "t": "آكلُ طعاماً صحّيّاً",
+        "ok": true
+       },
+       {
+        "e": "🪥",
+        "t": "أنظّفُ أسناني",
+        "ok": true
+       },
+       {
+        "e": "🧼",
+        "t": "أغسلُ يديّ",
+        "ok": true
+       },
+       {
+        "e": "🏃",
+        "t": "أمارسُ الرياضة",
+        "ok": true
+       },
+       {
+        "e": "🛌",
+        "t": "أنامُ مبكّراً",
+        "ok": true
+       },
+       {
+        "e": "💉",
+        "t": "آخذُ المطاعيم",
+        "ok": true
+       },
+       {
+        "e": "🍭",
+        "t": "آكلُ الحلوى طوالَ الوقت",
+        "ok": false
+       },
+       {
+        "e": "🌙",
+        "t": "أسهرُ كثيراً",
+        "ok": false
+       }
+      ],
+      "title": "أهتمُّ بصحّتي",
+      "cols": 4
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u3-02-health-08"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "صرت منيح! من اليوم رح آكل خضرا، وأغسل إيديّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🥗",
+      "t": "طعامٌ صحّيٌّ ويدانِ نظيفتان"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u3-02-health-09"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وأنا رح أنظّف أسناني قبل ما أنام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🪥",
+      "t": "أنظّفُ أسناني"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u3-02-health-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ملخّص درسنا: الرعاية الصحّيّة حقّ لكل طفل. الطبيب بيعالجنا، والممرّض بيساعده، وأنا بهتمّ بصحّتي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الرعايةُ الصحّيّةُ حقٌّ لكلِّ طفل",
+       "الطبيبُ يعالجُنا والممرّضُ يساعدُه",
+       "آكلُ طعاماً صحّيّاً، وأنامُ مبكّراً"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u3-02-health-11"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "من حقّي أن أحصلَ على الرعايةِ الصحّيّة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🩺",
+      "t": "من حقّي أن أحصلَ على الرعايةِ الصحّيّة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u3-02-health-12"
     }
    ]
   },
@@ -257,23 +707,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "الرعايةُ الصحّيّةُ حقٌّ أساسيٌّ لكلِّ طفل.",
-   "title": "الْفِكْرَةُ الرَّئِيسَةُ",
-   "emoji": "💡"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1ss1-health-p1",
+    "prompt": "آكلُ الحلوى طوالَ الوقت.",
+    "answer": false
+   }
   },
   {
-   "type": "say",
-   "text": "الصحّة (Health)، والمستشفى (Hospital).",
-   "title": "الْمَفَاهِيمُ وَالْمُصْطَلَحَاتُ",
-   "emoji": "🔤",
-   "say": "الصحّة، والمستشفى."
-  },
-  {
-   "type": "say",
-   "text": "إذا مرضتُ أذهبُ إلى المستشفى أو المركزِ الصحّيّ، فيعالجُني الطبيب، وتساعدُه الممرّضة.",
-   "title": "إِذَا مَرِضْتُ",
-   "emoji": "🏥"
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "الممرّض:",
+    "options": [
+     {
+      "text": "يساعدُ الطبيب"
+     },
+     {
+      "text": "يبيعُ الخبز"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss1-health-p2"
+   }
   },
   {
    "type": "question",
@@ -310,12 +767,6 @@
     "answer": 0,
     "id": "g1ss1-health-nohosp"
    }
-  },
-  {
-   "type": "say",
-   "text": "من واجبي الاهتمامُ بصحّتي: آكلُ طعاماً صحّيّاً، وأنظّفُ أسناني، وأغسلُ يديّ، وأمارسُ الرياضة، وأنامُ مبكّراً، وآخذُ المطاعيم.",
-   "title": "وَاجِبِي نَحْوَ صِحَّتِي",
-   "emoji": "🥗"
   },
   {
    "type": "lab",
@@ -402,26 +853,6 @@
   },
   {
    "type": "say",
-   "text": "من حقّي أن أحصلَ على الرعايةِ الصحّيّة.",
-   "title": "أُرَدِّدُ",
-   "emoji": "💚"
-  },
-  {
-   "type": "say",
-   "text": "نشاط منزلي: دوّر مع أهلك على صور لطرق المحافظة على صحّتك، والزقها.",
-   "title": "نَشَاطٌ مَنْزِلِيٌّ",
-   "emoji": "🏠",
-   "dialect": "jo"
-  },
-  {
-   "type": "say",
-   "text": "برافو عليك! صحّتك بإيدك، حافظ عليها.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -434,6 +865,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g1-social-t1-u3-02-health-pop0",
     "rounds": [
+     {
+      "q": "الممرّض:",
+      "options": [
+       "يساعدُ الطبيب",
+       "يبيعُ الخبز"
+      ],
+      "answer": 0
+     },
      {
       "q": "مَن يعالجُني إذا مرضت؟",
       "options": [
@@ -460,6 +899,39 @@
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-social-t1-u3-02-health-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "أمارسُ الرياضةَ لأحافظَ على صحّتي",
+      "b": 0
+     },
+     {
+      "t": "آكلُ الحلوى كلَّ وقت",
+      "b": 1
+     },
+     {
+      "t": "آكلُ الحلوى طوالَ الوقت.",
+      "b": 1
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
    }
   },
   {
@@ -523,5 +995,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

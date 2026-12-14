@@ -14,61 +14,482 @@
    "audio": "/lessons/1-math/g1t1/m1230.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: الطرح بإيجاد عشرة",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: عصافير الشجرة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "ننزل إلى العشرة",
-     "say": "يلّا نتفرّج! كيف نطرحُ اثني عشر ناقص خمسة؟",
-     "emoji": "🐦",
-     "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m1231.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "5 = 2 + 3",
-     "say": "أُجزّئُ الخمسةَ إلى اثنين وثلاثة.",
-     "emoji": "✂️",
-     "audio": "/lessons/1-math/g1t1/m1232.mp3"
-    },
-    {
-     "kind": "eq",
-     "a": 12,
-     "op": "-",
-     "b": 2,
-     "emoji": "🔴",
-     "say": "الخطوةُ الأولى: أطرحُ اثنين من اثني عشر لأحصلَ على عشرة.",
-     "dur": 7,
-     "text": "12 - 2 = 10",
-     "audio": "/lessons/1-math/g1t1/m1233.mp3"
-    },
-    {
-     "kind": "eq",
-     "a": 10,
-     "op": "-",
-     "b": 3,
-     "emoji": "🔴",
-     "say": "الخطوةُ الثانية: أطرحُ ثلاثة من عشرة. عشرة ناقص ثلاثة يساوي سبعة.",
-     "dur": 7,
-     "text": "10 - 3 = 7",
-     "stop": {
-      "id": "g1ma1-subten-v1",
-      "type": "number",
-      "prompt": "13 - 5 : أطرح أوّلاً 3 لأصل إلى 10 ، ثمّ أطرح:",
-      "answer": 2,
-      "expr": "10 - ? = 8",
-      "audio": "/lessons/1-math/g1t1/m1236.mp3"
+     "set": "park",
+     "who": "boy",
+     "say": "بابا، عالشجرة 14 عصفور!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🐦",
+      "t": "14"
      },
-     "audio": "/lessons/1-math/g1t1/m1234.mp3"
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-03-sub-ten-01"
     },
     {
-     "kind": "title",
-     "text": "12 - 5 = 7",
-     "say": "إذن: اثنا عشر ناقص خمسة يساوي سبعة. برافو!",
-     "emoji": "🌟",
+     "set": "park",
+     "who": "girl",
+     "say": "طاروا 6 عصافير! كم ضلّ؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐦",
+      "t": "− 6"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m1235.mp3"
+     "id": "fm-g1-math-t1-u4-03-sub-ten-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "حيلة جديدة: منطرح لنوصل عشرة أوّل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الطَّرْحُ بِالْوُصولِ إِلى 10",
+       "12 − 5 = ؟"
+      ],
+      "e": "🔟"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-03-sub-ten-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "12 − 5: منفكّ الخمسة لـ 2 و3. الاتنين بيوصّلونا للعشرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "12 − ؟ = 10",
+      "options": [
+       {
+        "text": "2"
+       },
+       {
+        "text": "5"
+       },
+       {
+        "text": "3"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u4-03-sub-ten-f1"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "5 = 2 + 3",
+       "12 − 2 = 10"
+      ],
+      "e": "✂️"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-03-sub-ten-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "من 12 لورا اتنين: عشرة. وبعدين لورا تلاتة: سبعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "line",
+       "min": 5,
+       "max": 15,
+       "start": 12,
+       "jumps": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+       ],
+       "text": "12 − 2 − 3 = 7"
+      },
+      "pal": 0,
+      "title": "12 − 5 = 7"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-03-sub-ten-05"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "والعصافير: 14 − 6. أوّل 14 − 4 = 10، وبعدين 10 − 2 = 8!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-03-sub-ten-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شوفوا: لورا أربعة لنوصل العشرة، وكمان اتنين: تمانية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "14 − 6 = …",
+      "options": [
+       {
+        "text": "8"
+       },
+       {
+        "text": "10"
+       },
+       {
+        "text": "7"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u4-03-sub-ten-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "line",
+       "min": 5,
+       "max": 15,
+       "start": 14,
+       "jumps": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+       ],
+       "text": "14 − 4 − 2 = 8"
+      },
+      "pal": 0,
+      "title": "14 − 6 = 8"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-03-sub-ten-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "و16 − 9: منفكّ التسعة لـ 6 و3. 16 − 6 = 10، و10 − 3 = 7.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 15,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "9 = 6 + 3",
+       "16 − 6 = 10",
+       "10 − 3 = 7"
+      ],
+      "e": "💡"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-03-sub-ten-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مسألة: مع هند 12 لعبة، أعطت أختها 4. كم لعبة ضلّ معها؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "12 − 4 = …",
+      "options": [
+       {
+        "text": "8"
+       },
+       {
+        "text": "10"
+       },
+       {
+        "text": "16"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u4-03-sub-ten-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "🧸 12 − 4 = ؟",
+       "12 − 2 = 10 ، 10 − 2 = ؟"
+      ],
+      "e": "🧸"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-03-sub-ten-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا الخطوتين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "① أَطْرَحُ لِأَصِلَ إِلى 10",
+       "② أَطْرَحُ الْباقِيَ مِنْ 10"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-03-sub-ten-10"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "ضلّ عالشجرة 8 عصافير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐦",
+      "t": "14 − 6 = 8"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-03-sub-ten-11"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "شاطرين! وصلتوا للعشرة أوّل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-03-sub-ten-12"
     }
    ]
   },
@@ -241,11 +662,29 @@
   },
   {
    "type": "say",
-   "text": "يقفُ 14 عصفوراً على غصنِ شجرة، طارَ منها 6 عصافير. كم عصفوراً بقيَ على الغصن؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🔎",
-   "say": "يقفُ أربعةَ عشرَ عصفوراً على غصنِ شجرة، طارَ منها ستّةُ عصافير. كم عصفوراً بقيَ على الغصن؟",
-   "audio": "/lessons/1-math/g1t1/m1237.mp3"
+   "title": "أَصِلُ إِلى الْعَشَرَةِ",
+   "text": "أَطْرَحُ لِأَصِلَ إِلى 10، ثُمَّ أَطْرَحُ الْباقِيَ.",
+   "emoji": "🐦"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أُكْمِلُ",
+    "expr": "13 − 3 = ?",
+    "answer": 10,
+    "id": "g1ma1-u4-03-sub-ten-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "13 − 5 = 13 − 3 − 2",
+    "expr": "13 − 5 = ?",
+    "answer": 8,
+    "id": "g1ma1-u4-03-sub-ten-p2"
+   }
   },
   {
    "type": "question",
@@ -257,14 +696,6 @@
     "id": "g1ma1-subten-explore-1",
     "audio": "/lessons/1-math/g1t1/m1238.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "لأجدَ ناتجَ 12 - 5 ، أجدُ أوّلاً 10 ، وذلك بطرحِ 2 من 12 .  الخطوة 1: أطرحُ 2 من 12 لأحصلَ على 10 .  الخطوة 2: أطرحُ 3 من 10 .  إذن: 12 - 5 = 7",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "لأجدَ اثني عشر ناقص خمسة: أطرحُ اثنين أوّلاً لأصلَ إلى عشرة، ثمّ أطرحُ الثلاثةَ الباقية من العشرة، فيكونُ الناتجُ سبعة.",
-   "audio": "/lessons/1-math/g1t1/m1239.mp3"
   },
   {
    "type": "question",
@@ -302,14 +733,6 @@
     "id": "g1ma1-subten-learn-3",
     "audio": "/lessons/1-math/g1t1/m1242.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أحصلُ على 10 لأجدَ ناتجَ 16 - 9 ؟ أطرحُ 6 أوّلاً، ثمّ 3 : 16 - 6 = 10 ، 10 - 3 = 7",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "say": "كيف أحصلُ على عشرة لأجدَ ستّةَ عشرَ ناقص تسعة؟ أطرحُ ستّة أوّلاً فأصلُ إلى عشرة، ثمّ أطرحُ ثلاثة، فيكونُ سبعة.",
-   "audio": "/lessons/1-math/g1t1/m1243.mp3"
   },
   {
    "type": "say",
@@ -587,14 +1010,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0031.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -617,35 +1032,35 @@
       "answer": 0
      },
      {
+      "q": "أُكْمِلُ  13 − 3 = ?",
+      "options": [
+       "9",
+       "20",
+       "10",
+       "11"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "13 − 5 = 13 − 3 − 2  13 − 5 = ?",
+      "options": [
+       "9",
+       "7",
+       "8"
+      ],
+      "answer": 2
+     },
+     {
       "q": "كم عصفوراً بقي؟ 🐦  14 - 6 = ?",
       "options": [
-       "7",
        "8",
-       "9"
+       "9",
+       "7"
       ],
-      "answer": 1
+      "answer": 0
      },
      {
       "q": "الخطوة 1  12 - 2 = ?",
-      "options": [
-       "10",
-       "11",
-       "9",
-       "20"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "الخطوة 2  10 - 3 = ?",
-      "options": [
-       "7",
-       "8",
-       "6"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "أطرح لأصل إلى 10  17 - 7 = ?",
       "options": [
        "10",
        "11",
@@ -725,14 +1140,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: اطلب إلى طفلك إيجاد ناتج 15 - 6 بإيجاد العدد 10 أوّلاً، وأن يكتب الخطوتين.",
    "audio": "/lessons/1-math/g1t1/m1271.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو! نزلت للعشرة وكمّلت.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m1272.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

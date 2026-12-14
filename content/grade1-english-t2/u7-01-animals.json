@@ -13,90 +13,485 @@
    "emoji": "🐅"
   },
   {
-   "type": "anim",
-   "title": "Video: At the zoo",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: زيارةُ حديقةِ الحيوانات",
+   "shots": [
     {
-     "kind": "title",
-     "text": "At the zoo",
-     "say": "يلّا نشوف الحيوانات.",
-     "emoji": "🐅",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "park",
+     "who": "dad",
+     "say": "وصلنا حديقة الحيوانات! Look!",
+     "cast": [
       {
-       "emoji": "🦒",
-       "text": "giraffe"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🦓",
-       "text": "zebra"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🐅",
-       "text": "tiger"
-      },
-      {
-       "emoji": "🐒",
-       "text": "monkey"
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
       }
      ],
-     "say": "Giraffe زرافة، zebra حمار وحشي، tiger نمر، monkey قرد.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏞️",
+      "t": "the zoo"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u7-01-animals-01"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "الحيوانات: giraffe زرافة، zebra حمار وحشي، tiger نمر، و monkey قرد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
      "stop": {
-      "id": "g1en2-an1-v1",
       "type": "choice",
       "prompt": "🐒 What's this?",
       "options": [
        {
-        "text": "monkey",
-        "audio": "/lessons/1-english/g1t2/e0327.mp3"
+        "text": "monkey"
        },
        {
-        "text": "zebra",
-        "audio": "/lessons/1-english/g1t2/e0328.mp3"
+        "text": "zebra"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-english/g1t2/e0326.mp3"
-     }
+      "id": "g1en2-an1-f1"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🦒",
+        "w": "giraffe",
+        "m": "زرافة"
+       },
+       {
+        "e": "🦓",
+        "w": "zebra",
+        "m": "حمارٌ وحشيّ"
+       },
+       {
+        "e": "🐅",
+        "w": "tiger",
+        "m": "نمر"
+       },
+       {
+        "e": "🐒",
+        "w": "monkey",
+        "m": "قرد"
+       }
+      ],
+      "title": "animals"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u7-01-animals-02"
     },
     {
-     "kind": "title",
-     "text": "They're tigers!",
-     "say": "شوف! هدول نمور: Look! They're tigers!",
-     "emoji": "🐅"
+     "set": "park",
+     "who": "girl",
+     "say": "And it's a giraffe! طويلة كثير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🦒",
+      "t": "It's a giraffe."
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u7-01-animals-03"
     },
     {
-     "kind": "title",
-     "text": "They're zebras!",
-     "say": "وهدول حمير وحشية: Look! They're zebras!",
-     "emoji": "🦓",
+     "set": "park",
+     "who": "boy",
+     "say": "Look! نمرين! They're tigers! Roar!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐅🐅",
+      "t": "They're tigers!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u7-01-animals-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "لواحد منقول It's a، ولأكثر من واحد منقول They're ومنزيد s.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
      "stop": {
-      "id": "g1en2-an1-v2",
+      "type": "choice",
+      "prompt": "🐅🐅 They're …",
+      "options": [
+       {
+        "text": "tigers"
+       },
+       {
+        "text": "tiger"
+       }
+      ],
+      "answer": 0,
+      "id": "g1en2-an1-f2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "It's a tiger.",
+        "hl": [
+         "It's",
+         "a"
+        ],
+        "m": "إنّه نمر.",
+        "e": "🐅"
+       },
+       {
+        "t": "They're tigers.",
+        "hl": [
+         "They're",
+         "tigers."
+        ],
+        "m": "إنّها نمور.",
+        "e": "🐅🐅"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u7-01-animals-05"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "وهدول مخطّطين أبيض وأسود! They're zebras!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🦓🦓",
+      "t": "They're zebras!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u7-01-animals-06"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "وهدول زرافتين طوال! They're giraffes!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🦒🦒",
+      "t": "They're giraffes!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u7-01-animals-07"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "وشوفوا القرد! It's a monkey. بياكل موز!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐒",
+      "t": "It's a monkey."
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u7-01-animals-08"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "وهناك قرود كثير بتنطّ! They're monkeys!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐒🐒",
+      "t": "They're monkeys!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u7-01-animals-09"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "اسمعوا كمان مرّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "stop": {
       "type": "choice",
       "prompt": "🦓🦓 They're …",
       "options": [
        {
-        "text": "zebras",
-        "audio": "/lessons/1-english/g1t2/e0332.mp3"
+        "text": "zebras"
        },
        {
-        "text": "tigers",
-        "audio": "/lessons/1-english/g1t2/e0333.mp3"
+        "text": "tigers"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-english/g1t2/e0331.mp3"
-     }
+      "id": "g1en2-an1-f3"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "They're zebras.",
+        "hl": [
+         "They're"
+        ],
+        "m": "إنّها حميرٌ وحشيّة.",
+        "e": "🦓🦓"
+       },
+       {
+        "t": "They're giraffes.",
+        "hl": [
+         "They're"
+        ],
+        "m": "إنّها زرافات.",
+        "e": "🦒🦒"
+       },
+       {
+        "t": "They're monkeys.",
+        "hl": [
+         "They're"
+        ],
+        "m": "إنّها قرود.",
+        "e": "🐒🐒"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u7-01-animals-10"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! Well done!",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "park",
+     "who": "dad",
+     "say": "بتقدروا تزأروا متل النمر؟ Roar!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐅",
+      "t": "Roar!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u7-01-animals-11"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "Roar! أحلى يوم مع الحيوانات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u7-01-animals-12"
     }
    ]
   },
@@ -265,11 +660,31 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "giraffe 🦒   zebra 🦓   tiger 🐅   monkey 🐒",
-   "title": "New words",
-   "emoji": "📖",
-   "say": "الحيوانات: giraffe زرافة، zebra حمار وحشي، tiger نمر، monkey قرد."
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🐅 What's this?",
+    "options": [
+     {
+      "text": "It's a tiger."
+     },
+     {
+      "text": "They're tigers."
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-an1-p1",
+    "audio": "/lessons/1-english/g1t2/e0337.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1en2-an1-p2",
+    "prompt": "🐒🐒 They're monkeys.",
+    "answer": true
+   }
   },
   {
    "type": "question",
@@ -330,13 +745,6 @@
     "id": "g1en2-an1-monkey",
     "audio": "/lessons/1-english/g1t2/e0326.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "🐅🐅 They're tigers!\n🦓🦓 They're zebras!",
-   "title": "They're …",
-   "emoji": "👀",
-   "say": "لما يكونوا أكثر من واحد منقول They're: They're tigers! They're zebras!"
   },
   {
    "type": "question",
@@ -444,12 +852,6 @@
   },
   {
    "type": "say",
-   "text": "ممتاز! بتقدر تزأر زي النمر؟ Roar!",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -463,18 +865,18 @@
     "id": "gm-g1-english-t2-u7-01-animals-pop0",
     "rounds": [
      {
-      "q": "🦒 What's this?",
+      "q": "🐅 What's this?",
       "options": [
-       "giraffe",
-       "zebra"
+       "It's a tiger.",
+       "They're tigers."
       ],
       "answer": 0
      },
      {
-      "q": "🐅 What's this?",
+      "q": "🦒 What's this?",
       "options": [
-       "tiger",
-       "monkey"
+       "giraffe",
+       "zebra"
       ],
       "answer": 0
      },
@@ -531,62 +933,6 @@
      ]
     ],
     "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g1-english-t2-u7-01-animals-spell2",
-    "lang": "en",
-    "words": [
-     {
-      "w": "giraffe",
-      "e": "🦒"
-     },
-     {
-      "w": "zebra",
-      "e": "🦓"
-     },
-     {
-      "w": "tiger",
-      "e": "🐅"
-     },
-     {
-      "w": "monkey",
-      "e": "🐒"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g1-english-t2-u7-01-animals-sayit3",
-    "lang": "en",
-    "items": [
-     {
-      "t": "giraffe",
-      "e": "🦒"
-     },
-     {
-      "t": "zebra",
-      "e": "🦓"
-     },
-     {
-      "t": "tiger",
-      "e": "🐅"
-     },
-     {
-      "t": "monkey",
-      "e": "🐒"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {
@@ -671,5 +1017,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

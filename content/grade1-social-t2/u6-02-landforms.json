@@ -9,101 +9,580 @@
  "steps": [
   {
    "type": "say",
-   "text": "يا هلا! وطننا الأردنّ فيه جبال وسهول ووديان ونهر وبحر! يلّا نكتشف أشكال سطح الأرض.",
+   "text": "يا هلا! وطننا فيه جبال وسهول ووديان ونهر وبحر. يلّا نكتشفهم مع ليان وسامي!",
    "title": "أَشْكَالُ سَطْحِ الْأَرْضِ",
    "emoji": "⛰️",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0566.mp3"
+   "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: أشكال سطح الأرض",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: رحلةُ الشمالِ والجنوب",
+   "shots": [
     {
-     "kind": "title",
-     "text": "أشكال سطح الأرض",
-     "say": "يلّا نسافر على سطح الأرض!",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-social/g1t2/j0567.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "الجبل",
-     "say": "الجبلُ أرضٌ مرتفعةٌ ولها قمّة، مثلَ جبالِ عجلون.",
-     "emoji": "⛰️",
-     "stop": {
-      "id": "g1ss2-land-v1",
-      "type": "choice",
-      "prompt": "جبالُ عجلون:",
-      "options": [
-       {
-        "text": "أَرْضٌ مُرْتَفِعَةٌ",
-        "audio": "/lessons/1-social/g1t2/j0574.mp3"
-       },
-       {
-        "text": "أَرْضٌ مُنْبَسِطَةٌ",
-        "audio": "/lessons/1-social/g1t2/j0575.mp3"
-       }
-      ],
-      "answer": 0,
-      "audio": "/lessons/1-social/g1t2/j0573.mp3"
-     },
-     "audio": "/lessons/1-social/g1t2/j0568.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "السهل",
-     "say": "السهلُ أرضٌ واسعةٌ ومنبسطة، مثلَ سهولِ إربد.",
-     "emoji": "🌾",
-     "audio": "/lessons/1-social/g1t2/j0569.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "الوادي",
-     "say": "الوادي أرضٌ منخفضةٌ بين جبلين، مثلَ وادي رم.",
-     "emoji": "🏜️",
-     "stop": {
-      "id": "g1ss2-land-v2",
-      "type": "choice",
-      "prompt": "وادي رم يقعُ في:",
-      "options": [
-       {
-        "text": "جَنُوبِ الْأُرْدُنِّ",
-        "audio": "/lessons/1-social/g1t2/j0577.mp3"
-       },
-       {
-        "text": "شَمَالِ الْأُرْدُنِّ",
-        "audio": "/lessons/1-social/g1t2/j0578.mp3"
-       }
-      ],
-      "answer": 0,
-      "audio": "/lessons/1-social/g1t2/j0576.mp3"
-     },
-     "audio": "/lessons/1-social/g1t2/j0570.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "road",
+     "who": "dad",
+     "say": "رحلتنا اليوم عالشمال: عجلون وإربد!",
+     "riders": [
       {
-       "emoji": "🏞️",
-       "text": "نَهْرٌ"
+       "who": "dad",
+       "seat": 0
       },
       {
-       "emoji": "🌊",
-       "text": "بَحْرٌ"
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
       }
      ],
-     "say": "النهرُ مجرى مائيٌّ له ضفّتان، والبحرُ مياهُه مالحة.",
-     "audio": "/lessons/1-social/g1t2/j0571.mp3"
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🚗",
+      "t": "رحلةٌ في وطني"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-02-landforms-01"
     },
     {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "يلّا نستكشف خريطة الأردنّ!",
-     "emoji": "👏",
+     "set": "road",
+     "who": "girl",
+     "say": "شوفوا الجبال العالية! وفوق إلها قمّة!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⛰️",
+      "t": "جبالُ عجلون"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-social/g1t2/j0572.mp3"
+     "id": "fm-g1-social-t2-u6-02-landforms-02"
+    },
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "الجبل أرض مرتفعة، وإلها قمّة. متل جبال عجلون.",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "جبالُ عجلونَ أرضٌ:",
+      "options": [
+       {
+        "text": "منبسطةٌ واسعة"
+       },
+       {
+        "text": "مرتفعةٌ لها قمّة"
+       }
+      ],
+      "answer": 1,
+      "id": "g1ss2-land-f1"
+     },
+     "prop": {
+      "kind": "land",
+      "hl": [
+       "mount"
+      ],
+      "ex": {
+       "mount": "جبالُ عجلون"
+      }
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-02-landforms-03"
+    },
+    {
+     "set": "road",
+     "who": "boy",
+     "say": "وهلّق صارت الأرض واسعة ومستوية، وكلّها زرع!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "two",
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-02-landforms-04"
+    },
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "هاد السهل: أرض واسعة ومنبسطة. متل سهول إربد.",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "land",
+      "hl": [
+       "plain"
+      ],
+      "ex": {
+       "plain": "سهولُ إربد"
+      }
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-02-landforms-05"
+    },
+    {
+     "set": "road",
+     "who": "girl",
+     "say": "وهاد نهر! والمي بتجري بين ضفّتين!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏞️",
+      "t": "نهرُ اليرموك"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-02-landforms-06"
+    },
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "هاد نهر اليرموك. النهر مجرى مائي، إله ضفّتين.",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "〰️",
+      "t": "النهر: مجرى مائيٌّ له ضفّتان"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "نهرُ اليرموك:",
+      "options": [
+       {
+        "text": "مجرى مائيٌّ له ضفّتان"
+       },
+       {
+        "text": "أرضٌ مرتفعةٌ لها قمّة"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ss2-land-f2"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-02-landforms-07"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "وبالعطلة الجاية منروح عالجنوب: وادي رم، والعقبة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-02-landforms-08"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "الوادي أرض منخفضة بين جبلين، متل وادي رم. والبحر منطقة واسعة بتتجمّع فيها المي المالحة، متل خليج العقبة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "وادي رم أرضٌ:",
+      "options": [
+       {
+        "text": "منخفضةٌ بينَ جبلين"
+       },
+       {
+        "text": "مرتفعةٌ لها قمّة"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ss2-land-f3"
+     },
+     "prop": {
+      "kind": "land",
+      "hl": [
+       "valley",
+       "sea"
+      ],
+      "ex": {
+       "valley": "وادي رم",
+       "sea": "خليجُ العقبة"
+      }
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-02-landforms-09"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "ومي البحر مالحة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧂",
+      "t": "مياهُ البحرِ مالحة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-02-landforms-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وطني الأردن فيه أشكال كتير لسطح الأرض، وبيزورها الأردنيّين من كل المحافظات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "سهولٌ في شمالِ وطني:",
+      "options": [
+       {
+        "text": "سهولُ إربد"
+       },
+       {
+        "text": "وادي رم"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ss2-land-f4"
+     },
+     "prop": {
+      "kind": "jmap",
+      "nat": true,
+      "title": "أشكالُ سطحِ الأرضِ في وطني",
+      "pins": [
+       {
+        "lon": 35.75,
+        "lat": 32.33,
+        "e": "⛰️",
+        "t": "جبالُ عجلون",
+        "s": "جبل",
+        "c": "#8b5a2b",
+        "dx": -60,
+        "dy": 10
+       },
+       {
+        "lon": 35.85,
+        "lat": 32.56,
+        "e": "🌾",
+        "t": "سهولُ إربد",
+        "s": "سهل",
+        "c": "#16a34a",
+        "dx": 50,
+        "dy": -10
+       },
+       {
+        "lon": 35.75,
+        "lat": 32.7,
+        "e": "🏞️",
+        "t": "نهرُ اليرموك",
+        "s": "نهر",
+        "c": "#0284c7",
+        "dx": -40,
+        "dy": -30
+       },
+       {
+        "lon": 35.42,
+        "lat": 29.58,
+        "e": "🏜️",
+        "t": "وادي رم",
+        "s": "وادٍ",
+        "c": "#c2410c",
+        "dx": 60
+       },
+       {
+        "lon": 34.98,
+        "lat": 29.45,
+        "e": "🌊",
+        "t": "خليجُ العقبة",
+        "s": "بحر",
+        "c": "#0369a1",
+        "dx": -40,
+        "dy": 20
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-02-landforms-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وهاي أسماءهم بالإنجليزي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "⛰️",
+        "t": "جبل",
+        "s": "Mountain"
+       },
+       {
+        "e": "🌾",
+        "t": "سهل",
+        "s": "Plain"
+       },
+       {
+        "e": "🏜️",
+        "t": "وادٍ",
+        "s": "Valley"
+       },
+       {
+        "e": "🏞️",
+        "t": "نهر",
+        "s": "River"
+       },
+       {
+        "e": "🌊",
+        "t": "بحر",
+        "s": "Sea"
+       }
+      ],
+      "cols": 3,
+      "title": "أشكالُ سطحِ الأرض"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-02-landforms-12"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ونشاطنا: منزور مكان من أشكال سطح الأرض بوطنّا، ومنصوّره، ومنلزق الصورة بالإطار!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📸",
+      "t": "أزورُ مكاناً في وطني وألتقطُ صورة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-02-landforms-13"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ملخّص درسنا: الجبل مرتفع وإله قمّة، والسهل واسع ومنبسط، والوادي منخفض بين جبلين، والنهر إله ضفّتين، والبحر ميّته مالحة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الجبلُ مرتفعٌ له قمّة · السهلُ واسعٌ منبسط",
+       "الوادي منخفضٌ بينَ جبلين · النهرُ له ضفّتان",
+       "البحرُ مياهُه مالحة"
+      ],
+      "e": "⛰️"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-02-landforms-14"
     }
    ]
   },
@@ -244,11 +723,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "تتميّزُ الكرةُ الأرضيّةُ بأشكالٍ متنوّعةٍ على سطحِها، منها: الجبلُ، والسهلُ، والبحرُ، والنهرُ، والوادي.\nMountain جبل · Plain سهل · Valley وادٍ · River نهر · Sea بحر",
-   "title": "الْفِكْرَةُ الرَّئِيسَةُ",
-   "emoji": "🗺️",
-   "audio": "/lessons/1-social/g1t2/j0579.mp3"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1ss2-land-p1",
+    "prompt": "السهلُ أرضٌ مرتفعةٌ لها قمّة.",
+    "answer": false
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "خليجُ العقبةِ في:",
+    "options": [
+     {
+      "text": "جنوبِ وطني"
+     },
+     {
+      "text": "شمالِ وطني"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-land-p2"
+   }
   },
   {
    "type": "question",
@@ -269,13 +767,6 @@
     "id": "g1ss2-land-count",
     "audio": "/lessons/1-social/g1t2/j0580.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "أنا البحر: منطقةٌ واسعةٌ تتجمّعُ فيها المياهُ المالحة.\nأنا السهل: أرضٌ واسعةٌ ومنبسطة.\nأنا الجبل: أرضٌ مرتفعةٌ ولي قمّة.\nأنا الوادي: أرضٌ منخفضةٌ واقعٌ بين جبلين.\nأنا النهر: مجرى مائيٌّ ولي ضفّتان.",
-   "title": "أُفَكِّرُ",
-   "emoji": "🏞️",
-   "audio": "/lessons/1-social/g1t2/j0582.mp3"
   },
   {
    "type": "lab",
@@ -428,13 +919,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "يوجدُ في وطني الأردنِّ الجميلِ العديدُ من أشكالِ سطحِ الأرض، يزورُها الأردنيّونَ من المحافظاتِ جميعِها، مثل: جبالِ عجلون، وسهولِ إربد، وخليجِ العقبة، ووادي رم، ونهرِ اليرموك.",
-   "title": "أَسْتَنْتِجُ",
-   "emoji": "🇯🇴",
-   "audio": "/lessons/1-social/g1t2/j0596.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "match",
@@ -570,22 +1054,6 @@
   },
   {
    "type": "say",
-   "text": "نشاط مع أهلك: زوروا مكان من أشكال سطح الأرض بالأردنّ، والتقطوا صورة والزقوها بالإطار.",
-   "title": "نَشَاطٌ مَنْزِلِيٌّ",
-   "emoji": "🏠",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0618.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو عليك! صرت تعرف جبال وسهول ووديان بلدنا.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0619.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -598,6 +1066,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g1-social-t2-u6-02-landforms-pop0",
     "rounds": [
+     {
+      "q": "خليجُ العقبةِ في:",
+      "options": [
+       "جنوبِ وطني",
+       "شمالِ وطني"
+      ],
+      "answer": 0
+     },
      {
       "q": "كم شكلاً من أشكالِ سطحِ الأرضِ تعلّمنا؟",
       "options": [
@@ -627,14 +1103,6 @@
       "options": [
        "جَبَلٌ",
        "بَحْرٌ"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "أرضٌ مرتفعةٌ لها قمّة:",
-      "options": [
-       "الْجَبَلُ",
-       "السَّهْلُ"
       ],
       "answer": 0
      }
@@ -755,5 +1223,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

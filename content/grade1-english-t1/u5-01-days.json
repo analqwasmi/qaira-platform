@@ -8,46 +8,83 @@
  "steps": [
   {
    "type": "say",
-   "text": "أهلاً! Meg عندها أسبوع مليان شغل. يلّا نتعلّم أيّام الأسبوع بالإنجليزي.",
+   "text": "أهلاً! ليان وسامي عندهم أسبوع مليان شغل. يلّا نتعلّم أيّام الأسبوع بالإنجليزي.",
    "title": "Learning Club",
    "emoji": "📅"
   },
   {
-   "type": "anim",
-   "title": "Video: Days of the week",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: روزنامةُ الأسبوع",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Days of the week",
-     "say": "يلّا نتعلّم أيّام الأسبوع بالإنجليزي.",
-     "emoji": "📅",
-     "dialect": "jo"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "girl",
+     "say": "ماما، بدّي أكتب أيّام الأسبوع عالروزنامة بالإنجليزي!",
+     "cast": [
       {
-       "emoji": "☀️",
-       "text": "Sunday"
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
       },
       {
-       "emoji": "📘",
-       "text": "Monday"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "📗",
-       "text": "Tuesday"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
       },
       {
-       "emoji": "📙",
-       "text": "Wednesday"
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
-     "say": "Sunday الأحد، Monday الاثنين، Tuesday الثلاثاء، Wednesday الأربعاء.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🗓️",
+      "t": "days of the week"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u5-01-days-01"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "الأسبوع بيبلّش بالأحد: Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 24,
      "stop": {
-      "id": "g1en1-days-v1",
       "type": "choice",
-      "prompt": "What comes after Sunday?",
+      "prompt": "Sunday, ___, Tuesday",
       "options": [
        {
         "text": "Monday"
@@ -56,53 +93,517 @@
         "text": "Friday"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g1en1-days-f1"
+     },
+     "prop": {
+      "kind": "path",
+      "items": [
+       {
+        "e": "☀️",
+        "t": "Sunday",
+        "s": "الأحد"
+       },
+       {
+        "e": "📘",
+        "t": "Monday",
+        "s": "الاثنين"
+       },
+       {
+        "e": "📗",
+        "t": "Tuesday",
+        "s": "الثلاثاء"
+       },
+       {
+        "e": "📙",
+        "t": "Wednesday",
+        "s": "الأربعاء"
+       },
+       {
+        "e": "📕",
+        "t": "Thursday",
+        "s": "الخميس"
+       },
+       {
+        "e": "🕌",
+        "t": "Friday",
+        "s": "الجمعة"
+       },
+       {
+        "e": "🎈",
+        "t": "Saturday",
+        "s": "السبت"
+       }
+      ],
+      "title": "days of the week"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u5-01-days-02"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "boy",
+     "say": "عدّيتهم: سبعة! Seven days!",
+     "cast": [
       {
-       "emoji": "📕",
-       "text": "Thursday"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🕌",
-       "text": "Friday"
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
       },
       {
-       "emoji": "🎈",
-       "text": "Saturday"
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
-     "say": "Thursday الخميس، Friday الجمعة، Saturday السبت."
+     "prop": {
+      "kind": "card",
+      "e": "7️⃣",
+      "t": "seven days"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u5-01-days-03"
     },
     {
-     "kind": "title",
-     "text": "Seven days",
-     "say": "بالأسبوع سبع أيّام: There are seven days in a week.",
-     "emoji": "7️⃣",
+     "set": "home",
+     "who": "mom",
+     "say": "بالأسبوع سبع أيّام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 9,
      "stop": {
-      "id": "g1en1-days-v2",
       "type": "choice",
-      "prompt": "How many days?",
+      "prompt": "There are ___ days in a week.",
       "options": [
        {
         "text": "seven"
        },
        {
-        "text": "five"
+        "text": "ten"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g1en1-days-f2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "There are seven days in a week.",
+        "hl": [
+         "seven",
+         "days"
+        ],
+        "m": "في الأسبوعِ سبعةُ أيّام.",
+        "e": "🗓️"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u5-01-days-04"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! يلّا نرتّب الأيّام.",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "home",
+     "who": "girl",
+     "say": "شو بيجي بعد Monday؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u5-01-days-05"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "بعد Monday بيجي Tuesday. وقبل Saturday بيجي Friday.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "📘",
+        "t": "Monday → Tuesday"
+       },
+       {
+        "e": "🕌",
+        "t": "Friday → Saturday"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "What day comes after Tuesday?",
+      "options": [
+       {
+        "text": "Wednesday"
+       },
+       {
+        "text": "Sunday"
+       }
+      ],
+      "answer": 0,
+      "id": "g1en1-days-f3"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u5-01-days-06"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وبأيّ أيّام منروح عالمدرسة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u5-01-days-07"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "بالأردن أوّل يوم مدرسة Sunday، والعطلة Friday و Saturday: the weekend.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "🕌 Friday is …",
+      "options": [
+       {
+        "text": "the weekend"
+       },
+       {
+        "text": "a school day"
+       }
+      ],
+      "answer": 0,
+      "id": "g1en1-days-f4"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🏫",
+        "t": "school day"
+       },
+       {
+        "e": "🏠",
+        "t": "weekend"
+       }
+      ],
+      "items": [
+       {
+        "e": "☀️",
+        "t": "Sunday",
+        "b": 0
+       },
+       {
+        "e": "📘",
+        "t": "Monday",
+        "b": 0
+       },
+       {
+        "e": "📗",
+        "t": "Tuesday",
+        "b": 0
+       },
+       {
+        "e": "📙",
+        "t": "Wednesday",
+        "b": 0
+       },
+       {
+        "e": "📕",
+        "t": "Thursday",
+        "b": 0
+       },
+       {
+        "e": "🕌",
+        "t": "Friday",
+        "b": 1
+       },
+       {
+        "e": "🎈",
+        "t": "Saturday",
+        "b": 1
+       }
+      ],
+      "title": "school day or weekend?"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u5-01-days-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "Good morning! Today is Sunday. أوّل يوم مدرسة بالأسبوع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "☀️",
+      "t": "Today is Sunday."
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u5-01-days-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يلّا نغنّي أغنية الأيّام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Sunday, Monday, Tuesday, Wednesday,",
+        "hl": [
+         "Sunday,"
+        ],
+        "e": "🗓️"
+       },
+       {
+        "t": "Thursday, Friday, Saturday!",
+        "hl": [
+         "Saturday!"
+        ],
+        "e": "🎈"
+       },
+       {
+        "t": "Seven days, seven days,",
+        "hl": [
+         "Seven"
+        ],
+        "e": "7️⃣"
+       },
+       {
+        "t": "seven days in a week!",
+        "hl": [
+         "week!"
+        ],
+        "e": "🎵"
+       }
+      ],
+      "title": "♪ Days of the week"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u5-01-days-10"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "Seven days in a week! وبكرا Monday!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u5-01-days-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "Well done! بتعرفوا شو اليوم؟ قولوه بالإنجليزي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u5-01-days-12"
     }
    ]
   },
@@ -296,11 +797,27 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday",
-   "title": "Days of the week",
-   "emoji": "📅",
-   "say": "أيّام الأسبوع، بتبلّش من الأحد: Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday"
+   "type": "question",
+   "q": {
+    "type": "order",
+    "id": "g1en1-days-p1",
+    "prompt": "Put the days in order.",
+    "items": [
+     "Wednesday",
+     "Thursday",
+     "Friday",
+     "Saturday"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1en1-days-p2",
+    "prompt": "Friday is the weekend in Jordan.",
+    "answer": true
+   }
   },
   {
    "type": "question",
@@ -434,13 +951,6 @@
    ]
   },
   {
-   "type": "say",
-   "text": "♪ Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday! Seven days, seven days, seven days in a week! ♪",
-   "title": "Listen and sing",
-   "emoji": "🎵",
-   "say": "يلّا نغنّي أغنية الأيّام: Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday! Seven days, seven days, seven days in a week!"
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -456,12 +966,6 @@
     "answer": 0,
     "id": "g1en1-days-seven"
    }
-  },
-  {
-   "type": "say",
-   "text": "ممتاز! بتعرف شو اليوم؟ قولها بالإنجليزي.",
-   "title": "Well done!",
-   "emoji": "🏆"
   },
   {
    "type": "say",
@@ -590,5 +1094,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

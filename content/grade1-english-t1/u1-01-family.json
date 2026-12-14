@@ -14,67 +14,377 @@
    "emoji": "👨‍👩‍👧‍👦"
   },
   {
-   "type": "anim",
-   "title": "Video: What's your name?",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: شو اسمك؟",
+   "shots": [
     {
-     "kind": "title",
-     "text": "Hello!",
-     "say": "بالإنجليزي لما بدنا نعرف اسم حدا منسأل: What's your name?",
-     "emoji": "👋",
-     "dialect": "jo"
-    },
-    {
-     "kind": "title",
-     "text": "Malek",
-     "say": "Malek بيعرّف عن حاله: Hi! My name's Malek. I'm six. يعني اسمي مالك وعمري ستّ سنين.",
-     "emoji": "👦",
-     "stop": {
-      "id": "g1en1-fam1-v1",
-      "type": "choice",
-      "prompt": "How old is Malek?",
-      "options": [
-       {
-        "text": "six"
-       },
-       {
-        "text": "five"
-       }
-      ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "title",
-     "text": "Hala",
-     "say": "وأخته Hala بتقول: Hello! My name's Hala. I'm five. يعني عمرها خمس سنين.",
-     "emoji": "👧"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "Hello, children! بدّي أعرف أساميكم. What's your name?",
+     "cast": [
       {
-       "emoji": "👧",
-       "text": "girl"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "👦",
-       "text": "boy"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🐱",
-       "text": "cat"
-      },
-      {
-       "emoji": "🤝",
-       "text": "friend"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
       }
      ],
-     "say": "كلمات جديدة: Girl بنت، boy ولد، cat قطّة، friend صديق.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "❓",
+      "t": "What's your name?"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-01-family-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "My name's Sami!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "wave",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👦",
+      "t": "My name's Sami."
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-01-family-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "لنعرف اسم حدا منسأل: What's your name? والجواب: My name's … يعني اسمي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
      "stop": {
-      "id": "g1en1-fam1-v2",
       "type": "choice",
-      "prompt": "🤝 is …",
+      "prompt": "What's your name?",
+      "options": [
+       {
+        "text": "My name's Layan."
+       },
+       {
+        "text": "I'm six."
+       }
+      ],
+      "answer": 0,
+      "id": "g1en1-fam1-f1"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "What's your name?",
+        "hl": [
+         "What's",
+         "name?"
+        ],
+        "m": "ما اسمُك؟",
+        "e": "❓"
+       },
+       {
+        "t": "My name's Sami.",
+        "hl": [
+         "My",
+         "name's"
+        ],
+        "m": "اسمي سامي.",
+        "e": "👦"
+       },
+       {
+        "t": "My name's Layan.",
+        "hl": [
+         "My",
+         "name's"
+        ],
+        "m": "اسمي ليان.",
+        "e": "👧"
+       }
+      ],
+      "title": "What's your name?"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-01-family-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "And how old are you, Sami?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-01-family-04"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "I'm six! وليان كمان six، إحنا توأم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "6️⃣",
+      "t": "I'm six."
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-01-family-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "عن العمر منسأل: How old are you? يعني قدّيش عمرك؟ والجواب: I'm six.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "How old are you?",
+        "hl": [
+         "How",
+         "old"
+        ],
+        "m": "كم عمرُك؟",
+        "e": "🎂"
+       },
+       {
+        "t": "I'm six.",
+        "hl": [
+         "six."
+        ],
+        "m": "عمري ستُّ سنوات.",
+        "e": "6️⃣"
+       }
+      ],
+      "title": "How old are you?"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-01-family-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وبكتابنا Malek وأخته Hala بيعرّفوا عن حالهم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "How old is Hala?",
+      "options": [
+       {
+        "text": "five"
+       },
+       {
+        "text": "six"
+       }
+      ],
+      "answer": 0,
+      "id": "g1en1-fam1-f2"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "Hi! My name's Malek. I'm six."
+       },
+       {
+        "e": "👧",
+        "t": "Hello! My name's Hala. I'm five.",
+        "r": true
+       }
+      ],
+      "title": "Malek and Hala"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-01-family-07"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "Malek ولد: boy. و Hala بنت: girl، متلي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "👦",
+        "t": "boy"
+       },
+       {
+        "e": "👧",
+        "t": "girl"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-01-family-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "كلمات جديدة: girl بنت، boy ولد، cat قطّة، friend صاحب. وعن الناس منسأل Who's this؟ وعن الأشياء What's this؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "🤝 Bill is my …",
       "options": [
        {
         "text": "friend"
@@ -83,21 +393,210 @@
         "text": "cat"
        }
       ],
-      "answer": 0
-     }
+      "answer": 0,
+      "id": "g1en1-fam1-f3"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "👧",
+        "w": "girl",
+        "m": "بنت"
+       },
+       {
+        "e": "👦",
+        "w": "boy",
+        "m": "ولد"
+       },
+       {
+        "e": "🐱",
+        "w": "cat",
+        "m": "قطّة"
+       },
+       {
+        "e": "🤝",
+        "w": "friend",
+        "m": "صديق"
+       }
+      ],
+      "title": "new words"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-01-family-09"
     },
     {
-     "kind": "title",
-     "text": "Friends",
+     "set": "class",
+     "who": "teacher",
      "say": "Malek بيقول: Bill and Ann are my friends. يعني بيل وآن أصحابي.",
-     "emoji": "🤝"
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🤝",
+      "t": "Bill and Ann are my friends."
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-01-family-10"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! هلأ دورك، جاوب: What's your name?",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "class",
+     "who": "teacher",
+     "say": "يلّا نصنّف: boy ولّا girl؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "👧🏼 Ann is a …",
+      "options": [
+       {
+        "text": "girl"
+       },
+       {
+        "text": "boy"
+       }
+      ],
+      "answer": 0,
+      "id": "g1en1-fam1-f4"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "👦",
+        "t": "boy"
+       },
+       {
+        "e": "👧",
+        "t": "girl"
+       }
+      ],
+      "items": [
+       {
+        "e": "👦",
+        "t": "Malek",
+        "b": 0
+       },
+       {
+        "e": "👧",
+        "t": "Hala",
+        "b": 1
+       },
+       {
+        "e": "👦🏼",
+        "t": "Bill",
+        "b": 0
+       },
+       {
+        "e": "👧🏼",
+        "t": "Ann",
+        "b": 1
+       },
+       {
+        "e": "🧒",
+        "t": "Sami",
+        "b": 0
+       },
+       {
+        "e": "👧🏽",
+        "t": "Layan",
+        "b": 1
+       }
+      ],
+      "title": "boy or girl?"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-01-family-11"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "Hello! What's your name? How old are you?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "wave",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-01-family-12"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو! كل واحد يسأل اللي جنبه: What's your name? How old are you?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g1-english-t1-u1-01-family-13"
     }
    ]
   },
@@ -266,11 +765,35 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "girl 👧   boy 👦   cat 🐱   friend 🤝",
-   "title": "New words",
-   "emoji": "📖",
-   "say": "كلمات جديدة: girl يعني بنت، boy يعني ولد، cat يعني قطّة، friend يعني صديق."
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g1en1-fam1-p1",
+    "prompt": "Choose the word.",
+    "sentence": "How old are you? I'm ___. 6️⃣",
+    "options": [
+     "six",
+     "five"
+    ],
+    "answer": 0
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🤝 Bill and Ann are my …",
+    "options": [
+     {
+      "text": "friends"
+     },
+     {
+      "text": "cats"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en1-fam1-p2"
+   }
   },
   {
    "type": "question",
@@ -322,13 +845,6 @@
     "answer": 0,
     "id": "g1en1-fam1-cat"
    }
-  },
-  {
-   "type": "say",
-   "text": "What's your name? — My name's Malek.\nHow old are you? — I'm six.",
-   "title": "My name's … I'm …",
-   "emoji": "🗣️",
-   "say": "لما بدّي أسأل عن الاسم بقول: What's your name? والجواب: My name's Malek. وعن العمر: How old are you? والجواب: I'm six."
   },
   {
    "type": "question",
@@ -456,12 +972,6 @@
   },
   {
    "type": "say",
-   "text": "ممتاز! هلأ اسأل صاحبك: What's your name? و How old are you?",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -474,6 +984,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g1-english-t1-u1-01-family-pop0",
     "rounds": [
+     {
+      "q": "🤝 Bill and Ann are my …",
+      "options": [
+       "friends",
+       "cats"
+      ],
+      "answer": 0
+     },
      {
       "q": "👧 Who's this?",
       "options": [
@@ -505,73 +1023,9 @@
        "I'm six."
       ],
       "answer": 0
-     },
-     {
-      "q": "How old are you?",
-      "options": [
-       "I'm six.",
-       "My name's Bill."
-      ],
-      "answer": 0
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g1-english-t1-u1-01-family-spell1",
-    "lang": "en",
-    "words": [
-     {
-      "w": "girl",
-      "e": "👧"
-     },
-     {
-      "w": "boy",
-      "e": "👦"
-     },
-     {
-      "w": "cat",
-      "e": "🐱"
-     },
-     {
-      "w": "friend",
-      "e": "🤝"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
-    "type": "sayit",
-    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g1-english-t1-u1-01-family-sayit2",
-    "lang": "en",
-    "items": [
-     {
-      "t": "girl",
-      "e": "👧"
-     },
-     {
-      "t": "boy",
-      "e": "👦"
-     },
-     {
-      "t": "cat",
-      "e": "🐱"
-     },
-     {
-      "t": "friend",
-      "e": "🤝"
-     }
-    ],
-    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {
@@ -643,5 +1097,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

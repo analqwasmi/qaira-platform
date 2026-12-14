@@ -14,65 +14,429 @@
    "audio": "/lessons/1-math/g1t1/m0815.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: مراجعة مقارنة الأعداد وترتيبها",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: مسابقة الحديقة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "مراجعة الوحدة 2",
-     "say": "يلّا نراجع الوحدة الثانية!",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0816.mp3"
-    },
-    {
-     "kind": "line",
-     "min": 0,
-     "max": 10,
-     "start": 0,
-     "jumps": [
-      2,
-      2,
-      2,
-      2,
-      2
-     ],
-     "say": "العدُّ القفزيّ بالاثنينات: اثنان، أربعة، ستّة، ثمانية، عشرة.",
-     "dur": 6.5,
-     "audio": "/lessons/1-math/g1t1/m0817.mp3"
-    },
-    {
-     "kind": "cmp",
-     "a": 52,
-     "b": 47,
-     "emoji": "🟩",
-     "say": "اثنان وخمسون أكبرُ من سبعةٍ وأربعين.",
-     "dur": 27.75,
-     "audio": "/lessons/1-math/g1t1/m0818.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "park",
+     "who": "dad",
+     "say": "مسابقة مراجعة بالحديقة! كل جواب صح إله نجمة.",
+     "cast": [
       {
-       "text": "36"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "text": "78"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "text": "96"
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
       }
      ],
-     "say": "ترتيبٌ تصاعديّ: ستّةٌ وثلاثون، ثمانيةٌ وسبعون، ستّةٌ وتسعون.",
-     "audio": "/lessons/1-math/g1t1/m0819.mp3"
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "⭐",
+      "t": "مُسابَقَةٌ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u2-08-unit-test-01"
     },
     {
-     "kind": "title",
-     "text": "جاهز؟",
-     "say": "يلّا على الاختبار!",
-     "emoji": "💪",
+     "set": "park",
+     "who": "dad",
+     "say": "أوّل سؤال: عدّوا بالاتنين لعشرة. اتنين، أربعة، ستّة، تمانية، عشرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 8,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "line",
+       "min": 0,
+       "max": 10,
+       "start": 0,
+       "jumps": [
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "text": "2 ، 4 ، 6 ، 8 ، 10"
+      },
+      "pal": 0
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0583.mp3"
+     "id": "fm-g1-math-t1-u2-08-unit-test-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "وبالعشرات: عشرة، عشرين، تلاتين…",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "10 ، 20 ، 30 ، …",
+      "options": [
+       {
+        "text": "40"
+       },
+       {
+        "text": "31"
+       },
+       {
+        "text": "35"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u2-08-unit-test-f1"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u2-08-unit-test-03"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "جمعت 34 حبّة بلّوط، وسامي 38. مين أكتر؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🌰",
+        "t": "34"
+       },
+       {
+        "e": "🌰",
+        "t": "38"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u2-08-unit-test-04"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "العشرات متساوية، والآحاد تمانية أكبر من أربعة: أنا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "34 ؟ 38",
+      "options": [
+       {
+        "text": "<"
+       },
+       {
+        "text": ">"
+       },
+       {
+        "text": "="
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u2-08-unit-test-f2"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u2-08-unit-test-05"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "رتّبوا هالأعداد من الأكبر للأصغر: 89، 65، 90.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🃏",
+        "t": "89"
+       },
+       {
+        "e": "🃏",
+        "t": "65"
+       },
+       {
+        "e": "🃏",
+        "t": "90"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u2-08-unit-test-06"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "تسعين، بعدين تسعة وتمانين، بعدين خمسة وستّين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أكبرُ عدد: 89 ، 65 ، 90",
+      "options": [
+       {
+        "text": "90"
+       },
+       {
+        "text": "89"
+       },
+       {
+        "text": "65"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u2-08-unit-test-f3"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u2-08-unit-test-07"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "والعدد التالي لـ57؟ تمانية وخمسين! والسابق ستّة وخمسين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔢",
+      "t": "56 ، 57 ، 58"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u2-08-unit-test-08"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "وآخر سؤال: كم ورقة على الغصن تقريباً؟ منحوّط عشرة ومنقدّر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍃",
+      "t": "كم تقريباً؟"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u2-08-unit-test-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو! بالوحدة التانية تعلّمنا: العدّ لقدّام ولورا، والعدّ القفزي، والسابق والتالي، والمقارنة، والترتيب، والتقدير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dur": 14,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "2 ، 4 ، 6 · 5 ، 10 ، 15 · 10 ، 20 ، 30",
+       "أُقارِنُ الْعَشَراتِ ثُمَّ الْآحادَ",
+       "التّالي +1 · السّابِقُ −1"
+      ],
+      "e": "🏆"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u2-08-unit-test-10"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وجاهزين لاختبار نهاية الوحدة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u2-08-unit-test-11"
     }
    ]
   },
@@ -644,14 +1008,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: مشروع الوحدة «نماذج الأعداد»: اصنعا معاً طبق العدّ القفزي من طبق ورقيّ ومشابك، وخطّ أعداد من ملاقط خشبية، واستعملاهما للعدّ القفزي والعدد السابق والتالي.",
    "audio": "/lessons/1-math/g1t1/m0837.mp3"
-  },
-  {
-   "type": "say",
-   "text": "مبروك! أنهيت الوحدة الثانية. الوحدة الجاية: الجمع! ➕",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0838.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

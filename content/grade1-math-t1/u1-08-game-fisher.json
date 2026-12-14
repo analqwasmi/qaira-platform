@@ -14,31 +14,431 @@
    "audio": "/lessons/1-math/g1t1/m0563.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: أساعد الصيّاد",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: أساعد الصيّاد",
+   "shots": [
     {
-     "kind": "title",
-     "text": "أساعد الصيّاد",
-     "say": "في البحيرة سمكاتٌ ملوّنة، على كلِّ سمكةٍ سؤال.",
-     "emoji": "🎣",
+     "set": "class",
+     "who": "teacher",
+     "say": "اليوم منلعب «أساعد الصيّاد»! بالبحيرة سمكات ملوّنة، وعلى كل سمكة سؤال.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 9,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "🎣 أُساعِدُ الصَّيّادَ",
+       "🐟 عَلى كُلِّ سَمَكَةٍ سُؤالٌ"
+      ],
+      "e": "🎣"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0564.mp3"
+     "id": "fm-g1-math-t1-u1-08-game-fisher-01"
     },
     {
-     "kind": "title",
-     "text": "ارمِ حجر النرد!",
-     "say": "نرمي حجرَ النرد، ونحلُّ سؤالَ السمكةِ التي تحملُ رقمَه.",
-     "emoji": "🎲",
-     "audio": "/lessons/1-math/g1t1/m0565.mp3"
+     "set": "class",
+     "who": "teacher",
+     "say": "منرمي النرد، ومنحلّ سؤال السمكة اللي عليها نفس الرقم. إذا جاوبنا صح، منصطادها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 10,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "🎲 أَرْمي حَجَرَ النَّرْدِ",
+       "🐟 أَحُلُّ سُؤالَ السَّمَكَةِ"
+      ],
+      "e": "🎲"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-08-game-fisher-02"
     },
     {
-     "kind": "title",
-     "text": "يلّا نصطاد!",
-     "say": "يلّا نصطاد!",
-     "emoji": "🎉",
+     "set": "class",
+     "who": "boy",
+     "say": "رميت: تلاتة! السمكة تلاتة بتسأل: كم عشرة في 63؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐟",
+      "t": "كم عشرة في 63؟"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0566.mp3"
+     "id": "fm-g1-math-t1-u1-08-game-fisher-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "63: ستّ أعمدة، وتلات مكعّبات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 7,
+     "stop": {
+      "type": "choice",
+      "prompt": "كم عشرةً في 63؟",
+      "options": [
+       {
+        "text": "6"
+       },
+       {
+        "text": "3"
+       },
+       {
+        "text": "60"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u1-08-game-fisher-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "blocks",
+       "n": 63
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-08-game-fisher-04"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "دوري: خمسة! السمكة بتقول: اقرأ 85.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐠",
+      "t": "85"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-08-game-fisher-05"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "الآحاد أوّل: خمسة وتمانين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كيف نقرأُ العدد 85؟",
+      "options": [
+       {
+        "text": "خمسة وثمانون"
+       },
+       {
+        "text": "ثمانية وخمسون"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u1-08-game-fisher-f2"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-08-game-fisher-06"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "رميت واحد: اكتب العدد اللي بيمثّله النموذج.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐡",
+      "t": "؟"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-08-game-fisher-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شوفوا النموذج: أربع أعمدة، وسبع مكعّبات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 8,
+     "stop": {
+      "type": "choice",
+      "prompt": "ما العددُ الذي يمثّلُه النموذج؟",
+      "options": [
+       {
+        "text": "47"
+       },
+       {
+        "text": "74"
+       },
+       {
+        "text": "11"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u1-08-game-fisher-f3"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "blocks",
+       "n": 47
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-08-game-fisher-08"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "السمكة ستّة: كم آحاد في 29؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐟",
+      "t": "29"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "كم آحاداً في 29؟",
+      "options": [
+       {
+        "text": "9"
+       },
+       {
+        "text": "2"
+       },
+       {
+        "text": "29"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u1-08-game-fisher-f4"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-08-game-fisher-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو يا صيّادين! تذكّروا: العشرات أعمدة، والآحاد مكعّبات، ومنقرأ الآحاد أوّل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 9,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "▮ عَشَراتٌ · ▪ آحادٌ",
+       "أَقْرَأُ الْآحادَ ثُمَّ الْعَشَراتِ"
+      ],
+      "e": "🏆"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-08-game-fisher-10"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "صدنا كل السمك! يلّا نلعب كمان مرّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-08-game-fisher-11"
     }
    ]
   },
@@ -314,14 +714,7 @@
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "اصطدتَ السمكاتِ كلَّها! برافو عليك يا صيّاد.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🏆",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0576.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

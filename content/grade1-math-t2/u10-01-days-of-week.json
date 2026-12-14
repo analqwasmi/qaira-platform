@@ -14,56 +14,495 @@
    "audio": "/lessons/1-math/g1t2/n0775.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: أيّام الأسبوع",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: يوم الجمعة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "يوم الجمعة",
-     "say": "في أيِّ الأيّامِ أذهبُ معَ والدي إلى صلاةِ الجمعة؟ في يومِ الجمعة!",
-     "emoji": "🕌",
+     "set": "home",
+     "who": "dad",
+     "say": "اليوم الجمعة. يلّا نروح على صلاة الجمعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🕌",
+      "t": "يَوْمُ الْجُمُعَةِ"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0776.mp3"
+     "id": "fm-g1-math-t2-u10-01-days-of-week-01"
     },
     {
-     "kind": "title",
-     "text": "السبت · الأحد · الإثنين · الثلاثاء\nالأربعاء · الخميس · الجمعة",
-     "say": "يتكوّنُ الأسبوعُ من سبعةِ أيّام: السبت، الأحد، الإثنين، الثلاثاء، الأربعاء، الخميس، الجمعة.",
-     "dur": 9,
-     "emoji": "📅",
-     "audio": "/lessons/1-math/g1t2/n0777.mp3"
+     "set": "home",
+     "who": "boy",
+     "say": "وبكرا شو اليوم يا بابا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-01-days-of-week-02"
     },
     {
-     "kind": "title",
-     "text": "أمس · اليوم · غداً",
-     "say": "إذا كانَ اليومُ هو الثلاثاء، فيومُ أمسِ الإثنين، ويومُ غدٍ الأربعاء.",
+     "set": "class",
+     "who": "teacher",
+     "say": "الأسبوع فيه 7 أيّام. منبلّش بيوم السبت.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "السَّبْتُ · الْأَحَدُ · الْإِثْنَيْنِ · الثُّلاثاءُ",
+       "الْأَرْبِعاءُ · الْخَميسُ · الْجُمُعَةُ"
+      ],
+      "e": "📅"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-01-days-of-week-03"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "عدّيتهم: واحد، اتنين… سبعة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-01-days-of-week-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صحّ! كم يوم بالأسبوع؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
      "stop": {
-      "id": "g1ma2-week-v1",
       "type": "choice",
-      "prompt": "إذا كان اليومُ الثلاثاء، فغداً…",
+      "prompt": "كَمْ يَوْماً في الْأُسْبوعِ؟",
       "options": [
        {
-        "text": "الأربعاء",
-        "audio": "/lessons/1-math/g1t2/n0781.mp3"
+        "text": "7"
        },
        {
-        "text": "الإثنين",
-        "audio": "/lessons/1-math/g1t2/n0782.mp3"
+        "text": "5"
+       },
+       {
+        "text": "10"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-math/g1t2/n0780.mp3"
+      "id": "g1ma2-u10-01-days-of-week-f1"
      },
-     "emoji": "⬅️ ⬆️ ➡️",
-     "audio": "/lessons/1-math/g1t2/n0778.mp3"
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "في الْأُسْبوعِ 7 أَيّامٍ"
+      ],
+      "e": "7️⃣"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-01-days-of-week-05"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! صرت تعرف أيّام الأسبوع.",
-     "emoji": "🌟",
+     "set": "class",
+     "who": "teacher",
+     "say": "إذا اليوم الثلاثاء: أمس كان الإثنين، وبكرا الأربعاء.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "إِذا كانَ الْيَوْمُ الثُّلاثاءَ، فَغَداً…",
+      "options": [
+       {
+        "text": "الْأَرْبِعاءُ"
+       },
+       {
+        "text": "الْإِثْنَيْنِ"
+       },
+       {
+        "text": "الْخَميسُ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-u10-01-days-of-week-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أَمْسِ: الْإِثْنَيْنِ",
+       "الْيَوْمَ: الثُّلاثاءُ",
+       "غَداً: الْأَرْبِعاءُ"
+      ],
+      "e": "⬅️"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0779.mp3"
+     "id": "fm-g1-math-t2-u10-01-days-of-week-06"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "وبعد الجمعة، آخر يوم، منرجع للسبت!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 410,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-01-days-of-week-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "عيلة زيد طلعوا رحلة يوم الخميس، 4 أيّام. منعدّ: الخميس، الجمعة، السبت، الأحد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 11,
+     "stop": {
+      "type": "choice",
+      "prompt": "بَدَأَتِ الرِّحْلَةُ الْخَميسَ وَاسْتَمَرَّتْ 4 أَيّامٍ. عادَتِ الْعائِلَةُ يَوْمَ…",
+      "options": [
+       {
+        "text": "الْإِثْنَيْنِ"
+       },
+       {
+        "text": "الْأَحَدِ"
+       },
+       {
+        "text": "السَّبْتِ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-u10-01-days-of-week-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الْخَميسُ · الْجُمُعَةُ · السَّبْتُ · الْأَحَدُ",
+       "رَجَعوا يَوْمَ الْإِثْنَيْنِ"
+      ],
+      "e": "🚗"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-01-days-of-week-08"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وإذا اليوم الأربعاء، أمس الثلاثاء، وبكرا الخميس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-01-days-of-week-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ومنقدر نعدّ الأيّام من أيّ يوم. من الإثنين: الإثنين، الثلاثاء، الأربعاء، الخميس، الجمعة، السبت، الأحد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 12,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الْإِثْنَيْنِ · الثُّلاثاءُ · الْأَرْبِعاءُ · الْخَميسُ",
+       "الْجُمُعَةُ · السَّبْتُ · الْأَحَدُ"
+      ],
+      "e": "🔁"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-01-days-of-week-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: 7 أيّام، من السبت للجمعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "في الْأُسْبوعِ 7 أَيّامٍ",
+       "أَوَّلُها السَّبْتُ، وَآخِرُها الْجُمُعَةُ"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-01-days-of-week-11"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بابا! اليوم الجمعة، يعني بكرا السبت.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-01-days-of-week-12"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "صحّ! وأمس كان الخميس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "cheer"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-01-days-of-week-13"
     }
    ]
   },
@@ -270,10 +709,35 @@
   },
   {
    "type": "say",
-   "text": "في أيِّ الأيّامِ أذهبُ معَ والدي إلى صلاةِ الجمعة؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🕌",
-   "audio": "/lessons/1-math/g1t2/n0783.mp3"
+   "title": "أَيّامُ الْأُسْبوعِ",
+   "text": "السَّبْتُ، الْأَحَدُ، الْإِثْنَيْنِ، الثُّلاثاءُ، الْأَرْبِعاءُ، الْخَميسُ، الْجُمُعَةُ.",
+   "emoji": "📅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أَصِلُ: ما الْيَوْمُ الَّذي بَعْدَهُ؟",
+    "pairs": [
+     [
+      "السَّبْتُ",
+      "الْأَحَدُ"
+     ],
+     [
+      "الْإِثْنَيْنِ",
+      "الثُّلاثاءُ"
+     ],
+     [
+      "الْخَميسُ",
+      "الْجُمُعَةُ"
+     ],
+     [
+      "الْجُمُعَةُ",
+      "السَّبْتُ"
+     ]
+    ],
+    "id": "g1ma2-u10-01-days-of-week-p1"
+   }
   },
   {
    "type": "question",
@@ -300,14 +764,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "يتكوّنُ الأسبوعُ من 7 أيّام: السبت، الأحد، الإثنين، الثلاثاء، الأربعاء، الخميس، الجمعة. إذا كانَ اليومُ الثلاثاء، فأمسِ الإثنين، وغداً الأربعاء.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "يتكوّنُ الأسبوعُ من سبعةِ أيّام: السبت، الأحد، الإثنين، الثلاثاء، الأربعاء، الخميس، الجمعة. إذا كانَ اليومُ الثلاثاء، فيومُ أمسِ الإثنين، ويومُ غدٍ الأربعاء.",
-   "audio": "/lessons/1-math/g1t2/n0787.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "number",
@@ -332,13 +788,6 @@
     "id": "g1ma2-week-learn-2",
     "audio": "/lessons/1-math/g1t2/n0789.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "أذكرُ أيّامَ الأسبوعِ مرتّبةً بدءاً بيومِ السبت.",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "audio": "/lessons/1-math/g1t2/n0790.mp3"
   },
   {
    "type": "say",
@@ -542,14 +991,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n0030.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -609,6 +1050,33 @@
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-math-t2-u10-01-days-of-week-memory1",
+    "pairs": [
+     [
+      "السَّبْتُ",
+      "الْأَحَدُ"
+     ],
+     [
+      "الْإِثْنَيْنِ",
+      "الثُّلاثاءُ"
+     ],
+     [
+      "الْخَميسُ",
+      "الْجُمُعَةُ"
+     ],
+     [
+      "الْجُمُعَةُ",
+      "السَّبْتُ"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
    }
   },
   {
@@ -683,14 +1151,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: اذكر أمام طفلك أحد أيّام الأسبوع، واطلب إليه ذكر بقيّة الأيّام بدءاً بذلك اليوم. وغنّيا معاً أغنية أيّام الأسبوع.",
    "audio": "/lessons/1-math/g1t2/n0807.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تعرف أيّام الأسبوع بالترتيب.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n0808.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

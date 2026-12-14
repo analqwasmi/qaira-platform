@@ -10,101 +10,485 @@
  "steps": [
   {
    "type": "say",
-   "text": "أهلاً! May وأصحابها بحديقة الحيوانات مع الحارس. يلّا نسمع.",
+   "text": "أهلاً! ليان وسامي بحديقة الحيوانات مع الحارس. يلّا نشوف.",
    "title": "Story time",
    "emoji": "🦎"
   },
   {
-   "type": "anim",
-   "title": "Video: At the zoo story",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: سطلُ الحارس الأحمر",
+   "shots": [
     {
-     "kind": "title",
-     "text": "At the zoo",
-     "say": "May و Tom بحديقة الحيوانات: May and Tom are at the zoo!",
-     "emoji": "🦎",
-     "dialect": "jo"
+     "set": "park",
+     "who": "dad",
+     "say": "رجعنا عحديقة الحيوانات، ومعنا الحارس. شوفوا! The zookeeper has got a red bucket.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🪣",
+      "t": "a red bucket"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u7-02-story-01"
     },
     {
-     "kind": "title",
-     "text": "A snake",
-     "say": "شوف! أفعى طويلة وخضرا: Look! A long green snake!",
-     "emoji": "🐍"
-    },
-    {
-     "kind": "title",
-     "text": "They're lizards",
-     "say": "شو هدول؟ What are these? هدول سحالي: They're lizards!",
-     "emoji": "🦎",
+     "set": "park",
+     "who": "boy",
+     "say": "Look! A snake! It's long and green.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐍",
+      "t": "It's long and green."
+     },
      "stop": {
-      "id": "g1en2-an2-v1",
+      "type": "choice",
+      "prompt": "What has the zookeeper got?",
+      "options": [
+       {
+        "text": "a red bucket"
+       },
+       {
+        "text": "a bag"
+       }
+      ],
+      "answer": 0,
+      "id": "g1en2-an2-f1"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u7-02-story-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "ليان شافت حيوانات صغار عالصخرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 8,
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "What are these?"
+       },
+       {
+        "e": "🧑‍🌾",
+        "t": "They're lizards!",
+        "r": true
+       }
+      ],
+      "title": "What are these?"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u7-02-story-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "والحارس بيعطي الضفادع مي نظيفة. The zookeeper gives the frogs fresh water.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💧🐸",
+      "t": "fresh water"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u7-02-story-04"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "وسامي شاف شي ثاني بالزاوية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 10,
+     "stop": {
       "type": "choice",
       "prompt": "🦎🦎 What are these?",
       "options": [
        {
-        "text": "They're lizards.",
-        "audio": "/lessons/1-english/g1t2/e0353.mp3"
+        "text": "They're lizards."
        },
        {
-        "text": "They're snakes.",
-        "audio": "/lessons/1-english/g1t2/e0354.mp3"
+        "text": "They're frogs."
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-english/g1t2/e0352.mp3"
-     }
+      "id": "g1en2-an2-f2"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "What are these?"
+       },
+       {
+        "e": "🧑‍🌾",
+        "t": "They're spiders! We look after animals.",
+        "r": true
+       }
+      ],
+      "title": "What are these?"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u7-02-story-05"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "park",
+     "who": "dad",
+     "say": "الحيوانات الجديدة: frog ضفدع، lizard سحلية، snake أفعى، و spider عنكبوت.",
+     "cast": [
       {
-       "emoji": "🐸",
-       "text": "frog"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🦎",
-       "text": "lizard"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🐍",
-       "text": "snake"
-      },
-      {
-       "emoji": "🕷️",
-       "text": "spider"
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
       }
      ],
-     "say": "الحيوانات الجديدة: Frog ضفدع، lizard سحلية، snake أفعى، spider عنكبوت.",
+     "dur": 14,
      "stop": {
-      "id": "g1en2-an2-v2",
       "type": "choice",
       "prompt": "🕷️ What's this?",
       "options": [
        {
-        "text": "spider",
-        "audio": "/lessons/1-english/g1t2/e0357.mp3"
+        "text": "spider"
        },
        {
-        "text": "frog",
-        "audio": "/lessons/1-english/g1t2/e0358.mp3"
+        "text": "frog"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-english/g1t2/e0356.mp3"
-     }
+      "id": "g1en2-an2-f3"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🐸",
+        "w": "frog",
+        "m": "ضفدع"
+       },
+       {
+        "e": "🦎",
+        "w": "lizard",
+        "m": "سحلية"
+       },
+       {
+        "e": "🐍",
+        "w": "snake",
+        "m": "أفعى"
+       },
+       {
+        "e": "🕷️",
+        "w": "spider",
+        "m": "عنكبوت"
+       }
+      ],
+      "title": "new words"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u7-02-story-06"
     },
     {
-     "kind": "title",
-     "text": "Look after animals",
-     "say": "إحنا بنعتني بالحيوانات: We look after animals.",
-     "emoji": "💚"
+     "set": "park",
+     "who": "dad",
+     "say": "What are these? يعني شو هدول؟ والجواب They're.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "🐸🐸 ___ are these?",
+      "options": [
+       {
+        "text": "What"
+       },
+       {
+        "text": "Where"
+       }
+      ],
+      "answer": 0,
+      "id": "g1en2-an2-f4"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "What are these?",
+        "hl": [
+         "What",
+         "these?"
+        ],
+        "m": "ما هذه؟",
+        "e": "🐸🐸"
+       },
+       {
+        "t": "They're frogs.",
+        "hl": [
+         "They're"
+        ],
+        "m": "إنّها ضفادع.",
+        "e": "🐸"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u7-02-story-07"
     },
     {
-     "kind": "title",
-     "text": "Well done!",
-     "say": "شاطر! Well done! يلّا نغنّي.",
-     "emoji": "🎉",
-     "dialect": "jo"
+     "set": "park",
+     "who": "dad",
+     "say": "والعبرة: منعتني بالحيوانات، منعطيها أكل ومي، ومنكون لطيفين معها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "fork",
+      "a": "✅ Yes",
+      "b": "❌ No",
+      "items": [
+       {
+        "e": "💧",
+        "t": "Give them water.",
+        "k": 0
+       },
+       {
+        "e": "😠",
+        "t": "Shout at them.",
+        "k": 1
+       },
+       {
+        "e": "🥕",
+        "t": "Give them food.",
+        "k": 0
+       },
+       {
+        "e": "💚",
+        "t": "Be kind.",
+        "k": 0
+       }
+      ],
+      "title": "Look after animals"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u7-02-story-08"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "وغنّينا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "What are these? What are these?",
+        "hl": [
+         "What",
+         "these?"
+        ],
+        "e": "🎵"
+       },
+       {
+        "t": "They're spiders, spiders, one, two, three!",
+        "hl": [
+         "They're",
+         "spiders,"
+        ],
+        "e": "🕷️"
+       }
+      ],
+      "title": "♪ What are these?"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u7-02-story-09"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "Look after animals! منكون لطيفين مع الحيوانات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "💚",
+      "t": "Look after animals!"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-english-t2-u7-02-story-10"
     }
    ]
   },
@@ -273,11 +657,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "1. May and Tom are at the zoo. The zookeeper has got a red bucket.\n2. Look! A snake! It's long and green.\n3. What are these? They're lizards!\n4. The zookeeper gives the frogs fresh water.\n5. What are these? They're spiders! We look after animals.",
-   "title": "At the zoo",
-   "emoji": "🐍",
-   "say": "اسمع القصّة بالإنجليزي، والصور بتساعدك تفهم: 1. May and Tom are at the zoo. The zookeeper has got a red bucket. 2. Look! A snake! It's long and green. 3. What are these? They're lizards! 4. The zookeeper gives the frogs fresh water. 5. What are these? They're spiders! We look after animals."
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1en2-an2-p1",
+    "prompt": "The zookeeper gives the frogs fresh water.",
+    "answer": true
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🐍 The snake is …",
+    "options": [
+     {
+      "text": "long and green"
+     },
+     {
+      "text": "small and red"
+     }
+    ],
+    "answer": 0,
+    "id": "g1en2-an2-p2"
+   }
   },
   {
    "type": "question",
@@ -320,19 +723,6 @@
     "id": "g1en2-an2-these",
     "audio": "/lessons/1-english/g1t2/e0352.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "العبرة: اعتني بالحيوانات، أعطيها أكل وميّ وخلّيك لطيف معها. بالإنجليزي: Look after animals!",
-   "title": "Look after animals",
-   "emoji": "💚"
-  },
-  {
-   "type": "say",
-   "text": "frog 🐸   lizard 🦎   snake 🐍   spider 🕷️\nWhat are these? They're frogs.",
-   "title": "New words",
-   "emoji": "📖",
-   "say": "حيوانات جديدة: frog ضفدع، lizard سحلية، snake أفعى، spider عنكبوت. وبنسأل: What are these? يعني شو هدول؟ والجواب: They're frogs."
   },
   {
    "type": "question",
@@ -416,19 +806,6 @@
   },
   {
    "type": "say",
-   "text": "♪ What are these? What are these? They're spiders, spiders, one, two, three! ♪",
-   "title": "Listen and sing",
-   "emoji": "🎵",
-   "say": "يلّا نغنّي: What are these? What are these? They're spiders, spiders, one, two, three!"
-  },
-  {
-   "type": "say",
-   "text": "برافو! خلّيك لطيف مع الحيوانات.",
-   "title": "Well done!",
-   "emoji": "🎉"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -441,6 +818,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g1-english-t2-u7-02-story-pop0",
     "rounds": [
+     {
+      "q": "🐍 The snake is …",
+      "options": [
+       "long and green",
+       "small and red"
+      ],
+      "answer": 0
+     },
      {
       "q": "What has the zookeeper got?",
       "options": [
@@ -472,14 +857,6 @@
        "spider"
       ],
       "answer": 0
-     },
-     {
-      "q": "🕷️ What's this?",
-      "options": [
-       "spider",
-       "frog"
-      ],
-      "answer": 0
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
@@ -488,54 +865,18 @@
   {
    "type": "question",
    "q": {
-    "type": "spell",
-    "prompt": "أبني الكلمةَ من حروفِها",
-    "id": "gm-g1-english-t2-u7-02-story-spell1",
-    "lang": "en",
-    "words": [
-     {
-      "w": "frog",
-      "e": "🐸"
-     },
-     {
-      "w": "lizard",
-      "e": "🦎"
-     },
-     {
-      "w": "snake",
-      "e": "🐍"
-     },
-     {
-      "w": "spider",
-      "e": "🕷️"
-     }
-    ],
-    "audio": "/lessons/voice/539849fb50e8c4.mp3"
-   }
-  },
-  {
-   "type": "question",
-   "q": {
     "type": "sayit",
     "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
-    "id": "gm-g1-english-t2-u7-02-story-sayit2",
+    "id": "gm-g1-english-t2-u7-02-story-sayit1",
     "lang": "en",
     "items": [
      {
-      "t": "frog",
-      "e": "🐸"
+      "t": "a red bucket",
+      "e": "🪣"
      },
      {
-      "t": "lizard",
-      "e": "🦎"
-     },
-     {
-      "t": "snake",
-      "e": "🐍"
-     },
-     {
-      "t": "spider",
-      "e": "🕷️"
+      "t": "a bag",
+      "e": "🎒"
      }
     ],
     "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
@@ -623,5 +964,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

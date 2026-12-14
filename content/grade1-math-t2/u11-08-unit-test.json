@@ -14,85 +14,547 @@
    "audio": "/lessons/1-math/g1t2/n1298.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: مراجعة القياس",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: نهاية السنة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "مراجعة الوحدة 11",
-     "say": "يلّا نراجع الوحدة الأخيرة!",
-     "emoji": "🎬",
+     "set": "home",
+     "who": "mom",
+     "say": "آخر يوم بالسنة! منحضّر حفلة صغيرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎉",
+      "t": "نِهايَةُ السَّنَةِ"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n1299.mp3"
+     "id": "fm-g1-math-t2-u11-08-unit-test-01"
     },
     {
-     "kind": "measure",
-     "measure": {
-      "kind": "len",
-      "items": [
-       {
-        "e": "✏️",
-        "v": 6,
-        "t": "الطويل"
-       },
-       {
-        "e": "✏️",
-        "v": 3,
-        "t": "القصير"
-       }
-      ]
-     },
-     "say": "الطول: الأطولُ والأقصر.",
-     "dur": 4,
-     "audio": "/lessons/1-math/g1t2/n1300.mp3"
-    },
-    {
-     "kind": "measure",
-     "measure": {
-      "kind": "mass",
-      "items": [
-       {
-        "e": "🎈",
-        "v": 1
-       },
-       {
-        "e": "⚽",
-        "v": 3
-       }
-      ]
-     },
-     "say": "الكتلة: الأثقلُ والأخفّ.",
-     "dur": 4,
-     "audio": "/lessons/1-math/g1t2/n1301.mp3"
-    },
-    {
-     "kind": "measure",
-     "measure": {
-      "kind": "cap",
-      "items": [
-       {
-        "e": "🍲",
-        "v": 5,
-        "t": "القِدر"
-       },
-       {
-        "e": "☕",
-        "v": 1,
-        "t": "الفنجان"
-       }
-      ]
-     },
-     "say": "السعة: الأكثرُ سعةً والأقلُّ سعة.",
-     "dur": 4,
-     "audio": "/lessons/1-math/g1t2/n1302.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "جاهز؟",
-     "say": "يلّا على الاختبار!",
-     "emoji": "💪",
+     "set": "home",
+     "who": "girl",
+     "say": "رح نستعمل كل اللي تعلّمناه: الطول والكتلة والسعة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0191.mp3"
+     "id": "fm-g1-math-t2-u11-08-unit-test-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منراجع وحدة القياس. الطول: الأطول والأقصر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "ما الْأَقْصَرُ؟",
+      "options": [
+       {
+        "text": "الْقَلَمُ الْقَصيرُ"
+       },
+       {
+        "text": "الْقَلَمُ الطَّويلُ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-u11-08-unit-test-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "measure",
+       "measure": {
+        "kind": "len",
+        "items": [
+         {
+          "e": "✏️",
+          "v": 7,
+          "t": "الطويل"
+         },
+         {
+          "e": "✏️",
+          "v": 3,
+          "t": "القصير"
+         }
+        ]
+       }
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-08-unit-test-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الكتلة: الكفّة اللي بتنزل فيها الأثقل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "ما الْأَثْقَلُ؟",
+      "options": [
+       {
+        "text": "الْكُرَةُ ⚽"
+       },
+       {
+        "text": "الْبالونُ 🎈"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-u11-08-unit-test-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "measure",
+       "measure": {
+        "kind": "mass",
+        "items": [
+         {
+          "e": "🎈",
+          "v": 1
+         },
+         {
+          "e": "⚽",
+          "v": 3
+         }
+        ]
+       }
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-08-unit-test-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "السعة: القِدر بيساع أكتر من الفنجان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "measure",
+       "measure": {
+        "kind": "cap",
+        "items": [
+         {
+          "e": "🍲",
+          "v": 5,
+          "t": "القِدر"
+         },
+         {
+          "e": "☕",
+          "v": 1,
+          "t": "الفنجان"
+         }
+        ]
+       }
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-08-unit-test-05"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "من الأخفّ للأثقل: المشبك، المنبّه، الحقيبة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "📎",
+        "t": "1"
+       },
+       {
+        "e": "⏰",
+        "t": "2"
+       },
+       {
+        "e": "🎒",
+        "t": "3"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-08-unit-test-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وطول القلم بالمشابك: 6 مشابك تقريباً.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "measure",
+       "measure": {
+        "kind": "len",
+        "items": [
+         {
+          "e": "✏️",
+          "v": 6
+         }
+        ],
+        "unit": "📎"
+       },
+       "text": "6 مشابك"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-08-unit-test-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وسعة قنينة المي تقريباً: 3 أكواب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "stop": {
+      "type": "choice",
+      "prompt": "تَقْديرُ سَعَةِ قارورَةِ الْماءِ الْمُناسِبُ…",
+      "options": [
+       {
+        "text": "3 أَكْوابٍ"
+       },
+       {
+        "text": "20 كوباً"
+       },
+       {
+        "text": "كوبٌ واحِدٌ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-u11-08-unit-test-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "🍶 ≈ 3 أَكْوابٍ"
+      ],
+      "e": "🥤"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-08-unit-test-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: منقارن الطول والكتلة والسعة، ومنقيس بوحدات متساوية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الطّولُ · الْكُتْلَةُ · السَّعَةُ",
+       "أَقيسُ بِوَحَداتٍ مُتَساوِيَةٍ"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-08-unit-test-09"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "الكنباية أطول من الكرسي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🛋️",
+        "t": "أَطْوَلُ"
+       },
+       {
+        "e": "🪑",
+        "t": "أَقْصَرُ"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-08-unit-test-10"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "والبطّيخة أثقل من الليمونة، والإبريق بيساع أكتر من الكاسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🍉",
+        "t": "أَثْقَلُ"
+       },
+       {
+        "e": "🍋",
+        "t": "أَخَفُّ"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-08-unit-test-11"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "مبروك! خلّصتوا رياضيّات الصفّ الأوّل كلّها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-08-unit-test-12"
     }
    ]
   },
@@ -782,14 +1244,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: احتفلا معاً بنهاية السنة! واطلب إلى طفلك أن يختار من المطبخ ثلاث أوانٍ ويرتّبها بحسب السعة، وثلاث فواكه ويرتّبها بحسب الكتلة.",
    "audio": "/lessons/1-math/g1t2/n1322.mp3"
-  },
-  {
-   "type": "say",
-   "text": "مبروك يا بطل! أنهيت رياضيّات الصفّ الأوّل كلّها! 🎉🏆",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n1323.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

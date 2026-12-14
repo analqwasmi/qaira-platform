@@ -15,78 +15,541 @@
    "audio": "/lessons/1-math/g1t1/m0105.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: العدد صفر",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: بطّات البحيرة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "العدد صفر",
-     "say": "يلّا نتفرّج! شو يعني صفر؟",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0106.mp3"
-    },
-    {
-     "kind": "count",
-     "n": 3,
-     "emoji": "🐦",
-     "say": "في القفصِ ثلاثةُ عصافير.",
-     "dur": 3.3,
-     "audio": "/lessons/1-math/g1t1/m0107.mp3"
-    },
-    {
-     "kind": "count",
-     "n": 2,
-     "emoji": "🐦",
-     "say": "طارَ عصفور، بقيَ عصفوران.",
-     "dur": 2.7,
-     "audio": "/lessons/1-math/g1t1/m0108.mp3"
-    },
-    {
-     "kind": "count",
-     "n": 1,
-     "emoji": "🐦",
-     "say": "طارَ عصفورٌ آخر، بقيَ عصفورٌ واحد.",
-     "dur": 2.1,
-     "audio": "/lessons/1-math/g1t1/m0109.mp3"
-    },
-    {
-     "kind": "digit",
-     "n": 0,
-     "word": "صفر",
-     "emoji": "🐦",
-     "say": "طارَ العصفورُ الأخير. لا توجدُ عصافيرُ في القفص. نقول: عددُها صفر، ونكتبُه هكذا.",
-     "dur": 6,
-     "stop": {
-      "id": "g1ma1-zero-v1",
-      "type": "count",
-      "prompt": "كم عصفوراً في القفص الآن؟",
-      "emoji": "🐦",
-      "n": 0,
-      "options": [
-       0,
-       1,
-       2
-      ],
-      "latin": true,
-      "audio": "/lessons/1-math/g1t1/m0113.mp3"
+     "set": "park",
+     "who": "dad",
+     "say": "شوفوا البحيرة: فيها تلات بطّات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🦆",
+      "t": "3"
      },
-     "audio": "/lessons/1-math/g1t1/m0110.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "السلة فارغة = 0",
-     "say": "السلةُ الفارغةُ فيها صفرُ تفاحات.",
-     "emoji": "🧺",
-     "audio": "/lessons/1-math/g1t1/m0111.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! الصفر يعني ما في شي.",
-     "emoji": "🌟",
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0112.mp3"
+     "id": "fm-g1-math-t1-u0-04-zero-01"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "بطّة سبحت بعيد… ضلّ اتنين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🦆",
+      "t": "2"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-04-zero-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "وكمان وحدة راحت… ضلّت وحدة بس!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🦆",
+      "t": "1"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-04-zero-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "وهلّق راحت الأخيرة. كم بطّة ضلّ؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كم بطّةً بقيت في البحيرة؟",
+      "options": [
+       {
+        "text": "0"
+       },
+       {
+        "text": "1"
+       },
+       {
+        "text": "3"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u0-04-zero-f1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-04-zero-04"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "ولا وحدة! شو منسمّي هالعدد؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-04-zero-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! لمّا ما يكون في ولا إشي، منقول: صفر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 9,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الصِّفْرُ = لا شَيْءَ",
+       "0"
+      ],
+      "e": "0️⃣"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-04-zero-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بالقفص تلات عصافير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 6,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "count",
+       "n": 3,
+       "emoji": "🐦"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-04-zero-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "طار عصفور، ضلّ عصفورين. وطار كمان واحد…",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 6,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "count",
+       "n": 1,
+       "emoji": "🐦",
+       "text": "1"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-04-zero-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وطار الأخير. القفص فاضي: عدد العصافير صفر، ومنكتبه هيك.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 7,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "digit",
+       "n": 0,
+       "word": "صفر",
+       "emoji": "🐦"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-04-zero-09"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "يعني السلّة الفاضية فيها صفر تفّاحات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كم تفاحةً في السلّةِ الفارغة؟",
+      "options": [
+       {
+        "text": "0"
+       },
+       {
+        "text": "1"
+       },
+       {
+        "text": "10"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u0-04-zero-f2"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-04-zero-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بالكاسة تلات أقلام. شو منعمل ليصير عددهم صفر؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "✏️✏️✏️ في الْكَأْسِ",
+       "كَيْفَ يُصْبِحُ الْعَدَدُ صِفْراً؟"
+      ],
+      "e": "🥤"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-04-zero-11"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "منطلّع الأقلام كلّها!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "في الكأسِ 3 أقلام. كيف يصبحُ عددُها صفراً؟",
+      "options": [
+       {
+        "text": "أُخرِجُ الأقلامَ كلَّها"
+       },
+       {
+        "text": "أُخرِجُ قلماً واحداً"
+       },
+       {
+        "text": "أضعُ قلماً آخر"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u0-04-zero-f3"
+     },
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-04-zero-12"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ومنكتب الصفر: دائرة صغيرة مسكّرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 7,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "✏️ 0",
+       "صِفْرٌ"
+      ],
+      "e": "✍️"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-04-zero-13"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "بابا! رجعوا البطّات: تلاتة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🦆",
+      "t": "3"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-04-zero-14"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "وإذا راحوا كلّهم، بنعرف: صفر بطّات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u0-04-zero-15"
     }
    ]
   },
@@ -288,10 +751,25 @@
   },
   {
    "type": "say",
-   "text": "كم تفاحةً في السلّة؟ السلّةُ فارغة!",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🧺",
-   "audio": "/lessons/1-math/g1t1/m0114.mp3"
+   "title": "بَطّاتُ الْبُحَيْرَةِ",
+   "text": "الصفرُ يعني: لا شيء.",
+   "emoji": "🦆"
+  },
+  {
+   "type": "question",
+   "q": {
+    "id": "g1ma1-u0-04-zero-p1",
+    "type": "count",
+    "prompt": "كم بطّةً في البحيرةِ الفارغة؟",
+    "emoji": "🦆",
+    "n": 0,
+    "options": [
+     0,
+     1,
+     2
+    ],
+    "latin": true
+   }
   },
   {
    "type": "question",
@@ -310,14 +788,6 @@
     "id": "g1ma1-zero-explore-1",
     "audio": "/lessons/1-math/g1t1/m0115.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كم عصفوراً في القفص؟ عندما لا توجدُ عصافيرُ في القفص، أقول: إنّ عددَها صفر، ثمّ أكتبه: 0",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "عندما لا توجدُ عصافيرُ في القفص، أقول: إنّ عددَها صفر، ثمّ أكتبه.",
-   "audio": "/lessons/1-math/g1t1/m0116.mp3"
   },
   {
    "type": "question",
@@ -402,13 +872,6 @@
     "id": "g1ma1-zero-trace-0",
     "audio": "/lessons/1-math/g1t1/m0118.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "في وعاءٍ كُرتان. ماذا أفعلُ حتى يصبحَ عددُ الكراتِ في الوعاءِ صفراً؟ أُخرجُ الكرتين!",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "audio": "/lessons/1-math/g1t1/m0119.mp3"
   },
   {
    "type": "question",
@@ -666,14 +1129,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0031.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -821,14 +1276,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: اطرح على طفلك أسئلة إجاباتها صفر، مثل: ما عدد الأسود في بيتنا؟ ما عدد الفيلة في المطبخ؟",
    "audio": "/lessons/1-math/g1t1/m0146.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو! عرفت إنّ الصفر يعني ما في شي، وصرت تكتبه.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0147.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

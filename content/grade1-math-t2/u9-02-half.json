@@ -14,90 +14,550 @@
    "audio": "/lessons/1-math/g1t2/n0641.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: النصف",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: سندويشة بابا",
+   "shots": [
     {
-     "kind": "title",
-     "text": "تفّاحة وجزآن",
-     "say": "إذا قسمتُ تفّاحةً إلى جزأين متطابقين، فماذا أسمّي كلَّ جزء؟",
-     "emoji": "🍏",
+     "set": "park",
+     "who": "dad",
+     "say": "معي سندويشة وحدة، وإنتو اتنين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🥪",
+      "t": "سَنْدَويشَةٌ واحِدَةٌ"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0642.mp3"
+     "id": "fm-g1-math-t2-u9-02-half-01"
     },
     {
-     "kind": "frac",
-     "frac": {
-      "shape": "rect",
-      "parts": 2,
-      "shaded": [
-       0
-      ]
-     },
-     "say": "إذا قسمتُ الكلَّ إلى جزأين متطابقين، فإنّني أسمّي كلَّ جزءٍ النصف، وأكتبُه: واحد من اثنين.",
-     "dur": 4.5,
-     "text": "½  نصف",
-     "audio": "/lessons/1-math/g1t2/n0643.mp3"
+     "set": "park",
+     "who": "girl",
+     "say": "منقسمها جزأين متطابقين. بس شو منسمّي كل جزء؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-02-half-02"
     },
     {
-     "kind": "frac",
-     "frac": {
-      "shape": "circle",
-      "parts": 2,
-      "shaded": [
-       1
-      ]
+     "set": "class",
+     "who": "teacher",
+     "say": "إذا قسمنا الكلّ جزأين متطابقين، كل جزء اسمه النصف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 9,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "جُزْآنِ مُتَطابِقانِ",
+       "كُلُّ جُزْءٍ: النِّصْفُ"
+      ],
+      "e": "🥪"
      },
-     "say": "جزءٌ واحدٌ من جزأين متطابقين يمثّلُ النصف. ويُسمّى النصفُ كسراً.",
-     "dur": 4.5,
-     "text": "½  كسر",
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-02-half-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "جزء ملوّن من جزأين متطابقين: هاد النصف، ومنكتبه هيك.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "frac",
+       "frac": {
+        "shape": "rect",
+        "parts": 2,
+        "shaded": [
+         0
+        ]
+       },
+       "text": "½  نصف"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-02-half-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "النصف اسمه كسر. منكتبه: واحد فوق، واتنين تحت.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
      "stop": {
-      "id": "g1ma2-half-v1",
       "type": "choice",
-      "prompt": "هل الجزءُ الملوّنُ يمثّلُ النصف؟",
+      "prompt": "كَيْفَ أَكْتُبُ النِّصْفَ؟",
       "options": [
        {
-        "text": "نعم",
-        "audio": "/lessons/1-math/g1t2/n0621.mp3"
+        "text": "½"
        },
        {
-        "text": "لا",
-        "audio": "/lessons/1-math/g1t2/n0620.mp3"
+        "text": "¼"
        }
       ],
       "answer": 0,
-      "frac": {
-       "shape": "square",
-       "parts": 2,
-       "shaded": [
-        0
-       ]
-      },
-      "audio": "/lessons/1-math/g1t2/n0647.mp3"
+      "id": "g1ma2-u9-02-half-f1"
      },
-     "audio": "/lessons/1-math/g1t2/n0644.mp3"
-    },
-    {
-     "kind": "frac",
-     "frac": {
-      "shape": "circle",
-      "parts": 2,
-      "shaded": [
-       0
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "½",
+       "النِّصْفُ كَسْرٌ"
       ],
-      "unequal": true
+      "e": "✏️"
      },
-     "say": "انتبه! هنا الجزءان غيرُ متطابقين، فالجزءُ الملوّنُ لا يمثّلُ النصف.",
-     "dur": 4.5,
-     "audio": "/lessons/1-math/g1t2/n0645.mp3"
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-02-half-05"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! النصف: جزء واحد من جزأين متطابقين.",
-     "emoji": "🌟",
+     "set": "class",
+     "who": "teacher",
+     "say": "ونصف الدائرة: جزء من جزأين متطابقين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "frac",
+       "frac": {
+        "shape": "circle",
+        "parts": 2,
+        "shaded": [
+         1
+        ]
+       },
+       "text": "½"
+      },
+      "pal": 0
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0646.mp3"
+     "id": "fm-g1-math-t2-u9-02-half-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والمربّع: الجزء الملوّن نصف؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "هَلِ الْجُزْءُ الْمُلَوَّنُ يُمَثِّلُ النِّصْفَ؟",
+      "options": [
+       {
+        "text": "نَعَمْ"
+       },
+       {
+        "text": "لا"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-u9-02-half-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "frac",
+       "frac": {
+        "shape": "square",
+        "parts": 2,
+        "shaded": [
+         0
+        ]
+       },
+       "text": "½"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-02-half-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "انتبهوا! هون الجزأين مش متطابقين، فالملوّن مش نصف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "الْجُزْءانِ غَيْرُ مُتَطابِقَيْنِ. هَلِ الْمُلَوَّنُ نِصْفٌ؟",
+      "options": [
+       {
+        "text": "لا"
+       },
+       {
+        "text": "نَعَمْ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-u9-02-half-f3"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "frac",
+       "frac": {
+        "shape": "circle",
+        "parts": 2,
+        "shaded": [
+         0
+        ],
+        "unequal": true
+       },
+       "text": "ليس نصفاً"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-02-half-08"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "يعني لازم الجزأين يكونوا متل بعض بالزبط!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-02-half-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الورقة منطويها نصّين بأكتر من طريقة: بالطول، أو بالعرض، أو بالقطر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 11,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "بِالطّولِ ↕",
+       "بِالْعَرْضِ ↔",
+       "بِالْقُطْرِ ⤡"
+      ],
+      "e": "📄"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-02-half-10"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "بس لازم نطوي من النصّ، مش قريب من الطرف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📄",
+      "t": "طَيٌّ مِنَ الْمُنْتَصَفِ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-02-half-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: النصف جزء واحد من جزأين متطابقين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "النِّصْفُ ½",
+       "جُزْءٌ مِنْ جُزْأَيْنِ مُتَطابِقَيْنِ"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-02-half-12"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "قسمتها من النصّ: نصّ إلك، ونصّ إلك.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🥪",
+        "t": "½"
+       },
+       {
+        "e": "🥪",
+        "t": "½"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-02-half-13"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "صار كل واحد معه نصف!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u9-02-half-14"
     }
    ]
   },
@@ -292,10 +752,18 @@
   },
   {
    "type": "say",
-   "text": "إذا قسمتُ تفّاحةً إلى جزأين متطابقين، فماذا أسمّي كلَّ جزء؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🍏",
-   "audio": "/lessons/1-math/g1t2/n0648.mp3"
+   "title": "النِّصْفُ",
+   "text": "إِذا قَسَمْتُ الْكُلَّ إِلى جُزْأَيْنِ مُتَطابِقَيْنِ، فَكُلُّ جُزْءٍ نِصْفٌ ½.",
+   "emoji": "🥪"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "النِّصْفُ جُزْءٌ واحِدٌ مِنْ جُزْأَيْنِ مُتَطابِقَيْنِ.",
+    "answer": true,
+    "id": "g1ma2-u9-02-half-p1"
+   }
   },
   {
    "type": "question",
@@ -325,14 +793,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "إذا قسمتُ الكلَّ إلى جزأين متطابقين، فإنّني أسمّي كلَّ جزءٍ النصف، وأكتبُه ½ . ويُسمّى ½ كسراً.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "إذا قسمتُ الكلَّ إلى جزأين متطابقين، فإنّني أسمّي كلَّ جزءٍ النصف، وأكتبُه واحداً من اثنين. ويُسمّى النصفُ كسراً.",
-   "audio": "/lessons/1-math/g1t2/n0652.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "shade",
@@ -355,13 +815,6 @@
     "id": "g1ma2-half-learn-2",
     "audio": "/lessons/1-math/g1t2/n0654.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "ماذا يعني النصف؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "audio": "/lessons/1-math/g1t2/n0655.mp3"
   },
   {
    "type": "say",
@@ -550,14 +1003,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n0030.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -668,14 +1113,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أعطِ طفلك ورقة، واطلب إليه طيّها إلى جزأين متطابقين، ثمّ تحديد الجزء الذي يمثّل النصف وتلوينه.",
    "audio": "/lessons/1-math/g1t2/n0672.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تعرف النصف.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n0673.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

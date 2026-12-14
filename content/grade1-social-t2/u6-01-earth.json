@@ -9,107 +9,652 @@
  "steps": [
   {
    "type": "say",
-   "text": "يا هلا! شوف هالمجسّم: هاي الكرة الأرضيّة، بيتنا الكبير! يلّا نتعرّف عليها.",
+   "text": "يا هلا! بابا جاب مجسّم الكرة الأرضيّة. يلّا نتعرّف على كوكبنا الجميل!",
    "title": "كَوْكَبُنَا الْجَمِيلُ",
    "emoji": "🌍",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0505.mp3"
+   "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: كرتي الأرضيّة",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: مجسّمُ بابا",
+   "shots": [
     {
-     "kind": "title",
-     "text": "كرتي الأرضيّة",
-     "say": "يلّا نتعرّف على كوكبنا!",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-social/g1t2/j0506.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "شكلها كرويّ",
-     "say": "للكرةِ الأرضيّةِ شكلٌ كرويّ، ونعيشُ عليها.",
-     "emoji": "🌍",
-     "stop": {
-      "id": "g1ss2-earth-v1",
-      "type": "choice",
-      "prompt": "شكلُ الكرةِ الأرضيّة:",
-      "options": [
-       {
-        "emoji": "⚽",
-        "text": "كُرَوِيٌّ",
-        "audio": "/lessons/1-social/g1t2/j0513.mp3"
-       },
-       {
-        "emoji": "📦",
-        "text": "مُكَعَّبٌ",
-        "audio": "/lessons/1-social/g1t2/j0514.mp3"
-       }
-      ],
-      "answer": 0,
-      "audio": "/lessons/1-social/g1t2/j0512.mp3"
-     },
-     "audio": "/lessons/1-social/g1t2/j0507.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "home",
+     "who": "dad",
+     "say": "شوفوا شو جبتلكم: مجسّم الكرة الأرضيّة!",
+     "cast": [
       {
-       "emoji": "🏜️",
-       "text": "يَابِسَةٌ"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🌊",
-       "text": "مَاءٌ"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🌬️",
-       "text": "هَوَاءٌ"
+       "who": "dad",
+       "x": 960,
+       "pose": "hold"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
-     "say": "تتكوّنُ من اليابسةِ والماء، ويحيطُ بها الهواء.",
-     "audio": "/lessons/1-social/g1t2/j0508.mp3"
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🌍",
+      "t": "مجسّمُ الكرةِ الأرضيّة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-01-earth-01"
     },
     {
-     "kind": "title",
-     "text": "الأرض الحزينة",
-     "say": "التلوّثُ والحرائقُ تُحزنُ الأرض.",
-     "emoji": "😢",
-     "stop": {
-      "id": "g1ss2-earth-v2",
-      "type": "choice",
-      "prompt": "الحرائقُ تجعلُ الأرض:",
-      "options": [
+     "set": "home",
+     "who": "boy",
+     "say": "شكله متل الطابة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-01-earth-02"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "صحّ. الكرة الأرضيّة شكلها كرويّ. وهي كوكبنا، اسمه الأرض.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
        {
-        "text": "حَزِينَةً",
-        "audio": "/lessons/1-social/g1t2/j0516.mp3"
+        "e": "🌍",
+        "t": "الكرةُ الأرضيّة: The Earth"
        },
        {
-        "text": "سَعِيدَةً",
-        "audio": "/lessons/1-social/g1t2/j0517.mp3"
+        "e": "⚽",
+        "t": "شكلُها كرويّ"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "الكرةُ الأرضيّةُ شكلُها:",
+      "options": [
+       {
+        "text": "مربّع"
+       },
+       {
+        "text": "كرويّ"
+       }
+      ],
+      "answer": 1,
+      "id": "g1ss2-earth-f1"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-01-earth-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "وعليها منعيش إحنا، وكائنات حيّة كتير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐾",
+      "t": "تعيشُ عليها الكائناتُ الحيّة، ومنها الإنسان"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-01-earth-04"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ليش فيها أزرق، وأخضر، وبنّي؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-01-earth-05"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "الأزرق هو المي. والبنّي والأخضر والأصفر هي اليابسة. والهوا محيط فيها من كل الجهات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 15,
+     "stop": {
+      "type": "choice",
+      "prompt": "اللونُ الأزرقُ على المجسّمِ هو:",
+      "options": [
+       {
+        "text": "الماء"
+       },
+       {
+        "text": "اليابسة"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-social/g1t2/j0515.mp3"
+      "id": "g1ss2-earth-f2"
      },
-     "audio": "/lessons/1-social/g1t2/j0509.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "الأرض السعيدة",
-     "say": "الزراعةُ والنظافةُ وفرزُ النفاياتِ تُسعدُها.",
-     "emoji": "😊",
-     "audio": "/lessons/1-social/g1t2/j0510.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "يلّا نسعد كرتنا الأرضيّة!",
-     "emoji": "👏",
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🏜️",
+        "t": "اليابسة: Land",
+        "s": "البنّيُّ والأخضرُ والأصفر"
+       },
+       {
+        "e": "🌊",
+        "t": "الماء: Water",
+        "s": "الأزرق"
+       },
+       {
+        "e": "🌬️",
+        "t": "الهواء: Air",
+        "s": "يحيطُ بالأرض"
+       }
+      ],
+      "cols": 3,
+      "title": "مكوّناتُ الكرةِ الأرضيّة"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-social/g1t2/j0511.mp3"
+     "id": "fm-g1-social-t2-u6-01-earth-06"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "عاليابسة بتعيش كائنات حيّة. والمي أساس الحياة. والهوا بيحيط بالأرض.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🏜️",
+        "t": "اليابسةُ تعيشُ عليها الكائنات"
+       },
+       {
+        "e": "💧",
+        "t": "الماءُ أساسُ الحياة"
+       },
+       {
+        "e": "🌬️",
+        "t": "الهواءُ يحيطُ بالأرض"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-01-earth-07"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "ولو ما في مي ولا هوا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-01-earth-08"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "ما رح تعيش الكائنات الحيّة أبداً!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "❗",
+      "t": "بلا ماءٍ وهواءٍ لا تعيشُ الكائناتُ الحيّة"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "لو لم يوجدْ ماءٌ وهواء:",
+      "options": [
+       {
+        "text": "تبقى الحياةُ كما هي"
+       },
+       {
+        "text": "لا تعيشُ الكائناتُ الحيّة"
+       }
+      ],
+      "answer": 1,
+      "id": "g1ss2-earth-f3"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-01-earth-09"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "وفي أشياء بتزعّل الأرض: دخان المصانع، وعوادم السيّارات، والحرايق، ورمي البلاستيك عالشاطئ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "دخانُ المصانعِ يجعلُ الأرض:",
+      "options": [
+       {
+        "text": "حزينة"
+       },
+       {
+        "text": "سعيدة"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ss2-earth-f4"
+     },
+     "prop": {
+      "kind": "pollute",
+      "items": [
+       {
+        "k": "smoke",
+        "t": "دخانُ المصانع"
+       },
+       {
+        "k": "car",
+        "t": "عوادمُ السيّارات"
+       },
+       {
+        "k": "burn",
+        "t": "الحرائق"
+       },
+       {
+        "k": "sea",
+        "t": "رميُ البلاستيكِ على الشاطئ"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-01-earth-10"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "يلّا نسعد الأرض! بنزرع شجرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🌱",
+      "t": "زراعةُ الأشجارِ تُسعدُ الأرض"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-01-earth-11"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "وبنفرز النفايات، وبننظّف الحديقة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "♻️",
+        "t": "فرزُ النفايات"
+       },
+       {
+        "e": "🧹",
+        "t": "تنظيفُ الحديقة"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-01-earth-12"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "بنعيش على كوكب جميل اسمه الأرض، فلازم نحافظ عليه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "wave"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💚",
+      "t": "نعيشُ على كوكبٍ جميلٍ يُسمّى الأرض، فلنحافظْ عليه"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-01-earth-13"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ونشاطنا: بمرّر قلمي عالنقاط، وبلوّن الكرة: الأزرق للمي، والأصفر والأخضر لليابسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🖍️",
+      "t": "ألوّنُ: الأزرقُ للماء، والأصفرُ والأخضرُ لليابسة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-01-earth-14"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ملخّص درسنا: الأرض كرويّة، فيها يابسة ومي، وبيحيط فيها الهوا. وبنحافظ عليها لتضلّ سعيدة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "للكرةِ الأرضيّةِ شكلٌ كرويّ",
+       "تتكوّنُ من اليابسةِ والماء، ويحيطُ بها الهواء",
+       "أُسعدُ الأرض: أزرعُ، وأنظّفُ، وأفرزُ النفايات"
+      ],
+      "e": "🌍"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-01-earth-15"
     }
    ]
   },
@@ -278,18 +823,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "نعيشُ على كوكبٍ جميلٍ يُسمّى الأرض، فلنحافظْ عليه.",
-   "title": "الْفِكْرَةُ الْعَامَّةُ",
-   "emoji": "💡",
-   "audio": "/lessons/1-social/g1t2/j0518.mp3"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1ss2-earth-p1",
+    "prompt": "رميُ البلاستيكِ على الشاطئِ يُسعدُ الأرض.",
+    "answer": false
+   }
   },
   {
-   "type": "say",
-   "text": "للكرةِ الأرضيّةِ شكلٌ كرويّ، وهي كوكبٌ تعيشُ فيه كائناتٌ حيّة، ومنها الإنسان، ويتكوّنُ من يابسةٍ وماء.\nThe Earth الكرة الأرضيّة · Land يابسة · Water ماء · Air هواء",
-   "title": "الْفِكْرَةُ الرَّئِيسَةُ",
-   "emoji": "🌍",
-   "audio": "/lessons/1-social/g1t2/j0519.mp3"
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "اليابسةُ على المجسّمِ لونُها:",
+    "options": [
+     {
+      "text": "البنّيُّ والأخضر"
+     },
+     {
+      "text": "الأزرق"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-earth-p2"
+   }
   },
   {
    "type": "question",
@@ -354,13 +911,6 @@
     "id": "g1ss2-earth-who",
     "audio": "/lessons/1-social/g1t2/j0524.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "أنا اليابسة: تعيشُ على أرضي كائناتٌ حيّة.\nأنا الماء: أساسُ الحياة.\nأنا الهواء: أحيطُ بالكرةِ الأرضيّة.",
-   "title": "مُكَوِّنَاتُ الْكُرَةِ الْأَرْضِيَّةِ",
-   "emoji": "🗺️",
-   "audio": "/lessons/1-social/g1t2/j0527.mp3"
   },
   {
    "type": "lab",
@@ -477,13 +1027,6 @@
     "id": "g1ss2-earth-nowater",
     "audio": "/lessons/1-social/g1t2/j0535.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "للكرةِ الأرضيّةِ شكلٌ كرويّ، وهي تتكوّنُ من اليابسةِ والماء، ويحيطُ بها الهواء.",
-   "title": "أَسْتَنْتِجُ",
-   "emoji": "🌐",
-   "audio": "/lessons/1-social/g1t2/j0538.mp3"
   },
   {
    "type": "lab",
@@ -645,22 +1188,6 @@
   },
   {
    "type": "say",
-   "text": "نشاط مع أهلك: مرّر قلمك على النقاط واكتشف شكل الكرة الأرضيّة، ولوّنها: الأزرق للماء والأصفر والأخضر لليابسة.",
-   "title": "نَشَاطٌ مَنْزِلِيٌّ",
-   "emoji": "🏠",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0553.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو يا صديق الأرض! كوكبنا بيحبّك.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0554.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -673,6 +1200,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g1-social-t2-u6-01-earth-pop0",
     "rounds": [
+     {
+      "q": "اليابسةُ على المجسّمِ لونُها:",
+      "options": [
+       "البنّيُّ والأخضر",
+       "الأزرق"
+      ],
+      "answer": 0
+     },
      {
       "q": "اللونُ الأزرقُ على الكرةِ الأرضيّةِ هو لونُ:",
       "options": [
@@ -702,14 +1237,6 @@
       "options": [
        "كُرَوِيٌّ",
        "مُرَبَّعٌ"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "تتكوّنُ الكرةُ الأرضيّةُ من:",
-      "options": [
-       "الْيَابِسَةِ وَالْمَاءِ",
-       "الْحَدِيدِ فَقَطْ"
       ],
       "answer": 0
      }
@@ -799,5 +1326,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

@@ -14,59 +14,624 @@
    "audio": "/lessons/1-math/g1t1/m1546.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: تفسير البيانات الممثّلة بالصور",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: رحلة المتحف",
+   "shots": [
     {
-     "kind": "title",
-     "text": "نقرأ التمثيل",
-     "say": "يلّا نتفرّج! أقرأُ البياناتِ الممثّلةَ بالصور، ثمّ أُفسّرُها.",
-     "emoji": "🔍",
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! رحلتنا الجاية لمتحف. منصوّت ومنرسم الأصوات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "رِحْلَةُ الصَّفِّ",
+       "🏛️ أَيُّ مَتْحَفٍ؟"
+      ],
+      "e": "🚌"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m1547.mp3"
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-01"
     },
     {
-     "kind": "pict",
-     "chart": {
-      "title": "الرياضة المفضّلة",
-      "rows": [
+     "set": "class",
+     "who": "boy",
+     "say": "أنا بدّي متحف السيّارات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وأنا متحف الأطفال!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "قبل ما نعدّ، منتعلّم نقرأ التمثيل بالصور: العنوان، والصفوف، والمفتاح.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 11,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أَقْرَأُ الْعُنْوانَ",
+       "أَعُدُّ الصُّوَرَ في كُلِّ صَفٍّ",
+       "أَنْظُرُ إِلى الْمِفْتاحِ"
+      ],
+      "e": "👀"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الرياضة المفضّلة: كرة القدم 6، السلّة 3، التنس 4.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "ما الرِّياضَةُ الَّتي يُفَضِّلُها أَقَلُّ عَدَدٍ؟",
+      "options": [
        {
-        "e": "⚽",
-        "t": "كرة القدم",
-        "n": 6
+        "text": "كُرَةُ السَّلَّةِ"
        },
        {
-        "e": "🏀",
-        "t": "كرة السلّة",
-        "n": 3
+        "text": "كُرَةُ الْقَدَمِ"
        },
        {
-        "e": "🎾",
-        "t": "التنس",
-        "n": 4
+        "text": "التِّنِسُ"
        }
       ],
-      "sym": "🙂"
+      "answer": 0,
+      "id": "g1ma1-u5-05-read-pictographs-f1"
      },
-     "say": "الرياضةُ التي يفضّلُها أكبرُ عددٍ من الأشخاصِ هي كرةُ القدم. وعددُ الذين يفضّلون التنسَ أربعة. وأقلُّ رياضةٍ تفضيلاً هي كرةُ السلّة.",
-     "dur": 9.2,
-     "stop": {
-      "id": "g1ma1-readpicto-v1",
-      "type": "number",
-      "prompt": "كم يزيد محبّو كرة القدم على محبّي كرة السلّة؟",
-      "answer": 3,
-      "expr": "6 - 3 = ?",
-      "audio": "/lessons/1-math/g1t1/m1550.mp3"
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "pict",
+       "chart": {
+        "title": "الرِّياضَةُ الْمُفَضَّلَةُ",
+        "rows": [
+         {
+          "e": "⚽",
+          "t": "كُرَةُ الْقَدَمِ",
+          "n": 6
+         },
+         {
+          "e": "🏀",
+          "t": "كُرَةُ السَّلَّةِ",
+          "n": 3
+         },
+         {
+          "e": "🎾",
+          "t": "التِّنِسُ",
+          "n": 4
+         }
+        ],
+        "sym": "🙂",
+        "key": "الْمِفْتاحُ: كُلُّ 🙂 يُمَثِّلُ طالِباً واحِداً"
+       }
+      },
+      "pal": 0,
+      "title": "الرِّياضَةُ الْمُفَضَّلَةُ"
      },
-     "audio": "/lessons/1-math/g1t1/m1548.mp3"
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-05"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! صرت تفسّر البيانات.",
-     "emoji": "🌟",
+     "set": "class",
+     "who": "boy",
+     "say": "كرة القدم الأكتر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m1549.mp3"
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "كم واحد بيحبّ كرة القدم أكتر من السلّة؟ منطرح: 6 − 3 = 3.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "كَمْ يَزيدُ مُحِبّو كُرَةِ الْقَدَمِ عَلى مُحِبّي كُرَةِ السَّلَّةِ؟",
+      "options": [
+       {
+        "text": "3"
+       },
+       {
+        "text": "9"
+       },
+       {
+        "text": "6"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u5-05-read-pictographs-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "⚽ 6 − 🏀 3 = 3"
+      ],
+      "e": "➖"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والزهرة المفضّلة: الجوري 5، السوسنة السودا 6، الزنبق 3.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "pict",
+       "chart": {
+        "title": "الزَّهْرَةُ الْمُفَضَّلَةُ",
+        "rows": [
+         {
+          "e": "🌹",
+          "t": "الْجوري",
+          "n": 5
+         },
+         {
+          "e": "🪻",
+          "t": "السَّوْسَنَةُ السَّوْداءُ",
+          "n": 6
+         },
+         {
+          "e": "🌼",
+          "t": "الزَّنْبَقُ",
+          "n": 3
+         }
+        ],
+        "sym": "🌸"
+       }
+      },
+      "pal": 0,
+      "title": "الزَّهْرَةُ الْمُفَضَّلَةُ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والفطور: الفول 4، البيض 5، اللبنة 2. البيض الأكتر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "pict",
+       "chart": {
+        "title": "الْفَطورُ الْمُفَضَّلُ",
+        "rows": [
+         {
+          "e": "🫘",
+          "t": "الْفولُ",
+          "n": 4
+         },
+         {
+          "e": "🥚",
+          "t": "الْبَيْضُ",
+          "n": 5
+         },
+         {
+          "e": "🥛",
+          "t": "اللَّبْنَةُ",
+          "n": 2
+         }
+        ],
+        "sym": "🙂",
+        "key": "الْمِفْتاحُ: كُلُّ 🙂 يُمَثِّلُ طالِباً واحِداً"
+       }
+      },
+      "pal": 0,
+      "title": "الْفَطورُ الْمُفَضَّلُ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "نهى كتبت سؤال جوابه: الأرنب. شو ممكن يكون السؤال؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "أَيُّ سُؤالٍ جَوابُهُ «الْأَرْنَبُ»؟",
+      "options": [
+       {
+        "text": "ما الْحَيَوانُ الْأَكْثَرُ تَفْضيلاً؟"
+       },
+       {
+        "text": "ما الْحَيَوانُ الْأَقَلُّ تَفْضيلاً؟"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u5-05-read-pictographs-f3"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "pict",
+       "chart": {
+        "title": "الْحَيَوانُ الْمُفَضَّلُ",
+        "rows": [
+         {
+          "e": "🐑",
+          "t": "الْخَروفُ",
+          "n": 6
+         },
+         {
+          "e": "🐰",
+          "t": "الْأَرْنَبُ",
+          "n": 8
+         },
+         {
+          "e": "🐔",
+          "t": "الدَّجاجَةُ",
+          "n": 3
+         }
+        ],
+        "sym": "🙂",
+        "key": "الْمِفْتاحُ: كُلُّ 🙂 يُمَثِّلُ طالِباً واحِداً"
+       }
+      },
+      "pal": 0,
+      "title": "سُؤالُ نُهى"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وهاي أصوات الرحلة: متحف الأطفال 7، متحف الأردن 4، متحف السيّارات 5.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "pict",
+       "chart": {
+        "title": "الْمَتْحَفُ الْمُفَضَّلُ",
+        "rows": [
+         {
+          "e": "🧸",
+          "t": "مَتْحَفُ الْأَطْفالِ",
+          "n": 7
+         },
+         {
+          "e": "🏛️",
+          "t": "مَتْحَفُ الْأُرْدُنِّ",
+          "n": 4
+         },
+         {
+          "e": "🚗",
+          "t": "مَتْحَفُ السَّيّاراتِ",
+          "n": 5
+         }
+        ],
+        "sym": "🙂",
+        "key": "الْمِفْتاحُ: كُلُّ 🙂 يُمَثِّلُ طالِباً واحِداً"
+       }
+      },
+      "pal": 0,
+      "title": "رِحْلَةُ الْمَتْحَفِ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-11"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "متحف الأطفال 7: الأكتر! رح نروح عليه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-12"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: بعدّ الصور، وبقارن: مين الأكتر، مين الأقلّ، وقدّيش الفرق.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 9,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الْأَكْثَرُ · الْأَقَلُّ",
+       "الْفَرْقُ بِالطَّرْحِ"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-13"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "ومتحف السيّارات المرّة الجاية!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u5-05-read-pictographs-14"
     }
    ]
   },
@@ -220,11 +785,41 @@
   },
   {
    "type": "say",
-   "text": "كم شخصاً يفضّلُ السوسنةَ السوداء؟ 🪻",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🔎",
-   "say": "كم شخصاً يفضّلُ السوسنةَ السوداء، زهرةَ الأردنِّ الوطنيّة؟",
-   "audio": "/lessons/1-math/g1t1/m1551.mp3"
+   "title": "أَقْرَأُ التَّمْثيلَ بِالصُّوَرِ",
+   "text": "أَعُدُّ الصُّوَرَ، وَأُقارِنُ، وَأَجِدُ الْفَرْقَ.",
+   "emoji": "👀"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كَمْ يَزيدُ مُحِبّو كُرَةِ الْقَدَمِ عَلى مُحِبّي التِّنِسِ؟",
+    "expr": "6 − 4 = ?",
+    "answer": 2,
+    "chart": {
+     "title": "الرِّياضَةُ الْمُفَضَّلَةُ",
+     "rows": [
+      {
+       "e": "⚽",
+       "t": "كُرَةُ الْقَدَمِ",
+       "n": 6
+      },
+      {
+       "e": "🏀",
+       "t": "كُرَةُ السَّلَّةِ",
+       "n": 3
+      },
+      {
+       "e": "🎾",
+       "t": "التِّنِسُ",
+       "n": 4
+      }
+     ],
+     "sym": "🙂",
+     "key": "الْمِفْتاحُ: كُلُّ 🙂 يُمَثِّلُ طالِباً واحِداً"
+    },
+    "id": "g1ma1-u5-05-read-pictographs-p1"
+   }
   },
   {
    "type": "question",
@@ -256,13 +851,6 @@
     "id": "g1ma1-readpicto-explore-1",
     "audio": "/lessons/1-math/g1t1/m1552.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "أقرأُ البياناتِ الممثّلةَ بالصور، ثمّ أُفسّرُها: الرياضةُ التي يفضّلُها أكبرُ عددٍ هي كرةُ القدم، وعددُ الذين يفضّلون التنسَ 4 أشخاص، وأقلُّ رياضةٍ تفضيلاً هي كرةُ السلّة.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "audio": "/lessons/1-math/g1t1/m1553.mp3"
   },
   {
    "type": "question",
@@ -390,13 +978,6 @@
     "id": "g1ma1-readpicto-learn-3",
     "audio": "/lessons/1-math/g1t1/m1559.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أقرأُ البياناتِ الممثّلةَ بالصور؟ أعدُّ الصورَ في كلِّ صفّ، وأنتبهُ إلى المفتاح.",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "audio": "/lessons/1-math/g1t1/m1560.mp3"
   },
   {
    "type": "say",
@@ -728,14 +1309,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0031.mp3"
-  },
-  {
    "type": "quiz",
    "title": "اختبار تفسير البيانات",
    "pass": 60,
@@ -851,14 +1424,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أعطِ طفلك مجموعة كبيرة من أقلام التلوين، واطلب إليه تحديد عدد الأقلام المتوافرة لديه من كلّ لون، ثمّ تمثيلها بالصور، وطرح سؤال عنها.",
    "audio": "/lessons/1-math/g1t1/m1586.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تقرأ الصور وتفسّرها.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m1587.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

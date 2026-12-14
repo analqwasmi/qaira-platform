@@ -16,116 +16,520 @@
    "audio": "/lessons/1-science/g1t2/s0398.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: مراجعة علوم الأرض والفضاء",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: القمرُ في النهار",
+   "shots": [
     {
-     "kind": "title",
-     "text": "رحلة إلى القمر",
-     "say": "يلّا نطلع رحلة للقمر ونراجع الوحدة!",
-     "emoji": "🎬",
+     "set": "park",
+     "who": "girl",
+     "say": "بابا، شوف! القمر بالسما… والدنيا نهار!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🌗",
+      "t": "القمرُ في النهار"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-science/g1t2/s0399.mp3"
+     "id": "fm-g1-science-t2-u5-05-review-01"
     },
     {
-     "kind": "title",
-     "text": "سطح القمر",
-     "say": "سطحُ القمرِ فيه مناطقُ مرتفعةٌ وحُفَرٌ كبيرة، ولا ماءَ فيه ولا هواء.",
-     "emoji": "🌕",
+     "set": "park",
+     "who": "dad",
+     "say": "منشوف القمر بالليل، وأحياناً بالنهار كمان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u5-05-review-02"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "سطح القمر فيه مرتفعات، وحفر كبيرة، وصخور. وما فيه مي ولا هوا، فما فيه حياة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
      "stop": {
-      "id": "g1sc2-review5-v1",
       "type": "choice",
-      "prompt": "هل توجدُ حياةٌ على القمر؟",
+      "prompt": "لماذا لا توجدُ حياةٌ على القمر؟",
       "options": [
        {
-        "emoji": "❌",
-        "text": "لَا",
-        "audio": "/lessons/1-science/g1t2/s0405.mp3"
+        "text": "لأنَّه لا ماءَ فيه ولا هواء"
        },
        {
-        "emoji": "✅",
-        "text": "نَعَمْ",
-        "audio": "/lessons/1-science/g1t2/s0406.mp3"
+        "text": "لأنَّه كرويّ"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-science/g1t2/s0404.mp3"
+      "id": "g1sc2-rv5-f1"
      },
-     "audio": "/lessons/1-science/g1t2/s0400.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "أبولو ١١",
-     "say": "هبطَ نيل آرمسترونغ على القمرِ بالمركبةِ أبولو ١١، ومشى على سطحِه.",
-     "emoji": "🚀",
-     "audio": "/lessons/1-science/g1t2/s0401.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "☀️",
-       "text": "الشَّمْسُ"
-      },
-      {
-       "emoji": "🌍",
-       "text": "الْأَرْضُ"
-      },
-      {
-       "emoji": "🌕",
-       "text": "الْقَمَرُ"
-      }
-     ],
-     "say": "الشمسُ والأرضُ والقمرُ كلُّها كرويّة.",
-     "audio": "/lessons/1-science/g1t2/s0402.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "❄️",
-       "text": "الشِّتَاءُ"
-      },
-      {
-       "emoji": "🌸",
-       "text": "الرَّبِيعُ"
-      },
-      {
-       "emoji": "☀️",
-       "text": "الصَّيْفُ"
-      },
-      {
-       "emoji": "🍂",
-       "text": "الْخَرِيفُ"
-      }
-     ],
-     "say": "وفصولُ السنةِ أربعة.",
-     "stop": {
-      "id": "g1sc2-review5-v2",
-      "type": "choice",
-      "prompt": "كم فصلاً في السنة؟",
-      "options": [
+     "prop": {
+      "kind": "cards",
+      "items": [
        {
-        "text": "٤",
-        "audio": "/lessons/1-science/g1t2/s0279.mp3"
+        "e": "⛰️",
+        "t": "مرتفعات"
        },
        {
-        "text": "٢",
-        "audio": "/lessons/1-science/g1t2/s0408.mp3"
+        "e": "🕳️",
+        "t": "حُفرٌ كبيرة"
+       },
+       {
+        "e": "🪨",
+        "t": "صخور"
+       },
+       {
+        "e": "🚫",
+        "t": "لا ماءَ ولا هواء",
+        "s": "فلا حياةَ عليه"
+       }
+      ],
+      "cols": 4,
+      "title": "سطحُ القمر"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u5-05-review-03"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "في حدا راح عالقمر؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u5-05-review-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "نيل آرمسترونغ، أوّل إنسان مشي عالقمر، بالمركبة أبولو 11.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "👨‍🚀",
+        "t": "نيل آرمسترونغ"
+       },
+       {
+        "e": "🚀",
+        "t": "أبولو ١١"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u5-05-review-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "نراجع: الشمس والأرض والقمر كرويين. والشمس بتعطينا الضوّ والحرارة. لو اختفت الشمس، ما في ضوّ ولا حرارة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا يحدثُ لو اختفتِ الشمس؟",
+      "options": [
+       {
+        "text": "لا ضوءَ ولا حرارة"
+       },
+       {
+        "text": "يصبحُ الجوُّ أكثرَ حرارة"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-science/g1t2/s0407.mp3"
+      "id": "g1sc2-rv5-f2"
      },
-     "audio": "/lessons/1-science/g1t2/s0403.mp3"
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "مراجعةُ الوحدة",
+       "الشمسُ والأرضُ والقمرُ كرويّة",
+       "الشمسُ تعطينا الضوءَ والحرارة"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u5-05-review-06"
     },
     {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "برافو! يلّا نحلّ أسئلة المراجعة.",
-     "emoji": "👏",
+     "set": "class",
+     "who": "girl",
+     "say": "والشمس بتطلق الضوّ، بس القمر لا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
      "dialect": "jo",
-     "audio": "/lessons/1-science/g1t2/s0128.mp3"
+     "id": "fm-g1-science-t2-u5-05-review-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وبالفصول: الصيف ساعات الشمس فيه طويلة، والشتا قصيرة. والخريف معتدل، وبالربيع بتتفتّح الأزهار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "في أيِّ فصلٍ تكونُ ساعاتُ سطوعِ الشمسِ طويلة؟",
+      "options": [
+       {
+        "text": "الصيف"
+       },
+       {
+        "text": "الشتاء"
+       }
+      ],
+      "answer": 0,
+      "id": "g1sc2-rv5-f3"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "☀️",
+        "t": "الصيف",
+        "s": "ساعاتُ الشمسِ طويلة"
+       },
+       {
+        "e": "❄️",
+        "t": "الشتاء",
+        "s": "ساعاتُ الشمسِ قصيرة"
+       },
+       {
+        "e": "🍂",
+        "t": "الخريف",
+        "s": "معتدل"
+       },
+       {
+        "e": "🌸",
+        "t": "الربيع",
+        "s": "تتفتّحُ الأزهار"
+       }
+      ],
+      "cols": 4
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u5-05-review-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ومنبني البيوت بالصخور، والرخام صخر، والكثبان بتكوّنها الريح. وبنوفّر المي لأنّ عنّا شحّ مي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🏠",
+        "t": "نبني البيوتَ بالصخور"
+       },
+       {
+        "e": "🍽️",
+        "t": "الرخامُ صخر"
+       },
+       {
+        "e": "🏜️",
+        "t": "الرياحُ تكوّنُ الكثبان"
+       },
+       {
+        "e": "💧",
+        "t": "نوفّرُ الماء",
+        "s": "بسببِ شُحِّ المياه"
+       }
+      ],
+      "cols": 4
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u5-05-review-09"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "رح نعمل نموذج للأرض على صينيّة: أزرق للمي، وبنّي لليابسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🟦",
+        "t": "ماء"
+       },
+       {
+        "e": "🟫",
+        "t": "يابسة"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u5-05-review-10"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ونحطّ نباتات وحيوانات بلاستيك، ونكتب أهمّ تلات أشياء!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "💧",
+        "t": "الماء"
+       },
+       {
+        "e": "🌬️",
+        "t": "الهواء"
+       },
+       {
+        "e": "☀️",
+        "t": "الشمس"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u5-05-review-11"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "برافو! هيك بتعرفوا ليش الأرض كوكب الحياة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "cheer"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-science-t2-u5-05-review-12"
     }
    ]
   },
@@ -319,11 +723,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "نرى القمرَ في السماءِ ليلاً وأحياناً نهاراً. يتكوّنُ سطحُ القمرِ من مناطقَ مرتفعةٍ وحُفَرٍ كبيرة. لا توجدُ حياةٌ على سطحِ القمر؛ لعدمِ وجودِ ماءٍ أو هواء، وإنّما توجدُ صخور. أوّلُ رائدِ فضاءٍ هبطَ على سطحِه ومشى عليه هو نيل آرمسترونغ بالمركبةِ الفضائيّةِ أبولو ١١.",
-   "title": "الْإِثْرَاءُ وَالتَّوَسُّعُ: الْقَمَرُ",
-   "emoji": "🌕",
-   "audio": "/lessons/1-science/g1t2/s0409.mp3"
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "مَن أوّلُ إنسانٍ مشى على سطحِ القمر؟",
+    "options": [
+     {
+      "text": "نيل آرمسترونغ"
+     },
+     {
+      "text": "طبيبٌ بيطريّ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1sc2-rv5-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1sc2-rv5-p2",
+    "prompt": "على سطحِ القمرِ حُفرٌ كبيرةٌ وصخور",
+    "answer": true
+   }
   },
   {
    "type": "question",
@@ -652,22 +1075,6 @@
   },
   {
    "type": "say",
-   "text": "نشاط: اعمل مجسّم للأرض بصينيّة: جزء أزرق للمي وجزء بنّي لليابسة، وحط عليه نباتات وحيوانات بلاستيك، واكتب أهم ٣ أشياء على الأرض.",
-   "title": "تَقْوِيمُ الْأَدَاءِ: الْحَيَاةُ عَلَى الْأَرْضِ",
-   "emoji": "🌍",
-   "dialect": "jo",
-   "audio": "/lessons/1-science/g1t2/s0436.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو عليك! خلّصت وحدة علوم الأرض والفضاء!",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🏆",
-   "dialect": "jo",
-   "audio": "/lessons/1-science/g1t2/s0437.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -680,6 +1087,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g1-science-t2-u5-05-review-pop0",
     "rounds": [
+     {
+      "q": "مَن أوّلُ إنسانٍ مشى على سطحِ القمر؟",
+      "options": [
+       "نيل آرمسترونغ",
+       "طبيبٌ بيطريّ"
+      ],
+      "answer": 0
+     },
      {
       "q": "قارنْ بين الصيفِ والشتاء: مدّةُ ظهورِ الشمسِ في الصيف…",
       "options": [
@@ -713,14 +1128,6 @@
        "بِنَاءِ الْمَنَازِلِ",
        "صِنَاعَةِ الْبُذُورِ",
        "صِنَاعَةِ الْغِذَاءِ"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "في المطبخ: من أين صُنِعَ سطحُ الطاولةِ الرخاميّ؟",
-      "options": [
-       "🪨 مِنَ الصُّخُورِ",
-       "🪵 مِنَ الْخَشَبِ"
       ],
       "answer": 0
      }
@@ -837,5 +1244,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

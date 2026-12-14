@@ -14,50 +14,470 @@
    "audio": "/lessons/1-math/g1t1/m1377.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: مراجعة الطرح",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: دكّانة القرطاسيّة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "مراجعة الوحدة 4",
-     "say": "يلّا نراجع الطرح!",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m1378.mp3"
-    },
-    {
-     "kind": "line",
-     "min": 5,
-     "max": 20,
-     "start": 16,
-     "jumps": [
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
+     "set": "shop",
+     "who": "seller",
+     "say": "صباح الخير! كان عندي 16 دفتر، وبعت 7.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
      ],
-     "say": "على خطِّ الأعداد: ستّةَ عشرَ ناقص سبعة يساوي تسعة.",
-     "dur": 8,
-     "text": "16 - 7 = 9",
-     "audio": "/lessons/1-math/g1t1/m1379.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "7 + 9 = 16",
-     "say": "الحقائقُ المترابطة: سبعة وتسعة وستّةَ عشر.",
-     "emoji": "🔺",
-     "audio": "/lessons/1-math/g1t1/m1380.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "جاهز؟",
-     "say": "يلّا على الاختبار!",
-     "emoji": "💪",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "📒",
+        "t": "16"
+       },
+       {
+        "e": "📒",
+        "t": "− 7"
+       }
+      ]
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0583.mp3"
+     "id": "fm-g1-math-t1-u4-07-unit-test-01"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "خطّ الأعداد: من 16 لورا سبع نطّات: تسعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "16 − 7 = …",
+      "options": [
+       {
+        "text": "9"
+       },
+       {
+        "text": "8"
+       },
+       {
+        "text": "23"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u4-07-unit-test-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "line",
+       "min": 5,
+       "max": 20,
+       "start": 16,
+       "jumps": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+       ],
+       "text": "16 − 7 = 9"
+      },
+      "pal": 0,
+      "title": "16 − 7"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-07-unit-test-02"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "عندك 12 قلم، وبدّنا 6: الضعف! ضلّ 6.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✏️",
+      "t": "12 − 6 = 6"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-07-unit-test-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "وعندي 16 ممحاة، بعت 8. كم ضلّ؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "think"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧽",
+      "t": "16 − 8 = ؟"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-07-unit-test-04"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "16 − 6 = 10، و10 − 2 = 8!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "line",
+       "min": 5,
+       "max": 20,
+       "start": 16,
+       "jumps": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+       ],
+       "text": "16 − 6 − 2 = 8"
+      },
+      "pal": 0,
+      "title": "16 − 8 = 8"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-07-unit-test-05"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "و13 − 7: 13 − 3 = 10، و10 − 4 = 6.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔟",
+      "t": "13 − 3 − 4 = 6"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "13 − 7 = …",
+      "options": [
+       {
+        "text": "6"
+       },
+       {
+        "text": "7"
+       },
+       {
+        "text": "20"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u4-07-unit-test-f2"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-07-unit-test-06"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "عيلة 7 و9 و16: 7 + 9 = 16، 9 + 7 = 16، 16 − 7 = 9، 16 − 9 = 7.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👨‍👩‍👧",
+      "t": "7 ، 9 ، 16"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-07-unit-test-07"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "؟ + 9 = 14: 14 − 9 = 5. و15 − ؟ = 6: 15 − 6 = 9.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "❓",
+        "t": "5 + 9 = 14"
+       },
+       {
+        "e": "❓",
+        "t": "15 − 9 = 6"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "؟ + 9 = 14",
+      "options": [
+       {
+        "text": "5"
+       },
+       {
+        "text": "23"
+       },
+       {
+        "text": "9"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u4-07-unit-test-f3"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-07-unit-test-08"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "سعد بدأ من 13 ورجع لورا لحتّى وصل 7: 13 − 6 = 7.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "line",
+       "min": 5,
+       "max": 15,
+       "start": 13,
+       "jumps": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+       ],
+       "text": "13 − 6 = 7"
+      },
+      "pal": 0,
+      "title": "13 − 6 = 7"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-07-unit-test-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو! بوحدة الطرح تعلّمنا طرق كتير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "خَطُّ الْأَعْدادِ · الضِّعْفُ · الْوُصولُ إِلى 10",
+       "الْحَقائِقُ الْمُتَرابِطَةُ · الْعَدَدُ الْمَجْهولُ"
+      ],
+      "e": "🏆"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-07-unit-test-10"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "جاهزين لاختبار الطرح!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-07-unit-test-11"
     }
    ]
   },
@@ -637,14 +1057,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: مشروع الوحدة «منزل الحقائق المترابطة»: ارسما معاً منزلاً على ورقة، واكتبا في سقفه ثلاثة أعداد، ثمّ اكتبا في نوافذه جملتَي جمع وجملتَي طرح تربط بينها.",
    "audio": "/lessons/1-math/g1t1/m1409.mp3"
-  },
-  {
-   "type": "say",
-   "text": "مبروك! أنهيت وحدة الطرح. الوحدة الجاية: معالجة البيانات! 📊",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m1410.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

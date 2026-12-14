@@ -14,61 +14,535 @@
    "audio": "/lessons/1-math/g1t1/m0876.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: الضعف",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: بوظة بطابقين",
+   "shots": [
     {
-     "kind": "title",
-     "text": "الضِّعف",
-     "say": "يلّا نتفرّج! الضِّعف: أُضيفُ العددَ إلى نفسِه.",
-     "emoji": "🍦",
-     "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0877.mp3"
-    },
-    {
-     "kind": "eq",
-     "a": 3,
-     "op": "+",
-     "b": 3,
-     "emoji": "🍓",
-     "say": "ثلاثُ فراولات وثلاثُ فراولاتٍ أخرى: ثلاثة زائد ثلاثة يساوي ستّة. ضِعفُ الثلاثة ستّة.",
-     "dur": 5.1,
-     "audio": "/lessons/1-math/g1t1/m0878.mp3"
-    },
-    {
-     "kind": "eq",
-     "a": 6,
-     "op": "+",
-     "b": 6,
-     "emoji": "🔘",
-     "say": "ستّةُ أزرار وستّةُ أزرارٍ أخرى: ستّة زائد ستّة يساوي اثنا عشر.",
-     "dur": 7.199999999999999,
-     "stop": {
-      "id": "g1ma1-doubles-v1",
-      "type": "number",
-      "prompt": "ضِعف العدد 5 هو:",
-      "answer": 10,
-      "expr": "5 + 5 = ?",
-      "audio": "/lessons/1-math/g1t1/m0882.mp3"
+     "set": "shop",
+     "who": "seller",
+     "say": "أهلين! بوظة بطابقين: بكل قمع كرتين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🍦",
+        "t": "2"
+       },
+       {
+        "e": "🍦",
+        "t": "2"
+       }
+      ]
      },
-     "audio": "/lessons/1-math/g1t1/m0879.mp3"
-    },
-    {
-     "kind": "train",
-     "a": 4,
-     "b": 4,
-     "say": "أربعةُ مكعّباتٍ حمراء، وأربعةٌ خضراء. أربعة زائد أربعة يساوي ثمانية.",
-     "dur": 5.4,
-     "text": "4 + 4 = 8",
-     "audio": "/lessons/1-math/g1t1/m0880.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! الضعف سهل.",
-     "emoji": "🌟",
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0881.mp3"
+     "id": "fm-g1-math-t1-u3-02-doubles-01"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "بدّي قمعين! كم كرة صار معي؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-02-doubles-02"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "كرتين وكرتين… أربعة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "في كُلِّ قُمْعٍ كُرَتانِ. كَمْ كُرَةً في الْقُمْعَيْنِ؟",
+      "options": [
+       {
+        "text": "4"
+       },
+       {
+        "text": "2"
+       },
+       {
+        "text": "3"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u3-02-doubles-f1"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-02-doubles-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! لمّا نجمع العدد مع حاله، اسمه الضِّعف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 9,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الضِّعْفُ: أُضيفُ الْعَدَدَ إِلى نَفْسِهِ",
+       "2 + 2 = 4"
+      ],
+      "e": "🍦"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-02-doubles-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تلات فراولات، وتلات فراولات كمان: ستّة. ضعف التلاتة ستّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "eq",
+       "a": 3,
+       "b": 3,
+       "op": "+",
+       "emoji": "🍓"
+      },
+      "pal": 0,
+      "title": "ضِعْفُ 3"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-02-doubles-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ستّ أزرار، وستّ أزرار كمان: اتنعش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "ضِعْفُ الْعَدَدِ 6 هُوَ:",
+      "options": [
+       {
+        "text": "12"
+       },
+       {
+        "text": "6"
+       },
+       {
+        "text": "10"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u3-02-doubles-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "eq",
+       "a": 6,
+       "b": 6,
+       "op": "+",
+       "emoji": "🔘"
+      },
+      "pal": 0,
+      "title": "ضِعْفُ 6"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-02-doubles-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أربع مكعّبات حمرا، وأربعة خضرا: تمانية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "train",
+       "a": 4,
+       "b": 4,
+       "text": "4 + 4 = 8"
+      },
+      "pal": 0,
+      "title": "ضِعْفُ 4"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-02-doubles-07"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وضعف السبعة؟ سبعة وسبعة: أربعطعش!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-02-doubles-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "رامي شاف طبق بيض: صفّين، بكل صفّ تلات بيضات. كتب 2 + 4 = 6. وين الغلط؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 14,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "🥚🥚🥚",
+       "🥚🥚🥚",
+       "2 + 4 = 6 ؟"
+      ],
+      "e": "🔎"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-02-doubles-09"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "الصفّين متل بعض: تلاتة وتلاتة! لازم 3 + 3 = 6.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أَيُّ جُمْلَةٍ تُعَبِّرُ عَنِ الْبَيْضِ بِالضِّعْفِ؟",
+      "options": [
+       {
+        "text": "3 + 3 = 6"
+       },
+       {
+        "text": "2 + 4 = 6"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u3-02-doubles-f3"
+     },
+     "cam": "close",
+     "at": 410,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-02-doubles-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الضعف حوالينا: إيدين، بكل إيد خمس أصابع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "✋ 5 + 5 = 10 ✋"
+      ],
+      "e": "👀"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-02-doubles-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: الضعف هو العدد زائد نفسه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الضِّعْفُ = الْعَدَدُ + نَفْسُهُ",
+       "3 + 3 = 6 · 6 + 6 = 12"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-02-doubles-12"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "عمّو، بدّي قمعين، بكل قمع تلات كرات: ستّة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🍦",
+        "t": "3"
+       },
+       {
+        "e": "🍦",
+        "t": "3"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-02-doubles-13"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "ضعف التلاتة ستّة. صحّتين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-02-doubles-14"
     }
    ]
   },
@@ -266,10 +740,49 @@
   },
   {
    "type": "say",
-   "text": "ما العلاقةُ بين عددِ كراتِ البوظة في المخروطين؟ 🍦🍦",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🔎",
-   "audio": "/lessons/1-math/g1t1/m0883.mp3"
+   "title": "الضِّعْفُ",
+   "text": "أُضيفُ الْعَدَدَ إِلى نَفْسِهِ.",
+   "emoji": "🍦"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أَفْرِزُ: ضِعْفٌ أَمْ لا؟",
+    "bins": [
+     {
+      "t": "ضِعْفٌ",
+      "e": "🍦"
+     },
+     {
+      "t": "لَيْسَ ضِعْفاً",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "4 + 4",
+      "b": 0
+     },
+     {
+      "t": "5 + 6",
+      "b": 1
+     },
+     {
+      "t": "9 + 9",
+      "b": 0
+     },
+     {
+      "t": "3 + 2",
+      "b": 1
+     },
+     {
+      "t": "7 + 7",
+      "b": 0
+     }
+    ],
+    "id": "g1ma1-u3-02-doubles-p1"
+   }
   },
   {
    "type": "question",
@@ -297,14 +810,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "لأجدَ ضِعفَ (double) عدد، أُضيفُ العددَ نفسَه مرّةً أخرى.  6 + 6 = 12",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "لأجدَ ضِعفَ عدد، أُضيفُ العددَ نفسَه مرّةً أخرى. ستّة زائد ستّة يساوي اثني عشر.",
-   "audio": "/lessons/1-math/g1t1/m0885.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "number",
@@ -319,14 +824,6 @@
     "id": "g1ma1-doubles-learn-1",
     "audio": "/lessons/1-math/g1t1/m0886.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أجدُ ضِعفَ العدد 7 ؟ أجمعُ 7 + 7 = 14",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "say": "كيف أجدُ ضِعفَ العددِ سبعة؟ أجمعُ سبعة زائد سبعة، فيكونُ أربعةَ عشر.",
-   "audio": "/lessons/1-math/g1t1/m0887.mp3"
   },
   {
    "type": "say",
@@ -536,14 +1033,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0031.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -693,14 +1182,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: اطلب إلى طفلك ذكر أشياء من حوله تظهر فيها المضاعفة، مثل: عجلات السيارة، وأرجل الطاولة، وأصابع اليدين.",
    "audio": "/lessons/1-math/g1t1/m0910.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تعرف الضِّعف.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0911.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

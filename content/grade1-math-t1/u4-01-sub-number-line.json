@@ -14,60 +14,527 @@
    "audio": "/lessons/1-math/g1t1/m1154.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: الطرح باستعمال خط الأعداد",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: البالونات الطايرة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "نطرح على خطّ الأعداد",
-     "say": "يلّا نتفرّج! في الطرحِ نقفزُ إلى الخلف.",
-     "emoji": "🦆",
-     "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m1155.mp3"
-    },
-    {
-     "kind": "eq",
-     "a": 12,
-     "op": "-",
-     "b": 5,
-     "emoji": "🦆",
-     "say": "اثنتا عشرةَ بطّة، خرجت منها خمس. بقيت سبعُ بطّات.",
-     "dur": 9,
-     "audio": "/lessons/1-math/g1t1/m1156.mp3"
-    },
-    {
-     "kind": "line",
-     "min": 5,
-     "max": 15,
-     "start": 12,
-     "jumps": [
-      -1,
-      -1,
-      -1,
-      -1
+     "set": "park",
+     "who": "dad",
+     "say": "ربطت 12 بالون عالمقعد. عدّوهم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
      ],
-     "say": "لأجدَ ناتجَ اثني عشر ناقص أربعة: أبدأُ بالعددِ الأكبر اثني عشر، ثمّ أعدُّ تنازليّاً أربعَ مرّات: أحدَ عشر، عشرة، تسعة، ثمانية.",
-     "dur": 9,
-     "stop": {
-      "id": "g1ma1-subline-v1",
-      "type": "numberline",
-      "prompt": "ابدأ من 15 وارجع 6 قفزات: أين تقف؟",
-      "min": 5,
-      "max": 15,
-      "answer": 9,
-      "start": 15,
-      "audio": "/lessons/1-math/g1t1/m1159.mp3"
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎈",
+      "t": "12"
      },
-     "text": "12 - 4 = 8",
-     "audio": "/lessons/1-math/g1t1/m1157.mp3"
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-01-sub-number-line-01"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! في الطرح بنرجع لورا.",
-     "emoji": "🌟",
+     "set": "park",
+     "who": "boy",
+     "say": "يا! الهوا طيّر 5 بالونات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎈",
+      "t": "− 5"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m1158.mp3"
+     "id": "fm-g1-math-t1-u4-01-sub-number-line-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "كم بالون ضلّ معنا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-01-sub-number-line-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! اليوم منطرح على خطّ الأعداد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الطَّرْحُ عَلى خَطِّ الْأَعْدادِ",
+       "12 − 5 = ؟"
+      ],
+      "e": "🎈"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-01-sub-number-line-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منبدأ من 12، ومنرجع لورا خمس نطّات: 11، 10، 9، 8، 7.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "12 − 5 = …",
+      "options": [
+       {
+        "text": "7"
+       },
+       {
+        "text": "8"
+       },
+       {
+        "text": "17"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u4-01-sub-number-line-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "line",
+       "min": 5,
+       "max": 15,
+       "start": 12,
+       "jumps": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+       ],
+       "text": "12 − 5 = 7"
+      },
+      "pal": 0,
+      "title": "12 − 5 = 7"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-01-sub-number-line-05"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "بالطرح بنطّ لليسار، يعني لورا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-01-sub-number-line-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "12 − 4: من 12 منرجع أربع نطّات: 11، 10، 9، 8.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "لِأَطْرَحَ عَلى خَطِّ الْأَعْدادِ، أَقْفِزُ:",
+      "options": [
+       {
+        "text": "إِلى الْخَلْفِ"
+       },
+       {
+        "text": "إِلى الْأَمامِ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u4-01-sub-number-line-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "line",
+       "min": 5,
+       "max": 15,
+       "start": 12,
+       "jumps": [
+        -1,
+        -1,
+        -1,
+        -1
+       ],
+       "text": "12 − 4 = 8"
+      },
+      "pal": 0,
+      "title": "12 − 4"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-01-sub-number-line-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "و15 − 6: من 15 لورا ستّ نطّات: وصلنا تسعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "line",
+       "min": 5,
+       "max": 15,
+       "start": 15,
+       "jumps": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+       ],
+       "text": "15 − 6 = 9"
+      },
+      "pal": 0,
+      "title": "15 − 6 = 9"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-01-sub-number-line-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مسألة: بمزرعة 18 خاروف، منهم 7 صغار. كم خاروف كبير؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "🐑 18 − 7 = ؟"
+      ],
+      "e": "🐑"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-01-sub-number-line-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "من 18 منرجع سبع نطّات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "18 − 7 = …",
+      "options": [
+       {
+        "text": "11"
+       },
+       {
+        "text": "12"
+       },
+       {
+        "text": "25"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u4-01-sub-number-line-f3"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "line",
+       "min": 10,
+       "max": 20,
+       "start": 18,
+       "jumps": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+       ],
+       "text": "18 − 7 = 11"
+      },
+      "pal": 0,
+      "title": "18 − 7"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-01-sub-number-line-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: أبدأ بالعدد الأكبر، وأعدّ تنازليّاً لورا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أَبْدَأُ بِالْعَدَدِ الْأَكْبَرِ",
+       "أَعُدُّ تَنازُلِيّاً (إِلى الْخَلْفِ)"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-01-sub-number-line-11"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "ضلّ معنا 7 بالونات: 12 − 5 = 7!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎈",
+      "t": "12 − 5 = 7"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-01-sub-number-line-12"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "صحّ! رجعتِ لورا خمس نطّات. وهلّق منربطهم منيح.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-01-sub-number-line-13"
     }
    ]
   },
@@ -240,11 +707,21 @@
   },
   {
    "type": "say",
-   "text": "في الحديقةِ 12 بطّة، نزلت منها 5 بطّاتٍ إلى البركة. كم بطّةً بقيت خارجَ البركة؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🔎",
-   "say": "في الحديقةِ اثنتا عشرةَ بطّة، نزلت منها خمسُ بطّاتٍ إلى البركة. كم بطّةً بقيت خارجَ البركة؟",
-   "audio": "/lessons/1-math/g1t1/m1160.mp3"
+   "title": "أَطْرَحُ بِالْقَفْزِ",
+   "text": "أَبْدَأُ بِالْعَدَدِ الْأَكْبَرِ، وَأَقْفِزُ إِلى الْخَلْفِ.",
+   "emoji": "🎈"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "numberline",
+    "prompt": "14 − 6 = ؟ (أَقْفِزُ إِلى الْخَلْفِ)",
+    "min": 5,
+    "max": 15,
+    "answer": 8,
+    "start": 14,
+    "id": "g1ma1-u4-01-sub-number-line-p1"
+   }
   },
   {
    "type": "question",
@@ -258,14 +735,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "أستعملُ خطَّ الأعدادِ للطرح: أبدأُ بالعددِ الأكبر، ثمّ أعدُّ تنازليّاً.  لأجدَ ناتجَ 12 - 4 ، أبدأُ بالعدد 12 ، ثمّ أعدُّ تنازليّاً 4 مرّات: 11 ، 10 ، 9 ، 8 . إذن: 12 - 4 = 8",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "أستعملُ خطَّ الأعدادِ للطرح: أبدأُ بالعددِ الأكبر، ثمّ أعدُّ تنازليّاً. لأجدَ اثني عشر ناقص أربعة، أبدأُ باثني عشر وأعدُّ إلى الخلفِ أربعَ مرّات، فأصلُ إلى ثمانية.",
-   "audio": "/lessons/1-math/g1t1/m1162.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "numberline",
@@ -277,13 +746,6 @@
     "id": "g1ma1-subline-learn-1",
     "audio": "/lessons/1-math/g1t1/m1163.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أستعملُ خطَّ الأعدادِ لأجدَ ناتجَ طرحِ عددين؟ أبدأُ بالعددِ الأكبر، وأقفزُ إلى اليسار.",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "audio": "/lessons/1-math/g1t1/m1164.mp3"
   },
   {
    "type": "say",
@@ -450,14 +912,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0031.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -604,14 +1058,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: اطلب إلى طفلك استعمال خطّ الأعداد لإيجاد ناتج 15 - 7 ، وأن يريك قفزاته.",
    "audio": "/lessons/1-math/g1t1/m1186.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تطرح على خطّ الأعداد.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m1187.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

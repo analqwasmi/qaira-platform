@@ -14,83 +14,474 @@
    "audio": "/lessons/1-math/g1t1/m0425.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: قراءة الأعداد وكتابتها",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: قمصان الملعب",
+   "shots": [
     {
-     "kind": "title",
-     "text": "نقرأ الأعداد حتى 99",
-     "say": "يلّا نتفرّج! كيف نقرأ العدد خمسة وسبعين؟",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0426.mp3"
-    },
-    {
-     "kind": "blocks",
-     "n": 75,
-     "say": "نقرأُ الآحادَ أوّلاً: خمسة، ثمّ العشرات: وسبعون. خمسةٌ وسبعون.",
-     "dur": 10.5,
-     "audio": "/lessons/1-math/g1t1/m0427.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "park",
+     "who": "dad",
+     "say": "يوم الرياضة! كل لاعب إله رقم على قميصه.",
+     "cast": [
       {
-       "text": "21"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "text": "32"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "text": "45"
-      },
-      {
-       "text": "56"
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
       }
      ],
-     "say": "واحدٌ وعشرون، اثنان وثلاثون، خمسةٌ وأربعون، ستّةٌ وخمسون.",
-     "audio": "/lessons/1-math/g1t1/m0428.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "text": "79"
-      },
-      {
-       "text": "81"
-      },
-      {
-       "text": "94"
-      }
-     ],
-     "say": "تسعةٌ وسبعون، واحدٌ وثمانون، أربعةٌ وتسعون.",
-     "stop": {
-      "id": "g1ma1-read-v1",
-      "type": "choice",
-      "prompt": "كيف نقرأ العدد 42؟",
-      "options": [
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
        {
-        "text": "اثنان وأربعون",
-        "audio": "/lessons/1-math/g1t1/m0432.mp3"
+        "e": "👕",
+        "t": "42"
        },
        {
-        "text": "أربعة وعشرون",
-        "audio": "/lessons/1-math/g1t1/m0433.mp3"
+        "e": "👕",
+        "t": "24"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-05-read-write-01"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "رقمي 42. بقراه: أربعة… وعشرين؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-05-read-write-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "ورقمي 24. نفس الأرقام! مين الصح؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-05-read-write-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! لنقرأ عدد من منزلتين: منقرأ الآحاد أوّل، وبعدين العشرات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 9,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "① الْآحادُ",
+       "② الْعَشَراتُ"
+      ],
+      "e": "🔤"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-05-read-write-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "75: الآحاد خمسة، والعشرات سبعين: خمسة وسبعين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 8,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "blocks",
+       "n": 75
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-05-read-write-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "21 واحد وعشرين، 53 تلاتة وخمسين، 94 أربعة وتسعين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 9,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "21 واحِدٌ وَعِشْرونَ",
+       "53 ثَلاثَةٌ وَخَمْسونَ",
+       "94 أَرْبَعَةٌ وَتِسْعونَ"
+      ],
+      "e": "📖"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-05-read-write-06"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "يعني 42: الآحاد اتنين… اتنين وأربعين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كيف نقرأُ العدد 42؟",
+      "options": [
+       {
+        "text": "اثنان وأربعون"
+       },
+       {
+        "text": "أربعة وعشرون"
+       },
+       {
+        "text": "أربعون"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-math/g1t1/m0431.mp3"
+      "id": "g1ma1-u1-05-read-write-f1"
      },
-     "audio": "/lessons/1-math/g1t1/m0429.mp3"
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-05-read-write-07"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! الآحاد أوّلاً، بعدين العشرات.",
-     "emoji": "🌟",
+     "set": "class",
+     "who": "girl",
+     "say": "و24 أربعة وعشرين. الأرقام نفسها، بس منازلها مختلفة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0430.mp3"
+     "id": "fm-g1-math-t1-u1-05-read-write-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وبالعكس: إذا سمعنا العدد منكتبه بالأرقام. تسعة وسبعين: العشرات سبعة والآحاد تسعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "stop": {
+      "type": "choice",
+      "prompt": "ستّة وثلاثون = …",
+      "options": [
+       {
+        "text": "36"
+       },
+       {
+        "text": "63"
+       },
+       {
+        "text": "9"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u1-05-read-write-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "تِسْعَةٌ وَسَبْعونَ = 79"
+      ],
+      "e": "✏️"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-05-read-write-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "علي قال: خمس عشرات وتمان آحاد بتنقرأ خمسة وتمانين. صح؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 9,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "5 عَشَراتٍ و 8 آحادٍ",
+       "خَمْسَةٌ وَثَمانونَ ؟"
+      ],
+      "e": "🔎"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-05-read-write-10"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "غلط! الآحاد تمانية: تمانية وخمسين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "3 عشرات و 7 آحاد تُقرأ:",
+      "options": [
+       {
+        "text": "سبعة وثلاثون"
+       },
+       {
+        "text": "ثلاثة وسبعون"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u1-05-read-write-f3"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-05-read-write-11"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "اللاعب رقم اتنين وأربعين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👕",
+      "t": "42"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-05-read-write-12"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "هاد أنا! الآحاد أوّل، وبعدين العشرات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-05-read-write-13"
     }
    ]
   },
@@ -290,11 +681,40 @@
   },
   {
    "type": "say",
-   "text": "كيف يقرأُ أحمدُ العددَ المكتوبَ على منزله: 75 ؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🔎",
-   "say": "كيف يقرأُ أحمدُ العددَ المكتوبَ على منزلِه؟ خمسةٌ وسبعون.",
-   "audio": "/lessons/1-math/g1t1/m0434.mp3"
+   "title": "قُمْصانُ الْمَلْعَبِ",
+   "text": "أقرأُ الآحادَ أوّلاً، ثمّ العشرات.",
+   "emoji": "👕"
+  },
+  {
+   "type": "question",
+   "q": {
+    "id": "g1ma1-u1-05-read-write-p1",
+    "type": "choice",
+    "answer": 0,
+    "prompt": "أيُّ عددٍ يُقرأُ «ستّة وعشرون»؟",
+    "options": [
+     {
+      "text": "26",
+      "audio": "/lessons/1-math/g1t1/m0722.mp3"
+     },
+     {
+      "text": "62"
+     },
+     {
+      "text": "60",
+      "audio": "/lessons/1-math/g1t1/m0829.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "id": "g1ma1-u1-05-read-write-p2",
+    "type": "number",
+    "prompt": "اكتبْ بالأرقام: واحد وتسعون",
+    "answer": 91
+   }
   },
   {
    "type": "question",
@@ -315,14 +735,6 @@
     "id": "g1ma1-read-explore-1",
     "audio": "/lessons/1-math/g1t1/m0435.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "لأقرأَ عدداً من منزلتين، أبدأُ بالآحادِ أوّلاً، ثمّ العشرات:  21 واحدٌ وعشرون ، 53 ثلاثةٌ وخمسون ، 94 أربعةٌ وتسعون",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "لأقرأَ عدداً من منزلتين، أبدأُ بالآحادِ أوّلاً، ثمّ العشرات.",
-   "audio": "/lessons/1-math/g1t1/m0438.mp3"
   },
   {
    "type": "question",
@@ -368,14 +780,6 @@
      ]
     ]
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف تختلفُ قراءةُ العدد 42 عن قراءةِ العدد 24 ؟ اثنان وأربعون، وأربعةٌ وعشرون: الأرقامُ نفسُها، لكنّ منازلَها مختلفة.",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "say": "كيف تختلفُ قراءةُ العددِ اثنين وأربعين عن قراءةِ العددِ أربعةٍ وعشرين؟ الأرقامُ نفسُها، لكنّ منازلَها مختلفة.",
-   "audio": "/lessons/1-math/g1t1/m0444.mp3"
   },
   {
    "type": "question",
@@ -609,14 +1013,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0031.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -629,6 +1025,15 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g1-math-t1-u1-05-read-write-pop0",
     "rounds": [
+     {
+      "q": "أيُّ عددٍ يُقرأُ «ستّة وعشرون»؟",
+      "options": [
+       "26",
+       "62",
+       "60"
+      ],
+      "answer": 0
+     },
      {
       "q": "اقرأ العدد 75",
       "options": [
@@ -661,16 +1066,6 @@
        "22"
       ],
       "answer": 1
-     },
-     {
-      "q": "اكتب بالأرقام: ثلاثة وخمسون",
-      "options": [
-       "53",
-       "54",
-       "52",
-       "63"
-      ],
-      "answer": 0
      }
     ],
     "audio": "/lessons/voice/b5ed2f8082068e.mp3"
@@ -799,14 +1194,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: اذكر لطفلك عدداً من منزلتين، ثمّ اطلب إليه كتابته بالأرقام، وتحديد القيمة المنزلية لأرقامه.",
    "audio": "/lessons/1-math/g1t1/m0470.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تقرأ وتكتب الأعداد لحدّ 99.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0471.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

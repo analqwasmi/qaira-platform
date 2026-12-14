@@ -9,107 +9,604 @@
  "steps": [
   {
    "type": "say",
-   "text": "يا هلا! لمّا المعلّمة بتحكي، شو بنعمل؟ بنسمع منيح! اليوم رح نتعلّم آداب الحديث والاستماع.",
+   "text": "يا هلا! ليان بتحكي عن رحلة البحر، وسامي بيقاطعها… يلّا نتعلّم آداب الحديث!",
    "title": "آدَابُ الْحَدِيثِ",
    "emoji": "🗣️",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0063.mp3"
+   "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: آداب الحديث",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: رحلةُ البحر",
+   "shots": [
     {
-     "kind": "title",
-     "text": "آداب الحديث",
-     "say": "يلّا نتعلّم كيف نحكي ونسمع بأدب!",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-social/g1t2/j0064.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "الاستماع",
-     "say": "أُصغي إلى مَن يتحدّث، ولا أقاطعُه.",
-     "emoji": "👂",
-     "stop": {
-      "id": "g1ss2-talk-v1",
-      "type": "choice",
-      "prompt": "ماذا أفعلُ عندما يتحدّثُ غيري؟",
-      "options": [
-       {
-        "emoji": "👂",
-        "text": "أُصْغِي",
-        "audio": "/lessons/1-social/g1t2/j0071.mp3"
-       },
-       {
-        "emoji": "🙊",
-        "text": "أُقَاطِعُ",
-        "audio": "/lessons/1-social/g1t2/j0072.mp3"
-       }
-      ],
-      "answer": 0,
-      "audio": "/lessons/1-social/g1t2/j0070.mp3"
-     },
-     "audio": "/lessons/1-social/g1t2/j0065.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "الاستئذان",
-     "say": "أرفعُ يدي وأستأذنُ قبلَ أن أتحدّثَ في الصفّ.",
-     "emoji": "✋",
-     "audio": "/lessons/1-social/g1t2/j0066.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "التحدّث",
-     "say": "أتحدّثُ بهدوءٍ واحترام، وبصوتٍ مناسب.",
-     "emoji": "🗣️",
-     "stop": {
-      "id": "g1ss2-talk-v2",
-      "type": "choice",
-      "prompt": "كيف أتحدّث؟",
-      "options": [
-       {
-        "text": "بِهُدُوءٍ وَاحْتِرَامٍ",
-        "audio": "/lessons/1-social/g1t2/j0074.mp3"
-       },
-       {
-        "text": "بِصُرَاخٍ",
-        "audio": "/lessons/1-social/g1t2/j0075.mp3"
-       }
-      ],
-      "answer": 0,
-      "audio": "/lessons/1-social/g1t2/j0073.mp3"
-     },
-     "audio": "/lessons/1-social/g1t2/j0067.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بدّه يحكيلنا عن رحلته بالعطلة؟",
+     "cast": [
       {
-       "emoji": "👴",
-       "text": "جَدِّي"
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "👩‍🏫",
-       "text": "مُعَلِّمَتِي"
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
       },
       {
-       "emoji": "🧒",
-       "text": "زُمَلَائِي"
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
       }
      ],
-     "say": "أتحدّثُ بأدبٍ مع الجميع.",
-     "audio": "/lessons/1-social/g1t2/j0068.mp3"
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🗣️",
+      "t": "مَن يحكي عن رحلتِه؟"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-02-talk-01"
     },
     {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "برافو! يلّا نلعب لعبة إشارة الأدب.",
-     "emoji": "👏",
+     "set": "class",
+     "who": "girl",
+     "say": "أنا يا مِس! رحنا عالبحر، ولعبنا بالرمل…",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
      "dialect": "jo",
-     "audio": "/lessons/1-social/g1t2/j0069.mp3"
+     "id": "fm-g1-social-t2-u4-02-talk-02"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "وأنا سبحت كتيييير! وكمان…",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📢",
+      "t": "سامي يقاطعُ ويصرخ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-02-talk-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "لحظة يا سامي. ليان عم تحكي. خلّينا نتعلّم آداب الحديث والاستماع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🗣️",
+        "t": "التحدّث: Speaking"
+       },
+       {
+        "e": "👂",
+        "t": "الاستماع: Listening"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-02-talk-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "لمّا حدا يحكي: بنصغي إله، وما بنقاطعه. وقبل ما نحكي بالصفّ، بنرفع إيدنا وبنستأذن. وبنحكي بهدوء واحترام، وبصوت مناسب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "أريدُ أن أتكلّمَ في الصفّ. أنا:",
+      "options": [
+       {
+        "text": "أتكلّمُ فوراً بصوتٍ عالٍ"
+       },
+       {
+        "text": "أرفعُ يدي وأستأذن"
+       }
+      ],
+      "answer": 1,
+      "id": "g1ss2-talk-f1"
+     },
+     "prop": {
+      "kind": "hub",
+      "c": {
+       "e": "🗣️",
+       "t": "آدابُ الحديثِ والاستماع"
+      },
+      "items": [
+       {
+        "e": "👂",
+        "t": "أُصغي إلى مَن يتحدّث"
+       },
+       {
+        "e": "🤐",
+        "t": "لا أقاطعُه"
+       },
+       {
+        "e": "✋",
+        "t": "أرفعُ يدي وأستأذن"
+       },
+       {
+        "e": "🗣️",
+        "t": "أتحدّثُ بهدوءٍ واحترام"
+       },
+       {
+        "e": "🔉",
+        "t": "بصوتٍ مناسب"
+       },
+       {
+        "e": "🤝",
+        "t": "أحترمُ آراءَ زملائي"
+       }
+      ],
+      "title": "أُصغي إلى الآخرين، وأتحدّثُ إليهم بأدب"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-02-talk-05"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "مِس، بستأذن: ممكن أحكي بعد ليان؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✋",
+      "t": "أستأذنُ قبلَ الحديث"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-02-talk-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أكيد، تفضّل بعدها. الاستئذان من آداب الحديث.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "الاستئذانُ قبلَ الحديث:",
+      "options": [
+       {
+        "text": "من آدابِ الحديث"
+       },
+       {
+        "text": "يضيّعُ الوقت"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ss2-talk-f2"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-02-talk-07"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وأنا بسمع سامي للآخر. وبحترم رأيه، حتّى لو غير رأيي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🤝",
+      "t": "أحترمُ رأيَ زملائي"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-02-talk-08"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "سامي! عم بحكيلك، وإنت مشغول بالموبايل!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📱",
+      "t": "ألعبُ بالهاتفِ وأختي تحدّثُني؟"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-02-talk-09"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "حطّ الموبايل يا سامي، واسمع أختك. وكمان سيدو، منسمع حديثه باحترام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أختي تحدّثُني. أنا:",
+      "options": [
+       {
+        "text": "أتركُ الهاتفَ وأستمعُ إليها"
+       },
+       {
+        "text": "أبقى ألعبُ بالهاتف"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ss2-talk-f3"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-02-talk-10"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "ومع كل الناس منحكي بأدب: مع سيدو، ومع إخواتنا، ومع المعلّم، ومع زملاءنا، ومع البيّاع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "prop": {
+      "kind": "do",
+      "items": [
+       {
+        "e": "👴",
+        "t": "أتحدّثُ معَ جدّي باحترامٍ وأُصغي إليه",
+        "ok": true
+       },
+       {
+        "e": "👦",
+        "t": "أستمعُ لحديثِ أخي",
+        "ok": true
+       },
+       {
+        "e": "✋",
+        "t": "أستأذنُ معلّمي قبلَ التحدّث",
+        "ok": true
+       },
+       {
+        "e": "🛒",
+        "t": "أتحدّثُ بأدبٍ عندَ شراءِ حاجاتي",
+        "ok": true
+       },
+       {
+        "e": "📢",
+        "t": "أصرخُ بصوتٍ عالٍ",
+        "ok": false
+       },
+       {
+        "e": "🙊",
+        "t": "أقاطعُ المتحدّث",
+        "ok": false
+       }
+      ],
+      "title": "أتحدّثُ بأدبٍ معَ الجميع",
+      "cols": 3
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-02-talk-11"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "مرحبا عمّو، لو سمحت بدّي دفتر. شكراً إلك!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🛒",
+      "t": "أتحدّثُ بأدبٍ عندَ شراءِ حاجاتي"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-02-talk-12"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "أهلاً فيكِ يا مؤدّبة! تفضّلي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-02-talk-13"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "أنا إنسانٌ مهذّب، أتحدّثُ بأدبٍ مع الآخرين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎵",
+      "t": "أنا إنسانٌ مهذّب، أتحدّثُ بأدبٍ معَ الآخرين"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-02-talk-14"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ملخّص درسنا: بنصغي وما بنقاطع، وبنستأذن، وبنحكي بهدوء. هيك بنكسب محبّة الناس. ونشاطنا: لوحة حائط بآداب الحديث، منعرضها قدّام زملاءنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أُصغي إلى المتحدّثِ ولا أقاطعُه",
+       "أستأذنُ، وأتحدّثُ بهدوءٍ واحترام",
+       "ألتزمُ بآدابِ الحديثِ لأكسبَ محبّةَ الآخرين"
+      ],
+      "e": "🗣️"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u4-02-talk-15"
     }
    ]
   },
@@ -278,11 +775,30 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "أُصغي إلى حديثِ الآخرين، وأتحدّثُ إليهم بأدب.\nالتحدّث: Speaking    الاستماع: Listening",
-   "title": "الْفِكْرَةُ الرَّئِيسَةُ",
-   "emoji": "👂",
-   "audio": "/lessons/1-social/g1t2/j0076.mp3"
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1ss2-talk-p1",
+    "prompt": "أقاطعُ زميلي وهو يتحدّث.",
+    "answer": false
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أشتري دفتراً من البائع. أقول:",
+    "options": [
+     {
+      "text": "لو سمحت، وشكراً"
+     },
+     {
+      "text": "أعطني بسرعة!"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-talk-p2"
+   }
   },
   {
    "type": "question",
@@ -325,13 +841,6 @@
     "id": "g1ss2-talk-why",
     "audio": "/lessons/1-social/g1t2/j0080.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "من آدابِ الحديثِ والاستماع:\nأتحدّثُ مع جدّي باحترام، وأُصغي إلى حديثِه.\nأستمعُ لحديثِ أخي.\nأستأذنُ من معلّمي قبلَ التحدّث.\nأحترمُ آراءَ زملائي.\nأتحدّثُ بأدبٍ عندَ شراءِ حاجاتي.",
-   "title": "أُفَكِّرُ",
-   "emoji": "📋",
-   "audio": "/lessons/1-social/g1t2/j0083.mp3"
   },
   {
    "type": "lab",
@@ -427,13 +936,6 @@
     "interrupt": "/lessons/1-social/g1t2/j0091.mp3",
     "phone": "/lessons/1-social/g1t2/j0092.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "ألتزمُ بآدابِ التحدّثِ والاستماع؛ لأكسبَ محبّةَ الآخرين.",
-   "title": "أَسْتَنْتِجُ",
-   "emoji": "❤️",
-   "audio": "/lessons/1-social/g1t2/j0093.mp3"
   },
   {
    "type": "question",
@@ -581,30 +1083,6 @@
   },
   {
    "type": "say",
-   "text": "ردّد ورا: أنا إنسانٌ مهذّب، أتحدّثُ بأدبٍ مع الآخرين.",
-   "title": "أُرَدِّدُ",
-   "emoji": "🎵",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0107.mp3"
-  },
-  {
-   "type": "say",
-   "text": "نشاط مع أهلك: اعملوا لوحة حائط فيها آداب الحديث والاستماع، واعرضوها قدّام زملائك.",
-   "title": "نَشَاطٌ مَنْزِلِيٌّ",
-   "emoji": "🏠",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0108.mp3"
-  },
-  {
-   "type": "say",
-   "text": "يا سلام عليك! إنت مهذّب وبتعرف تحكي وتسمع.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-social/g1t2/j0109.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -617,6 +1095,14 @@
     "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
     "id": "gm-g1-social-t2-u4-02-talk-pop0",
     "rounds": [
+     {
+      "q": "أشتري دفتراً من البائع. أقول:",
+      "options": [
+       "لو سمحت، وشكراً",
+       "أعطني بسرعة!"
+      ],
+      "answer": 0
+     },
      {
       "q": "ماذا عليَّ أن أفعلَ عندما تتحدّثُ معلّمتي؟",
       "options": [
@@ -646,14 +1132,6 @@
       "options": [
        "😊 صَحِيحٌ",
        "😟 غَيْرُ صَحِيحٍ"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "عندما يتحدّثُ معلّمي:",
-      "options": [
-       "أُصْغِي إِلَيْهِ",
-       "أُقَاطِعُهُ"
       ],
       "answer": 0
      }
@@ -743,5 +1221,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

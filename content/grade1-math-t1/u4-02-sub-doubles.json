@@ -14,61 +14,520 @@
    "audio": "/lessons/1-math/g1t1/m1188.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: الطرح باستعمال الضعف",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: كعك الجيران",
+   "shots": [
     {
-     "kind": "title",
-     "text": "الطرح بالضِّعف",
-     "say": "يلّا نتفرّج! قطارٌ فيه أربعَ عشرةَ عربة.",
-     "emoji": "🚂",
-     "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m1189.mp3"
-    },
-    {
-     "kind": "train",
-     "a": 5,
-     "b": 5,
-     "say": "تعلّمتُ سابقاً إيجادَ ضِعفِ عدد: خمسة زائد خمسة يساوي عشرة.",
-     "dur": 6.0,
-     "text": "5 + 5 = 10",
-     "audio": "/lessons/1-math/g1t1/m1190.mp3"
-    },
-    {
-     "kind": "eq",
-     "a": 10,
-     "op": "-",
-     "b": 5,
-     "emoji": "🟥",
-     "say": "ويمكنني أيضاً استعمالُ الضِّعفِ لإيجادِ ناتجِ الطرح: عشرة ناقص خمسة يساوي خمسة.",
-     "dur": 8.25,
-     "text": "10 - 5 = 5",
-     "audio": "/lessons/1-math/g1t1/m1191.mp3"
-    },
-    {
-     "kind": "train",
-     "a": 7,
-     "b": 7,
-     "say": "سبعة زائد سبعة يساوي أربعةَ عشر، إذن أربعةَ عشرَ ناقص سبعة يساوي سبعة.",
-     "dur": 7.2,
-     "stop": {
-      "id": "g1ma1-subdoubles-v1",
-      "type": "number",
-      "prompt": "إذا كان 8 + 8 = 16 ، فإنّ:",
-      "answer": 8,
-      "expr": "16 - 8 = ?",
-      "audio": "/lessons/1-math/g1t1/m1194.mp3"
+     "set": "home",
+     "who": "mom",
+     "say": "خبزت 14 كعكة. خدوا 7 للجيران.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🍪",
+      "t": "14"
      },
-     "text": "14 - 7 = 7",
-     "audio": "/lessons/1-math/g1t1/m1192.mp3"
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-02-sub-doubles-01"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! الضّعف بيساعدنا بالطرح.",
-     "emoji": "🌟",
+     "set": "home",
+     "who": "girl",
+     "say": "أنا بحملهم! 7 كعكات بالصحن.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍪",
+      "t": "− 7"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m1193.mp3"
+     "id": "fm-g1-math-t1-u4-02-sub-doubles-02"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وكم كعكة بتضلّ إلنا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-02-sub-doubles-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الضعف بيساعدنا بالطرح! 5 + 5 = 10، يعني 10 − 5 = 5.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 11,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "5 + 5 = 10",
+       "10 − 5 = 5"
+      ],
+      "e": "🍪"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-02-sub-doubles-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "عشر تفّاحات، شلنا خمسة: ضلّوا خمسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "eq",
+       "a": 10,
+       "b": 5,
+       "op": "-",
+       "emoji": "🍎"
+      },
+      "pal": 0,
+      "title": "10 − 5 = 5"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-02-sub-doubles-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "4 + 4 = 8، إذن 8 − 4 = 4.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "4 + 4 = 8، إِذَنْ 8 − 4 = …",
+      "options": [
+       {
+        "text": "4"
+       },
+       {
+        "text": "8"
+       },
+       {
+        "text": "12"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u4-02-sub-doubles-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "eq",
+       "a": 8,
+       "b": 4,
+       "op": "-",
+       "emoji": "🍐"
+      },
+      "pal": 0,
+      "title": "8 − 4 = 4"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-02-sub-doubles-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "و8 + 8 = 16، إذن 16 − 8 = 8.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 10,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "8 + 8 = 16",
+       "16 − 8 = 8"
+      ],
+      "e": "💡"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-02-sub-doubles-07"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "وأنا بعرف 7 + 7 = 14. يعني 14 − 7 = 7! ضلّ إلنا 7 كعكات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "14 − 7 = …",
+      "options": [
+       {
+        "text": "7"
+       },
+       {
+        "text": "14"
+       },
+       {
+        "text": "6"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u4-02-sub-doubles-f2"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-02-sub-doubles-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مسألة: مع أنسام 12 دينار، شرت شنطة بـ 6 دنانير. كم ضلّ معها؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 11,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "💰 12 − 6 = ؟",
+       "6 + 6 = 12"
+      ],
+      "e": "👜"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-02-sub-doubles-09"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ضعف الستّة 12. يعني ضلّ معها 6 دنانير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "12 − 6 = …",
+      "options": [
+       {
+        "text": "6"
+       },
+       {
+        "text": "12"
+       },
+       {
+        "text": "18"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u4-02-sub-doubles-f3"
+     },
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-02-sub-doubles-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: إذا عرفت الضعف، بعرف الطرح.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أَسْتَعْمِلُ الضِّعْفَ لِأَطْرَحَ",
+       "6 + 6 = 12 ← 12 − 6 = 6"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-02-sub-doubles-11"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "7 للجيران، و7 إلنا: ضعف السبعة 14!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🍪",
+        "t": "7"
+       },
+       {
+        "e": "🍪",
+        "t": "7"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-02-sub-doubles-12"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "صحّ! يلّا كل واحد ياخد كعكة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "cheer"
+      }
+     ],
+     "at": 520,
+     "cam": "two",
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-02-sub-doubles-13"
     }
    ]
   },
@@ -266,10 +725,19 @@
   },
   {
    "type": "say",
-   "text": "مع مها لعبةُ قطارٍ يتكوّنُ من 14 عربة. إذا فصلت منه 7 عربات، فكم عربةً تبقى في القطار؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🔎",
-   "audio": "/lessons/1-math/g1t1/m1195.mp3"
+   "title": "الطَّرْحُ بِالضِّعْفِ",
+   "text": "أَتَذَكَّرُ الضِّعْفَ لِأَجِدَ ناتِجَ الطَّرْحِ.",
+   "emoji": "🍪"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "9 + 9 = 18، إِذَنْ",
+    "expr": "18 − 9 = ?",
+    "answer": 9,
+    "id": "g1ma1-u4-02-sub-doubles-p1"
+   }
   },
   {
    "type": "question",
@@ -285,14 +753,6 @@
     "id": "g1ma1-subdoubles-explore-1",
     "audio": "/lessons/1-math/g1t1/m1196.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "أستعملُ الضِّعفَ لأجدَ ناتجَ 10 - 5 : أعرفُ أنّ 5 + 5 = 10 ، إذن 10 - 5 = 5",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "أستعملُ الضِّعفَ لأجدَ ناتجَ عشرة ناقص خمسة: أعرفُ أنّ خمسة زائد خمسة يساوي عشرة، إذن عشرة ناقص خمسة يساوي خمسة.",
-   "audio": "/lessons/1-math/g1t1/m1197.mp3"
   },
   {
    "type": "question",
@@ -315,14 +775,6 @@
     "id": "g1ma1-subdoubles-learn-2",
     "audio": "/lessons/1-math/g1t1/m1199.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أستفيدُ من الضِّعفِ في إيجادِ ناتجِ 8 - 4 ؟ 4 + 4 = 8 ، إذن 8 - 4 = 4",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "say": "كيف أستفيدُ من الضِّعفِ في إيجادِ ثمانية ناقص أربعة؟ أربعة زائد أربعة ثمانية، إذن ثمانية ناقص أربعة أربعة.",
-   "audio": "/lessons/1-math/g1t1/m1200.mp3"
   },
   {
    "type": "say",
@@ -559,14 +1011,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0031.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -588,39 +1032,39 @@
       "answer": 0
      },
      {
+      "q": "9 + 9 = 18، إِذَنْ  18 − 9 = ?",
+      "options": [
+       "8",
+       "9",
+       "10"
+      ],
+      "answer": 1
+     },
+     {
       "q": "5 + 5 = ?",
       "options": [
-       "9",
-       "20",
        "10",
-       "11"
-      ],
-      "answer": 2
-     },
-     {
-      "q": "إذن:  10 - 5 = ?",
-      "options": [
-       "6",
-       "4",
-       "5"
-      ],
-      "answer": 2
-     },
-     {
-      "q": "إذن:  4 - 2 = ?",
-      "options": [
-       "2",
-       "3",
-       "1"
+       "11",
+       "9",
+       "20"
       ],
       "answer": 0
      },
      {
-      "q": "إذن:  8 - 4 = ?",
+      "q": "إذن:  10 - 5 = ?",
       "options": [
-       "3",
-       "4",
-       "5"
+       "5",
+       "6",
+       "4"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "إذن:  4 - 2 = ?",
+      "options": [
+       "1",
+       "2",
+       "3"
       ],
       "answer": 1
      }
@@ -690,14 +1134,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: اطلب إلى طفلك إيجاد ناتج 14 - 7 باستعمال الضِّعف، وأن يشرح لك كيف فكّر.",
    "audio": "/lessons/1-math/g1t1/m1228.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو! الضِّعف صار يساعدك بالطرح.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m1229.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

@@ -14,83 +14,471 @@
    "audio": "/lessons/1-math/g1t2/n0916.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: القطع النقديّة الأردنيّة",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: قلم بعشر قروش",
+   "shots": [
     {
-     "kind": "title",
-     "text": "قلم بـ 10 قروش",
-     "say": "أيُّ القطعتين النقديّتين أختارُ لأشتريَ قلمَ الرصاصِ الذي ثمنُه عشرةُ قروش؟",
-     "emoji": "✏️",
+     "set": "shop",
+     "who": "seller",
+     "say": "أهلين! القلم بعشر قروش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "✏️",
+      "t": "10 قُروشٍ"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0917.mp3"
+     "id": "fm-g1-math-t2-u10-05-coins-01"
     },
     {
-     "kind": "coins",
-     "coins": [
-      1,
-      5,
-      10
+     "set": "shop",
+     "who": "boy",
+     "say": "معي قطع كتير! أيّ وحدة بعطيك؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
      ],
-     "say": "أتعرّفُ القطعَ النقديّةَ الأردنيّة: القرشُ نحاسيُّ اللون، وقطعةُ الخمسةِ قروش، وقطعةُ العشرةِ قروش فضّيّتان مستديرتان.",
-     "dur": 7,
-     "text": "1 · 5 · 10",
-     "audio": "/lessons/1-math/g1t2/n0918.mp3"
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-05-coins-02"
     },
     {
-     "kind": "coins",
-     "coins": [
-      25,
-      50
+     "set": "class",
+     "who": "teacher",
+     "say": "هاي القطع النقديّة الأردنيّة: القرش لونه نحاسي، و5 قروش و10 قروش فضّيّات ومدوّرات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
      ],
-     "say": "وقطعةُ الخمسةِ والعشرين قرشاً تُسمّى ربعَ دينار، وقطعةُ الخمسين قرشاً تُسمّى نصفَ دينار. ولكلٍّ منهما سبعةُ أضلاع.",
-     "dur": 7,
-     "text": "ربع دينار · نصف دينار",
+     "dur": 12,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "coins",
+       "coins": [
+        1,
+        5,
+        10
+       ],
+       "text": "1 · 5 · 10"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-05-coins-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وقطعة 25 قرش اسمها ربع دينار، وقطعة 50 اسمها نصّ دينار. كل وحدة إلها 7 أضلاع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
      "stop": {
-      "id": "g1ma2-coins-v1",
       "type": "choice",
-      "prompt": "كم قرشاً في ربع الدينار؟",
+      "prompt": "كَمْ قِرْشاً في رُبْعِ الدّينارِ؟",
       "options": [
        {
-        "text": "25",
-        "audio": "/lessons/1-math/g1t2/n0138.mp3"
+        "text": "25"
        },
        {
-        "text": "50",
-        "audio": "/lessons/1-math/g1t2/n0923.mp3"
+        "text": "50"
        },
        {
-        "text": "10",
-        "audio": "/lessons/1-math/g1t2/n0143.mp3"
+        "text": "10"
        }
       ],
       "answer": 0,
-      "coins": [
-       25
-      ],
-      "audio": "/lessons/1-math/g1t2/n0922.mp3"
+      "id": "g1ma2-u10-05-coins-f1"
      },
-     "audio": "/lessons/1-math/g1t2/n0919.mp3"
-    },
-    {
-     "kind": "coins",
-     "coins": [
-      25,
-      10,
-      5
-     ],
-     "say": "مجموعُ هذه القطع: خمسةٌ وعشرون، خمسةٌ وثلاثون، أربعون قرشاً. أبدأُ بالقطعةِ الأكبر.",
-     "dur": 7,
-     "text": "25 + 10 + 5 = 40",
-     "audio": "/lessons/1-math/g1t2/n0920.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! صرت تعرف مصاري الأردن.",
-     "emoji": "🌟",
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "coins",
+       "coins": [
+        25,
+        50
+       ],
+       "text": "ربع دينار · نصف دينار"
+      },
+      "pal": 0
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t2/n0921.mp3"
+     "id": "fm-g1-math-t2-u10-05-coins-04"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ونصّ الدينار 50 قرش!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-05-coins-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "القلم بعشر قروش: بندفع قطعة العشرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "stop": {
+      "type": "choice",
+      "prompt": "الْقَلَمُ بِـ 10 قُروشٍ. أَيَّ قِطْعَةٍ أَدْفَعُ؟",
+      "options": [
+       {
+        "text": "قِطْعَةَ 10 قُروشٍ"
+       },
+       {
+        "text": "قِطْعَةَ 5 قُروشٍ"
+       },
+       {
+        "text": "قِطْعَةَ قِرْشٍ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-u10-05-coins-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "✏️ = 10 قُروشٍ",
+       "أَدْفَعُ قِطْعَةَ 10"
+      ],
+      "e": "🪙"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-05-coins-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "لنعدّ المصاري، منبلّش بالقطعة الأكبر: 25، 35، 40 قرش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 11,
+     "stop": {
+      "type": "choice",
+      "prompt": "رُبْعُ دينارٍ وَ 10 قُروشٍ وَ 5 قُروشٍ. كَمْ قِرْشاً؟",
+      "options": [
+       {
+        "text": "40"
+       },
+       {
+        "text": "30"
+       },
+       {
+        "text": "45"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-u10-05-coins-f3"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "coins",
+       "coins": [
+        25,
+        10,
+        5
+       ],
+       "text": "25 + 10 + 5 = 40"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-05-coins-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وبدّي 65 قرش: نصّ دينار، و10، و5.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "coins",
+       "coins": [
+        50,
+        10,
+        5
+       ],
+       "text": "50 + 10 + 5 = 65"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-05-coins-08"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "50، 60، 65. صحّ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 410,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-05-coins-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: القرش، و5، و10، وربع الدينار 25، ونصّ الدينار 50.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 9,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "قِرْشٌ · 5 · 10 قُروشٍ",
+       "رُبْعُ دينارٍ 25 · نِصْفُ دينارٍ 50"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-05-coins-10"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "عمّو، تفضّل: قطعة العشر قروش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "coins",
+       "coins": [
+        10
+       ],
+       "text": "10"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-05-coins-11"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "شكراً! والقلم إلك.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u10-05-coins-12"
     }
    ]
   },
@@ -296,11 +684,31 @@
   },
   {
    "type": "say",
-   "text": "أيُّ القطعتين النقديّتين أختارُ لأشتريَ قلمَ الرصاصِ الذي ثمنُه 10 قروش؟",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "✏️",
-   "say": "أيُّ القطعتين النقديّتين أختارُ لأشتريَ قلمَ الرصاصِ الذي ثمنُه عشرةُ قروش؟",
-   "audio": "/lessons/1-math/g1t2/n0924.mp3"
+   "title": "الْقِطَعُ النَّقْدِيَّةُ",
+   "text": "قِرْشٌ، 5 قُروشٍ، 10 قُروشٍ، رُبْعُ دينارٍ 25 قِرْشاً، نِصْفُ دينارٍ 50 قِرْشاً.",
+   "emoji": "🪙"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أَصِلُ كُلَّ قِطْعَةٍ بِقيمَتِها",
+    "pairs": [
+     [
+      "رُبْعُ دينارٍ",
+      "25 قِرْشاً"
+     ],
+     [
+      "نِصْفُ دينارٍ",
+      "50 قِرْشاً"
+     ],
+     [
+      "الْقِرْشُ",
+      "1"
+     ]
+    ],
+    "id": "g1ma2-u10-05-coins-p1"
+   }
   },
   {
    "type": "question",
@@ -315,14 +723,6 @@
     "id": "g1ma2-coins-explore-1",
     "audio": "/lessons/1-math/g1t2/n0925.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "أتعرّفُ القطعَ النقديّةَ الأردنيّة: قرش، 5 قروش، 10 قروش، 25 قرشاً وهي تُسمّى ربعَ دينار، 50 قرشاً وهي تُسمّى نصفَ دينار.",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "أتعرّفُ القطعَ النقديّةَ الأردنيّة: قرش، وخمسةُ قروش، وعشرةُ قروش، وخمسةٌ وعشرون قرشاً وهي ربعُ دينار، وخمسون قرشاً وهي نصفُ دينار.",
-   "audio": "/lessons/1-math/g1t2/n0926.mp3"
   },
   {
    "type": "question",
@@ -388,13 +788,6 @@
     "id": "g1ma2-coins-learn-3",
     "audio": "/lessons/1-math/g1t2/n0933.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كم قرشاً في ربعِ دينار؟",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "audio": "/lessons/1-math/g1t2/n0934.mp3"
   },
   {
    "type": "say",
@@ -569,11 +962,33 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n0030.mp3"
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-math-t2-u10-05-coins-memory0",
+    "pairs": [
+     [
+      "رُبْعُ دينارٍ",
+      "25 قِرْشاً"
+     ],
+     [
+      "نِصْفُ دينارٍ",
+      "50 قِرْشاً"
+     ],
+     [
+      "الْقِرْشُ",
+      "1"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
   },
   {
    "type": "quiz",
@@ -671,14 +1086,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: ضع أمام طفلك قطعاً نقديّة أردنيّة مختلفة، واطلب إليه تعرّف كلّ قطعة، ثمّ إيجاد عدد القروش في كلّ منها. مشروع الوحدة «كشك العصير»: اصنعا كشكاً صغيراً بأسعار، وتبادلا البيع والشراء بالقطع النقديّة.",
    "audio": "/lessons/1-math/g1t2/n0951.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تعرف القطع النقديّة الأردنيّة.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t2/n0952.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

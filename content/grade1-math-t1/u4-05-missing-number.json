@@ -14,57 +14,526 @@
    "audio": "/lessons/1-math/g1t1/m1326.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: العدد المفقود",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: كراج سامي",
+   "shots": [
     {
-     "kind": "title",
-     "text": "العدد المفقود",
-     "say": "يلّا نتفرّج! ستّة زائد كم يساوي ثلاثةَ عشر؟",
-     "emoji": "🕵️",
-     "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m1327.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "6 + ؟ = 13",
-     "say": "أستعملُ الحقائقَ المترابطة: ثلاثةَ عشرَ ناقص ستّة.",
-     "emoji": "🔺",
-     "audio": "/lessons/1-math/g1t1/m1328.mp3"
-    },
-    {
-     "kind": "line",
-     "min": 5,
-     "max": 15,
-     "start": 13,
-     "jumps": [
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
+     "set": "home",
+     "who": "boy",
+     "say": "بكراجي 12 سيّارة. صفّيت 7، والباقي بالصندوق.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
      ],
-     "say": "ثلاثةَ عشرَ ناقص ستّة يساوي سبعة. العددُ المفقودُ سبعة.",
-     "dur": 8,
-     "stop": {
-      "id": "g1ma1-missingno-v1",
-      "type": "number",
-      "prompt": "أجد العدد المفقود",
-      "answer": 5,
-      "expr": "16 - ? = 11",
-      "audio": "/lessons/1-math/g1t1/m1331.mp3"
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🚗",
+        "t": "7"
+       },
+       {
+        "e": "📦",
+        "t": "❓"
+       }
+      ]
      },
-     "text": "13 - 6 = 7",
-     "audio": "/lessons/1-math/g1t1/m1329.mp3"
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-05-missing-number-01"
     },
     {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو يا محقّق!",
-     "emoji": "🌟",
+     "set": "home",
+     "who": "girl",
+     "say": "كم سيّارة بالصندوق؟ ما بدّي أفتحه!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m1330.mp3"
+     "id": "fm-g1-math-t1-u4-05-missing-number-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "في رقم مخبّى: 7 + ؟ = 12. منلاقيه بالطرح.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 9,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "7 + ؟ = 12",
+       "12 − 7 = ؟"
+      ],
+      "e": "❓"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-05-missing-number-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "12 − 7: من 12 لورا سبع نطّات: خمسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "7 + ؟ = 12",
+      "options": [
+       {
+        "text": "5"
+       },
+       {
+        "text": "19"
+       },
+       {
+        "text": "7"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u4-05-missing-number-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "line",
+       "min": 5,
+       "max": 15,
+       "start": 12,
+       "jumps": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+       ],
+       "text": "12 − 7 = 5"
+      },
+      "pal": 0,
+      "title": "7 + 5 = 12"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-05-missing-number-04"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "يعني بالصندوق 5 سيّارات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-05-missing-number-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "و6 + ؟ = 13: منطرح 13 − 6 = 7.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 10,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "6 + ؟ = 13",
+       "13 − 6 = 7"
+      ],
+      "e": "💡"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-05-missing-number-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وإذا المخبّى بالطرح؟ 16 − ؟ = 11: منطرح 16 − 11 = 5.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 11,
+     "stop": {
+      "type": "choice",
+      "prompt": "16 − ؟ = 11",
+      "options": [
+       {
+        "text": "5"
+       },
+       {
+        "text": "27"
+       },
+       {
+        "text": "6"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u4-05-missing-number-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "16 − ؟ = 11",
+       "16 − 11 = 5"
+      ],
+      "e": "🔍"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-05-missing-number-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "و؟ − 4 = 7: هون منجمع! 7 + 4 = 11.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 10,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "؟ − 4 = 7",
+       "7 + 4 = 11"
+      ],
+      "e": "➕"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-05-missing-number-08"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "يعني الرقم المخبّى 11، لأنّه 11 − 4 = 7.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 410,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-05-missing-number-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مسألة: خالد حفظ 12 نشيد، وبعدين حفظ كمان، صاروا 19. كم نشيد حفظ كمان؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 11,
+     "stop": {
+      "type": "choice",
+      "prompt": "12 + ؟ = 19",
+      "options": [
+       {
+        "text": "7"
+       },
+       {
+        "text": "31"
+       },
+       {
+        "text": "6"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u4-05-missing-number-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "🎵 12 + ؟ = 19",
+       "19 − 12 = ؟"
+      ],
+      "e": "🎵"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-05-missing-number-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: الطرح بيلاقي المخبّى بالجمع، والجمع بيلاقي المخبّى بالطرح.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 9,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "7 + ؟ = 12 ← 12 − 7",
+       "؟ − 4 = 7 ← 7 + 4"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-05-missing-number-11"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "يلّا نفتح الصندوق… 1، 2، 3، 4، 5! صحّ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📦",
+      "t": "🚗 5"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-05-missing-number-12"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ما احتجنا نفتحه: 12 − 7 = 5.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u4-05-missing-number-13"
     }
    ]
   },
@@ -229,10 +698,29 @@
   },
   {
    "type": "say",
-   "text": "كم سيارةً يجبُ أن نضيفَ إلى 7 سيارات لتصبحَ 12 ؟ 🚗  7 + ؟ = 12",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🔎",
-   "audio": "/lessons/1-math/g1t1/m1332.mp3"
+   "title": "الْعَدَدُ الْمَجْهولُ",
+   "text": "أَجِدُهُ بِالْعَمَلِيَّةِ الْأُخْرى.",
+   "emoji": "❓"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أَجِدُ الْعَدَدَ الْمَجْهولَ",
+    "expr": "8 + ? = 15",
+    "answer": 7,
+    "id": "g1ma1-u4-05-missing-number-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أَجِدُ الْعَدَدَ الْمَجْهولَ",
+    "expr": "? − 5 = 6",
+    "answer": 11,
+    "id": "g1ma1-u4-05-missing-number-p2"
+   }
   },
   {
    "type": "question",
@@ -244,14 +732,6 @@
     "id": "g1ma1-missingno-explore-1",
     "audio": "/lessons/1-math/g1t1/m1333.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "لأجدَ العددَ المفقودَ (missing number) في جملةِ الجمعِ أو جملةِ الطرح، أستعملُ الحقائقَ المترابطة.  6 + ؟ = 13 → 13 - 6 = 7  ،  16 - ؟ = 11 → 16 - 11 = 5",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "لأجدَ العددَ المفقودَ في جملةِ الجمعِ أو جملةِ الطرح، أستعملُ الحقائقَ المترابطة.",
-   "audio": "/lessons/1-math/g1t1/m1334.mp3"
   },
   {
    "type": "question",
@@ -304,14 +784,6 @@
     "id": "g1ma1-missingno-learn-4",
     "audio": "/lessons/1-math/g1t1/m1338.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أجدُ العددَ المفقودَ في جملةِ الطرح: ؟ - 4 = 7 ؟ أجمعُ: 7 + 4 = 11",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "say": "كيف أجدُ العددَ المفقودَ في: كم ناقص أربعة يساوي سبعة؟ أجمعُ سبعة وأربعة، فيكونُ أحدَ عشر.",
-   "audio": "/lessons/1-math/g1t1/m1339.mp3"
   },
   {
    "type": "question",
@@ -492,14 +964,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0031.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -513,34 +977,16 @@
     "id": "gm-g1-math-t1-u4-05-missing-number-pop0",
     "rounds": [
      {
-      "q": "أجد العدد المفقود 🚗  7 + ? = 12",
+      "q": "أَجِدُ الْعَدَدَ الْمَجْهولَ  8 + ? = 15",
       "options": [
-       "5",
-       "6",
-       "4"
+       "7",
+       "8",
+       "6"
       ],
       "answer": 0
      },
      {
-      "q": "إذن العدد المفقود  6 + ? = 13",
-      "options": [
-       "6",
-       "7",
-       "8"
-      ],
-      "answer": 1
-     },
-     {
-      "q": "إذن العدد المفقود  16 - ? = 11",
-      "options": [
-       "6",
-       "4",
-       "5"
-      ],
-      "answer": 2
-     },
-     {
-      "q": "أجد العدد المفقود  ? - 4 = 7",
+      "q": "أَجِدُ الْعَدَدَ الْمَجْهولَ  ? − 5 = 6",
       "options": [
        "10",
        "21",
@@ -550,7 +996,25 @@
       "answer": 2
      },
      {
-      "q": "أجد العدد المفقود  7 + ? = 12",
+      "q": "أجد العدد المفقود 🚗  7 + ? = 12",
+      "options": [
+       "6",
+       "4",
+       "5"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "إذن العدد المفقود  6 + ? = 13",
+      "options": [
+       "7",
+       "8",
+       "6"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "إذن العدد المفقود  16 - ? = 11",
       "options": [
        "4",
        "5",
@@ -636,14 +1100,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: اكتب لطفلك جملاً تحتوي أعداداً مفقودة على بطاقات، ثمّ اطلب إليه كتابة قصّة طرح، أو رسم رسومات تمثّلها.",
    "audio": "/lessons/1-math/g1t1/m1358.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو يا محقّق الأعداد!",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m1359.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

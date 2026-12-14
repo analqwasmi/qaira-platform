@@ -15,95 +15,477 @@
    "audio": "/lessons/1-math/g1t1/m0286.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: العشرات",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: عقد الخرز",
+   "shots": [
     {
-     "kind": "title",
-     "text": "العشرات",
-     "say": "يلّا نتفرّج! رح نعمل عشرات من المكعّبات.",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0287.mp3"
-    },
-    {
-     "kind": "frame",
-     "n": 10,
-     "say": "عشرةُ مكعّباتٍ نجمعُها معاً، فنحصلُ على عشرةٍ واحدة.",
-     "dur": 6.0,
-     "emoji": "🟩",
-     "audio": "/lessons/1-math/g1t1/m0288.mp3"
-    },
-    {
-     "kind": "blocks",
-     "n": 10,
-     "say": "عشرةُ آحاد تساوي عشرةً واحدة.",
-     "dur": 4.0,
-     "audio": "/lessons/1-math/g1t1/m0289.mp3"
-    },
-    {
-     "kind": "blocks",
-     "n": 40,
-     "say": "هنا أربعُ عشرات. نعدُّ بالعشرات: عشرة، عشرون، ثلاثون، أربعون. أربعُ عشراتٍ تساوي أربعين.",
-     "dur": 7.0,
-     "stop": {
-      "id": "g1ma1-tens-v1",
-      "type": "number",
-      "prompt": "كم عشرة هنا؟",
-      "answer": 4,
-      "model": 40,
-      "audio": "/lessons/1-math/g1t1/m0294.mp3"
+     "set": "shop",
+     "who": "seller",
+     "say": "أهلين! الخرز عندي بخيطان: بكل خيط عشر خرزات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📿",
+      "t": "10"
      },
-     "audio": "/lessons/1-math/g1t1/m0290.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "text": "10"
-      },
-      {
-       "text": "20"
-      },
-      {
-       "text": "30"
-      },
-      {
-       "text": "40"
-      },
-      {
-       "text": "50"
-      }
-     ],
-     "say": "عشرة، عشرون، ثلاثون، أربعون، خمسون.",
-     "audio": "/lessons/1-math/g1t1/m0291.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "text": "60"
-      },
-      {
-       "text": "70"
-      },
-      {
-       "text": "80"
-      },
-      {
-       "text": "90"
-      }
-     ],
-     "say": "ستون، سبعون، ثمانون، تسعون.",
-     "audio": "/lessons/1-math/g1t1/m0292.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "أحسنت!",
-     "say": "برافو! صرت تعدّ بالعشرات.",
-     "emoji": "🌟",
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0293.mp3"
+     "id": "fm-g1-math-t1-u1-01-tens-01"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "بدّي أعمل عقد لماما. بدّي ستّ خيطان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📿",
+      "t": "6 خيطان"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-01-tens-02"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "ستّ خيطان… كم خرزة يعني؟ هيك كتير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-01-tens-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! كل عشر آحاد مع بعض منسمّيهم: عشرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 7,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "10 آحادٍ = 1 عَشَرَةٌ"
+      ],
+      "e": "🟩"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-01-tens-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منعبّي إطار العشرة: عشر مكعّبات. هاي عشرة وحدة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 7,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "frame",
+       "n": 10,
+       "emoji": "🟩"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-01-tens-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ومنلزقهم عمود واحد: العمود عشرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 6,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "blocks",
+       "n": 10
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-01-tens-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "هاي أربع عشرات. منعدّ بالعشرات: عشرة، عشرين، تلاتين، أربعين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 7,
+     "stop": {
+      "type": "choice",
+      "prompt": "4 عشرات = …",
+      "options": [
+       {
+        "text": "40"
+       },
+       {
+        "text": "4"
+       },
+       {
+        "text": "14"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u1-01-tens-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "blocks",
+       "n": 40
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-01-tens-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ومنعدّ بالعشرات لحدّ تسعين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 10,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "10 ، 20 ، 30 ، 40 ، 50",
+       "60 ، 70 ، 80 ، 90"
+      ],
+      "e": "🔢"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-01-tens-08"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "كلّهم آخرهم صفر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ عددٍ من العشرات؟",
+      "options": [
+       {
+        "text": "50"
+       },
+       {
+        "text": "15"
+       },
+       {
+        "text": "5"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u1-01-tens-f2"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-01-tens-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "سبعين مكعّب: كم عشرة؟ منجمع كل عشرة مع بعض، ومنعدّ المجموعات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "70 = ؟ عَشَراتٍ"
+      ],
+      "e": "🧱"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-01-tens-10"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "سبع عشرات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "6 خيوط، في كلِّ خيطٍ 10 خرزات. كم خرزة؟",
+      "options": [
+       {
+        "text": "60"
+       },
+       {
+        "text": "16"
+       },
+       {
+        "text": "6"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u1-01-tens-f3"
+     },
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-01-tens-11"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "ستّ خيطان: عشرة، عشرين، تلاتين، أربعين، خمسين، ستّين خرزة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📿",
+      "t": "60"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-01-tens-12"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "يا سلام! عدّيتهم بالعشرات بسرعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u1-01-tens-13"
     }
    ]
   },
@@ -295,11 +677,38 @@
   },
   {
    "type": "say",
-   "text": "ما وجهُ التشابهِ بين الأعداد: 10 ، 50 ، 20 ، 90 ، 40 ؟ كلُّها تنتهي بصفر، وكلُّها عشرات!",
-   "title": "أَسْتَكْشِفُ",
-   "emoji": "🔎",
-   "say": "ما وجهُ التشابهِ بينَ الأعداد: عشرة، خمسون، عشرون، تسعون، أربعون؟ كلُّها تنتهي بصفر، وكلُّها عشرات!",
-   "audio": "/lessons/1-math/g1t1/m0295.mp3"
+   "title": "عِقْدُ الْخَرَزِ",
+   "text": "أعدُّ بالعشرات.",
+   "emoji": "📿"
+  },
+  {
+   "type": "question",
+   "q": {
+    "id": "g1ma1-u1-01-tens-p1",
+    "type": "missing",
+    "prompt": "أعدُّ بالعشرات",
+    "seq": [
+     10,
+     20,
+     30,
+     40,
+     50,
+     60
+    ],
+    "hide": [
+     2,
+     4
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "id": "g1ma1-u1-01-tens-p2",
+    "type": "number",
+    "prompt": "9 عشرات = …",
+    "answer": 90
+   }
   },
   {
    "type": "question",
@@ -326,14 +735,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "أجمعُ كلَّ 10 آحاد لأحصلَ على عشرةٍ واحدة:  10 آحاد = 1 عشرة",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "✏️",
-   "say": "أجمعُ كلَّ عشرةِ آحاد لأحصلَ على عشرةٍ واحدة.",
-   "audio": "/lessons/1-math/g1t1/m0300.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "tenframe",
@@ -344,14 +745,6 @@
     "id": "g1ma1-tens-learn-1",
     "audio": "/lessons/1-math/g1t1/m0197.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "هذه المكعّباتُ في مجموعاتٍ من 10. أعدُّ عشراتٍ لأجدَ العددَ الكلّيّ لها:  4 عشرات = 40",
-   "title": "أَتَعَلَّمُ",
-   "emoji": "🧱",
-   "say": "أعدُّ بالعشرات: عشرة، عشرون، ثلاثون، أربعون. أربعُ عشراتٍ تساوي أربعين.",
-   "audio": "/lessons/1-math/g1t1/m0301.mp3"
   },
   {
    "type": "question",
@@ -374,13 +767,6 @@
     "id": "g1ma1-tens-learn-3",
     "audio": "/lessons/1-math/g1t1/m0303.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "كيف أحدّدُ عددَ العشراتِ في 70 مكعّباً؟ أجمعُ كلَّ عشرةٍ معاً، ثمّ أعدُّ المجموعات: سبعُ عشرات.",
-   "title": "أَتَحَدَّثُ",
-   "emoji": "🗣️",
-   "audio": "/lessons/1-math/g1t1/m0304.mp3"
   },
   {
    "type": "question",
@@ -583,14 +969,6 @@
   },
   {
    "type": "say",
-   "text": "بدّك تتأكد إنك صرت بطل؟ يلّا على الاختبار القصير!",
-   "title": "جاهز للاختبار؟",
-   "emoji": "📝",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0031.mp3"
-  },
-  {
-   "type": "say",
    "title": "ألعبُ وأتعلّم",
    "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
    "emoji": "🎮",
@@ -731,14 +1109,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: أعطِ طفلك 30 حبّة من الحبوب، واطلب إليه أن يجمع كلّ 10 حبّات معاً، ثمّ يحدّد عدد العشرات ويكتبه.",
    "audio": "/lessons/1-math/g1t1/m0325.mp3"
-  },
-  {
-   "type": "say",
-   "text": "برافو! صرت تجمع كل عشرة آحاد بعشرة، وتعدّ بالعشرات.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m0326.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

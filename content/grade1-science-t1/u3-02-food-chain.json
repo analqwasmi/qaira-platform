@@ -15,92 +15,526 @@
    "dialect": "jo"
   },
   {
-   "type": "anim",
-   "title": "فيديو: السلسلة الغذائيّة",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: الجرادةُ والضفدع",
+   "shots": [
     {
-     "kind": "title",
-     "text": "السلسلة الغذائيّة",
-     "say": "يلّا نشوف مين بياكل مين!",
-     "emoji": "🎬",
-     "dialect": "jo"
-    },
-    {
-     "kind": "title",
-     "text": "النبات أوّلاً",
-     "say": "تبدأُ السلسلةُ بالنبات، لأنّه يصنعُ غذاءَه بنفسِه.",
-     "emoji": "🌿",
-     "stop": {
-      "id": "g1sc1-foodchain-v1",
-      "type": "choice",
-      "prompt": "بماذا تبدأُ السلسلة؟",
-      "options": [
-       {
-        "text": "بِالنَّبَاتِ"
-       },
-       {
-        "text": "بِالصَّقْرِ"
-       }
-      ],
-      "answer": 0
-     }
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "park",
+     "who": "boy",
+     "say": "بابا! جرادة نطّت عالعشب، وعم تاكل منه!",
+     "cast": [
       {
-       "emoji": "🌿",
-       "text": "عُشْبٌ"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🦗",
-       "text": "جَرَادَةٌ"
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
       },
       {
-       "emoji": "🐸",
-       "text": "ضِفْدَعٌ"
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
       }
      ],
-     "say": "الجرادةُ تأكلُ العشب، والضفدعُ يأكلُ الجرادة."
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🦗",
+      "t": "جرادةٌ تأكلُ العشب"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-02-food-chain-01"
     },
     {
-     "kind": "row",
-     "items": [
+     "set": "park",
+     "who": "girl",
+     "say": "وهناك ضفدع جنب البركة… عم يطلّع عليها!",
+     "cast": [
       {
-       "emoji": "🐸",
-       "text": "ضِفْدَعٌ"
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
       },
       {
-       "emoji": "🐍",
-       "text": "أَفْعَى"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "emoji": "🦅",
-       "text": "صَقْرٌ"
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
       }
      ],
-     "say": "والأفعى تأكلُ الضفدع، والصقرُ يأكلُ الأفعى.",
-     "stop": {
-      "id": "g1sc1-foodchain-v2",
-      "type": "choice",
-      "prompt": "ماذا تأكلُ الأفعى؟",
-      "options": [
-       {
-        "text": "الضِّفْدَعَ"
-       },
-       {
-        "text": "الْعُشْبَ"
-       }
-      ],
-      "answer": 0
-     }
+     "prop": {
+      "kind": "card",
+      "e": "🐸",
+      "t": "ضفدع"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-02-food-chain-02"
     },
     {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "برافو! يلّا نبني سلسلة بالمختبر.",
-     "emoji": "👏",
-     "dialect": "jo"
+     "set": "park",
+     "who": "dad",
+     "say": "الضفدع بياكل الجرادة. الكائنات الحيّة مربوطة ببعض بالأكل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا تأكلُ الجرادة؟",
+      "options": [
+       {
+        "text": "العشب"
+       },
+       {
+        "text": "الضفدع"
+       }
+      ],
+      "answer": 0,
+      "id": "g1sc1-fch-f1"
+     },
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-02-food-chain-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بين الكائنات الحيّة علاقات غذائيّة، بتعمل مع بعض سلسلة اسمها: السلسلة الغذائيّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "السلسلةُ الغذائيّة",
+       "علاقاتٌ غذائيّةٌ بينَ الكائناتِ الحيّة",
+       "مَن يأكلُ مَن؟"
+      ],
+      "e": "🔗"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-02-food-chain-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الجرادة بتاكل العشب، والضفدع بياكل الجرادة، والأفعى بتاكل الضفدع، والصقر بياكل الأفعى.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "مَن يأكلُ الأفعى؟",
+      "options": [
+       {
+        "text": "الصقر"
+       },
+       {
+        "text": "الجرادة"
+       }
+      ],
+      "answer": 0,
+      "id": "g1sc1-fch-f2"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🌿",
+        "t": "عشب",
+        "s": "يصنعُ غذاءَه"
+       },
+       {
+        "e": "🦗",
+        "t": "جرادة",
+        "s": "تأكلُ العشب"
+       },
+       {
+        "e": "🐸",
+        "t": "ضفدع",
+        "s": "يأكلُ الجرادة"
+       },
+       {
+        "e": "🐍",
+        "t": "أفعى",
+        "s": "تأكلُ الضفدع"
+       },
+       {
+        "e": "🦅",
+        "t": "صقر",
+        "s": "يأكلُ الأفعى"
+       }
+      ],
+      "cols": 5,
+      "title": "سلسلةٌ غذائيّة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-02-food-chain-05"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "مس، ليش السلسلة بتبلّش بالعشب؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-02-food-chain-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "لأنّ النبات بيصنع أكله بنفسه. السلسلة غالباً بتبلّش بالنباتات، بعدين آكلات العشب، بعدين آكلات اللحوم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "تبدأُ السلسلةُ غالباً بالنباتات",
+       "ثمَّ آكلاتُ العشب",
+       "ثمَّ آكلاتُ اللحوم"
+      ],
+      "e": "🌿"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-02-food-chain-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "سلسلة تانية: الجزر نبات، والأرنب بياكله، والثعلب بياكل الأرنب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 15,
+     "stop": {
+      "type": "choice",
+      "prompt": "في السلسلة: جزر ← أرنب ← ثعلب. مَن يأكلُ الأرنب؟",
+      "options": [
+       {
+        "text": "الثعلب"
+       },
+       {
+        "text": "الجزر"
+       }
+      ],
+      "answer": 0,
+      "id": "g1sc1-fch-f3"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🌿",
+        "t": "نباتات"
+       },
+       {
+        "e": "🐇",
+        "t": "آكلاتُ العشب"
+       },
+       {
+        "e": "🦊",
+        "t": "آكلاتُ اللحوم"
+       }
+      ],
+      "items": [
+       {
+        "e": "🥕",
+        "t": "جزر",
+        "b": 0
+       },
+       {
+        "e": "🐇",
+        "t": "أرنب",
+        "b": 1
+       },
+       {
+        "e": "🦊",
+        "t": "ثعلب",
+        "b": 2
+       },
+       {
+        "e": "🌿",
+        "t": "عشب",
+        "b": 0
+       },
+       {
+        "e": "🦗",
+        "t": "جرادة",
+        "b": 1
+       },
+       {
+        "e": "🦅",
+        "t": "صقر",
+        "b": 2
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-02-food-chain-08"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "رح ندوّر على صور كائنات حيّة، ونعمل ملصق لسلسلة غذائيّة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🖼️",
+      "t": "ملصقُ سلسلةٍ غذائيّة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-02-food-chain-09"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "أوّل صورة: العشب! لأنّه بيصنع أكله بنفسه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-02-food-chain-10"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "وبعده الجرادة، والضفدع، والأفعى، وآخر وحدة الصقر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-02-food-chain-11"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "وبتقدروا تعملوا سلسلة تانية: جزر، وأرنب، وثعلب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🥕",
+        "t": "جزر"
+       },
+       {
+        "e": "🐇",
+        "t": "أرنب"
+       },
+       {
+        "e": "🦊",
+        "t": "ثعلب"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-02-food-chain-12"
     }
    ]
   },
@@ -269,16 +703,19 @@
    "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "ترتبطُ الكائناتُ الحيّةُ بعلاقاتٍ غذائيّة، تمثَّلُ مع بعضِها ما تُسمّى السلسلةَ الغذائيّة. فمثلاً: الجرادةُ تأكلُ العشب، والضفدعُ يأكلُ الجرادة، والأفعى تأكلُ الضفدع، والصقرُ يأكلُ الأفعى.",
-   "title": "مَا السِّلْسِلَةُ الْغِذَائِيَّةُ؟",
-   "emoji": "🔗"
-  },
-  {
-   "type": "say",
-   "text": "تبدأُ السلسلةُ الغذائيّةُ غالباً بالنباتات، وهي كائناتٌ حيّةٌ تصنعُ غذاءَها بنفسِها، ثمّ الحيواناتُ آكلاتُ العشب، ثمّ الحيواناتُ آكلاتُ اللحوم.",
-   "title": "بِمَاذَا تَبْدَأُ؟",
-   "emoji": "🌿"
+   "type": "question",
+   "q": {
+    "type": "order",
+    "id": "g1sc1-fch-p1",
+    "prompt": "رتّبِ السلسلةَ الغذائيّة",
+    "items": [
+     "🌿 عشب",
+     "🦗 جرادة",
+     "🐸 ضفدع",
+     "🐍 أفعى",
+     "🦅 صقر"
+    ]
+   }
   },
   {
    "type": "lab",
@@ -365,20 +802,6 @@
     "answer": 0,
     "id": "g1sc1-foodchain-frog"
    }
-  },
-  {
-   "type": "say",
-   "text": "نشاط فنّي: دوّر على صور كائنات حيّة، واعمل ملصق بيوضّح سلسلة غذائيّة منها.",
-   "title": "الْعُلُومُ مَعَ الْفَنِّ",
-   "emoji": "🖍️",
-   "dialect": "jo"
-  },
-  {
-   "type": "say",
-   "text": "برافو عليك! صرت تعرف كيف بتترتّب السلسلة الغذائيّة.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo"
   },
   {
    "type": "say",
@@ -499,5 +922,6 @@
     }
    ]
   }
- ]
+ ],
+ "practiced": true
 }

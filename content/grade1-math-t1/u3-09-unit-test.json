@@ -14,60 +14,471 @@
    "audio": "/lessons/1-math/g1t1/m1127.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: مراجعة الجمع",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: دكّانة الألعاب",
+   "shots": [
     {
-     "kind": "title",
-     "text": "مراجعة الوحدة 3",
-     "say": "يلّا نراجع الجمع!",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m1128.mp3"
-    },
-    {
-     "kind": "line",
-     "min": 5,
-     "max": 20,
-     "start": 11,
-     "jumps": [
-      1,
-      1,
-      1,
-      1,
-      1
+     "set": "shop",
+     "who": "seller",
+     "say": "أهلين! عندي 11 طابة، ووصلني 5 كمان. ساعدوني أعدّهم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
      ],
-     "say": "على خطِّ الأعداد: أحدَ عشر زائد خمسة يساوي ستّةَ عشر.",
-     "dur": 6.5,
-     "text": "11 + 5 = 16",
-     "audio": "/lessons/1-math/g1t1/m1129.mp3"
-    },
-    {
-     "kind": "train",
-     "a": 7,
-     "b": 8,
-     "say": "بالضِّعفِ مضافاً إليه واحد: سبعة زائد ثمانية يساوي خمسةَ عشر.",
-     "dur": 7.5,
-     "text": "7 + 7 + 1 = 15",
-     "audio": "/lessons/1-math/g1t1/m1130.mp3"
-    },
-    {
-     "kind": "train",
-     "a": 8,
-     "b": 6,
-     "say": "بالإكمالِ إلى العشرة: ثمانية زائد ستّة يساوي عشرة زائد أربعة يساوي أربعةَ عشر.",
-     "dur": 7.2,
-     "ten": true,
-     "text": "10 + 4 = 14",
-     "audio": "/lessons/1-math/g1t1/m1131.mp3"
-    },
-    {
-     "kind": "title",
-     "text": "جاهز؟",
-     "say": "يلّا على الاختبار!",
-     "emoji": "💪",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "⚽",
+        "t": "11"
+       },
+       {
+        "e": "⚽",
+        "t": "5"
+       }
+      ]
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-math/g1t1/m0583.mp3"
+     "id": "fm-g1-math-t1-u3-09-unit-test-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "خطّ الأعداد! من 11 منطّ خمسة: 12، 13، 14، 15، 16.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "11 + 5 = …",
+      "options": [
+       {
+        "text": "16"
+       },
+       {
+        "text": "15"
+       },
+       {
+        "text": "6"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u3-09-unit-test-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "line",
+       "min": 10,
+       "max": 20,
+       "start": 11,
+       "jumps": [
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "text": "11 + 5 = 16"
+      },
+      "pal": 0,
+      "title": "11 + 5"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-09-unit-test-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "وهون 7 طيّارات ورق، و8 كمان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🪁",
+        "t": "7"
+       },
+       {
+        "e": "🪁",
+        "t": "8"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-09-unit-test-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "7 + 8: ضعف السبعة 14، وزيادة واحد: 15.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "7 + 8 = …",
+      "options": [
+       {
+        "text": "15"
+       },
+       {
+        "text": "14"
+       },
+       {
+        "text": "16"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u3-09-unit-test-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "train",
+       "a": 7,
+       "b": 8,
+       "text": "7 + 7 + 1 = 15"
+      },
+      "pal": 0,
+      "title": "7 + 8"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-09-unit-test-04"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "و8 دباديب و6 دباديب: بكمّل العشرة، وبتضلّ أربعة: 14.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "train",
+       "a": 8,
+       "b": 6,
+       "ten": true,
+       "text": "10 + 4 = 14"
+      },
+      "pal": 0,
+      "title": "8 + 6"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-09-unit-test-05"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "وفاتن شرت 7 وردات، وأختها 7: ضعف السبعة 14.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "eq",
+       "a": 7,
+       "b": 7,
+       "op": "+",
+       "emoji": "🌹"
+      },
+      "pal": 0,
+      "title": "7 + 7 = 14"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-09-unit-test-06"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "وخالد عنده 6 أرانب وجاب 7. هو كتب 6 + 7، وأخته كتبت 7 + 6.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🐰",
+        "t": "6 + 7"
+       },
+       {
+        "e": "🐰",
+        "t": "7 + 6"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "6 + 7 = 7 + …",
+      "options": [
+       {
+        "text": "6"
+       },
+       {
+        "text": "7"
+       },
+       {
+        "text": "13"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma1-u3-09-unit-test-f3"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-09-unit-test-07"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "نفس الناتج: 13! الترتيب ما بيغيّر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-09-unit-test-08"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "صار عندي 16 طابة، و15 طيّارة. شكراً يا أبطال!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "cheer"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "⚽",
+        "t": "16"
+       },
+       {
+        "e": "🪁",
+        "t": "15"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-09-unit-test-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو! بوحدة الجمع تعلّمنا طرق كتير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dur": 12,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "خَطُّ الْأَعْدادِ · الضِّعْفُ · الضِّعْفُ + 1",
+       "مُكَوِّناتُ 10 · الْإِكْمالُ إِلى 10",
+       "التَّرْتيبُ وَالصِّفْرُ · جَمْعُ ثَلاثَةِ أَعْدادٍ"
+      ],
+      "e": "🏆"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-09-unit-test-10"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وإحنا جاهزين لاختبار الجمع!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t1-u3-09-unit-test-11"
     }
    ]
   },
@@ -603,14 +1014,7 @@
    "emoji": "🏠",
    "say": "نشاطٌ منزليّ مع أهلي: مشروع الوحدة «ملاقط الأعداد»: اصنعا معاً أداة جمع من علّاقة ملابس و 20 ملقطاً، واكتبا 20 مسألة جمع على بطاقات، ثمّ تبادلا حلّها بتحريك الملاقط.",
    "audio": "/lessons/1-math/g1t1/m1152.mp3"
-  },
-  {
-   "type": "say",
-   "text": "مبروك! أنهيت وحدة الجمع. الوحدة الجاية: الطرح! ➖",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-math/g1t1/m1153.mp3"
   }
- ]
+ ],
+ "practiced": true
 }
