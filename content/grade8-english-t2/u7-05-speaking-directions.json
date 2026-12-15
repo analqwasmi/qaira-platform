@@ -1,0 +1,711 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Asks politely for directions in five ways",
+  "Gives directions with go straight on, turn, take, past, opposite, next to",
+  "Follows directions on a map"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "ضعتَ في مدينةٍ جديدة؟ «Excuse me, how do I get to the station?» نتعلّمُ أن نسألَ عن الطريق ونصفَه.",
+   "emoji": "🗺️"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Turn left ___ the traffic lights.",
+    "options": [
+     {
+      "text": "at"
+     },
+     {
+      "text": "on"
+     },
+     {
+      "text": "in"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u7l5-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦Where's Blackwall station?⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "درسُ محادثة: السؤالُ عن الطريق ووصفُه.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Directions⁩",
+      "kick": "⁦Lesson 5A⁩",
+      "sub": "⁦Speaking⁩"
+     },
+     "id": "fm-g8-english-t2-u7-05-speaking-directions-01"
+    },
+    {
+     "set": "studio",
+     "say": "إيميلي وليلي تتّفقان على موعد.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👱‍♀️",
+        "t": "Emily: Hi, Lily. What time do you want to meet?"
+       },
+       {
+        "e": "👩",
+        "t": "Lily: Is 12.30 OK? Do you know where the restaurant is?",
+        "r": true
+       },
+       {
+        "e": "👱‍♀️",
+        "t": "⁦Emily: 1 p.m. is better. I don't even know the name of the restaurant!⁩"
+       },
+       {
+        "e": "👩",
+        "t": "⁦Lily: 1 p.m. is fine. It's a new place called Brandon's. It's really near Blackwall underground station.⁩",
+        "r": true
+       }
+      ],
+      "title": "Emily and Lily"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "What time are they meeting?",
+      "options": [
+       {
+        "text": "1 p.m."
+       },
+       {
+        "text": "12.30"
+       },
+       {
+        "text": "2 p.m."
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u7l5-film2"
+     },
+     "id": "fm-g8-english-t2-u7-05-speaking-directions-02"
+    },
+    {
+     "set": "studio",
+     "say": "السؤالُ عن الطريق.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "split",
+      "a": {
+       "h": "⁦Asking politely⁩",
+       "lines": [
+        "⁦Excuse me … / Sorry …⁩",
+        "⁦Where's (Blackwall station)?⁩",
+        "⁦How do I get to (Blackwall station)?⁩"
+       ]
+      },
+      "b": {
+       "h": "⁦More questions⁩",
+       "lines": [
+        "⁦Can you tell me the way to (the station)?⁩",
+        "⁦Where's the nearest (post office)?⁩",
+        "⁦Is there (a bus stop) near here?⁩"
+       ]
+      },
+      "title": "⁦Asking for directions⁩"
+     },
+     "id": "fm-g8-english-t2-u7-05-speaking-directions-03"
+    },
+    {
+     "set": "studio",
+     "say": "وصفُ الطريق.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "split",
+      "a": {
+       "h": "⁦Moving⁩",
+       "lines": [
+        "⁦Go/Walk to the end of (Queen Street).⁩",
+        "⁦Go/Walk straight on.⁩",
+        "⁦Take the first road on the left/right.⁩",
+        "⁦Go/Walk along (Green Street).⁩"
+       ]
+      },
+      "b": {
+       "h": "⁦Turning and finding⁩",
+       "lines": [
+        "⁦Turn left/right at the (traffic lights).⁩",
+        "⁦Go/Walk past (the library).⁩",
+        "⁦It's on the left/right.⁩",
+        "⁦It's opposite/next to (a supermarket).⁩"
+       ]
+      },
+      "title": "⁦Giving directions⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "«Go past the library» means …",
+      "options": [
+       {
+        "text": "walk by it and continue"
+       },
+       {
+        "text": "go into it"
+       },
+       {
+        "text": "stop at it"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u7l5-film3"
+     },
+     "id": "fm-g8-english-t2-u7-05-speaking-directions-04"
+    },
+    {
+     "set": "studio",
+     "say": "على الخريطة: امشِ في ⁦Green Street⁩، ثمّ انعطفْ يميناً عند الإشارة، ومُرَّ بجانبِ المكتبة. المتحفُ على اليسار.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tale",
+      "bg": "town",
+      "items": [
+       {
+        "e": "🚶",
+        "x": 15,
+        "y": 70,
+        "m": "⁦walk⁩",
+        "s": 115,
+        "to": [
+         70,
+         70
+        ]
+       },
+       {
+        "e": "🚦",
+        "x": 45,
+        "y": 55,
+        "m": "⁦pop⁩",
+        "s": 96
+       },
+       {
+        "e": "📚",
+        "x": 60,
+        "y": 45,
+        "m": "⁦pop⁩",
+        "s": 96
+       },
+       {
+        "e": "🏛️",
+        "x": 85,
+        "y": 45,
+        "m": "⁦pop⁩",
+        "s": 134
+       }
+      ],
+      "cap": "⁦Go along · turn right · go past · it's on the left⁩"
+     },
+     "id": "fm-g8-english-t2-u7-05-speaking-directions-05"
+    },
+    {
+     "set": "studio",
+     "say": "الاستماع: امرأةٌ تصفُ لإيميلي الطريق، ثمّ ثلاثُ محادثاتٍ أخرى. نسمعُها مع المعلّم ونحدّدُ الأماكنَ على الخريطة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦Kingsway station → ?⁩",
+       "⁦Blackwall station → ?⁩",
+       "⁦post office → ?⁩",
+       "⁦visitor information centre → ?⁩",
+       "⁦market → ?⁩"
+      ],
+      "title": "⁦On the map (7.9, 7.10)⁩"
+     },
+     "id": "fm-g8-english-t2-u7-05-speaking-directions-06"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: وين المكتبة؟",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "⁦Excuse me, how do I get to the library?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📚",
+      "t": "⁦How do I get to …?⁩"
+     },
+     "id": "lf-g8-english-t2-u7-05-speaking-directions-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "seller",
+     "say": "⁦Go straight on and take the first road on the right.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "➡️",
+      "t": "⁦the first road on the right⁩"
+     },
+     "id": "lf-g8-english-t2-u7-05-speaking-directions-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "seller",
+     "say": "⁦Walk past the bank. The library is on the left, opposite the park.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏦",
+      "t": "⁦past · opposite⁩"
+     },
+     "id": "lf-g8-english-t2-u7-05-speaking-directions-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "⁦Thank you very much!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦happy⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "Where's the library?",
+      "options": [
+       {
+        "text": "on the left, opposite the park"
+       },
+       {
+        "text": "next to the bank"
+       },
+       {
+        "text": "at the end of the street"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u7l5-life4"
+     },
+     "cam": "two",
+     "at": 580.0,
+     "id": "lf-g8-english-t2-u7-05-speaking-directions-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "seller",
+     "say": "مين بيساعد الزوّار يلاقوا طريقهم؟ موظّف مركز المعلومات السياحيّة: ⁦Where's the nearest post office? It's next to the square.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/amman-skyline.jpg",
+      "cap": "موظّفُ المعلوماتِ السياحيّة",
+      "credit": "Daniel Case · CC BY-SA 3.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t2-u7-05-speaking-directions-05",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "Asking or giving directions?",
+    "bins": [
+     {
+      "t": "Asking",
+      "e": "❓"
+     },
+     {
+      "t": "Giving",
+      "e": "👉"
+     }
+    ],
+    "items": [
+     {
+      "t": "Excuse me, where's the station?",
+      "b": 0
+     },
+     {
+      "t": "How do I get to the museum?",
+      "b": 0
+     },
+     {
+      "t": "Is there a bus stop near here?",
+      "b": 0
+     },
+     {
+      "t": "Where's the nearest post office?",
+      "b": 0
+     },
+     {
+      "t": "Go straight on.",
+      "b": 1
+     },
+     {
+      "t": "Turn left at the traffic lights.",
+      "b": 1
+     },
+     {
+      "t": "It's opposite the bank.",
+      "b": 1
+     },
+     {
+      "t": "Walk past the library.",
+      "b": 1
+     }
+    ],
+    "id": "g8en2-u7l5-a5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the arrow and the direction.",
+    "pairs": [
+     [
+      "⬆️",
+      "Go straight on."
+     ],
+     [
+      "⬅️",
+      "Turn left."
+     ],
+     [
+      "➡️",
+      "Turn right."
+     ],
+     [
+      "🔄",
+      "Go back."
+     ]
+    ],
+    "id": "g8en2-u7l5-a6"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Can you tell me the ___ to the station?",
+    "options": [
+     "way",
+     "road",
+     "street"
+    ],
+    "answer": 0,
+    "id": "g8en2-u7l5-b7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Walk to the ___ of Queen Street.",
+    "options": [
+     "end",
+     "past",
+     "opposite"
+    ],
+    "answer": 0,
+    "id": "g8en2-u7l5-b8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Take the first road ___ the left.",
+    "options": [
+     "on",
+     "at",
+     "in"
+    ],
+    "answer": 0,
+    "id": "g8en2-u7l5-b9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Go ___ Green Street.",
+    "options": [
+     "along",
+     "opposite",
+     "next"
+    ],
+    "answer": 0,
+    "id": "g8en2-u7l5-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "It's next ___ a supermarket.",
+    "options": [
+     "to",
+     "of",
+     "at"
+    ],
+    "answer": 0,
+    "id": "g8en2-u7l5-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the conversation in order.",
+    "items": [
+     "Excuse me, where's the nearest bank?",
+     "Go straight on and turn right at the traffic lights.",
+     "Is it far?",
+     "No. It's on the left, next to the gym.",
+     "Thank you!"
+    ],
+    "id": "g8en2-u7l5-b12"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "Give directions from your school to your house.",
+    "lang": "en",
+    "items": [
+     {
+      "t": "Go out of the school and turn …",
+      "e": "🏫"
+     },
+     {
+      "t": "Walk past … My house is on the … next to …",
+      "e": "🏠"
+     }
+    ],
+    "id": "g8en2-u7l5-c13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Write directions from your school to a place near it (a shop, a park, a mosque …).",
+    "rubric": [
+     "start",
+     "two directions",
+     "where it is"
+    ],
+    "review": false,
+    "min": 25,
+    "checks": [
+     {
+      "t": "direction",
+      "re": "\\b(Go|Walk|Turn|Take)\\b"
+     },
+     {
+      "t": "position",
+      "re": "\\b(left|right|opposite|next to|straight on)\\b"
+     }
+    ],
+    "sample": "Go out of the school gate and turn left. Walk along the main street and take the first road on the right. Go past the bakery. The park is on the left, opposite the supermarket.",
+    "id": "g8en2-u7l5-c14"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "Which one asks for directions?",
+     "options": [
+      {
+       "text": "How do I get to the station?"
+      },
+      {
+       "text": "Go straight on."
+      },
+      {
+       "text": "It's on the left."
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u7l5-q15"
+    },
+    {
+     "type": "choice",
+     "prompt": "It's ___ the supermarket. (across the street)",
+     "options": [
+      {
+       "text": "opposite"
+      },
+      {
+       "text": "past"
+      },
+      {
+       "text": "along"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u7l5-q16"
+    },
+    {
+     "type": "choice",
+     "prompt": "Turn right ___ the traffic lights.",
+     "options": [
+      {
+       "text": "at"
+      },
+      {
+       "text": "on"
+      },
+      {
+       "text": "to"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u7l5-q17"
+    }
+   ]
+  }
+ ]
+}
