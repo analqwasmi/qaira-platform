@@ -10,10 +10,10 @@
  *           vowels racing, the winner's seat dropping in (end: true, the hamza at the end, by the vowel before it);
  *   form:   a written form laid out (invitation card, advertisement, sign, guidance board, letter, paragraph, note)
  *           with each part named by a tag;
- *   naskh:  words written in Naskh on ruled paper, the pen running right to left (a letter's shapes too);
+ *   naskh:  words written in Naskh (or Ruq'a, font: "ruqaa") on ruled paper, the pen running right to left (a letter's shapes too);
  *   pyr:    the food pyramid filling from its base.
  * Drawn in SVG on the 1600 × 900 set, inside the panel (x 170–1430, y 118–622), except the tale (full frame). */
-import type { ReactNode } from "react";
+import { useId, type ReactNode } from "react";
 import { clamp, ease, Panel } from "./MulInsert";
 import { INK } from "./GeoInsert";
 import { Emo } from "./SciArt";
@@ -27,7 +27,7 @@ export type ArProp = TaleProp
   | { kind: "conj"; rows: { p: string; v: string; end?: string; e?: string }[]; title?: string; head?: [string, string] }
   | { kind: "hamza"; items: { w: string; h?: Vw; b: Vw; seat: string; m?: string }[]; title?: string; end?: boolean }
   | { kind: "form"; look: "card" | "ad" | "sign" | "board" | "letter" | "para" | "note"; parts: { t: string; tag?: string }[]; title?: string; e?: string }
-  | { kind: "naskh"; words: string[]; title?: string; letter?: string }
+  | { kind: "naskh"; words: string[]; title?: string; letter?: string; font?: "ruqaa" }
   | { kind: "pyr"; levels: { t: string; e: string; m?: string }[]; title?: string };
 export const AR_KINDS = ["tale", "page", "parse", "conj", "hamza", "form", "naskh", "pyr"];
 
@@ -273,6 +273,8 @@ function Form({ p, u, t }: { p: Extract<ArProp, { kind: "form" }>; u: number; t:
 
 /* ================================================================ naskh */
 function Naskh({ p, u, t }: { p: Extract<ArProp, { kind: "naskh" }>; u: number; t: number }) {
+  const uid = useId().replace(/[^a-zA-Z0-9]/g, "");
+  const FONT = p.font === "ruqaa" ? '"Aref Ruqaa", ' + NASKH : NASKH;
   const W = p.words, n = W.length, fs = n > 4 ? 64 : 78, X0 = p.letter ? 280 : 250, X1 = 1350, top = p.title ? 230 : 190;
   const rows: { w: string; x: number; y: number; wd: number; i: number }[] = []; let x = X1 - 30, r = 0;
   W.forEach((w, i) => { const wd = len(w) * fs * 0.46 + 30; if (x - wd < X0 + (p.letter ? 280 : 0) && x < X1 - 30) { r++; x = X1 - 30; } rows.push({ w, x, y: top + 70 + r * 150, wd, i }); x -= wd + 50; });
@@ -282,12 +284,12 @@ function Naskh({ p, u, t }: { p: Extract<ArProp, { kind: "naskh" }>; u: number; 
     <rect x={230} y={top - 30} width={1140} height={604 - top + 30} rx={18} fill="#fffdf6" stroke="#e7dcc4" strokeWidth="3" />
     {Array.from({ length: Math.min(3, Math.max(...rows.map((x) => (x.y - top - 70) / 150)) + 1) }, (_, k) => k).filter((k) => top + 70 + k * 150 + fs * 0.32 < 600).map((k) => <g key={k}><line x1={250} y1={top + 70 + k * 150 + fs * 0.32} x2={1350} y2={top + 70 + k * 150 + fs * 0.32} stroke={RED} strokeWidth="2" opacity=".45" />
       <line x1={250} y1={top + 70 + k * 150 - fs * 0.5} x2={1350} y2={top + 70 + k * 150 - fs * 0.5} stroke="#93c5fd" strokeWidth="1.5" strokeDasharray="8 6" opacity=".7" /></g>)}
-    {p.letter && <g><circle cx={400} cy={top + 140} r={110} fill="#fef3c7" stroke={GOLD} strokeWidth="4" /><T x={400} y={top + 130} s={[150, 150, 78, 70][Math.min(3, p.letter.replace(/\s/g, "").length)]} c={ORANGE} w={400} font={NASKH}>{p.letter}</T></g>}
+    {p.letter && <g><circle cx={400} cy={top + 140} r={110} fill="#fef3c7" stroke={GOLD} strokeWidth="4" /><T x={400} y={top + 130} s={[150, 150, 78, 70][Math.min(3, p.letter.replace(/\s/g, "").length)]} c={ORANGE} w={400} font={FONT}>{p.letter}</T></g>}
     {rows.map((r) => {
-      const f = clamp((u - ap(r.i)) / (0.6 / n)), id = `ar-nk-${r.i}`, ex = r.x - r.wd * f;
+      const f = clamp((u - ap(r.i)) / (0.6 / n)), id = `ar-nk-${uid}-${r.i}`, ex = r.x - r.wd * f;
       return <g key={r.i} opacity={f > 0 ? 1 : 0}>
         <defs><clipPath id={id}><rect x={r.x - r.wd * f - 4} y={r.y - fs * 1.3} width={r.wd * f + 8} height={fs * 2.3} /></clipPath></defs>
-        <text x={r.x - r.wd / 2} y={r.y} fontSize={fs} fontWeight={400} fill="#1e293b" textAnchor="middle" dominantBaseline="central" direction="rtl" clipPath={`url(#${id})`} style={{ fontFamily: NASKH }}>{r.w}</text>
+        <text x={r.x - r.wd / 2} y={r.y} fontSize={fs} fontWeight={400} fill="#1e293b" textAnchor="middle" dominantBaseline="central" direction="rtl" clipPath={`url(#${id})`} style={{ fontFamily: FONT }}>{r.w}</text>
         {f > 0 && f < 1 && <g transform={`translate(${ex} ${r.y - 34 + Math.sin(t * 18) * 4}) rotate(-20)`}><Emo x={0} y={0} s={58}>✒️</Emo></g>}
       </g>;
     })}

@@ -133,6 +133,10 @@ export type Question =
   | (QBase & { type: "steps"; steps: { t: string; a: string; alt?: string[]; hint?: string; unit?: string }[]; given?: string[] }) // solve step by step: each step's answer is typed and checked, a wrong step is pointed at with its hint
   | (QBase & { type: "cplot"; xmax: number; ymax: number; answer: [number, number]; l?: string; pts?: { x: number; y: number; l?: string }[] }) // tap the coordinate plane to put the point (x, y)
   | (QBase & { type: "inquiry"; hyp: string[]; iv: { t: string; u?: string; vals: (number | string)[] }; dv: { t: string; u?: string }; fixed?: string[]; data: number[]; dec?: number; rig: import("./teen/Rigs").Rig; graph?: "line" | "bar"; concl: string[]; answer: number; support?: number[] }) // an investigation: hypothesis, measure each value on the rig, graph, conclusion
+  | (QBase & { type: "read"; title?: string; paras: string[]; gloss?: [string, string][]; src?: string }) // grades 5–8 Arabic: a book text to read (tap a coloured word for its meaning; a stopwatch gives the reading speed)
+  | (QBase & { type: "irab"; words: string[]; parts: { i: number; role: string; cas?: string; sign?: string; full?: string }[]; roles: string[]; signs?: string[] }) // the إعراب workshop: role, case and sign of each word under study
+  | (QBase & { type: "write"; mode?: "write" | "speak"; min?: number; secs?: number; start?: string; checks?: { t: string; re: string; n?: number }[]; rubric: string[]; sample?: string }) // writing / speaking workshop: live checks, self rubric, then a model to compare
+  | (QBase & { type: "hand"; text: string; font?: "ruqaa" | "naskh" }) // handwriting: write over the faint model words
   | (QBase & { type: "spoterr"; lines: string[]; bad: number; fix: string[]; answer: number; why?: string }) // a worked solution with one wrong line: tap it, then choose the right line
   | (QBase & { type: "recite"; ayahs: { s: number; a: number; text: string }[]; hidden?: boolean }); // recite into the microphone; words light up as heard                 // tap coins into the purse to pay exactly `target` piastres
 
@@ -222,7 +226,7 @@ export function allQuestions(l: Lesson): Question[] {
   return out;
 }
 
-export const reviewable = (q: Question) => q.review !== false && q.type !== "trace" && q.type !== "recite";
+export const reviewable = (q: Question) => q.review !== false && q.type !== "trace" && q.type !== "recite" && q.type !== "read" && q.type !== "write" && q.type !== "hand";
 
 /** Light structural check for lessons pasted in the admin. Returns an error message or null. */
 export function validateLesson(x: unknown): string | null {

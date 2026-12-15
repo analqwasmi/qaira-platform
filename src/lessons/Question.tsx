@@ -5,6 +5,7 @@ import type { Question, Choice } from "./schema";
 import { speak, chime, feedback, isQuiet } from "./speak";
 import { StepsQ, SpotErrQ, CPlotQ } from "./teen/TeenQ";
 import { InquiryQ } from "./teen/Inquiry";
+import { ReadQ, IrabQ, WriteQ, HandQ } from "./teen/ArabicQ";
 import { PlotBox } from "./teen/Plot";
 import { freeScroll, holdScroll } from "./noScroll";
 import { mathBody, Blocks, CubeTrain, Chart } from "./math/MathQ";
@@ -147,6 +148,14 @@ export default function QuestionView({ q, lang, onDone, autoSpeak: auto }: Props
     body = <CPlotQ q={q} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
   } else if (q.type === "inquiry") {
     body = <InquiryQ q={q} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
+  } else if (q.type === "read") {
+    body = <ReadQ q={q} done={solved || reveal} onRight={right} />;
+  } else if (q.type === "irab") {
+    body = <IrabQ q={q} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
+  } else if (q.type === "write") {
+    body = <WriteQ q={q} done={solved || reveal} onRight={right} />;
+  } else if (q.type === "hand") {
+    body = <HandQ q={q} done={solved || reveal} onRight={right} />;
   } else if (q.type === "spoterr") {
     body = <SpotErrQ q={q} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
   } else if (q.type === "trace") {
@@ -172,7 +181,7 @@ export default function QuestionView({ q, lang, onDone, autoSpeak: auto }: Props
       <div className={q.quran ? "mt-6 text-[1.35em]" : "mt-6"} style={q.quran ? QFONT : undefined}><NoEar.Provider value={!!q.quran}>{body}</NoEar.Provider></div>
       {(solved || reveal) && (
         <div className={`mt-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl p-5 ${solved ? "bg-ok/10" : "bg-orange/10"}`}>
-          <p className="text-lg">{solved ? (isQuiet() ? L(lang, "إجابة صحيحة ✓", "Correct ✓") : L(lang, "أحسنت! 🌟", "Well done! 🌟")) : L(lang, "هذه هي الإجابة الصحيحة. لنتابع.", "Here’s the right answer. Let’s keep going.")}{q.explain && <span className="mt-1 block text-base text-slate">{q.explain}</span>}</p>
+          <p className="text-lg">{solved ? (q.type === "read" || q.type === "write" || q.type === "hand" ? L(lang, "تمّ ✓", "Done ✓") : isQuiet() ? L(lang, "إجابة صحيحة ✓", "Correct ✓") : L(lang, "أحسنت! 🌟", "Well done! 🌟")) : L(lang, "هذه هي الإجابة الصحيحة. لنتابع.", "Here’s the right answer. Let’s keep going.")}{q.explain && <span className="mt-1 block text-base text-slate">{q.explain}</span>}</p>
           <button type="button" onClick={() => onDone(solved && tries === 0)} className="btn btn-ink !px-8 !py-3 text-lg">{L(lang, "التالي", "Next")}</button>
         </div>
       )}
