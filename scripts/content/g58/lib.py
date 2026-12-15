@@ -44,10 +44,11 @@ PHOTOS = os.path.join(ROOT, "public/lessons/photos")
 # ---------------------------------------------------------------- film shots (documentary, narrator only)
 _AR = re.compile(r"[\u0600-\u06FF]")
 _NUM = r"\(?√?[0-9][0-9,.]*(?: [0-9]+/[0-9]+|/[0-9]+)?[²³]?\)?[°%]?"    # 2 3/4 and 11/4 are one number
-_TERM = _NUM + r"(?: ?(?:cm|mm|km|kg|mL|m|g|L)[²³]?(?![A-Za-z])|[a-z](?![A-Za-z]))?|(?<![A-Za-z])[a-z](?![A-Za-z])"   # 3x, x, 4n: algebra terms
+_TERM = _NUM + r"(?: ?(?:cm|mm|km|kg|mL|m|g|L)[²³]?(?![A-Za-z])|[a-z](?![A-Za-z])°?)?|(?<![A-Za-z])[a-z](?![A-Za-z])°?"   # 3x, x, 4n: algebra terms
 _RUN = re.compile(r"(?:" + _TERM + r")(?:\s*[+\-−×÷=<>≈≤≥≠]\s*(?:" + _TERM + r"|[?؟]))+"
                   r"|\((?:[0-9]+|[xy])\s*,\s*(?:[0-9]+|[xy])\)"   # an ordered pair (3, 5)
-                  r"|(?<![0-9/])[0-9]+ [0-9]+/[0-9]+(?: (?:cm|km|kg|mm|m²|m|g|L|ton)(?![A-Za-z]))?")   # a mixed number alone
+                  r"|(?<![0-9/])[0-9]+ [0-9]+/[0-9]+(?: (?:cm|km|kg|mm|m²|m|g|L|ton)(?![A-Za-z]))?"   # a mixed number alone
+                  r"|(?<![0-9.,])[0-9][0-9,.]*[°%]|(?<![A-Za-z])[a-z]°")   # a lone 180° or 25% (the sign must stay after its number)
 
 
 def iso(text):
@@ -60,7 +61,7 @@ def iso(text):
 
 
 def _iso_all(x, key=None):
-    if isinstance(x, str): return x if key in ("kind", "src", "credit", "e") else iso(x)
+    if isinstance(x, str): return x if key in ("kind", "src", "credit", "e", "d") else iso(x)
     if isinstance(x, list): return [_iso_all(v, key) for v in x]
     if isinstance(x, dict): return {k: _iso_all(v, k) for k, v in x.items()}
     return x

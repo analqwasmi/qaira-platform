@@ -8,14 +8,18 @@
  * Plot draws one into a box of the SVG it is put in; t (seconds) animates it (points, segments and bars appear one
  * after another), or everything is shown when t is left out. PlotBox is the same picture on its own, for questions. */
 import type { ReactNode } from "react";
+import { GeoFig, GEO_KINDS, type GeoSpec } from "./Geo";
 
 export type PlotSpec =
   | { kind: "plane"; xmax: number; ymax: number; pts?: { x: number; y: number; l?: string; c?: string }[]; walk?: number; poly?: boolean; xl?: string; yl?: string }
   | { kind: "line"; xs: string[]; ys: number[]; ymin?: number; ymax: number; step: number; title?: string; xl?: string; yl?: string }
   | { kind: "dbar"; cats: string[]; a: { t: string; n: number[] }; b: { t: string; n: number[] }; max: number; step: number; title?: string; xl?: string; yl?: string }
   /** a 10 × 10 hundred grid: n squares shaded in reading order, or the listed cells (row × 10 + column, from the top left) */
-  | { kind: "hgrid"; n?: number; cells?: number[]; c?: string; title?: string; xl?: string; yl?: string };
+  | { kind: "hgrid"; n?: number; cells?: number[]; c?: string; title?: string; xl?: string; yl?: string }
+  /** geometry pictures (teen/Geo.tsx): angles at a point, polygons with marks, shapes on a grid, prisms and pyramids */
+  | GeoSpec;
 
+const isGeo = (p: PlotSpec): p is GeoSpec => GEO_KINDS.includes(p.kind);
 const A = "#3d8bff", B = "#ff5fa2", ORANGE = "#f26b2a";
 const cl = (v: number) => Math.max(0, Math.min(1, v));
 
@@ -32,6 +36,7 @@ export function planeGeom(p: Extract<PlotSpec, { kind: "plane" }>, x: number, y:
 
 /** the picture inside the box (x, y, w, h) of an SVG; dark = light lines for a dark backdrop */
 export function Plot({ p, x, y, w, h, t, dark }: { p: PlotSpec; x: number; y: number; w: number; h: number; t?: number; dark?: boolean }) {
+  if (isGeo(p)) return <GeoFig p={p} x={x} y={y} w={w} h={h} t={t} dark={dark} />;
   if (p.kind === "hgrid") {
     const S = Math.min(w, h) / 10.4, x0 = x + w / 2 - S * 5, y0 = y + h / 2 - S * 5;
     const on = new Set(p.cells ?? Array.from({ length: p.n ?? 0 }, (_, i) => i));
@@ -140,7 +145,7 @@ export function Plot({ p, x, y, w, h, t, dark }: { p: PlotSpec; x: number; y: nu
 }
 
 /** the picture on its own (above a question) */
-export const plotH = (p: PlotSpec) => (p.kind === "hgrid" ? 380 : p.kind === "plane" ? Math.min(560, 120 + (p.ymax + 1) * 70) : 440);
+export const plotH = (p: PlotSpec) => (p.kind === "ggrid" ? Math.min(520, 60 + p.h * 44) : GEO_KINDS.includes(p.kind) ? 380 : p.kind === "hgrid" ? 380 : p.kind === "plane" ? Math.min(560, 120 + (p.ymax + 1) * 70) : 440);
 export function PlotBox({ p }: { p: PlotSpec }) {
   const W = 760, H = plotH(p);
   return (
