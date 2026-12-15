@@ -1,0 +1,659 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Identifies where an announcement is and its purpose",
+  "Decides if a missing word is a verb or a noun",
+  "Guesses new words in announcements from context"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "«Attention please!» في المحطّة والمتحفِ والسوبرماركت نسمعُ إعلانات. كيف نفهمُ كلمةً لا نعرفُها وهي تمرُّ بسرعة؟",
+   "emoji": "📢"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "«Your car is ___ a blue car.» The missing word is a …",
+    "options": [
+     {
+      "text": "verb"
+     },
+     {
+      "text": "noun"
+     },
+     {
+      "text": "adjective"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u7l3-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦Announcements⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "درسُ استماع: الإعلانات.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Announcements⁩",
+      "kick": "⁦Lesson 3A⁩",
+      "sub": "⁦Listening⁩"
+     },
+     "id": "fm-g8-english-t2-u7-03-listening-announcements-01"
+    },
+    {
+     "set": "studio",
+     "say": "أين نسمعُ الإعلانات؟ في الحافلة والمتحف والسوبرماركت ومحطّةِ القطارِ تحتَ الأرض.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tale",
+      "bg": "town",
+      "items": [
+       {
+        "e": "📢",
+        "x": 50,
+        "y": 40,
+        "m": "⁦pop⁩",
+        "s": 192
+       },
+       {
+        "e": "🚌",
+        "x": 20,
+        "y": 72,
+        "m": "⁦pop⁩",
+        "s": 115
+       },
+       {
+        "e": "🏛️",
+        "x": 40,
+        "y": 72,
+        "m": "⁦pop⁩",
+        "s": 115
+       },
+       {
+        "e": "🛒",
+        "x": 60,
+        "y": 72,
+        "m": "⁦pop⁩",
+        "s": 115
+       },
+       {
+        "e": "🚇",
+        "x": 80,
+        "y": 72,
+        "m": "⁦pop⁩",
+        "s": 115
+       }
+      ],
+      "cap": "⁦a bus · a museum · a supermarket · an underground station⁩"
+     },
+     "id": "fm-g8-english-t2-u7-03-listening-announcements-02"
+    },
+    {
+     "set": "studio",
+     "say": "الاستماع: أربعةُ إعلانات. نسمعُها مع المعلّم ونطابقُ كلَّ إعلانٍ بمكانه، ثمّ نجيبُ عن المشكلة، ولمن الإعلان، والهدفِ منه.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦What is the problem?⁩",
+       "⁦Who is the announcement for?⁩",
+       "⁦What is the main purpose of the announcement?⁩",
+       "⁦What is the purpose: a warning, information or advice?⁩"
+      ],
+      "title": "⁦Four announcements (7.4)⁩"
+     },
+     "id": "fm-g8-english-t2-u7-03-listening-announcements-03"
+    },
+    {
+     "set": "studio",
+     "say": "⁦Active Listening⁩: كيف تفهمُ كلمةً جديدةً تسمعُها؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "levels",
+      "rings": [
+       {
+        "t": "⁦Decide what type of word it is: a noun or a verb?⁩",
+        "e": "1️⃣"
+       },
+       {
+        "t": "⁦Try to write the word.⁩",
+        "e": "2️⃣"
+       },
+       {
+        "t": "⁦Is it similar to a word in your language?⁩",
+        "e": "3️⃣"
+       }
+      ]
+     },
+     "id": "fm-g8-english-t2-u7-03-listening-announcements-04"
+    },
+    {
+     "set": "studio",
+     "say": "جملٌ من الإعلانات. خمّنِ الكلمةَ الناقصة، ونوعَها.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦Your car is blocking a blue car in the shop's car park. (verb)⁩",
+       "⁦If you don't feel well, please do not ___ an underground train. (verb)⁩",
+       "⁦We have a large ___ of books and gifts. (noun)⁩",
+       "⁦Please take all your ___ with you when you leave the bus. (noun)⁩"
+      ],
+      "title": "⁦Missing words (7.6)⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "«a large ___ of books» needs a …",
+      "options": [
+       {
+        "text": "noun"
+       },
+       {
+        "text": "verb"
+       },
+       {
+        "text": "preposition"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u7l3-film2"
+     },
+     "id": "fm-g8-english-t2-u7-03-listening-announcements-05"
+    },
+    {
+     "set": "studio",
+     "say": "المعاني.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "split",
+      "a": {
+       "h": "⁦verbs⁩",
+       "lines": [
+        "⁦blocking = stopping something from moving⁩",
+        "⁦a verb that means get on (a train)⁩"
+       ]
+      },
+      "b": {
+       "h": "⁦nouns⁩",
+       "lines": [
+        "⁦a group of things to choose from⁩",
+        "⁦things you own or are carrying⁩"
+       ]
+      },
+      "title": "⁦Meanings⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "«Your car is blocking a blue car.» So the problem is …",
+      "options": [
+       {
+        "text": "someone can't get their car out of the car park"
+       },
+       {
+        "text": "two drivers are arguing"
+       },
+       {
+        "text": "the shop is closed"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u7l3-film3"
+     },
+     "id": "fm-g8-english-t2-u7-03-listening-announcements-06"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: في المترو",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "street",
+     "who": "mom",
+     "say": "⁦Listen, there's an announcement.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📢",
+      "t": "⁦announcement⁩"
+     },
+     "id": "lf-g8-english-t2-u7-03-listening-announcements-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "⁦It says «Please take all your things with you when you leave».⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎒",
+      "t": "⁦your things⁩"
+     },
+     "id": "lf-g8-english-t2-u7-03-listening-announcements-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "mom",
+     "say": "⁦Yes. That's information for all passengers. Check your bag!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "ℹ️",
+      "t": "⁦information⁩"
+     },
+     "id": "lf-g8-english-t2-u7-03-listening-announcements-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "⁦Got it! 😊⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦happy⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "Things you own or are carrying are your …",
+      "options": [
+       {
+        "text": "belongings"
+       },
+       {
+        "text": "tickets only"
+       },
+       {
+        "text": "stations"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u7l3-life4"
+     },
+     "cam": "two",
+     "at": 580.0,
+     "id": "lf-g8-english-t2-u7-03-listening-announcements-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "mom",
+     "say": "مين بيقرأ الإعلانات بالراديو والمحطّات؟ المذيع: ⁦Attention please. The museum is closing in ten minutes.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/radio-studio.jpg",
+      "cap": "المذيع",
+      "credit": "Infrogmation of New Orleans · CC BY-SA 4.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t2-u7-03-listening-announcements-05",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "Verb or noun?",
+    "bins": [
+     {
+      "t": "Verb",
+      "e": "🏃"
+     },
+     {
+      "t": "Noun",
+      "e": "📦"
+     }
+    ],
+    "items": [
+     {
+      "t": "block",
+      "b": 0
+     },
+     {
+      "t": "leave",
+      "b": 0
+     },
+     {
+      "t": "get on",
+      "b": 0
+     },
+     {
+      "t": "selection",
+      "b": 1
+     },
+     {
+      "t": "ticket",
+      "b": 1
+     },
+     {
+      "t": "passenger",
+      "b": 1
+     },
+     {
+      "t": "belongings",
+      "b": 1
+     }
+    ],
+    "id": "g8en2-u7l3-a5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the word and the meaning.",
+    "pairs": [
+     [
+      "blocking",
+      "stopping something from moving"
+     ],
+     [
+      "get on",
+      "go into a bus or a train"
+     ],
+     [
+      "a selection",
+      "a group of things to choose from"
+     ],
+     [
+      "belongings",
+      "things you own or are carrying"
+     ]
+    ],
+    "id": "g8en2-u7l3-a6"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What is the purpose of «The museum is closing in ten minutes»?",
+    "options": [
+     {
+      "text": "to give information"
+     },
+     {
+      "text": "to give advice"
+     },
+     {
+      "text": "to thank people"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u7l3-b7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What is the purpose of «Don't touch the doors. They are closing»?",
+    "options": [
+     {
+      "text": "to give a warning"
+     },
+     {
+      "text": "to give information"
+     },
+     {
+      "text": "to thank people"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u7l3-b8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "«If you don't feel well, please do not get on the train.» This is …",
+    "options": [
+     {
+      "text": "advice for all passengers"
+     },
+     {
+      "text": "a thank you"
+     },
+     {
+      "text": "an advert"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u7l3-b9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Your car is ___ a blue car in the shop's car park.",
+    "options": [
+     "blocking",
+     "selling",
+     "buying"
+    ],
+    "answer": 0,
+    "id": "g8en2-u7l3-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "A missing word after «a large» is usually a verb.",
+    "answer": false,
+    "id": "g8en2-u7l3-b11"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Write a short announcement for your school (a warning, information or advice). Say who it is for.",
+    "rubric": [
+     "who it's for",
+     "the message",
+     "the purpose"
+    ],
+    "review": false,
+    "min": 20,
+    "checks": [
+     {
+      "t": "attention or please",
+      "re": "\\b(Attention|Please|please)\\b"
+     }
+    ],
+    "sample": "Attention, please. This is a message for all students. The library is closing early today at 1 p.m. Please return your books before then. Thank you.",
+    "id": "g8en2-u7l3-c12"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "First step to understand a new word:",
+     "options": [
+      {
+       "text": "decide if it's a noun or a verb"
+      },
+      {
+       "text": "stop listening"
+      },
+      {
+       "text": "ask for a new announcement"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u7l3-q13"
+    },
+    {
+     "type": "choice",
+     "prompt": "«blocking» means …",
+     "options": [
+      {
+       "text": "stopping something from moving"
+      },
+      {
+       "text": "buying"
+      },
+      {
+       "text": "leaving"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u7l3-q14"
+    },
+    {
+     "type": "choice",
+     "prompt": "You hear «Mind the gap» at …",
+     "options": [
+      {
+       "text": "an underground station"
+      },
+      {
+       "text": "a museum"
+      },
+      {
+       "text": "a library"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u7l3-q15"
+    }
+   ]
+  }
+ ]
+}

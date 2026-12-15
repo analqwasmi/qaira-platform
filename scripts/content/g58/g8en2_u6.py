@@ -262,8 +262,8 @@ L.big("لوحاتٌ ضخمةٌ على الجدران تُجمّلُ الشوار
 L.trial("Try first:", [QC("When I got to school … «got to» means …", ["arrived at", "bought", "became"], 0)])
 L.film("Mural art", [
     H("درسُ استماعٍ ومفردات: فنُّ الجداريّات.", "Murals", kick="Lesson 5A", sub="Listening and Vocabulary"),
-    TALE("الجداريّة لوحةٌ كبيرة تُرسَمُ على جدار، وهي من أقدمِ أنواعِ الفنّ.", "city",
-         [("🧱", 50, 55, "pop", 2.2), ("🎨", 30, 70, "float", 1.2), ("👨‍🎨", 70, 70, "bob", 1.4)], cap="Murals are usually painted on walls.",
+    TALE("الجداريّة لوحةٌ كبيرة تُرسَمُ على جدار، وهي من أقدمِ أنواعِ الفنّ.", "town",
+         [("🧱", 50, 55, "pop", 2.2), ("🎨", 30, 70, "float", 1.2), ("👨‍🎨", 70, 70, "bounce", 1.4)], cap="Murals are usually painted on walls.",
          stop=QTF("Mural art is one of the oldest types of artwork.", True)),
     SL("الاستماع: مقابلةٌ عن هاني، رسّامِ الجداريّات. نسمعُها مع المعلّم ونجيبُ: مَن المتحدّثان؟ وكيف شعرَ هاني برسوماتِه في دفترِه؟ ومَن ساعدَه في أوّلِ جداريّة؟ وأيُّ المشاريعِ يحبُّ أكثر؟",
        ["Who is speaking?", "How did Hani feel about the paintings in his notebook?", "Who helped Hani paint his first mural?", "What kinds of projects does Hani like the most?"], title="An interview (6.8)"),
