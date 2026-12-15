@@ -778,28 +778,33 @@
   },
   {
    "type": "life",
-   "title": "اسم صاحبي",
+   "title": "بطاقة لستّي",
    "shots": [
     {
-     "set": "class",
-     "who": "teacher",
-     "say": "اكتبوا: خليلٌ، خليلاً، خليلٍ.",
+     "set": "home",
+     "who": "mom",
+     "say": "يلّا نكتب بطاقة لعيد ميلاد ستّكم.",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
@@ -808,131 +813,151 @@
      "id": "lf-g2-arabic-t2-u8-04-write-01"
     },
     {
-     "set": "class",
+     "set": "home",
      "who": "boy",
-     "say": "بنسمع نون بالآخر، بس ما منكتبها!",
+     "say": "كتبت: لكِ وردٌ. آخرها ضمّتين، مش نون!",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "✍️",
-      "t": "التنوين"
+      "e": "🌹",
+      "t": "وَرْدٌ"
      },
      "dialect": "jo",
      "id": "lf-g2-arabic-t2-u8-04-write-02"
     },
     {
-     "set": "class",
+     "set": "home",
      "who": "girl",
-     "say": "ضمّتين، فتحتين، كسرتين.",
+     "say": "وأنا كتبت: عيداً سعيداً. فتحتين وألف!",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "point",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 375.0,
+     "at": 535.0,
      "dialect": "jo",
      "id": "lf-g2-arabic-t2-u8-04-write-03"
     },
     {
-     "set": "class",
-     "who": "teacher",
-     "say": "شو اسم هالنون؟",
+     "set": "home",
+     "who": "mom",
+     "say": "بشو منكتب النون اللي منسمعها بالآخر؟",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "idle",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "ما اسمُ النونِ التي نسمعُها ولا نكتبُها؟",
+      "prompt": "بماذا نكتبُ النونَ التي نسمعُها في آخرِ الكلمة؟",
       "options": [
        {
-        "text": "التنوين"
+        "text": "بالتنوين"
        },
        {
-        "text": "الشدّة"
+        "text": "بحرفِ النون"
        }
       ],
       "answer": 0,
       "id": "life-g2-arabict2-u8-04-write-1"
      },
      "cam": "two",
-     "at": 1330,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g2-arabic-t2-u8-04-write-04"
     },
     {
-     "set": "class",
-     "who": "teacher",
-     "say": "ممتاز!",
+     "set": "home",
+     "who": "dad",
+     "say": "بطاقة حلوة، وكتابتكم صحّ!",
      "cast": [
       {
        "who": "girl",
-       "x": 260,
+       "x": 420,
        "pose": "cheer",
-       "flip": true
+       "flip": false
       },
       {
        "who": "boy",
-       "x": 410,
+       "x": 570,
        "pose": "cheer",
-       "flip": true
+       "flip": false
       },
       {
-       "who": "teacher",
-       "x": 1450,
+       "who": "dad",
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "two",
-     "at": 1330,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g2-arabic-t2-u8-04-write-05"
     }

@@ -1286,12 +1286,12 @@
   },
   {
    "type": "life",
-   "title": "كيس القماش",
+   "title": "حذاء سيدو",
    "shots": [
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "بدّك كيس نايلون؟",
+     "set": "home",
+     "who": "dad",
+     "say": "سيدكم بيحكي حكاية من أيام زمان. اسمعوا للآخر!",
      "cast": [
       {
        "who": "girl",
@@ -1306,9 +1306,14 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "cam": "wide",
@@ -1316,9 +1321,9 @@
      "id": "lf-g4-arabic-t2-u10-01-listen-01"
     },
     {
-     "set": "shop",
+     "set": "home",
      "who": "boy",
-     "say": "لا شكراً، معي كيس قماش!",
+     "say": "ما قاطعته. حكى إنه أوّل يوم بالشغل لبس فردتين حذا مختلفات!",
      "cast": [
       {
        "who": "girl",
@@ -1333,23 +1338,28 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
      "prop": {
       "kind": "card",
-      "e": "👜",
-      "t": "كيس قماش"
+      "e": "👞",
+      "t": "الموقف الطريف"
      },
      "dialect": "jo",
      "id": "lf-g4-arabic-t2-u10-01-listen-02"
     },
     {
-     "set": "shop",
+     "set": "home",
      "who": "girl",
-     "say": "النايلون بيضرّ البيئة.",
+     "say": "وقال سيدو: «ضحكوا عليّ، وضحكت معهم». وحفظت مين حكى شو.",
      "cast": [
       {
        "who": "girl",
@@ -1364,8 +1374,13 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "idle"
       }
      ],
@@ -1375,9 +1390,9 @@
      "id": "lf-g4-arabic-t2-u10-01-listen-03"
     },
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "ليش كيس القماش أحسن؟",
+     "set": "home",
+     "who": "dad",
+     "say": "شو كان الموقف الطريف؟",
      "cast": [
       {
        "who": "girl",
@@ -1392,34 +1407,39 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
        "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
       }
      ],
      "stop": {
       "type": "choice",
-      "prompt": "لماذا كيسُ القماشِ أفضل؟",
+      "prompt": "ما الموقفُ الطريفُ في حكايةِ الجدّ؟",
       "options": [
        {
-        "text": "لا يلوّثُ البيئة"
+        "text": "لبسَ فردتَيْ حذاءٍ مختلفتين"
        },
        {
-        "text": "لأنّه أغلى"
+        "text": "نسيَ مفاتيحَه"
        }
       ],
       "answer": 0,
       "id": "life-g4-arabict2-u10-01-listen-1"
      },
      "cam": "two",
-     "at": 1180,
+     "at": 840,
      "dialect": "jo",
      "id": "lf-g4-arabic-t2-u10-01-listen-04"
     },
     {
-     "set": "shop",
-     "who": "seller",
-     "say": "مستهلك واعي!",
+     "set": "home",
+     "who": "mom",
+     "say": "سمعتوا منيح، وحكيتوا القصّة صح!",
      "cast": [
       {
        "who": "girl",
@@ -1434,13 +1454,18 @@
        "flip": false
       },
       {
-       "who": "seller",
-       "x": 1300,
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
        "pose": "point"
       }
      ],
      "cam": "two",
-     "at": 1180,
+     "at": 1040,
      "dialect": "jo",
      "id": "lf-g4-arabic-t2-u10-01-listen-05"
     }
