@@ -1,0 +1,984 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Names twenty pieces of furniture and household items and the room they belong to",
+  "Uses eight prepositions of place to say where things are",
+  "Describes a room so that a partner can picture it"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "لو طلبَ منك صديقُك أن يرسمَ غرفةَ جلوسِكم دونَ أن يراها… هل تستطيعُ أن تصفَها له بدقّة؟ كلُّ شيءٍ يحتاجُ كلمةً ومكاناً.",
+   "emoji": "🛋️"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "The cat is ___ the sofa. (🐈 ⬇️ 🛋️)",
+    "options": [
+     {
+      "text": "under"
+     },
+     {
+      "text": "on"
+     },
+     {
+      "text": "behind"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l2-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦Rooms and furniture⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "نؤثّثُ البيت: أثاثُ كلِّ غرفة، ثمّ حروفُ المكان التي تقولُ أين يقعُ كلُّ شيء.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Rooms and furniture⁩",
+      "kick": "⁦Lesson 2A⁩",
+      "sub": "⁦Prepositions of place⁩"
+     },
+     "id": "fm-g8-english-t1-u2-02-furniture-prepositions-01"
+    },
+    {
+     "set": "studio",
+     "say": "في المطبخ: الفرن، والخزانة، وغسّالةُ الصحون، والثلّاجة، والميكروويف، والمَجلى، وغسّالةُ الملابس.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🔥",
+        "w": "cooker",
+        "m": "الفرنُ والموقد"
+       },
+       {
+        "e": "🗄️",
+        "w": "cupboard",
+        "m": "خزانةُ المطبخ"
+       },
+       {
+        "e": "🍽️",
+        "w": "dishwasher",
+        "m": "غسّالةُ الصحون"
+       },
+       {
+        "e": "🧊",
+        "w": "fridge",
+        "m": "الثلّاجة"
+       },
+       {
+        "e": "📟",
+        "w": "microwave",
+        "m": "الميكروويف"
+       },
+       {
+        "e": "🚰",
+        "w": "sink",
+        "m": "مَجلى المطبخ"
+       },
+       {
+        "e": "🫧",
+        "w": "washing machine",
+        "m": "غسّالةُ الملابس"
+       }
+      ],
+      "title": "Kitchen"
+     },
+     "id": "fm-g8-english-t1-u2-02-furniture-prepositions-02"
+    },
+    {
+     "set": "studio",
+     "say": "وفي الحمّامِ وغرفةِ النوم.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🛁",
+        "w": "bath",
+        "m": "حوضُ الاستحمام"
+       },
+       {
+        "e": "🚿",
+        "w": "shower",
+        "m": "الدُّش"
+       },
+       {
+        "e": "🚽",
+        "w": "toilet",
+        "m": "المرحاض"
+       },
+       {
+        "e": "🧼",
+        "w": "washbasin",
+        "m": "مغسلةُ اليدين"
+       },
+       {
+        "e": "🪞",
+        "w": "mirror",
+        "m": "المرآة"
+       },
+       {
+        "e": "🛏️",
+        "w": "bed",
+        "m": "السرير"
+       },
+       {
+        "e": "🚪",
+        "w": "wardrobe",
+        "m": "خزانةُ الملابس"
+       }
+      ],
+      "title": "Bathroom · bedroom"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "You keep your clothes in a ___.",
+      "options": [
+       {
+        "text": "wardrobe"
+       },
+       {
+        "text": "fridge"
+       },
+       {
+        "text": "sink"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u2l2-film2"
+     },
+     "id": "fm-g8-english-t1-u2-02-furniture-prepositions-03"
+    },
+    {
+     "set": "studio",
+     "say": "وفي غرفةِ الجلوس. لاحظِ الفرق: ⁦carpet⁩ سجّادةٌ تغطّي الأرضَ كلَّها، و⁦rug⁩ سجّادةٌ صغيرة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "💺",
+        "w": "armchair",
+        "m": "الكرسيُّ ذو الذراعين"
+       },
+       {
+        "e": "🛋️",
+        "w": "sofa",
+        "m": "الكَنَبة"
+       },
+       {
+        "e": "🟫",
+        "w": "carpet",
+        "m": "سجّادةٌ كبيرة"
+       },
+       {
+        "e": "🟧",
+        "w": "rug",
+        "m": "سجّادةٌ صغيرة"
+       },
+       {
+        "e": "🔥",
+        "w": "fireplace",
+        "m": "المدفأةُ في الجدار"
+       },
+       {
+        "e": "📺",
+        "w": "(LED) TV",
+        "m": "التلفاز"
+       },
+       {
+        "e": "📚",
+        "w": "shelf",
+        "m": "الرفّ"
+       }
+      ],
+      "title": "Living room"
+     },
+     "id": "fm-g8-english-t1-u2-02-furniture-prepositions-04"
+    },
+    {
+     "set": "studio",
+     "say": "حروفُ المكان: بينَ، وتحتَ، وعلى، وخلفَ، وبجانبِ، ومقابلَ، وأمامَ، وفي.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "vform",
+      "items": [
+       {
+        "a": "between",
+        "b": "بين",
+        "e": "↔️"
+       },
+       {
+        "a": "under",
+        "b": "تحت",
+        "e": "⬇️"
+       },
+       {
+        "a": "on",
+        "b": "على",
+        "e": "⬆️"
+       },
+       {
+        "a": "behind",
+        "b": "خلف",
+        "e": "🔙"
+       },
+       {
+        "a": "next to",
+        "b": "بجانب",
+        "e": "➡️"
+       },
+       {
+        "a": "opposite",
+        "b": "مقابل · وجهاً لوجه",
+        "e": "🔄"
+       },
+       {
+        "a": "in front of",
+        "b": "أمام",
+        "e": "🔜"
+       },
+       {
+        "a": "in",
+        "b": "في · داخل",
+        "e": "📦"
+       }
+      ],
+      "title": "Prepositions of place"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "«opposite» means:",
+      "options": [
+       {
+        "text": "facing it, on the other side"
+       },
+       {
+        "text": "next to it"
+       },
+       {
+        "text": "on top of it"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u2l2-film3"
+     },
+     "id": "fm-g8-english-t1-u2-02-furniture-prepositions-05"
+    },
+    {
+     "set": "studio",
+     "say": "غرفةُ الجلوس: سجّادةٌ على الأرض، ونوافذُ كبيرةٌ خلفَ الكنبة، وكرسيٌّ مقابلَ الكنبة، وطاولةٌ صغيرةٌ أمامَها.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tale",
+      "bg": "room",
+      "items": [
+       {
+        "e": "🛋️",
+        "x": 800,
+        "y": 560,
+        "m": "⁦pop⁩",
+        "s": 144
+       },
+       {
+        "e": "🪟",
+        "x": 800,
+        "y": 300,
+        "m": "⁦glow⁩",
+        "s": 125
+       },
+       {
+        "e": "💺",
+        "x": 1250,
+        "y": 560,
+        "m": "⁦pop⁩",
+        "s": 115
+       },
+       {
+        "e": "🟫",
+        "x": 820,
+        "y": 660,
+        "m": "⁦pop⁩",
+        "s": 96
+       },
+       {
+        "e": "🐈",
+        "x": 520,
+        "y": 620,
+        "m": "⁦walk⁩",
+        "s": 86,
+        "to": [
+         640,
+         640
+        ]
+       }
+      ],
+      "cap": "⁦Our living room⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "The windows are ___ the sofa.",
+      "options": [
+       {
+        "text": "behind"
+       },
+       {
+        "text": "under"
+       },
+       {
+        "text": "in"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u2l2-film4"
+     },
+     "id": "fm-g8-english-t1-u2-02-furniture-prepositions-06"
+    },
+    {
+     "set": "studio",
+     "say": "نصفُ الغرفةَ جملةً جملة: حرفُ المكانِ يأتي قبلَ ⁦the.⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "The living room has got a black and white rug on the floor.",
+        "hl": [
+         "on"
+        ],
+        "e": "🟫"
+       },
+       {
+        "t": "There are big windows behind the sofa.",
+        "hl": [
+         "behind"
+        ],
+        "e": "🪟"
+       },
+       {
+        "t": "Opposite the sofa, there's an armchair.",
+        "hl": [
+         "Opposite"
+        ],
+        "e": "💺"
+       },
+       {
+        "t": "A cupboard under the TV is a good place for photo albums.",
+        "hl": [
+         "under"
+        ],
+        "e": "🗄️"
+       },
+       {
+        "t": "There's a fireplace next to the TV.",
+        "hl": [
+         "next to"
+        ],
+        "e": "🔥"
+       }
+      ],
+      "title": "Describe the room"
+     },
+     "id": "fm-g8-english-t1-u2-02-furniture-prepositions-07"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: وين المفتاح؟",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "شفت مفتاح السيارة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔑",
+      "t": "⁦Where is it?⁩"
+     },
+     "id": "lf-g8-english-t1-u2-02-furniture-prepositions-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "⁦Is it on the table in the hall?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⬆️",
+      "t": "⁦on the table⁩"
+     },
+     "id": "lf-g8-english-t1-u2-02-furniture-prepositions-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "لا… مش هناك.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "❌",
+      "t": "⁦No⁩"
+     },
+     "id": "lf-g8-english-t1-u2-02-furniture-prepositions-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "⁦Look! It's under the sofa, between the cushions!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦point⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⬇️",
+      "t": "⁦under · between⁩"
+     },
+     "id": "lf-g8-english-t1-u2-02-furniture-prepositions-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "يا سلام! شكراً.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "Where is the key?",
+      "options": [
+       {
+        "text": "under the sofa"
+       },
+       {
+        "text": "on the table"
+       },
+       {
+        "text": "in the fridge"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u2l2-life5"
+     },
+     "cam": "two",
+     "at": 1040,
+     "id": "lf-g8-english-t1-u2-02-furniture-prepositions-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "مين بيختار مكان كل قطعة أثاث بشغله؟ مصمّمة الديكور: ⁦The sofa goes opposite the TV.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/city-mall.jpg",
+      "cap": "مصمّمةُ الديكور",
+      "credit": "Producer · CC BY-SA 3.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t1-u2-02-furniture-prepositions-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "Which room?",
+    "bins": [
+     {
+      "t": "Kitchen",
+      "e": "🍳"
+     },
+     {
+      "t": "Bathroom",
+      "e": "🛁"
+     },
+     {
+      "t": "Bedroom",
+      "e": "🛏️"
+     },
+     {
+      "t": "Living room",
+      "e": "🛋️"
+     }
+    ],
+    "items": [
+     {
+      "t": "cooker",
+      "b": 0
+     },
+     {
+      "t": "dishwasher",
+      "b": 0
+     },
+     {
+      "t": "fridge",
+      "b": 0
+     },
+     {
+      "t": "toilet",
+      "b": 1
+     },
+     {
+      "t": "washbasin",
+      "b": 1
+     },
+     {
+      "t": "shower",
+      "b": 1
+     },
+     {
+      "t": "wardrobe",
+      "b": 2
+     },
+     {
+      "t": "bed",
+      "b": 2
+     },
+     {
+      "t": "sofa",
+      "b": 3
+     },
+     {
+      "t": "fireplace",
+      "b": 3
+     }
+    ],
+    "id": "g8en1-u2l2-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the preposition and the picture.",
+    "pairs": [
+     [
+      "⬇️",
+      "under"
+     ],
+     [
+      "⬆️",
+      "on"
+     ],
+     [
+      "↔️",
+      "between"
+     ],
+     [
+      "🔙",
+      "behind"
+     ],
+     [
+      "➡️",
+      "next to"
+     ],
+     [
+      "🔜",
+      "in front of"
+     ]
+    ],
+    "id": "g8en1-u2l2-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "A mirror can go in the bathroom and in the …",
+    "options": [
+     {
+      "text": "bedroom"
+     },
+     {
+      "text": "garage"
+     },
+     {
+      "text": "fridge"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l2-a8"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "Complete the description of the living room."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "The living room has got a rug ___ the floor.",
+    "options": [
+     "on",
+     "under",
+     "in front of"
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l2-b9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "There are big windows ___ the sofa.",
+    "options": [
+     "behind",
+     "on",
+     "in"
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l2-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "___ the sofa there's an armchair, so you can see the person on the sofa.",
+    "options": [
+     "Opposite",
+     "Under",
+     "In"
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l2-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "There's a little table ___ the sofa.",
+    "options": [
+     "in front of",
+     "on",
+     "under"
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l2-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "A cupboard ___ the TV is a good place for your photo albums.",
+    "options": [
+     "under",
+     "between",
+     "on"
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l2-b13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "There's a fireplace ___ the TV and some shelves.",
+    "options": [
+     "between",
+     "under",
+     "on"
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l2-b14"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "Describe a room:",
+    "lang": "en",
+    "items": [
+     {
+      "t": "There's a sofa opposite the TV.",
+      "e": "🛋️"
+     },
+     {
+      "t": "The cat is between the plants.",
+      "e": "🐈"
+     }
+    ],
+    "id": "g8en1-u2l2-b15"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Describe your living room or bedroom so a partner can draw it. Use at least five prepositions of place.",
+    "rubric": [
+     "furniture words",
+     "five prepositions",
+     "there is / there are"
+    ],
+    "review": false,
+    "min": 40,
+    "checks": [
+     {
+      "t": "preposition 1",
+      "re": "\\b(between|under|behind|opposite)\\b"
+     },
+     {
+      "t": "preposition 2",
+      "re": "\\b(next to|in front of)\\b"
+     },
+     {
+      "t": "there is/are",
+      "re": "there (is|are|'s)"
+     }
+    ],
+    "sample": "In our living room, there's a big grey sofa opposite the TV. There's a small table in front of the sofa. The TV is on the wall, and there's a cupboard under it. There are some shelves next to the window, and there's a plant between the shelves and the door.",
+    "id": "g8en1-u2l2-c16"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "You wash dishes in the ___.",
+     "options": [
+      {
+       "text": "sink"
+      },
+      {
+       "text": "bath"
+      },
+      {
+       "text": "wardrobe"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u2l2-q17"
+    },
+    {
+     "type": "choice",
+     "prompt": "A small carpet = a ___",
+     "options": [
+      {
+       "text": "rug"
+      },
+      {
+       "text": "shelf"
+      },
+      {
+       "text": "mirror"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u2l2-q18"
+    },
+    {
+     "type": "choice",
+     "prompt": "The table is ___ the sofa and the TV.",
+     "options": [
+      {
+       "text": "between"
+      },
+      {
+       "text": "next"
+      },
+      {
+       "text": "opposite of"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u2l2-q19"
+    }
+   ]
+  }
+ ]
+}

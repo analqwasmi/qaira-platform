@@ -1,0 +1,849 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Reads an article about accessible buildings and finds who it is for",
+  "Names household chores (cook, do the washing-up, iron, vacuum …)",
+  "Uses can and can't for ability, with the same form for all persons"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "هل تستطيعُ مدرستُك أن تستقبلَ طالباً على كرسيٍّ متحرّك؟ هل في مدخلِها درجٌ فقط؟ تغييراتٌ صغيرةٌ تصنعُ فرقاً كبيراً في حياةِ الناس.",
+   "emoji": "♿"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "She ___ cook, but she can do the washing-up.",
+    "options": [
+     {
+      "text": "can't"
+     },
+     {
+      "text": "doesn't can"
+     },
+     {
+      "text": "not can"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l3-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦Is your home suitable for me?⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "داليا تستعملُ كرسيّاً متحرّكاً منذُ صغرها. تكتبُ مقالاً تسألُنا فيه: هل بيتُك ومدرستُك مناسبانِ لي؟ ونتعلّمُ معها أعمالَ البيت، والفعلَ ⁦can.⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Is your home suitable for me?⁩",
+      "kick": "⁦Lesson 3A⁩",
+      "sub": "⁦can / can't⁩"
+     },
+     "id": "fm-g8-english-t1-u2-03-dalia-can-chores-01"
+    },
+    {
+     "set": "studio",
+     "say": "داليا تقول: أسكنُ في شقّةٍ تسهّلُ عليّ معظمَ الأشياء، لكنّ مبانيَ كثيرةً ليست كذلك. ثمّ تعطينا أسئلةً نفحصُ بها أيَّ مبنى.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "Can a wheelchair user enter the building without going up steps?",
+       "Is the building on more than one floor? If yes, can wheelchair users access the upper floors?",
+       "Are there wide spaces in each room for wheelchair users to move around easily?",
+       "Are there shelves or devices which are high up, so wheelchair users can't reach them?",
+       "Can a wheelchair easily go into toilets, and are the sinks low enough to reach?"
+      ],
+      "look": "book",
+      "title": "Dalia's questions",
+      "hl": [
+       "Can",
+       "can't"
+      ],
+      "ltr": true
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t1-u2-03-dalia-can-chores-02"
+    },
+    {
+     "set": "studio",
+     "say": "والنتيجة: إذا كانت ثلاثةُ أجوبةٍ إلى ستّةٍ «لا»، فالمبنى صعبٌ جدّاً على أشخاصٍ مثلِ داليا. فلمن كُتبَ المقال؟ لنا جميعاً: لكلِّ من يستعملُ مبنى أو يبنيه.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦3–6 × «No» → very difficult for wheelchair users⁩",
+       "⁦Who is it for? Everyone who uses or plans buildings.⁩"
+      ],
+      "title": "⁦The result⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "What makes a building easy for Dalia?",
+      "options": [
+       {
+        "text": "no steps, wide spaces and low sinks"
+       },
+       {
+        "text": "high shelves"
+       },
+       {
+        "text": "many stairs"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u2l3-film2"
+     },
+     "id": "fm-g8-english-t1-u2-03-dalia-can-chores-03"
+    },
+    {
+     "set": "studio",
+     "say": "أعمالُ البيت، ⁦household chores.⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🍳",
+        "w": "cook",
+        "m": "يطبخ"
+       },
+       {
+        "e": "🍽️",
+        "w": "do the washing-up",
+        "m": "يجلي الصحون"
+       },
+       {
+        "e": "👕",
+        "w": "iron",
+        "m": "يكوي الملابس"
+       },
+       {
+        "e": "🧺",
+        "w": "keep my room tidy",
+        "m": "يحافظُ على ترتيبِ غرفته"
+       },
+       {
+        "e": "🧽",
+        "w": "clean",
+        "m": "ينظّف"
+       },
+       {
+        "e": "🌀",
+        "w": "vacuum",
+        "m": "ينظّفُ بالمكنسةِ الكهربائيّة"
+       },
+       {
+        "e": "🫧",
+        "w": "wash and dry",
+        "m": "يغسلُ وينشّف"
+       }
+      ],
+      "title": "Household chores"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "You use an iron to ___ clothes.",
+      "options": [
+       {
+        "text": "iron"
+       },
+       {
+        "text": "vacuum"
+       },
+       {
+        "text": "cook"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u2l3-film3"
+     },
+     "id": "fm-g8-english-t1-u2-03-dalia-can-chores-04"
+    },
+    {
+     "set": "studio",
+     "say": "نروي بكلماتِنا ما تقولُه داليا لصديقتِها، والتسجيلُ الكاملُ مع معلّمِك: المغاسلُ المنخفضةُ تساعدُها، والموقدُ العالي يصعّبُ الطبخ.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "Low sinks also mean that I can do the washing-up."
+       },
+       {
+        "e": "👧",
+        "t": "I can't cook on the cooker. It's too high."
+       },
+       {
+        "e": "👧",
+        "t": "I can wash and dry clothes if I need to."
+       },
+       {
+        "e": "👧",
+        "t": "I can vacuum the carpets, and I can clean the floor with a mop."
+       },
+       {
+        "e": "🙂",
+        "t": "You can do nearly all the things I can do in a house, Dalia!",
+        "r": true
+       }
+      ],
+      "title": "Dalia and her friend · retold"
+     },
+     "id": "fm-g8-english-t1-u2-03-dalia-can-chores-05"
+    },
+    {
+     "set": "studio",
+     "say": "القاعدة: ⁦can⁩ للقدرة، وشكلُها واحدٌ مع كلِّ الضمائر: لا نضيفُ ⁦s⁩، ولا نستعملُ ⁦do.⁩ والفعلُ بعدَها بلا ⁦to.⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "I can run five kilometres.",
+        "hl": [
+         "can run"
+        ],
+        "m": "أستطيعُ أن أركض",
+        "e": "🏃"
+       },
+       {
+        "t": "He can't play tennis.",
+        "hl": [
+         "can't play"
+        ],
+        "m": "لا يستطيع",
+        "e": "🎾"
+       },
+       {
+        "t": "Can you tidy the house?",
+        "hl": [
+         "Can",
+         "tidy"
+        ],
+        "m": "هل تستطيع؟",
+        "e": "❓"
+       },
+       {
+        "t": "Yes, I can. / No, I can't.",
+        "hl": [
+         "can",
+         "can't"
+        ],
+        "e": "🙂"
+       }
+      ],
+      "title": "can / can't"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Which is correct?",
+      "options": [
+       {
+        "text": "She can cook."
+       },
+       {
+        "text": "She cans cook."
+       },
+       {
+        "text": "She can to cook."
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u2l3-film4"
+     },
+     "id": "fm-g8-english-t1-u2-03-dalia-can-chores-06"
+    },
+    {
+     "set": "studio",
+     "say": "وحوارٌ قصير: هالة لا تعرفُ كيف تشغّلُ الميكروويف!",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "I can't use this microwave!"
+       },
+       {
+        "e": "👩",
+        "t": "Really? It's easy!",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "But I can't work it out."
+       },
+       {
+        "e": "👩",
+        "t": "No problem! My mum can make a meal in it.",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "I'm sure she can do that, but I only want to heat some milk!"
+       }
+      ],
+      "title": "Hala and Sana"
+     },
+     "id": "fm-g8-english-t1-u2-03-dalia-can-chores-07"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: مين بيساعد بالبيت؟",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "⁦Can you do the washing-up today?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍽️",
+      "t": "⁦do the washing-up⁩"
+     },
+     "id": "lf-g8-english-t1-u2-03-dalia-can-chores-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "⁦Yes, I can.⁩ بس ⁦I can't iron!⁩ بخاف أحرق القميص.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦think⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👕",
+      "t": "⁦can't iron⁩"
+     },
+     "id": "lf-g8-english-t1-u2-03-dalia-can-chores-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "أنا ⁦I can iron.⁩ وأنت ⁦vacuum the living room.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌀",
+      "t": "⁦vacuum⁩"
+     },
+     "id": "lf-g8-english-t1-u2-03-dalia-can-chores-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "تمام. ⁦Can Dad cook today?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍳",
+      "t": "⁦cook⁩"
+     },
+     "id": "lf-g8-english-t1-u2-03-dalia-can-chores-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "⁦Yes, he can.⁩ اليوم مقلوبة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "Can the boy iron?",
+      "options": [
+       {
+        "text": "No, he can't."
+       },
+       {
+        "text": "Yes, he can."
+       },
+       {
+        "text": "No, he doesn't."
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u2l3-life5"
+     },
+     "cam": "two",
+     "at": 1040,
+     "id": "lf-g8-english-t1-u2-03-dalia-can-chores-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "مين بيصمم مباني مناسبة للجميع بشغله؟ مهندسة إمكانية الوصول: ⁦Wheelchair users can enter without steps.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/abdali.jpg",
+      "cap": "مهندسةُ البناء",
+      "credit": "Spaza-bozo (talk) · Public domain · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t1-u2-03-dalia-can-chores-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the chore and the picture.",
+    "pairs": [
+     [
+      "🍳",
+      "cook"
+     ],
+     [
+      "🍽️",
+      "do the washing-up"
+     ],
+     [
+      "👕",
+      "iron"
+     ],
+     [
+      "🌀",
+      "vacuum"
+     ],
+     [
+      "🫧",
+      "wash and dry"
+     ],
+     [
+      "🧺",
+      "keep my room tidy"
+     ]
+    ],
+    "id": "g8en1-u2l3-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Who is Dalia's article for?",
+    "options": [
+     {
+      "text": "everyone who uses buildings, so they think about wheelchair users"
+     },
+     {
+      "text": "only doctors"
+     },
+     {
+      "text": "only children"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l3-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "If three to six answers are «No», the building is easy for wheelchair users.",
+    "answer": false,
+    "id": "g8en1-u2l3-a8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Tick the correct rule.",
+    "options": [
+     {
+      "text": "Can has the same form for all persons."
+     },
+     {
+      "text": "Can has different forms for different persons."
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l3-a9"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "Complete the conversation with can or can't."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Hala: I ___ use this microwave!",
+    "options": [
+     "can't",
+     "can",
+     "cans"
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l3-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Hala: But I ___ work it out.",
+    "options": [
+     "can't",
+     "can",
+     "don't can"
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l3-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Sana: No problem! My mum ___ make a meal in it.",
+    "options": [
+     "can",
+     "cans",
+     "can't"
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l3-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Hala: I'm sure she ___ do that, but I only want to heat some milk.",
+    "options": [
+     "can",
+     "can't",
+     "cans"
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l3-b13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spoterr",
+    "prompt": "One sentence has a mistake. Find it.",
+    "lines": [
+     "I can run five kilometres.",
+     "He cans play tennis.",
+     "Can you tidy the house?"
+    ],
+    "bad": 1,
+    "fix": [
+     "He can play tennis.",
+     "He can plays tennis.",
+     "He can to play tennis."
+    ],
+    "answer": 0,
+    "why": "can has the same form for all persons, and the verb after it has no -s and no to.",
+    "id": "g8en1-u2l3-b14"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "Ask and answer:",
+    "lang": "en",
+    "items": [
+     {
+      "t": "Can you keep your room tidy?",
+      "e": "🧺"
+     },
+     {
+      "t": "Yes, I can.",
+      "e": "🙂"
+     }
+    ],
+    "id": "g8en1-u2l3-b15"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Which household chores can you do? Which can't you do? Write four sentences.",
+    "rubric": [
+     "two with can",
+     "two with can't"
+    ],
+    "review": false,
+    "min": 20,
+    "checks": [
+     {
+      "t": "can",
+      "re": "\\bcan\\b"
+     },
+     {
+      "t": "can't",
+      "re": "can'?t|cannot"
+     }
+    ],
+    "sample": "I can do the washing-up and I can keep my room tidy. I can't iron very well. I can't cook a full meal yet, but I can make eggs.",
+    "id": "g8en1-u2l3-c16"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Use Dalia's questions for your school. Is it suitable for wheelchair users? Why?",
+    "rubric": [
+     "steps",
+     "floors",
+     "toilets and sinks"
+    ],
+    "review": false,
+    "min": 25,
+    "sample": "Our school isn't very suitable. There are steps at the door and there isn't a lift, so a wheelchair user can't access the upper floor. But the classrooms are big, so there are wide spaces.",
+    "id": "g8en1-u2l3-c17"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "Can you cook? No, I ___.",
+     "options": [
+      {
+       "text": "can't"
+      },
+      {
+       "text": "don't"
+      },
+      {
+       "text": "am not"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u2l3-q18"
+    },
+    {
+     "type": "choice",
+     "prompt": "You ___ the carpets with a vacuum cleaner.",
+     "options": [
+      {
+       "text": "vacuum"
+      },
+      {
+       "text": "iron"
+      },
+      {
+       "text": "cook"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u2l3-q19"
+    },
+    {
+     "type": "choice",
+     "prompt": "She can ___ the guitar.",
+     "options": [
+      {
+       "text": "play"
+      },
+      {
+       "text": "plays"
+      },
+      {
+       "text": "to play"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u2l3-q20"
+    }
+   ]
+  }
+ ]
+}
