@@ -162,7 +162,7 @@ export const LABS: LabMeta[] = [
     slug: "g8-islamic-t1", format: "lesson", title: { ar: "التربية الإسلامية · الصف الثامن · الفصل الأول", en: "Grade 8 Islamic Education · Term 1" }, subject: { ar: "تربية إسلامية", en: "Islamic Education" },
     grades: { ar: "الصف الثامن", en: "Grade 8" }, minutes: 270,
     summary: { ar: "كتاب التربية الإسلامية للصف الثامن، الفصل الأول، بأسلوب الصفوف العليا: كلّ درس يبدأ بسؤال كبير، ثمّ «جرّب قبل أن تتعلّم»، ثمّ فيلم وثائقيّ يشرح كلّ نقاط الدرس كما في الكتاب (مع ذكر مواضع الآيات ومعانيها)، ثمّ فيلم «من حياتنا العمليّة»، ثمّ ثلاثة مستويات إتقان، ثمّ اختبار الدرس.", en: "Grade 8 Islamic education, term 1, in the upper-grades style: a big question, a try-first task, a documentary film covering every point of the book (verse references and meanings), a real-life film, three mastery levels and a quiz." },
-    objectives: [{ ar: "العناية بالقرآن الكريم، وسورة الحجرات (1–5)", en: "Caring for the Quran; Al-Hujurat 1–5" }, { ar: "معجزات الرسل عليهم السلام", en: "The miracles of the messengers" }],
+    objectives: [{ ar: "العناية بالقرآن الكريم، وسورة الحجرات (1–5)", en: "Caring for the Quran; Al-Hujurat 1–5" }, { ar: "معجزات الرسل عليهم السلام", en: "The miracles of the messengers" }, { ar: "التلاوة والتجويد: المدّ الطبيعيّ", en: "Tajweed: the natural madd" }, { ar: "نبيّ الله سيّدنا عيسى عليه السلام", en: "Prophet Isa (peace be upon him)" }, { ar: "آداب المشاركة في المناسبات الاجتماعيّة", en: "Manners of taking part in social occasions" }],
     sample: true,
   },
   {
