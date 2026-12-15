@@ -1,0 +1,800 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Names twelve countries and describes flags",
+  "Uses the present perfect for experience (I've been to …)",
+  "Uses the past simple for the time (I went there last month.)"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "عَلَمٌ أبيضُ في وسطِه دائرةٌ حمراءُ كبيرة. هل عرفتَ البلد؟ وهل زرتَه يوماً؟ ومتى؟ سؤالانِ بزمنينِ مختلفين!",
+   "emoji": "🌍"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "I've been to Italy. I ___ there last month.",
+    "options": [
+     {
+      "text": "went"
+     },
+     {
+      "text": "have been"
+     },
+     {
+      "text": "go"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l7-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦Where have you been?⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "نادي التعلّمِ الرابع: البلدانُ والأعلامُ والسفر.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Countries⁩",
+      "kick": "⁦Learning Club 4⁩",
+      "sub": "⁦I've been to … / I went there …⁩"
+     },
+     "id": "fm-g5-english-t2-lc4-01-countries-been-01"
+    },
+    {
+     "set": "studio",
+     "say": "اثنا عشرَ بلداً.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🇯🇴",
+        "w": "Jordan",
+        "m": "الأردنّ"
+       },
+       {
+        "e": "🇦🇷",
+        "w": "Argentina",
+        "m": "الأرجنتين"
+       },
+       {
+        "e": "🇧🇷",
+        "w": "Brazil",
+        "m": "البرازيل"
+       },
+       {
+        "e": "🇲🇽",
+        "w": "Mexico",
+        "m": "المكسيك"
+       },
+       {
+        "e": "🇮🇹",
+        "w": "Italy",
+        "m": "إيطاليا"
+       },
+       {
+        "e": "🇵🇹",
+        "w": "Portugal",
+        "m": "البرتغال"
+       },
+       {
+        "e": "🇯🇵",
+        "w": "Japan",
+        "m": "اليابان"
+       },
+       {
+        "e": "🇪🇬",
+        "w": "Egypt",
+        "m": "مصر"
+       },
+       {
+        "e": "🇲🇦",
+        "w": "Morocco",
+        "m": "المغرب"
+       },
+       {
+        "e": "🇨🇳",
+        "w": "China",
+        "m": "الصين"
+       },
+       {
+        "e": "🇨🇦",
+        "w": "Canada",
+        "m": "كندا"
+       },
+       {
+        "e": "🇮🇳",
+        "w": "India",
+        "m": "الهند"
+       }
+      ],
+      "title": "Countries"
+     },
+     "id": "fm-g5-english-t2-lc4-01-countries-been-02"
+    },
+    {
+     "set": "studio",
+     "say": "لعبةُ وصفِ العَلَم.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "It's got a white background and a big red circle."
+       },
+       {
+        "e": "👦",
+        "t": "Is it Japan? … Yes! Now me: black, white and green stripes and a red triangle.",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "Is it Jordan?"
+       },
+       {
+        "e": "👦",
+        "t": "Yes!",
+        "r": true
+       }
+      ],
+      "title": "Describe a flag"
+     },
+     "id": "fm-g5-english-t2-lc4-01-countries-been-03"
+    },
+    {
+     "set": "studio",
+     "say": "التجربةُ بالمضارعِ التامّ، أمّا الوقتُ المحدّدُ فبالماضي البسيط.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "I've been to Italy.",
+        "hl": [
+         "I've",
+         "been"
+        ],
+        "m": "زرتُ إيطاليا (تجربة)",
+        "e": "🇮🇹"
+       },
+       {
+        "t": "I went there last month.",
+        "hl": [
+         "went",
+         "last",
+         "month"
+        ],
+        "m": "ذهبتُ الشهرَ الماضي (وقت)",
+        "e": "📅"
+       },
+       {
+        "t": "My dad's been to China. He went there a year ago.",
+        "hl": [
+         "'s",
+         "been",
+         "went",
+         "ago"
+        ],
+        "m": "زارَ أبي الصين قبلَ سنة",
+        "e": "🇨🇳"
+       }
+      ],
+      "title": "been / went"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Mariam's been to India. She ___ there three months ago.",
+      "options": [
+       {
+        "text": "went"
+       },
+       {
+        "text": "'s been"
+       },
+       {
+        "text": "goes"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u8l7-film2"
+     },
+     "id": "fm-g5-english-t2-lc4-01-countries-been-04"
+    },
+    {
+     "set": "studio",
+     "say": "نستمعُ ونطابق: من ذهبَ إلى أين ومتى؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "then",
+      "a": "Where?",
+      "b": "When?",
+      "items": [
+       {
+        "e": "🇲🇽",
+        "t": "Imad: Mexico",
+        "k": 0
+       },
+       {
+        "e": "📅",
+        "t": "two weeks ago",
+        "k": 1
+       },
+       {
+        "e": "🇪🇬",
+        "t": "Dalia's dad: Egypt",
+        "k": 0
+       },
+       {
+        "e": "📅",
+        "t": "last month",
+        "k": 1
+       }
+      ],
+      "title": "Listen and match"
+     },
+     "id": "fm-g5-english-t2-lc4-01-countries-been-05"
+    },
+    {
+     "set": "studio",
+     "say": "حوار.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "Where have you been?"
+       },
+       {
+        "e": "👧",
+        "t": "I've been to Morocco.",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "When did you go there?"
+       },
+       {
+        "e": "👧",
+        "t": "I went there in 2023.",
+        "r": true
+       }
+      ],
+      "title": "Where have you been?"
+     },
+     "id": "fm-g5-english-t2-lc4-01-countries-been-06"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: صور السفر",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "⁦Look at this photo! I've been to Egypt.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🇪🇬",
+      "t": "⁦I've been to Egypt.⁩"
+     },
+     "id": "lf-g5-english-t2-lc4-01-countries-been-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "⁦When did you go there?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📅",
+      "t": "⁦When did you go?⁩"
+     },
+     "id": "lf-g5-english-t2-lc4-01-countries-been-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "⁦We went there last summer. We saw the pyramids!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔺",
+      "t": "⁦the pyramids⁩"
+     },
+     "id": "lf-g5-english-t2-lc4-01-countries-been-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "⁦And I've been to Japan. I went there ten years ago.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦point⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "When did the girl go to Egypt?",
+      "options": [
+       {
+        "text": "last summer"
+       },
+       {
+        "text": "ten years ago"
+       },
+       {
+        "text": "last week"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u8l7-life3"
+     },
+     "cam": "two",
+     "at": 840,
+     "id": "lf-g5-english-t2-lc4-01-countries-been-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بيرتّب رحلات السفر؟ وكيل السفر: ⁦Have you been to Italy? You should go!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/amman-airport.jpg",
+      "cap": "وكيلُ السفر",
+      "credit": "Elph · Public domain · Wikimedia Commons"
+     },
+     "id": "lf-g5-english-t2-lc4-01-countries-been-05",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "🇯🇴",
+      "Jordan"
+     ],
+     [
+      "🇦🇷",
+      "Argentina"
+     ],
+     [
+      "🇧🇷",
+      "Brazil"
+     ],
+     [
+      "🇲🇽",
+      "Mexico"
+     ],
+     [
+      "🇮🇹",
+      "Italy"
+     ],
+     [
+      "🇵🇹",
+      "Portugal"
+     ]
+    ],
+    "id": "g5en2-u8l7-a4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "🇯🇵",
+      "Japan"
+     ],
+     [
+      "🇪🇬",
+      "Egypt"
+     ],
+     [
+      "🇲🇦",
+      "Morocco"
+     ],
+     [
+      "🇨🇳",
+      "China"
+     ],
+     [
+      "🇨🇦",
+      "Canada"
+     ],
+     [
+      "🇮🇳",
+      "India"
+     ]
+    ],
+    "id": "g5en2-u8l7-a5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Hi, I'm Paco. I'm from M _ _ _ _ _.",
+    "options": [
+     {
+      "text": "Mexico"
+     },
+     {
+      "text": "Morocco"
+     },
+     {
+      "text": "Japan"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l7-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Tom and Joe are from C _ _ _ _ _.",
+    "options": [
+     {
+      "text": "Canada"
+     },
+     {
+      "text": "China"
+     },
+     {
+      "text": "Egypt"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l7-a7"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Farid ___ to Morocco. He went there in 2020.",
+    "options": [
+     {
+      "text": "'s been"
+     },
+     {
+      "text": "'ve been"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l7-b8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Asma and Noura have been to Italy. They ___ there last month.",
+    "options": [
+     {
+      "text": "went"
+     },
+     {
+      "text": "'ve been"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l7-b9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "I'm Hisham. I ___ to Portugal.",
+    "options": [
+     {
+      "text": "'ve been"
+     },
+     {
+      "text": "'s been"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l7-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "We're Ali and Omar. We ___ to Canada.",
+    "options": [
+     {
+      "text": "'ve been"
+     },
+     {
+      "text": "'s been"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l7-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Sara's been to Jordan. She ___ there last year.",
+    "options": [
+     {
+      "text": "went"
+     },
+     {
+      "text": "'s been"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l7-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "Have a dialogue. Say it:",
+    "lang": "en",
+    "items": [
+     {
+      "t": "Where have you been?",
+      "e": "🌍"
+     },
+     {
+      "t": "I've been to Mexico. I went there two weeks ago.",
+      "e": "🇲🇽"
+     }
+    ],
+    "id": "g5en2-u8l7-b13"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Write about two places you or your family have been to. Say when you went there.",
+    "rubric": [
+     "I've been to …",
+     "I went there …"
+    ],
+    "review": false,
+    "min": 20,
+    "checks": [
+     {
+      "t": "been",
+      "re": "\\bbeen\\b"
+     },
+     {
+      "t": "went",
+      "re": "\\bwent\\b"
+     }
+    ],
+    "sample": "I've been to Egypt. I went there two years ago with my family. My uncle has been to Japan. He went there in 2022.",
+    "id": "g5en2-u8l7-c14"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "A red circle on a white flag = …",
+     "options": [
+      {
+       "text": "Japan"
+      },
+      {
+       "text": "Canada"
+      },
+      {
+       "text": "Italy"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u8l7-q15"
+    },
+    {
+     "type": "choice",
+     "prompt": "Where have you been? — I've ___ to Brazil.",
+     "options": [
+      {
+       "text": "been"
+      },
+      {
+       "text": "went"
+      },
+      {
+       "text": "go"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u8l7-q16"
+    },
+    {
+     "type": "choice",
+     "prompt": "When did you go? — I ___ there last year.",
+     "options": [
+      {
+       "text": "went"
+      },
+      {
+       "text": "'ve been"
+      },
+      {
+       "text": "go"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u8l7-q17"
+    }
+   ]
+  }
+ ]
+}

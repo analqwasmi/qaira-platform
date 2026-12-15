@@ -1,0 +1,770 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Names twelve household appliances",
+  "Says what we use each machine for",
+  "Plays a guessing game: Do you use it to …?"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "في مطبخِ بيتِك آلاتٌ تعملُ كلَّ يوم: تبرّد، وتسخّن، وتغسل، وتطحن. كم واحدةً منها تعرفُ اسمَها بالإنجليزيّة؟",
+   "emoji": "🏠"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "You make toast in a …",
+    "options": [
+     {
+      "text": "toaster"
+     },
+     {
+      "text": "fridge"
+     },
+     {
+      "text": "kettle"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l1-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦Machines in the house⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "الوحدةُ الثامنة: لنكنْ مبدعين! نبدأُ بآلاتِ البيت.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Let's get creative!⁩",
+      "kick": "⁦Unit 8⁩",
+      "sub": "⁦Household appliances⁩"
+     },
+     "id": "fm-g5-english-t2-u8-01-appliances-01"
+    },
+    {
+     "set": "studio",
+     "say": "في مطبخِ بيتِ سلمى: الغلّايةُ تغلي، والمحمصةُ تقفزُ منها شريحةُ خبز.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tale",
+      "bg": "kitchen",
+      "items": [
+       {
+        "e": "🫖",
+        "x": 500,
+        "y": 420,
+        "m": "⁦shake⁩",
+        "s": 106
+       },
+       {
+        "e": "🍞",
+        "x": 800,
+        "y": 380,
+        "m": "⁦bounce⁩",
+        "s": 96
+       },
+       {
+        "e": "🧊",
+        "x": 1100,
+        "y": 420,
+        "m": "⁦pop⁩",
+        "s": 115
+       }
+      ],
+      "cap": "⁦Machines in the house⁩"
+     },
+     "id": "fm-g5-english-t2-u8-01-appliances-02"
+    },
+    {
+     "set": "studio",
+     "say": "نستمعُ ونكرّرُ اثنتي عشرةَ كلمة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🍳",
+        "w": "cooker",
+        "m": "موقد"
+       },
+       {
+        "e": "♨️",
+        "w": "oven",
+        "m": "فرن"
+       },
+       {
+        "e": "📦",
+        "w": "microwave",
+        "m": "ميكروويف"
+       },
+       {
+        "e": "🧊",
+        "w": "fridge",
+        "m": "ثلّاجة"
+       },
+       {
+        "e": "❄️",
+        "w": "freezer",
+        "m": "مُجمِّد"
+       },
+       {
+        "e": "🫖",
+        "w": "kettle",
+        "m": "غلّاية"
+       },
+       {
+        "e": "🧺",
+        "w": "washing machine",
+        "m": "غسّالةُ ملابس"
+       },
+       {
+        "e": "🍽️",
+        "w": "dishwasher",
+        "m": "جلّايةُ صحون"
+       },
+       {
+        "e": "🍞",
+        "w": "toaster",
+        "m": "محمصةُ خبز"
+       },
+       {
+        "e": "☕",
+        "w": "coffee machine",
+        "m": "آلةُ القهوة"
+       },
+       {
+        "e": "🧹",
+        "w": "vacuum cleaner",
+        "m": "مكنسةٌ كهربائيّة"
+       },
+       {
+        "e": "🧵",
+        "w": "sewing machine",
+        "m": "آلةُ خياطة"
+       }
+      ],
+      "title": "Household appliances"
+     },
+     "id": "fm-g5-english-t2-u8-01-appliances-03"
+    },
+    {
+     "set": "studio",
+     "say": "نقولُ لماذا نستعملُ كلَّ آلة: ⁦You use it to⁩ …",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "You use a kettle to boil water.",
+        "hl": [
+         "to boil"
+        ],
+        "m": "نغلي الماء",
+        "e": "🫖"
+       },
+       {
+        "t": "You use a fridge to keep food cold.",
+        "hl": [
+         "to keep"
+        ],
+        "m": "نحفظُ الطعامَ بارداً",
+        "e": "🧊"
+       },
+       {
+        "t": "You use a vacuum cleaner to clean the floor.",
+        "hl": [
+         "to clean"
+        ],
+        "m": "ننظّفُ الأرض",
+        "e": "🧹"
+       }
+      ],
+      "title": "What do you use it for?"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "You use it to wash the plates.",
+      "options": [
+       {
+        "text": "dishwasher"
+       },
+       {
+        "text": "washing machine"
+       },
+       {
+        "text": "oven"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u8l1-film2"
+     },
+     "id": "fm-g5-english-t2-u8-01-appliances-04"
+    },
+    {
+     "set": "studio",
+     "say": "الفرقُ بينَ آلتينِ متشابهتين.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "then",
+      "a": "fridge",
+      "b": "freezer",
+      "items": [
+       {
+        "e": "🥛",
+        "t": "keeps milk cold",
+        "k": 0
+       },
+       {
+        "e": "🍦",
+        "t": "keeps ice cream frozen",
+        "k": 1
+       },
+       {
+        "e": "🥗",
+        "t": "salad",
+        "k": 0
+       },
+       {
+        "e": "🧊",
+        "t": "ice cubes",
+        "k": 1
+       }
+      ],
+      "title": "Fridge or freezer?"
+     },
+     "id": "fm-g5-english-t2-u8-01-appliances-05"
+    },
+    {
+     "set": "studio",
+     "say": "لعبةُ التخمين.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "Do you use it to clean the floor?"
+       },
+       {
+        "e": "👧",
+        "t": "No, I don't.",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "Do you use it to clean clothes? Is it a washing machine?"
+       },
+       {
+        "e": "👧",
+        "t": "Yes, it is!",
+        "r": true
+       }
+      ],
+      "title": "Guessing game"
+     },
+     "id": "fm-g5-english-t2-u8-01-appliances-06"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: الجلّاية الجديدة",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "⁦We've got a new dishwasher!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦point⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍽️",
+      "t": "⁦a new dishwasher⁩"
+     },
+     "id": "lf-g5-english-t2-u8-01-appliances-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "⁦Great! No more washing plates by hand!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🙌",
+      "t": "⁦no more washing!⁩"
+     },
+     "id": "lf-g5-english-t2-u8-01-appliances-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "⁦But who puts the plates in the dishwasher?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🤔",
+      "t": "⁦who?⁩"
+     },
+     "id": "lf-g5-english-t2-u8-01-appliances-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "⁦You do! Every evening.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦point⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What do you use a dishwasher for?",
+      "options": [
+       {
+        "text": "to wash plates"
+       },
+       {
+        "text": "to wash clothes"
+       },
+       {
+        "text": "to cook food"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u8l1-life3"
+     },
+     "cam": "two",
+     "at": 840,
+     "id": "lf-g5-english-t2-u8-01-appliances-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بيصلّح الأجهزة المنزليّة؟ فنّي الصيانة: ⁦Your washing machine doesn't work? I can fix it.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/gears.jpg",
+      "cap": "فنّيُّ صيانةِ الأجهزة",
+      "credit": "Tim Green from Bradford · CC BY 2.0 · Wikimedia Commons"
+     },
+     "id": "lf-g5-english-t2-u8-01-appliances-05",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "🍳",
+      "cooker"
+     ],
+     [
+      "♨️",
+      "oven"
+     ],
+     [
+      "📦",
+      "microwave"
+     ],
+     [
+      "🧊",
+      "fridge"
+     ],
+     [
+      "❄️",
+      "freezer"
+     ],
+     [
+      "🫖",
+      "kettle"
+     ]
+    ],
+    "id": "g5en2-u8l1-a4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "🧺",
+      "washing machine"
+     ],
+     [
+      "🍽️",
+      "dishwasher"
+     ],
+     [
+      "🍞",
+      "toaster"
+     ],
+     [
+      "☕",
+      "coffee machine"
+     ],
+     [
+      "🧹",
+      "vacuum cleaner"
+     ],
+     [
+      "🧵",
+      "sewing machine"
+     ]
+    ],
+    "id": "g5en2-u8l1-a5"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "You use it to boil water.",
+    "options": [
+     {
+      "text": "kettle"
+     },
+     {
+      "text": "toaster"
+     },
+     {
+      "text": "freezer"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l1-b6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "You use it to clean the floor.",
+    "options": [
+     {
+      "text": "vacuum cleaner"
+     },
+     {
+      "text": "dishwasher"
+     },
+     {
+      "text": "cooker"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l1-b7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "You use it to make clothes.",
+    "options": [
+     {
+      "text": "sewing machine"
+     },
+     {
+      "text": "washing machine"
+     },
+     {
+      "text": "microwave"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l1-b8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "You use it to heat food very quickly.",
+    "options": [
+     {
+      "text": "microwave"
+     },
+     {
+      "text": "fridge"
+     },
+     {
+      "text": "kettle"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l1-b9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "You use it to keep ice cream frozen.",
+    "options": [
+     {
+      "text": "freezer"
+     },
+     {
+      "text": "oven"
+     },
+     {
+      "text": "toaster"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l1-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "Play the guessing game. Say it:",
+    "lang": "en",
+    "items": [
+     {
+      "t": "Do you use it to clean clothes?",
+      "e": "❓"
+     },
+     {
+      "t": "Is it a washing machine?",
+      "e": "🧺"
+     }
+    ],
+    "id": "g5en2-u8l1-b11"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Write clues for three machines. Use «You use it to …».",
+    "rubric": [
+     "three machines",
+     "You use it to …"
+    ],
+    "review": false,
+    "min": 20,
+    "checks": [
+     {
+      "t": "You use it to",
+      "re": "[Yy]ou use it to",
+      "n": 2
+     }
+    ],
+    "sample": "You use it to make coffee. (a coffee machine) You use it to cook a cake. (an oven) You use it to keep food cold. (a fridge)",
+    "id": "g5en2-u8l1-c12"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "You bake bread in an …",
+     "options": [
+      {
+       "text": "oven"
+      },
+      {
+       "text": "kettle"
+      },
+      {
+       "text": "fridge"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u8l1-q13"
+    },
+    {
+     "type": "choice",
+     "prompt": "It washes clothes.",
+     "options": [
+      {
+       "text": "washing machine"
+      },
+      {
+       "text": "dishwasher"
+      },
+      {
+       "text": "toaster"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u8l1-q14"
+    },
+    {
+     "type": "choice",
+     "prompt": "It makes toast.",
+     "options": [
+      {
+       "text": "toaster"
+      },
+      {
+       "text": "freezer"
+      },
+      {
+       "text": "cooker"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u8l1-q15"
+    }
+   ]
+  }
+ ]
+}

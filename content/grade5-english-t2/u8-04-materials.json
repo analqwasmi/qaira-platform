@@ -1,0 +1,744 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Names eight materials",
+  "Asks and answers What is it / are they made of?",
+  "Describes objects by material and use"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "الحذاءُ الرياضيُّ وحدَه فيه جلد، ومطّاط، وقطن، وبلاستيك! من أيِّ موادَّ صُنعت الأشياءُ حولَك؟",
+   "emoji": "👟"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "A ring is often made of …",
+    "options": [
+     {
+      "text": "gold"
+     },
+     {
+      "text": "paper"
+     },
+     {
+      "text": "rubber"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l4-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦What is it made of?⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "الموادّ، والسؤال: ممَّ صُنعَ هذا الشيء؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Materials⁩",
+      "kick": "⁦Vocabulary⁩",
+      "sub": "⁦What is it made of?⁩"
+     },
+     "id": "fm-g5-english-t2-u8-04-materials-01"
+    },
+    {
+     "set": "studio",
+     "say": "ثماني موادّ.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "👕",
+        "w": "cotton",
+        "m": "قطن"
+       },
+       {
+        "e": "👞",
+        "w": "leather",
+        "m": "جلد"
+       },
+       {
+        "e": "🔩",
+        "w": "metal",
+        "m": "معدن"
+       },
+       {
+        "e": "📄",
+        "w": "paper",
+        "m": "ورق"
+       },
+       {
+        "e": "🥤",
+        "w": "plastic",
+        "m": "بلاستيك"
+       },
+       {
+        "e": "🧤",
+        "w": "rubber",
+        "m": "مطّاط"
+       },
+       {
+        "e": "🥈",
+        "w": "silver",
+        "m": "فضّة"
+       },
+       {
+        "e": "💍",
+        "w": "gold",
+        "m": "ذهب"
+       }
+      ],
+      "title": "Materials"
+     },
+     "id": "fm-g5-english-t2-u8-04-materials-02"
+    },
+    {
+     "set": "studio",
+     "say": "أنشودةٌ من ⁦QAIRA.⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "Look at that bag! What is it made of?",
+       "It's made of leather, soft brown leather!",
+       "Look at those boots! What are they made of?",
+       "They're made of rubber, strong black rubber!",
+       "Look at that cup! What is it made of?",
+       "It's made of silver, shiny silver!"
+      ],
+      "look": "book",
+      "title": "What is it made of?",
+      "hl": [
+       "made",
+       "leather",
+       "rubber",
+       "silver"
+      ],
+      "ltr": true
+     },
+     "nosub": true,
+     "id": "fm-g5-english-t2-u8-04-materials-03"
+    },
+    {
+     "set": "studio",
+     "say": "المفردُ مع ⁦is⁩، والجمعُ مع ⁦are.⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "What is it made of?",
+        "hl": [
+         "is",
+         "made",
+         "of"
+        ],
+        "m": "ممَّ صُنع؟",
+        "e": "❓"
+       },
+       {
+        "t": "It's made of plastic.",
+        "hl": [
+         "made",
+         "of"
+        ],
+        "m": "صُنعَ من البلاستيك",
+        "e": "🥤"
+       },
+       {
+        "t": "What are they made of?",
+        "hl": [
+         "are",
+         "made",
+         "of"
+        ],
+        "m": "ممَّ صُنعت؟",
+        "e": "❓"
+       },
+       {
+        "t": "They're made of gold!",
+        "hl": [
+         "made",
+         "of"
+        ],
+        "m": "صُنعت من الذهب",
+        "e": "💍"
+       }
+      ],
+      "title": "is / are made of"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "What are the gloves made of? — They're …",
+      "options": [
+       {
+        "text": "made of rubber"
+       },
+       {
+        "text": "made in rubber"
+       },
+       {
+        "text": "make of rubber"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u8l4-film2"
+     },
+     "id": "fm-g5-english-t2-u8-04-materials-04"
+    },
+    {
+     "set": "studio",
+     "say": "نلعبُ لعبةَ التخمين: مادّةٌ واستعمال.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "then",
+      "a": "made of …",
+      "b": "you … with it",
+      "items": [
+       {
+        "e": "🔩",
+        "t": "It's made of metal.",
+        "k": 0
+       },
+       {
+        "e": "🍳",
+        "t": "You cook food on it.",
+        "k": 1
+       },
+       {
+        "e": "🥤",
+        "t": "It's made of plastic.",
+        "k": 0
+       },
+       {
+        "e": "⚽",
+        "t": "You play football with it.",
+        "k": 1
+       }
+      ],
+      "title": "Guessing game"
+     },
+     "id": "fm-g5-english-t2-u8-04-materials-05"
+    },
+    {
+     "set": "studio",
+     "say": "لعبةُ التخمين.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "What's it made of?"
+       },
+       {
+        "e": "👦",
+        "t": "It's made of metal. You cook food on it.",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "Is it a cooker?"
+       },
+       {
+        "e": "👦",
+        "t": "Yes!",
+        "r": true
+       }
+      ],
+      "title": "Is it a cooker?"
+     },
+     "id": "fm-g5-english-t2-u8-04-materials-06"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: هديّة من فضّة",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "⁦Look at this necklace! What is it made of?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📿",
+      "t": "⁦What is it made of?⁩"
+     },
+     "id": "lf-g5-english-t2-u8-04-materials-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "⁦It's made of silver. It's from Petra!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🥈",
+      "t": "⁦made of silver⁩"
+     },
+     "id": "lf-g5-english-t2-u8-04-materials-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "⁦And the bag? It looks old.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👜",
+      "t": "⁦the bag⁩"
+     },
+     "id": "lf-g5-english-t2-u8-04-materials-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "⁦It's made of leather. My grandpa made it!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What is the bag made of?",
+      "options": [
+       {
+        "text": "leather"
+       },
+       {
+        "text": "silver"
+       },
+       {
+        "text": "plastic"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u8l4-life3"
+     },
+     "cam": "two",
+     "at": 580.0,
+     "id": "lf-g5-english-t2-u8-04-materials-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بيشتغل بالذهب والفضّة؟ الصائغ: ⁦This ring is made of gold.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/gold-rings.jpg",
+      "cap": "الصائغ",
+      "credit": "Mauro Cateb · CC BY-SA 3.0 · Wikimedia Commons"
+     },
+     "id": "lf-g5-english-t2-u8-04-materials-05",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "👕",
+      "cotton"
+     ],
+     [
+      "👞",
+      "leather"
+     ],
+     [
+      "🔩",
+      "metal"
+     ],
+     [
+      "📄",
+      "paper"
+     ],
+     [
+      "🥤",
+      "plastic"
+     ],
+     [
+      "🧤",
+      "rubber"
+     ],
+     [
+      "🥈",
+      "silver"
+     ],
+     [
+      "💍",
+      "gold"
+     ]
+    ],
+    "id": "g5en2-u8l4-a4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "A T-shirt is usually made of …",
+    "options": [
+     {
+      "text": "cotton"
+     },
+     {
+      "text": "metal"
+     },
+     {
+      "text": "gold"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l4-a5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Car tyres are made of …",
+    "options": [
+     {
+      "text": "rubber"
+     },
+     {
+      "text": "paper"
+     },
+     {
+      "text": "cotton"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l4-a6"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "What ___ it made of? — It's made of plastic.",
+    "options": [
+     "is",
+     "are",
+     "does"
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l4-b7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "What ___ they made of? — They're made of gold!",
+    "options": [
+     "are",
+     "is",
+     "do"
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l4-b8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "This chair is made ___ wood.",
+    "options": [
+     "of",
+     "in",
+     "from"
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l4-b9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "What are they made of?",
+    "bins": [
+     {
+      "t": "metal",
+      "e": "🔩"
+     },
+     {
+      "t": "paper",
+      "e": "📄"
+     },
+     {
+      "t": "plastic",
+      "e": "🥤"
+     }
+    ],
+    "items": [
+     {
+      "t": "a kettle",
+      "b": 0
+     },
+     {
+      "t": "a book",
+      "b": 1
+     },
+     {
+      "t": "a toaster",
+      "b": 0
+     },
+     {
+      "t": "a bottle",
+      "b": 2
+     },
+     {
+      "t": "a card",
+      "b": 1
+     },
+     {
+      "t": "a toy brick",
+      "b": 2
+     }
+    ],
+    "id": "g5en2-u8l4-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "Play the game. Say it:",
+    "lang": "en",
+    "items": [
+     {
+      "t": "What's it made of? It's made of metal.",
+      "e": "🔩"
+     },
+     {
+      "t": "Is it a cooker?",
+      "e": "🍳"
+     }
+    ],
+    "id": "g5en2-u8l4-b11"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Describe three things in your bedroom: what they are made of and what you do with them.",
+    "rubric": [
+     "It's made of …",
+     "I … with it"
+    ],
+    "review": false,
+    "min": 24,
+    "checks": [
+     {
+      "t": "made of",
+      "re": "made of",
+      "n": 2
+     }
+    ],
+    "sample": "My bed is made of wood. I sleep in it. My school bag is made of plastic and cotton. I carry my books in it. My pencil case is made of metal.",
+    "id": "g5en2-u8l4-c12"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "Gloves for washing dishes are made of …",
+     "options": [
+      {
+       "text": "rubber"
+      },
+      {
+       "text": "gold"
+      },
+      {
+       "text": "paper"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u8l4-q13"
+    },
+    {
+     "type": "choice",
+     "prompt": "What ___ it made of?",
+     "options": [
+      {
+       "text": "is"
+      },
+      {
+       "text": "are"
+      },
+      {
+       "text": "do"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u8l4-q14"
+    },
+    {
+     "type": "choice",
+     "prompt": "Shoes are often made of …",
+     "options": [
+      {
+       "text": "leather"
+      },
+      {
+       "text": "paper"
+      },
+      {
+       "text": "silver"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u8l4-q15"
+    }
+   ]
+  }
+ ]
+}

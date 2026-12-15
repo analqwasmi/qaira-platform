@@ -1,0 +1,755 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Reads about accidental inventions and finds facts",
+  "Talks about machines used this week",
+  "Writes a personal account with exclamation marks"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "لوحُ شوكولاتةٍ ذابَ في جيبِ عالِم، فاخترعَ الميكروويف! وماعزٌ لم تنمْ ليلتَها، فاكتُشفت القهوة! هل كلُّ الاختراعاتِ تأتي صدفة؟",
+   "emoji": "💡"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Which invention came from goats?",
+    "options": [
+     {
+      "text": "coffee"
+     },
+     {
+      "text": "the microwave"
+     },
+     {
+      "text": "Velcro"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l6-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦Accidental inventions!⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "مهارات: اختراعاتٌ بالصدفة، واستماعٌ وتحدّثٌ وكتابة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Accidental inventions!⁩",
+      "kick": "⁦Skills⁩",
+      "sub": "⁦Reading · listening · speaking · writing⁩"
+     },
+     "id": "fm-g5-english-t2-u8-06-skills-inventions-01"
+    },
+    {
+     "set": "studio",
+     "say": "عام 1945، كانَ العالِمُ بيرسي سبنسر يعملُ على آلةٍ جديدة، فذابَ الشوكولاتةُ في جيبِه!",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tale",
+      "bg": "hall",
+      "items": [
+       {
+        "e": "👨‍🔬",
+        "x": 600,
+        "y": 480,
+        "m": "⁦pop⁩",
+        "s": 125
+       },
+       {
+        "e": "🍫",
+        "x": 820,
+        "y": 520,
+        "m": "⁦shake⁩",
+        "s": 77
+       },
+       {
+        "e": "📡",
+        "x": 1100,
+        "y": 400,
+        "m": "⁦glow⁩",
+        "s": 106
+       }
+      ],
+      "cap": "⁦The chocolate was melting!⁩"
+     },
+     "id": "fm-g5-english-t2-u8-06-skills-inventions-02"
+    },
+    {
+     "set": "studio",
+     "say": "فأدركَ أنّ الآلةَ تستطيعُ تسخينَ الطعام، وأوّلُ ما طبخَه كانَ الفُشار.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦He realised that the machine could heat food.⁩",
+       "⁦The first food he cooked was popcorn!⁩"
+      ],
+      "title": "⁦The microwave⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "What was the first food cooked in a microwave?",
+      "options": [
+       {
+        "text": "popcorn"
+       },
+       {
+        "text": "an egg"
+       },
+       {
+        "text": "chocolate"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u8l6-film2"
+     },
+     "id": "fm-g5-english-t2-u8-06-skills-inventions-03"
+    },
+    {
+     "set": "studio",
+     "say": "وقديماً في إثيوبيا، لاحظَ مزارعٌ أنّ ماعزَه لا تنامُ بعدَ أكلِ ثمارِ نبتةِ القهوة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tale",
+      "bg": "field",
+      "items": [
+       {
+        "e": "🐐",
+        "x": 600,
+        "y": 520,
+        "m": "⁦bounce⁩",
+        "s": 115
+       },
+       {
+        "e": "🐐",
+        "x": 850,
+        "y": 540,
+        "m": "⁦bounce⁩",
+        "s": 96
+       },
+       {
+        "e": "☕",
+        "x": 1100,
+        "y": 400,
+        "m": "⁦pop⁩",
+        "s": 96
+       },
+       {
+        "e": "🌙",
+        "x": 1250,
+        "y": 200,
+        "m": "⁦glow⁩",
+        "s": 77
+       }
+      ],
+      "cap": "⁦The goats didn't sleep!⁩"
+     },
+     "id": "fm-g5-english-t2-u8-06-skills-inventions-04"
+    },
+    {
+     "set": "studio",
+     "say": "وعام 1941، عادَ المهندسُ السويسريُّ جورج دي ميسترال من نزهةٍ وعلى ملابسِه بذورٌ لاصقة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tale",
+      "bg": "forest",
+      "items": [
+       {
+        "e": "🚶",
+        "x": 600,
+        "y": 500,
+        "m": "⁦walk⁩",
+        "s": 115
+       },
+       {
+        "e": "🌰",
+        "x": 820,
+        "y": 420,
+        "m": "⁦pop⁩",
+        "s": 77
+       },
+       {
+        "e": "🔬",
+        "x": 1100,
+        "y": 440,
+        "m": "⁦pop⁩",
+        "s": 96
+       }
+      ],
+      "cap": "⁦Hooks and loops!⁩"
+     },
+     "id": "fm-g5-english-t2-u8-06-skills-inventions-05"
+    },
+    {
+     "set": "studio",
+     "say": "تحتَ المجهر: خطاطيفُ صغيرةٌ تعلقُ بحلقاتٍ صغيرة، ومنها جاءَ الشريطُ اللاصقُ على أحذيتِنا.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦The seeds had very small hooks⁩",
+       "⁦that stuck to tiny loops.⁩",
+       "⁦He invented hook-and-loop tape: Velcro!⁩"
+      ],
+      "title": "⁦Velcro⁩"
+     },
+     "id": "fm-g5-english-t2-u8-06-skills-inventions-06"
+    },
+    {
+     "set": "studio",
+     "say": "التحدّث: أيُّ الآلاتِ استعملتَ هذا الأسبوع؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "Which machines have you used this week?"
+       },
+       {
+        "e": "👧",
+        "t": "I've used the microwave to melt ice cream!",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "Ha! I've used the toaster to make breakfast."
+       }
+      ],
+      "title": "This week"
+     },
+     "id": "fm-g5-english-t2-u8-06-skills-inventions-07"
+    },
+    {
+     "set": "studio",
+     "say": "الكتابة: ندى تكتبُ عن آلاتِ بيتِها، وتستعملُ علامةَ التعجّبِ حينَ تمزح.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "The most useful things at home  by Nada",
+       "In the kitchen, the cooker and the fridge are the most useful.",
+       "We also have a coffee machine. I think this is the most useful thing for my dad! He loves coffee!",
+       "My favourite thing is my tablet. I use it to do my homework and play games."
+      ],
+      "look": "book",
+      "title": "The most useful things at home",
+      "hl": [
+       "most",
+       "useful",
+       "favourite"
+      ],
+      "ltr": true
+     },
+     "nosub": true,
+     "id": "fm-g5-english-t2-u8-06-skills-inventions-08"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: أهمّ جهاز بالبيت",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "⁦What's the most useful machine in our home?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏠",
+      "t": "⁦the most useful⁩"
+     },
+     "id": "lf-g5-english-t2-u8-06-skills-inventions-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "⁦The fridge! We keep all our food in it.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦point⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧊",
+      "t": "⁦the fridge⁩"
+     },
+     "id": "lf-g5-english-t2-u8-06-skills-inventions-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "⁦For me, it's the washing machine. My brother's football clothes are always dirty!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧺",
+      "t": "⁦always dirty!⁩"
+     },
+     "id": "lf-g5-english-t2-u8-06-skills-inventions-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "⁦Hey! That's not funny!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "Why does the girl choose the washing machine?",
+      "options": [
+       {
+        "text": "Her brother's football clothes are always dirty."
+       },
+       {
+        "text": "She loves coffee."
+       },
+       {
+        "text": "She cooks a lot."
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u8l6-life3"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "id": "lf-g5-english-t2-u8-06-skills-inventions-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بيخترع أجهزة جديدة؟ المخترع: ⁦I've invented a new machine!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/robot-surgery.jpg",
+      "cap": "المخترع",
+      "credit": "Navy Medicine · Public domain · Wikimedia Commons"
+     },
+     "id": "lf-g5-english-t2-u8-06-skills-inventions-05",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "read",
+    "prompt": "Read the text. Tap the coloured words for their meaning.",
+    "title": "Accidental inventions!",
+    "paras": [
+     "What do the microwave, coffee and the tape on your trainers have in common? They were all accidental inventions!",
+     "The microwave: In 1945, an American scientist called Percy Spencer was working in a lab on a new kind of machine. He had some chocolate in his pocket. Suddenly, he found that the chocolate was melting! He realised that the machine could heat food. The first food he cooked with it was popcorn!",
+     "Coffee: A long time ago in Ethiopia, a farmer saw that his goats didn't sleep after eating the fruit from coffee plants. People made a drink from the fruit, and this drink became coffee. Later, farmers in Egypt and Syria grew coffee plants, too.",
+     "Velcro: In 1941, a Swiss engineer called George de Mestral came back from a walk with a lot of seeds on his clothes. Under a microscope, he saw that the seeds had very small hooks that stuck to tiny loops. He invented the hook-and-loop tape that is now on many trainers!"
+    ],
+    "review": false,
+    "gloss": [
+     [
+      "accidental",
+      "بالصدفة"
+     ],
+     [
+      "realised",
+      "أدرك"
+     ],
+     [
+      "engineer",
+      "مهندس"
+     ],
+     [
+      "microscope",
+      "المجهر"
+     ],
+     [
+      "hooks",
+      "خطاطيف"
+     ],
+     [
+      "loops",
+      "حلقات"
+     ]
+    ],
+    "src": "Pupil's Book, Unit 8 (adapted)",
+    "id": "g5en2-u8l6-a4"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "Which fact isn't mentioned?"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "The microwave:",
+    "options": [
+     {
+      "text": "The second food he cooked was an egg."
+     },
+     {
+      "text": "Percy Spencer was working on a new machine."
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l6-a5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Coffee:",
+    "options": [
+     {
+      "text": "Farmers grow coffee in Brazil."
+     },
+     {
+      "text": "The goats didn't sleep after eating the fruit."
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l6-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Velcro:",
+    "options": [
+     {
+      "text": "He used cotton at first, but it wasn't strong enough."
+     },
+     {
+      "text": "Many trainers have Velcro on them."
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l6-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "When did Percy Spencer discover the microwave? (year)",
+    "answer": 1945,
+    "id": "g5en2-u8l6-a8"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "read",
+    "prompt": "Read (or listen) and remember the details.",
+    "title": "Machines this week",
+    "paras": [
+     "Zeinab has used the sewing machine to make a costume for the school play.",
+     "Faisal has used the vacuum cleaner to clean his bedroom. Mrs Alqassab has used the oven to bake bread, and Mr Alqassab has used the coffee machine every morning!"
+    ],
+    "review": false,
+    "src": "a QAIRA listening text",
+    "id": "g5en2-u8l6-b9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the person with the machine.",
+    "pairs": [
+     [
+      "Zeinab",
+      "sewing machine"
+     ],
+     [
+      "Faisal",
+      "vacuum cleaner"
+     ],
+     [
+      "Mrs Alqassab",
+      "oven"
+     ],
+     [
+      "Mr Alqassab",
+      "coffee machine"
+     ]
+    ],
+    "id": "g5en2-u8l6-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "Talk about this week. Say it:",
+    "lang": "en",
+    "items": [
+     {
+      "t": "This week, I've used the microwave to melt ice cream!",
+      "e": "📦"
+     },
+     {
+      "t": "I've used the toaster to make breakfast.",
+      "e": "🍞"
+     }
+    ],
+    "id": "g5en2-u8l6-b11"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Write a personal account about the machines in your home. Use an exclamation mark for a joke or a strong feeling.",
+    "rubric": [
+     "At home, we've got …",
+     "The most useful things are … because …",
+     "My favourite thing is …",
+     "an exclamation mark !"
+    ],
+    "review": false,
+    "min": 45,
+    "checks": [
+     {
+      "t": "exclamation mark",
+      "re": "!"
+     },
+     {
+      "t": "most useful",
+      "re": "most useful"
+     }
+    ],
+    "sample": "At home, we've got a lot of machines. The most useful things are the fridge and the washing machine, because we keep food in the fridge and we wash our clothes every day. My mum's favourite machine is the vacuum cleaner. She uses it every morning! My favourite thing is the toaster, because I love toast!",
+    "id": "g5en2-u8l6-c12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Find out about a famous Arab inventor or invention. Write three sentences.",
+    "rubric": [
+     "who / what",
+     "when",
+     "why it's important"
+    ],
+    "review": false,
+    "min": 18,
+    "sample": "Al-Jazari was an Arab engineer. He lived about 800 years ago. He invented clever machines, like a water clock shaped like an elephant.",
+    "id": "g5en2-u8l6-c13"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "Velcro was invented by an engineer from …",
+     "options": [
+      {
+       "text": "Switzerland"
+      },
+      {
+       "text": "Ethiopia"
+      },
+      {
+       "text": "America"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u8l6-q14"
+    },
+    {
+     "type": "choice",
+     "prompt": "! shows a joke or a strong …",
+     "options": [
+      {
+       "text": "feeling"
+      },
+      {
+       "text": "question"
+      },
+      {
+       "text": "title"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u8l6-q15"
+    },
+    {
+     "type": "choice",
+     "prompt": "Coffee was first found in …",
+     "options": [
+      {
+       "text": "Ethiopia"
+      },
+      {
+       "text": "Egypt"
+      },
+      {
+       "text": "Brazil"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u8l6-q16"
+    }
+   ]
+  }
+ ]
+}

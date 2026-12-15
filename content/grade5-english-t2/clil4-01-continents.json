@@ -1,0 +1,746 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Names the seven continents",
+  "Knows four climates: polar, temperate, tropical, arid",
+  "Reads and completes a fact file about continents"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "قارّةٌ فيها 54 دولة، وأخرى ليس فيها دولةٌ واحدة! وصحراءُ تصلُ حرارتُها إلى خمسينَ درجة. كيف تختلفُ قارّاتُ العالمِ السبع؟",
+   "image": "/lessons/photos/earth-apollo17.jpg"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "How many continents are there?",
+    "options": [
+     {
+      "text": "seven"
+     },
+     {
+      "text": "five"
+     },
+     {
+      "text": "nine"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l8-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦The seven continents⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "درسُ اجتماعيّات بالإنجليزيّة: كيف تختلفُ القارّات؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦How are the continents different?⁩",
+      "kick": "⁦CLIL · Social Studies⁩",
+      "sub": "⁦climates and countries⁩"
+     },
+     "id": "fm-g5-english-t2-clil4-01-continents-01"
+    },
+    {
+     "set": "studio",
+     "say": "القارّاتُ مساحاتٌ كبيرةٌ من اليابسة، تفصلُها البحارُ والمحيطاتُ والجبال.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/earth-apollo17.jpg",
+      "cap": "⁦Continents are large areas of land.⁩",
+      "credit": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron · Public domain · Wikimedia Commons"
+     },
+     "id": "fm-g5-english-t2-clil4-01-continents-02"
+    },
+    {
+     "set": "studio",
+     "say": "القارّاتُ السبع.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🌏",
+        "w": "Asia",
+        "m": "آسيا"
+       },
+       {
+        "e": "🌍",
+        "w": "Africa",
+        "m": "أفريقيا"
+       },
+       {
+        "e": "🏰",
+        "w": "Europe",
+        "m": "أوروبا"
+       },
+       {
+        "e": "🌎",
+        "w": "North America",
+        "m": "أمريكا الشماليّة"
+       },
+       {
+        "e": "🌴",
+        "w": "South America",
+        "m": "أمريكا الجنوبيّة"
+       },
+       {
+        "e": "🦘",
+        "w": "Australia",
+        "m": "أستراليا"
+       },
+       {
+        "e": "🐧",
+        "w": "Antarctica",
+        "m": "القارّةُ القطبيّةُ الجنوبيّة"
+       }
+      ],
+      "title": "Seven continents"
+     },
+     "id": "fm-g5-english-t2-clil4-01-continents-03"
+    },
+    {
+     "set": "studio",
+     "say": "عددُ الدولِ في كلِّ قارّة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "cmp",
+      "items": [
+       {
+        "e": "🌍",
+        "t": "Africa",
+        "v": 54
+       },
+       {
+        "e": "🌏",
+        "t": "Asia",
+        "v": 49
+       },
+       {
+        "e": "🌎",
+        "t": "North America",
+        "v": 23
+       },
+       {
+        "e": "🌴",
+        "t": "South America",
+        "v": 12
+       }
+      ],
+      "forms": [
+       "many",
+       "more",
+       "the most"
+      ],
+      "title": "How many countries?"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Which continent has 54 countries?",
+      "options": [
+       {
+        "text": "Africa"
+       },
+       {
+        "text": "Asia"
+       },
+       {
+        "text": "South America"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u8l8-film2"
+     },
+     "id": "fm-g5-english-t2-clil4-01-continents-04"
+    },
+    {
+     "set": "studio",
+     "say": "أربعةُ مناخات.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🧊",
+        "w": "polar",
+        "m": "قطبيّ: باردٌ جدّاً وثلجيّ"
+       },
+       {
+        "e": "🍂",
+        "w": "temperate",
+        "m": "معتدل: أربعةُ فصول"
+       },
+       {
+        "e": "🌧️",
+        "w": "tropical",
+        "m": "استوائيّ: حارٌّ وممطر"
+       },
+       {
+        "e": "🏜️",
+        "w": "arid",
+        "m": "جافّ: حارٌّ وقليلُ المطر"
+       }
+      ],
+      "title": "Climates"
+     },
+     "id": "fm-g5-english-t2-clil4-01-continents-05"
+    },
+    {
+     "set": "studio",
+     "say": "الصحراءُ الكبرى في شمالِ أفريقيا أكبرُ صحراءَ حارّةٍ في العالم، وقد تصلُ حرارتُها إلى خمسينَ درجة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tale",
+      "bg": "desert",
+      "items": [
+       {
+        "e": "☀️",
+        "x": 1150,
+        "y": 200,
+        "m": "⁦glow⁩",
+        "s": 134
+       },
+       {
+        "e": "🐪",
+        "x": 650,
+        "y": 520,
+        "m": "⁦walk⁩",
+        "s": 115
+       },
+       {
+        "e": "🌵",
+        "x": 950,
+        "y": 520,
+        "m": "⁦sway⁩",
+        "s": 86
+       }
+      ],
+      "cap": "⁦an arid climate: hot and dry⁩"
+     },
+     "id": "fm-g5-english-t2-clil4-01-continents-06"
+    },
+    {
+     "set": "studio",
+     "say": "وآسيا أكبرُ القارّات، فيها مناخاتٌ كثيرة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦Asia is the largest continent.⁩",
+       "⁦It's tropical in the south⁩",
+       "⁦and cold and dry in the north.⁩"
+      ],
+      "title": "⁦Asia⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "A temperate climate has …",
+      "options": [
+       {
+        "text": "four seasons"
+       },
+       {
+        "text": "rain all year"
+       },
+       {
+        "text": "no rain"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u8l8-film3"
+     },
+     "id": "fm-g5-english-t2-clil4-01-continents-07"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: ملصق القارّة",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦Our poster is about Antarctica.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐧",
+      "t": "⁦Antarctica⁩"
+     },
+     "id": "lf-g5-english-t2-clil4-01-continents-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "⁦It has no countries and a polar climate. It's the coldest place on Earth!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧊",
+      "t": "⁦polar⁩"
+     },
+     "id": "lf-g5-english-t2-clil4-01-continents-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦And penguins live there, but polar bears don't!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐻‍❄️",
+      "t": "⁦no polar bears!⁩"
+     },
+     "id": "lf-g5-english-t2-clil4-01-continents-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "⁦Great facts! How many facts have you got?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What's the climate of Antarctica?",
+      "options": [
+       {
+        "text": "polar"
+       },
+       {
+        "text": "tropical"
+       },
+       {
+        "text": "arid"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u8l8-life4"
+     },
+     "cam": "two",
+     "at": 1330,
+     "id": "lf-g5-english-t2-clil4-01-continents-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بيدرس المناخ؟ عالِم المناخ: ⁦Africa is warmer than Europe.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/earth-apollo17.jpg",
+      "cap": "عالِمُ المناخ",
+      "credit": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron · Public domain · Wikimedia Commons"
+     },
+     "id": "lf-g5-english-t2-clil4-01-continents-05",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "read",
+    "prompt": "Read the text. Tap the coloured words for their meaning.",
+    "title": "How are the continents different?",
+    "paras": [
+     "Continents are large areas of land on Earth, which are separated by seas, oceans or mountains. There are seven continents: Asia, Africa, Europe, North America, South America, Australia and Antarctica. Asia has 49 countries, Africa has 54, North America has 23, but South America only has 12.",
+     "Asia is the largest continent. It has many different climates, from tropical in the south to cold and dry in the north. Tropical areas are hot and wet all year. Europe isn't tropical and mostly has a temperate climate: it has four seasons. Some countries in Europe have a polar climate, with cool summers and very cold winters.",
+     "Africa is warmer than Europe. The Sahara Desert in North Africa is the largest hot desert in the world. It has an arid climate, which is hot and dry. Sometimes temperatures reach 50 °C! However, central Africa has a hot, wet tropical climate."
+    ],
+    "review": false,
+    "gloss": [
+     [
+      "separated",
+      "مفصولة"
+     ],
+     [
+      "climates",
+      "مناخات"
+     ],
+     [
+      "tropical",
+      "استوائيّ"
+     ],
+     [
+      "temperate",
+      "معتدل"
+     ],
+     [
+      "polar",
+      "قطبيّ"
+     ],
+     [
+      "arid",
+      "جافّ"
+     ]
+    ],
+    "src": "Pupil's Book, Learning Club 4 (adapted)",
+    "id": "g5en2-u8l8-a5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "How many countries are there in Africa?",
+    "answer": 54,
+    "id": "g5en2-u8l8-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "The largest continent is …",
+    "options": [
+     {
+      "text": "Asia"
+     },
+     {
+      "text": "Africa"
+     },
+     {
+      "text": "Europe"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l8-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "The Sahara has an ___ climate.",
+    "options": [
+     {
+      "text": "arid"
+     },
+     {
+      "text": "polar"
+     },
+     {
+      "text": "temperate"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l8-a8"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Read and match.",
+    "pairs": [
+     [
+      "polar",
+      "very, very cold, snowy winters"
+     ],
+     [
+      "arid",
+      "hot and dry with very little rain"
+     ],
+     [
+      "tropical",
+      "hot and rainy all year"
+     ],
+     [
+      "temperate",
+      "four seasons"
+     ]
+    ],
+    "id": "g5en2-u8l8-b9"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "Read the fact file and answer."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "How many countries are there in South America?",
+    "answer": 12,
+    "id": "g5en2-u8l8-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What are the three climates of Australia?",
+    "options": [
+     {
+      "text": "arid desert, tropical and temperate"
+     },
+     {
+      "text": "polar only"
+     },
+     {
+      "text": "tropical only"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l8-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "How many countries are there in Antarctica?",
+    "answer": 0,
+    "id": "g5en2-u8l8-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Which continent has got 23 countries?",
+    "options": [
+     {
+      "text": "North America"
+     },
+     {
+      "text": "South America"
+     },
+     {
+      "text": "Australia"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l8-b13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What is the climate of Antarctica?",
+    "options": [
+     {
+      "text": "polar"
+     },
+     {
+      "text": "arid"
+     },
+     {
+      "text": "tropical"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u8l8-b14"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Make a poster about a continent: write five interesting facts about its countries, climate and landscape.",
+    "rubric": [
+     "countries",
+     "climate",
+     "landscape"
+    ],
+    "review": false,
+    "min": 35,
+    "sample": "Asia\n1 Asia is the largest continent.\n2 It has 49 countries, and Jordan is one of them.\n3 It has tropical, arid and polar climates.\n4 The highest mountain in the world, Mount Everest, is in Asia.\n5 The Dead Sea, the lowest place on land, is in Asia, too.",
+    "id": "g5en2-u8l8-c15"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "Hot and wet all year = …",
+     "options": [
+      {
+       "text": "tropical"
+      },
+      {
+       "text": "polar"
+      },
+      {
+       "text": "arid"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u8l8-q16"
+    },
+    {
+     "type": "choice",
+     "prompt": "Europe mostly has a ___ climate.",
+     "options": [
+      {
+       "text": "temperate"
+      },
+      {
+       "text": "tropical"
+      },
+      {
+       "text": "arid"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u8l8-q17"
+    },
+    {
+     "type": "choice",
+     "prompt": "Antarctica has … countries.",
+     "options": [
+      {
+       "text": "no"
+      },
+      {
+       "text": "12"
+      },
+      {
+       "text": "54"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u8l8-q18"
+    }
+   ]
+  }
+ ]
+}
