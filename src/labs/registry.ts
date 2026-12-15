@@ -160,11 +160,12 @@ export const LABS: LabMeta[] = [
   },
   {
     slug: "g8-islamic-t1", format: "lesson", title: { ar: "التربية الإسلامية · الصف الثامن · الفصل الأول", en: "Grade 8 Islamic Education · Term 1" }, subject: { ar: "تربية إسلامية", en: "Islamic Education" },
-    grades: { ar: "الصف الثامن", en: "Grade 8" }, minutes: 630,
+    grades: { ar: "الصف الثامن", en: "Grade 8" }, minutes: 675,
     summary: { ar: "كتاب التربية الإسلامية للصف الثامن، الفصل الأول، بأسلوب الصفوف العليا: كلّ درس يبدأ بسؤال كبير، ثمّ «جرّب قبل أن تتعلّم»، ثمّ فيلم وثائقيّ يشرح كلّ نقاط الدرس كما في الكتاب (مع ذكر مواضع الآيات ومعانيها)، ثمّ فيلم «من حياتنا العمليّة»، ثمّ ثلاثة مستويات إتقان، ثمّ اختبار الدرس.", en: "Grade 8 Islamic education, term 1, in the upper-grades style: a big question, a try-first task, a documentary film covering every point of the book (verse references and meanings), a real-life film, three mastery levels and a quiz." },
     objectives: [{ ar: "العناية بالقرآن الكريم، وسورة الحجرات (1–5)", en: "Caring for the Quran; Al-Hujurat 1–5" }, { ar: "معجزات الرسل عليهم السلام", en: "The miracles of the messengers" }, { ar: "التلاوة والتجويد: المدّ الطبيعيّ", en: "Tajweed: the natural madd" }, { ar: "نبيّ الله سيّدنا عيسى عليه السلام", en: "Prophet Isa (peace be upon him)" }, { ar: "آداب المشاركة في المناسبات الاجتماعيّة", en: "Manners of taking part in social occasions" }, { ar: "سورة الحجرات (6–8): التثبّت من الأخبار", en: "Al-Hujurat 6–8: verifying news" }, { ar: "صيام التطوّع", en: "Voluntary fasting" }, { ar: "مكانة الوطن في الإسلام", en: "The homeland in Islam" }, { ar: "التلاوة والتجويد: المدّ المتّصل", en: "Tajweed: madd muttasil" }, { ar: "المرأة في العهد النبويّ", en: "Women in the Prophet's era" }, { ar: "السيّدة سكينة بنت الحسين", en: "Sayyida Sukayna bint al-Husayn" },
       { ar: "سورة الحجرات (9–13): الإصلاح والأخلاق والتقوى", en: "Surat al-Hujurat 9–13: reconciliation, manners and taqwa" },
-      { ar: "السنّة النبويّة مصدراً للتشريع: أقسامها ومنزلتها", en: "The Sunnah as a source of law: types and standing" }],
+      { ar: "السنّة النبويّة مصدراً للتشريع: أقسامها ومنزلتها", en: "The Sunnah as a source of law: types and standing" },
+      { ar: "حقّ الطريق وآدابه", en: "The rights and manners of the road" }],
     sample: true,
   },
   {
