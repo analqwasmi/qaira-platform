@@ -1,0 +1,802 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Understands a story about the holidays in the past",
+  "Revises hobbies and technology words from semester 1",
+  "Describes a hobby for a partner to guess"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "عطلةٌ كاملةٌ مضت: أحدُهم تعلّمَ الخَبز، وآخرُ أصلحَ ألعاباً، وثالثٌ صارَ يلعبُ بخمسِ كرات! وأنت، ماذا تعلّمتَ في العطلة؟",
+   "emoji": "🎒"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What did you do in the holidays? — I ___ how to bake a cake.",
+    "options": [
+     {
+      "text": "learnt"
+     },
+     {
+      "text": "learn"
+     },
+     {
+      "text": "learning"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u0l1-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦Welcome back!⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "أهلاً بعودتِكم في الفصلِ الثاني! نراجعُ الهواياتِ والتكنولوجيا، ونحكي عمّا فعلناه في العطلة بالماضي البسيط.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Welcome back!⁩",
+      "kick": "⁦Welcome⁩",
+      "sub": "⁦Hobbies · technology · the past⁩"
+     },
+     "id": "fm-g5-english-t2-w-01-holidays-hobbies-01"
+    },
+    {
+     "set": "studio",
+     "say": "يلتقي الأصدقاءُ بعدَ العطلة، فتسألُ سلمى عمرَ عن عطلتِه: ⁦How were your holidays?⁩ لقد زارَ جدَّيه.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tale",
+      "bg": "school",
+      "items": [
+       {
+        "e": "👋",
+        "x": 500,
+        "y": 380,
+        "m": "⁦pop⁩",
+        "s": 115
+       },
+       {
+        "e": "👧",
+        "x": 750,
+        "y": 560,
+        "m": "⁦bounce⁩",
+        "s": 96
+       },
+       {
+        "e": "👦",
+        "x": 950,
+        "y": 560,
+        "m": "⁦bounce⁩",
+        "s": 96
+       },
+       {
+        "e": "☀️",
+        "x": 1250,
+        "y": 230,
+        "m": "⁦glow⁩",
+        "s": 106
+       }
+      ],
+      "cap": "⁦How were your holidays?⁩"
+     },
+     "id": "fm-g5-english-t2-w-01-holidays-hobbies-02"
+    },
+    {
+     "set": "studio",
+     "say": "عندَ الجدّينِ تكنولوجيا جديدة: حاسوبٌ يرسلُ البريد، وساعةٌ ذكيّة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "They've got all this new technology!"
+       },
+       {
+        "e": "👴",
+        "t": "Before I wrote letters, but now I just send emails.",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "And this smartwatch is fantastic. I can make telephone calls and play games!"
+       }
+      ],
+      "title": "New technology"
+     },
+     "id": "fm-g5-english-t2-w-01-holidays-hobbies-03"
+    },
+    {
+     "set": "studio",
+     "say": "وماذا فعلَ الآخرون؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "I didn't do much. I learnt how to bake a cake, and I fixed some toys!"
+       },
+       {
+        "e": "👦",
+        "t": "Maybe you can fix my tablet!",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "I'm not sure I can do that!"
+       },
+       {
+        "e": "🧒",
+        "t": "I went to a holiday club. We did amazing experiments!",
+        "r": true
+       }
+      ],
+      "title": "What did you do?"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Where did they do amazing experiments?",
+      "options": [
+       {
+        "text": "at Science Club"
+       },
+       {
+        "text": "at Granny's house"
+       },
+       {
+        "text": "at the shop"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u0l1-film2"
+     },
+     "id": "fm-g5-english-t2-w-01-holidays-hobbies-04"
+    },
+    {
+     "set": "studio",
+     "say": "ثمّ يصيحُ ليث: ⁦I can juggle five balls!⁩ يبدو أنّ كلَّ واحدٍ تعلّمَ شيئاً هذا الصيف.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tale",
+      "bg": "school",
+      "items": [
+       {
+        "e": "🤹",
+        "x": 800,
+        "y": 440,
+        "m": "⁦bounce⁩",
+        "s": 144
+       },
+       {
+        "e": "⚽",
+        "x": 620,
+        "y": 300,
+        "m": "⁦float⁩",
+        "s": 58
+       },
+       {
+        "e": "🏀",
+        "x": 980,
+        "y": 300,
+        "m": "⁦float⁩",
+        "s": 58
+       },
+       {
+        "e": "🎾",
+        "x": 800,
+        "y": 240,
+        "m": "⁦float⁩",
+        "s": 58
+       }
+      ],
+      "cap": "⁦I can juggle five balls!⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "How many balls can he juggle?",
+      "options": [
+       {
+        "text": "five"
+       },
+       {
+        "text": "three"
+       },
+       {
+        "text": "ten"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u0l1-film3"
+     },
+     "id": "fm-g5-english-t2-w-01-holidays-hobbies-05"
+    },
+    {
+     "set": "studio",
+     "say": "نراجعُ ستَّ هواياتٍ تعلّمناها في الفصلِ الأوّل.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🎂",
+        "w": "bake a cake",
+        "m": "يخبزُ كعكة"
+       },
+       {
+        "e": "🧪",
+        "w": "do experiments",
+        "m": "يُجري تجارب"
+       },
+       {
+        "e": "🔧",
+        "w": "fix toys",
+        "m": "يصلحُ الألعاب"
+       },
+       {
+        "e": "🤹",
+        "w": "juggle",
+        "m": "يلعبُ بالكرات"
+       },
+       {
+        "e": "🍕",
+        "w": "make a pizza",
+        "m": "يصنعُ بيتزا"
+       },
+       {
+        "e": "⚾",
+        "w": "throw a ball",
+        "m": "يرمي كرة"
+       }
+      ],
+      "title": "Hobbies"
+     },
+     "id": "fm-g5-english-t2-w-01-holidays-hobbies-06"
+    },
+    {
+     "set": "studio",
+     "say": "لعبةُ وصفِ الهواية.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "You make this in the oven."
+       },
+       {
+        "e": "👦",
+        "t": "Bake a cake?",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "Yes! Your turn."
+       },
+       {
+        "e": "👦",
+        "t": "You need three or more balls.",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "Juggle!"
+       }
+      ],
+      "title": "Describe a hobby"
+     },
+     "id": "fm-g5-english-t2-w-01-holidays-hobbies-07"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: أوّل يوم",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "⁦Welcome back! What did you learn in the holidays?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎒",
+      "t": "⁦What did you learn?⁩"
+     },
+     "id": "lf-g5-english-t2-w-01-holidays-hobbies-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦I learnt how to make a pizza with my aunt!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍕",
+      "t": "⁦make a pizza⁩"
+     },
+     "id": "lf-g5-english-t2-w-01-holidays-hobbies-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "⁦I didn't do much… but I fixed my bike!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔧",
+      "t": "⁦I fixed my bike⁩"
+     },
+     "id": "lf-g5-english-t2-w-01-holidays-hobbies-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "⁦Fixing things is a great skill!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👍",
+      "t": "⁦a great skill⁩"
+     },
+     "id": "lf-g5-english-t2-w-01-holidays-hobbies-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦It looks like we all learnt something!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What did the girl learn?",
+      "options": [
+       {
+        "text": "how to make a pizza"
+       },
+       {
+        "text": "how to juggle"
+       },
+       {
+        "text": "how to fix a bike"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u0l1-life4"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "id": "lf-g5-english-t2-w-01-holidays-hobbies-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بيصلّح الأجهزة؟ فنّي الصيانة: ⁦Maybe I can fix your tablet!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/gears.jpg",
+      "cap": "فنّيُّ الصيانة",
+      "credit": "Tim Green from Bradford · CC BY 2.0 · Wikimedia Commons"
+     },
+     "id": "lf-g5-english-t2-w-01-holidays-hobbies-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "Read the sentences and write the missing words."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "Omar went to see his ___ and Grandpa.",
+    "options": [
+     "Granny",
+     "teacher",
+     "friend"
+    ],
+    "answer": 0,
+    "id": "g5en2-u0l1-a5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "Salma learnt how to bake a ___ and to ___ toys.",
+    "options": [
+     "cake · fix",
+     "pizza · throw",
+     "cake · juggle"
+    ],
+    "answer": 0,
+    "id": "g5en2-u0l1-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "The friends did amazing ___ in Science Club.",
+    "options": [
+     "experiments",
+     "cakes",
+     "letters"
+    ],
+    "answer": 0,
+    "id": "g5en2-u0l1-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "Laith learnt how to ___.",
+    "options": [
+     "juggle",
+     "fix toys",
+     "bake"
+    ],
+    "answer": 0,
+    "id": "g5en2-u0l1-a8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "Laith wants someone to ___ him another ball.",
+    "options": [
+     "throw",
+     "bake",
+     "send"
+    ],
+    "answer": 0,
+    "id": "g5en2-u0l1-a9"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "🎂",
+      "bake a cake"
+     ],
+     [
+      "🧪",
+      "do experiments"
+     ],
+     [
+      "🔧",
+      "fix toys"
+     ],
+     [
+      "🤹",
+      "juggle"
+     ],
+     [
+      "🍕",
+      "make a pizza"
+     ],
+     [
+      "⚾",
+      "throw a ball"
+     ]
+    ],
+    "id": "g5en2-u0l1-b10"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "Listen and write the name: read what Fatima and Amal did."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "Fatima or Amal?",
+    "bins": [
+     {
+      "t": "Fatima",
+      "e": "👧"
+     },
+     {
+      "t": "Amal",
+      "e": "👩"
+     }
+    ],
+    "items": [
+     {
+      "t": "I made a pizza with my dad.",
+      "b": 0
+     },
+     {
+      "t": "I fixed my brother's toys.",
+      "b": 0
+     },
+     {
+      "t": "I did experiments at Science Club.",
+      "b": 1
+     },
+     {
+      "t": "I threw balls into a basket.",
+      "b": 1
+     }
+    ],
+    "id": "g5en2-u0l1-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "Act out the story. Say:",
+    "lang": "en",
+    "items": [
+     {
+      "t": "How were your holidays?",
+      "e": "☀️"
+     },
+     {
+      "t": "Look at me! I can juggle five balls!",
+      "e": "🤹"
+     }
+    ],
+    "id": "g5en2-u0l1-b12"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Describe a hobby in two clues. Your partner guesses.",
+    "rubric": [
+     "two clues",
+     "don't say the hobby"
+    ],
+    "review": false,
+    "min": 10,
+    "sample": "You need a ball. You throw it to your friend. (throw a ball)",
+    "id": "g5en2-u0l1-c13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "What did you learn in the holidays? Write three sentences.",
+    "rubric": [
+     "learnt / did / went",
+     "three sentences"
+    ],
+    "review": false,
+    "min": 18,
+    "checks": [
+     {
+      "t": "a past verb",
+      "re": "\\b(learnt|learned|went|did|made|played|visited|fixed)\\b"
+     }
+    ],
+    "sample": "In the holidays, I went to Aqaba with my family. I learnt how to swim in the sea. I also made a pizza with my mum.",
+    "id": "g5en2-u0l1-c14"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "learn → past?",
+     "options": [
+      {
+       "text": "learnt"
+      },
+      {
+       "text": "learnted"
+      },
+      {
+       "text": "lernt"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u0l1-q15"
+    },
+    {
+     "type": "choice",
+     "prompt": "You make a cake in the …",
+     "options": [
+      {
+       "text": "oven"
+      },
+      {
+       "text": "fridge"
+      },
+      {
+       "text": "bag"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u0l1-q16"
+    },
+    {
+     "type": "choice",
+     "prompt": "How ___ your holidays?",
+     "options": [
+      {
+       "text": "were"
+      },
+      {
+       "text": "was"
+      },
+      {
+       "text": "did"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u0l1-q17"
+    }
+   ]
+  }
+ ]
+}

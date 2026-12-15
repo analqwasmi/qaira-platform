@@ -180,6 +180,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g5-english-t2", format: "lesson", title: { ar: "اللغة الإنجليزيّة · الصف الخامس · الفصل الثاني", en: "Grade 5 English · Term 2" }, subject: { ar: "لغة إنجليزية", en: "English" },
+    grades: { ar: "الصف الخامس", en: "Grade 5" }, minutes: 900,
+    summary: { ar: "كتاب Team Together للصفّ الخامس، الفصل الثاني، بأسلوب الصفوف العليا: فيلمٌ يشرح بالعربيّة وينطق الإنجليزيّة بصوتٍ إنجليزيّ، وكلماتٌ وتراكيب تُبنى أمام الطالب، ومحادثات، وتمارين بالإنجليزيّة، ونطقٌ يفحصه الميكروفون كلمةً كلمة، وكتابةٌ بفحصٍ تلقائيّ ونموذج.", en: "Grade 5 Team Together, term 2, in the upper-grades style: films explained in Arabic with the English said in English, words and structures built on screen, dialogues, exercises in English, speaking checked word by word by the microphone, and writing with live checks and a model." },
+    objectives: [{ ar: "المفردات والتراكيب: الحيوانات المهدّدة والصحّة والمسرح والملابس والحِرف", en: "Vocabulary and grammar: endangered animals, health, theatre and clothes, crafts" }, { ar: "الاستماع والقراءة والتحدّث والكتابة بالإنجليزيّة", en: "Listening, reading, speaking and writing in English" }],
+    sample: true,
+  },
+  {
     slug: "g8-islamic-t1", format: "lesson", title: { ar: "التربية الإسلامية · الصف الثامن · الفصل الأول", en: "Grade 8 Islamic Education · Term 1" }, subject: { ar: "تربية إسلامية", en: "Islamic Education" },
     grades: { ar: "الصف الثامن", en: "Grade 8" }, minutes: 1080,
     summary: { ar: "كتاب التربية الإسلامية للصف الثامن، الفصل الأول، بأسلوب الصفوف العليا: كلّ درس يبدأ بسؤال كبير، ثمّ «جرّب قبل أن تتعلّم»، ثمّ فيلم وثائقيّ يشرح كلّ نقاط الدرس كما في الكتاب (مع ذكر مواضع الآيات ومعانيها)، ثمّ فيلم «من حياتنا العمليّة»، ثمّ ثلاثة مستويات إتقان، ثمّ اختبار الدرس.", en: "Grade 8 Islamic education, term 1, in the upper-grades style: a big question, a try-first task, a documentary film covering every point of the book (verse references and meanings), a real-life film, three mastery levels and a quiz." },
