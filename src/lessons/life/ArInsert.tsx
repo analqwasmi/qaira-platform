@@ -87,7 +87,7 @@ function Page({ p, u, t }: { p: Extract<ArProp, { kind: "page" }>; u: number; t:
     {!board && <><line x1={800} y1={134} x2={800} y2={610} stroke="#e7dcc4" strokeWidth="2" opacity={halves ? 0.7 : 0} />
       <path d="M1320 126 v70 l-16 -14 l-16 14 v-70Z" fill={RED} opacity=".85" /></>}
     {p.e && <Emo x={300} y={176} s={52}>{p.e}</Emo>}
-    {p.title && <T x={800} y={180} s={34} c={board ? "#fde68a" : "#7c2d12"}>{p.title}</T>}
+    {p.title && <T x={800} y={180} s={34} c={board ? "#fde68a" : "#7c2d12"} dir={p.ltr ? "ltr" : "rtl"}>{p.title}</T>}
     {p.title && <line x1={620} y1={210} x2={980} y2={210} stroke={board ? "#fde68a" : "#f59e0b"} strokeWidth="3" strokeLinecap="round" opacity=".7" />}
     {rows.slice(top, top + maxRows).map((r, k) => {
       const y = y0 + k * lh, done = r.li < cur || (r.li === cur && f >= r.s1), now = r.li === cur && f >= r.s0 && f < r.s1, g = now ? clamp((f - r.s0) / (r.s1 - r.s0)) : done ? 1 : 0;

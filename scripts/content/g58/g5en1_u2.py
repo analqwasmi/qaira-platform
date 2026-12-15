@@ -188,7 +188,7 @@ L.film("What could you do?", [
            ("🖊️", "hold a pen", "يمسكُ قلماً"), ("🏅", "win a race", "يفوزُ بسباق"), ("🥪", "make a sandwich", "يصنعُ شطيرة"), ("👟", "tie a shoelace", "يربطُ رباطَ الحذاء")], title="Actions"),
     EPAGE("أغنيةُ الدرس: ماذا كنتَ تستطيعُ أن تفعلَ وأنتَ صغير؟",
           ["What could you do when you were two?", "When I was two, I could hold a big pen, but I couldn't write the number ten.", "What could you do when you were four?", "When I was four, I could make a face, but I really couldn't tie a shoelace!",
-           "When I was six, I could tell a story. When I was eight, I could post a letter, but I thought sending an email was better!"], title="What could you do", hl=["could", "couldn't"]),
+           "When I was six, I could tell a story. When I was eight, I could post a letter, but I thought sending an email was better!"], title="What could you do?", hl=["could", "couldn't"]),
     SENT("التركيب: could للقدرةِ في الماضي، أمّا couldn't فللنفي، والفعلُ بعدَهما في أصلِه.",
          [("When I was one, I could walk, but I couldn't talk.", ["could", "couldn't"], "كنتُ أستطيعُ المشي، ولم أستطعِ الكلام", "👶"), ("Could you talk when you were two?", ["Could"], "هل كنتَ تستطيعُ الكلام؟", "❓"), ("Yes, I could. / No, I couldn't.", ["could", "couldn't"], "نعم / لا", "💬")], title="could / couldn't",
          stop=QC("When I was four, I ___ tie a shoelace. It was difficult!", ["couldn't", "could", "can"], 0)),

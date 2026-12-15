@@ -1,0 +1,797 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Names six hobbies and activities",
+  "Makes suggestions with How about / What about + -ing, Shall we + verb and Let's + verb",
+  "Accepts and refuses suggestions politely"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "يومُ عطلةٍ طويلٌ وأخوكَ يشعرُ بالملل… كيف تقترحُ عليه نشاطاً بالإنجليزيّة، وكيف تقبلُ اقتراحَه أو ترفضُه بلطف؟",
+   "emoji": "💡"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "How about ___ a cake?",
+    "options": [
+     {
+      "text": "baking"
+     },
+     {
+      "text": "bake"
+     },
+     {
+      "text": "bakes"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en1-u2l7-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦What shall we do?⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "مراجعةٌ وتقوية: هواياتٌ نعرفُها، ثمّ أربعُ طرقٍ لاقتراحِ نشاطٍ على صديق.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦What shall we do today?⁩",
+      "kick": "⁦Learning Club 1⁩",
+      "sub": "⁦Making suggestions⁩"
+     },
+     "id": "fm-g5-english-t1-lc1-01-suggestions-01"
+    },
+    {
+     "set": "studio",
+     "say": "ستُّ هوايات: ⁦make a pizza⁩، ⁦bake a cake⁩، ⁦do an experiment⁩، ⁦build a robot⁩، ⁦make a rocket⁩، ⁦visit a museum.⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🍕",
+        "w": "make a pizza",
+        "m": "يصنعُ بيتزا"
+       },
+       {
+        "e": "🎂",
+        "w": "bake a cake",
+        "m": "يخبزُ كعكة"
+       },
+       {
+        "e": "🧪",
+        "w": "do an experiment",
+        "m": "يُجري تجربة"
+       },
+       {
+        "e": "🤖",
+        "w": "build a robot",
+        "m": "يبني روبوتاً"
+       },
+       {
+        "e": "🚀",
+        "w": "make a rocket",
+        "m": "يصنعُ صاروخاً"
+       },
+       {
+        "e": "🏛️",
+        "w": "visit a museum",
+        "m": "يزورُ متحفاً"
+       }
+      ],
+      "title": "Hobbies"
+     },
+     "id": "fm-g5-english-t1-lc1-01-suggestions-02"
+    },
+    {
+     "set": "studio",
+     "say": "بعدَ ⁦How about⁩، ⁦What about⁩ يأتي الفعلُ منتهياً بـ ⁦ing.⁩ أمّا بعدَ ⁦Shall we⁩، ⁦Let's⁩ فيأتي الفعلُ في أصلِه.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "How about visiting a museum?",
+        "hl": [
+         "How about",
+         "visiting"
+        ],
+        "m": "ما رأيُك بزيارةِ متحف؟",
+        "e": "🏛️"
+       },
+       {
+        "t": "What about baking a cake?",
+        "hl": [
+         "What about",
+         "baking"
+        ],
+        "m": "ما رأيُك بخَبزِ كعكة؟",
+        "e": "🎂"
+       },
+       {
+        "t": "Shall we visit my granny?",
+        "hl": [
+         "Shall we",
+         "visit"
+        ],
+        "m": "هل نزورُ جدّتي؟",
+        "e": "👵"
+       },
+       {
+        "t": "Let's bake a cake!",
+        "hl": [
+         "Let's",
+         "bake"
+        ],
+        "m": "هيّا نخبزْ كعكة!",
+        "e": "✅"
+       }
+      ],
+      "title": "Suggestions"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Let's ___ a robot!",
+      "options": [
+       {
+        "text": "build"
+       },
+       {
+        "text": "building"
+       },
+       {
+        "text": "builds"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en1-u2l7-film2"
+     },
+     "id": "fm-g5-english-t1-lc1-01-suggestions-03"
+    },
+    {
+     "set": "studio",
+     "say": "وللردّ: نقبلُ بحماس، أو نرفضُ بلطفٍ ونذكرُ السبب.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "then",
+      "a": "Yes!",
+      "b": "No, thanks.",
+      "items": [
+       {
+        "e": "😀",
+        "t": "That's a great idea! I love baking.",
+        "k": 0
+       },
+       {
+        "e": "👍",
+        "t": "Yes, great idea!",
+        "k": 0
+       },
+       {
+        "e": "🙁",
+        "t": "No, I don't like museums.",
+        "k": 1
+       },
+       {
+        "e": "😅",
+        "t": "No, I'm not good at juggling.",
+        "k": 1
+       },
+       {
+        "e": "🍽️",
+        "t": "No, I'm not hungry.",
+        "k": 1
+       }
+      ],
+      "title": "Answering"
+     },
+     "id": "fm-g5-english-t1-lc1-01-suggestions-04"
+    },
+    {
+     "set": "studio",
+     "say": "حوارٌ كامل: يقترحانِ حتّى يتّفقا.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "What shall we do today?"
+       },
+       {
+        "e": "👦",
+        "t": "How about visiting a museum?",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "No, I don't like museums. What about baking a cake?"
+       },
+       {
+        "e": "👦",
+        "t": "That's a great idea! Let's bake a cake then!",
+        "r": true
+       }
+      ],
+      "title": "Let's agree"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "What do the children decide to do?",
+      "options": [
+       {
+        "text": "bake a cake"
+       },
+       {
+        "text": "visit a museum"
+       },
+       {
+        "text": "build a robot"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en1-u2l7-film3"
+     },
+     "id": "fm-g5-english-t1-lc1-01-suggestions-05"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: يوم العطلة",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "زهقت! ⁦What shall we do today?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦think⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🤔",
+      "t": "⁦What shall we do today?⁩"
+     },
+     "id": "lf-g5-english-t1-lc1-01-suggestions-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "⁦How about making a rocket⁩ من علب الكرتون؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚀",
+      "t": "⁦How about making a rocket?⁩"
+     },
+     "id": "lf-g5-english-t1-lc1-01-suggestions-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "⁦No, I'm not good at making things… What about doing an experiment?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧪",
+      "t": "⁦What about doing an experiment?⁩"
+     },
+     "id": "lf-g5-english-t1-lc1-01-suggestions-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "⁦Shall we make a volcano⁩ بالخلّ والبيكربونات؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌋",
+      "t": "⁦Shall we make a volcano?⁩"
+     },
+     "id": "lf-g5-english-t1-lc1-01-suggestions-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "⁦Yes, great idea! Let's do it!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What do they decide to do?",
+      "options": [
+       {
+        "text": "make a volcano experiment"
+       },
+       {
+        "text": "make a rocket"
+       },
+       {
+        "text": "visit a museum"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en1-u2l7-life4"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "id": "lf-g5-english-t1-lc1-01-suggestions-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين شغله يقترح نشاطات للناس؟ منظّم الفعاليّات: ⁦How about a science day?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/amman-library.jpg",
+      "cap": "منظّمُ الفعاليّات",
+      "credit": "Freedom's Falcon · CC BY-SA 3.0 · Wikimedia Commons"
+     },
+     "id": "lf-g5-english-t1-lc1-01-suggestions-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "🍕",
+      "make a pizza"
+     ],
+     [
+      "🎂",
+      "bake a cake"
+     ],
+     [
+      "🧪",
+      "do an experiment"
+     ],
+     [
+      "🤖",
+      "build a robot"
+     ],
+     [
+      "🚀",
+      "make a rocket"
+     ],
+     [
+      "🏛️",
+      "visit a museum"
+     ]
+    ],
+    "id": "g5en1-u2l7-a5"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "Read and circle."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "How about …",
+    "options": [
+     {
+      "text": "playing board games?"
+     },
+     {
+      "text": "play board games?"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en1-u2l7-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What about …",
+    "options": [
+     {
+      "text": "watching a film?"
+     },
+     {
+      "text": "watch a film?"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en1-u2l7-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Shall we …",
+    "options": [
+     {
+      "text": "visit my granny?"
+     },
+     {
+      "text": "visiting my granny?"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en1-u2l7-a8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Let's …",
+    "options": [
+     {
+      "text": "juggle!"
+     },
+     {
+      "text": "juggling!"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en1-u2l7-a9"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "Write the words to complete the dialogue: Let's · building · making · that's · How"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "What shall we do today? — What about ___ a pizza?",
+    "options": [
+     "making",
+     "building",
+     "Let's"
+    ],
+    "answer": 0,
+    "id": "g5en1-u2l7-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "No, I'm not hungry. ___ about building a robot?",
+    "options": [
+     "How",
+     "Let's",
+     "Shall"
+    ],
+    "answer": 0,
+    "id": "g5en1-u2l7-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "Yes, ___ a great idea. I love robots.",
+    "options": [
+     "that's",
+     "Let's",
+     "How"
+    ],
+    "answer": 0,
+    "id": "g5en1-u2l7-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "All right. ___ build a robot.",
+    "options": [
+     "Let's",
+     "How",
+     "What"
+    ],
+    "answer": 0,
+    "id": "g5en1-u2l7-b13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the dialogue in order.",
+    "items": [
+     "What shall we do today?",
+     "How about visiting a museum?",
+     "No, I don't like museums. What about baking a cake?",
+     "That's a great idea! I love baking.",
+     "All right. Let's bake a cake then!"
+    ],
+    "id": "g5en1-u2l7-b14"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "Make suggestions with a partner. Say it:",
+    "lang": "en",
+    "items": [
+     {
+      "t": "What about building a robot?",
+      "e": "🤖"
+     },
+     {
+      "t": "How about doing an experiment?",
+      "e": "🧪"
+     },
+     {
+      "t": "Yes, great idea!",
+      "e": "👍"
+     }
+    ],
+    "id": "g5en1-u2l7-c15"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Write a short dialogue: you and a friend choose an activity for Friday. Use How about / What about + -ing, and Let's.",
+    "rubric": [
+     "two suggestions",
+     "a refusal with a reason",
+     "Let's …"
+    ],
+    "review": false,
+    "min": 25,
+    "checks": [
+     {
+      "t": "How/What about …ing",
+      "re": "(How|What) about \\w+ing"
+     },
+     {
+      "t": "Let's",
+      "re": "Let[’']s"
+     }
+    ],
+    "sample": "A: What shall we do on Friday?\nB: How about visiting the Children's Museum?\nA: No, we visited it last week. What about playing football in the park?\nB: That's a great idea! Let's play football then!",
+    "id": "g5en1-u2l7-c16"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "Shall we ___ a film?",
+     "options": [
+      {
+       "text": "watch"
+      },
+      {
+       "text": "watching"
+      },
+      {
+       "text": "watches"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en1-u2l7-q17"
+    },
+    {
+     "type": "choice",
+     "prompt": "What about ___ to the park?",
+     "options": [
+      {
+       "text": "going"
+      },
+      {
+       "text": "go"
+      },
+      {
+       "text": "goes"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en1-u2l7-q18"
+    },
+    {
+     "type": "choice",
+     "prompt": "«That's a great idea!» means you …",
+     "options": [
+      {
+       "text": "agree"
+      },
+      {
+       "text": "say no"
+      },
+      {
+       "text": "are tired"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en1-u2l7-q19"
+    }
+   ]
+  }
+ ]
+}
