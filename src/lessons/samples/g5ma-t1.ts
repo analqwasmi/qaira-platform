@@ -7,6 +7,12 @@ import L2 from "../../../content/grade5-math-t1/u1-03-add-subtract.json";
 import L3 from "../../../content/grade5-math-t1/u1-04-negative.json";
 import L4 from "../../../content/grade5-math-t1/u1-05-table.json";
 import L5 from "../../../content/grade5-math-t1/u1-06-unit-test.json";
+import L6 from "../../../content/grade5-math-t1/u2-01-mental.json";
+import L7 from "../../../content/grade5-math-t1/u2-02-estimate.json";
+import L8 from "../../../content/grade5-math-t1/u2-03-multiply.json";
+import L9 from "../../../content/grade5-math-t1/u2-04-estimate-div.json";
+import L10 from "../../../content/grade5-math-t1/u2-05-divide.json";
+import L11 from "../../../content/grade5-math-t1/u2-06-unit-test.json";
 export const G5MA_T1: BookLesson[] = [
   { unit: 1, unitTitle: "الأعداد: جمعها وطرحها", no: 1, title: "القيمة المنزلية ضمن الملايين", slug: "u1-01-millions", pages: "8–11", summary: "دورة الملايين، والقيمة المنزليّة لكلّ رقم في عدد ضمن الملايين، وكتابة العدد بالصيغ القياسيّة واللفظيّة والتحليليّة.", lesson: L0 as unknown as Lesson },
   { unit: 1, unitTitle: "الأعداد: جمعها وطرحها", no: 2, title: "مقارنة الأعداد وترتيبها", slug: "u1-02-compare", pages: "12–15", summary: "مقارنة الأعداد ضمن الملايين باستعمال القيمة المنزليّة والرموز > و < و =، وترتيبها تصاعديّاً وتنازليّاً.", lesson: L1 as unknown as Lesson },
@@ -14,4 +20,10 @@ export const G5MA_T1: BookLesson[] = [
   { unit: 1, unitTitle: "الأعداد: جمعها وطرحها", no: 4, title: "الأعداد السالبة", slug: "u1-04-negative", pages: "20–23", summary: "الأعداد السالبة تمثّل قيماً أقلّ من الصفر (تحت سطح البحر، تحت الصفر في الحرارة، تحت الأرض)، وتمثيلها على خطّ الأعداد يسار الصفر.", lesson: L3 as unknown as Lesson },
   { unit: 1, unitTitle: "الأعداد: جمعها وطرحها", no: 5, title: "خطة حل المسألة: أنشئ جدولا", slug: "u1-05-table", pages: "24–25", summary: "خطّة حلّ المسألة بأربع خطوات (أفهم، أخطّط، أحلّ، أتحقّق)، وإنشاء جدول ينظّم المعطيات ويكشف النمط حتّى نصل إلى الحلّ.", lesson: L4 as unknown as Lesson },
   { unit: 1, unitTitle: "الأعداد: جمعها وطرحها", no: 6, title: "اختبار نهاية الوحدة ومشروعها", slug: "u1-06-unit-test", pages: "7، 26–27", summary: "مراجعة شاملة للوحدة: القيمة المنزليّة ضمن الملايين، الصيغ الثلاث، المقارنة والترتيب، التقريب والتقدير، الجمع والطرح، الأعداد السالبة؛ مع مشروع الوحدة.", lesson: L5 as unknown as Lesson },
+  { unit: 2, unitTitle: "الضرب والقسمة", no: 1, title: "الضرب الذهني: المضاعفة والتنصيف", slug: "u2-01-mental", pages: "30–33", summary: "المضاعفة (الضرب في 2) والتنصيف (القسمة على 2) عمليّتان عكسيّتان؛ نستعملهما بتجزئة العدد، وبمضاعفة أحد العددين وتنصيف الآخر لإيجاد ناتج الضرب ذهنيّاً.", lesson: L6 as unknown as Lesson },
+  { unit: 2, unitTitle: "الضرب والقسمة", no: 2, title: "تقدير نواتج الضرب", slug: "u2-02-estimate", pages: "34–37", summary: "تقدير ناتج الضرب بالتقريب (تقريب أحد العددين أو كليهما إلى أعلى منزلة) وباستعمال الأعداد المتناغمة، ومعرفة إن كان التقدير أكبر من الناتج الدقيق أم أصغر.", lesson: L7 as unknown as Lesson },
+  { unit: 2, unitTitle: "الضرب والقسمة", no: 3, title: "ضرب الأعداد", slug: "u2-03-multiply", pages: "38–41", summary: "خوارزميّة الضرب: ضرب عدد كلّيّ في عدد من منزلة واحدة، وضرب عدد كلّيّ من 3 منازل على الأكثر في عدد من منزلتين، مع إعادة التجميع، وتقدير الناتج للتحقّق من معقوليّة الإجابة.", lesson: L8 as unknown as Lesson },
+  { unit: 2, unitTitle: "الضرب والقسمة", no: 4, title: "تقدير ناتج القسمة", slug: "u2-04-estimate-div", pages: "42–44", summary: "تقدير ناتج قسمة الأعداد الكلّيّة باستعمال الأعداد المتناغمة (اختيار زوج قريب يسهل قسمته ذهنيّاً)، وبالتقريب إلى أعلى منزلة، ومقارنة نواتج القسمة بالتقدير.", lesson: L9 as unknown as Lesson },
+  { unit: 2, unitTitle: "الضرب والقسمة", no: 5, title: "قسمة الأعداد", slug: "u2-05-divide", pages: "45–49", summary: "القسمة الطويلة لعدد كلّيّ من 3 منازل على الأكثر على عدد من منزلة واحدة أو منزلتين، وباقي القسمة وتفسير معناه في المسائل، والتحقّق من صحّة الحلّ بالضرب وإضافة الباقي.", lesson: L10 as unknown as Lesson },
+  { unit: 2, unitTitle: "الضرب والقسمة", no: 6, title: "اختبار نهاية الوحدة ومشروعها", slug: "u2-06-unit-test", pages: "29، 50–51", summary: "مراجعة شاملة للوحدة: الضرب الذهنيّ، تقدير نواتج الضرب والقسمة، خوارزميّة الضرب، القسمة الطويلة والباقي؛ مع مشروع الوحدة: طريقة الخطوط وطريقة الشبكة في الضرب.", lesson: L11 as unknown as Lesson },
 ];

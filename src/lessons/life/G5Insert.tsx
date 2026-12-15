@@ -18,8 +18,8 @@ export type G5Prop =
   | { kind: "tbl"; head: string[]; rows: string[][]; hl?: number; title?: string };
 export const G5_KINDS = ["pvg", "colop", "nline", "tbl"];
 
-const clamp = (v: number) => Math.max(0, Math.min(1, v));
-const ease = (v: number) => 1 - Math.pow(1 - clamp(v), 3);
+export const clamp = (v: number) => Math.max(0, Math.min(1, v));
+export const ease = (v: number) => 1 - Math.pow(1 - clamp(v), 3);
 const PERIOD = [
   { t: "دورة الآحاد", c: "#3fb68b", soft: "#123b30" },
   { t: "دورة الألوف", c: "#ec6fa0", soft: "#3d1a2b" },
@@ -27,10 +27,10 @@ const PERIOD = [
   { t: "دورة البلايين", c: "#f5b041", soft: "#40300f" },
 ];
 const PLACE = ["آحاد", "عشرات", "مئات"];
-const Tx = ({ x, y, s, c = "#f1f5f9", w = 800, children, o = 1, a = "middle", ltr }: { x: number; y: number; s: number; c?: string; w?: number; children: ReactNode; o?: number; a?: "middle" | "start" | "end"; ltr?: boolean }) => (
+export const Tx = ({ x, y, s, c = "#f1f5f9", w = 800, children, o = 1, a = "middle", ltr }: { x: number; y: number; s: number; c?: string; w?: number; children: ReactNode; o?: number; a?: "middle" | "start" | "end"; ltr?: boolean }) => (
   <text x={x} y={y} fontSize={s} fontWeight={w} fill={c} opacity={o} textAnchor={a} dominantBaseline="central" direction={ltr ? "ltr" : undefined} style={{ fontFamily: "inherit", unicodeBidi: ltr ? "isolate" : undefined }}>{children}</text>
 );
-const Panel = ({ x, y, w, h }: { x: number; y: number; w: number; h: number }) => (
+export const Panel = ({ x, y, w, h }: { x: number; y: number; w: number; h: number }) => (
   <rect x={x} y={y} width={w} height={h} rx="28" fill="#ffffff" fillOpacity=".06" stroke="#ffffff" strokeOpacity=".16" strokeWidth="2" />
 );
 const fmt = (v: number) => String(v);
@@ -203,7 +203,7 @@ function Nline({ p, t, dur }: { p: Extract<G5Prop, { kind: "nline" }>; t: number
       {ticks.map((v) => (
         <g key={v} opacity={grow}>
           <line x1={xs(v)} y1={y - 18} x2={xs(v)} y2={y + 18} stroke="#e2e8f0" strokeWidth="4" />
-          <Tx x={xs(v)} y={y + 58} s={ticks.length > 16 ? 26 : 36} w={900} c={v < 0 ? "#f87171" : v > 0 ? "#60a5fa" : "#ffffff"} ltr>{v > 0 ? `+${v}` : v < 0 ? `−${-v}` : "0"}</Tx>
+          <Tx x={xs(v)} y={y + 58} s={ticks.length > 16 ? 26 : 36} w={900} c={p.min >= 0 ? "#e2e8f0" : v < 0 ? "#f87171" : v > 0 ? "#60a5fa" : "#ffffff"} ltr>{v > 0 && p.min < 0 ? `+${v}` : v < 0 ? `−${-v}` : String(v)}</Tx>
         </g>
       ))}
       {p.min < 0 && p.max > 0 && grow > 0.9 && (

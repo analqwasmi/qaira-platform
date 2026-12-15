@@ -42,9 +42,28 @@ PHOTOS = os.path.join(ROOT, "public/lessons/photos")
 
 
 # ---------------------------------------------------------------- film shots (documentary, narrator only)
+_AR = re.compile(r"[\u0600-\u06FF]")
+_NUM = r"\(?[0-9][0-9,.]*\)?°?"
+_RUN = re.compile(_NUM + r"(?:\s*[+\-−×÷=<>≈≤≥]\s*(?:" + _NUM + r"|[?؟]))+")
+
+
+def iso(text):
+    """keep every maths run of an Arabic line left to right (an isolate around "70 + 5" or "35 × 16 = 560"),
+    or a right-to-left line shows it backwards ("5 + 70"). Pure maths lines are left alone: they are drawn LTR."""
+    if not isinstance(text, str) or not _AR.search(text) or "\u2066" in text: return text
+    return _RUN.sub(lambda m: "\u2066" + m.group(0).replace("؟", "?") + "\u2069", text)
+
+
+def _iso_all(x, key=None):
+    if isinstance(x, str): return x if key in ("kind", "src", "credit", "e") else iso(x)
+    if isinstance(x, list): return [_iso_all(v, key) for v in x]
+    if isinstance(x, dict): return {k: _iso_all(v, k) for k, v in x.items()}
+    return x
+
+
 def _shot(say, prop, stop=None, dur=None):
     s = dict(set="studio", say=say, cam="wide", dialect="fu")
-    if prop: s["prop"] = prop
+    if prop: s["prop"] = _iso_all(prop)
     if stop: s["stop"] = stop
     if dur: s["dur"] = dur
     return s
@@ -222,6 +241,8 @@ class Lesson:
         for i, s in enumerate(shots, 1):
             s["id"] = f"lf-{self.b.dir}-{self.slug}-{i:02d}".replace("grade", "g")
             s.setdefault("dialect", "jo")
+            for k in ("card", "prop"):
+                if s.get(k): s[k] = _iso_all(s[k])
             if s.get("stop"): self._id(s["stop"], "life")
         audio_link(shots, "life")
         self.steps.append(dict(type="life", title=f"من حياتنا العملية: {title}", crew="c", shots=shots))

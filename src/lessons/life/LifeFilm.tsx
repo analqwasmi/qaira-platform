@@ -13,6 +13,7 @@ import { useTheater } from "../theater";
 import { useClock } from "../social/space";
 import { DocOver, DOC_KINDS, type DocProp } from "./DocInsert";
 import { G5Insert, G5_KINDS, type G5Prop } from "./G5Insert";
+import { G5Insert2, G5_KINDS2, type G5Prop2 } from "./G5Insert2";
 import { Person, heightOf, nameOf, EN_NAMES_B, EN_NAMES_C, type Crew, type Pose, type Who } from "./People";
 import { FLOOR, Odometer, SetDefs, SetView, type SetName } from "./sets";
 import { Mixed, Over, u } from "./Over";
@@ -75,6 +76,8 @@ export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean
   | DocProp
   /** grades 5–8 maths: place-value chart of any size, column working, number line with negatives, tables (life/G5Insert.tsx) */
   | G5Prop
+  /** grades 5–8 maths: split-double-add tree, worked derivation chain (life/G5Insert2.tsx) */
+  | G5Prop2
   | SciProp | Sci2Prop | Sci3Prop | Sci4Prop | SocProp | IslProp | Isl2Prop | EnProp | ArProp | TimeProp | Meas3Prop | Data3Prop | SciG3Prop | SciG3Prop2 | SocG3Prop | SocG3Prop2
   /** words written on the classroom's smart board while the teacher explains (class set only) */
   | { kind: "board"; lines: string[]; e?: string; hl?: string };
@@ -218,6 +221,7 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
       {(p?.kind === "conv" || p?.kind === "ucmp" || p?.kind === "jug" || p?.kind === "tclock" || p?.kind === "perim" || p?.kind === "area") && <MeasInsert p={p} t={t} dur={dur} />}
       {(p?.kind === "dotp" || p?.kind === "bars" || p?.kind === "venn" || p?.kind === "vennq" || p?.kind === "chance") && <DataInsert p={p} t={t} dur={dur} />}
       {p && G5_KINDS.includes(p.kind) && <G5Insert p={p as G5Prop} t={t} dur={dur} />}
+      {p && G5_KINDS2.includes(p.kind) && <G5Insert2 p={p as G5Prop2} t={t} dur={dur} />}
       {p && SCI_KINDS.includes(p.kind) && <SciInsert p={p as SciProp} t={t} dur={dur} />}
       {p && SCI2_KINDS.includes(p.kind) && <SciInsert2 p={p as Sci2Prop} t={t} dur={dur} />}
       {p && SCI3_KINDS.includes(p.kind) && <SciInsert3 p={p as Sci3Prop} t={t} dur={dur} />}
