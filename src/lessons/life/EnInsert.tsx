@@ -97,7 +97,7 @@ function Sent({ p, u, t }: { p: Extract<EnProp, { kind: "sent" }>; u: number; t:
   return <g>
     <Title text={p.title} />
     {L.map((l, i) => {
-      const toks = l.t.split(" "), fs = toks.join(" ").length > 34 ? 26 : 32, a = 0.04 + i * span, hl = new Set((l.hl ?? []).map((h) => h.toLowerCase()));
+      const toks = l.t.split(" "), fs = toks.join(" ").length > 34 ? 26 : 32, a = 0.04 + i * span, hl = new Set((l.hl ?? []).flatMap((h) => h.toLowerCase().split(/\s+/).map((w) => w.replace(/[.,!?]/g, ""))));   // a phrase lights each of its words
       const ws = toks.map((k) => tw(k, fs) + 26), total = ws.reduce((s, w) => s + w + 10, -10) + (l.e ? 70 : 0);
       let x = 800 - total / 2 + (l.e ? 70 : 0); const y = y0 + i * gap;
       return <g key={i} opacity={u >= a ? 1 : 0}>
