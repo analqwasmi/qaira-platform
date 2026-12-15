@@ -48,7 +48,7 @@ _TERM = _NUM + r"(?: ?(?:cm|mm|km|kg|mL|m|g|L)[²³]?(?![A-Za-z])|[a-z](?![A-Za-
 _RUN = re.compile(r"(?:" + _TERM + r")(?:\s*[+\-−×÷=<>≈≤≥≠]\s*(?:" + _TERM + r"|[?؟]))+"
                   r"|\((?:[0-9]+|[xy])\s*,\s*(?:[0-9]+|[xy])\)"   # an ordered pair (3, 5)
                   r"|(?<![0-9/])[0-9]+ [0-9]+/[0-9]+(?: (?:cm|km|kg|mm|m²|m|g|L|ton)(?![A-Za-z]))?"   # a mixed number alone
-                  r"|(?<![0-9.,])[0-9][0-9,.]*[°%]|(?<![A-Za-z])[a-z]°")   # a lone 180° or 25% (the sign must stay after its number)
+                  r"|(?<![0-9.,])[−-]?[0-9][0-9,.]*(?:°C?|%)|(?<![A-Za-z])[a-z]°")   # a lone 180° or 25% (the sign must stay after its number)
 
 
 def iso(text):
