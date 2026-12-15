@@ -1,0 +1,654 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Tells apart What does he like? / What does he look like? / What is he like?",
+  "Orders the parts of an informal email",
+  "Writes an informal email about a new friend"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "تعرّفتَ إلى صديقٍ جديد وتريدُ أن تخبرَ صديقَك القديمَ عنه: كيف يبدو، وما طبعُه، وماذا يحبّ.",
+   "emoji": "📧"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "«What is he like?» asks about …",
+    "options": [
+     {
+      "text": "personality"
+     },
+     {
+      "text": "appearance"
+     },
+     {
+      "text": "interests"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u5l7-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦An email about a new friend⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "درسُ كتابة: رسالةٌ إلكترونيّةٌ غيرُ رسميّة عن صديقٍ جديد.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦An informal email⁩",
+      "kick": "⁦Lesson 7A⁩",
+      "sub": "⁦Writing⁩"
+     },
+     "id": "fm-g8-english-t1-u5-07-writing-informal-email-01"
+    },
+    {
+     "set": "studio",
+     "say": "رسالةُ عماد إلى كريم.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "Hi Kareem, How are you? What's new? Guess what! I met a boy called Rakan last Saturday and he knows you! He says he was in your class at primary school.",
+       "He's quite tall and he's got short dark hair and brown eyes.",
+       "We started talking about football and friends – and he's actually really funny and easy-going. We have a lot in common.",
+       "He really likes sport – he plays in a local basketball team. He also loves watching skateboarding and reading comic books like me.",
+       "Do you fancy meeting Rakan and me in town next weekend? Text me! Bye for now, Imad"
+      ],
+      "look": "book",
+      "title": "New message from Imad",
+      "hl": [
+       "quite tall",
+       "funny and easy-going",
+       "basketball",
+       "Do you fancy"
+      ],
+      "ltr": true
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Where did Rakan know Kareem from?",
+      "options": [
+       {
+        "text": "primary school"
+       },
+       {
+        "text": "the basketball team"
+       },
+       {
+        "text": "town"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u5l7-film2"
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t1-u5-07-writing-informal-email-02"
+    },
+    {
+     "set": "studio",
+     "say": "ثلاثةُ أسئلةٍ تتشابهُ لكنّها مختلفة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "split",
+      "a": {
+       "h": "⁦Questions⁩",
+       "lines": [
+        "⁦What does he look like?⁩",
+        "⁦What is he like?⁩",
+        "⁦What does he like?⁩"
+       ]
+      },
+      "b": {
+       "h": "⁦They ask about…⁩",
+       "lines": [
+        "⁦appearance: tall, dark hair⁩",
+        "⁦personality: funny, easy-going⁩",
+        "⁦interests: sport, comic books⁩"
+       ]
+      },
+      "title": "⁦like, look like, be like⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "«What does she look like?» – «She's ___.»",
+      "options": [
+       {
+        "text": "short and slim"
+       },
+       {
+        "text": "very creative"
+       },
+       {
+        "text": "into photography"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u5l7-film3"
+     },
+     "id": "fm-g8-english-t1-u5-07-writing-informal-email-03"
+    },
+    {
+     "set": "studio",
+     "say": "صندوقُ الكتابة: الخطوات.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦Open: Hi Kareem, How are you?⁩",
+       "⁦Who: I met a boy called Rakan last Saturday.⁩",
+       "⁦Appearance: He's quite tall and he's got …⁩",
+       "⁦Character: He's actually really funny and easy-going.⁩",
+       "⁦Interests: He really likes … He also loves … like me.⁩",
+       "⁦Suggest: Do you fancy meeting …? Text me!⁩",
+       "⁦End: Bye for now, Imad⁩"
+      ],
+      "title": "⁦Writing box⁩"
+     },
+     "id": "fm-g8-english-t1-u5-07-writing-informal-email-04"
+    },
+    {
+     "set": "studio",
+     "say": "رسالةُ أماني إلى سامية، بالترتيبِ الصحيح.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "Hello Samia, How are you?",
+       "A new girl from Balqa called Randa moved to my school last month. She sits next to me in class and we're great friends!",
+       "She's short and slim, and she's got long black straight hair and brown eyes.",
+       "Randa's confident and very creative, and she's really helpful, especially in Maths because she's really good at it.",
+       "We've got the same interests, photography and books, but we don't like PE or Digital Skills!",
+       "Why don't you come for a visit so you can meet her yourself? See you in the summer. Bye for now, Amani"
+      ],
+      "look": "book",
+      "title": "Amani's email",
+      "ltr": true
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t1-u5-07-writing-informal-email-05"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: صديق جديد",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "⁦Mum, I met a new boy at the club. His name's Yousef.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧑",
+      "t": "⁦a new friend⁩"
+     },
+     "id": "lf-g8-english-t1-u5-07-writing-informal-email-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "⁦What does he look like?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👀",
+      "t": "⁦look like⁩"
+     },
+     "id": "lf-g8-english-t1-u5-07-writing-informal-email-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "⁦He's tall and he's got curly hair. And he's really funny!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "😂",
+      "t": "⁦funny⁩"
+     },
+     "id": "lf-g8-english-t1-u5-07-writing-informal-email-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "⁦What does he like?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "❤️",
+      "t": "⁦like⁩"
+     },
+     "id": "lf-g8-english-t1-u5-07-writing-informal-email-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "⁦Football and drawing, like me! I'm writing an email to Ali about him.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦happy⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "«What is he like?» – «He's ___.»",
+      "options": [
+       {
+        "text": "kind and funny"
+       },
+       {
+        "text": "tall"
+       },
+       {
+        "text": "into football"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u5l7-life4"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "id": "lf-g8-english-t1-u5-07-writing-informal-email-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "مين بيكتب رسائل ومحتوى بشغله؟ الكاتب: ⁦Guess what! I met⁩ …",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/qalam-pens.jpg",
+      "cap": "الكاتب",
+      "credit": "Faizal Somadi · CC BY-SA 4.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t1-u5-07-writing-informal-email-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the topics in the order Imad mentions them.",
+    "items": [
+     "appearance",
+     "personality",
+     "interests"
+    ],
+    "id": "g8en1-u5l7-a5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the question and the category.",
+    "pairs": [
+     [
+      "What does he like?",
+      "interests"
+     ],
+     [
+      "What does he look like?",
+      "appearance"
+     ],
+     [
+      "What is he like?",
+      "personality"
+     ]
+    ],
+    "id": "g8en1-u5l7-a6"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put Amani's email in order.",
+    "items": [
+     "Hello Samia, How are you?",
+     "A new girl from Balqa called Randa moved to my school last month.",
+     "She's short and slim, and she's got long black straight hair.",
+     "Randa's confident and very creative, and she's really helpful.",
+     "We've got the same interests, photography and books.",
+     "Why don't you come for a visit so you can meet her yourself?",
+     "See you in the summer. Bye for now, Amani"
+    ],
+    "id": "g8en1-u5l7-b7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "Appearance, personality or interests?",
+    "bins": [
+     {
+      "t": "Appearance",
+      "e": "👀"
+     },
+     {
+      "t": "Personality",
+      "e": "💭"
+     },
+     {
+      "t": "Interests",
+      "e": "❤️"
+     }
+    ],
+    "items": [
+     {
+      "t": "short and slim",
+      "b": 0
+     },
+     {
+      "t": "long black straight hair",
+      "b": 0
+     },
+     {
+      "t": "confident",
+      "b": 1
+     },
+     {
+      "t": "creative",
+      "b": 1
+     },
+     {
+      "t": "helpful",
+      "b": 1
+     },
+     {
+      "t": "photography",
+      "b": 2
+     },
+     {
+      "t": "books",
+      "b": 2
+     },
+     {
+      "t": "plays basketball",
+      "b": 2
+     }
+    ],
+    "id": "g8en1-u5l7-b8"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Writing task: write an email to a friend about a new friend. Say how you met, describe appearance and personality, interests and what you have in common, and suggest something to do together.",
+    "rubric": [
+     "Hi …",
+     "how you met",
+     "appearance",
+     "personality",
+     "interests",
+     "a suggestion",
+     "Bye for now"
+    ],
+    "review": false,
+    "min": 80,
+    "checks": [
+     {
+      "t": "greeting",
+      "re": "^(Hi|Hello|Dear)"
+     },
+     {
+      "t": "met",
+      "re": "\\bmet\\b"
+     },
+     {
+      "t": "has got",
+      "re": "(has got|'s got|’s got)"
+     },
+     {
+      "t": "suggestion",
+      "re": "(Do you fancy|Why don't you|Why don’t you|Let's|Let’s)"
+     },
+     {
+      "t": "ending",
+      "re": "(Bye|See you)"
+     }
+    ],
+    "sample": "Hi Laith,\nHow are you? Guess what! I met a new girl called Dana at the library last week.\nShe's quite short and she's got long brown hair and green eyes.\nShe's really kind and creative, and she's very confident.\nWe've got a lot in common. She loves reading and drawing, like me, and she plays the piano.\nDo you fancy meeting us at the library on Saturday? Text me!\nBye for now,\nNoor",
+    "id": "g8en1-u5l7-c9"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "«Do you fancy meeting us?» is …",
+     "options": [
+      {
+       "text": "a suggestion"
+      },
+      {
+       "text": "a goodbye"
+      },
+      {
+       "text": "a description"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u5l7-q10"
+    },
+    {
+     "type": "choice",
+     "prompt": "An informal email can end with …",
+     "options": [
+      {
+       "text": "Bye for now,"
+      },
+      {
+       "text": "Yours faithfully,"
+      },
+      {
+       "text": "Dear Sir,"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u5l7-q11"
+    },
+    {
+     "type": "choice",
+     "prompt": "«What does he like?» asks about …",
+     "options": [
+      {
+       "text": "interests"
+      },
+      {
+       "text": "personality"
+      },
+      {
+       "text": "appearance"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u5l7-q12"
+    }
+   ]
+  }
+ ]
+}
