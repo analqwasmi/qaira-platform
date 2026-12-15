@@ -1,0 +1,763 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Reads a science text about food groups in English",
+  "Sorts foods into carbohydrates, proteins, vitamins and minerals, and fats",
+  "Designs and explains a healthy food plate"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "زيتُ الزيتون، والعدس، والخبز، والسبانخ… كلُّها من النبات، وكلٌّ منها يعطي جسمَك شيئاً مختلفاً. ماذا يعطيك كلٌّ منها؟",
+   "emoji": "🥗"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Think:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Which food gives you energy?",
+    "options": [
+     {
+      "text": "bread"
+     },
+     {
+      "text": "water"
+     },
+     {
+      "text": "salt"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en1-u4l8-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦Plants keep us healthy⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "درسٌ في العلومِ بالإنجليزيّة: كيف يحافظُ النباتُ على صحّتِنا؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦How can plants keep us healthy?⁩",
+      "kick": "⁦CLIL · Science⁩",
+      "sub": "⁦Learning Club 2⁩"
+     },
+     "id": "fm-g5-english-t1-clil2-01-plants-healthy-01"
+    },
+    {
+     "set": "studio",
+     "say": "النصّ: ⁦How can plants keep us healthy?⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "Plants are important because they are a source of food. All fruit and vegetables come from plants and eating fruit and vegetables keeps us healthy.",
+       "For example, beans and peas have got proteins in them. We need proteins to help our bodies grow and get better when we're hurt.",
+       "When we eat oranges and apples or make them into a fruit drink, we get a lot of vitamins and minerals from them. There are also vitamins and minerals in green vegetables, for example, in spinach. We need vitamins and minerals to keep our bodies and teeth strong."
+      ],
+      "look": "book",
+      "title": "How can plants keep us healthy?",
+      "hl": [
+       "source",
+       "proteins",
+       "vitamins",
+       "minerals",
+       "spinach",
+       "strong"
+      ],
+      "ltr": true
+     },
+     "nosub": true,
+     "id": "fm-g5-english-t1-clil2-01-plants-healthy-02"
+    },
+    {
+     "set": "studio",
+     "say": "ويتابعُ النصّ.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "To keep fit and healthy, we need to eat some carbohydrates, too. Carbohydrates give us energy. Potatoes are a source of carbohydrates, but we can also find them in pasta and bread. That's because pasta and bread come from wheat and wheat is a plant.",
+       "When we eat fruit and vegetables every day, our bodies get some proteins, vitamins, minerals and carbohydrates. So eating food from plants keeps us healthy!"
+      ],
+      "look": "book",
+      "hl": [
+       "carbohydrates",
+       "energy",
+       "Potatoes",
+       "wheat",
+       "healthy!"
+      ],
+      "ltr": true
+     },
+     "nosub": true,
+     "id": "fm-g5-english-t1-clil2-01-plants-healthy-03"
+    },
+    {
+     "set": "studio",
+     "say": "المجموعاتُ الأربع: البروتيناتُ للنموّ والشفاء، والفيتاميناتُ والمعادنُ لقوّةِ الجسمِ والأسنان، والنشويّاتُ للطاقة، والدهونُ للدفء.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "then",
+      "a": "Food group",
+      "b": "What it does",
+      "items": [
+       {
+        "e": "🫘",
+        "t": "proteins: beans, peas",
+        "k": 0
+       },
+       {
+        "e": "🍊",
+        "t": "vitamins and minerals: oranges, spinach",
+        "k": 0
+       },
+       {
+        "e": "🍞",
+        "t": "carbohydrates: bread, pasta, potatoes",
+        "k": 0
+       },
+       {
+        "e": "🌱",
+        "t": "help us grow and get better",
+        "k": 1
+       },
+       {
+        "e": "🦷",
+        "t": "keep our bodies and teeth strong",
+        "k": 1
+       },
+       {
+        "e": "⚡",
+        "t": "give us energy",
+        "k": 1
+       }
+      ],
+      "title": "Food groups"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "What do carbohydrates give us?",
+      "options": [
+       {
+        "text": "energy"
+       },
+       {
+        "text": "strong teeth"
+       },
+       {
+        "text": "warm hands"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en1-u4l8-film2"
+     },
+     "id": "fm-g5-english-t1-clil2-01-plants-healthy-04"
+    },
+    {
+     "set": "studio",
+     "say": "والمجموعةُ الرابعة: الدهون. زيتُ الزيتونِ وبعضُ المكسّراتِ دهون: تُدفئُ الجسم، لكن لا نُكثرُ منها.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Olive oil and some nuts are fats.",
+        "hl": [
+         "fats"
+        ],
+        "m": "زيتُ الزيتونِ والمكسّراتُ دهون",
+        "e": "🫒"
+       },
+       {
+        "t": "Fats keep us warm.",
+        "hl": [
+         "keep us warm"
+        ],
+        "m": "تُدفئُنا",
+        "e": "🔥"
+       },
+       {
+        "t": "We shouldn't eat a lot of fat.",
+        "hl": [
+         "shouldn't"
+        ],
+        "m": "لا يجبُ أن نُكثرَ منها",
+        "e": "⚠️"
+       }
+      ],
+      "title": "Fats"
+     },
+     "id": "fm-g5-english-t1-clil2-01-plants-healthy-05"
+    },
+    {
+     "set": "studio",
+     "say": "صحنٌ صحّيّ: أربعةُ أجزاء، ونضعُ دائرةً حولَ ما جاءَ من النبات.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦🍞 carbohydrates · 🫘 proteins⁩",
+       "⁦🥦 vitamins and minerals · 🫒 fats⁩",
+       "⁦⭕ foods from plants⁩"
+      ],
+      "title": "⁦A healthy food plate⁩"
+     },
+     "id": "fm-g5-english-t1-clil2-01-plants-healthy-06"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: صحن المدرسة",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "⁦Make a healthy food plate with four types of food.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍽️",
+      "t": "⁦a healthy food plate⁩"
+     },
+     "id": "lf-g5-english-t1-clil2-01-plants-healthy-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦Carbohydrates: bread. Proteins: lentils⁩, عدس!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍞",
+      "t": "⁦bread · lentils⁩"
+     },
+     "id": "lf-g5-english-t1-clil2-01-plants-healthy-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "⁦Vitamins and minerals: tomatoes and cucumber.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍅",
+      "t": "⁦tomatoes⁩"
+     },
+     "id": "lf-g5-english-t1-clil2-01-plants-healthy-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦And fats: a little olive oil⁩ من زيتون جدّي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🫒",
+      "t": "⁦a little olive oil⁩"
+     },
+     "id": "lf-g5-english-t1-clil2-01-plants-healthy-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "⁦Excellent! And all these foods come from plants.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "Which food on the plate is a protein?",
+      "options": [
+       {
+        "text": "lentils"
+       },
+       {
+        "text": "bread"
+       },
+       {
+        "text": "olive oil"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en1-u4l8-life3"
+     },
+     "cam": "two",
+     "at": 1330,
+     "id": "lf-g5-english-t1-clil2-01-plants-healthy-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بيخطّط وجبات صحّيّة؟ أخصّائيّ التغذية: ⁦You need proteins, vitamins and carbohydrates.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/stethoscope.jpg",
+      "cap": "أخصّائيُّ التغذية",
+      "credit": "Jacek Halicki · CC BY-SA 4.0 · Wikimedia Commons"
+     },
+     "id": "lf-g5-english-t1-clil2-01-plants-healthy-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "read",
+    "prompt": "Read the text. Tap the coloured words for their meaning.",
+    "title": "How can plants keep us healthy?",
+    "paras": [
+     "Plants are important because they are a source of food. All fruit and vegetables come from plants and eating fruit and vegetables keeps us healthy.",
+     "For example, beans and peas have got proteins in them. We need proteins to help our bodies grow and get better when we're hurt.",
+     "When we eat oranges and apples or make them into a fruit drink, we get a lot of vitamins and minerals from them. There are also vitamins and minerals in green vegetables, for example, in spinach. We need vitamins and minerals to keep our bodies and teeth strong.",
+     "To keep fit and healthy, we need to eat some carbohydrates, too. Carbohydrates give us energy. Potatoes are a source of carbohydrates, but we can also find them in pasta and bread. That's because pasta and bread come from wheat and wheat is a plant.",
+     "When we eat fruit and vegetables every day, our bodies get some proteins, vitamins, minerals and carbohydrates. So eating food from plants keeps us healthy!"
+    ],
+    "review": false,
+    "gloss": [
+     [
+      "source",
+      "مصدر"
+     ],
+     [
+      "proteins",
+      "بروتينات"
+     ],
+     [
+      "minerals",
+      "معادن"
+     ],
+     [
+      "carbohydrates",
+      "نشويّات"
+     ],
+     [
+      "wheat",
+      "قمح"
+     ]
+    ],
+    "src": "Learning Club · Science",
+    "id": "g5en1-u4l8-a4"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "Check: write words from the text."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "These keep our bodies and our teeth strong.",
+    "options": [
+     {
+      "text": "vitamins and minerals"
+     },
+     {
+      "text": "carbohydrates"
+     },
+     {
+      "text": "fats"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en1-u4l8-a5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "These give us energy.",
+    "options": [
+     {
+      "text": "carbohydrates"
+     },
+     {
+      "text": "proteins"
+     },
+     {
+      "text": "minerals"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en1-u4l8-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "This is a plant we can make into bread and pasta.",
+    "options": [
+     {
+      "text": "wheat"
+     },
+     {
+      "text": "spinach"
+     },
+     {
+      "text": "peas"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en1-u4l8-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "These help our bodies to grow and get better when we're hurt.",
+    "options": [
+     {
+      "text": "proteins"
+     },
+     {
+      "text": "carbohydrates"
+     },
+     {
+      "text": "fats"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en1-u4l8-a8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "This vegetable gives us vitamins and minerals.",
+    "options": [
+     {
+      "text": "spinach"
+     },
+     {
+      "text": "potatoes"
+     },
+     {
+      "text": "pasta"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en1-u4l8-a9"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "Put the food in the right group.",
+    "bins": [
+     {
+      "t": "carbohydrates",
+      "e": "🍞"
+     },
+     {
+      "t": "proteins",
+      "e": "🫘"
+     },
+     {
+      "t": "vitamins & minerals",
+      "e": "🍇"
+     },
+     {
+      "t": "fats",
+      "e": "🫒"
+     }
+    ],
+    "items": [
+     {
+      "t": "rice",
+      "b": 0
+     },
+     {
+      "t": "potatoes",
+      "b": 0
+     },
+     {
+      "t": "peas",
+      "b": 1
+     },
+     {
+      "t": "beans",
+      "b": 1
+     },
+     {
+      "t": "grapes",
+      "b": 2
+     },
+     {
+      "t": "tomatoes",
+      "b": 2
+     },
+     {
+      "t": "nuts",
+      "b": 3
+     },
+     {
+      "t": "olive oil",
+      "b": 3
+     }
+    ],
+    "id": "g5en1-u4l8-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Fats keep us warm, so we should eat a lot of fat.",
+    "answer": false,
+    "id": "g5en1-u4l8-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Some plants are a source of fats.",
+    "answer": true,
+    "id": "g5en1-u4l8-b12"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Show what you know: describe your healthy food plate. Say what is in each part and why it's healthy.",
+    "rubric": [
+     "four food groups",
+     "foods from plants",
+     "why it's healthy"
+    ],
+    "review": false,
+    "min": 30,
+    "checks": [
+     {
+      "t": "carbohydrates",
+      "re": "carbohydrate"
+     },
+     {
+      "t": "protein",
+      "re": "protein"
+     },
+     {
+      "t": "vitamins",
+      "re": "vitamin"
+     }
+    ],
+    "sample": "My plate has got bread for carbohydrates, lentils for proteins, salad for vitamins and minerals and a little olive oil for fats. All these foods come from plants. It's healthy because it gives me energy and keeps my body strong.",
+    "id": "g5en1-u4l8-c13"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "Pasta and bread come from …",
+     "options": [
+      {
+       "text": "wheat"
+      },
+      {
+       "text": "rice"
+      },
+      {
+       "text": "nuts"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en1-u4l8-q14"
+    },
+    {
+     "type": "choice",
+     "prompt": "Oranges give us …",
+     "options": [
+      {
+       "text": "vitamins"
+      },
+      {
+       "text": "fats"
+      },
+      {
+       "text": "proteins"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en1-u4l8-q15"
+    },
+    {
+     "type": "choice",
+     "prompt": "Olive oil is a …",
+     "options": [
+      {
+       "text": "fat"
+      },
+      {
+       "text": "protein"
+      },
+      {
+       "text": "carbohydrate"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en1-u4l8-q16"
+    }
+   ]
+  }
+ ]
+}
