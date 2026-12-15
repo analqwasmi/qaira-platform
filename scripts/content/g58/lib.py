@@ -43,7 +43,7 @@ PHOTOS = os.path.join(ROOT, "public/lessons/photos")
 
 # ---------------------------------------------------------------- film shots (documentary, narrator only)
 _AR = re.compile(r"[\u0600-\u06FF]")
-_NUM = r"\(?√?[0-9][0-9,.]*(?: [0-9]+/[0-9]+|/[0-9]+)?[²³]?\)?°?"    # 2 3/4 and 11/4 are one number
+_NUM = r"\(?√?[0-9][0-9,.]*(?: [0-9]+/[0-9]+|/[0-9]+)?[²³]?\)?[°%]?"    # 2 3/4 and 11/4 are one number
 _RUN = re.compile(_NUM + r"(?:\s*[+\-−×÷=<>≈≤≥≠]\s*(?:" + _NUM + r"|[?؟]))+"
                   r"|\((?:[0-9]+|[xy])\s*,\s*(?:[0-9]+|[xy])\)"   # an ordered pair (3, 5)
                   r"|(?<![0-9/])[0-9]+ [0-9]+/[0-9]+(?: (?:cm|km|kg|mm|m²|m|g|L|ton)(?![A-Za-z]))?")   # a mixed number alone
@@ -178,6 +178,9 @@ def QFR(prompt, expr, ans, simplest=True, improper=False, explain=None, id=None,
     if simplest: q["simplest"] = True
     if improper: q["improper"] = True
     return q
+def QD(prompt, answer, expr=None, explain=None, id=None, **k):
+    """type a decimal on a keypad with a point; answer "0.75" (checked by value, so 0.750 is right too); ? in expr = the box"""
+    return dict(type="decin", prompt=prompt, answer=str(answer), **({"expr": expr} if expr else {}), **_x(explain, id, k))
 def QW(type, prompt, id=None, explain=None, **k):
     """any other question widget by its type (pv6, numberline, pline, colcalc, fracin, decin, barset, …)"""
     return dict(type=type, prompt=prompt, **_x(explain, id, k))

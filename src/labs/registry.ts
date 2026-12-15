@@ -138,6 +138,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g5-math-t2", format: "lesson", title: { ar: "الرياضيات · الصف الخامس · الفصل الثاني", en: "Grade 5 Maths · Term 2" }, subject: { ar: "رياضيات", en: "Maths" },
+    grades: { ar: "الصف الخامس", en: "Grade 5" }, minutes: 1200,
+    summary: { ar: "كتاب الرياضيات للصف الخامس، الفصل الثاني، بأسلوب الصفوف العليا: كلّ درس يبدأ بسؤال كبير من واقع الأردن، ثمّ «جرّب قبل أن تتعلّم»، ثمّ فيلم وثائقيّ يشرح كلّ نقاط الدرس بصور حقيقيّة ولوحة المنازل والعمليّات المتحرّكة، ثمّ فيلم «من حياتنا العمليّة» بشخصيّات مراهقين ومن يستعمل الدرس في عمله، ثمّ ثلاثة مستويات إتقان (أساسيّ، متقدّم، تحدٍّ) فيها «اكتشف الخطأ» و«حلّ خطوة خطوة»، ثمّ اختبار الدرس.", en: "Grade 5 maths, term 2, in the upper-grades style: a big real-world question, a try-first task, a documentary film that explains every point with real photos and animated working, a real-life film with teenage characters and careers, three mastery levels with find-the-error and step-by-step problems, and a quiz." },
+    objectives: [{ ar: "يقرأ الأعداد العشريّة لغاية أجزاء الألف ويقارنها ويقرّبها ويجري العمليّات عليها، والنسبة المئويّة", en: "Decimals to thousandths: compare, round, operate; per cent" }, { ar: "المعادلات، والهندسة (الزوايا والمضلّعات والمجسّمات)، والقياس", en: "Equations, geometry and measurement" }, { ar: "الإحصاء والاحتمال: الوسط والوسيط والمنوال والمدى وفرص الحدوث", en: "Statistics and probability" }],
+    sample: true,
+  },
+  {
     slug: "g4-math-t1", format: "lesson", title: { ar: "الرياضيات · الصف الرابع · الفصل الأول", en: "Grade 4 Maths · Term 1" }, subject: { ar: "رياضيات", en: "Maths" },
     grades: { ar: "الصف الرابع", en: "Grade 4" }, minutes: 900,
     summary: { ar: "كتاب الرياضيات للصف الرابع، الفصل الأول، بالترتيب: الأعداد ضمن 999999 وجمعها وطرحها، والضرب، والقسمة، وخصائص الأعداد (قابليّة القسمة والعوامل والأعداد الأوّليّة)، والهندسة. أدوات باليد: يسحب الطفل أرقام العدد إلى لوحة منازل من ستّ خانات، ويجمع ويطرح ويضرب عموديّاً، ويقسم قسمة طويلة خطوة خطوة، ويرتّب المصفوفات ليجد العوامل، ويدير ذراع المنقلة بإصبعه ليرسم زاوية بقياس محدّد، ويلمس مربّعات الشبكة ليكمل شكلاً متماثلاً أو يرسم انعكاسه، وكلّ درس بفيديو من QAIRA.", en: "The Grade 4 maths book, term 1, in order: numbers to 999,999 with addition and subtraction, multiplication, division, number properties (divisibility, factors, primes) and geometry. Hands-on tools: drag digits onto a six-place chart, add, subtract and multiply in columns, long-divide step by step, arrange arrays to find factors, turn a protractor arm by hand to draw an exact angle, and tap grid squares to complete a symmetric shape or draw a reflection, with a QAIRA-made video per lesson (Arabic only)." },

@@ -12,7 +12,9 @@ import type { ReactNode } from "react";
 export type PlotSpec =
   | { kind: "plane"; xmax: number; ymax: number; pts?: { x: number; y: number; l?: string; c?: string }[]; walk?: number; poly?: boolean; xl?: string; yl?: string }
   | { kind: "line"; xs: string[]; ys: number[]; ymin?: number; ymax: number; step: number; title?: string; xl?: string; yl?: string }
-  | { kind: "dbar"; cats: string[]; a: { t: string; n: number[] }; b: { t: string; n: number[] }; max: number; step: number; title?: string; xl?: string; yl?: string };
+  | { kind: "dbar"; cats: string[]; a: { t: string; n: number[] }; b: { t: string; n: number[] }; max: number; step: number; title?: string; xl?: string; yl?: string }
+  /** a 10 × 10 hundred grid: n squares shaded in reading order, or the listed cells (row × 10 + column, from the top left) */
+  | { kind: "hgrid"; n?: number; cells?: number[]; c?: string; title?: string; xl?: string; yl?: string };
 
 const A = "#3d8bff", B = "#ff5fa2", ORANGE = "#f26b2a";
 const cl = (v: number) => Math.max(0, Math.min(1, v));
@@ -30,6 +32,11 @@ export function planeGeom(p: Extract<PlotSpec, { kind: "plane" }>, x: number, y:
 
 /** the picture inside the box (x, y, w, h) of an SVG; dark = light lines for a dark backdrop */
 export function Plot({ p, x, y, w, h, t, dark }: { p: PlotSpec; x: number; y: number; w: number; h: number; t?: number; dark?: boolean }) {
+  if (p.kind === "hgrid") {
+    const S = Math.min(w, h) / 10.4, x0 = x + w / 2 - S * 5, y0 = y + h / 2 - S * 5;
+    const on = new Set(p.cells ?? Array.from({ length: p.n ?? 0 }, (_, i) => i));
+    return <g>{Array.from({ length: 100 }, (_, i) => <rect key={i} x={x0 + (i % 10) * S} y={y0 + Math.floor(i / 10) * S} width={S} height={S} fill={on.has(i) ? p.c ?? "#5fb3c9" : dark ? "rgba(255,255,255,.06)" : "#fff"} stroke={dark ? "rgba(255,255,255,.35)" : "#0f172a"} strokeWidth="1.5" />)}</g>;
+  }
   const ink = dark ? "#e2e8f0" : "#0f172a", grid = dark ? "rgba(255,255,255,.16)" : "#cbd5e1", sub = dark ? "#94a3b8" : "#475569";
   const T = t ?? 1e9, fs = Math.max(14, Math.min(26, h / 18));
   const head = "title" in p && p.title ? fs * 2 : 0;
@@ -133,7 +140,7 @@ export function Plot({ p, x, y, w, h, t, dark }: { p: PlotSpec; x: number; y: nu
 }
 
 /** the picture on its own (above a question) */
-export const plotH = (p: PlotSpec) => (p.kind === "plane" ? Math.min(560, 120 + (p.ymax + 1) * 70) : 440);
+export const plotH = (p: PlotSpec) => (p.kind === "hgrid" ? 380 : p.kind === "plane" ? Math.min(560, 120 + (p.ymax + 1) * 70) : 440);
 export function PlotBox({ p }: { p: PlotSpec }) {
   const W = 760, H = plotH(p);
   return (

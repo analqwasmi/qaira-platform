@@ -8,8 +8,9 @@ import QuestionView from "@/lessons/Question";
 import type { Question } from "@/lessons/schema";
 import type { BookLesson } from "@/lessons/samples/Book";
 import { G5MA_T1 } from "@/lessons/samples/g5ma-t1";
+import { G5MA_T2 } from "@/lessons/samples/g5ma-t2";
 
-const BOOKS: Record<string, BookLesson[]> = { "g5ma-t1": G5MA_T1 };
+const BOOKS: Record<string, BookLesson[]> = { "g5ma-t1": G5MA_T1, "g5ma-t2": G5MA_T2 };
 
 function One() {
   const sp = useSearchParams();

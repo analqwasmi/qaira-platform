@@ -1,0 +1,811 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "يضرب أعداداً عشريّة في 10 و100 و1000",
+  "يقسم أعداداً عشريّة على 10 و100 و1000"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "تسعُ عبوّةُ زيتِ الذرةِ الصغيرةُ 0.75 L، وتوضعُ كلُّ 10 عبوّاتٍ في صندوق. ما سعةُ الصندوقِ كاملاً؟ هل نحتاجُ إلى ضربٍ طويل؟",
+   "image": "/lessons/photos/water-bottles.jpg"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "جرّبْ قبلَ الشرح: 10 عبوّات، في كلٍّ منها 0.75 L."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "decin",
+    "prompt": "كم لتراً سعةُ الصندوق؟",
+    "answer": "7.5",
+    "explain": "0.75 × 10 = 7.5",
+    "id": "g5ma2-u6l7-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: الفاصلةُ تقفز",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "عند الضربِ في 10 و100 و1000 لا تتغيّرُ الأرقام، بل تتغيّرُ منازلُها: كلُّ رقمٍ ينتقلُ إلى منزلةٍ أكبر، فتبدو الفاصلةُ كأنّها قفزت إلى اليمين.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦0.75 × 10 = 7.5⁩",
+      "kick": "السؤال الكبير",
+      "sub": "الضربُ والقسمةُ على 10 و100 و1000",
+      "src": "/lessons/photos/water-bottles.jpg"
+     },
+     "id": "fm-g5-math-t2-u6-07-multiply-divide-10-01"
+    },
+    {
+     "set": "studio",
+     "say": "عند ضربِ عددٍ عشريٍّ في 10: أحرّكُ الفاصلةَ العشريّةَ منزلةً واحدةً إلى اليمين بعددِ أصفارِ العدد 10. وفي 100: منزلتين إلى اليمين. وفي 1000: 3 منازل إلى اليمين.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦8.597 × 10 = 85.97⁩",
+       "⁦8.597 × 100 = 859.7⁩",
+       "⁦8.597 × 1000 = 8597⁩"
+      ],
+      "title": "أتعلّم"
+     },
+     "id": "fm-g5-math-t2-u6-07-multiply-divide-10-02"
+    },
+    {
+     "set": "studio",
+     "say": "وإذا انتهت المنازلُ العشريّةُ في العددِ العشريّ عند ضربِه في 10 أو 100 أو 1000، فأضعُ صفراً أو أكثرَ عن يمينِ آخرِ رقمٍ ليتمَّ العددُ المطلوبُ من المنازل. مثلاً: 4.1 × 100 = 410؛ تحرّكت الفاصلةُ منزلةً، فأضفتُ صفراً للمنزلةِ الثانية.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦4.1 × 100 = 410⁩",
+       "منزلةٌ واحدةٌ متبقّية + صفر"
+      ],
+      "title": "أتعلّم",
+      "hl": [
+       0
+      ]
+     },
+     "id": "fm-g5-math-t2-u6-07-multiply-divide-10-03"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 1: أجدُ 2.451 × 10. في لوحةِ المنازل، ينتقلُ كلُّ رقمٍ منزلةً واحدةً إلى اليسار، فيصبحُ 2 في العشرات و4 في الآحاد: 2.451 × 10 = 24.51.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "work",
+      "rows": [
+       {
+        "e": "2.451 × 10",
+        "n": "صفرٌ واحد ← منزلةٌ واحدة"
+       },
+       {
+        "e": "= 24.51",
+        "n": "الفاصلةُ إلى اليمين",
+        "hl": true
+       }
+      ]
+     },
+     "dur": 10,
+     "id": "fm-g5-math-t2-u6-07-multiply-divide-10-04"
+    },
+    {
+     "set": "studio",
+     "say": "و7.14 × 100: صفران، فأحرّكُ الفاصلةَ منزلتين إلى اليمين: 7.14 × 100 = 714.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "work",
+      "rows": [
+       {
+        "e": "7.14 × 100",
+        "n": "صفران ← منزلتان"
+       },
+       {
+        "e": "= 714",
+        "hl": true
+       }
+      ]
+     },
+     "stop": {
+      "type": "number",
+      "prompt": "أجدُ ناتجَ 17.23 × 100:",
+      "answer": 1723,
+      "id": "g5ma2-u6l7-film2"
+     },
+     "dur": 9,
+     "id": "fm-g5-math-t2-u6-07-multiply-divide-10-05"
+    },
+    {
+     "set": "studio",
+     "say": "و0.45 × 1000: ثلاثةُ أصفار، والعددُ فيه منزلتان عشريّتان فقط، فأضيفُ صفراً: 0.45 × 1000 = 450.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "work",
+      "rows": [
+       {
+        "e": "0.45 × 1000",
+        "n": "3 منازل، وفيه منزلتان"
+       },
+       {
+        "e": "= 450",
+        "n": "أضيفُ صفراً",
+        "hl": true
+       }
+      ]
+     },
+     "dur": 9,
+     "id": "fm-g5-math-t2-u6-07-multiply-divide-10-06"
+    },
+    {
+     "set": "studio",
+     "say": "وعند قسمةِ عددٍ عشريٍّ على 10: أحرّكُ الفاصلةَ العشريّةَ منزلةً واحدةً إلى اليسار. وعلى 100: منزلتين إلى اليسار. وعلى 1000: 3 منازل إلى اليسار، وأضيفُ أصفاراً عن يسارِ العددِ عند الحاجة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦752.3 ÷ 10 = 75.23⁩",
+       "⁦752.3 ÷ 100 = 7.523⁩",
+       "⁦752 ÷ 1000 = 0.752⁩"
+      ],
+      "title": "القسمة"
+     },
+     "id": "fm-g5-math-t2-u6-07-multiply-divide-10-07"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 2: أجدُ 12.5 ÷ 100. صفران، فأحرّكُ الفاصلةَ منزلتين إلى اليسار. ليس أمامَ 1 إلّا منزلةٌ واحدة، فأضيفُ صفراً: 12.5 ÷ 100 = 0.125. و14.87 ÷ 10 = 1.487.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "work",
+      "rows": [
+       {
+        "e": "12.5 ÷ 100 = 0.125",
+        "n": "منزلتان إلى اليسار"
+       },
+       {
+        "e": "14.87 ÷ 10 = 1.487",
+        "n": "منزلةٌ إلى اليسار",
+        "hl": true
+       }
+      ]
+     },
+     "stop": {
+      "type": "decin",
+      "prompt": "أجدُ ناتجَ 35.2 ÷ 100:",
+      "answer": "0.352",
+      "id": "g5ma2-u6l7-film3"
+     },
+     "dur": 12,
+     "id": "fm-g5-math-t2-u6-07-multiply-divide-10-08"
+    },
+    {
+     "set": "studio",
+     "say": "لماذا تنجحُ هذه الطريقة؟ لأنّ الضربَ في 10 يجعلُ كلَّ جزءٍ من عشرةٍ واحداً صحيحاً، وكلَّ جزءٍ من مئةٍ جزءاً من عشرة: فكلُّ رقمٍ يصعدُ منزلة. والقسمةُ على 10 عكسُ ذلك: كلُّ رقمٍ ينزلُ منزلة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tpv",
+      "n": "2.451",
+      "m": "24.51"
+     },
+     "stop": {
+      "type": "decin",
+      "prompt": "أجدُ ناتجَ 7984 ÷ 1000:",
+      "answer": "7.984",
+      "id": "g5ma2-u6l7-film4"
+     },
+     "dur": 11,
+     "id": "fm-g5-math-t2-u6-07-multiply-divide-10-09"
+    },
+    {
+     "set": "studio",
+     "say": "الخلاصة: × 10 أو 100 أو 1000: الفاصلةُ إلى اليمين بعددِ الأصفار، وأضيفُ أصفاراً إذا نقصت المنازل. ÷ 10 أو 100 أو 1000: الفاصلةُ إلى اليسار بعددِ الأصفار، وأضيفُ أصفاراً عن اليسار. الضربُ يكبّرُ العدد، والقسمةُ تصغّرُه.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "① × : الفاصلةُ يميناً",
+       "② ÷ : الفاصلةُ يساراً",
+       "③ عددُ المنازل = عددُ الأصفار",
+       "④ أصفارٌ عند الحاجة"
+      ],
+      "title": "الخلاصة"
+     },
+     "id": "fm-g5-math-t2-u6-07-multiply-divide-10-10"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: مصنعُ العبوّات",
+   "crew": "c",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "كل كرتونة فيها 100 علبة، وكل علبة 0.25 كيلو. كم كيلو الكرتونة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "id": "lf-g5-math-t2-u6-07-multiply-divide-10-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "0.25 × 100… بحرّك الفاصلة منزلتين لليمين: 25 كيلو.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📦",
+      "t": "⁦0.25 × 100 = 25⁩"
+     },
+     "id": "lf-g5-math-t2-u6-07-multiply-divide-10-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "وإذا وزعنا 7.5 لتر زيت على 10 عبوات بالتساوي؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "decin",
+      "prompt": "7.5 ÷ 10 =",
+      "answer": "0.75",
+      "id": "g5ma2-u6l7-life5"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "id": "lf-g5-math-t2-u6-07-multiply-divide-10-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "صح، كل عبوة 0.75 لتر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "id": "lf-g5-math-t2-u6-07-multiply-divide-10-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "مهندس الإنتاج بيحسب كميات آلاف العبوات بالضرب في 10 و100 و1000.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/water-bottles.jpg",
+      "cap": "خطوطُ الإنتاج",
+      "credit": "Silar · CC BY-SA 4.0 · Wikimedia Commons"
+     },
+     "id": "lf-g5-math-t2-u6-07-multiply-divide-10-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "والصرّاف بيحوّل الدنانير لقروش وفلوس بالضرب في 100 و1000.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/trading-room.jpg",
+      "cap": "الدينارُ = 100 قرش = 1000 فلس",
+      "credit": "Eustress · CC BY-SA 3.0 · Wikimedia Commons"
+     },
+     "id": "lf-g5-math-t2-u6-07-multiply-divide-10-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أجدُ ناتجَ الضربِ في كلٍّ ممّا يأتي."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "122.1 × 1000",
+    "answer": 122100,
+    "id": "g5ma2-u6l7-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "8.8 × 10",
+    "answer": 88,
+    "id": "g5ma2-u6l7-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "0.62 × 100",
+    "answer": 62,
+    "id": "g5ma2-u6l7-a8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "0.27 × 1000",
+    "answer": 270,
+    "id": "g5ma2-u6l7-a9"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أجدُ ناتجَ القسمةِ في كلٍّ ممّا يأتي."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "decin",
+    "prompt": "153.7 ÷ 10",
+    "answer": "15.37",
+    "id": "g5ma2-u6l7-a10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "decin",
+    "prompt": "72.1 ÷ 100",
+    "answer": "0.721",
+    "id": "g5ma2-u6l7-a11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "decin",
+    "prompt": "728.4 ÷ 100",
+    "answer": "7.284",
+    "id": "g5ma2-u6l7-a12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "decin",
+    "prompt": "4629 ÷ 1000",
+    "answer": "4.629",
+    "id": "g5ma2-u6l7-a13"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أضعُ العددَ المناسبَ في المربّع ليكونَ الناتجُ صحيحاً."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "5176 = □ × 51.76",
+    "options": [
+     {
+      "text": "100"
+     },
+     {
+      "text": "10"
+     },
+     {
+      "text": "1000"
+     }
+    ],
+    "answer": 0,
+    "id": "g5ma2-u6l7-a14"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "76.2 = □ × 0.762",
+    "options": [
+     {
+      "text": "100"
+     },
+     {
+      "text": "10"
+     },
+     {
+      "text": "1000"
+     }
+    ],
+    "answer": 0,
+    "id": "g5ma2-u6l7-a15"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "432.31 = □ × 43.231",
+    "options": [
+     {
+      "text": "10"
+     },
+     {
+      "text": "100"
+     },
+     {
+      "text": "1000"
+     }
+    ],
+    "answer": 0,
+    "id": "g5ma2-u6l7-a16"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "83300 = □ × 83.3",
+    "options": [
+     {
+      "text": "1000"
+     },
+     {
+      "text": "100"
+     },
+     {
+      "text": "10"
+     }
+    ],
+    "answer": 0,
+    "id": "g5ma2-u6l7-a17"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أصلُ كلَّ عمليّةِ ضربٍ أو قسمةٍ بالناتجِ المناسب:",
+    "pairs": [
+     [
+      "200 ÷ 10",
+      "20"
+     ],
+     [
+      "2 ÷ 10",
+      "0.2"
+     ],
+     [
+      "0.2 × 10",
+      "2"
+     ],
+     [
+      "0.2 ÷ 10",
+      "0.02"
+     ],
+     [
+      "2 ÷ 1000",
+      "0.002"
+     ]
+    ],
+    "id": "g5ma2-u6l7-b18"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أكتشفُ الخطأ: في الشكل، العددُ 78 في الوسط، وحولَه نواتجُ عمليّات. أضعُ ✓ أمامَ الصحيح، و✗ أمامَ غيرِ الصحيح."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "78 × 10 = 78.0",
+    "answer": false,
+    "explain": "78 × 10 = 780",
+    "id": "g5ma2-u6l7-b19"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "78 ÷ 100 = 0.78",
+    "answer": true,
+    "id": "g5ma2-u6l7-b20"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "78 × 100 = 7800",
+    "answer": true,
+    "id": "g5ma2-u6l7-b21"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "78 ÷ 1000 = 0.78",
+    "answer": false,
+    "explain": "78 ÷ 1000 = 0.078",
+    "id": "g5ma2-u6l7-b22"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "78 ÷ 10 = 7.8",
+    "answer": true,
+    "id": "g5ma2-u6l7-b23"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "78 × 1000 = 78000",
+    "answer": true,
+    "id": "g5ma2-u6l7-b24"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "تحدٍّ: أستعملُ الجدولَ لكتابةِ جملِ الضربِ والقسمةِ التي يكونُ الناتجُ فيها 7: أختارُ عدداً من العمود A (0.7، 7، 70، 700، 7000)، وعمليّةً (× أو ÷) من العمود B، والعددَ الثاني من العمود C (0.1، 1، 10، 100، 1000)."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ الجملِ ناتجُها 7؟",
+    "options": [
+     {
+      "text": "0.7 × 10"
+     },
+     {
+      "text": "70 × 10"
+     },
+     {
+      "text": "700 ÷ 10"
+     },
+     {
+      "text": "7000 ÷ 100"
+     }
+    ],
+    "answer": 0,
+    "id": "g5ma2-u6l7-c25"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "وأيضاً:",
+    "options": [
+     {
+      "text": "7000 ÷ 1000"
+     },
+     {
+      "text": "700 × 100"
+     },
+     {
+      "text": "0.7 ÷ 10"
+     },
+     {
+      "text": "70 ÷ 100"
+     }
+    ],
+    "answer": 0,
+    "id": "g5ma2-u6l7-c26"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "وأيضاً:",
+    "options": [
+     {
+      "text": "700 ÷ 100"
+     },
+     {
+      "text": "7 × 10"
+     },
+     {
+      "text": "0.7 × 100"
+     },
+     {
+      "text": "7000 ÷ 10"
+     }
+    ],
+    "answer": 0,
+    "id": "g5ma2-u6l7-c27"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أتحدّث: أشرحُ كيف أضربُ كسراً عشريّاً في 10 أو 100 أو 1000، وكيف أقسمُه عليه.",
+    "options": [
+     {
+      "text": "الضرب: الفاصلةُ يميناً بعددِ الأصفار، والقسمة: يساراً بعددِ الأصفار"
+     },
+     {
+      "text": "الضرب: يساراً، والقسمة: يميناً"
+     },
+     {
+      "text": "أضيفُ أصفاراً في آخرِ العددِ دائماً"
+     }
+    ],
+    "answer": 0,
+    "id": "g5ma2-u6l7-c28"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "number",
+     "prompt": "3.06 × 100 =",
+     "answer": 306,
+     "id": "g5ma2-u6l7-q29"
+    },
+    {
+     "type": "decin",
+     "prompt": "45 ÷ 1000 =",
+     "answer": "0.045",
+     "id": "g5ma2-u6l7-q30"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "6.2 × 10 = 6.20",
+     "answer": false,
+     "id": "g5ma2-u6l7-q31"
+    }
+   ]
+  }
+ ]
+}
