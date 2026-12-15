@@ -290,6 +290,10 @@ class Lesson:
             self.steps.append(dict(type="question", q=self._id(dict(it), tag)))
             pending, first = None, False
 
+    def add(self, step):
+        """a raw step (e.g. the Quran reader {"type": "quran", …}) appended as it is"""
+        self.steps.append(step)
+
     def quiz(self, qs, title="اختبارُ الدرس"):
         self.steps.append(dict(type="quiz", title=title, questions=[self._id(dict(q), "q") for q in qs], pass_=None))
         self.steps[-1].pop("pass_")

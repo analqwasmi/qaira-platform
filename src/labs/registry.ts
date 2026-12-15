@@ -187,6 +187,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g5-islamic-t1", format: "lesson", title: { ar: "التربية الإسلامية · الصف الخامس · الفصل الأول", en: "Grade 5 Islamic Education · Term 1" }, subject: { ar: "تربية إسلامية", en: "Islamic Education" },
+    grades: { ar: "الصف الخامس", en: "Grade 5" }, minutes: 900,
+    summary: { ar: "كتاب التربية الإسلامية للصف الخامس، الفصل الأول، بأسلوب الصفوف العليا: سؤال كبير، ثمّ «جرّب قبل أن تتعلّم»، ثمّ فيلم وثائقيّ يشرح كلّ نقاط الدرس كما في الكتاب (مع ذكر مواضع الآيات ومعانيها)، ثمّ فيلم «من حياتنا العمليّة»، ثمّ ثلاثة مستويات إتقان، ثمّ اختبار الدرس.", en: "Grade 5 Islamic education, term 1, in the upper-grades style: a big question, a try-first task, a documentary film covering every point of the book (verse references and meanings), a real-life film, three mastery levels and a quiz." },
+    objectives: [{ ar: "الرسم القرآنيّ، وفضائل قراءة القرآن، وسورة الواقعة (1–26)، ونبيّ الله نوح عليه السلام", en: "Quranic script, the virtues of reading the Quran, al-Waqi'a 1–26, Prophet Nuh" }, { ar: "آية الكرسيّ، والسيّدة عائشة، والنون الساكنة والتنوين، والصيام والتراويح", en: "Ayat al-Kursi, Aisha, nun sakina and tanween, fasting and tarawih" }, { ar: "سورة الهمزة، والهجرة إلى الحبشة، والإظهار، والرفق بالحيوان", en: "Al-Humaza, the migration to Abyssinia, izhar, kindness to animals" }, { ar: "الشكر، واسم الله المعطي، والإدغام، وبرّ الوالدين، والسيّدة بلقيس", en: "Gratitude, al-Mu'ti, idgham, honouring parents, the Queen of Sheba" }],
+    sample: true,
+  },
+  {
     slug: "g8-islamic-t1", format: "lesson", title: { ar: "التربية الإسلامية · الصف الثامن · الفصل الأول", en: "Grade 8 Islamic Education · Term 1" }, subject: { ar: "تربية إسلامية", en: "Islamic Education" },
     grades: { ar: "الصف الثامن", en: "Grade 8" }, minutes: 1080,
     summary: { ar: "كتاب التربية الإسلامية للصف الثامن، الفصل الأول، بأسلوب الصفوف العليا: كلّ درس يبدأ بسؤال كبير، ثمّ «جرّب قبل أن تتعلّم»، ثمّ فيلم وثائقيّ يشرح كلّ نقاط الدرس كما في الكتاب (مع ذكر مواضع الآيات ومعانيها)، ثمّ فيلم «من حياتنا العمليّة»، ثمّ ثلاثة مستويات إتقان، ثمّ اختبار الدرس.", en: "Grade 8 Islamic education, term 1, in the upper-grades style: a big question, a try-first task, a documentary film covering every point of the book (verse references and meanings), a real-life film, three mastery levels and a quiz." },
