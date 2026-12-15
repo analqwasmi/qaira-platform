@@ -43,8 +43,8 @@ PHOTOS = os.path.join(ROOT, "public/lessons/photos")
 
 # ---------------------------------------------------------------- film shots (documentary, narrator only)
 _AR = re.compile(r"[\u0600-\u06FF]")
-_NUM = r"\(?[0-9][0-9,.]*\)?°?"
-_RUN = re.compile(_NUM + r"(?:\s*[+\-−×÷=<>≈≤≥]\s*(?:" + _NUM + r"|[?؟]))+")
+_NUM = r"\(?√?[0-9][0-9,.]*[²³]?\)?°?"
+_RUN = re.compile(_NUM + r"(?:\s*[+\-−×÷=<>≈≤≥≠]\s*(?:" + _NUM + r"|[?؟]))+")
 
 
 def iso(text):

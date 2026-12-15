@@ -13,6 +13,13 @@ import L8 from "../../../content/grade5-math-t1/u2-03-multiply.json";
 import L9 from "../../../content/grade5-math-t1/u2-04-estimate-div.json";
 import L10 from "../../../content/grade5-math-t1/u2-05-divide.json";
 import L11 from "../../../content/grade5-math-t1/u2-06-unit-test.json";
+import L12 from "../../../content/grade5-math-t1/u3-01-divisibility.json";
+import L13 from "../../../content/grade5-math-t1/u3-02-common-factors.json";
+import L14 from "../../../content/grade5-math-t1/u3-03-prime-factors.json";
+import L15 from "../../../content/grade5-math-t1/u3-04-gcf.json";
+import L16 from "../../../content/grade5-math-t1/u3-05-lcm.json";
+import L17 from "../../../content/grade5-math-t1/u3-06-squares.json";
+import L18 from "../../../content/grade5-math-t1/u3-07-unit-test.json";
 export const G5MA_T1: BookLesson[] = [
   { unit: 1, unitTitle: "الأعداد: جمعها وطرحها", no: 1, title: "القيمة المنزلية ضمن الملايين", slug: "u1-01-millions", pages: "8–11", summary: "دورة الملايين، والقيمة المنزليّة لكلّ رقم في عدد ضمن الملايين، وكتابة العدد بالصيغ القياسيّة واللفظيّة والتحليليّة.", lesson: L0 as unknown as Lesson },
   { unit: 1, unitTitle: "الأعداد: جمعها وطرحها", no: 2, title: "مقارنة الأعداد وترتيبها", slug: "u1-02-compare", pages: "12–15", summary: "مقارنة الأعداد ضمن الملايين باستعمال القيمة المنزليّة والرموز > و < و =، وترتيبها تصاعديّاً وتنازليّاً.", lesson: L1 as unknown as Lesson },
@@ -26,4 +33,11 @@ export const G5MA_T1: BookLesson[] = [
   { unit: 2, unitTitle: "الضرب والقسمة", no: 4, title: "تقدير ناتج القسمة", slug: "u2-04-estimate-div", pages: "42–44", summary: "تقدير ناتج قسمة الأعداد الكلّيّة باستعمال الأعداد المتناغمة (اختيار زوج قريب يسهل قسمته ذهنيّاً)، وبالتقريب إلى أعلى منزلة، ومقارنة نواتج القسمة بالتقدير.", lesson: L9 as unknown as Lesson },
   { unit: 2, unitTitle: "الضرب والقسمة", no: 5, title: "قسمة الأعداد", slug: "u2-05-divide", pages: "45–49", summary: "القسمة الطويلة لعدد كلّيّ من 3 منازل على الأكثر على عدد من منزلة واحدة أو منزلتين، وباقي القسمة وتفسير معناه في المسائل، والتحقّق من صحّة الحلّ بالضرب وإضافة الباقي.", lesson: L10 as unknown as Lesson },
   { unit: 2, unitTitle: "الضرب والقسمة", no: 6, title: "اختبار نهاية الوحدة ومشروعها", slug: "u2-06-unit-test", pages: "29، 50–51", summary: "مراجعة شاملة للوحدة: الضرب الذهنيّ، تقدير نواتج الضرب والقسمة، خوارزميّة الضرب، القسمة الطويلة والباقي؛ مع مشروع الوحدة: طريقة الخطوط وطريقة الشبكة في الضرب.", lesson: L11 as unknown as Lesson },
+  { unit: 3, unitTitle: "خصائص الأعداد", no: 1, title: "قابلية القسمة على 4، 6، 9", slug: "u3-01-divisibility", pages: "54–56", summary: "قواعد قابليّة القسمة على 4 (العدد المكوّن من رقمَي الآحاد والعشرات)، وعلى 6 (يقبل القسمة على 2 و3 معاً)، وعلى 9 (مجموع الأرقام)، مع تذكّر قواعد 2 و3 و5 و10، واستعمالها في مواقف حياتيّة.", lesson: L12 as unknown as Lesson },
+  { unit: 3, unitTitle: "خصائص الأعداد", no: 2, title: "نشاط مفاهيمي: العوامل المشتركة", slug: "u3-02-common-factors", pages: "57", summary: "إيجاد العوامل المشتركة بين عددين أو أكثر باستعمال شكل (فِن): عوامل كلّ عدد في دائرة، والعوامل المشتركة في منطقة التداخل.", lesson: L13 as unknown as Lesson },
+  { unit: 3, unitTitle: "خصائص الأعداد", no: 3, title: "تحليل العدد إلى عوامله الأولية", slug: "u3-03-prime-factors", pages: "58–60", summary: "كتابة العدد غير الأوّليّ على صورة حاصل ضرب أعداد أوّليّة (التحليل إلى العوامل الأوّليّة) باستعمال شجرة العوامل وبطريقة القسمة المتكرّرة.", lesson: L14 as unknown as Lesson },
+  { unit: 3, unitTitle: "خصائص الأعداد", no: 4, title: "العامل المشترك الأكبر", slug: "u3-04-gcf", pages: "60–63", summary: "العوامل المشتركة بين عددين، وأكبرها: العامل المشترك الأكبر (ع.م.أ)، وإيجاده بكتابة العوامل وبالتحليل إلى العوامل الأوّليّة، وتطبيقه في مسائل التوزيع والتقطيع.", lesson: L15 as unknown as Lesson },
+  { unit: 3, unitTitle: "خصائص الأعداد", no: 5, title: "المضاعف المشترك الأصغر", slug: "u3-05-lcm", pages: "64–67", summary: "مضاعفات العدد الكلّيّ، والمضاعفات المشتركة، والمضاعف المشترك الأصغر (م.م.أ) لعددين بكتابة المضاعفات وبالتحليل إلى العوامل الأوّليّة، وتطبيقه في مسائل التكرار والالتقاء.", lesson: L16 as unknown as Lesson },
+  { unit: 3, unitTitle: "خصائص الأعداد", no: 6, title: "مربع العدد والجذر التربيعي", slug: "u3-06-squares", pages: "68–71", summary: "مربّع العدد (ناتج ضرب العدد في نفسه) ورمزه، والمربّع الكامل، والجذر التربيعيّ للمربّع الكامل ورمزه √، وتطبيقهما في مساحات المربّعات.", lesson: L17 as unknown as Lesson },
+  { unit: 3, unitTitle: "خصائص الأعداد", no: 7, title: "اختبار نهاية الوحدة ومشروعها", slug: "u3-07-unit-test", pages: "53، 72–73", summary: "مراجعة شاملة للوحدة: قابليّة القسمة، التحليل إلى العوامل الأوّليّة، (ع.م.أ)، (م.م.أ)، المربّعات والجذور؛ مع مشروع الوحدة: سلّم مربّعات الأعداد.", lesson: L18 as unknown as Lesson },
 ];

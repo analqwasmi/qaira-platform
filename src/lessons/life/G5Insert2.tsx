@@ -6,15 +6,27 @@
  *  - colmul: the multiplication algorithm in columns: one partial product per digit of the multiplier, worked from the
  *           ones, with the carried digits written above and the placeholder zeros in red, then the partial products added.
  *  - lattice: the lattice (grid) method of multiplication: every pair of digits multiplied into a split cell (tens over
- *           the diagonal, ones under it), then the diagonals added from the bottom right, carrying as we go. */
+ *           the diagonal, ones under it), then the diagonals added from the bottom right, carrying as we go.
+ *  - factree: a factor tree: the number splits into two factors, branch after branch, until every leaf is a prime
+ *           (circled), then the prime factorisation is written underneath. tree = [n, left, right], a leaf is a number.
+ *  - ladder: prime factorisation by repeated division: divide by a prime, write the quotient under the number, until
+ *           the quotient is 1; the primes down the side are the factors.
+ *  - sqgrid: square numbers as squares of unit tiles (1 × 1, 2 × 2, 3 × 3 …) growing one after another, each with its
+ *           sentence n × n = n²; root = true turns it round: from the area back to the side (√n² = n).
+ *  - mtable: the multiplication table 1–n with the perfect squares lighting up down its diagonal. */
 import { Tx, Panel, ease } from "./G5Insert";
 
 export type G5Prop2 =
   | { kind: "dbl"; n: number; a: number; b: number; op: "×2" | "÷2"; ra: number; rb: number; res: number; cap?: string }
   | { kind: "work"; rows: { e: string; n?: string; hl?: boolean }[]; title?: string }
   | { kind: "colmul"; a: number; b: number; note?: string }
-  | { kind: "lattice"; a: number; b: number };
-export const G5_KINDS2 = ["dbl", "work", "colmul", "lattice"];
+  | { kind: "lattice"; a: number; b: number }
+  | { kind: "factree"; tree: FTree; note?: string }
+  | { kind: "ladder"; n: number; primes?: number[] }
+  | { kind: "sqgrid"; ns: number[]; root?: boolean; unit?: string }
+  | { kind: "mtable"; n?: number; diag?: boolean };
+export type FTree = number | [number, FTree, FTree];
+export const G5_KINDS2 = ["dbl", "work", "colmul", "lattice", "factree", "ladder", "sqgrid", "mtable"];
 
 const GREEN = "#3fb68b", RED = "#ef6b6b", GOLD = "#ffd27a";
 
@@ -183,7 +195,141 @@ function Lattice({ p, t, dur }: { p: Extract<G5Prop2, { kind: "lattice" }>; t: n
   );
 }
 
+const isPrime = (n: number) => { if (n < 2) return false; for (let d = 2; d * d <= n; d++) if (n % d === 0) return false; return true; };
+
+function FTreeView({ p, t, dur }: { p: Extract<G5Prop2, { kind: "factree" }>; t: number; dur: number }) {
+  // lay the tree out: depth by depth, leaves spread evenly; a node appears when its depth is reached
+  type Node = { v: number; d: number; x: number; kids: Node[] };
+  let leaf = 0;
+  const build = (tr: FTree, d: number): Node => {
+    if (typeof tr === "number") return { v: tr, d, x: leaf++, kids: [] };
+    const a = build(tr[1], d + 1), b = build(tr[2], d + 1);
+    return { v: tr[0], d, x: (a.x + b.x) / 2, kids: [a, b] };
+  };
+  const root = build(p.tree, 0);
+  const all: Node[] = [], walk = (n: Node) => { all.push(n); n.kids.forEach(walk); };
+  walk(root);
+  const depth = Math.max(...all.map((n) => n.d)), leaves = leaf;
+  const gx = Math.min(230, 1100 / Math.max(1, leaves - 1)), gy = Math.min(120, 380 / Math.max(1, depth));
+  const X = (n: Node) => 800 + (n.x - (leaves - 1) / 2) * gx, Y = (n: Node) => 175 + n.d * gy;
+  const step = Math.max(1.2, (dur * 0.7) / (depth + 1));
+  const primes = all.filter((n) => !n.kids.length).map((n) => n.v).sort((a, b) => a - b);
+  const endO = ease((t - 1 - (depth + 1) * step) / 0.6);
+  return (
+    <g>
+      <Panel x={160} y={110} w={1280} h={depth * gy + 230 + (p.note ? 40 : 0)} />
+      {all.map((n, i) => n.kids.map((k, j) => {
+        const o = ease((t - 0.6 - k.d * step) / 0.5);
+        return <line key={`${i}-${j}`} x1={X(n)} y1={Y(n) + 34} x2={X(n) + (X(k) - X(n)) * o} y2={Y(n) + 34 + (Y(k) - 34 - Y(n) - 34) * o} stroke="#cbd5e1" strokeWidth="4" opacity={o} />;
+      }))}
+      {all.map((n, i) => {
+        const o = ease((t - 0.6 - n.d * step - 0.3) / 0.5), prime = isPrime(n.v) && !n.kids.length;
+        return (
+          <g key={i} opacity={n.d === 0 ? 1 : o}>
+            {prime
+              ? <circle cx={X(n)} cy={Y(n)} r={36} fill="#0f1d33" stroke={RED} strokeWidth="5" />
+              : <rect x={X(n) - 52} y={Y(n) - 32} width={104} height={64} rx="16" fill={GREEN} />}
+            <Tx x={X(n)} y={Y(n) + 2} s={38} w={900} c={prime ? "#f1f5f9" : "#06231a"} ltr>{n.v}</Tx>
+          </g>
+        );
+      })}
+      <Tx x={800} y={175 + depth * gy + 92} s={50} w={900} c={GOLD} o={endO} ltr>{`${root.v} = ${primes.join(" × ")}`}</Tx>
+      {p.note && <Tx x={800} y={175 + depth * gy + 150} s={30} c="#7ee0b8" o={endO}>{p.note}</Tx>}
+    </g>
+  );
+}
+
+function Ladder({ p, t, dur }: { p: Extract<G5Prop2, { kind: "ladder" }>; t: number; dur: number }) {
+  const rows: { d: number; n: number }[] = [];
+  let n = p.n, i = 0;
+  const pr = p.primes ? [...p.primes] : [];
+  while (n > 1 && i < 12) {
+    const d = pr.length ? pr.shift()! : (() => { for (let q = 2; q <= n; q++) if (n % q === 0 && isPrime(q)) return q; return n; })();
+    rows.push({ d, n }); n = n / d; i++;
+  }
+  const R = rows.length, H = Math.min(78, 400 / (R + 1)), x = 800, top = 170;
+  const step = Math.max(1, (dur * 0.75) / (R + 1));
+  const endO = ease((t - 1 - R * step) / 0.5);
+  return (
+    <g>
+      <Panel x={420} y={top - 50} w={760} h={(R + 1) * H + 150} />
+      <line x1={x} y1={top - 20} x2={x} y2={top + (R + 0.5) * H} stroke="#f1f5f9" strokeWidth="4" />
+      {rows.map((r, k) => {
+        const o = ease((t - 0.6 - k * step) / 0.5);
+        return (
+          <g key={k}>
+            <Tx x={x + 90} y={top + k * H + H / 2 - 10} s={44} w={900} ltr>{r.n}</Tx>
+            <g opacity={o}>
+              <Tx x={x - 70} y={top + k * H + H / 2 - 10} s={44} w={900} c={RED} ltr>{r.d}</Tx>
+              <line x1={x - 140} y1={top + (k + 1) * H - 10} x2={x + 180} y2={top + (k + 1) * H - 10} stroke="#f1f5f9" strokeOpacity=".5" strokeWidth="3" />
+              <Tx x={x + 250} y={top + k * H + H - 10} s={30} c={GOLD} ltr>{`÷${r.d}`}</Tx>
+            </g>
+          </g>
+        );
+      })}
+      <Tx x={x + 90} y={top + R * H + H / 2 - 10} s={44} w={900} o={ease((t - 0.6 - (R - 1) * step - 0.4) / 0.5)} ltr>1</Tx>
+      <Tx x={800} y={top + (R + 1) * H + 40} s={48} w={900} c={GOLD} o={endO} ltr>{`${p.n} = ${rows.map((r) => r.d).join(" × ")}`}</Tx>
+    </g>
+  );
+}
+
+function SqGrid({ p, t, dur }: { p: Extract<G5Prop2, { kind: "sqgrid" }>; t: number; dur: number }) {
+  const ns = p.ns, max = Math.max(...ns), cell = Math.min(46, 320 / max, 1200 / ns.reduce((a, n) => a + n + 1.6, 0));
+  const widths = ns.map((n) => n * cell), gap = Math.min(110, (1300 - widths.reduce((a, b) => a + b, 0)) / Math.max(1, ns.length - 1));
+  const total = widths.reduce((a, b) => a + b, 0) + gap * (ns.length - 1);
+  const base = 470, step = Math.max(1.2, (dur * 0.8) / ns.length);
+  let x = 800 + total / 2;
+  const COLS = ["#3fb68b", "#4fa8ff", "#ec6fa0", "#f5b041", "#a78bfa", "#ef6b6b"];
+  return (
+    <g>
+      <Panel x={110} y={130} w={1380} h={500} />
+      {ns.map((n, i) => {
+        x -= widths[i]; const x0 = x; x -= gap;
+        const o = ease((t - 0.5 - i * step) / 0.6), k = Math.floor(clampN((t - 0.5 - i * step) / (step * 0.6)) * n * n);
+        const c = COLS[i % COLS.length];
+        return (
+          <g key={i} opacity={o}>
+            {Array.from({ length: n * n }, (_, q) => (
+              <rect key={q} x={x0 + (q % n) * cell + 2} y={base - n * cell + Math.floor(q / n) * cell + 2} width={cell - 4} height={cell - 4} rx="4" fill={c} opacity={q < k || p.root ? 0.9 : 0.15} />
+            ))}
+            <Tx x={x0 + widths[i] / 2} y={base - n * cell - 34} s={34} w={900} c={GOLD} ltr>{p.root ? `${n * n}${p.unit ?? ""}` : `${n * n}`}</Tx>
+            <Tx x={x0 + widths[i] / 2} y={base + 46} s={Math.min(34, 60 + widths[i] / 6)} w={800} ltr>{p.root ? `√${n * n} = ${n}` : `${n} × ${n}`}</Tx>
+            <Tx x={x0 + widths[i] / 2} y={base + 96} s={30} w={800} c="#7ee0b8" ltr>{p.root ? `${n} × ${n} = ${n * n}` : `${n}² = ${n * n}`}</Tx>
+          </g>
+        );
+      })}
+    </g>
+  );
+}
+const clampN = (v: number) => Math.max(0, Math.min(1, v));
+
+function MTable({ p, t, dur }: { p: Extract<G5Prop2, { kind: "mtable" }>; t: number; dur: number }) {
+  const n = p.n ?? 10, S = Math.min(44, 470 / (n + 1)), x0 = 800 - ((n + 1) * S) / 2, y0 = 150;
+  const step = Math.max(0.4, (dur * 0.7 - 1.5) / n);
+  return (
+    <g>
+      <Panel x={x0 - 30} y={y0 - 25} w={(n + 1) * S + 60} h={(n + 1) * S + 50} />
+      {Array.from({ length: (n + 1) * (n + 1) }, (_, q) => {
+        const r = Math.floor(q / (n + 1)), c = q % (n + 1);
+        const head = r === 0 || c === 0, diag = r === c && r > 0;
+        const on = diag && p.diag !== false && t > 1.2 + (r - 1) * step;
+        const v = r === 0 && c === 0 ? "×" : r === 0 ? c : c === 0 ? r : r * c;
+        return (
+          <g key={q}>
+            <rect x={x0 + c * S} y={y0 + r * S} width={S - 2} height={S - 2} fill={on ? GOLD : head ? "#1f3b5c" : "#0f1d33"} fillOpacity={on ? 0.9 : 0.9} stroke="#ffffff" strokeOpacity=".12" />
+            <Tx x={x0 + c * S + S / 2 - 1} y={y0 + r * S + S / 2} s={S * 0.42} w={head || on ? 900 : 600} c={on ? "#0b1324" : head ? "#7ec8ff" : "#e2e8f0"} ltr>{v}</Tx>
+          </g>
+        );
+      })}
+    </g>
+  );
+}
+
 export function G5Insert2({ p, t, dur }: { p: G5Prop2; t: number; dur: number }) {
+  if (p.kind === "sqgrid") return <SqGrid p={p} t={t} dur={dur} />;
+  if (p.kind === "mtable") return <MTable p={p} t={t} dur={dur} />;
+  if (p.kind === "factree") return <FTreeView p={p} t={t} dur={dur} />;
+  if (p.kind === "ladder") return <Ladder p={p} t={t} dur={dur} />;
   if (p.kind === "lattice") return <Lattice p={p} t={t} dur={dur} />;
   if (p.kind === "dbl") return <Tree p={p} t={t} />;
   if (p.kind === "colmul") return <Colmul p={p} t={t} dur={dur} />;
