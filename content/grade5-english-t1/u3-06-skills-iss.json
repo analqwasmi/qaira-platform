@@ -1,0 +1,804 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Reads an information text and completes sentences with details from it",
+  "Talks about an astronaut's day with will / won't",
+  "Writes a blog post that uses a question to interest the reader"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "تدورُ حولَ الأرضِ مرّةً كلَّ تسعينَ دقيقة: أي إنّ رُوّادَها يرونَ ستّةَ عشرَ شروقاً كلَّ يوم! كيف تبدو الحياةُ هناك؟",
+   "image": "/lessons/photos/iss.jpg"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Before you read:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What do astronauts do on the space station?",
+    "options": [
+     {
+      "text": "experiments and repairs"
+     },
+     {
+      "text": "they go shopping"
+     },
+     {
+      "text": "they swim in the sea"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en1-u3l6-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦Life on the ISS⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "مهاراتُ الوحدة: نقرأُ عن الحياةِ في محطّةِ الفضاءِ الدوليّة، ونستمعُ لرائدةِ فضاء، ونتخيّلُ يومَنا هناك، ونكتبُ مدوّنة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Skills⁩",
+      "kick": "⁦Unit 3⁩",
+      "sub": "⁦read · listen · speak · write⁩"
+     },
+     "id": "fm-g5-english-t1-u3-06-skills-iss-01"
+    },
+    {
+     "set": "studio",
+     "say": "النصّ: ⁦Life on the International Space Station.⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "The International Space Station (ISS) is a satellite. It orbits the Earth once every 90 minutes, travelling at 28,000 kilometres per hour! But it's different from a normal satellite because about ten astronauts live on it.",
+       "The astronauts on the ISS have a lot of jobs to do every day. They do experiments to find out more about space. They use special tools to fix the station, and if they need to fix something outside, they put on their spacesuits and do a spacewalk! When they aren't working, astronauts read and take photos."
+      ],
+      "look": "book",
+      "title": "Life on the International Space Station",
+      "hl": [
+       "satellite",
+       "90",
+       "28,000",
+       "ten",
+       "experiments",
+       "tools",
+       "spacewalk"
+      ],
+      "ltr": true
+     },
+     "nosub": true,
+     "id": "fm-g5-english-t1-u3-06-skills-iss-02"
+    },
+    {
+     "set": "studio",
+     "say": "رائدُ فضاءٍ في نزهةٍ فضائيّة، أي ⁦spacewalk⁩: يلبسُ بدلةَ الفضاءِ ويخرجُ ليُصلحَ شيئاً خارجَ المحطّة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/spacewalk.jpg",
+      "cap": "⁦a spacewalk⁩",
+      "credit": "NASA · Public domain · Wikimedia Commons"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "What do astronauts wear for a spacewalk?",
+      "options": [
+       {
+        "text": "spacesuits"
+       },
+       {
+        "text": "sunglasses"
+       },
+       {
+        "text": "coats"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en1-u3l6-film2"
+     },
+     "id": "fm-g5-english-t1-u3-06-skills-iss-03"
+    },
+    {
+     "set": "studio",
+     "say": "وأمرٌ مهمٌّ جدّاً.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "There's one more important thing for astronauts to do: exercise! People are weightless in space, so their muscles don't work hard and can become very weak. Astronauts need to exercise for two hours a day!"
+      ],
+      "look": "book",
+      "hl": [
+       "exercise",
+       "weightless",
+       "muscles",
+       "weak",
+       "two"
+      ],
+      "ltr": true
+     },
+     "nosub": true,
+     "id": "fm-g5-english-t1-u3-06-skills-iss-04"
+    },
+    {
+     "set": "studio",
+     "say": "لماذا الرياضة؟ لأنّ الجسمَ في الفضاءِ عديمُ الوزن، فلا تتعبُ العضلاتُ فتضعف. لذلك يتمرّنُ الروّادُ ساعتينِ كلَّ يوم.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦🎈 weightless⁩",
+       "⁦💪 muscles become weak⁩",
+       "⁦🏋️ exercise two hours a day⁩"
+      ],
+      "title": "⁦Why exercise?⁩"
+     },
+     "id": "fm-g5-english-t1-u3-06-skills-iss-05"
+    },
+    {
+     "set": "studio",
+     "say": "التحدّث: نتخيّلُ أنّنا روّادُ فضاء، ونستعملُ ⁦will⁩، ⁦won't.⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "I'll get a packet of food.",
+        "hl": [
+         "I'll"
+        ],
+        "m": "سآخذُ كيسَ طعام",
+        "e": "🥫"
+       },
+       {
+        "t": "I'll do experiments every day.",
+        "hl": [
+         "I'll"
+        ],
+        "m": "سأُجري تجارب",
+        "e": "🧪"
+       },
+       {
+        "t": "I won't forget to exercise!",
+        "hl": [
+         "won't"
+        ],
+        "m": "لن أنسى التمرين",
+        "e": "🏋️"
+       }
+      ],
+      "title": "An astronaut's day"
+     },
+     "id": "fm-g5-english-t1-u3-06-skills-iss-06"
+    },
+    {
+     "set": "studio",
+     "say": "مدوّنةُ رائدِ الفضاءِ علي عن الطعام.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "Hi, this is Astronaut Ali! My blog post today is about food. What do astronauts eat?",
+       "In space, we have three meals a day, just like on Earth. But all our food is in bags. You need to add water to some types of food.",
+       "We have a lot of different types of food, but we don't have food with a lot of crumbs, like biscuits or cakes. If we drop crumbs, they float around, and that's a problem!"
+      ],
+      "look": "book",
+      "title": "Astronaut Ali's blog",
+      "hl": [
+       "food",
+       "bags",
+       "water",
+       "crumbs",
+       "float"
+      ],
+      "ltr": true
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Why don't astronauts eat biscuits?",
+      "options": [
+       {
+        "text": "The crumbs float around."
+       },
+       {
+        "text": "Biscuits are too heavy."
+       },
+       {
+        "text": "They don't like biscuits."
+       }
+      ],
+      "answer": 0,
+      "id": "g5en1-u3l6-film3"
+     },
+     "nosub": true,
+     "id": "fm-g5-english-t1-u3-06-skills-iss-07"
+    },
+    {
+     "set": "studio",
+     "say": "نصيحةُ الكتابة: نستعملُ سؤالاً ليشوّقَ القارئ، مثلَ سؤالِ علي في البداية.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦❓ What do astronauts eat?⁩",
+       "⁦Hi, I'm … My blog post today is about …⁩",
+       "⁦In space, we … Did you know …?⁩"
+      ],
+      "title": "⁦Writing tip⁩"
+     },
+     "id": "fm-g5-english-t1-u3-06-skills-iss-08"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: مدوّنة الفضاء",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "⁦My blog post today is about clothes in space.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👕",
+      "t": "⁦clothes in space⁩"
+     },
+     "id": "lf-g5-english-t1-u3-06-skills-iss-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ابدأ بسؤال! ⁦What do astronauts wear?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "❓",
+      "t": "⁦start with a question⁩"
+     },
+     "id": "lf-g5-english-t1-u3-06-skills-iss-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "صح. ⁦Inside the station, they wear normal clothes. Did you know they can't wash them?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧺",
+      "t": "⁦Did you know …?⁩"
+     },
+     "id": "lf-g5-english-t1-u3-06-skills-iss-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "يعني شو بيعملوا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🤔",
+      "t": "⁦What do they do?⁩"
+     },
+     "id": "lf-g5-english-t1-u3-06-skills-iss-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "⁦They wear them for a few days, then they throw them away!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "Which question makes the blog more interesting?",
+      "options": [
+       {
+        "text": "Did you know they can't wash them?"
+       },
+       {
+        "text": "I am Sami."
+       },
+       {
+        "text": "Goodbye."
+       }
+      ],
+      "answer": 0,
+      "id": "g5en1-u3l6-life4"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "id": "lf-g5-english-t1-u3-06-skills-iss-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بيعيش ويشتغل بالفضاء؟ رائد الفضاء: ⁦Every day, I'll do experiments and exercise.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/spacewalk.jpg",
+      "cap": "رائدُ الفضاء",
+      "credit": "NASA · Public domain · Wikimedia Commons"
+     },
+     "id": "lf-g5-english-t1-u3-06-skills-iss-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "read",
+    "prompt": "Read the text. Tap the coloured words for their meaning.",
+    "title": "Life on the International Space Station",
+    "paras": [
+     "The International Space Station (ISS) is a satellite. It orbits the Earth once every 90 minutes, travelling at 28,000 kilometres per hour! But it's different from a normal satellite because about ten astronauts live on it.",
+     "The astronauts on the ISS have a lot of jobs to do every day. They do experiments to find out more about space. They use special tools to fix the station, and if they need to fix something outside, they put on their spacesuits and do a spacewalk! When they aren't working, astronauts read and take photos.",
+     "There's one more important thing for astronauts to do: exercise! People are weightless in space, so their muscles don't work hard and can become very weak. Astronauts need to exercise for two hours a day!"
+    ],
+    "review": false,
+    "gloss": [
+     [
+      "orbits",
+      "يدورُ حول"
+     ],
+     [
+      "travelling",
+      "مسافراً بسرعة"
+     ],
+     [
+      "tools",
+      "أدوات"
+     ],
+     [
+      "spacewalk",
+      "سيرٌ في الفضاء"
+     ],
+     [
+      "muscles",
+      "عضلات"
+     ]
+    ],
+    "src": "Pupil's Book, Unit 3",
+    "id": "g5en1-u3l6-a5"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "After you read: complete the sentences. Write one or two words."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "The International Space Station is a ___ with astronauts on it.",
+    "options": [
+     "satellite",
+     "planet",
+     "rocket"
+    ],
+    "answer": 0,
+    "id": "g5en1-u3l6-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "The astronauts ___ every day to find out more about space.",
+    "options": [
+     "do experiments",
+     "go shopping",
+     "sleep"
+    ],
+    "answer": 0,
+    "id": "g5en1-u3l6-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "For a spacewalk they need to wear ___.",
+    "options": [
+     "spacesuits",
+     "glasses",
+     "shoes"
+    ],
+    "answer": 0,
+    "id": "g5en1-u3l6-a8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "___ is very important for astronauts because their muscles get weak in space.",
+    "options": [
+     "Exercise",
+     "Sleeping",
+     "Reading"
+    ],
+    "answer": 0,
+    "id": "g5en1-u3l6-a9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "How many minutes does the ISS take to go round the Earth once?",
+    "answer": 90,
+    "id": "g5en1-u3l6-a10"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "Listening: read about an astronaut and complete the sentences."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "read",
+    "prompt": "Read (or listen) and remember the details.",
+    "title": "An astronaut's mission",
+    "paras": [
+     "Helen Robertson is a British astronaut. She spent 180 days on the International Space Station.",
+     "Her favourite hobby on the ISS was taking photos of the Earth. The astronauts got more food by rocket: a cargo rocket came every few months. Helen's rocket was about 50 metres tall."
+    ],
+    "review": false,
+    "src": "a QAIRA listening text",
+    "id": "g5en1-u3l6-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Helen Robertson is a/an ___ astronaut.",
+    "options": [
+     {
+      "text": "British"
+     },
+     {
+      "text": "American"
+     },
+     {
+      "text": "Jordanian"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en1-u3l6-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "How many days did Helen spend on the ISS?",
+    "answer": 180,
+    "id": "g5en1-u3l6-b13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "On the ISS, Helen's favourite hobby was …",
+    "options": [
+     {
+      "text": "taking photos"
+     },
+     {
+      "text": "playing football"
+     },
+     {
+      "text": "cooking"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en1-u3l6-b14"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "The astronauts got more food by …",
+    "options": [
+     {
+      "text": "rocket"
+     },
+     {
+      "text": "bus"
+     },
+     {
+      "text": "post"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en1-u3l6-b15"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "Imagine you're an astronaut. Say it:",
+    "lang": "en",
+    "items": [
+     {
+      "t": "I'll get a packet of food.",
+      "e": "🥫"
+     },
+     {
+      "t": "I won't forget to exercise!",
+      "e": "🏋️"
+     }
+    ],
+    "id": "g5en1-u3l6-b16"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Imagine you're an astronaut on the ISS. Write a blog post about food, clothes, repairs or hobbies. Use a question!",
+    "rubric": [
+     "Hi, I'm …",
+     "My blog post today is about …",
+     "In space, we …",
+     "a question (Did you know …?)"
+    ],
+    "review": false,
+    "min": 45,
+    "checks": [
+     {
+      "t": "a question",
+      "re": "\\?"
+     },
+     {
+      "t": "In space",
+      "re": "[Ii]n space"
+     }
+    ],
+    "sample": "Hi, I'm Astronaut Sara! My blog post today is about hobbies. What do astronauts do in their free time?\n\nIn space, we read books and take photos of the Earth. I love taking photos of Jordan at night!\n\nDid you know we can play with water? A drop of water floats like a ball!",
+    "start": "Hi, I'm ",
+    "id": "g5en1-u3l6-c17"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "The ISS orbits the Earth once every …",
+     "options": [
+      {
+       "text": "90 minutes"
+      },
+      {
+       "text": "90 days"
+      },
+      {
+       "text": "9 hours"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en1-u3l6-q18"
+    },
+    {
+     "type": "choice",
+     "prompt": "Astronauts exercise because their muscles …",
+     "options": [
+      {
+       "text": "become weak"
+      },
+      {
+       "text": "get too big"
+      },
+      {
+       "text": "hurt"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en1-u3l6-q19"
+    },
+    {
+     "type": "choice",
+     "prompt": "A good blog post can start with a …",
+     "options": [
+      {
+       "text": "question"
+      },
+      {
+       "text": "full stop"
+      },
+      {
+       "text": "number"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en1-u3l6-q20"
+    }
+   ]
+  }
+ ]
+}

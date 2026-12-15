@@ -1,0 +1,742 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Uses will / won't for decisions and future plans",
+  "Uses the short forms I'll and won't and the question What will you …?",
+  "Uses future time words: soon, later, tomorrow, this afternoon, this evening"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "حفلةٌ مفاجئةٌ لصديقِك غداً! من سيُحضِرُ الكعكة؟ ومن لن ينسى البطاقة؟ لغةُ الخططِ والقراراتِ تبدأُ بكلمةٍ واحدة: will.",
+   "emoji": "🎉"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "It's my friend's birthday tomorrow. I ___ buy him a card.",
+    "options": [
+     {
+      "text": "'ll"
+     },
+     {
+      "text": "did"
+     },
+     {
+      "text": "was"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en1-u3l3-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦I'll⁩ … ⁦I won't⁩ …",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "نستعملُ ⁦will⁩ لقرارٍ نتّخذُه الآن أو لخطّةٍ في المستقبل، أمّا ⁦won't⁩ فللنفي.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦will · won't⁩",
+      "kick": "⁦Grammar⁩",
+      "sub": "⁦the future⁩"
+     },
+     "id": "fm-g5-english-t1-u3-03-will-01"
+    },
+    {
+     "set": "studio",
+     "say": "حوار: غداً حفلُ تخرّجِ حسام. ماذا سيشتري له صديقُه؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "It's Husam's graduation tomorrow. I'll get him a present later."
+       },
+       {
+        "e": "👧",
+        "t": "What will you get him? What about a book on space?",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "No, I won't get him a book. I think I'll get him a game."
+       }
+      ],
+      "title": "A present for Husam"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "What will he get Husam?",
+      "options": [
+       {
+        "text": "a game"
+       },
+       {
+        "text": "a book on space"
+       },
+       {
+        "text": "a cake"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en1-u3l3-film2"
+     },
+     "id": "fm-g5-english-t1-u3-03-will-02"
+    },
+    {
+     "set": "studio",
+     "say": "الاختصار: ⁦I will⁩ تصبحُ ⁦I'll⁩، والنفي ⁦will not⁩ يصبحُ ⁦won't.⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "vform",
+      "items": [
+       {
+        "a": "I will",
+        "b": "I'll",
+        "e": "✅"
+       },
+       {
+        "a": "we will",
+        "b": "we'll",
+        "e": "👥"
+       },
+       {
+        "a": "will not",
+        "b": "won't",
+        "e": "❌"
+       }
+      ],
+      "title": "Short forms"
+     },
+     "id": "fm-g5-english-t1-u3-03-will-03"
+    },
+    {
+     "set": "studio",
+     "say": "الفعلُ بعدَ ⁦will⁩، ⁦won't⁩ يبقى في أصلِه بلا ⁦s⁩ ولا ⁦ing.⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "I'll get him a present later.",
+        "hl": [
+         "I'll",
+         "get"
+        ],
+        "m": "سأُحضرُ له هديّة",
+        "e": "🎁"
+       },
+       {
+        "t": "What will you get him?",
+        "hl": [
+         "will",
+         "get"
+        ],
+        "m": "ماذا ستُحضرُ له؟",
+        "e": "❓"
+       },
+       {
+        "t": "I won't buy the drinks, but I will buy a card.",
+        "hl": [
+         "won't",
+         "will"
+        ],
+        "m": "لن أشتريَ المشروبات، لكنّي سأشتري بطاقة",
+        "e": "💌"
+       }
+      ],
+      "title": "will + verb"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "She ___ come to the party. She's ill.",
+      "options": [
+       {
+        "text": "won't"
+       },
+       {
+        "text": "will"
+       },
+       {
+        "text": "isn't"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en1-u3l3-film3"
+     },
+     "id": "fm-g5-english-t1-u3-03-will-04"
+    },
+    {
+     "set": "studio",
+     "say": "كلماتُ الزمنِ المستقبل.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦soon · later · tomorrow⁩",
+       "⁦this afternoon · this evening⁩"
+      ],
+      "title": "⁦Time words⁩"
+     },
+     "id": "fm-g5-english-t1-u3-03-will-05"
+    },
+    {
+     "set": "studio",
+     "say": "وخطّةُ حفلةِ الفضاءِ المفاجئة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "I'll bake a rocket cake!"
+       },
+       {
+        "e": "👦",
+        "t": "I'll make star decorations.",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "I won't buy the drinks, but I will buy a card."
+       },
+       {
+        "e": "👦",
+        "t": "We'll tell another group about our plan!",
+        "r": true
+       }
+      ],
+      "title": "A surprise space party"
+     },
+     "id": "fm-g5-english-t1-u3-03-will-06"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: حفلة لينا",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦Tomorrow is Lina's birthday!⁩ خلّينا نعمل ⁦surprise party.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎂",
+      "t": "⁦a surprise party⁩"
+     },
+     "id": "lf-g5-english-t1-u3-03-will-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "⁦I'll make a rocket cake⁩ مع ماما!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚀",
+      "t": "⁦I'll make a rocket cake⁩"
+     },
+     "id": "lf-g5-english-t1-u3-03-will-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦And I'll bring balloons.⁩ بس ⁦I won't tell her!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🤫",
+      "t": "⁦I won't tell her!⁩"
+     },
+     "id": "lf-g5-english-t1-u3-03-will-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "⁦Who will buy a card?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💌",
+      "t": "⁦Who will buy a card?⁩"
+     },
+     "id": "lf-g5-english-t1-u3-03-will-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "⁦I will! This afternoon.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "When will the boy buy the card?",
+      "options": [
+       {
+        "text": "this afternoon"
+       },
+       {
+        "text": "yesterday"
+       },
+       {
+        "text": "last week"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en1-u3l3-life4"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "id": "lf-g5-english-t1-u3-03-will-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين شغله يخطّط للحفلات؟ منظّم الحفلات: ⁦I'll book the hall, and I'll order the cake.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/amman-library.jpg",
+      "cap": "منظّمُ الحفلات",
+      "credit": "Freedom's Falcon · CC BY-SA 3.0 · Wikimedia Commons"
+     },
+     "id": "lf-g5-english-t1-u3-03-will-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "Look back! Tick the sentences from the story."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "In the story or not?",
+    "bins": [
+     {
+      "t": "In the story",
+      "e": "✅"
+     },
+     {
+      "t": "Not in the story"
+     }
+    ],
+    "items": [
+     {
+      "t": "I'll show you!",
+      "b": 0
+     },
+     {
+      "t": "OK, we'll finish the model later.",
+      "b": 0
+     },
+     {
+      "t": "We won't have time to make a new model.",
+      "b": 0
+     },
+     {
+      "t": "I'll fly to the Moon tomorrow.",
+      "b": 1
+     }
+    ],
+    "id": "g5en1-u3l3-a5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "I will",
+      "I'll"
+     ],
+     [
+      "will not",
+      "won't"
+     ],
+     [
+      "we will",
+      "we'll"
+     ],
+     [
+      "she will",
+      "she'll"
+     ]
+    ],
+    "id": "g5en1-u3l3-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "It's Husam's graduation tomorrow. I'll ___ him a present later.",
+    "options": [
+     "get",
+     "gets",
+     "getting"
+    ],
+    "answer": 0,
+    "id": "g5en1-u3l3-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "What ___ you get him?",
+    "options": [
+     "will",
+     "do",
+     "did"
+    ],
+    "answer": 0,
+    "id": "g5en1-u3l3-a8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "No, I ___ get him a book.",
+    "options": [
+     "won't",
+     "willn't",
+     "don't will"
+    ],
+    "answer": 0,
+    "id": "g5en1-u3l3-a9"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "Future time words?",
+    "bins": [
+     {
+      "t": "Future",
+      "e": "⏩"
+     },
+     {
+      "t": "Past",
+      "e": "⏪"
+     }
+    ],
+    "items": [
+     {
+      "t": "soon",
+      "b": 0
+     },
+     {
+      "t": "later",
+      "b": 0
+     },
+     {
+      "t": "tomorrow",
+      "b": 0
+     },
+     {
+      "t": "this evening",
+      "b": 0
+     },
+     {
+      "t": "yesterday",
+      "b": 1
+     },
+     {
+      "t": "last week",
+      "b": 1
+     },
+     {
+      "t": "two days ago",
+      "b": 1
+     }
+    ],
+    "id": "g5en1-u3l3-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the words in order.",
+    "items": [
+     "I",
+     "won't",
+     "buy",
+     "the",
+     "drinks,",
+     "but",
+     "I",
+     "will",
+     "buy",
+     "a",
+     "card."
+    ],
+    "id": "g5en1-u3l3-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "Plan a surprise space party. Say it:",
+    "lang": "en",
+    "items": [
+     {
+      "t": "I'll bake a rocket cake!",
+      "e": "🚀"
+     },
+     {
+      "t": "I won't buy the drinks, but I will buy a card.",
+      "e": "💌"
+     }
+    ],
+    "id": "g5en1-u3l3-b12"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "In groups, plan a surprise space party for your friend. What will you do? What won't you do? Write four sentences.",
+    "rubric": [
+     "I'll …",
+     "We won't …",
+     "a time word"
+    ],
+    "review": false,
+    "min": 25,
+    "checks": [
+     {
+      "t": "will / 'll",
+      "re": "\\bwill\\b|'ll|’ll"
+     },
+     {
+      "t": "won't",
+      "re": "won[’']t"
+     },
+     {
+      "t": "a time word",
+      "re": "tomorrow|later|soon|this (afternoon|evening)"
+     }
+    ],
+    "sample": "We'll have the party tomorrow afternoon. I'll make a planet cake. Sara will bring star balloons. We won't tell our friend about the party!",
+    "id": "g5en1-u3l3-c13"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "I'll =",
+     "options": [
+      {
+       "text": "I will"
+      },
+      {
+       "text": "I would"
+      },
+      {
+       "text": "I all"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en1-u3l3-q14"
+    },
+    {
+     "type": "choice",
+     "prompt": "We ___ be late. Let's go now!",
+     "options": [
+      {
+       "text": "'ll"
+      },
+      {
+       "text": "did"
+      },
+      {
+       "text": "were"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en1-u3l3-q15"
+    },
+    {
+     "type": "choice",
+     "prompt": "Which is a future time word?",
+     "options": [
+      {
+       "text": "tomorrow"
+      },
+      {
+       "text": "yesterday"
+      },
+      {
+       "text": "ago"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en1-u3l3-q16"
+    }
+   ]
+  }
+ ]
+}

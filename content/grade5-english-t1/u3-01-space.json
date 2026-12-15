@@ -1,0 +1,815 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Names twelve space words",
+  "Sorts space objects by what they go round and whether people make them",
+  "Describes a space word for a partner to guess"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "فوقَ رؤوسِنا الآن، على ارتفاعِ أربعمئةِ كيلومتر، يعيشُ رُوّادُ فضاءٍ في محطّةٍ تدورُ حولَ الأرض… ماذا نسمّي كلَّ ما في الفضاء؟",
+   "image": "/lessons/photos/iss.jpg"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "It goes round the Earth. People make it. It's a …",
+    "options": [
+     {
+      "text": "satellite"
+     },
+     {
+      "text": "comet"
+     },
+     {
+      "text": "star"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en1-u3l1-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦Let's explore!⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "الوحدةُ الثالثة: لنستكشفْ! كلماتُ الفضاء، ثمّ قصّة، ثمّ المستقبلُ مع ⁦will⁩، والأعدادُ الكبيرة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Let's explore!⁩",
+      "kick": "⁦Unit 3⁩",
+      "sub": "⁦Space⁩"
+     },
+     "id": "fm-g5-english-t1-u3-01-space-01"
+    },
+    {
+     "set": "studio",
+     "say": "في السماء: ⁦Sun⁩ الشمس، ⁦Moon⁩ القمر، ⁦Earth⁩ الأرض، ⁦planet⁩ كوكب، ⁦star⁩ نجم، ⁦comet⁩ مذنّب.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "☀️",
+        "w": "Sun",
+        "m": "الشمس"
+       },
+       {
+        "e": "🌙",
+        "w": "Moon",
+        "m": "القمر"
+       },
+       {
+        "e": "🌍",
+        "w": "Earth",
+        "m": "الأرض"
+       },
+       {
+        "e": "🪐",
+        "w": "planet",
+        "m": "كوكب"
+       },
+       {
+        "e": "⭐",
+        "w": "star",
+        "m": "نجم"
+       },
+       {
+        "e": "☄️",
+        "w": "comet",
+        "m": "مذنّب"
+       }
+      ],
+      "title": "Space 1"
+     },
+     "id": "fm-g5-english-t1-u3-01-space-02"
+    },
+    {
+     "set": "studio",
+     "say": "هذا مذنّبٌ حقيقيّ: ⁦comet.⁩ كرةٌ من الجليدِ والغبار تدورُ حولَ الشمس، ولها ذيلٌ طويلٌ لامع.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/comet-hale.jpg",
+      "cap": "⁦a comet⁩",
+      "credit": "E. Kolmhofer, H. Raab; Johannes-Kepler-Observatory, Linz, Au · CC BY-SA 3.0 · Wikimedia Commons"
+     },
+     "id": "fm-g5-english-t1-u3-01-space-03"
+    },
+    {
+     "set": "studio",
+     "say": "ومن صنعِ الإنسان: ⁦rocket⁩ صاروخ، ⁦space station⁩ محطّةٌ فضائيّة، ⁦spacesuit⁩ بدلةُ فضاء، ⁦satellite⁩ قمرٌ صناعيّ، ⁦telescope⁩ مِقراب. والكلمةُ ⁦solar system⁩ تعني المجموعةَ الشمسيّة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🚀",
+        "w": "rocket",
+        "m": "صاروخ"
+       },
+       {
+        "e": "🛰️",
+        "w": "satellite",
+        "m": "قمرٌ صناعيّ"
+       },
+       {
+        "e": "🏠",
+        "w": "space station",
+        "m": "محطّةٌ فضائيّة"
+       },
+       {
+        "e": "👨‍🚀",
+        "w": "spacesuit",
+        "m": "بدلةُ فضاء"
+       },
+       {
+        "e": "🔭",
+        "w": "telescope",
+        "m": "مِقراب"
+       },
+       {
+        "e": "🌞",
+        "w": "solar system",
+        "m": "المجموعةُ الشمسيّة"
+       }
+      ],
+      "title": "Space 2"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Astronauts wear it outside the space station. It's a …",
+      "options": [
+       {
+        "text": "spacesuit"
+       },
+       {
+        "text": "telescope"
+       },
+       {
+        "text": "comet"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en1-u3l1-film2"
+     },
+     "id": "fm-g5-english-t1-u3-01-space-04"
+    },
+    {
+     "set": "studio",
+     "say": "هذه محطّةُ الفضاءِ الدوليّة: ⁦space station⁩ تدورُ حولَ الأرض، ويصنعُها الإنسان.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/iss.jpg",
+      "cap": "⁦a space station⁩",
+      "credit": "NASA/Crew of STS-132 · Public domain · Wikimedia Commons"
+     },
+     "id": "fm-g5-english-t1-u3-01-space-05"
+    },
+    {
+     "set": "studio",
+     "say": "نصنّف: ما الذي يدورُ حولَ الأرض، وما الذي يدورُ حولَ الشمس؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "then",
+      "a": "go round the Earth",
+      "b": "go round the Sun",
+      "items": [
+       {
+        "e": "🌙",
+        "t": "the Moon",
+        "k": 0
+       },
+       {
+        "e": "🛰️",
+        "t": "satellites",
+        "k": 0
+       },
+       {
+        "e": "🏠",
+        "t": "the space station",
+        "k": 0
+       },
+       {
+        "e": "🌍",
+        "t": "the Earth",
+        "k": 1
+       },
+       {
+        "e": "🪐",
+        "t": "planets",
+        "k": 1
+       },
+       {
+        "e": "☄️",
+        "t": "comets",
+        "k": 1
+       }
+      ],
+      "title": "What goes round what?"
+     },
+     "id": "fm-g5-english-t1-u3-01-space-06"
+    },
+    {
+     "set": "studio",
+     "say": "وأشياءُ يصنعُها الناس.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦🔭 telescope · 🚀 rocket⁩",
+       "⁦🛰️ satellite · 👨‍🚀 spacesuit⁩",
+       "⁦🏠 space station⁩"
+      ],
+      "title": "⁦Things that people make⁩"
+     },
+     "id": "fm-g5-english-t1-u3-01-space-07"
+    },
+    {
+     "set": "studio",
+     "say": "لعبةُ التخمين: نصفُ الشيءَ وزميلُنا يخمّن.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "It flies very quickly. It's got a tail."
+       },
+       {
+        "e": "👧",
+        "t": "A comet?",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "Yes!"
+       }
+      ],
+      "title": "Guessing game"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "«It's very big and hot. The Earth goes round it.»",
+      "options": [
+       {
+        "text": "the Sun"
+       },
+       {
+        "text": "the Moon"
+       },
+       {
+        "text": "a rocket"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en1-u3l1-film3"
+     },
+     "id": "fm-g5-english-t1-u3-01-space-08"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: ليلة النجوم",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "شوف! ⁦Is that a star?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦point⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⭐",
+      "t": "⁦Is that a star?⁩"
+     },
+     "id": "lf-g5-english-t1-u3-01-space-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "لا، هاد بيتحرّك بسرعة. ⁦It's a satellite!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🛰️",
+      "t": "⁦a satellite⁩"
+     },
+     "id": "lf-g5-english-t1-u3-01-space-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "صح. وفي كمان ⁦space station⁩ بتمرّ فوق الأردن، بتشوفوها كنقطة ضو.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏠",
+      "t": "⁦the space station⁩"
+     },
+     "id": "lf-g5-english-t1-u3-01-space-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "بدّي ⁦telescope⁩ عشان أشوف القمر منيح!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔭",
+      "t": "⁦a telescope⁩"
+     },
+     "id": "lf-g5-english-t1-u3-01-space-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "⁦And one day I'll wear a spacesuit!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "Which one moves quickly across the night sky?",
+      "options": [
+       {
+        "text": "a satellite"
+       },
+       {
+        "text": "a star"
+       },
+       {
+        "text": "the Sun"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en1-u3l1-life4"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "id": "lf-g5-english-t1-u3-01-space-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بيشتغل بمراقبة الفضاء؟ عالم الفلك: ⁦He looks at stars and comets with a telescope.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/moon-crater.jpg",
+      "cap": "عالمُ الفلك",
+      "credit": "Gregory H. Revera · CC BY-SA 3.0 · Wikimedia Commons"
+     },
+     "id": "lf-g5-english-t1-u3-01-space-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "☀️",
+      "Sun"
+     ],
+     [
+      "🌙",
+      "Moon"
+     ],
+     [
+      "🌍",
+      "Earth"
+     ],
+     [
+      "🪐",
+      "planet"
+     ],
+     [
+      "⭐",
+      "star"
+     ],
+     [
+      "☄️",
+      "comet"
+     ]
+    ],
+    "id": "g5en1-u3l1-a5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "🚀",
+      "rocket"
+     ],
+     [
+      "🛰️",
+      "satellite"
+     ],
+     [
+      "🏠",
+      "space station"
+     ],
+     [
+      "👨‍🚀",
+      "spacesuit"
+     ],
+     [
+      "🔭",
+      "telescope"
+     ],
+     [
+      "🌞",
+      "solar system"
+     ]
+    ],
+    "id": "g5en1-u3l1-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "Things that people make?",
+    "bins": [
+     {
+      "t": "People make it",
+      "e": "🛠️"
+     },
+     {
+      "t": "Nature",
+      "e": "🌌"
+     }
+    ],
+    "items": [
+     {
+      "t": "rocket",
+      "b": 0
+     },
+     {
+      "t": "telescope",
+      "b": 0
+     },
+     {
+      "t": "spacesuit",
+      "b": 0
+     },
+     {
+      "t": "satellite",
+      "b": 0
+     },
+     {
+      "t": "Sun",
+      "b": 1
+     },
+     {
+      "t": "comet",
+      "b": 1
+     },
+     {
+      "t": "star",
+      "b": 1
+     },
+     {
+      "t": "Moon",
+      "b": 1
+     }
+    ],
+    "id": "g5en1-u3l1-a7"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "Goes round the Earth or the Sun?",
+    "bins": [
+     {
+      "t": "round the Earth",
+      "e": "🌍"
+     },
+     {
+      "t": "round the Sun",
+      "e": "☀️"
+     }
+    ],
+    "items": [
+     {
+      "t": "the Moon",
+      "b": 0
+     },
+     {
+      "t": "a satellite",
+      "b": 0
+     },
+     {
+      "t": "the space station",
+      "b": 0
+     },
+     {
+      "t": "the Earth",
+      "b": 1
+     },
+     {
+      "t": "Mars",
+      "b": 1
+     },
+     {
+      "t": "a comet",
+      "b": 1
+     }
+    ],
+    "id": "g5en1-u3l1-b8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "«You can see the Moon and planets with it.»",
+    "options": [
+     {
+      "text": "a telescope"
+     },
+     {
+      "text": "a spacesuit"
+     },
+     {
+      "text": "a comet"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en1-u3l1-b9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "«It takes astronauts into space. It's very fast and loud.»",
+    "options": [
+     {
+      "text": "a rocket"
+     },
+     {
+      "text": "a star"
+     },
+     {
+      "text": "the Earth"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en1-u3l1-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "Play the guessing game. Say it:",
+    "lang": "en",
+    "items": [
+     {
+      "t": "It flies very quickly. It's got a tail.",
+      "e": "☄️"
+     },
+     {
+      "t": "You can see the stars with it.",
+      "e": "🔭"
+     }
+    ],
+    "id": "g5en1-u3l1-b11"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Write two clues for a space word. Your partner guesses!",
+    "rubric": [
+     "two clues",
+     "don't say the word"
+    ],
+    "review": false,
+    "min": 10,
+    "sample": "It goes round the Earth. You can see it at night. It isn't a planet. (the Moon)",
+    "id": "g5en1-u3l1-c12"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "The Sun is a …",
+     "options": [
+      {
+       "text": "star"
+      },
+      {
+       "text": "planet"
+      },
+      {
+       "text": "comet"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en1-u3l1-q13"
+    },
+    {
+     "type": "choice",
+     "prompt": "«satellite» means:",
+     "options": [
+      {
+       "text": "قمرٌ صناعيّ"
+      },
+      {
+       "text": "مذنّب"
+      },
+      {
+       "text": "مِقراب"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en1-u3l1-q14"
+    },
+    {
+     "type": "choice",
+     "prompt": "The Earth, Mars and Jupiter are …",
+     "options": [
+      {
+       "text": "planets"
+      },
+      {
+       "text": "stars"
+      },
+      {
+       "text": "rockets"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en1-u3l1-q15"
+    }
+   ]
+  }
+ ]
+}
