@@ -1,0 +1,30 @@
+"use client";
+/* Checking page for single questions (not linked anywhere): /stills/q?b=g5ma-t1&l=u1-04-negative&i=3
+
+ * or ?id=<question id>; i = index among the lesson's question steps (film stops included). */
+import { Suspense, useState } from "react";
+import { useSearchParams } from "next/navigation";
+import QuestionView from "@/lessons/Question";
+import type { Question } from "@/lessons/schema";
+import type { BookLesson } from "@/lessons/samples/Book";
+import { G5MA_T1 } from "@/lessons/samples/g5ma-t1";
+
+const BOOKS: Record<string, BookLesson[]> = { "g5ma-t1": G5MA_T1 };
+
+function One() {
+  const sp = useSearchParams();
+  const [done, setDone] = useState("");
+  const l = (BOOKS[sp.get("b") ?? ""] ?? []).find((x) => x.slug === sp.get("l"));
+  if (!l) return <p>no lesson</p>;
+  const qs: Question[] = l.lesson.steps.flatMap((s) => (s.type === "question" ? [s.q] : s.type === "film" || s.type === "life" ? s.shots.flatMap((x) => (x.stop ? [x.stop] : [])) : []));
+  const q = sp.get("id") ? qs.find((x) => x.id === sp.get("id")) : qs[Number(sp.get("i") ?? 0)];
+  if (!q) return <p>{qs.length} questions</p>;
+  return (
+    <div className="mx-auto max-w-3xl p-6" dir="rtl">
+      <p className="text-xs" data-type={q.type}>{q.type} · {qs.length}</p>
+      <QuestionView key={sp.toString()} q={q} lang="ar" autoSpeak={false} onDone={(f) => setDone(f ? "first" : "later")} />
+      <p data-done={done}>{done}</p>
+    </div>
+  );
+}
+export default function Page() { return <Suspense><One /></Suspense>; }
