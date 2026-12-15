@@ -1,0 +1,626 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Names the four countries of the UK, their capitals and symbols",
+  "Finds facts about the geography of the UK",
+  "Prepares a factfile about Jordan"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "هل كلُّ بريطانيٍّ إنجليزيّ؟ لا! المملكةُ المتّحدةُ أربعُ دولٍ لكلٍّ منها عاصمةٌ وعَلَمٌ ورمز.",
+   "emoji": "🇬🇧"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "How many countries are there in the United Kingdom?",
+    "options": [
+     {
+      "text": "four"
+     },
+     {
+      "text": "two"
+     },
+     {
+      "text": "six"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u10l9-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦English or British?⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "ركنُ الثقافة: إنجليزيّ أم بريطانيّ؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦English or British?⁩",
+      "kick": "⁦Culture Spot⁩",
+      "sub": "⁦The United Kingdom⁩"
+     },
+     "id": "fm-g8-english-t2-cs2-01-english-or-british-01"
+    },
+    {
+     "set": "studio",
+     "say": "بطاقةُ حقائقِ المملكةِ المتّحدة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦AREA: 242,500 km²⁩",
+       "⁦POPULATION: 69 million⁩",
+       "⁦COUNTRIES: England, Wales, Scotland and Northern Ireland⁩",
+       "⁦CAPITAL CITY: London⁩",
+       "⁦CURRENCY: pound sterling (£)⁩"
+      ],
+      "title": "⁦Factfile: the UK⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Which currency do they use in the UK?",
+      "options": [
+       {
+        "text": "pound sterling"
+       },
+       {
+        "text": "dollar"
+       },
+       {
+        "text": "euro"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u10l9-film2"
+     },
+     "id": "fm-g8-english-t2-cs2-01-english-or-british-02"
+    },
+    {
+     "set": "studio",
+     "say": "العواصمُ والرموز.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "split",
+      "a": {
+       "h": "⁦England · Wales⁩",
+       "lines": [
+        "⁦England: London (9 million), red and white flag, the English Rose 🌹⁩",
+        "⁦Wales: Cardiff (495,378), the Welsh Dragon flag, the Leek⁩"
+       ]
+      },
+      "b": {
+       "h": "⁦Scotland · Northern Ireland⁩",
+       "lines": [
+        "⁦Scotland: Edinburgh (563,534), blue and white flag, the Thistle⁩",
+        "⁦Northern Ireland: Belfast (350,000), red and white flag, the Shamrock ☘️⁩"
+       ]
+      },
+      "title": "⁦Capitals and symbols⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "The capital of Wales is …",
+      "options": [
+       {
+        "text": "Cardiff"
+       },
+       {
+        "text": "Belfast"
+       },
+       {
+        "text": "Edinburgh"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u10l9-film3"
+     },
+     "id": "fm-g8-english-t2-cs2-01-english-or-british-03"
+    },
+    {
+     "set": "studio",
+     "say": "أيرلندا الشماليّة وويلز.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "Northern Ireland is separated from the other countries in the UK by the Irish Sea. It is the smallest country in the UK and around 20 percent of its 1.9 million people live in Belfast. It is a country of hills, mountains, lakes and a dramatic coastline.",
+       "Wales is famous for its mountains, rivers and spectacular beaches and is a popular destination for walking, mountain-biking, canoeing or surfing. About 538,000 people speak Welsh, as well as English. The Welsh for 'Good morning' is 'Bore da'."
+      ],
+      "look": "book",
+      "title": "Northern Ireland · Wales",
+      "hl": [
+       "smallest country",
+       "Bore da"
+      ],
+      "ltr": true
+     },
+     "stop": {
+      "type": "truefalse",
+      "prompt": "Wales is a good place to go for activity holidays.",
+      "answer": true,
+      "id": "g8en2-u10l9-film4"
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t2-cs2-01-english-or-british-04"
+    },
+    {
+     "set": "studio",
+     "say": "اسكتلندا وإنجلترا.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "Most of the UK's mountains are in the Scottish Highlands, including Ben Nevis, the highest mountain in the UK at 1,345 metres. Scotland is the only place in the UK where you can go skiing. There are 790 islands around its coast, but only around 93 are populated!",
+       "England is part of the island of Great Britain and you are never more than seventy miles from the sea. London welcomed around twenty million visitors from other countries in 2023. Tourists also visit Oxford, Cambridge, York, Bath and Stratford-upon-Avon, where Shakespeare was born."
+      ],
+      "look": "book",
+      "title": "Scotland · England",
+      "hl": [
+       "Ben Nevis",
+       "1,345 metres",
+       "Stratford-upon-Avon"
+      ],
+      "ltr": true
+     },
+     "stop": {
+      "type": "truefalse",
+      "prompt": "Shakespeare was born in London.",
+      "answer": false,
+      "id": "g8en2-u10l9-film5"
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t2-cs2-01-english-or-british-05"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: نقارنُ الأردنَّ ببريطانيا",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "⁦Let's compare Jordan to the UK. Which is the highest mountain in Jordan?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏔️",
+      "t": "⁦the highest mountain⁩"
+     },
+     "id": "lf-g8-english-t2-cs2-01-english-or-british-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "⁦Jabal Umm ad Dami, near Wadi Rum! In the UK it's Ben Nevis.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🇯🇴",
+      "t": "⁦Jordan⁩"
+     },
+     "id": "lf-g8-english-t2-cs2-01-english-or-british-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦Tourists in Jordan visit Petra, Jerash, the Dead Sea and Aqaba.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏛️",
+      "t": "⁦tourist places⁩"
+     },
+     "id": "lf-g8-english-t2-cs2-01-english-or-british-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "⁦Great! Now let's prepare a Factfile about Jordan with photos.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "A Factfile has the area, the population, the capital and …",
+      "options": [
+       {
+        "text": "the currency"
+       },
+       {
+        "text": "a story"
+       },
+       {
+        "text": "a poem"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u10l9-life6"
+     },
+     "cam": "two",
+     "at": 1330,
+     "id": "lf-g8-english-t2-cs2-01-english-or-british-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بيعرّف السيّاح على بلده؟ الدليلُ السياحيّ: ⁦Welcome to Jordan! Our capital city is Amman.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/petra-treasury.jpg",
+      "cap": "الدليلُ السياحيّ",
+      "credit": "Qais E. Tweissi · CC BY-SA 4.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t2-cs2-01-english-or-british-05",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the country and its capital.",
+    "pairs": [
+     [
+      "England",
+      "London"
+     ],
+     [
+      "Wales",
+      "Cardiff"
+     ],
+     [
+      "Scotland",
+      "Edinburgh"
+     ],
+     [
+      "Northern Ireland",
+      "Belfast"
+     ]
+    ],
+    "id": "g8en2-u10l9-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the country and its symbol.",
+    "pairs": [
+     [
+      "England",
+      "the English Rose"
+     ],
+     [
+      "Wales",
+      "the Leek"
+     ],
+     [
+      "Scotland",
+      "the Thistle"
+     ],
+     [
+      "Northern Ireland",
+      "the Shamrock"
+     ]
+    ],
+    "id": "g8en2-u10l9-a8"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "You can swim in lakes or the sea in Northern Ireland.",
+    "answer": true,
+    "id": "g8en2-u10l9-b9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Scotland is the only place in the UK where you can go skiing.",
+    "answer": true,
+    "id": "g8en2-u10l9-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "The highest mountain in the UK:",
+    "options": [
+     {
+      "text": "Ben Nevis (1,345 m)"
+     },
+     {
+      "text": "Snowdon"
+     },
+     {
+      "text": "the Giant's Causeway"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u10l9-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "The smallest country in the UK:",
+    "options": [
+     {
+      "text": "Northern Ireland"
+     },
+     {
+      "text": "Wales"
+     },
+     {
+      "text": "Scotland"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u10l9-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "How many people live in the UK?",
+    "options": [
+     {
+      "text": "69 million"
+     },
+     {
+      "text": "9 million"
+     },
+     {
+      "text": "1.9 million"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u10l9-b13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "'Good morning' in Welsh:",
+    "options": [
+     {
+      "text": "Bore da"
+     },
+     {
+      "text": "Bonjour"
+     },
+     {
+      "text": "Sabah al-khair"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u10l9-b14"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Prepare a short Factfile about Jordan: area, population, capital city, currency, the highest mountain and popular places for tourists. Then say which country in the UK you would most like to visit and why.",
+    "rubric": [
+     "Jordan factfile",
+     "UK country"
+    ],
+    "review": false,
+    "min": 40,
+    "checks": [
+     {
+      "t": "capital",
+      "re": "\\bAmman\\b"
+     },
+     {
+      "t": "currency",
+      "re": "\\b(dinar|JOD)\\b"
+     },
+     {
+      "t": "because",
+      "re": "\\bbecause\\b"
+     }
+    ],
+    "sample": "FACTFILE JORDAN: CAPITAL CITY: Amman. CURRENCY: Jordanian dinar (JOD). HIGHEST MOUNTAIN: Jabal Umm ad Dami. TOURIST PLACES: Petra, Jerash, Wadi Rum, the Dead Sea and Aqaba. I would most like to visit Scotland because I want to see the mountains and go skiing.",
+    "id": "g8en2-u10l9-c15"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "Wales's flag shows a …",
+     "options": [
+      {
+       "text": "dragon"
+      },
+      {
+       "text": "rose"
+      },
+      {
+       "text": "thistle"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u10l9-q16"
+    },
+    {
+     "type": "choice",
+     "prompt": "Northern Ireland is separated by the …",
+     "options": [
+      {
+       "text": "Irish Sea"
+      },
+      {
+       "text": "Red Sea"
+      },
+      {
+       "text": "Dead Sea"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u10l9-q17"
+    },
+    {
+     "type": "choice",
+     "prompt": "Shakespeare was born in …",
+     "options": [
+      {
+       "text": "Stratford-upon-Avon"
+      },
+      {
+       "text": "London"
+      },
+      {
+       "text": "Bath"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u10l9-q18"
+    }
+   ]
+  }
+ ]
+}

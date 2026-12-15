@@ -1,0 +1,744 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Gives good and bad news",
+  "Responds to good news",
+  "Responds to bad news kindly"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "«عندي خبرٌ رائع!» «مبروك!» «للأسف…» «لا عليك.» كيف نُعطي الأخبارَ ونردُّ عليها بالإنجليزيّة؟",
+   "emoji": "📣"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Your friend won a prize. You say:",
+    "options": [
+     {
+      "text": "Congratulations!"
+     },
+     {
+      "text": "Bad luck!"
+     },
+     {
+      "text": "Never mind."
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u10l6-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦Go Green!⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "درسُ محادثة: الأخبارُ السعيدةُ والحزينة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Giving and reacting to news⁩",
+      "kick": "⁦Lesson 6A⁩",
+      "sub": "⁦Speaking⁩"
+     },
+     "id": "fm-g8-english-t2-u10-06-speaking-news-01"
+    },
+    {
+     "set": "studio",
+     "say": "إعلانُ المسابقة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "GO GREEN! POSTER COMPETITION",
+       "Theme: Supporting the environment in everyday life",
+       "We're looking for artists and designers with a passion for the environment. Design a poster and win!",
+       "PRIZES: First prize of 500 JOD for your school to spend on environmental projects. The top five posters will appear in schools."
+      ],
+      "look": "book",
+      "title": "The notice",
+      "hl": [
+       "500 JOD",
+       "top five posters"
+      ],
+      "ltr": true
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "What do students have to do?",
+      "options": [
+       {
+        "text": "design a poster"
+       },
+       {
+        "text": "write a story"
+       },
+       {
+        "text": "clean the school"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u10l6-film2"
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t2-u10-06-speaking-news-02"
+    },
+    {
+     "set": "studio",
+     "say": "نسمعُ مع المعلّم الجزءَ الثاني من القصّة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👩‍🏫",
+        "t": "Ms Turner: Girls! I've got some fantastic news! Two students from our school have won prizes in the Go Green! competition."
+       },
+       {
+        "e": "👧",
+        "t": "Hala: That's amazing news! Who won?",
+        "r": true
+       },
+       {
+        "e": "👩‍🏫",
+        "t": "Ms Turner: Well, Asma's poster is one of the top five. Well done, Asma."
+       },
+       {
+        "e": "👧",
+        "t": "Hala: I'm really happy for you, Asma!",
+        "r": true
+       },
+       {
+        "e": "👩‍🏫",
+        "t": "Ms Turner: Unfortunately, you didn't win this time, Dana."
+       }
+      ],
+      "title": "Part 2 (10.7)"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Whose poster is in the top five?",
+      "options": [
+       {
+        "text": "Asma's"
+       },
+       {
+        "text": "Dana's"
+       },
+       {
+        "text": "Ms Turner's"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u10l6-film3"
+     },
+     "id": "fm-g8-english-t2-u10-06-speaking-news-03"
+    },
+    {
+     "set": "studio",
+     "say": "تكملةُ القصّة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👩‍🏫",
+        "t": "Ms Turner: Hala! You've won 500 dinars for the school!"
+       },
+       {
+        "e": "👧",
+        "t": "Hala: Oh, wow! I'm sorry, Dana.",
+        "r": true
+       },
+       {
+        "e": "👱‍♀️",
+        "t": "Dana: No. Don't worry. I'm happy for you.",
+        "r": true
+       },
+       {
+        "e": "👩‍🏫",
+        "t": "Ms Turner: Hala. More good news! The headteacher would like you to give a speech!"
+       },
+       {
+        "e": "👧",
+        "t": "Hala: Oh, no!",
+        "r": true
+       }
+      ],
+      "title": "The end"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Why isn't Hala happy at the end?",
+      "options": [
+       {
+        "text": "She has to give a speech."
+       },
+       {
+        "text": "She didn't win."
+       },
+       {
+        "text": "Dana is angry."
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u10l6-film4"
+     },
+     "id": "fm-g8-english-t2-u10-06-speaking-news-04"
+    },
+    {
+     "set": "studio",
+     "say": "نُعطي الأخبار.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "split",
+      "a": {
+       "h": "⁦Good news⁩",
+       "lines": [
+        "⁦Good news!⁩",
+        "⁦I've got some good/fantastic/great news.⁩",
+        "⁦I've just heard (the results of the competition).⁩"
+       ]
+      },
+      "b": {
+       "h": "⁦Bad news⁩",
+       "lines": [
+        "⁦I'm afraid I've got some bad/terrible/awful news.⁩",
+        "⁦I'm sorry, but …⁩",
+        "⁦Unfortunately, …⁩"
+       ]
+      },
+      "title": "⁦Giving news⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "To start bad news, say:",
+      "options": [
+       {
+        "text": "I'm afraid …"
+       },
+       {
+        "text": "Good for you!"
+       },
+       {
+        "text": "Oh, wow!"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u10l6-film5"
+     },
+     "id": "fm-g8-english-t2-u10-06-speaking-news-05"
+    },
+    {
+     "set": "studio",
+     "say": "نردُّ على الأخبار.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "split",
+      "a": {
+       "h": "⁦Good news⁩",
+       "lines": [
+        "⁦That's great/amazing news. Oh, wow!⁩",
+        "⁦Congratulations! Well done!⁩",
+        "⁦I'm really happy for you. Good for you!⁩"
+       ]
+      },
+      "b": {
+       "h": "⁦Bad news⁩",
+       "lines": [
+        "⁦That's terrible/awful news.⁩",
+        "⁦Bad luck! Oh, no!⁩",
+        "⁦Don't worry. Never mind.⁩"
+       ]
+      },
+      "title": "⁦Responding⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Your friend failed a test. You say:",
+      "options": [
+       {
+        "text": "Bad luck! Never mind."
+       },
+       {
+        "text": "Congratulations!"
+       },
+       {
+        "text": "Good for you!"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u10l6-film6"
+     },
+     "id": "fm-g8-english-t2-u10-06-speaking-news-06"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: أخبارُ الأسرة",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "⁦Mum, I've got some great news! I've just passed my piano exam!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎹",
+      "t": "⁦good news⁩"
+     },
+     "id": "lf-g8-english-t2-u10-06-speaking-news-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "⁦Congratulations! I'm really happy for you!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎉",
+      "t": "⁦Congratulations!⁩"
+     },
+     "id": "lf-g8-english-t2-u10-06-speaking-news-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "⁦I'm afraid I've got some bad news. Our football team lost the match.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⚽",
+      "t": "⁦bad news⁩"
+     },
+     "id": "lf-g8-english-t2-u10-06-speaking-news-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "⁦Oh, no! Bad luck. Never mind, you can win next time.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "«Never mind» responds to …",
+      "options": [
+       {
+        "text": "bad news"
+       },
+       {
+        "text": "good news"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u10l6-life7"
+     },
+     "cam": "two",
+     "at": 1040,
+     "id": "lf-g8-english-t2-u10-06-speaking-news-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "مين بيقرأ الأخبار على الناس؟ المذيع: ⁦I've got some great news: the rain has come to Jordan!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/radio-studio.jpg",
+      "cap": "مذيعُ الأخبار",
+      "credit": "Infrogmation of New Orleans · CC BY-SA 4.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t2-u10-06-speaking-news-05",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "Sort the phrases.",
+    "bins": [
+     {
+      "t": "giving good news",
+      "e": "😃"
+     },
+     {
+      "t": "giving bad news",
+      "e": "😟"
+     },
+     {
+      "t": "responding to good news",
+      "e": "🎉"
+     },
+     {
+      "t": "responding to bad news",
+      "e": "🤗"
+     }
+    ],
+    "items": [
+     {
+      "t": "I've got some fantastic news.",
+      "b": 0
+     },
+     {
+      "t": "Good news!",
+      "b": 0
+     },
+     {
+      "t": "I'm afraid I've got some bad news.",
+      "b": 1
+     },
+     {
+      "t": "Unfortunately, …",
+      "b": 1
+     },
+     {
+      "t": "Congratulations!",
+      "b": 2
+     },
+     {
+      "t": "Good for you!",
+      "b": 2
+     },
+     {
+      "t": "Bad luck!",
+      "b": 3
+     },
+     {
+      "t": "Don't worry.",
+      "b": 3
+     }
+    ],
+    "id": "g8en2-u10l6-a8"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What can students win?",
+    "options": [
+     {
+      "text": "500 JOD for their school"
+     },
+     {
+      "text": "a trip abroad"
+     },
+     {
+      "text": "a new computer"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u10l6-b9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What is the theme of the competition?",
+    "options": [
+     {
+      "text": "supporting the environment in everyday life"
+     },
+     {
+      "text": "sport"
+     },
+     {
+      "text": "music"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u10l6-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Dana won a prize.",
+    "answer": false,
+    "id": "g8en2-u10l6-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Dana says she is happy for Hala.",
+    "answer": true,
+    "id": "g8en2-u10l6-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Respond:",
+    "sentence": "A I've won the competition! B ___",
+    "options": [
+     "Well done!",
+     "Bad luck!",
+     "Never mind."
+    ],
+    "answer": 0,
+    "id": "g8en2-u10l6-b13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Respond:",
+    "sentence": "A I'm sorry, but you didn't win this time. B ___",
+    "options": [
+     "Oh, no!",
+     "Congratulations!",
+     "Good for you!"
+    ],
+    "answer": 0,
+    "id": "g8en2-u10l6-b14"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "Share three pieces of news (you, your school, an event) and respond.",
+    "lang": "en",
+    "items": [
+     {
+      "t": "Good news! I've just heard that our class won the recycling competition.",
+      "e": "😃"
+     },
+     {
+      "t": "That's amazing news! Congratulations!",
+      "e": "🎉"
+     },
+     {
+      "t": "I'm afraid I've got some bad news. The school trip is cancelled.",
+      "e": "😟"
+     },
+     {
+      "t": "Oh, no! That's awful. Never mind.",
+      "e": "🤗"
+     }
+    ],
+    "id": "g8en2-u10l6-c15"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "Good news response:",
+     "options": [
+      {
+       "text": "Good for you!"
+      },
+      {
+       "text": "Bad luck!"
+      },
+      {
+       "text": "That's awful."
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u10l6-q16"
+    },
+    {
+     "type": "choice",
+     "prompt": "Bad news start:",
+     "options": [
+      {
+       "text": "Unfortunately, …"
+      },
+      {
+       "text": "Oh, wow!"
+      },
+      {
+       "text": "Well done!"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u10l6-q17"
+    },
+    {
+     "type": "choice",
+     "prompt": "First prize in Go Green!:",
+     "options": [
+      {
+       "text": "500 JOD"
+      },
+      {
+       "text": "50 JOD"
+      },
+      {
+       "text": "5,000 JOD"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u10l6-q18"
+    }
+   ]
+  }
+ ]
+}

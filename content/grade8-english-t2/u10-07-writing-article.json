@@ -1,0 +1,684 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Organises an article: title, introduction, paragraphs, conclusion",
+  "Uses Firstly, Furthermore, Finally, For example, For instance",
+  "Writes an article about the environment"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "«عالمي ليس سلّةَ مهملاتك!» مقالٌ فائزٌ عن النفاياتِ في الشوارع. نتعلّمُ منه كيف نكتبُ مقالاً مقنعاً.",
+   "image": "/lessons/photos/deforest.jpg"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "A good article starts with …",
+    "options": [
+     {
+      "text": "an interesting title"
+     },
+     {
+      "text": "a list of words"
+     },
+     {
+      "text": "the date"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u10l7-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦My world is not your rubbish bin⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "درسُ الكتابة: المقال.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦An article⁩",
+      "kick": "⁦Lesson 7A⁩",
+      "sub": "⁦Writing⁩"
+     },
+     "id": "fm-g8-english-t2-u10-07-writing-article-01"
+    },
+    {
+     "set": "studio",
+     "say": "إعلان: «مطلوب مقالات!» ثلاثةُ أسئلة على المقالِ أن يجيبَ عنها.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦Which local environmental problem are you most interested in?⁩",
+       "⁦Why is it a problem?⁩",
+       "⁦What can young people do about it?⁩"
+      ],
+      "title": "⁦Articles wanted!⁩"
+     },
+     "id": "fm-g8-english-t2-u10-07-writing-article-02"
+    },
+    {
+     "set": "studio",
+     "say": "المقدّمة والفقرةُ الأولى.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "I live in a huge city with two million people, so there are several typical environmental problems, such as traffic and air pollution. However, for me, one of the worst problems is rubbish on the streets.",
+       "Firstly, rubbish on the streets is unhealthy for both humans and wildlife. For example, rubbish attracts animals like rats and they spread diseases.",
+       "Furthermore, a lot of rubbish goes down rivers and adds to the pollution in the sea. Finally, it costs a lot of money to clean up our rubbish."
+      ],
+      "look": "book",
+      "title": "Why is it a problem?",
+      "hl": [
+       "Firstly",
+       "For example",
+       "Furthermore",
+       "Finally"
+      ],
+      "ltr": true
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Why is rubbish unhealthy?",
+      "options": [
+       {
+        "text": "It attracts rats and they spread diseases."
+       },
+       {
+        "text": "It is heavy."
+       },
+       {
+        "text": "It smells nice to people."
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u10l7-film2"
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t2-u10-07-writing-article-03"
+    },
+    {
+     "set": "studio",
+     "say": "الحلولُ والخاتمة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "Young people need to set an example for the next generation and either put their rubbish in the bin or, if possible, a recycling bin.",
+       "They could also start a local campaign. For instance, at our school we organised a petition to put more bins on the streets. We got 2,000 signatures!",
+       "In my opinion, it's not that difficult to solve the problem of rubbish. I'm sure we could all do a lot more. Neither people nor animals benefit from a polluted planet. A planet which is in our hands!"
+      ],
+      "look": "book",
+      "title": "What can young people do?",
+      "hl": [
+       "For instance",
+       "2,000 signatures",
+       "In my opinion",
+       "in our hands"
+      ],
+      "ltr": true
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "What did the writer's school organise?",
+      "options": [
+       {
+        "text": "a petition for more bins"
+       },
+       {
+        "text": "a concert"
+       },
+       {
+        "text": "a beach trip"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u10l7-film3"
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t2-u10-07-writing-article-04"
+    },
+    {
+     "set": "studio",
+     "say": "خطّةُ المقال.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "levels",
+      "rings": [
+       {
+        "t": "⁦An interesting title⁩",
+        "e": "🏷️"
+       },
+       {
+        "t": "⁦Introduce the topic⁩",
+        "e": "🚪"
+       },
+       {
+        "t": "⁦2–3 paragraphs: answer each question⁩",
+        "e": "📝"
+       },
+       {
+        "t": "⁦Give examples⁩",
+        "e": "🔍"
+       },
+       {
+        "t": "⁦Short conclusion + interesting sentence⁩",
+        "e": "🎯"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "«To sum up» starts the …",
+      "options": [
+       {
+        "text": "conclusion"
+       },
+       {
+        "text": "title"
+       },
+       {
+        "text": "first example"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u10l7-film4"
+     },
+     "id": "fm-g8-english-t2-u10-07-writing-article-05"
+    },
+    {
+     "set": "studio",
+     "say": "أفكارٌ لمقالِك: أشياءُ صديقةٌ للبيئة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🚲",
+        "w": "walk or cycle to school",
+        "m": "أمشي أو أركبُ الدرّاجة"
+       },
+       {
+        "e": "🥕",
+        "w": "grow food at home",
+        "m": "أزرعُ طعامي"
+       },
+       {
+        "e": "🗑️",
+        "w": "pick up rubbish",
+        "m": "ألتقطُ النفايات"
+       },
+       {
+        "e": "♻️",
+        "w": "recycle waste",
+        "m": "أعيدُ التدوير"
+       },
+       {
+        "e": "🚰",
+        "w": "save water",
+        "m": "أوفّرُ الماء"
+       },
+       {
+        "e": "💡",
+        "w": "turn off lights",
+        "m": "أطفئُ الأضواء"
+       },
+       {
+        "e": "📦",
+        "w": "use less packaging",
+        "m": "أقلّلُ التغليف"
+       },
+       {
+        "e": "🎨",
+        "w": "design posters",
+        "m": "أصمّمُ ملصقات"
+       }
+      ],
+      "title": "Ideas"
+     },
+     "id": "fm-g8-english-t2-u10-07-writing-article-06"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: مقالي «يومي الأخضر»",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "⁦I want to write an article for the website. My title is «My Green Day!»⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏷️",
+      "t": "⁦title⁩"
+     },
+     "id": "lf-g8-english-t2-u10-07-writing-article-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "⁦Good! Introduce the topic first. Then write what you do every day.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚪",
+      "t": "⁦introduction⁩"
+     },
+     "id": "lf-g8-english-t2-u10-07-writing-article-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "⁦Firstly, I walk to school. For example, yesterday I walked with my brother.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📝",
+      "t": "⁦Firstly · For example⁩"
+     },
+     "id": "lf-g8-english-t2-u10-07-writing-article-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "⁦And finish with an interesting sentence!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "Finish your article with …",
+      "options": [
+       {
+        "text": "a short conclusion"
+       },
+       {
+        "text": "a new problem"
+       },
+       {
+        "text": "a question list"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u10l7-life5"
+     },
+     "cam": "two",
+     "at": 1330,
+     "id": "lf-g8-english-t2-u10-07-writing-article-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بيكتب مقالات الصحف؟ الصحفيّ البيئيّ: ⁦My world is not your rubbish bin!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/deforest.jpg",
+      "cap": "الصحفيُّ البيئيّ",
+      "credit": "R. Henrik Nilsson · CC BY 4.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t2-u10-07-writing-article-05",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "Which part of the article?",
+    "bins": [
+     {
+      "t": "Introduce the topic",
+      "e": "🚪"
+     },
+     {
+      "t": "Answer the questions",
+      "e": "📝"
+     },
+     {
+      "t": "Give examples",
+      "e": "🔍"
+     },
+     {
+      "t": "Conclusion",
+      "e": "🎯"
+     }
+    ],
+    "items": [
+     {
+      "t": "I live in a huge city with two million people.",
+      "b": 0
+     },
+     {
+      "t": "One of the biggest problems is …",
+      "b": 0
+     },
+     {
+      "t": "Firstly, rubbish is unhealthy.",
+      "b": 1
+     },
+     {
+      "t": "Finally, it costs a lot of money.",
+      "b": 1
+     },
+     {
+      "t": "For example, rubbish attracts rats.",
+      "b": 2
+     },
+     {
+      "t": "For instance, we organised a petition.",
+      "b": 2
+     },
+     {
+      "t": "In my opinion, it's not that difficult.",
+      "b": 3
+     },
+     {
+      "t": "Our planet is in our hands.",
+      "b": 3
+     }
+    ],
+    "id": "g8en2-u10l7-a6"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Does the article answer all the questions in the notice?",
+    "options": [
+     {
+      "text": "Yes, all three."
+     },
+     {
+      "text": "Only the first one."
+     },
+     {
+      "text": "No."
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u10l7-b7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What are «typical» problems in a big city?",
+    "options": [
+     {
+      "text": "traffic and air pollution"
+     },
+     {
+      "text": "snakes and sharks"
+     },
+     {
+      "text": "waterfalls"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u10l7-b8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "A lot of rubbish goes down rivers and adds to the pollution in the sea.",
+    "answer": true,
+    "id": "g8en2-u10l7-b9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "How many signatures did the school petition get?",
+    "answer": 2000,
+    "id": "g8en2-u10l7-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the parts in order.",
+    "items": [
+     "Title",
+     "Introduction",
+     "Why is it a problem?",
+     "What can young people do?",
+     "Conclusion"
+    ],
+    "id": "g8en2-u10l7-b11"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Write your article: What things do you do in your daily life that are good for the environment? What could you do that you haven't done yet? What should we do to encourage young people? Use a title, an introduction, examples and a conclusion.",
+    "rubric": [
+     "title",
+     "daily life",
+     "haven't done yet",
+     "encourage young people",
+     "conclusion"
+    ],
+    "review": false,
+    "min": 80,
+    "checks": [
+     {
+      "t": "linking word",
+      "re": "\\b(Firstly|Furthermore|Finally)\\b"
+     },
+     {
+      "t": "example",
+      "re": "\\b(For example|For instance)\\b"
+     },
+     {
+      "t": "conclusion",
+      "re": "\\b(In my opinion|To sum up|In conclusion)\\b"
+     },
+     {
+      "t": "Present Perfect",
+      "re": "\\b(haven't|have never|I've)\\b"
+     }
+    ],
+    "sample": "MY GREEN DAY!\nI live in Irbid, and I try to help the environment every day. Firstly, I walk to school, and I always turn off the lights when I leave a room. For example, last week our family's electricity bill was lower!\nI haven't grown food at home yet, but I would like to try. I could also volunteer on a wildlife project in Ajloun.\nYoung people should design posters and make videos to encourage their friends. For instance, our class has made a video about saving water.\nIn conclusion, small things can make a big difference. Our planet is in our hands!",
+    "id": "g8en2-u10l7-c12"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "To add another reason:",
+     "options": [
+      {
+       "text": "Furthermore"
+      },
+      {
+       "text": "In conclusion"
+      },
+      {
+       "text": "However"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u10l7-q13"
+    },
+    {
+     "type": "choice",
+     "prompt": "To give an example:",
+     "options": [
+      {
+       "text": "For instance"
+      },
+      {
+       "text": "Finally"
+      },
+      {
+       "text": "Firstly"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u10l7-q14"
+    },
+    {
+     "type": "choice",
+     "prompt": "The last part of an article:",
+     "options": [
+      {
+       "text": "a conclusion"
+      },
+      {
+       "text": "a title"
+      },
+      {
+       "text": "an introduction"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u10l7-q15"
+    }
+   ]
+  }
+ ]
+}

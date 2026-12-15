@@ -1,0 +1,651 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Names weather nouns and adjectives",
+  "Matches a conversation to its situation",
+  "Talks about a weather forecast"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "غائمٌ أم ضبابيّ أم عاصف؟ نقرأُ خريطةَ الطقس ونتعلّمُ الاسمَ والصفةَ لكلِّ حالة.",
+   "image": "/lessons/photos/rainbow.jpg"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "There is a lot of fog. It's …",
+    "options": [
+     {
+      "text": "foggy"
+     },
+     {
+      "text": "fogy"
+     },
+     {
+      "text": "fogging"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u10l5-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦What's the weather like?⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "درسُ الاستماع: الطقسُ والنشرةُ الجوّيّة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Weather⁩",
+      "kick": "⁦Lesson 5A⁩",
+      "sub": "⁦Listening and Vocabulary⁩"
+     },
+     "id": "fm-g8-english-t2-u10-05-listening-weather-01"
+    },
+    {
+     "set": "studio",
+     "say": "الاسمُ ← الصفة: نضيفُ ⁦y.⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "vform",
+      "items": [
+       {
+        "a": "cloud",
+        "b": "cloudy",
+        "e": "☁️"
+       },
+       {
+        "a": "rain",
+        "b": "rainy",
+        "e": "🌧️"
+       },
+       {
+        "a": "snow",
+        "b": "snowy",
+        "e": "❄️"
+       },
+       {
+        "a": "storm",
+        "b": "stormy",
+        "e": "⛈️"
+       },
+       {
+        "a": "wind",
+        "b": "windy",
+        "e": "🌬️"
+       },
+       {
+        "a": "fog",
+        "b": "foggy",
+        "e": "🌫️",
+        "tag": "/gg/"
+       },
+       {
+        "a": "sun",
+        "b": "sunny",
+        "e": "☀️",
+        "tag": "/nn/"
+       }
+      ],
+      "title": "Noun → adjective"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "sun → ?",
+      "options": [
+       {
+        "text": "sunny"
+       },
+       {
+        "text": "suny"
+       },
+       {
+        "text": "sunay"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u10l5-film2"
+     },
+     "id": "fm-g8-english-t2-u10-05-listening-weather-02"
+    },
+    {
+     "set": "studio",
+     "say": "أربعةُ مواقف نسمعُها مع المعلّم.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦A a podcast about the weather⁩",
+       "⁦B a conversation between two friends⁩",
+       "⁦C a conversation between a parent and a child⁩",
+       "⁦D a weather forecast⁩"
+      ],
+      "title": "⁦Four situations (10.5)⁩"
+     },
+     "id": "fm-g8-english-t2-u10-05-listening-weather-03"
+    },
+    {
+     "set": "studio",
+     "say": "لكلِّ سؤالٍ موقفُه.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "split",
+      "a": {
+       "h": "⁦Question⁩",
+       "lines": [
+        "⁦1 What will the weather be like next week?⁩",
+        "⁦2 What does Issa advise Ali to do?⁩",
+        "⁦3 Why does Clare think we give storms names?⁩",
+        "⁦4 What do Cameron and his mum agree about?⁩"
+       ]
+      },
+      "b": {
+       "h": "⁦Situation⁩",
+       "lines": [
+        "⁦D a weather forecast⁩",
+        "⁦B two friends⁩",
+        "⁦A a podcast⁩",
+        "⁦C a parent and a child⁩"
+       ]
+      },
+      "title": "⁦Match⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Cameron and his mum = …",
+      "options": [
+       {
+        "text": "a parent and a child"
+       },
+       {
+        "text": "two friends"
+       },
+       {
+        "text": "a podcast"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u10l5-film3"
+     },
+     "id": "fm-g8-english-t2-u10-05-listening-weather-04"
+    },
+    {
+     "set": "studio",
+     "say": "جملٌ من الكتاب.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦It's really hot today. You shouldn't sit in the sun for a long time.⁩",
+       "⁦Dad doesn't want to drive today. It's too foggy and he can't see.⁩",
+       "⁦I hate stormy weather because I'm afraid of lightning.⁩",
+       "⁦Be careful! The wind is so strong I almost fell over.⁩"
+      ],
+      "title": "⁦Weather sentences⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Dad can't see because it's too …",
+      "options": [
+       {
+        "text": "foggy"
+       },
+       {
+        "text": "sunny"
+       },
+       {
+        "text": "windy"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u10l5-film4"
+     },
+     "id": "fm-g8-english-t2-u10-05-listening-weather-05"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: النشرةُ الجوّيّة",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "⁦Dad, what's the weather like in Amman tomorrow?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📺",
+      "t": "⁦the weather forecast⁩"
+     },
+     "id": "lf-g8-english-t2-u10-05-listening-weather-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "⁦The forecast says it will be cloudy and windy. Maybe rainy in the evening.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦point⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌬️",
+      "t": "⁦cloudy · windy⁩"
+     },
+     "id": "lf-g8-english-t2-u10-05-listening-weather-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "⁦What about snow?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "❄️",
+      "t": "⁦snowy?⁩"
+     },
+     "id": "lf-g8-english-t2-u10-05-listening-weather-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "⁦No snow this week. But take a coat!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦point⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "There's a lot of wind. It's …",
+      "options": [
+       {
+        "text": "windy"
+       },
+       {
+        "text": "windly"
+       },
+       {
+        "text": "winded"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u10l5-life5"
+     },
+     "cam": "two",
+     "at": 840,
+     "id": "lf-g8-english-t2-u10-05-listening-weather-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "مين بيكتب النشرة الجوّيّة؟ خبيرُ الأرصاد الجوّيّة: ⁦Tomorrow will be stormy in the north and sunny in Aqaba.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦point⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/rainbow.jpg",
+      "cap": "خبيرُ الأرصادِ الجوّيّة",
+      "credit": "Eric Rolph at English Wikipedia · CC BY-SA 2.5 · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t2-u10-05-listening-weather-05",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the noun and the adjective.",
+    "pairs": [
+     [
+      "cloud",
+      "cloudy"
+     ],
+     [
+      "storm",
+      "stormy"
+     ],
+     [
+      "rain",
+      "rainy"
+     ],
+     [
+      "wind",
+      "windy"
+     ],
+     [
+      "fog",
+      "foggy"
+     ],
+     [
+      "sun",
+      "sunny"
+     ],
+     [
+      "snow",
+      "snowy"
+     ]
+    ],
+    "id": "g8en2-u10l5-a6"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "It's really hot today. You shouldn't sit in the ___ for a long time.",
+    "options": [
+     "sun",
+     "sunny",
+     "fog"
+    ],
+    "answer": 0,
+    "id": "g8en2-u10l5-b7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Dad doesn't want to drive today. It's too ___ and he can't see.",
+    "options": [
+     "foggy",
+     "fog",
+     "sun"
+    ],
+    "answer": 0,
+    "id": "g8en2-u10l5-b8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "I hate ___ weather because I'm afraid of lightning.",
+    "options": [
+     "stormy",
+     "storm",
+     "sunny"
+    ],
+    "answer": 0,
+    "id": "g8en2-u10l5-b9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Be careful! The ___ is so strong I almost fell over.",
+    "options": [
+     "wind",
+     "windy",
+     "snow"
+    ],
+    "answer": 0,
+    "id": "g8en2-u10l5-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the question and the situation.",
+    "pairs": [
+     [
+      "What will the weather be like next week?",
+      "a weather forecast"
+     ],
+     [
+      "What does Issa advise Ali to do?",
+      "two friends"
+     ],
+     [
+      "Why do we give storms names?",
+      "a podcast"
+     ],
+     [
+      "What do Cameron and his mum agree about?",
+      "a parent and a child"
+     ]
+    ],
+    "id": "g8en2-u10l5-b11"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Write a short weather forecast for three cities in Jordan for tomorrow.",
+    "rubric": [
+     "three cities",
+     "weather adjectives"
+    ],
+    "review": false,
+    "min": 30,
+    "checks": [
+     {
+      "t": "weather adjective",
+      "re": "\\b(cloudy|foggy|rainy|snowy|stormy|sunny|windy)\\b"
+     },
+     {
+      "t": "will",
+      "re": "\\bwill\\b"
+     }
+    ],
+    "sample": "Tomorrow it will be cloudy and windy in Amman. It will be rainy and foggy in Ajloun in the morning. In Aqaba, it will be sunny and hot, so you shouldn't sit in the sun for a long time.",
+    "id": "g8en2-u10l5-c12"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "rain → ?",
+     "options": [
+      {
+       "text": "rainy"
+      },
+      {
+       "text": "rainny"
+      },
+      {
+       "text": "rained"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u10l5-q13"
+    },
+    {
+     "type": "choice",
+     "prompt": "Lightning comes in ___ weather.",
+     "options": [
+      {
+       "text": "stormy"
+      },
+      {
+       "text": "sunny"
+      },
+      {
+       "text": "foggy"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u10l5-q14"
+    },
+    {
+     "type": "choice",
+     "prompt": "A ___ tells you about tomorrow's weather.",
+     "options": [
+      {
+       "text": "weather forecast"
+      },
+      {
+       "text": "map key"
+      },
+      {
+       "text": "podcast"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u10l5-q15"
+    }
+   ]
+  }
+ ]
+}
