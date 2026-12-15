@@ -16,6 +16,7 @@ import { G5Insert, G5_KINDS, type G5Prop } from "./G5Insert";
 import { G5Insert2, G5_KINDS2, type G5Prop2 } from "./G5Insert2";
 import { G5Insert3, G5_KINDS3, type G5Prop3 } from "./G5Insert3";
 import { G5Insert4, G5_KINDS4, type G5Prop4 } from "./G5Insert4";
+import { G5Insert5, G5_KINDS5, type G5Prop5 } from "./G5Insert5";
 import { Person, heightOf, nameOf, EN_NAMES_B, EN_NAMES_C, type Crew, type Pose, type Who } from "./People";
 import { FLOOR, Odometer, SetDefs, SetView, type SetName } from "./sets";
 import { Mixed, Over, u } from "./Over";
@@ -84,6 +85,8 @@ export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean
   | G5Prop3
   /** grades 5–8 decimals: decimal place-value chart, decimal column sums, rounding, hundred grid (life/G5Insert4.tsx) */
   | G5Prop4
+  /** grades 5–8 algebra: algebra tiles and the equation mat, bar models (life/G5Insert5.tsx) */
+  | G5Prop5
   | SciProp | Sci2Prop | Sci3Prop | Sci4Prop | SocProp | IslProp | Isl2Prop | EnProp | ArProp | TimeProp | Meas3Prop | Data3Prop | SciG3Prop | SciG3Prop2 | SocG3Prop | SocG3Prop2
   /** words written on the classroom's smart board while the teacher explains (class set only) */
   | { kind: "board"; lines: string[]; e?: string; hl?: string };
@@ -230,6 +233,7 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
       {p && G5_KINDS2.includes(p.kind) && <G5Insert2 p={p as G5Prop2} t={t} dur={dur} />}
       {p && G5_KINDS3.includes(p.kind) && <G5Insert3 p={p as G5Prop3} t={t} dur={dur} />}
       {p && G5_KINDS4.includes(p.kind) && <G5Insert4 p={p as G5Prop4} t={t} dur={dur} />}
+      {p && G5_KINDS5.includes(p.kind) && <G5Insert5 p={p as G5Prop5} t={t} dur={dur} />}
       {p && SCI_KINDS.includes(p.kind) && <SciInsert p={p as SciProp} t={t} dur={dur} />}
       {p && SCI2_KINDS.includes(p.kind) && <SciInsert2 p={p as Sci2Prop} t={t} dur={dur} />}
       {p && SCI3_KINDS.includes(p.kind) && <SciInsert3 p={p as Sci3Prop} t={t} dur={dur} />}

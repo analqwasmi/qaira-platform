@@ -44,7 +44,8 @@ PHOTOS = os.path.join(ROOT, "public/lessons/photos")
 # ---------------------------------------------------------------- film shots (documentary, narrator only)
 _AR = re.compile(r"[\u0600-\u06FF]")
 _NUM = r"\(?√?[0-9][0-9,.]*(?: [0-9]+/[0-9]+|/[0-9]+)?[²³]?\)?[°%]?"    # 2 3/4 and 11/4 are one number
-_RUN = re.compile(_NUM + r"(?:\s*[+\-−×÷=<>≈≤≥≠]\s*(?:" + _NUM + r"|[?؟]))+"
+_TERM = _NUM + r"(?: ?(?:cm|mm|km|kg|mL|m|g|L)[²³]?(?![A-Za-z])|[a-z](?![A-Za-z]))?|(?<![A-Za-z])[a-z](?![A-Za-z])"   # 3x, x, 4n: algebra terms
+_RUN = re.compile(r"(?:" + _TERM + r")(?:\s*[+\-−×÷=<>≈≤≥≠]\s*(?:" + _TERM + r"|[?؟]))+"
                   r"|\((?:[0-9]+|[xy])\s*,\s*(?:[0-9]+|[xy])\)"   # an ordered pair (3, 5)
                   r"|(?<![0-9/])[0-9]+ [0-9]+/[0-9]+(?: (?:cm|km|kg|mm|m²|m|g|L|ton)(?![A-Za-z]))?")   # a mixed number alone
 

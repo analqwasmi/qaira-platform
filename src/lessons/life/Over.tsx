@@ -24,7 +24,7 @@ const UNIT = "(?:\\s*(?:km|dm|cm|mm|min|mL|m|kg|g|ton|L|h|s)[²³]?(?![a-zA-Z]))
 // Arabic sentence stays as it is
 // a clock time (6:48, 10:15 a.m.) and a.m./p.m. on their own are one piece too (split at the colon, 6:48 showed as 48:6)
 const TIME = "[0-9]{1,2}:[0-9]{2}(?![0-9])(?:\\s*[ap]\\.m\\.)?", AMPM = "(?<![a-zA-Z])[ap]\\.m\\.";
-const OPD = `(?:${TIME}|${N}${UNIT}|${AMPM}|□|${VAR}|[?؟](?=\\s*[−+×÷=<>]))`;
+const OPD = `(?:${TIME}|${N}(?:[a-z](?![a-zA-Z]))?${UNIT}|${AMPM}|□|${VAR}|[?؟](?=\\s*[−+×÷=<>]))`;
 // a sign may lead a run only at the start of a line (a line that goes on from the one above: ≈ 600 + 800 = 1400,
 // × 4 = 12); after a word (العلبة = 10 أقلام, 9 مئات + 4 مئات, أيُّ عددٍ ÷ 1) it stays a sign of its own
 // an ordered pair (3, 5) / (x, y) is one piece too (it showed as (5 ,3))
