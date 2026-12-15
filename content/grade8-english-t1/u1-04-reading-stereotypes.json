@@ -1,0 +1,878 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Reads quickly for the main idea of each comment using key words",
+  "Matches comments to stereotypes and finds details in a text",
+  "Understands and uses the phrasal verbs get back, look up, stay in and put on"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "يقولون عن المراهقين: لا يفكّرون إلّا في الألعاب، ولا يتحرّكون من أمامِ الشاشة… هل هذا صحيح؟ أربعةُ مراهقين يردّون.",
+   "emoji": "🤔"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "A stereotype is …",
+    "options": [
+     {
+      "text": "a fixed idea about a group of people that is often not true"
+     },
+     {
+      "text": "a type of music"
+     },
+     {
+      "text": "a school rule"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l4-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦Stereotypes! Are they true?⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "درسُ قراءة. المهارة: الفكرةُ الرئيسيّة، ⁦main idea.⁩ نقرأُ بسرعة، ولا نقلقُ من الكلماتِ الجديدة، ونبحثُ عن الكلماتِ المفتاحيّة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Stereotypes!⁩",
+      "kick": "⁦Lesson 4A⁩",
+      "sub": "⁦Reading for the main idea⁩"
+     },
+     "id": "fm-g8-english-t1-u1-04-reading-stereotypes-01"
+    },
+    {
+     "set": "studio",
+     "say": "الصورةُ النمطيّة: فكرةٌ ثابتةٌ نعمّمُها على مجموعةٍ كاملةٍ من الناس، وكثيراً ما تكونُ غيرَ صحيحة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "defn",
+      "term": "الصورةُ النمطيّة",
+      "def": "⁦a fixed idea that people have about what a group of people is like, which is often not true⁩",
+      "en": "⁦a stereotype⁩"
+     },
+     "id": "fm-g8-english-t1-u1-04-reading-stereotypes-02"
+    },
+    {
+     "set": "studio",
+     "say": "أربعُ صورٍ نمطيّةٍ عن المراهقين. سنقرأُ أربعةَ تعليقات، ونطابقُ كلَّ تعليقٍ مع الصورةِ التي يردُّ عليها.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦a · They don't think about the future.⁩",
+       "⁦b · They aren't interested in the real world.⁩",
+       "⁦c · They don't do any exercise.⁩",
+       "⁦d · They're only interested in computer games.⁩"
+      ],
+      "title": "⁦Four stereotypes⁩"
+     },
+     "id": "fm-g8-english-t1-u1-04-reading-stereotypes-03"
+    },
+    {
+     "set": "studio",
+     "say": "إيمان: هي نادراً ما تقرأُ الصحفَ الورقيّة، لكنّها تقرأُ الأخبارَ على الإنترنت كلَّ يوم، وتتحدّثُ مع زملائِها عن الأحداث، وتبحثُ عن المعلومات. إذاً هي تردُّ على الصورةِ ⁦b.⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "Eman: I hardly ever read newspapers, but I read the news online every day.",
+       "At school, we talk about events in the world,",
+       "and I often look up information online."
+      ],
+      "look": "book",
+      "title": "Eman",
+      "hl": [
+       "news online every day",
+       "look up"
+      ],
+      "ltr": true
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Eman's comment answers stereotype …",
+      "options": [
+       {
+        "text": "b · the real world"
+       },
+       {
+        "text": "d · computer games"
+       },
+       {
+        "text": "c · exercise"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u1l4-film2"
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t1-u1-04-reading-stereotypes-04"
+    },
+    {
+     "set": "studio",
+     "say": "أسامة: يحبُّ كرةَ القدمِ وكتبَ التاريخ، وعندما يشغّلُ والداه التلفاز يريدُ أن يشاهدَ الشيءَ نفسَه. إذاً هو يردُّ على الصورةِ ⁦d⁩: ليس مهتمّاً بالألعابِ فقط.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "Osama: I love football and I read history books.",
+       "My brother is 13 and he plays games, but not all the time.",
+       "When my parents put on the TV, I often want to watch the same things!"
+      ],
+      "look": "book",
+      "title": "Osama",
+      "hl": [
+       "football",
+       "history books",
+       "put on"
+      ],
+      "ltr": true
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t1-u1-04-reading-stereotypes-05"
+    },
+    {
+     "set": "studio",
+     "say": "حامد: عندَه أفكارٌ عن مهنتِه في المستقبل، لكنّ الأصدقاءَ والهواياتِ أهمُّ عندَه الآن، وعندما يعودُ من المدرسةِ لا يريدُ دائماً أن يكونَ جادّاً. إذاً هو يردُّ على الصورةِ ⁦a.⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "Hamed: I've got ideas about my future job,",
+       "but at the moment my friends and hobbies are more important.",
+       "When I get back from school, I don't always want to be serious!"
+      ],
+      "look": "book",
+      "title": "Hamed",
+      "hl": [
+       "future job",
+       "get back"
+      ],
+      "ltr": true
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t1-u1-04-reading-stereotypes-06"
+    },
+    {
+     "set": "studio",
+     "say": "مريم: تمارسُ الرياضةَ مرّتين في الأسبوع، والكرةَ الطائرةَ أيّامَ السبتِ في الثامنة، وتذهبُ إلى المدرسةِ على الدرّاجة، ونادراً ما تأكلُ الوجباتِ السريعة. تقول: بعضُ المراهقين يبقونَ في البيتِ طوالَ الوقت، لكنْ ليس كلُّهم. إذاً هي تردُّ على الصورةِ ⁦c.⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "Mariam: I do sport twice a week. I play volleyball on Saturdays at eight.",
+       "I cycle to school and I hardly ever eat fast food.",
+       "Some teenagers stay in all the time, but not all of us!"
+      ],
+      "look": "book",
+      "title": "Mariam",
+      "hl": [
+       "twice a week",
+       "cycle",
+       "stay in"
+      ],
+      "ltr": true
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Who does a lot of sport?",
+      "options": [
+       {
+        "text": "Mariam"
+       },
+       {
+        "text": "Hamed"
+       },
+       {
+        "text": "Eman"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u1l4-film3"
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t1-u1-04-reading-stereotypes-07"
+    },
+    {
+     "set": "studio",
+     "say": "أفعالٌ مركّبة، ⁦phrasal verbs⁩، من النصّ: فعلٌ وحرفٌ يصنعانِ معنىً جديداً.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🔙",
+        "w": "get back",
+        "m": "يعود = return"
+       },
+       {
+        "e": "🔎",
+        "w": "look up",
+        "m": "يبحثُ عن معلومة"
+       },
+       {
+        "e": "🏠",
+        "w": "stay in",
+        "m": "يبقى في البيت = not leave home"
+       },
+       {
+        "e": "▶️",
+        "w": "put on",
+        "m": "يشغّلُ موسيقى أو فيلماً"
+       }
+      ],
+      "title": "Phrasal verbs"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "I don't know this word. I'll ___ it ___ in a dictionary.",
+      "options": [
+       {
+        "text": "look … up"
+       },
+       {
+        "text": "put … on"
+       },
+       {
+        "text": "get … back"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u1l4-film4"
+     },
+     "id": "fm-g8-english-t1-u1-04-reading-stereotypes-08"
+    },
+    {
+     "set": "studio",
+     "say": "نستعملُها في أسئلةٍ نسألُها لزملائنا.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "When you get back from school, what do you do first?",
+        "hl": [
+         "get back"
+        ],
+        "m": "عندما تعودُ من المدرسة",
+        "e": "🎒"
+       },
+       {
+        "t": "Do you ever stay in on Saturday night?",
+        "hl": [
+         "stay in"
+        ],
+        "m": "تبقى في البيت",
+        "e": "🏠"
+       },
+       {
+        "t": "How often do you put on your favourite song?",
+        "hl": [
+         "put on"
+        ],
+        "m": "تشغّلُ أغنيتَك المفضّلة",
+        "e": "🎵"
+       },
+       {
+        "t": "What information do you often look up on your phone?",
+        "hl": [
+         "look up"
+        ],
+        "m": "تبحثُ عن معلومات",
+        "e": "🔎"
+       }
+      ],
+      "title": "Ask a partner"
+     },
+     "id": "fm-g8-english-t1-u1-04-reading-stereotypes-09"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: الكبار كمان عندهم صورة نمطية",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منقول عن المراهقين أشياء مش صحيحة. وعن الكبار؟ شو بنقول؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧓",
+      "t": "⁦stereotypes about adults⁩"
+     },
+     "id": "lf-g8-english-t1-u1-04-reading-stereotypes-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "⁦They never listen to young people!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦point⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👂",
+      "t": "⁦never listen⁩"
+     },
+     "id": "lf-g8-english-t1-u1-04-reading-stereotypes-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦They work all the time⁩… بس بابا بيلعب معي شطرنج كل جمعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "♟️",
+      "t": "⁦not true for my dad⁩"
+     },
+     "id": "lf-g8-english-t1-u1-04-reading-stereotypes-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "⁦And they always watch TV in the evenings!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📺",
+      "t": "⁦always watch TV⁩"
+     },
+     "id": "lf-g8-english-t1-u1-04-reading-stereotypes-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شفتوا؟ الصورة النمطية بتعمّم، والناس مختلفين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "A stereotype is often …",
+      "options": [
+       {
+        "text": "not true for everyone"
+       },
+       {
+        "text": "true for everyone"
+       },
+       {
+        "text": "a fact"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u1l4-life5"
+     },
+     "cam": "two",
+     "at": 1330,
+     "id": "lf-g8-english-t1-u1-04-reading-stereotypes-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بيكتب تعليقات وآراء الناس بشغله؟ الصحفي: ⁦He looks up the facts before he writes.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/radio-studio.jpg",
+      "cap": "الصحفيّ",
+      "credit": "Infrogmation of New Orleans · CC BY-SA 4.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t1-u1-04-reading-stereotypes-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the comment and the stereotype.",
+    "pairs": [
+     [
+      "Eman",
+      "b · not interested in the real world"
+     ],
+     [
+      "Osama",
+      "d · only interested in computer games"
+     ],
+     [
+      "Hamed",
+      "a · don't think about the future"
+     ],
+     [
+      "Mariam",
+      "c · don't do any exercise"
+     ]
+    ],
+    "id": "g8en1-u1l4-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "Active reading: what should you do?",
+    "bins": [
+     {
+      "t": "Do it ✅"
+     },
+     {
+      "t": "Don't ✗"
+     }
+    ],
+    "items": [
+     {
+      "t": "read the text quickly",
+      "b": 0
+     },
+     {
+      "t": "look for key words",
+      "b": 0
+     },
+     {
+      "t": "stop at every new word",
+      "b": 1
+     },
+     {
+      "t": "read every word slowly the first time",
+      "b": 1
+     }
+    ],
+    "id": "g8en1-u1l4-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the phrasal verbs and the meanings.",
+    "pairs": [
+     [
+      "get back",
+      "return"
+     ],
+     [
+      "look up",
+      "find information"
+     ],
+     [
+      "stay in",
+      "not leave home"
+     ],
+     [
+      "put on",
+      "play music or a film"
+     ]
+    ],
+    "id": "g8en1-u1l4-a8"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "Read and choose the person: Eman, Osama, Hamed or Mariam."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "This person cares about the real world.",
+    "options": [
+     {
+      "text": "Eman"
+     },
+     {
+      "text": "Osama"
+     },
+     {
+      "text": "Hamed"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l4-b9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "This person's taste is often similar to his parents'.",
+    "options": [
+     {
+      "text": "Osama"
+     },
+     {
+      "text": "Hamed"
+     },
+     {
+      "text": "Mariam"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l4-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "This person thinks more about hobbies than getting a job.",
+    "options": [
+     {
+      "text": "Hamed"
+     },
+     {
+      "text": "Eman"
+     },
+     {
+      "text": "Osama"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l4-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "This person does a lot of sport.",
+    "options": [
+     {
+      "text": "Mariam"
+     },
+     {
+      "text": "Eman"
+     },
+     {
+      "text": "Hamed"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l4-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Mariam often eats fast food.",
+    "answer": false,
+    "id": "g8en1-u1l4-b13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Eman reads the news online every day.",
+    "answer": true,
+    "id": "g8en1-u1l4-b14"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "When you ___ from school, what do you do first?",
+    "options": [
+     "get back",
+     "put on",
+     "stay in"
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l4-b15"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Do you ever ___ on Saturday night?",
+    "options": [
+     "stay in",
+     "look up",
+     "get back"
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l4-b16"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "How often do you ___ your favourite song?",
+    "options": [
+     "put on",
+     "look up",
+     "get back"
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l4-b17"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "What information do you often ___ on your phone?",
+    "options": [
+     "look up",
+     "put on",
+     "stay in"
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l4-b18"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Choose one stereotype about teenagers. Is it true for you? Write a short comment like Eman's or Mariam's.",
+    "rubric": [
+     "the stereotype",
+     "what you really do",
+     "how often"
+    ],
+    "review": false,
+    "min": 30,
+    "checks": [
+     {
+      "t": "an adverb of frequency",
+      "re": "\\b(never|hardly ever|sometimes|often|usually|always)\\b"
+     }
+    ],
+    "sample": "People say teenagers don't do any exercise, but that isn't true for me. I walk to school every day and I play basketball three times a week. I hardly ever stay in at the weekend.",
+    "id": "g8en1-u1l4-c19"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Reflect: write two stereotypes about adults. Do you agree?",
+    "rubric": [
+     "two stereotypes",
+     "agree / don't agree"
+    ],
+    "review": false,
+    "min": 15,
+    "sample": "People say adults never listen to young people. I don't agree, my mum always listens to me. They also say adults work all the time. That's true for my uncle!",
+    "id": "g8en1-u1l4-c20"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "«stay in» means:",
+     "options": [
+      {
+       "text": "not leave home"
+      },
+      {
+       "text": "return"
+      },
+      {
+       "text": "find information"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u1l4-q21"
+    },
+    {
+     "type": "choice",
+     "prompt": "To find the main idea, you …",
+     "options": [
+      {
+       "text": "read quickly and look for key words"
+      },
+      {
+       "text": "translate every word"
+      },
+      {
+       "text": "read only the title"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u1l4-q22"
+    },
+    {
+     "type": "choice",
+     "prompt": "Mariam ___ to school.",
+     "options": [
+      {
+       "text": "cycles"
+      },
+      {
+       "text": "drives"
+      },
+      {
+       "text": "flies"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u1l4-q23"
+    }
+   ]
+  }
+ ]
+}

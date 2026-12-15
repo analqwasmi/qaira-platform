@@ -1,0 +1,744 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Names things connected with journeys (canal, ladder, plane, skaters)",
+  "Listens for key details in a podcast",
+  "Uses adjectives to describe journeys (dangerous, expensive, freezing, fun, tiny)"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "سلالمُ على جبلٍ شاهق، وقناةٌ متجمّدةٌ تتزلّجُ عليها، وطائرةٌ كلَّ أسبوع… طرقٌ غريبةٌ للوصولِ إلى المدرسة!",
+   "emoji": "🪜"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Very, very cold = …",
+    "options": [
+     {
+      "text": "freezing"
+     },
+     {
+      "text": "tiny"
+     },
+     {
+      "text": "fun"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u4l5-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦Unusual journeys to school⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "درسُ استماع: بودكاست عن ثلاثِ رحلاتٍ غريبةٍ إلى المدرسة. نلتقطُ التفاصيلَ المهمّة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Unusual journeys⁩",
+      "kick": "⁦Lesson 5A⁩",
+      "sub": "⁦Key details⁩"
+     },
+     "id": "fm-g8-english-t1-u4-05-listening-journeys-01"
+    },
+    {
+     "set": "studio",
+     "say": "أشياءُ في الصور.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🌊",
+        "w": "canal",
+        "m": "قناةٌ مائيّة"
+       },
+       {
+        "e": "🪜",
+        "w": "ladder",
+        "m": "سُلَّم"
+       },
+       {
+        "e": "✈️",
+        "w": "plane",
+        "m": "طائرة"
+       },
+       {
+        "e": "⛸️",
+        "w": "skaters",
+        "m": "متزلّجون"
+       }
+      ],
+      "title": "In the photos"
+     },
+     "id": "fm-g8-english-t1-u4-05-listening-journeys-02"
+    },
+    {
+     "set": "studio",
+     "say": "الرحلةُ الأولى في الصين: طلّابٌ من قريةٍ صغيرةٍ جدّاً في الجبال، يتسلّقونَ سلالمَ على جرفٍ عالٍ للوصولِ إلى المدرسة. رحلةٌ خطيرة! والتسجيلُ الكاملُ مع معلّمِك.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tale",
+      "bg": "mountain",
+      "items": [
+       {
+        "e": "🪜",
+        "x": 820,
+        "y": 520,
+        "m": "⁦sway⁩",
+        "s": 134
+       },
+       {
+        "e": "🧒",
+        "x": 780,
+        "y": 420,
+        "m": "⁦bounce⁩",
+        "s": 86,
+        "to": [
+         820,
+         300
+        ]
+       },
+       {
+        "e": "🏘️",
+        "x": 1200,
+        "y": 220,
+        "m": "⁦pop⁩",
+        "s": 96
+       },
+       {
+        "e": "🏫",
+        "x": 400,
+        "y": 760,
+        "m": "⁦pop⁩",
+        "s": 106
+       }
+      ],
+      "cap": "⁦China · a tiny village⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "The Chinese students are from a ___ village.",
+      "options": [
+       {
+        "text": "tiny"
+       },
+       {
+        "text": "freezing"
+       },
+       {
+        "text": "expensive"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u4l5-film2"
+     },
+     "id": "fm-g8-english-t1-u4-05-listening-journeys-03"
+    },
+    {
+     "set": "studio",
+     "say": "الرحلةُ الثانية في كندا: قناةُ ريدو تتجمّدُ في الشتاء، فيتزلّجُ الناسُ عليها إلى المدرسةِ والعمل. الجوُّ متجمّد، لكنّها طريقةٌ ممتعة!",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tale",
+      "bg": "snow",
+      "items": [
+       {
+        "e": "⛸️",
+        "x": 600,
+        "y": 600,
+        "m": "⁦walk⁩",
+        "s": 125,
+        "to": [
+         1300,
+         600
+        ]
+       },
+       {
+        "e": "🎒",
+        "x": 640,
+        "y": 520,
+        "m": "⁦walk⁩",
+        "s": 67,
+        "to": [
+         1340,
+         520
+        ]
+       },
+       {
+        "e": "❄️",
+        "x": 900,
+        "y": 200,
+        "m": "⁦fall⁩",
+        "s": 77
+       }
+      ],
+      "cap": "⁦Canada · the Rideau Canal⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Ice-skating! That's a ___ way to get to school.",
+      "options": [
+       {
+        "text": "fun"
+       },
+       {
+        "text": "tiny"
+       },
+       {
+        "text": "dangerous"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u4l5-film3"
+     },
+     "id": "fm-g8-english-t1-u4-05-listening-journeys-04"
+    },
+    {
+     "set": "studio",
+     "say": "الرحلةُ الثالثة: الطالبُ ثيو براون يدرسُ في لندن، لكنّ لندن غاليةٌ جدّاً، فيعيشُ في بولندا ويطيرُ إلى الدراسة!",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tale",
+      "bg": "city",
+      "items": [
+       {
+        "e": "✈️",
+        "x": 400,
+        "y": 300,
+        "m": "⁦fly⁩",
+        "s": 125,
+        "to": [
+         1400,
+         260
+        ]
+       },
+       {
+        "e": "🏙️",
+        "x": 1400,
+        "y": 600,
+        "m": "⁦pop⁩",
+        "s": 115
+       },
+       {
+        "e": "💷",
+        "x": 800,
+        "y": 650,
+        "m": "⁦bounce⁩",
+        "s": 96
+       }
+      ],
+      "cap": "⁦Theo Brown · Poland → London⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "London is really ___, so Theo lives in Poland.",
+      "options": [
+       {
+        "text": "expensive"
+       },
+       {
+        "text": "freezing"
+       },
+       {
+        "text": "fun"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u4l5-film4"
+     },
+     "id": "fm-g8-english-t1-u4-05-listening-journeys-05"
+    },
+    {
+     "set": "studio",
+     "say": "صفاتٌ للرحلات.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "⚠️",
+        "w": "dangerous",
+        "m": "خطير"
+       },
+       {
+        "e": "💸",
+        "w": "expensive",
+        "m": "غالٍ"
+       },
+       {
+        "e": "🥶",
+        "w": "freezing",
+        "m": "متجمّدٌ جدّاً"
+       },
+       {
+        "e": "🎉",
+        "w": "fun",
+        "m": "ممتع"
+       },
+       {
+        "e": "🐜",
+        "w": "tiny",
+        "m": "صغيرٌ جدّاً"
+       }
+      ],
+      "title": "Adjectives"
+     },
+     "id": "fm-g8-english-t1-u4-05-listening-journeys-06"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: طريقي عالمدرسة",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "⁦How long does your journey to school take?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⏱️",
+      "t": "⁦How long?⁩"
+     },
+     "id": "lf-g8-english-t1-u4-05-listening-journeys-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "⁦About twenty minutes by bus. I usually listen to music.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚌",
+      "t": "⁦by bus⁩"
+     },
+     "id": "lf-g8-english-t1-u4-05-listening-journeys-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "⁦I walk. It takes ten minutes, and in winter it's freezing!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🥶",
+      "t": "⁦freezing⁩"
+     },
+     "id": "lf-g8-english-t1-u4-05-listening-journeys-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "⁦At least we don't climb ladders like the students in China 😄⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦happy⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🪜",
+      "t": "⁦ladders⁩"
+     },
+     "id": "lf-g8-english-t1-u4-05-listening-journeys-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "⁦That's a dangerous journey!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "A journey that can hurt you is …",
+      "options": [
+       {
+        "text": "dangerous"
+       },
+       {
+        "text": "fun"
+       },
+       {
+        "text": "tiny"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u4l5-life5"
+     },
+     "cam": "two",
+     "at": 580.0,
+     "id": "lf-g8-english-t1-u4-05-listening-journeys-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "مين بيخطط خطوط الباصات للمدارس؟ مخطّط النقل: ⁦The journey takes twenty minutes.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/abdali.jpg",
+      "cap": "مخطّطُ النقل",
+      "credit": "Spaza-bozo (talk) · Public domain · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t1-u4-05-listening-journeys-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the word and the picture.",
+    "pairs": [
+     [
+      "🌊",
+      "canal"
+     ],
+     [
+      "🪜",
+      "ladder"
+     ],
+     [
+      "✈️",
+      "plane"
+     ],
+     [
+      "⛸️",
+      "skaters"
+     ]
+    ],
+    "id": "g8en1-u4l5-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the journey and the place.",
+    "pairs": [
+     [
+      "climbing ladders",
+      "China"
+     ],
+     [
+      "skating on a canal",
+      "Canada"
+     ],
+     [
+      "taking a plane",
+      "Poland to London"
+     ]
+    ],
+    "id": "g8en1-u4l5-a7"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "Complete the sentences from the podcast."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "These Chinese students are from a ___ village in the mountains.",
+    "options": [
+     "tiny",
+     "fun",
+     "expensive"
+    ],
+    "answer": 0,
+    "id": "g8en1-u4l5-b8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "That looks like a ___ journey for children.",
+    "options": [
+     "dangerous",
+     "tiny",
+     "fun"
+    ],
+    "answer": 0,
+    "id": "g8en1-u4l5-b9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "It looks cold – in fact, it's ___!",
+    "options": [
+     "freezing",
+     "expensive",
+     "dangerous"
+    ],
+    "answer": 0,
+    "id": "g8en1-u4l5-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Ice-skating! That's a ___ way to get to school.",
+    "options": [
+     "fun",
+     "tiny",
+     "freezing"
+    ],
+    "answer": 0,
+    "id": "g8en1-u4l5-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "But London is really ___, so Theo lives in Poland.",
+    "options": [
+     "expensive",
+     "dangerous",
+     "tiny"
+    ],
+    "answer": 0,
+    "id": "g8en1-u4l5-b12"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Describe your journey to school. How long does it take? How do you go? What do you usually do? Use two adjectives.",
+    "rubric": [
+     "time",
+     "transport",
+     "what you do",
+     "two adjectives"
+    ],
+    "review": false,
+    "min": 30,
+    "checks": [
+     {
+      "t": "How long",
+      "re": "(minute|hour)"
+     },
+     {
+      "t": "an adjective",
+      "re": "\\b(dangerous|expensive|freezing|fun|tiny|long|short|boring|cold)\\b"
+     }
+    ],
+    "sample": "My journey to school takes about fifteen minutes. I go by car with my dad. I usually talk to him or look at the city. In winter the mornings are freezing, but the journey is short and fun.",
+    "id": "g8en1-u4l5-c13"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "very small = …",
+     "options": [
+      {
+       "text": "tiny"
+      },
+      {
+       "text": "expensive"
+      },
+      {
+       "text": "freezing"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u4l5-q14"
+    },
+    {
+     "type": "choice",
+     "prompt": "People skate on a frozen …",
+     "options": [
+      {
+       "text": "canal"
+      },
+      {
+       "text": "ladder"
+      },
+      {
+       "text": "plane"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u4l5-q15"
+    },
+    {
+     "type": "choice",
+     "prompt": "It costs a lot of money = it's …",
+     "options": [
+      {
+       "text": "expensive"
+      },
+      {
+       "text": "fun"
+      },
+      {
+       "text": "dangerous"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u4l5-q16"
+    }
+   ]
+  }
+ ]
+}

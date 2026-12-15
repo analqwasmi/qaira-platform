@@ -1,0 +1,822 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Reads a model profile and finds what each paragraph is about",
+  "Joins ideas with and, but, so and because",
+  "Writes a three-paragraph personal profile"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "لو طُلبَ منك أن تعرّفَ بنفسِك لطالبٍ في بلدٍ آخر، في ثلاثِ فقراتٍ فقط… ماذا تختار؟ هذا ما نكتبُه اليوم: ملفٌّ شخصيّ.",
+   "emoji": "📝"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "I like football, ___ I can't stand basketball.",
+    "options": [
+     {
+      "text": "but"
+     },
+     {
+      "text": "so"
+     },
+     {
+      "text": "because"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l7-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦A personal profile⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "درسُ كتابة. نقرأُ الملفَّ الشخصيَّ لدانا، ونرى كيف قسّمته إلى ثلاثِ فقرات، ثمّ نتعلّمُ أدواتِ الربط، ثمّ نكتبُ ملفّنا.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦A personal profile⁩",
+      "kick": "⁦Lesson 7A⁩",
+      "sub": "⁦Writing⁩"
+     },
+     "id": "fm-g8-english-t1-u1-07-writing-profile-01"
+    },
+    {
+     "set": "studio",
+     "say": "الفقرةُ الأولى: دانا تعرّفُ بنفسِها: عمرُها، وبلدُها، ومع مَن تعيش.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "Hi! I'm Dana and I'm 14. I'm from Jordan.",
+       "I live in a village with my parents and my sister.",
+       "My sister and I go to the same school."
+      ],
+      "look": "book",
+      "title": "Paragraph 1 · Introduce yourself",
+      "hl": [
+       "I'm 14",
+       "I live"
+      ],
+      "ltr": true
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t1-u1-07-writing-profile-02"
+    },
+    {
+     "set": "studio",
+     "say": "الفقرةُ الثانية: يومُها: تستيقظُ السابعة، وتعودُ عادةً الثانيةَ والنصف، لكنْ يومَي الاثنينِ والأربعاءِ لا تعودُ قبلَ الخامسة، بسببِ نادي الكرةِ الطائرةِ ونادي الجمباز.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "⁦I get up at 7 a.m. and I usually get home at 2.30 p.m.⁩",
+       "On Mondays and Wednesdays, I'm not back until 5 because I've got volleyball and gym clubs.",
+       "Gym club is my favourite, but I'm not always good at it!"
+      ],
+      "look": "book",
+      "title": "Paragraph 2 · Daily life",
+      "hl": [
+       "get up",
+       "usually",
+       "because",
+       "but"
+      ],
+      "ltr": true
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Why does Dana get home at 5 on Mondays?",
+      "options": [
+       {
+        "text": "She has volleyball and gym clubs."
+       },
+       {
+        "text": "She goes shopping."
+       },
+       {
+        "text": "She visits her cousin."
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u1l7-film2"
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t1-u1-07-writing-profile-03"
+    },
+    {
+     "set": "studio",
+     "say": "الفقرةُ الثالثة: وقتُ فراغِها: تستمتعُ بأشياءَ كثيرة، لكنّها لا تحبُّ أن تكونَ وحدَها. يومَ الخميسِ تخرجُ مع ابنةِ عمّها ملاك إلى الحديقة وتحبُّ مراقبةَ الطيور، وصديقتُها المقرّبةُ عندَها ألعابُ طاولة، لذلك يلعبانِ في بيتِها.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "I enjoy doing different things, but I don't like being alone.",
+       "On Thursdays, I go out with my cousin Malak to the park. I love watching birds!",
+       "My best friend has got board games, so we play at her house."
+      ],
+      "look": "book",
+      "title": "Paragraph 3 · Free time",
+      "hl": [
+       "enjoy doing",
+       "don't like being",
+       "love watching",
+       "so"
+      ],
+      "ltr": true
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t1-u1-07-writing-profile-04"
+    },
+    {
+     "set": "studio",
+     "say": "هذا هو المخطّطُ الذي نتّبعُه.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "split",
+      "a": {
+       "h": "⁦Writing box⁩",
+       "lines": [
+        "⁦¶1 Introduce yourself: name, age, where you live, family⁩",
+        "⁦¶2 Your daily life: routines, times, how often⁩",
+        "⁦¶3 Your free time: like / enjoy / love / can't stand / hate + -ing⁩"
+       ]
+      },
+      "b": {
+       "h": "⁦Useful language⁩",
+       "lines": [
+        "⁦I'm … and I'm … years old.⁩",
+        "⁦I usually …  / On Mondays, I …⁩",
+        "⁦I love watching … / I can't stand …⁩"
+       ]
+      },
+      "title": "⁦Plan your profile⁩"
+     },
+     "id": "fm-g8-english-t1-u1-07-writing-profile-05"
+    },
+    {
+     "set": "studio",
+     "say": "أدواتُ الربط: ⁦and⁩ للإضافة، و⁦but⁩ للتناقض، و⁦so⁩ للنتيجة، و⁦because⁩ للسبب.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "split",
+      "a": {
+       "h": "⁦and · but⁩",
+       "lines": [
+        "⁦and ➕ adds information⁩",
+        "⁦but ↔️ shows a contrast⁩"
+       ]
+      },
+      "b": {
+       "h": "⁦so · because⁩",
+       "lines": [
+        "⁦so ➡️ gives a result⁩",
+        "⁦because ❓ gives a reason⁩"
+       ]
+      },
+      "title": "⁦Watch out! and · but · so · because⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "I was tired, ___ I went to bed early.",
+      "options": [
+       {
+        "text": "so"
+       },
+       {
+        "text": "because"
+       },
+       {
+        "text": "but"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u1l7-film3"
+     },
+     "id": "fm-g8-english-t1-u1-07-writing-profile-06"
+    },
+    {
+     "set": "studio",
+     "say": "أمثلةٌ واضحة: النتيجةُ بعدَ ⁦so⁩، والسببُ بعدَ ⁦because.⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "My friend has board games, so we play at her house.",
+        "hl": [
+         "so"
+        ],
+        "m": "نتيجة",
+        "e": "🎲"
+       },
+       {
+        "t": "I'm back at 5 because I've got gym club.",
+        "hl": [
+         "because"
+        ],
+        "m": "سبب",
+        "e": "🤸"
+       },
+       {
+        "t": "I like gym, but I'm not always good at it.",
+        "hl": [
+         "but"
+        ],
+        "m": "تناقض",
+        "e": "↔️"
+       },
+       {
+        "t": "I live with my parents and my sister.",
+        "hl": [
+         "and"
+        ],
+        "m": "إضافة",
+        "e": "➕"
+       }
+      ],
+      "title": "Linking words"
+     },
+     "id": "fm-g8-english-t1-u1-07-writing-profile-07"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: نكتب الملف سوا",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "اكتبوا ملفكم الشخصي. ¶1 مين انتو؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "1️⃣",
+      "t": "⁦Introduce yourself⁩"
+     },
+     "id": "lf-g8-english-t1-u1-07-writing-profile-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦I'm Sara and I'm 13. I live in Zarqa with my family.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏠",
+      "t": "⁦Zarqa⁩"
+     },
+     "id": "lf-g8-english-t1-u1-07-writing-profile-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "¶2 يومك. استعملوا ⁦because⁩ و ⁦so.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "2️⃣",
+      "t": "⁦Daily life⁩"
+     },
+     "id": "lf-g8-english-t1-u1-07-writing-profile-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦I get up very early because school starts at 7.30.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦happy⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⏰",
+      "t": "⁦because⁩"
+     },
+     "id": "lf-g8-english-t1-u1-07-writing-profile-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "و¶3 وقت فراغك مع -⁦ing: I love drawing⁩…",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "Paragraph 3 is about …",
+      "options": [
+       {
+        "text": "your free time"
+       },
+       {
+        "text": "your age"
+       },
+       {
+        "text": "your school times"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u1l7-life4"
+     },
+     "cam": "two",
+     "at": 1330,
+     "id": "lf-g8-english-t1-u1-07-writing-profile-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بيكتب ملفات شخصية بشغله؟ الكاتب بموقع الشركة: ⁦He writes a short profile for every new worker.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/server-room.jpg",
+      "cap": "كاتبُ المحتوى",
+      "credit": "Victor Grigas · CC BY-SA 3.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t1-u1-07-writing-profile-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "What is each paragraph about?",
+    "pairs": [
+     [
+      "Paragraph 1",
+      "introduce yourself"
+     ],
+     [
+      "Paragraph 2",
+      "your daily life"
+     ],
+     [
+      "Paragraph 3",
+      "your free time"
+     ]
+    ],
+    "id": "g8en1-u1l7-a5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Dana is 14 and she lives in a city.",
+    "answer": false,
+    "id": "g8en1-u1l7-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Dana doesn't like being alone.",
+    "answer": true,
+    "id": "g8en1-u1l7-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Dana plays board games at her own house.",
+    "answer": false,
+    "id": "g8en1-u1l7-a8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the linking word and its use.",
+    "pairs": [
+     [
+      "and",
+      "adds information"
+     ],
+     [
+      "but",
+      "shows a contrast"
+     ],
+     [
+      "so",
+      "gives a result"
+     ],
+     [
+      "because",
+      "gives a reason"
+     ]
+    ],
+    "id": "g8en1-u1l7-a9"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "Complete Dana's sentences with and, but, so or because."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "I enjoy doing different things, ___ I don't like being alone.",
+    "options": [
+     "but",
+     "so",
+     "because"
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l7-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "My best friend has board games, ___ we play at her house.",
+    "options": [
+     "so",
+     "because",
+     "but"
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l7-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "I'm not back until 5 ___ I've got gym club.",
+    "options": [
+     "because",
+     "so",
+     "and"
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l7-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "I live with my parents ___ my sister.",
+    "options": [
+     "and",
+     "but",
+     "so"
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l7-b13"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "Complete Nadia's profile."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Paragraph 1: I'm Nadia and I'm 13. …",
+    "options": [
+     {
+      "text": "I live in Irbid, in Jordan."
+     },
+     {
+      "text": "I get home at 2.30."
+     },
+     {
+      "text": "I love gadgets."
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l7-b14"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "My brother is at university, so …",
+    "options": [
+     {
+      "text": "he doesn't live with us."
+     },
+     {
+      "text": "I love gadgets."
+     },
+     {
+      "text": "I get up early."
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l7-b15"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "School starts at 7.30, so …",
+    "options": [
+     {
+      "text": "I get up very early."
+     },
+     {
+      "text": "he doesn't live with us."
+     },
+     {
+      "text": "I go shopping."
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l7-b16"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "I'm interested in technology. …",
+    "options": [
+     {
+      "text": "I love gadgets."
+     },
+     {
+      "text": "I live in Irbid."
+     },
+     {
+      "text": "I get home at 2.30."
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l7-b17"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "At the weekend, I enjoy ___ with my mum.",
+    "options": [
+     "going shopping",
+     "go shopping",
+     "goes shopping"
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l7-b18"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Write your own personal profile in three paragraphs: ¶1 introduce yourself, ¶2 your daily life, ¶3 your free time. Use and, but, so and because.",
+    "rubric": [
+     "¶1 name, age, home, family",
+     "¶2 routines and times",
+     "¶3 love / enjoy / can't stand + -ing",
+     "and · but · so · because"
+    ],
+    "review": false,
+    "min": 80,
+    "checks": [
+     {
+      "t": "because",
+      "re": "\\bbecause\\b"
+     },
+     {
+      "t": "so",
+      "re": "\\bso\\b"
+     },
+     {
+      "t": "but",
+      "re": "\\bbut\\b"
+     },
+     {
+      "t": "-ing after like/love/enjoy",
+      "re": "\\b(like|love|enjoy|hate|stand|mind)\\w* \\w+ing\\b"
+     },
+     {
+      "t": "an adverb of frequency",
+      "re": "\\b(never|hardly ever|sometimes|often|usually|always)\\b"
+     }
+    ],
+    "sample": "Hi! I'm Yazan and I'm 13. I'm from Jordan and I live in Salt with my parents and my two brothers.\n\nI get up at 6.30 a.m. because school starts early. I usually get home at 2 p.m. On Tuesdays, I'm not back until 4 because I've got football practice. I do my homework after lunch, so I'm free in the evening.\n\nIn my free time, I love reading adventure books and I enjoy playing chess with my grandfather. I don't mind cleaning my room, but I can't stand waiting for the bus!",
+    "id": "g8en1-u1l7-c19"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "Which word gives a reason?",
+     "options": [
+      {
+       "text": "because"
+      },
+      {
+       "text": "so"
+      },
+      {
+       "text": "and"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u1l7-q20"
+    },
+    {
+     "type": "choice",
+     "prompt": "How many paragraphs are in a personal profile?",
+     "options": [
+      {
+       "text": "three"
+      },
+      {
+       "text": "one"
+      },
+      {
+       "text": "five"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u1l7-q21"
+    },
+    {
+     "type": "choice",
+     "prompt": "I don't like being alone, ___ I often visit my cousin.",
+     "options": [
+      {
+       "text": "so"
+      },
+      {
+       "text": "because"
+      },
+      {
+       "text": "but"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u1l7-q22"
+    }
+   ]
+  }
+ ]
+}

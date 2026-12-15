@@ -1,0 +1,898 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Orders the six adverbs of frequency from never to always",
+  "Puts adverbs of frequency before the main verb and after be",
+  "Makes Present Simple yes/no and Wh- questions with do/does and gives short answers"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "هل تنظرُ إلى هاتفِك قبلَ أن تنهضَ من السرير؟ دائماً؟ أحياناً؟ أبداً؟ اختبارٌ صغيرٌ قد يكشفُ عادةً لا تنتبهُ لها.",
+   "emoji": "📱"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Choose the correct sentence:",
+    "options": [
+     {
+      "text": "I always check my phone."
+     },
+     {
+      "text": "I check always my phone."
+     },
+     {
+      "text": "Always I check my phone."
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l3-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦How often?⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "نقرأُ اختباراً عن الإفراطِ في استعمالِ الهاتف، ونتعلّمُ ظروفَ التكرار، أي ⁦adverbs of frequency⁩، ثمّ نتعلّمُ كيف نسألُ بالمضارعِ البسيط.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Adverbs of frequency⁩",
+      "kick": "⁦Lesson 3A⁩",
+      "sub": "⁦+ Present Simple questions⁩"
+     },
+     "id": "fm-g8-english-t1-u1-03-adverbs-questions-01"
+    },
+    {
+     "set": "studio",
+     "say": "هذه علاماتٌ تدلُّ على أنّك تستعملُ هاتفَك أكثرَ من اللازم. انتبهْ إلى الكلماتِ الملوّنة: هي تقولُ كم مرّةً يحدثُ الشيء.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "Signs you are an excessive phone user:",
+       "You always check your phone before you get up.",
+       "Your battery usually dies before the end of the day.",
+       "You often check messages in the middle of a conversation.",
+       "You are never without your phone."
+      ],
+      "look": "book",
+      "title": "Phone quiz",
+      "hl": [
+       "always",
+       "usually",
+       "often",
+       "never"
+      ],
+      "ltr": true
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t1-u1-03-adverbs-questions-02"
+    },
+    {
+     "set": "studio",
+     "say": "نرتّبُها على سلّمٍ من صفرٍ إلى مئة: ⁦never⁩ أبداً، و⁦hardly ever⁩ نادراً جدّاً، و⁦sometimes⁩ أحياناً، و⁦often⁩ غالباً، و⁦usually⁩ عادةً، و⁦always⁩ دائماً.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "levels",
+      "rings": [
+       {
+        "t": "⁦never · 0%⁩",
+        "e": "⚪"
+       },
+       {
+        "t": "⁦hardly ever⁩",
+        "e": "🔹"
+       },
+       {
+        "t": "⁦sometimes⁩",
+        "e": "🔷"
+       },
+       {
+        "t": "⁦often⁩",
+        "e": "🟦"
+       },
+       {
+        "t": "⁦usually⁩",
+        "e": "🟪"
+       },
+       {
+        "t": "⁦always · 100%⁩",
+        "e": "🟣"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Which is more often?",
+      "options": [
+       {
+        "text": "usually"
+       },
+       {
+        "text": "sometimes"
+       },
+       {
+        "text": "hardly ever"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u1l3-film2"
+     },
+     "id": "fm-g8-english-t1-u1-03-adverbs-questions-03"
+    },
+    {
+     "set": "studio",
+     "say": "أين نضعُ الظرف؟ قبلَ الفعلِ الرئيسيّ: ⁦I sometimes hang out.⁩ لكنّه يأتي بعدَ فعلِ ⁦be: My phone is always with me.⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "I sometimes hang out with my friends.",
+        "hl": [
+         "sometimes",
+         "hang out"
+        ],
+        "m": "قبلَ الفعل",
+        "e": "👫"
+       },
+       {
+        "t": "I hardly ever watch TV.",
+        "hl": [
+         "hardly ever",
+         "watch"
+        ],
+        "m": "نادراً ما أشاهد",
+        "e": "📺"
+       },
+       {
+        "t": "My phone is always in my pocket.",
+        "hl": [
+         "is",
+         "always"
+        ],
+        "m": "بعدَ be",
+        "e": "📱"
+       },
+       {
+        "t": "I'm never late for school.",
+        "hl": [
+         "'m",
+         "never"
+        ],
+        "m": "بعدَ be",
+        "e": "⏰"
+       }
+      ],
+      "title": "Where does it go?"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Choose:",
+      "options": [
+       {
+        "text": "She is usually tired."
+       },
+       {
+        "text": "She usually is tired."
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u1l3-film3"
+     },
+     "id": "fm-g8-english-t1-u1-03-adverbs-questions-04"
+    },
+    {
+     "set": "studio",
+     "say": "والسؤال: نضعُ ⁦do⁩ قبلَ ⁦I⁩ و⁦you⁩ و⁦we⁩ و⁦they⁩، ونضعُ ⁦does⁩ قبلَ ⁦he⁩ و⁦she⁩ و⁦it.⁩ وبعدَ ⁦does⁩ يرجعُ الفعلُ بلا ⁦s.⁩ والجوابُ القصير: ⁦Yes, I do⁩ أو ⁦No, he doesn't.⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Do you go out on Saturdays?",
+        "hl": [
+         "Do",
+         "go"
+        ],
+        "m": "هل تخرجُ أيّامَ السبت؟",
+        "e": "❓"
+       },
+       {
+        "t": "Yes, I do. / No, I don't.",
+        "hl": [
+         "do",
+         "don't"
+        ],
+        "e": "🙂"
+       },
+       {
+        "t": "Does he work at weekends?",
+        "hl": [
+         "Does",
+         "work"
+        ],
+        "m": "هل يعملُ في العطلة؟",
+        "e": "❓"
+       },
+       {
+        "t": "Yes, he does. / No, he doesn't.",
+        "hl": [
+         "does",
+         "doesn't"
+        ],
+        "e": "🙂"
+       }
+      ],
+      "title": "Yes/No questions"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "___ your sister play games on her phone?",
+      "options": [
+       {
+        "text": "Does"
+       },
+       {
+        "text": "Do"
+       },
+       {
+        "text": "Is"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u1l3-film4"
+     },
+     "id": "fm-g8-english-t1-u1-03-adverbs-questions-05"
+    },
+    {
+     "set": "studio",
+     "say": "وأسئلةُ المعلومات تبدأُ بكلمةِ سؤال، ثمّ ⁦do⁩ أو ⁦does⁩، ثمّ الفاعل، ثمّ الفعل.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "What time do you get up on Sundays?",
+        "hl": [
+         "What time",
+         "do"
+        ],
+        "m": "متى تستيقظُ يومَ الأحد؟",
+        "e": "⏰"
+       },
+       {
+        "t": "How does your dad go to work?",
+        "hl": [
+         "How",
+         "does",
+         "go"
+        ],
+        "m": "كيف يذهبُ أبوك إلى العمل؟",
+        "e": "🚗"
+       },
+       {
+        "t": "How often does your best friend text you?",
+        "hl": [
+         "How often",
+         "does",
+         "text"
+        ],
+        "m": "كم مرّةً يراسلُك صديقُك؟",
+        "e": "💬"
+       }
+      ],
+      "title": "Wh- questions"
+     },
+     "id": "fm-g8-english-t1-u1-03-adverbs-questions-06"
+    },
+    {
+     "set": "studio",
+     "say": "لاحظ الفرق: في الجملةِ المثبتةِ نضيفُ ⁦s⁩ للفعل، أمّا في السؤالِ فالـ ⁦s⁩ تذهبُ إلى ⁦does⁩، ويرجعُ الفعلُ كما هو.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "then",
+      "a": "✅ correct",
+      "b": "❌ wrong",
+      "items": [
+       {
+        "e": "📞",
+        "t": "Does she text you every day?",
+        "k": 0
+       },
+       {
+        "e": "📞",
+        "t": "Does she texts you every day?",
+        "k": 1
+       },
+       {
+        "e": "🚗",
+        "t": "How does your dad go to work?",
+        "k": 0
+       },
+       {
+        "e": "🚗",
+        "t": "How does your dad goes to work?",
+        "k": 1
+       }
+      ],
+      "title": "does + verb (no -s)"
+     },
+     "id": "fm-g8-english-t1-u1-03-adverbs-questions-07"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: مدمن موبايل؟",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "⁦Do you ever switch your phone off?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📴",
+      "t": "⁦switch off⁩"
+     },
+     "id": "lf-g8-english-t1-u1-03-adverbs-questions-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "⁦Hmm⁩… ⁦I hardly ever switch it off.⁩ بس بالمدرسة بطفيه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦think⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔋",
+      "t": "⁦hardly ever⁩"
+     },
+     "id": "lf-g8-english-t1-u1-03-adverbs-questions-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "⁦How often do you take photos on your phone?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📸",
+      "t": "⁦take photos⁩"
+     },
+     "id": "lf-g8-english-t1-u1-03-adverbs-questions-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "⁦I often take photos. And my battery usually dies at night!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦happy⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🪫",
+      "t": "⁦usually⁩"
+     },
+     "id": "lf-g8-english-t1-u1-03-adverbs-questions-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "يعني أنت ⁦excessive phone user⁩ شوي 😄",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "Where does the adverb go? «My battery ___ at night.»",
+      "options": [
+       {
+        "text": "usually dies"
+       },
+       {
+        "text": "dies usually"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u1l3-life5"
+     },
+     "cam": "two",
+     "at": 580.0,
+     "id": "lf-g8-english-t1-u1-03-adverbs-questions-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "مين بيدرس عاداتنا مع الأجهزة بشغله؟ مصمّم التطبيقات: ⁦How often do people open the app?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/server-room.jpg",
+      "cap": "مصمّمُ التطبيقات",
+      "credit": "Victor Grigas · CC BY-SA 3.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t1-u1-03-adverbs-questions-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the adverbs in order: 0% → 100%.",
+    "items": [
+     "never",
+     "hardly ever",
+     "sometimes",
+     "often",
+     "usually",
+     "always"
+    ],
+    "id": "g8en1-u1l3-a6"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "Choose the correct option."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Choose:",
+    "options": [
+     {
+      "text": "I hardly ever watch TV in the morning."
+     },
+     {
+      "text": "I watch hardly ever TV in the morning."
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l3-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Choose:",
+    "options": [
+     {
+      "text": "I sometimes hang out with my friends."
+     },
+     {
+      "text": "Sometimes hang out I with my friends."
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l3-a8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Choose:",
+    "options": [
+     {
+      "text": "My phone is always with me."
+     },
+     {
+      "text": "My phone always is with me."
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l3-a9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Choose:",
+    "options": [
+     {
+      "text": "I often check my messages."
+     },
+     {
+      "text": "I check often my messages."
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l3-a10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Choose:",
+    "options": [
+     {
+      "text": "I usually go to bed at 10."
+     },
+     {
+      "text": "I go usually to bed at 10."
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l3-a11"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "Put the words in order to make questions."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make a question.",
+    "items": [
+     "Does",
+     "your sister",
+     "play",
+     "games",
+     "on her phone?"
+    ],
+    "id": "g8en1-u1l3-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make a question.",
+    "items": [
+     "How often",
+     "does",
+     "your dad",
+     "play",
+     "sport?"
+    ],
+    "id": "g8en1-u1l3-b13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make a question.",
+    "items": [
+     "Do",
+     "you",
+     "write",
+     "a blog?"
+    ],
+    "id": "g8en1-u1l3-b14"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make a question.",
+    "items": [
+     "Where",
+     "do",
+     "you",
+     "hang out",
+     "with your friends?"
+    ],
+    "id": "g8en1-u1l3-b15"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Make a question.",
+    "items": [
+     "How often",
+     "does",
+     "your best friend",
+     "text",
+     "you?"
+    ],
+    "id": "g8en1-u1l3-b16"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "Does he work at weekends? No, he ___.",
+    "options": [
+     "doesn't",
+     "don't",
+     "isn't"
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l3-b17"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "Do you go out on Saturdays? Yes, I ___.",
+    "options": [
+     "do",
+     "does",
+     "am"
+    ],
+    "answer": 0,
+    "id": "g8en1-u1l3-b18"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spoterr",
+    "prompt": "One question has a mistake. Find it.",
+    "lines": [
+     "What time do you get up on Sundays?",
+     "How does your dad goes to work?",
+     "Do you write a blog?"
+    ],
+    "bad": 1,
+    "fix": [
+     "How does your dad go to work?",
+     "How do your dad goes to work?",
+     "How your dad goes to work?"
+    ],
+    "answer": 0,
+    "why": "After does, the verb has no -s.",
+    "id": "g8en1-u1l3-b19"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Answer the questions about you in full sentences: Do you ever switch your phone off? How often do you take photos on your phone? How often do you check messages?",
+    "rubric": [
+     "an adverb of frequency in each answer"
+    ],
+    "review": false,
+    "min": 20,
+    "checks": [
+     {
+      "t": "an adverb of frequency",
+      "re": "\\b(never|hardly ever|sometimes|often|usually|always)\\b"
+     }
+    ],
+    "sample": "I sometimes switch my phone off at night. I often take photos on my phone, usually of my family. I hardly ever check messages at school.",
+    "id": "g8en1-u1l3-c20"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Write three questions to ask your partner about his or her free time. Use Do …? and How often …?",
+    "rubric": [
+     "Do you …?",
+     "How often do you …?",
+     "Does your …?"
+    ],
+    "review": false,
+    "min": 12,
+    "checks": [
+     {
+      "t": "a question mark",
+      "re": "\\?"
+     }
+    ],
+    "sample": "Do you play sport at the weekend? How often do you go to the library? Does your brother play computer games?",
+    "id": "g8en1-u1l3-c21"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "0% = ?",
+     "options": [
+      {
+       "text": "never"
+      },
+      {
+       "text": "always"
+      },
+      {
+       "text": "sometimes"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u1l3-q22"
+    },
+    {
+     "type": "choice",
+     "prompt": "___ your mum work at weekends?",
+     "options": [
+      {
+       "text": "Does"
+      },
+      {
+       "text": "Do"
+      },
+      {
+       "text": "Is"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u1l3-q23"
+    },
+    {
+     "type": "choice",
+     "prompt": "She is ___ late.",
+     "options": [
+      {
+       "text": "never"
+      },
+      {
+       "text": "hardly"
+      },
+      {
+       "text": "ever never"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u1l3-q24"
+    }
+   ]
+  }
+ ]
+}

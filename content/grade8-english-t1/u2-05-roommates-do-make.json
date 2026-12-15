@@ -1,0 +1,770 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Ranks the qualities of a good roommate and explains why",
+  "Listens for specific information in an interview",
+  "Uses collocations with do and make"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "ستعيشُ في غرفةٍ واحدةٍ مع شخصٍ لا تعرفُه مدّةَ سنة! ما الصفةُ الأهمُّ عندك: النظافة؟ الهدوء؟ الاهتماماتُ نفسُها؟",
+   "emoji": "🛏️"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "I want to ___ a new friend.",
+    "options": [
+     {
+      "text": "make"
+     },
+     {
+      "text": "do"
+     },
+     {
+      "text": "have"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l5-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦A good roommate⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "درسُ استماع: شريكُ الغرفة، ⁦roommate.⁩ في الرحلة أو في سكنِ الجامعة، قد تشاركُ غرفتَك مع شخصٍ آخر. فما الذي يجعلُه شريكاً جيّداً؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Roommates⁩",
+      "kick": "⁦Lesson 5A⁩",
+      "sub": "⁦Listening⁩"
+     },
+     "id": "fm-g8-english-t1-u2-05-roommates-do-make-01"
+    },
+    {
+     "set": "studio",
+     "say": "خمسُ صفاتٍ نرتّبُها حسبَ أهميّتِها عندنا.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🧺",
+        "w": "a clean and tidy person",
+        "m": "نظيفٌ ومرتّب"
+       },
+       {
+        "e": "🤫",
+        "w": "a quiet person",
+        "m": "هادئ"
+       },
+       {
+        "e": "🎮",
+        "w": "a person with the same interests",
+        "m": "اهتماماتُه مثلُ اهتماماتي"
+       },
+       {
+        "e": "🥗",
+        "w": "a person with healthy habits",
+        "m": "عاداتُه صحّيّة"
+       },
+       {
+        "e": "🎁",
+        "w": "a generous person",
+        "m": "كريمٌ يشاركُ أشياءَه"
+       }
+      ],
+      "title": "Roommate qualities"
+     },
+     "id": "fm-g8-english-t1-u2-05-roommates-do-make-02"
+    },
+    {
+     "set": "studio",
+     "say": "ونقارنُ بزميل: رقمُ واحدٍ عندي النظافة، وعندَه الاهتماماتُ المشتركة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "Number 1 for me is a clean and tidy person."
+       },
+       {
+        "e": "👧",
+        "t": "The most important one for me is a person with the same interests.",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "It's easy to talk about things if you share the same interests.",
+        "r": true
+       }
+      ],
+      "title": "Compare"
+     },
+     "id": "fm-g8-english-t1-u2-05-roommates-do-make-03"
+    },
+    {
+     "set": "studio",
+     "say": "نروي المقابلةَ بكلماتِنا، والتسجيلُ الكاملُ مع معلّمِك: حسام وعائلتُه يزورونَ عمّان، لأنّ ابنَ عمِّه يدرسُ في جامعتِها.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tale",
+      "bg": "city",
+      "items": [
+       {
+        "e": "🎓",
+        "x": 820,
+        "y": 380,
+        "m": "⁦glow⁩",
+        "s": 134
+       },
+       {
+        "e": "👨‍👩‍👦",
+        "x": 560,
+        "y": 560,
+        "m": "⁦walk⁩",
+        "s": 106,
+        "to": [
+         760,
+         560
+        ]
+       },
+       {
+        "e": "🏢",
+        "x": 1150,
+        "y": 420,
+        "m": "⁦pop⁩",
+        "s": 115
+       }
+      ],
+      "cap": "⁦An interview · retold⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Why did Husam's family visit Amman?",
+      "options": [
+       {
+        "text": "Husam's cousin is studying there."
+       },
+       {
+        "text": "Husam is going to university there next year."
+       },
+       {
+        "text": "Husam wants to do a questionnaire."
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u2l5-film2"
+     },
+     "id": "fm-g8-english-t1-u2-05-roommates-do-make-04"
+    },
+    {
+     "set": "studio",
+     "say": "الجامعةُ ترى أنّ الأهمَّ أن يكونَ الطالبانِ باهتماماتٍ متشابهة، فتطلبُ من الطلّابِ تعبئةَ استبيان. وأسامة، طالبٌ هناك، أرادَ شخصاً جديداً يصادقُه، واقترحَ أن يلتقيا قبلَ بدءِ الدراسة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "🎙️",
+        "t": "Before students start at the university, they do a questionnaire."
+       },
+       {
+        "e": "🎙️",
+        "t": "The university will do its best to match people with similar interests."
+       },
+       {
+        "e": "👦",
+        "t": "I wanted to make a new friend when I got there.",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "I suggested to my roommate that we should meet before we started.",
+        "r": true
+       }
+      ],
+      "title": "Osama · retold"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Osama wanted to live with …",
+      "options": [
+       {
+        "text": "someone new he could be friends with"
+       },
+       {
+        "text": "a friend from school"
+       },
+       {
+        "text": "someone from his town"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u2l5-film3"
+     },
+     "id": "fm-g8-english-t1-u2-05-roommates-do-make-05"
+    },
+    {
+     "set": "studio",
+     "say": "⁦do⁩ أم ⁦make⁩؟ نقولُ ⁦do⁩ غالباً للأعمالِ والمهامّ، و⁦make⁩ غالباً لما نصنعُه أو ننتجُه. لكنْ أحفظُ كلَّ تعبيرٍ كما هو.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "then",
+      "a": "do",
+      "b": "make",
+      "items": [
+       {
+        "e": "📋",
+        "t": "a questionnaire",
+        "k": 0
+       },
+       {
+        "e": "💪",
+        "t": "your best",
+        "k": 0
+       },
+       {
+        "e": "📝",
+        "t": "homework",
+        "k": 0
+       },
+       {
+        "e": "🍽️",
+        "t": "the washing-up",
+        "k": 0
+       },
+       {
+        "e": "🤝",
+        "t": "a new friend",
+        "k": 1
+       },
+       {
+        "e": "💡",
+        "t": "suggestions",
+        "k": 1
+       },
+       {
+        "e": "🍲",
+        "t": "a meal",
+        "k": 1
+       },
+       {
+        "e": "❌",
+        "t": "a mistake",
+        "k": 1
+       }
+      ],
+      "title": "do or make?"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "He could ___ suggestions about things to take.",
+      "options": [
+       {
+        "text": "make"
+       },
+       {
+        "text": "do"
+       },
+       {
+        "text": "have"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u2l5-film4"
+     },
+     "id": "fm-g8-english-t1-u2-05-roommates-do-make-06"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: استبيان شريك الغرفة",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "رحلة المدرسة لعجلون! كل اثنين بغرفة. اكتبوا أسئلة الاستبيان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📋",
+      "t": "⁦a questionnaire⁩"
+     },
+     "id": "lf-g8-english-t1-u2-05-roommates-do-make-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "⁦What time do you usually go to bed?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🛏️",
+      "t": "⁦go to bed⁩"
+     },
+     "id": "lf-g8-english-t1-u2-05-roommates-do-make-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦Are you a tidy person?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧺",
+      "t": "⁦tidy⁩"
+     },
+     "id": "lf-g8-english-t1-u2-05-roommates-do-make-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "⁦Do you share your games and books?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦happy⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎁",
+      "t": "⁦generous⁩"
+     },
+     "id": "lf-g8-english-t1-u2-05-roommates-do-make-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "حلو! هيك بتلاقوا ⁦the best roommate.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "Which is a good roommate question?",
+      "options": [
+       {
+        "text": "Are you a quiet person?"
+       },
+       {
+        "text": "What is your phone number?"
+       },
+       {
+        "text": "How much money have you got?"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u2l5-life5"
+     },
+     "cam": "two",
+     "at": 1330,
+     "id": "lf-g8-english-t1-u2-05-roommates-do-make-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بيوزّع الطلاب عالغرف بالجامعة؟ مشرف السكن: ⁦We do our best to match students.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/amman-library.jpg",
+      "cap": "مشرفُ السكنِ الجامعيّ",
+      "credit": "Freedom's Falcon · CC BY-SA 3.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t1-u2-05-roommates-do-make-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Order the qualities for YOU (1 = very important). There is no wrong answer; then explain to a partner.",
+    "items": [
+     "a clean and tidy person",
+     "a quiet person",
+     "a person with the same interests",
+     "a person with healthy habits",
+     "a generous person"
+    ],
+    "id": "g8en1-u2l5-a6"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "Listen (retold) and choose."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "The university thinks it's very important to match students …",
+    "options": [
+     {
+      "text": "with the same interests"
+     },
+     {
+      "text": "from the same town"
+     },
+     {
+      "text": "who study the same subjects"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l5-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Before university started, Osama suggested to his roommate …",
+    "options": [
+     {
+      "text": "that they should meet before they started"
+     },
+     {
+      "text": "a list of things to bring"
+     },
+     {
+      "text": "that they learnt to cook and clean"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l5-a8"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "Complete with do or make."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Before students start at the university, they ___ a questionnaire.",
+    "options": [
+     "do",
+     "make",
+     "have"
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l5-b9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "The university will ___ its best to match people with similar interests.",
+    "options": [
+     "do",
+     "make",
+     "get"
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l5-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Osama wanted to ___ a new friend when he got there.",
+    "options": [
+     "make",
+     "do",
+     "get"
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l5-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "He could ___ suggestions about which things to take, for example a microwave.",
+    "options": [
+     "make",
+     "do",
+     "go"
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l5-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "do or make?",
+    "bins": [
+     {
+      "t": "do"
+     },
+     {
+      "t": "make"
+     }
+    ],
+    "items": [
+     {
+      "t": "homework",
+      "b": 0
+     },
+     {
+      "t": "the washing-up",
+      "b": 0
+     },
+     {
+      "t": "exercise",
+      "b": 0
+     },
+     {
+      "t": "a meal",
+      "b": 1
+     },
+     {
+      "t": "a mistake",
+      "b": 1
+     },
+     {
+      "t": "a cake",
+      "b": 1
+     }
+    ],
+    "id": "g8en1-u2l5-b13"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "You are going on holiday with a friend and you will share a room. Write five questions for a roommate questionnaire.",
+    "rubric": [
+     "habits",
+     "interests",
+     "tidiness",
+     "sleep"
+    ],
+    "review": false,
+    "min": 25,
+    "checks": [
+     {
+      "t": "a question mark",
+      "re": "\\?"
+     }
+    ],
+    "sample": "1 What time do you go to bed? 2 Are you a tidy person? 3 Do you like listening to music at night? 4 What do you like doing in your free time? 5 Do you share your things?",
+    "id": "g8en1-u2l5-c14"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "A roommate is …",
+     "options": [
+      {
+       "text": "a person who shares a room with you"
+      },
+      {
+       "text": "a big room"
+      },
+      {
+       "text": "a room at school"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u2l5-q15"
+    },
+    {
+     "type": "choice",
+     "prompt": "___ your best!",
+     "options": [
+      {
+       "text": "Do"
+      },
+      {
+       "text": "Make"
+      },
+      {
+       "text": "Have"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u2l5-q16"
+    },
+    {
+     "type": "choice",
+     "prompt": "Don't worry. Everyone ___ mistakes.",
+     "options": [
+      {
+       "text": "makes"
+      },
+      {
+       "text": "does"
+      },
+      {
+       "text": "has"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u2l5-q17"
+    }
+   ]
+  }
+ ]
+}

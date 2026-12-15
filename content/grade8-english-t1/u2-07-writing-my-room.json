@@ -1,0 +1,718 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Reads a description of a room and checks details",
+  "Plans a description with an opening, a description and a conclusion",
+  "Writes a description of a bedroom with furniture, prepositions, adjectives and linkers"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "غرفتُك تحكي عنك: ألوانُها، وما على جدرانِها، وما على مكتبِك. لو رآها غريب، ماذا سيعرفُ عنك؟",
+   "emoji": "🖼️"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "There's a big bed ___ the window, so it's light in the morning.",
+    "options": [
+     {
+      "text": "under"
+     },
+     {
+      "text": "in"
+     },
+     {
+      "text": "between"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l7-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦A description of a place⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "درسُ كتابة: وصفُ مكان. نقرأُ منشورَ غادة عن غرفتِها، ثمّ منشورَ سعيد، ثمّ نتعلّمُ خطّةَ الوصف، ونكتبُ عن غرفتِنا.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦My room⁩",
+      "kick": "⁦Lesson 7A⁩",
+      "sub": "⁦Writing⁩"
+     },
+     "id": "fm-g8-english-t1-u2-07-writing-my-room-01"
+    },
+    {
+     "set": "studio",
+     "say": "غادة تبدأُ بوصفٍ عامّ: غرفتي دائماً نظيفةٌ مرتّبة، لأنّني أحبُّ أن أعرفَ مكانَ أشيائي. وأحبُّ الفنّ، لذلك على الجدرانِ لوحاتٌ لفنّانيَّ المفضّلين.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "My room is always clean and tidy because I like to know where all my stuff is.",
+       "I love art, so there are pictures by my favourite artists on the walls.",
+       "I sometimes sit at my round table and draw."
+      ],
+      "look": "book",
+      "title": "Ghada · opening",
+      "hl": [
+       "clean and tidy",
+       "because",
+       "so"
+      ],
+      "ltr": true
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t1-u2-07-writing-my-room-02"
+    },
+    {
+     "set": "studio",
+     "say": "ثمّ التفاصيل: كرسيٌّ بنفسجيٌّ كبيرٌ أمامَ النافذة تنامُ فيه أحياناً لأنّه مريحٌ جدّاً، وسريرٌ كبيرٌ بأغطيةٍ خضراءَ بجانبِ النافذة، ومقابلَ السريرِ خزانةٌ عليها مرآةٌ كبيرة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "There's a big purple armchair in front of the window. I often go to sleep in it because it's so comfortable!",
+       "And there's a big bed with beautiful green covers on it next to the window.",
+       "Opposite the bed there is a big wardrobe for my clothes. There is a big mirror on it."
+      ],
+      "look": "book",
+      "title": "Ghada · description",
+      "hl": [
+       "in front of",
+       "next to",
+       "Opposite",
+       "on"
+      ],
+      "ltr": true
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Is Ghada's armchair uncomfortable?",
+      "options": [
+       {
+        "text": "No, it's so comfortable."
+       },
+       {
+        "text": "Yes, it is."
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u2l7-film2"
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t1-u2-07-writing-my-room-03"
+    },
+    {
+     "set": "studio",
+     "say": "والخاتمة: في العطلةِ يأتي أصدقاؤها ويصنعونَ الأشغالَ اليدويّة. وتحبُّ غرفتَها لأنّها مريحةٌ وتُظهرُ شخصيّتَها واهتماماتِها.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "At weekends my friends come over and we do crafts and talk together.",
+       "I really like my room because it's comfortable and shows my personality and interests!"
+      ],
+      "look": "book",
+      "title": "Ghada · conclusion",
+      "hl": [
+       "I really like my room because"
+      ],
+      "ltr": true
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t1-u2-07-writing-my-room-04"
+    },
+    {
+     "set": "studio",
+     "say": "ومنشورُ سعيد: غرفتُه لا تكونُ فوضويّةً أبداً، والكرسيُّ أزرقُ فاتحٌ بلونِ فريقِه، وعلى الجدارِ صورُ لاعبين موقّعة، والسريرُ تحتَ النافذة فتكونُ الغرفةُ مضيئةً صباحاً.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "I love my bedroom. It's never messy because I'm good at keeping it tidy.",
+       "I've always got lots of books and papers on the desk. There's a comfortable chair in front of it.",
+       "It's light blue because that is the colour of my favourite football team.",
+       "There are some signed posters of my favourite players on the wall.",
+       "There's a big bed under the window, so it's light in the morning when I wake up.",
+       "There is also a big wardrobe in my room, but there aren't many clothes in it."
+      ],
+      "look": "book",
+      "title": "Saeed's post",
+      "hl": [
+       "messy",
+       "on",
+       "in front of",
+       "wall",
+       "so",
+       "but"
+      ],
+      "ltr": true
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t1-u2-07-writing-my-room-05"
+    },
+    {
+     "set": "studio",
+     "say": "خطّةُ الوصفِ في ثلاثةِ أجزاء.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "split",
+      "a": {
+       "h": "⁦Opening → Description⁩",
+       "lines": [
+        "⁦General: I love my bedroom, but it's very small.⁩",
+        "⁦Furniture: armchair, bed, desk, wardrobe⁩",
+        "⁦Parts: door, floor, window · Prepositions: on, next to, under⁩",
+        "⁦Your hobby · adjectives · and, because, but, so⁩"
+       ]
+      },
+      "b": {
+       "h": "⁦Conclusion⁩",
+       "lines": [
+        "⁦Say why you like your room:⁩",
+        "⁦I really like my room because it's comfortable.⁩",
+        "⁦I like my room because it's my space.⁩"
+       ]
+      },
+      "title": "⁦Writing box⁩"
+     },
+     "id": "fm-g8-english-t1-u2-07-writing-my-room-06"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: غرفتي بتحكي عني",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "بدي أكتب عن غرفتي. ⁦Opening: My room is small but cosy.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "1️⃣",
+      "t": "⁦Opening⁩"
+     },
+     "id": "lf-g8-english-t1-u2-07-writing-my-room-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "وشو فيها؟ استعملي ⁦prepositions.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "2️⃣",
+      "t": "⁦Description⁩"
+     },
+     "id": "lf-g8-english-t1-u2-07-writing-my-room-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "⁦There's a desk next to the window, and my guitar is behind the door. I love music!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦happy⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎸",
+      "t": "⁦my hobby⁩"
+     },
+     "id": "lf-g8-english-t1-u2-07-writing-my-room-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "والخاتمة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "3️⃣",
+      "t": "⁦Conclusion⁩"
+     },
+     "id": "lf-g8-english-t1-u2-07-writing-my-room-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "⁦I like my room because it's my space.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "The conclusion says …",
+      "options": [
+       {
+        "text": "why you like your room"
+       },
+       {
+        "text": "your age"
+       },
+       {
+        "text": "your address"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u2l7-life3"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "id": "lf-g8-english-t1-u2-07-writing-my-room-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "مين بيكتب وصف أماكن بشغله؟ كاتب إعلانات العقارات: ⁦a light, modern flat next to the park.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/amman-skyline.jpg",
+      "cap": "كاتبُ الإعلانات",
+      "credit": "Daniel Case · CC BY-SA 3.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t1-u2-07-writing-my-room-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "Read Ghada's post. True or false?"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Ghada's room is clean and tidy.",
+    "answer": true,
+    "id": "g8en1-u2l7-a4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Her armchair is uncomfortable.",
+    "answer": false,
+    "id": "g8en1-u2l7-a5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "There is a bed next to the window.",
+    "answer": true,
+    "id": "g8en1-u2l7-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "She likes spending time with her friends.",
+    "answer": true,
+    "id": "g8en1-u2l7-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "There isn't a mirror in her room.",
+    "answer": false,
+    "id": "g8en1-u2l7-a8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Does the post show Ghada's personality and interests?",
+    "options": [
+     {
+      "text": "Yes, it shows she loves art and is tidy."
+     },
+     {
+      "text": "No."
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l7-a9"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "Complete Saeed's post with but, in front of, messy, on, so, wall."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "It's never ___ because I'm good at keeping it tidy.",
+    "options": [
+     "messy",
+     "tidy",
+     "light"
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l7-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "I've always got lots of books and papers ___ the desk.",
+    "options": [
+     "on",
+     "in front of",
+     "so"
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l7-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "There's a comfortable chair ___ it.",
+    "options": [
+     "in front of",
+     "on",
+     "but"
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l7-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "There are some signed posters of my favourite players on the ___.",
+    "options": [
+     "wall",
+     "floor",
+     "ceiling"
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l7-b13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "There's a big bed under the window, ___ it's light in the morning.",
+    "options": [
+     "so",
+     "but",
+     "because"
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l7-b14"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "There's a big wardrobe, ___ there aren't many clothes in it.",
+    "options": [
+     "but",
+     "so",
+     "and"
+    ],
+    "answer": 0,
+    "id": "g8en1-u2l7-b15"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the parts of the description in order.",
+    "items": [
+     "Opening: a general description of your room",
+     "Description: furniture, where things are, your hobby",
+     "Conclusion: why you like your room"
+    ],
+    "id": "g8en1-u2l7-b16"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Writing task: write a description of your bedroom. Use the Writing box.",
+    "rubric": [
+     "opening",
+     "furniture + prepositions of place",
+     "your hobby or interest",
+     "adjectives",
+     "and, because, but, so",
+     "conclusion"
+    ],
+    "review": false,
+    "min": 80,
+    "checks": [
+     {
+      "t": "a preposition of place",
+      "re": "\\b(next to|in front of|opposite|under|between|behind|on)\\b"
+     },
+     {
+      "t": "because",
+      "re": "\\bbecause\\b"
+     },
+     {
+      "t": "so or but",
+      "re": "\\b(so|but)\\b"
+     },
+     {
+      "t": "a conclusion",
+      "re": "(like|love) my (bed)?room"
+     }
+    ],
+    "sample": "I love my bedroom, but it's quite small. It's always tidy because I share it with my brother.\n\nThere are two beds next to the wall, and there's a big window between them. There's a desk in front of the window, so it's light when I study. I'm a football fan, so there's a poster of the Jordanian national team on the wall opposite the door. There's a green rug on the floor and a wardrobe behind the door.\n\nI really like my room because it's comfortable and it's my space!",
+    "id": "g8en1-u2l7-c17"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "Which part says why you like your room?",
+     "options": [
+      {
+       "text": "the conclusion"
+      },
+      {
+       "text": "the opening"
+      },
+      {
+       "text": "the description"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u2l7-q18"
+    },
+    {
+     "type": "choice",
+     "prompt": "I'm a football fan, ___ there's a poster on my wall.",
+     "options": [
+      {
+       "text": "so"
+      },
+      {
+       "text": "but"
+      },
+      {
+       "text": "because"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u2l7-q19"
+    },
+    {
+     "type": "choice",
+     "prompt": "«messy» means:",
+     "options": [
+      {
+       "text": "untidy"
+      },
+      {
+       "text": "light"
+      },
+      {
+       "text": "comfortable"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u2l7-q20"
+    }
+   ]
+  }
+ ]
+}

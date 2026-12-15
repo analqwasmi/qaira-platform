@@ -1,0 +1,773 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Follows a restaurant conversation and checks details",
+  "Takes orders politely as a waiter",
+  "Orders food and drink and asks the price"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "طاولةٌ في مطعم، والنادلُ ينتظر، وصديقتُك على الهاتف تغيّرُ طلبَها… كيف تطلبُ بلباقةٍ بالإنجليزيّة؟",
+   "emoji": "🍴"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Polite order:",
+    "options": [
+     {
+      "text": "Can I have a tuna salad, please?"
+     },
+     {
+      "text": "Give me a tuna salad."
+     },
+     {
+      "text": "Tuna salad now."
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u3l3-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦At the restaurant⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "درسُ محادثة: نطلبُ الطعامَ في مطعم. ليلى وصلت، وصديقتُها سلوى في الطريق.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Ordering food⁩",
+      "kick": "⁦Lesson 3A⁩",
+      "sub": "⁦Speaking⁩"
+     },
+     "id": "fm-g8-english-t1-u3-03-ordering-food-01"
+    },
+    {
+     "set": "studio",
+     "say": "النادلُ يبدأ، وهاتفُ ليلى يرنّ: سلوى تتّصلُ لتقولَ إنّها في الطريق، وتطلبُ شطيرةَ جبنة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "🧑‍🍳",
+        "t": "Hi. How can I help you?",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "Hi. I'd like … Sorry … Hi, Salwa."
+       },
+       {
+        "e": "📱",
+        "t": "Sorry, Laila. I'm on my way.",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "I'm in the restaurant! What would you like?"
+       },
+       {
+        "e": "📱",
+        "t": "A cheese sandwich, please.",
+        "r": true
+       },
+       {
+        "e": "🧑‍🍳",
+        "t": "Are you ready to order?",
+        "r": true
+       }
+      ],
+      "title": "Part 1"
+     },
+     "id": "fm-g8-english-t1-u3-03-ordering-food-02"
+    },
+    {
+     "set": "studio",
+     "say": "ليلى تطلبُ سلطةَ تونا لنفسِها، وشطيرةً لسلوى. لكن: لا جبنةَ عندَهم!",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "Can I have a tuna salad, please?"
+       },
+       {
+        "e": "🧑‍🍳",
+        "t": "OK. Anything else?",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "Yes, please. A cheese sandwich."
+       },
+       {
+        "e": "🧑‍🍳",
+        "t": "We haven't got any cheese. Is chicken OK?",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "Um … No, OK. Chicken is fine."
+       }
+      ],
+      "title": "No cheese!"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "What does Laila order for Salwa in the end?",
+      "options": [
+       {
+        "text": "a chicken sandwich"
+       },
+       {
+        "text": "a cheese sandwich"
+       },
+       {
+        "text": "a tuna salad"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u3l3-film2"
+     },
+     "id": "fm-g8-english-t1-u3-03-ordering-food-03"
+    },
+    {
+     "set": "studio",
+     "say": "ثمّ الحلوى والمشروبُ والحساب.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "🧑‍🍳",
+        "t": "Would you like any desserts?",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "Yes, I'd like a piece of carrot cake, please."
+       },
+       {
+        "e": "🧑‍🍳",
+        "t": "OK. Anything to drink?",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "Yes, a glass of apple juice, please."
+       },
+       {
+        "e": "👧",
+        "t": "How much is that?"
+       },
+       {
+        "e": "🧑‍🍳",
+        "t": "That's 11.50 JOD, please.",
+        "r": true
+       }
+      ],
+      "title": "Desserts and drinks"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "How much is Laila's order?",
+      "options": [
+       {
+        "text": "11.50 JOD"
+       },
+       {
+        "text": "12.50 JOD"
+       },
+       {
+        "text": "1.50 JOD"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u3l3-film3"
+     },
+     "id": "fm-g8-english-t1-u3-03-ordering-food-04"
+    },
+    {
+     "set": "studio",
+     "say": "صندوقُ المحادثة: ما يقولُه النادل، وما يقولُه الزبون.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "split",
+      "a": {
+       "h": "⁦Taking orders · waiter⁩",
+       "lines": [
+        "⁦How can I help you?⁩",
+        "⁦Are you ready to order?⁩",
+        "⁦What would you like to eat/drink?⁩",
+        "⁦Would you like any cake or desserts?⁩",
+        "⁦Anything else? Anything to drink? Is that all?⁩",
+        "⁦That's 11.50 JOD, please. You're welcome.⁩"
+       ]
+      },
+      "b": {
+       "h": "⁦Ordering · customer⁩",
+       "lines": [
+        "⁦Can I have (a tuna salad), please?⁩",
+        "⁦I'd like a/some …, please.⁩",
+        "⁦Yes, I want …, please.⁩",
+        "⁦How much is that?⁩",
+        "⁦Here you are. Thank you.⁩"
+       ]
+      },
+      "title": "⁦Ordering food⁩"
+     },
+     "id": "fm-g8-english-t1-u3-03-ordering-food-05"
+    },
+    {
+     "set": "studio",
+     "say": "في الجزءِ الثاني تصلُ سلوى، وتظهرُ مشكلةٌ في طعامِها! استمعْ إلى التسجيلِ مع معلّمِك، وفكّرْ: ماذا تقولُ للنادلِ بأدب؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦Part 2: What's the problem with Salwa's food?⁩",
+       "⁦Excuse me, I'm sorry, but …⁩",
+       "⁦Can I have … instead, please?⁩"
+      ],
+      "title": "⁦Part 2⁩"
+     },
+     "id": "fm-g8-english-t1-u3-03-ordering-food-06"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: بالمطعم",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "يلّا كل واحد يطلب بالإنجليزي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍽️",
+      "t": "⁦order in English⁩"
+     },
+     "id": "lf-g8-english-t1-u3-03-ordering-food-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "⁦Can I have a falafel sandwich, please?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🥙",
+      "t": "⁦Can I have …?⁩"
+     },
+     "id": "lf-g8-english-t1-u3-03-ordering-food-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "⁦I'd like some hummus and a glass of lemon and mint, please.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦happy⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍋",
+      "t": "⁦I'd like …⁩"
+     },
+     "id": "lf-g8-english-t1-u3-03-ordering-food-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "⁦Is that all? … How much is that?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💵",
+      "t": "⁦How much is that?⁩"
+     },
+     "id": "lf-g8-english-t1-u3-03-ordering-food-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "⁦That's six dinars, please. 😄⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "A waiter asks: …",
+      "options": [
+       {
+        "text": "Are you ready to order?"
+       },
+       {
+        "text": "How much is that?"
+       },
+       {
+        "text": "Can I have a salad?"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u3l3-life4"
+     },
+     "cam": "two",
+     "at": 580.0,
+     "id": "lf-g8-english-t1-u3-03-ordering-food-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "مين بيستقبل الزبائن ويرتب الطلبات بشغله؟ النادل: ⁦Are you ready to order?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/city-mall.jpg",
+      "cap": "النادل",
+      "credit": "Producer · CC BY-SA 3.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t1-u3-03-ordering-food-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "Listen to Part 1 (read the dialogue). True or false?"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Salwa is at the restaurant.",
+    "answer": false,
+    "id": "g8en1-u3l3-a5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Laila orders two tuna salads.",
+    "answer": false,
+    "id": "g8en1-u3l3-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "There aren't any cheese sandwiches.",
+    "answer": true,
+    "id": "g8en1-u3l3-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Laila's order is 12.50 JOD.",
+    "answer": false,
+    "id": "g8en1-u3l3-a8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "Waiter or customer?",
+    "bins": [
+     {
+      "t": "Waiter",
+      "e": "🧑‍🍳"
+     },
+     {
+      "t": "Customer",
+      "e": "🙂"
+     }
+    ],
+    "items": [
+     {
+      "t": "Are you ready to order?",
+      "b": 0
+     },
+     {
+      "t": "Anything else?",
+      "b": 0
+     },
+     {
+      "t": "Is that all?",
+      "b": 0
+     },
+     {
+      "t": "Can I have a salad, please?",
+      "b": 1
+     },
+     {
+      "t": "How much is that?",
+      "b": 1
+     },
+     {
+      "t": "Here you are.",
+      "b": 1
+     }
+    ],
+    "id": "g8en1-u3l3-a9"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "Complete the conversation with one or two words."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Waiter: Hi. How can I ___ you?",
+    "options": [
+     "help",
+     "order",
+     "have"
+    ],
+    "answer": 0,
+    "id": "g8en1-u3l3-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Waiter: Are you ___ to order?",
+    "options": [
+     "ready",
+     "fine",
+     "like"
+    ],
+    "answer": 0,
+    "id": "g8en1-u3l3-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Laila: Can I ___ a tuna salad, please?",
+    "options": [
+     "have",
+     "want",
+     "like"
+    ],
+    "answer": 0,
+    "id": "g8en1-u3l3-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Waiter: OK. Anything ___?",
+    "options": [
+     "else",
+     "more",
+     "all"
+    ],
+    "answer": 0,
+    "id": "g8en1-u3l3-b13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Waiter: ___ you like any desserts?",
+    "options": [
+     "Would",
+     "Do",
+     "Are"
+    ],
+    "answer": 0,
+    "id": "g8en1-u3l3-b14"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Waiter: OK. ___ to drink?",
+    "options": [
+     "Anything",
+     "Something",
+     "What"
+    ],
+    "answer": 0,
+    "id": "g8en1-u3l3-b15"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Laila: ___ much is that?",
+    "options": [
+     "How",
+     "What",
+     "Is"
+    ],
+    "answer": 0,
+    "id": "g8en1-u3l3-b16"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Waiter: ___ 11.50 JOD, please.",
+    "options": [
+     "That's",
+     "It are",
+     "Is"
+    ],
+    "answer": 0,
+    "id": "g8en1-u3l3-b17"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Role play: write a dialogue between a waiter and a customer in a restaurant. Use phrases from the Speaking box.",
+    "rubric": [
+     "greeting",
+     "ordering food and a drink",
+     "Anything else?",
+     "the price"
+    ],
+    "review": false,
+    "min": 40,
+    "checks": [
+     {
+      "t": "Can I have / I'd like",
+      "re": "(Can I have|I'd like|I’d like)"
+     },
+     {
+      "t": "How much",
+      "re": "[Hh]ow much"
+     },
+     {
+      "t": "Anything",
+      "re": "Anything"
+     }
+    ],
+    "sample": "Waiter: Hello. Are you ready to order?\nCustomer: Yes. Can I have a chicken shawarma, please?\nWaiter: Anything else?\nCustomer: I'd like some chips too.\nWaiter: Anything to drink?\nCustomer: A bottle of water, please. How much is that?\nWaiter: That's 4.25 JOD, please.\nCustomer: Here you are. Thank you.",
+    "id": "g8en1-u3l3-c18"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "«Is that all?» means:",
+     "options": [
+      {
+       "text": "Do you want anything more?"
+      },
+      {
+       "text": "Is it expensive?"
+      },
+      {
+       "text": "Are you hungry?"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u3l3-q19"
+    },
+    {
+     "type": "choice",
+     "prompt": "I'd like ___ carrot cake.",
+     "options": [
+      {
+       "text": "a piece of"
+      },
+      {
+       "text": "a bottle of"
+      },
+      {
+       "text": "a tin of"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u3l3-q20"
+    },
+    {
+     "type": "choice",
+     "prompt": "a ___ of apple juice",
+     "options": [
+      {
+       "text": "glass"
+      },
+      {
+       "text": "piece"
+      },
+      {
+       "text": "packet"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u3l3-q21"
+    }
+   ]
+  }
+ ]
+}
