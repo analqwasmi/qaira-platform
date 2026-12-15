@@ -43,9 +43,15 @@ PHOTOS = os.path.join(ROOT, "public/lessons/photos")
 
 # ---------------------------------------------------------------- film shots (documentary, narrator only)
 _AR = re.compile(r"[\u0600-\u06FF]")
-_NUM = r"\(?√?[0-9][0-9,.]*(?: [0-9]+/[0-9]+|/[0-9]+)?[²³]?\)?[°%]?"    # 2 3/4 and 11/4 are one number
-_TERM = _NUM + r"(?: ?(?:cm|mm|km|kg|mL|m|g|L)[²³]?(?![A-Za-z])|[a-z](?![A-Za-z])°?)?|(?<![A-Za-z])[a-z](?![A-Za-z])°?"   # 3x, x, 4n: algebra terms
-_RUN = re.compile(r"(?:" + _TERM + r")(?:\s*[+\-−×÷=<>≈≤≥≠]\s*(?:" + _TERM + r"|[?؟]))+"
+_NUM = r"\(?√?[0-9][0-9,.]*(?::[0-9]{2})?(?: [0-9]+/[0-9]+|/[0-9]+)?[²³]?\)?[°%]?"    # 2 3/4 and 11/4 are one number; 6:47 a time
+_U = r"(?:cm|mm|km|kg|mL|min|ton|day|year|m|g|L|h|s)[²³]?(?![A-Za-z])"
+_TERM = (_NUM + r"(?: ?" + _U + r"(?:,? [0-9][0-9,.]* ?" + _U + r")*|[a-z](?![A-Za-z])°?)?(?: [ap]\.m\.)?"   # 3x, 2 kg 84 g, 6:47 a.m.
+         r"|(?<![A-Za-z])[a-z](?![A-Za-z])°?")   # x, n: algebra terms
+_RUN = re.compile(r"(?:" + _TERM + r")(?:\s*[+\-−×÷=<>≈≤≥≠]\s*(?:" + _TERM + r"|[?؟](?: ?" + _U + r")?))+"
+                  r"|(?<![0-9.,])[0-9][0-9,.]* ?" + _U + r"(?:,? [0-9][0-9,.]* ?" + _U + r")+"   # a compound measure alone: 2 kg 84 g
+                  r"|(?<![0-9A-Za-z)] )[×÷+] ?[0-9][0-9,.]*(?![0-9])(?!\s*[\u0621-\u064A])"   # an operation alone: × 1000
+                  r"|(?<![0-9])[0-9]{1,2}:[0-9]{2}(?: [ap]\.m\.)?(?![0-9])"   # a clock time 6:47 a.m.
+                  r"|(?<![A-Za-z])[ap]\.m\."   # a.m. / p.m. inside an Arabic line
                   r"|\((?:[0-9]+|[xy])\s*,\s*(?:[0-9]+|[xy])\)"   # an ordered pair (3, 5)
                   r"|(?<![0-9/])[0-9]+ [0-9]+/[0-9]+(?: (?:cm|km|kg|mm|m²|m|g|L|ton)(?![A-Za-z]))?"   # a mixed number alone
                   r"|(?<![0-9.,])[−-]?[0-9][0-9,.]*(?:°C?|%)|(?<![A-Za-z])[a-z]°")   # a lone 180° or 25% (the sign must stay after its number)

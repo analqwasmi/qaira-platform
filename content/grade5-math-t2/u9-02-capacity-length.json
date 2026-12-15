@@ -1,0 +1,759 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "يحوّل بين اللتر والمليلتر",
+  "يحوّل بين الكيلومتر والمتر والسنتيمتر والمليمتر",
+  "يقارن قياسات ويحلّ مسائل حياتيّة"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "خزّانُ ماءِ البيتِ في الأردنّ يُملأُ مرّةً في الأسبوع، وكلُّ قطرةٍ محسوبة. في الصيدليّةِ نقيسُ الدواءَ بالمليلتر، وفي الخزّانِ باللتر. كيف ننتقلُ بينهما؟",
+   "image": "/lessons/photos/water-bottles.jpg"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "جرّبْ قبلَ الشرح: في وعاءٍ 7 L 455 mL من الماء، وفي وعاءٍ آخرَ 11.25 L…"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ الوعاءين فيه ماءٌ أكثر؟",
+    "options": [
+     {
+      "text": "الثاني: 11.25 L"
+     },
+     {
+      "text": "الأوّل: 7 L 455 mL"
+     },
+     {
+      "text": "متساويان"
+     }
+    ],
+    "answer": 0,
+    "explain": "7 L 455 mL = 7.455 L < 11.25 L",
+    "id": "g5ma2-u9l2-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: لترٌ ومترٌ وما بينهما",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "السعةُ هي كميّةُ السائلِ التي يتّسعُ لها الوعاء، والطولُ هو المسافةُ بينَ طرفين. ولكلٍّ منهما وحداتٌ كبيرةٌ وصغيرة، نحوّلُ بينها بالضربِ أو القسمة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦L · mL · km · m⁩",
+      "kick": "السؤال الكبير",
+      "sub": "وحداتُ السعةِ والطول",
+      "src": "/lessons/photos/water-bottles.jpg"
+     },
+     "id": "fm-g5-math-t2-u9-02-capacity-length-01"
+    },
+    {
+     "set": "studio",
+     "say": "من وحداتِ قياسِ السعة: اللتر (L) والمليلتر (mL)، 1 L = 1000 mL. للتحويلِ من اللترِ إلى المليلترِ أضربُ في 1000، ومن المليلترِ إلى اللترِ أقسمُ على 1000.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦1 L = 1000 mL⁩",
+       "من L إلى mL: ⁦× 1000⁩",
+       "من mL إلى L: ⁦÷ 1000⁩"
+      ],
+      "title": "أتعلّم"
+     },
+     "id": "fm-g5-math-t2-u9-02-capacity-length-02"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 1: أحوّل 3700 mL إلى لترات: من وحدةٍ صغيرةٍ إلى وحدةٍ كبيرة، أقسمُ على 1000: 3700 ÷ 1000 = 3.7 L.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "uchain",
+      "units": [
+       "L",
+       "mL"
+      ],
+      "f": [
+       1000
+      ],
+      "names": [
+       "لتر",
+       "مليلتر"
+      ],
+      "go": [
+       1,
+       0
+      ],
+      "ex": "⁦3700 mL = 3700 ÷ 1000 = 3.7 L⁩"
+     },
+     "stop": {
+      "type": "number",
+      "prompt": "13.5 L = … mL",
+      "answer": 13500,
+      "id": "g5ma2-u9l2-film2"
+     },
+     "dur": 9,
+     "id": "fm-g5-math-t2-u9-02-capacity-length-03"
+    },
+    {
+     "set": "studio",
+     "say": "وأحوّل 2.9 L 718 mL إلى مليلترات: أحوّلُ اللتراتِ أوّلاً: 2.9 × 1000 = 2900 mL، ثمّ أجمعُ المليلترات: 2900 + 718 = 3618 mL.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "work",
+      "rows": [
+       {
+        "e": "2.9 × 1000 = 2900 mL",
+        "n": "أحوّلُ اللترات"
+       },
+       {
+        "e": "2900 + 718 = 3618 mL",
+        "n": "أجمع",
+        "hl": true
+       }
+      ]
+     },
+     "stop": {
+      "type": "number",
+      "prompt": "7 L 450 mL = … mL",
+      "answer": 7450,
+      "id": "g5ma2-u9l2-film3"
+     },
+     "dur": 10,
+     "id": "fm-g5-math-t2-u9-02-capacity-length-04"
+    },
+    {
+     "set": "studio",
+     "say": "ومن وحداتِ قياسِ الطول: الكيلومتر (km) والمتر (m) والسنتيمتر (cm) والمليمتر (mm): 1 km = 1000 m، 1 m = 100 cm، 1 cm = 10 mm. انتبه: العددُ بينَ الوحدتينِ ليس 1000 دائماً.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦1 km = 1000 m⁩",
+       "⁦1 m = 100 cm⁩",
+       "⁦1 cm = 10 mm⁩"
+      ],
+      "title": "أتعلّم"
+     },
+     "id": "fm-g5-math-t2-u9-02-capacity-length-05"
+    },
+    {
+     "set": "studio",
+     "say": "أتّبعُ السلسلة: من km إلى m أضربُ في 1000، ومن m إلى cm أضربُ في 100، ومن cm إلى mm أضربُ في 10. وفي الاتّجاهِ المعاكسِ أقسمُ على العددِ نفسِه.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "uchain",
+      "units": [
+       "km",
+       "m",
+       "cm",
+       "mm"
+      ],
+      "f": [
+       1000,
+       100,
+       10
+      ],
+      "names": [
+       "كيلومتر",
+       "متر",
+       "سنتيمتر",
+       "مليمتر"
+      ]
+     },
+     "dur": 10,
+     "id": "fm-g5-math-t2-u9-02-capacity-length-06"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 2 من الحياة: يريدُ أبو عمر وضعَ سياجٍ حولَ حديقةٍ مستطيلةٍ طولُها 9 m وعرضُها 7 m 56 cm. أحوّلُ العرضَ إلى متر: 56 cm = 0.56 m، فالعرضُ 7.56 m. والمحيط: 2 × (9 + 7.56) = 2 × 16.56 = 33.12 m.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "geofig",
+      "fig": {
+       "kind": "gpoly",
+       "shapes": [
+        {
+         "pts": [
+          [
+           0,
+           0
+          ],
+          [
+           90,
+           0
+          ],
+          [
+           90,
+           60
+          ],
+          [
+           0,
+           60
+          ]
+         ],
+         "sides": [
+          "9 m",
+          "⁦7 m 56 cm⁩",
+          "9 m",
+          "⁦7 m 56 cm⁩"
+         ],
+         "c": "#7ac27a"
+        }
+       ],
+       "one": true
+      },
+      "note": "⁦2 × (9 + 7.56) = 33.12 m⁩"
+     },
+     "stop": {
+      "type": "decin",
+      "prompt": "مضمارٌ مستطيلُ الشكلِ طولُه 118.87 m وعرضُه 89 m 50 cm. محيطُه (m):",
+      "answer": "416.74",
+      "id": "g5ma2-u9l2-film4"
+     },
+     "dur": 12,
+     "id": "fm-g5-math-t2-u9-02-capacity-length-07"
+    },
+    {
+     "set": "studio",
+     "say": "الخلاصة: 1 L = 1000 mL. وفي الطول: 1 km = 1000 m، 1 m = 100 cm، 1 cm = 10 mm. من وحدةٍ كبيرةٍ إلى صغيرةٍ أضرب، ومن صغيرةٍ إلى كبيرةٍ أقسم. والوحدةُ المركّبةُ أحوّلها إلى وحدةٍ واحدةٍ أوّلاً.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦① 1 L = 1000 mL⁩",
+       "⁦② 1 km = 1000 m · 1 m = 100 cm · 1 cm = 10 mm⁩",
+       "③ كبيرة ← صغيرة: أضرب · صغيرة ← كبيرة: أقسم"
+      ],
+      "title": "الخلاصة"
+     },
+     "id": "fm-g5-math-t2-u9-02-capacity-length-08"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: عصيرُ الرحلة",
+   "crew": "c",
+   "shots": [
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "معنا 20 علبة عصير، كل وحدة 500 mL. بتكفي 10 لترات؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "id": "lf-g5-math-t2-u9-02-capacity-length-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "20 × 500 = 10000 mL. وبنقسم على 1000…",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧃",
+      "t": "⁦10000 mL = ? L⁩"
+     },
+     "id": "lf-g5-math-t2-u9-02-capacity-length-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "يعني كم لتر؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "number",
+      "prompt": "10000 mL = … L",
+      "answer": 10,
+      "id": "g5ma2-u9l2-life5"
+     },
+     "cam": "close",
+     "id": "lf-g5-math-t2-u9-02-capacity-length-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "10 لترات بالضبط!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "id": "lf-g5-math-t2-u9-02-capacity-length-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "park",
+     "who": "mom",
+     "say": "الممرضة بتحسب المحلول الوريدي بالمليلتر لكل ساعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/drip.jpg",
+      "cap": "السعةُ في التمريض",
+      "credit": "Վոլոդյա Ստեփանյան · CC BY-SA 4.0 · Wikimedia Commons"
+     },
+     "id": "lf-g5-math-t2-u9-02-capacity-length-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "ومهندس الطرق بيحوّل بين الكيلومتر والمتر لما يخطّط الشارع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/abdali.jpg",
+      "cap": "الطولُ في هندسةِ الطرق",
+      "credit": "Spaza-bozo (talk) · Public domain · Wikimedia Commons"
+     },
+     "id": "lf-g5-math-t2-u9-02-capacity-length-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أكملُ كلّاً ممّا يأتي."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "decin",
+    "prompt": "148 m = … km",
+    "answer": "0.148",
+    "id": "g5ma2-u9l2-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "15000 cm = … m",
+    "answer": 150,
+    "id": "g5ma2-u9l2-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "decin",
+    "prompt": "80 mL = … L",
+    "answer": "0.08",
+    "id": "g5ma2-u9l2-a8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "900 mm = … cm",
+    "answer": 90,
+    "id": "g5ma2-u9l2-a9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "40 L 14 mL = … mL",
+    "answer": 40014,
+    "id": "g5ma2-u9l2-a10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "1.99 km = … m",
+    "answer": 1990,
+    "id": "g5ma2-u9l2-a11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "decin",
+    "prompt": "9350 m = … km",
+    "answer": "9.35",
+    "id": "g5ma2-u9l2-a12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "9 km 840 m = … m",
+    "answer": 9840,
+    "id": "g5ma2-u9l2-a13"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أقارنُ مستعملاً (< أو > أو =)."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "540 m ◯ 5 km",
+    "a": 540,
+    "b": 5000,
+    "symbols": true,
+    "id": "g5ma2-u9l2-a14"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "2.6 L ◯ 2600 mL",
+    "a": 2600,
+    "b": 2600,
+    "symbols": true,
+    "id": "g5ma2-u9l2-a15"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "279 mm ◯ 32.01 cm",
+    "a": 279,
+    "b": 320.1,
+    "symbols": true,
+    "id": "g5ma2-u9l2-a16"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "5.49 m ◯ 3304 cm",
+    "a": 549,
+    "b": 3304,
+    "symbols": true,
+    "id": "g5ma2-u9l2-a17"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "معلومة: العصيرُ الطبيعيُّ مصدرٌ للفيتامينات، لكنّ الإكثارَ منه يرفعُ كميّةَ السكّرِ في الجسم."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عصير: صنعت أمُّ عمر 3700 mL من عصيرِ البرتقال و2.9 L من عصيرِ الجزر. كم مليلتراً من العصيرِ صنعت؟",
+    "answer": 6600,
+    "explain": "2.9 L = 2900 mL",
+    "id": "g5ma2-u9l2-b18"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "decin",
+    "prompt": "شريط: طولُ شريطٍ 350 cm. كم متراً طولُه؟",
+    "answer": "3.5",
+    "id": "g5ma2-u9l2-b19"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "decin",
+    "prompt": "ماء: في خزّانٍ صغيرٍ 6452 mL من الماء. كم لتراً فيه؟",
+    "answer": "6.452",
+    "id": "g5ma2-u9l2-b20"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "وصفةُ قالبِ الكعكِ الواحد: 600 g طحين، 220 mL حليب، 150 g زبدة، 30 g خميرة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "steps",
+    "prompt": "لدى أمِّ عمر 1 kg 50 g من الطحين، وتريدُ صنعَ قالبين. هل يكفيها؟ كم ينقصُها؟",
+    "steps": [
+     {
+      "t": "طحينُ قالبين (g)",
+      "a": "1200"
+     },
+     {
+      "t": "ما لديها (g)",
+      "a": "1050"
+     },
+     {
+      "t": "ينقصُها (g)",
+      "a": "150"
+     }
+    ],
+    "id": "g5ma2-u9l2-b21"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "decin",
+    "prompt": "كم لتراً من الحليبِ يلزمُ لصنعِ 10 قوالب؟",
+    "answer": "2.2",
+    "expr": "10 × 220 = 2200 mL",
+    "id": "g5ma2-u9l2-b22"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "معلومة: الشبرُ هو المسافةُ بينَ طرفِ الإبهامِ وطرفِ الخنصرِ عندما تكونُ اليدُ مفتوحة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "decin",
+    "prompt": "قاسَ عمرُ طولَ غرفتِه فوجدَه 24 شبراً، وطولُ شبرِه 15 cm. كم متراً طولُ الغرفة؟",
+    "answer": "3.6",
+    "expr": "24 × 15 = 360 cm",
+    "id": "g5ma2-u9l2-b23"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spoterr",
+    "prompt": "أكتشفُ الخطأ: حوّلت سلمى 10 L 630 mL:",
+    "lines": [
+     "10 L 630 mL",
+     "= 10000 mL + 630 mL",
+     "= 10630 L"
+    ],
+    "bad": 2,
+    "fix": [
+     "= 10630 mL",
+     "= 10.63 mL",
+     "= 1063 mL"
+    ],
+    "answer": 0,
+    "why": "الناتجُ بالمليلتر لا باللتر",
+    "id": "g5ma2-u9l2-c24"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أكتشفُ المختلف:",
+    "options": [
+     {
+      "text": "0.2 km"
+     },
+     {
+      "text": "2000 cm"
+     },
+     {
+      "text": "20 m"
+     },
+     {
+      "text": "20000 mm"
+     }
+    ],
+    "answer": 0,
+    "explain": "0.2 km = 200 m، والبقيّةُ كلُّها 20 m",
+    "id": "g5ma2-u9l2-c25"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "تحدٍّ: ممرٌّ طولُه 6 m، يُغطّى ببلاطٍ مربّعٍ طولُ ضلعِه 20 cm في صفٍّ واحد. كم بلاطةً يلزم؟",
+    "answer": 30,
+    "explain": "600 ÷ 20",
+    "id": "g5ma2-u9l2-c26"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أتحدّث: كيف أحوّلُ من المترِ إلى المليمتر؟",
+    "options": [
+     {
+      "text": "أضربُ في 100 ثمّ في 10، أي في 1000"
+     },
+     {
+      "text": "أضربُ في 10 فقط"
+     },
+     {
+      "text": "أقسمُ على 1000"
+     }
+    ],
+    "answer": 0,
+    "id": "g5ma2-u9l2-c27"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "number",
+     "prompt": "4.5 L = … mL",
+     "answer": 4500,
+     "id": "g5ma2-u9l2-q28"
+    },
+    {
+     "type": "number",
+     "prompt": "3 m 7 cm = … cm",
+     "answer": 307,
+     "id": "g5ma2-u9l2-q29"
+    },
+    {
+     "type": "decin",
+     "prompt": "250 mm = … m",
+     "answer": "0.25",
+     "id": "g5ma2-u9l2-q30"
+    }
+   ]
+  }
+ ]
+}

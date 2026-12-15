@@ -19,7 +19,9 @@ export function Over({ x, y, w, h, className, style, children }: { x: number; y:
  *  من) is never mirrored. The spaces around a run stay outside it. */
 const N = "√?(?:[0-9]+\\s+(?=[0-9]+/[0-9]))?[0-9□]*[0-9][0-9□]*(?:[.,][0-9]+)*[²³]?[%°]?";   // √16 and 3² stay one piece; a mixed number (2 1/4) keeps its whole part; a missing digit is a box (12□9)
 const VAR = "(?<![a-zA-Z])[a-zA-Z](?![a-zA-Z])[²³]?°?";   // a one-letter variable (x + 3 = 8)
-const UNIT = "(?:\\s*(?:km|dm|cm|mm|min|mL|m|kg|g|ton|L|h|s)[²³]?(?![a-zA-Z]))?";   // 3 kg = 3000 g stays one run
+const U1 = "\\s*(?:km|dm|cm|mm|min|mL|m|kg|g|ton|L|h|s|day|year)[²³]?(?![a-zA-Z])";
+// 3 kg = 3000 g stays one run, and so does a compound measure (2 kg 84 g, 3 h, 4 min): it showed as 84 g 2 kg
+const UNIT = `(?:${U1}(?:,?\\s+${N}${U1})*)?`;
 // an unknown (? or ؟) starts a run only when an operation follows it (؟ + 4000 = 7352); a question mark ending an
 // Arabic sentence stays as it is
 // a clock time (6:48, 10:15 a.m.) and a.m./p.m. on their own are one piece too (split at the colon, 6:48 showed as 48:6)

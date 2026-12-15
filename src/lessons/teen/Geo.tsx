@@ -19,6 +19,8 @@ type Pt = [number, number];
 export type GShape = {
   pts?: Pt[]; d?: string; ticks?: number[]; arrows?: number[]; right?: number[]; angs?: (string | null)[];
   sides?: (string | null)[]; names?: (string | null)[]; dash?: [Pt, Pt][]; c?: string; l?: string; open?: boolean;
+  /** a label in the middle of the shape (A₁ = 8 cm²) */
+  mid?: string;
 };
 export type GeoSpec =
   | { kind: "gang"; rays: number[]; arcs: { a: number; b: number; l?: string; c?: string; right?: boolean }[]; circle?: boolean; title?: string }
@@ -137,6 +139,7 @@ function Gpoly({ p, x, y, w, h, T, ink, dark }: { p: Extract<GeoSpec, { kind: "g
           : <polygon points={P.map((q) => q.join(",")).join(" ")} fill={c} fillOpacity=".18" stroke={dark ? "#93c5fd" : "#1d4ed8"} strokeWidth="3.5" strokeLinejoin="round" />)}
       {s.dash?.map(([a, b], j) => <line key={j} x1={ox + a[0] * sc} y1={oy + a[1] * sc} x2={ox + b[0] * sc} y2={oy + b[1] * sc} stroke={dark ? "#e2e8f0" : "#334155"} strokeWidth="3" strokeDasharray="10 8" />)}
       {P && <Marks s={s} P={P} k={km} ink={ink} fs={fs} />}
+      {P && s.mid && <g opacity={km}><Txt x={P.reduce((a, q) => a + q[0], 0) / P.length} y={P.reduce((a, q) => a + q[1], 0) / P.length} s={fs * 0.95} c={ink} w={900}>{s.mid}</Txt></g>}
     </g>;
   };
   const box = (ss: GShape[]) => {
