@@ -1,0 +1,715 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Reads health tips and corrects false sentences",
+  "Listens for how someone keeps fit and relaxes",
+  "Writes a description using brackets for extra information"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "خمسُ نصائحَ فقط تكفي لتبقى بصحّةٍ جيّدة. واحدةٌ منها عن الهاتفِ قربَ سريرك! هل تعرفُ ما هي؟",
+   "emoji": "📱"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "How many hours should children sleep each night?",
+    "options": [
+     {
+      "text": "9–10"
+     },
+     {
+      "text": "5–6"
+     },
+     {
+      "text": "12–14"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u6l6-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦Top 5 tips⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "مهارات: نصائحُ للصحّة، واستماعٌ وتحدّثٌ وكتابة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Top 5 tips on how to stay healthy!⁩",
+      "kick": "⁦Skills⁩",
+      "sub": "⁦Reading · listening · speaking · writing⁩"
+     },
+     "id": "fm-g5-english-t2-u6-06-skills-tips-01"
+    },
+    {
+     "set": "studio",
+     "say": "النصيحةُ الأولى والثانية: الغذاءُ المتوازنُ والحركة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦Eat at least five portions of fruit and vegetables a day.⁩",
+       "⁦Do exercise for 30 minutes a day.⁩"
+      ],
+      "title": "⁦Tips one and two⁩"
+     },
+     "id": "fm-g5-english-t2-u6-06-skills-tips-02"
+    },
+    {
+     "set": "studio",
+     "say": "الثالثةُ والرابعة: النومُ الكافي وشربُ الماء.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦Sleep for 9–10 hours each night.⁩",
+       "⁦Don't keep a phone or tablet by your bed.⁩",
+       "⁦Drink water: it helps you get better.⁩"
+      ],
+      "title": "⁦Tips three and four⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Where shouldn't you keep your phone?",
+      "options": [
+       {
+        "text": "by your bed"
+       },
+       {
+        "text": "in your bag"
+       },
+       {
+        "text": "in the kitchen"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u6l6-film2"
+     },
+     "id": "fm-g5-english-t2-u6-06-skills-tips-03"
+    },
+    {
+     "set": "studio",
+     "say": "والخامسة: الاسترخاءُ والمرحُ مهمّانِ للصحّةِ أيضاً.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦Relaxing and having fun are important⁩",
+       "⁦ways to stay fit and healthy!⁩"
+      ],
+      "title": "⁦Tip five⁩"
+     },
+     "id": "fm-g5-english-t2-u6-06-skills-tips-04"
+    },
+    {
+     "set": "studio",
+     "say": "الاستماع والتحدّث: ماذا يفعلُ عمرُ ليبقى لائقاً ويسترخي؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "What do you do to stay healthy, Omar?"
+       },
+       {
+        "e": "👦",
+        "t": "I ride my bike to stay healthy.",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "And what do you do to relax?"
+       },
+       {
+        "e": "👦",
+        "t": "I draw and listen to music to relax.",
+        "r": true
+       }
+      ],
+      "title": "How do you stay healthy?"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "What does Omar do to relax?",
+      "options": [
+       {
+        "text": "He draws and listens to music."
+       },
+       {
+        "text": "He rides his bike."
+       },
+       {
+        "text": "He plays football."
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u6l6-film3"
+     },
+     "id": "fm-g5-english-t2-u6-06-skills-tips-05"
+    },
+    {
+     "set": "studio",
+     "say": "الكتابة: نادية تكتبُ عن نفسِها، وتضعُ معلوماتٍ إضافيّةً بين قوسين.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "Staying fit and healthy  by Nadia",
+       "I walk to school with my mum every day. I do gymnastics once a week at school.",
+       "I try to eat a balanced diet (it isn't always easy because I sometimes like to eat junk food!).",
+       "I like to meet my friends to relax. We watch films and we often go to the park."
+      ],
+      "look": "book",
+      "title": "Staying fit and healthy",
+      "hl": [
+       "walk",
+       "gymnastics",
+       "balanced",
+       "relax"
+      ],
+      "ltr": true
+     },
+     "nosub": true,
+     "id": "fm-g5-english-t2-u6-06-skills-tips-06"
+    },
+    {
+     "set": "studio",
+     "say": "نستعملُ القوسين ( ) لنضيفَ معلومةً إضافيّة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "I do gymnastics (once a week at school).",
+        "hl": [
+         "(once",
+         "a",
+         "week",
+         "at",
+         "school)"
+        ],
+        "m": "معلومةٌ إضافيّة",
+        "e": "🤸"
+       },
+       {
+        "t": "I eat fruit (my favourite is mango).",
+        "hl": [
+         "(my",
+         "favourite",
+         "is",
+         "mango)"
+        ],
+        "m": "معلومةٌ إضافيّة",
+        "e": "🥭"
+       }
+      ],
+      "title": "Brackets ( )"
+     },
+     "id": "fm-g5-english-t2-u6-06-skills-tips-07"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: نصيحة النوم",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "⁦It's ten o'clock! Why are you still on your tablet?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦point⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📱",
+      "t": "⁦still on your tablet?⁩"
+     },
+     "id": "lf-g5-english-t2-u6-06-skills-tips-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "⁦I'm watching a video to relax.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📺",
+      "t": "⁦to relax⁩"
+     },
+     "id": "lf-g5-english-t2-u6-06-skills-tips-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "⁦You should sleep for nine to ten hours. Leave the tablet in the living room.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦point⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🛏️",
+      "t": "⁦9–10 hours⁩"
+     },
+     "id": "lf-g5-english-t2-u6-06-skills-tips-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "⁦OK. Good night!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What is Dad's advice?",
+      "options": [
+       {
+        "text": "sleep and leave the tablet outside the bedroom"
+       },
+       {
+        "text": "watch more videos"
+       },
+       {
+        "text": "keep the tablet by the bed"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u6l6-life4"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "id": "lf-g5-english-t2-u6-06-skills-tips-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بيخطّطلك أكل صحّي؟ أخصائيّة التغذية: ⁦You should eat five portions of fruit and vegetables.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/oranges.jpg",
+      "cap": "أخصائيّةُ التغذية",
+      "credit": "Ivar Leidus · CC BY-SA 4.0 · Wikimedia Commons"
+     },
+     "id": "lf-g5-english-t2-u6-06-skills-tips-05",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "read",
+    "prompt": "Read the text. Tap the coloured words for their meaning.",
+    "title": "Top 5 tips on how to stay healthy!",
+    "paras": [
+     "1 Eat well, feel well! If you want to be healthy, eat a balanced diet! You should eat at least five portions of fruit and vegetables every day. You shouldn't eat a lot of junk food.",
+     "2 Get out and about! Get moving to stay fit! You should do exercise for 30 minutes a day. Run around in the playground, play a sport or simply walk quickly to school!",
+     "3 Sleep tight! You should sleep for nine to ten hours each night. Make your bedroom a calm, quiet place, and don't keep a phone or tablet by your bed.",
+     "4 Drink water! Drinking water helps your body to work properly. Water also helps you get better when you are ill. So, if you've got a headache or a cough, you should drink some water!",
+     "5 Have fun! What do you do to relax? Do exercise, read a book, watch a film or meet friends in the park. Relaxing and having fun are important ways to stay fit and healthy!"
+    ],
+    "review": false,
+    "gloss": [
+     [
+      "portions",
+      "حصص"
+     ],
+     [
+      "properly",
+      "بشكلٍ سليم"
+     ],
+     [
+      "calm",
+      "هادئ"
+     ],
+     [
+      "relax",
+      "تسترخي"
+     ]
+    ],
+    "src": "Pupil's Book, Unit 6 (adapted)",
+    "id": "g5en2-u6l6-a5"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "Correct the sentences."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "A balanced diet should have at least ___ portions of fruit and vegetables a day.",
+    "options": [
+     {
+      "text": "five"
+     },
+     {
+      "text": "seven"
+     },
+     {
+      "text": "two"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u6l6-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Doing exercise for ___ a day keeps you fit and healthy.",
+    "options": [
+     {
+      "text": "30 minutes"
+     },
+     {
+      "text": "ten minutes"
+     },
+     {
+      "text": "five hours"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u6l6-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "You should always keep a phone in your bedroom.",
+    "answer": false,
+    "id": "g5en2-u6l6-a8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "If you're feeling well, you shouldn't drink water.",
+    "answer": false,
+    "id": "g5en2-u6l6-a9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Relaxing helps you stay fit and healthy.",
+    "answer": true,
+    "id": "g5en2-u6l6-a10"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "read",
+    "prompt": "Read (or listen) and remember the details.",
+    "title": "Omar's healthy week",
+    "paras": [
+     "My name's Omar. To keep fit, I ride my bike to the park every afternoon, and on Fridays I go swimming with my dad.",
+     "To relax, I draw pictures of animals and I listen to music. I don't play computer games a lot!"
+    ],
+    "review": false,
+    "src": "a QAIRA listening text",
+    "id": "g5en2-u6l6-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What does Omar do to keep fit?",
+    "options": [
+     {
+      "text": "He rides his bike."
+     },
+     {
+      "text": "He plays tennis."
+     },
+     {
+      "text": "He does gymnastics."
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u6l6-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What does Omar do to relax?",
+    "options": [
+     {
+      "text": "He draws and listens to music."
+     },
+     {
+      "text": "He plays computer games."
+     },
+     {
+      "text": "He watches TV."
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u6l6-b13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "Talk about you. Say it:",
+    "lang": "en",
+    "items": [
+     {
+      "t": "I play tennis to stay healthy.",
+      "e": "🎾"
+     },
+     {
+      "t": "I watch TV and read to relax.",
+      "e": "📖"
+     }
+    ],
+    "id": "g5en2-u6l6-b14"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Write a description of how you stay fit and healthy. Use brackets to give extra information.",
+    "rubric": [
+     "What exercise do you do?",
+     "What food do you eat?",
+     "What do you do to relax?",
+     "brackets ( )"
+    ],
+    "review": false,
+    "min": 45,
+    "checks": [
+     {
+      "t": "brackets",
+      "re": "\\(.+\\)"
+     },
+     {
+      "t": "to relax",
+      "re": "to relax"
+     }
+    ],
+    "sample": "Staying fit and healthy\nI like sport. I play football with my cousins (every Friday afternoon). I walk to school every day.\nI try to eat a balanced diet. I eat a lot of fruit (my favourite is watermelon) and vegetables.\nI read comics and play with my cat to relax.",
+    "id": "g5en2-u6l6-c15"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "Brackets ( ) give …",
+     "options": [
+      {
+       "text": "extra information"
+      },
+      {
+       "text": "a question"
+      },
+      {
+       "text": "the title"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u6l6-q16"
+    },
+    {
+     "type": "choice",
+     "prompt": "Drinking water helps your body to work …",
+     "options": [
+      {
+       "text": "properly"
+      },
+      {
+       "text": "slowly"
+      },
+      {
+       "text": "badly"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u6l6-q17"
+    },
+    {
+     "type": "choice",
+     "prompt": "You should exercise for … a day.",
+     "options": [
+      {
+       "text": "30 minutes"
+      },
+      {
+       "text": "3 minutes"
+      },
+      {
+       "text": "3 hours"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u6l6-q18"
+    }
+   ]
+  }
+ ]
+}
