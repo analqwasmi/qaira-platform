@@ -58,7 +58,7 @@ export function StepsQ({ q, done, onRight, onWrong }: { q: StepsQT; done: boolea
             )}
             {(state === "now" || state === "bad") && !all && (
               <div className="mt-3 flex flex-wrap items-center gap-3 ps-12">
-                <input dir="ltr" value={val} onChange={(e) => setVal(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && val.trim()) check(); }} autoFocus
+                <input value={val} onChange={(e) => setVal(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && val.trim()) check(); }} autoFocus
                   className="w-48 rounded-xl border-2 border-line bg-white px-4 py-2 text-center text-2xl font-bold outline-none focus:border-ink" dir="ltr" inputMode="text" aria-label={`step ${i + 1}`} />
                 {st.unit && <span className="text-lg text-slate">{st.unit}</span>}
                 <button type="button" disabled={!val.trim()} onClick={check} className="btn btn-ink !px-6 !py-2">تحقّق</button>
