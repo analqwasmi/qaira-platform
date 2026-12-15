@@ -22,7 +22,7 @@ import { Tale, type TaleProp } from "./ArScenes";
 
 type Vw = "k" | "d" | "f" | "s";
 export type ArProp = TaleProp
-  | { kind: "page"; lines: string[]; title?: string; hl?: string[]; look?: "book" | "poem" | "board"; e?: string }
+  | { kind: "page"; lines: string[]; title?: string; hl?: string[]; look?: "book" | "poem" | "board"; e?: string; ltr?: boolean } // ltr: an English text, written from the left
   | { kind: "parse"; lines: { t: string; tags?: string[]; hl?: number[]; m?: string; e?: string }[]; title?: string }
   | { kind: "conj"; rows: { p: string; v: string; end?: string; e?: string }[]; title?: string; head?: [string, string] }
   | { kind: "hamza"; items: { w: string; h?: Vw; b: Vw; seat: string; m?: string }[]; title?: string; end?: boolean }
@@ -39,8 +39,8 @@ const len = (s: string) => plain(s).length;
 const tw = (s: string, fs: number) => len(s) * fs * 0.5;
 const NASKH = '"Noto Naskh Arabic", "Amiri", "Geeza Pro", "Traditional Arabic", "Times New Roman", serif';
 /** right-to-left text; a = "start" puts its right edge at x */
-const T = ({ x, y, s = 26, c = INK, w = 800, a = "middle", o = 1, font, children }: { x: number; y: number; s?: number; c?: string; w?: number; a?: "middle" | "start" | "end"; o?: number; font?: string; children: ReactNode }) =>
-  <text x={x} y={y} fontSize={s} fontWeight={w} fill={c} opacity={o} textAnchor={a} dominantBaseline="central" direction="rtl" style={{ fontFamily: font ?? "inherit", unicodeBidi: "isolate" }}>{children}</text>;
+const T = ({ x, y, s = 26, c = INK, w = 800, a = "middle", o = 1, font, dir = "rtl", children }: { x: number; y: number; s?: number; c?: string; w?: number; a?: "middle" | "start" | "end"; o?: number; font?: string; dir?: "rtl" | "ltr"; children: ReactNode }) =>
+  <text x={x} y={y} fontSize={s} fontWeight={w} fill={c} opacity={o} textAnchor={a} dominantBaseline="central" direction={dir} style={{ fontFamily: font ?? "inherit", unicodeBidi: "isolate" }}>{children}</text>;
 const Chip = ({ x, y, text, fill, c = "#fff", fs = 22, o = 1 }: { x: number; y: number; text: string; fill: string; c?: string; fs?: number; o?: number }) => {
   const w = Math.max(84, tw(text, fs) + 40), h = fs * 1.75;
   return <g opacity={o}><rect x={x - w / 2} y={y - h / 2} width={w} height={h} rx={h / 2} fill={fill} /><T x={x} y={y + 1} s={fs} c={c}>{text}</T></g>;
@@ -102,6 +102,10 @@ function Page({ p, u, t }: { p: Extract<ArProp, { kind: "page" }>; u: number; t:
         </g>;
       }
       const w = Math.min(x0 - x1, tw(r.t, fs) + 16);
+      if (p.ltr) return <g key={k} opacity={o}>
+        {(now || done) && <rect x={x1 - 8} y={y - fs * 0.8} width={w * g} height={fs * 1.6} rx={10} fill={board ? "#facc15" : "#fde68a"} opacity={now ? (board ? 0.35 : 0.75) : board ? 0.1 : 0.22} />}
+        <T x={x1} y={y} s={fs} c={ink} a="start" dir="ltr"><Words text={r.t} hl={hl} c={ink} on={board ? "#fdba74" : ORANGE} /></T>
+      </g>;
       return <g key={k} opacity={o}>
         {(now || done) && <rect x={x0 - w * g} y={y - fs * 0.8} width={w * g} height={fs * 1.6} rx={10} fill={board ? "#facc15" : "#fde68a"} opacity={now ? (board ? 0.35 : 0.75) : board ? 0.1 : 0.22} />}
         <T x={x0} y={y} s={fs} c={ink} a="start"><Words text={r.t} hl={hl} c={ink} on={board ? "#fdba74" : ORANGE} /></T>

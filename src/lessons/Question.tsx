@@ -153,7 +153,7 @@ export default function QuestionView({ q, lang, onDone, autoSpeak: auto }: Props
   } else if (q.type === "irab") {
     body = <IrabQ q={q} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
   } else if (q.type === "write") {
-    body = <WriteQ q={q} done={solved || reveal} onRight={right} />;
+    body = <WriteQ q={q} done={solved || reveal} onRight={right} en={lang === "en"} />;
   } else if (q.type === "hand") {
     body = <HandQ q={q} done={solved || reveal} onRight={right} />;
   } else if (q.type === "spoterr") {

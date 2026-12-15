@@ -135,7 +135,7 @@ export function IrabQ({ q, done, onRight, onWrong }: { q: IrabQT; done: boolean;
 }
 
 /* ------------------------------------------------------------------ write / speak */
-export function WriteQ({ q, done, onRight }: { q: WriteQT; done: boolean; onRight: () => void }) {
+export function WriteQ({ q, done, onRight, en = false }: { q: WriteQT; done: boolean; onRight: () => void; en?: boolean }) {
   const [text, setText] = useState(q.start ?? "");
   const [tick, setTick] = useState<boolean[]>(q.rubric.map(() => false));
   const [sent, setSent] = useState(false);
@@ -150,14 +150,14 @@ export function WriteQ({ q, done, onRight }: { q: WriteQT; done: boolean; onRigh
     <div className="space-y-4">
       {!speak ? (
         <div>
-          <textarea value={text} onChange={(e) => setText(e.target.value)} disabled={fin} rows={7} dir="rtl" placeholder="أكتبُ هنا…"
+          <textarea value={text} onChange={(e) => setText(e.target.value)} disabled={fin} rows={7} dir={en ? "ltr" : "rtl"} placeholder={en ? "Write here…" : "أكتبُ هنا…"}
             className="w-full rounded-2xl border-2 border-line bg-[#fffdf7] p-4 text-xl leading-9 outline-none focus:border-ink" style={NASKH} />
-          <p className={`text-sm ${lenOk ? "text-green" : "text-slate"}`}>عددُ الكلمات: <b className="num">{n}</b>{q.min ? ` (المطلوب ${q.min} كلمةً على الأقلّ)` : ""}</p>
+          <p className={`text-sm ${lenOk ? "text-green" : "text-slate"}`}>{en ? "Words: " : "عددُ الكلمات: "}<b className="num">{n}</b>{q.min ? (en ? ` (at least ${q.min})` : ` (المطلوب ${q.min} كلمةً على الأقلّ)`) : ""}</p>
         </div>
       ) : (
         <div className="flex flex-wrap items-center gap-3 rounded-2xl bg-[#0f3d5e] p-5 text-white">
-          {rec.state !== "rec" && !fin && <button type="button" onClick={rec.start} className="btn btn-ink !bg-orange !px-6 !py-3 text-lg !text-ink">🎙️ {rec.url ? "أعِدِ التسجيل" : "ابدأ التحدّث"}</button>}
-          {rec.state === "rec" && <button type="button" onClick={rec.stop} className="btn !bg-bad !px-6 !py-3 text-lg text-white">⏹ أنهيتُ</button>}
+          {rec.state !== "rec" && !fin && <button type="button" onClick={rec.start} className="btn btn-ink !bg-orange !px-6 !py-3 text-lg !text-ink">🎙️ {rec.url ? (en ? "Record again" : "أعِدِ التسجيل") : (en ? "Start speaking" : "ابدأ التحدّث")}</button>}
+          {rec.state === "rec" && <button type="button" onClick={rec.stop} className="btn !bg-bad !px-6 !py-3 text-lg text-white">⏹ {en ? "Stop" : "أنهيتُ"}</button>}
           <span className="num text-2xl font-extrabold" dir="ltr">{Math.floor(rec.secs / 60)}:{String(Math.floor(rec.secs % 60)).padStart(2, "0")}</span>
           {q.secs && <span className="text-sm text-white/75">الوقتُ المناسب نحوَ {q.secs <= 50 ? `${q.secs} ثانية` : q.secs <= 75 ? "دقيقة" : q.secs <= 105 ? "دقيقة ونصف" : q.secs <= 150 ? "دقيقتين" : `${Math.round(q.secs / 60)} دقائق`}</span>}
           {rec.url && <audio src={rec.url} controls className="h-10 max-w-full" />}
@@ -170,7 +170,7 @@ export function WriteQ({ q, done, onRight }: { q: WriteQT; done: boolean; onRigh
         </ul>
       )}
       <div className="rounded-2xl border-2 border-line bg-white p-4">
-        <p className="mb-2 font-bold">أراجعُ عملي قبلَ التسليم:</p>
+        <p className="mb-2 font-bold">{en ? "Check your work before you hand it in:" : "أراجعُ عملي قبلَ التسليم:"}</p>
         {q.rubric.map((r, i) => (
           <label key={i} className="flex cursor-pointer items-start gap-3 py-1.5 text-lg leading-8">
             <input type="checkbox" checked={tick[i]} disabled={fin} onChange={() => setTick(tick.map((t, j) => (j === i ? !t : t)))} className="mt-2 h-5 w-5 accent-[#18A957]" />
@@ -178,10 +178,10 @@ export function WriteQ({ q, done, onRight }: { q: WriteQT; done: boolean; onRigh
           </label>
         ))}
       </div>
-      {!fin && <button type="button" disabled={!ready} onClick={() => { setSent(true); onRight(); }} className="btn btn-ink w-full !py-3 text-lg disabled:opacity-40">{speak ? "أنهيتُ حديثي" : "أسلّمُ كتابتي"}</button>}
+      {!fin && <button type="button" disabled={!ready} onClick={() => { setSent(true); onRight(); }} className="btn btn-ink w-full !py-3 text-lg disabled:opacity-40">{speak ? (en ? "I am done" : "أنهيتُ حديثي") : (en ? "Hand in" : "أسلّمُ كتابتي")}</button>}
       {fin && q.sample && (
-        <div className="rounded-3xl bg-mint p-5" style={NASKH}>
-          <p className="mb-2 text-sm font-bold text-green">نموذجٌ أقارنُ به عملي:</p>
+        <div className="rounded-3xl bg-mint p-5" style={en ? undefined : NASKH}>
+          <p className="mb-2 text-sm font-bold text-green">{en ? "A model to compare with:" : "نموذجٌ أقارنُ به عملي:"}</p>
           {q.sample.split("\n").map((l, i) => <p key={i} className="text-xl leading-10">{l}</p>)}
         </div>
       )}
