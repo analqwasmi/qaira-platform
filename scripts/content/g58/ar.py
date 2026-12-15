@@ -147,3 +147,13 @@ def QBINS(prompt, bins, items, hint=None, explain=None, id=None):
 COMMA = ("أستعملُ الفاصلة (،)", "،")
 STOP = ("أنهي الجملَ بالنقطة (.)", r"\.")
 PARAS2 = ("أكتبُ فقرتين على الأقلّ", r"\n\s*\S", 1)
+
+
+def chunks(para, cap=300):
+    """a long reading paragraph is shown over two PAGE shots, split at a sentence end near the middle"""
+    if len(para) <= cap: return [para]
+    mid = len(para) // 2
+    cuts = [i + 1 for i, ch in enumerate(para) if ch in "،.؛" and 0.3 * len(para) < i < 0.75 * len(para)]
+    if not cuts: return [para]
+    k = min(cuts, key=lambda i: abs(i - mid))
+    return [para[:k].strip(), para[k:].strip()]
