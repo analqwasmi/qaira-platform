@@ -1,0 +1,773 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Finds specific information in a text about astronauts",
+  "Knows blood, heart, muscles, bones, skin, mind",
+  "Talks about health and teamwork"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "الشمسُ تشرقُ كلَّ 90 دقيقة، والماءُ لا يجري، وأنتَ تطولُ في الفضاء! هل تريدُ أن تصبحَ رائدَ فضاء؟",
+   "image": "/lessons/photos/iss.jpg"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "On the ISS, the sun rises every …",
+    "options": [
+     {
+      "text": "90 minutes"
+     },
+     {
+      "text": "24 hours"
+     },
+     {
+      "text": "12 hours"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l6-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦So you want to go to space?⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "درسُ قراءة: الحياةُ في الفضاء.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦So you want to go to space?⁩",
+      "kick": "⁦Lesson 6A⁩",
+      "sub": "⁦Reading and Vocabulary⁩"
+     },
+     "id": "fm-g8-english-t2-u9-06-reading-space-01"
+    },
+    {
+     "set": "studio",
+     "say": "هل يستطيعُ أيُّ أحدٍ أن يصبحَ رائدَ فضاء؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "Of course not. If you want to be an astronaut, you have to be able to speak English.",
+       "You don't have to have a Science degree, but most astronauts do. Most of them are pilots, too.",
+       "Life in a spaceship is physically and mentally hard, so you must have a healthy body and mind."
+      ],
+      "look": "book",
+      "title": "Can anyone be an astronaut?",
+      "hl": [
+       "have to",
+       "don't have to",
+       "must"
+      ],
+      "ltr": true
+     },
+     "stop": {
+      "type": "truefalse",
+      "prompt": "You must have a Science degree to be an astronaut.",
+      "answer": false,
+      "id": "g8en2-u9l6-film2"
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t2-u9-06-reading-space-02"
+    },
+    {
+     "set": "studio",
+     "say": "كيف يكونُ التدريب؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "Candidates have to train for a year. They practise space walking and living in zero gravity.",
+       "They train in extreme conditions with limited equipment and food to learn how to solve problems and to work in a team.",
+       "Everyday tasks like eating, washing and sleeping can be complicated. There is no running water.",
+       "To sleep, you must cover your eyes, because on the ISS the sun rises every 90 minutes. You also have to attach yourself to something so you don't fly away!"
+      ],
+      "look": "book",
+      "title": "What's the training like?",
+      "hl": [
+       "zero gravity",
+       "90 minutes"
+      ],
+      "ltr": true
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Why must astronauts cover their eyes to sleep?",
+      "options": [
+       {
+        "text": "The sun rises every 90 minutes."
+       },
+       {
+        "text": "The food is dry."
+       },
+       {
+        "text": "There is no running water."
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u9l6-film3"
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t2-u9-06-reading-space-03"
+    },
+    {
+     "set": "studio",
+     "say": "في الفضاء: نربطُ أنفسَنا كي لا نطير!",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tale",
+      "bg": "space",
+      "items": [
+       {
+        "e": "👨‍🚀",
+        "x": 40,
+        "y": 50,
+        "m": "⁦float⁩",
+        "s": 125
+       },
+       {
+        "e": "🛰️",
+        "x": 75,
+        "y": 25,
+        "m": "⁦fly⁩",
+        "s": 96,
+        "to": [
+         20,
+         20
+        ]
+       },
+       {
+        "e": "☀️",
+        "x": 85,
+        "y": 80,
+        "m": "⁦glow⁩",
+        "s": 86
+       },
+       {
+        "e": "🌍",
+        "x": 15,
+        "y": 80,
+        "m": "⁦spin⁩",
+        "s": 134
+       }
+      ],
+      "cap": "⁦Zero gravity⁩"
+     },
+     "id": "fm-g8-english-t2-u9-06-reading-space-04"
+    },
+    {
+     "set": "studio",
+     "say": "ما المشكلاتُ الصحّيّةُ لروّادِ الفضاء؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "Bones and muscles become thin and weak, so you must do a lot of exercise to stay fit and to help the heart move blood around your body.",
+       "Astronauts often get backache because you grow in space!",
+       "It's also common to have headaches and to feel sick, especially at the beginning.",
+       "You have to take vitamins to replace fresh fruit and vegetables. But you don't have to put on sun cream because space suits protect your skin from radiation."
+      ],
+      "look": "book",
+      "title": "Health problems",
+      "hl": [
+       "bones",
+       "muscles",
+       "heart",
+       "blood",
+       "skin"
+      ],
+      "ltr": true
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Why do astronauts often get backache?",
+      "options": [
+       {
+        "text": "They grow in space."
+       },
+       {
+        "text": "They play basketball."
+       },
+       {
+        "text": "They sleep too much."
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u9l6-film4"
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t2-u9-06-reading-space-05"
+    },
+    {
+     "set": "studio",
+     "say": "هل نلعبُ الرياضةَ في الفضاء؟ وهل ما زلتَ مهتمّاً؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "According to NASA, astronauts on board the ISS spend most of their time working and exercising.",
+       "They also enjoy playing sports like baseball and basketball. Playing ball games in zero gravity is not the same as on Earth, but it's still fun!",
+       "So now you know. If you want to go into space, study hard, learn to fly and take care of your body and mind."
+      ],
+      "look": "book",
+      "title": "Sports in space",
+      "hl": [
+       "working and exercising",
+       "study hard, learn to fly"
+      ],
+      "ltr": true
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Best summary of the text:",
+      "options": [
+       {
+        "text": "What you need to know to become an astronaut."
+       },
+       {
+        "text": "The history of life in space."
+       },
+       {
+        "text": "A step-by-step guide to space travel."
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u9l6-film5"
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t2-u9-06-reading-space-06"
+    },
+    {
+     "set": "studio",
+     "say": "مفرداتُ الجسمِ والصحّة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🩸",
+        "w": "blood",
+        "m": "دم"
+       },
+       {
+        "e": "❤️",
+        "w": "heart",
+        "m": "قلب"
+       },
+       {
+        "e": "💪",
+        "w": "muscles",
+        "m": "عضلات"
+       },
+       {
+        "e": "🦴",
+        "w": "bones",
+        "m": "عظام"
+       },
+       {
+        "e": "🖐️",
+        "w": "skin",
+        "m": "جلد"
+       },
+       {
+        "e": "🧠",
+        "w": "mind",
+        "m": "عقل"
+       }
+      ],
+      "title": "Vocabulary"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "It moves blood around your body:",
+      "options": [
+       {
+        "text": "the heart"
+       },
+       {
+        "text": "the skin"
+       },
+       {
+        "text": "the mind"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u9l6-film6"
+     },
+     "id": "fm-g8-english-t2-u9-06-reading-space-07"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: رائدةُ فضاءٍ أردنيّة؟",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦When I grow up, I want to be an astronaut!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚀",
+      "t": "⁦astronaut⁩"
+     },
+     "id": "lf-g8-english-t2-u9-06-reading-space-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "⁦Then you have to study hard and learn to fly. And you must have a healthy body and mind.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧠",
+      "t": "⁦body and mind⁩"
+     },
+     "id": "lf-g8-english-t2-u9-06-reading-space-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦Do I have to have a Science degree?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎓",
+      "t": "⁦Do I have to …?⁩"
+     },
+     "id": "lf-g8-english-t2-u9-06-reading-space-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "⁦You don't have to, but most astronauts do. And you must work well in a team.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "For good teamwork, you should …",
+      "options": [
+       {
+        "text": "listen to others"
+       },
+       {
+        "text": "do what you want"
+       },
+       {
+        "text": "never agree"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u9l6-life7"
+     },
+     "cam": "two",
+     "at": 1330,
+     "id": "lf-g8-english-t2-u9-06-reading-space-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بيعيش ويشتغل في محطّة الفضاء الدوليّة؟ رائدُ الفضاء: ⁦We spend most of our time working and exercising.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/spacewalk.jpg",
+      "cap": "رائدُ الفضاء",
+      "credit": "NASA · Public domain · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t2-u9-06-reading-space-05",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the word and the definition.",
+    "pairs": [
+     [
+      "blood",
+      "a red liquid that moves oxygen around your body"
+     ],
+     [
+      "heart",
+      "an organ that moves blood around your body"
+     ],
+     [
+      "muscles",
+      "help you move; they get bigger if you train"
+     ],
+     [
+      "bones",
+      "hard; sportspeople sometimes break them"
+     ],
+     [
+      "skin",
+      "covers and protects your whole body"
+     ],
+     [
+      "mind",
+      "you think and remember with this"
+     ]
+    ],
+    "id": "g8en2-u9l6-a8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "Good teamwork?",
+    "bins": [
+     {
+      "t": "Important for teamwork",
+      "e": "🤝"
+     },
+     {
+      "t": "Not good for teamwork",
+      "e": "🚫"
+     }
+    ],
+    "items": [
+     {
+      "t": "listen to others",
+      "b": 0
+     },
+     {
+      "t": "respect people",
+      "b": 0
+     },
+     {
+      "t": "be flexible",
+      "b": 0
+     },
+     {
+      "t": "be creative",
+      "b": 0
+     },
+     {
+      "t": "do what you want",
+      "b": 1
+     }
+    ],
+    "id": "g8en2-u9l6-a9"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What must you experience to prepare for space?",
+    "options": [
+     {
+      "text": "zero gravity"
+     },
+     {
+      "text": "long distance walking"
+     },
+     {
+      "text": "bad weather"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l6-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What happens to you in space at first, but then stops?",
+    "options": [
+     {
+      "text": "Your head hurts and you feel sick."
+     },
+     {
+      "text": "You grow."
+     },
+     {
+      "text": "Your skin turns brown."
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l6-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Candidates have to train for a year.",
+    "answer": true,
+    "id": "g8en2-u9l6-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Astronauts have running water on the ISS.",
+    "answer": false,
+    "id": "g8en2-u9l6-b13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Why do astronauts take vitamins?",
+    "options": [
+     {
+      "text": "to replace fresh fruit and vegetables"
+     },
+     {
+      "text": "to sleep better"
+     },
+     {
+      "text": "to grow taller"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l6-b14"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Why don't they have to put on sun cream?",
+    "options": [
+     {
+      "text": "Space suits protect their skin from radiation."
+     },
+     {
+      "text": "There is no sun in space."
+     },
+     {
+      "text": "They stay inside all the time."
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l6-b15"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "What should you do to have strong muscles and bones, a happy mind, a healthy heart and healthy skin? Write advice with should.",
+    "rubric": [
+     "muscles/bones",
+     "mind",
+     "heart",
+     "skin"
+    ],
+    "review": false,
+    "min": 35,
+    "checks": [
+     {
+      "t": "should",
+      "re": "\\bshould\\b"
+     },
+     {
+      "t": "body word",
+      "re": "\\b(muscles|bones|mind|heart|skin)\\b"
+     }
+    ],
+    "sample": "To have strong muscles and bones, you should exercise every day and drink milk. You should sleep well and spend time with friends to have a happy mind. For a healthy heart, you should walk or cycle. You should drink water and put on sun cream for healthy skin.",
+    "id": "g8en2-u9l6-c16"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "You think and remember with your …",
+     "options": [
+      {
+       "text": "mind"
+      },
+      {
+       "text": "skin"
+      },
+      {
+       "text": "bones"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u9l6-q17"
+    },
+    {
+     "type": "choice",
+     "prompt": "In space, bones and muscles become …",
+     "options": [
+      {
+       "text": "thin and weak"
+      },
+      {
+       "text": "big and strong"
+      },
+      {
+       "text": "red"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u9l6-q18"
+    },
+    {
+     "type": "choice",
+     "prompt": "To be an astronaut, you have to …",
+     "options": [
+      {
+       "text": "speak English"
+      },
+      {
+       "text": "be a teacher"
+      },
+      {
+       "text": "live in a desert"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u9l6-q19"
+    }
+   ]
+  }
+ ]
+}

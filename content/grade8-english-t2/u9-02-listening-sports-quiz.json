@@ -1,0 +1,720 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Names sports equipment: net, bat, racket, gloves, helmet, goggles, life jacket",
+  "Predicts words before listening",
+  "Talks about safety in sport"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "شبكةُ تنس، ومضربٌ، وقفّازاتُ حارس، وخوذة، ونظّاراتُ سباحة، وسترةُ نجاة. اختبرْ معلوماتِك الرياضيّة!",
+   "image": "/lessons/photos/stadium.jpg"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Which player always wears gloves in a football team?",
+    "options": [
+     {
+      "text": "the goalkeeper"
+     },
+     {
+      "text": "the striker"
+     },
+     {
+      "text": "the referee"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l2-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦What do you know about sport?⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "درسُ الاستماع: مسابقةٌ رياضيّة وأدواتٌ رياضيّة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Sports quiz⁩",
+      "kick": "⁦Lesson 2A⁩",
+      "sub": "⁦Listening and Vocabulary⁩"
+     },
+     "id": "fm-g8-english-t2-u9-02-listening-sports-quiz-01"
+    },
+    {
+     "set": "studio",
+     "say": "الكلماتُ المظلّلةُ في المسابقة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🎾",
+        "w": "net",
+        "m": "شبكة"
+       },
+       {
+        "e": "🏆",
+        "w": "trophy",
+        "m": "كأس"
+       },
+       {
+        "e": "🏏",
+        "w": "bat",
+        "m": "مضرب (خشبيّ)"
+       },
+       {
+        "e": "🏸",
+        "w": "racket",
+        "m": "مضرب (بشبكة)"
+       },
+       {
+        "e": "🧤",
+        "w": "gloves",
+        "m": "قفّازات"
+       },
+       {
+        "e": "🥅",
+        "w": "goal",
+        "m": "مرمى"
+       },
+       {
+        "e": "🪖",
+        "w": "helmet",
+        "m": "خوذة"
+       },
+       {
+        "e": "🥽",
+        "w": "goggles",
+        "m": "نظّاراتُ سباحة"
+       },
+       {
+        "e": "🦺",
+        "w": "life jacket",
+        "m": "سترةُ نجاة"
+       }
+      ],
+      "title": "Sports equipment"
+     },
+     "id": "fm-g8-english-t2-u9-02-listening-sports-quiz-02"
+    },
+    {
+     "set": "studio",
+     "say": "مضربٌ خشبيّ (⁦bat⁩) أم مضربٌ بشبكة (⁦racket⁩)؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "split",
+      "a": {
+       "h": "⁦bat⁩",
+       "lines": [
+        "⁦baseball⁩",
+        "⁦cricket⁩",
+        "⁦table tennis⁩"
+       ]
+      },
+      "b": {
+       "h": "⁦racket⁩",
+       "lines": [
+        "⁦badminton⁩",
+        "⁦tennis⁩"
+       ]
+      },
+      "title": "⁦Bat or racket?⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Tennis: bat or racket?",
+      "options": [
+       {
+        "text": "racket"
+       },
+       {
+        "text": "bat"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u9l2-film2"
+     },
+     "id": "fm-g8-english-t2-u9-02-listening-sports-quiz-03"
+    },
+    {
+     "set": "studio",
+     "say": "أجوبةُ المسابقة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦1 A tennis net is 91.5 cm high in the middle.⁩",
+       "⁦2 The first football World Cup trophy: 1930.⁩",
+       "⁦4 The goalkeeper always wears gloves.⁩",
+       "⁦5 A football goal is 7.3 m wide.⁩",
+       "⁦7 Swimming goggles: the 14th century!⁩",
+       "⁦8 The best colour for a life jacket: orange.⁩"
+      ],
+      "title": "⁦Quiz answers⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "The best colour for a life jacket is …",
+      "options": [
+       {
+        "text": "orange"
+       },
+       {
+        "text": "grey"
+       },
+       {
+        "text": "black"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u9l2-film3"
+     },
+     "id": "fm-g8-english-t2-u9-02-listening-sports-quiz-04"
+    },
+    {
+     "set": "studio",
+     "say": "⁦Active Listening⁩: التوقّعُ قبلَ الاستماع.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "levels",
+      "rings": [
+       {
+        "t": "⁦Read the questions⁩",
+        "e": "📖"
+       },
+       {
+        "t": "⁦Look at the pictures carefully⁩",
+        "e": "🖼️"
+       },
+       {
+        "t": "⁦Predict some words you will hear⁩",
+        "e": "💭"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Before you listen, you should …",
+      "options": [
+       {
+        "text": "predict some words"
+       },
+       {
+        "text": "close your book"
+       },
+       {
+        "text": "write the answers"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u9l2-film4"
+     },
+     "id": "fm-g8-english-t2-u9-02-listening-sports-quiz-05"
+    },
+    {
+     "set": "studio",
+     "say": "نسمعُ مع المعلّمِ ثلاثَ محادثات، ونختارُ الصورةَ الصحيحةَ لكلِّ سؤال.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦1 What does Jaber need to borrow?⁩",
+       "⁦2 (look at the three pictures)⁩",
+       "⁦3 Which activity did Laith not want to do on Sunday?⁩"
+      ],
+      "title": "⁦Three conversations (9.2)⁩"
+     },
+     "id": "fm-g8-english-t2-u9-02-listening-sports-quiz-06"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: الخوذة",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "⁦I'm going cycling with Laith. See you later!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚴",
+      "t": "⁦cycling⁩"
+     },
+     "id": "lf-g8-english-t2-u9-02-listening-sports-quiz-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "⁦Wait! Where's your helmet?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🪖",
+      "t": "⁦helmet⁩"
+     },
+     "id": "lf-g8-english-t2-u9-02-listening-sports-quiz-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "⁦Do cyclists have to wear a helmet in Jordan?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "❓",
+      "t": "⁦have to⁩"
+     },
+     "id": "lf-g8-english-t2-u9-02-listening-sports-quiz-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "⁦It's always a good idea. It protects your head!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "A helmet protects your …",
+      "options": [
+       {
+        "text": "head"
+       },
+       {
+        "text": "hands"
+       },
+       {
+        "text": "feet"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u9l2-life5"
+     },
+     "cam": "two",
+     "at": 880,
+     "id": "lf-g8-english-t2-u9-02-listening-sports-quiz-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "مين بيعلّم قواعدَ اللعبة ويحمي اللاعبين؟ الحَكَم: ⁦The goalkeeper is the only player who can use his hands.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/stadium.jpg",
+      "cap": "الحَكَمُ الرياضيّ",
+      "credit": "The original uploader was Freedom's Falcon at Arabic Wikiped · CC BY-SA 2.5 · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t2-u9-02-listening-sports-quiz-05",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the equipment and the sport.",
+    "pairs": [
+     [
+      "goggles",
+      "swimming"
+     ],
+     [
+      "racket",
+      "badminton"
+     ],
+     [
+      "bat",
+      "cricket"
+     ],
+     [
+      "gloves",
+      "goalkeeper"
+     ],
+     [
+      "life jacket",
+      "sailing"
+     ]
+    ],
+    "id": "g8en2-u9l2-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "Bat or racket?",
+    "bins": [
+     {
+      "t": "bat",
+      "e": "🏏"
+     },
+     {
+      "t": "racket",
+      "e": "🏸"
+     }
+    ],
+    "items": [
+     {
+      "t": "baseball",
+      "b": 0
+     },
+     {
+      "t": "cricket",
+      "b": 0
+     },
+     {
+      "t": "table tennis",
+      "b": 0
+     },
+     {
+      "t": "badminton",
+      "b": 1
+     },
+     {
+      "t": "tennis",
+      "b": 1
+     }
+    ],
+    "id": "g8en2-u9l2-a7"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "How high is a tennis net in the middle?",
+    "options": [
+     {
+      "text": "91.5 cm"
+     },
+     {
+      "text": "50.5 cm"
+     },
+     {
+      "text": "140.5 cm"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l2-b8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "In what year was the first trophy for the football World Cup awarded?",
+    "options": [
+     {
+      "text": "1930"
+     },
+     {
+      "text": "1920"
+     },
+     {
+      "text": "1950"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l2-b9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "How wide is a football goal?",
+    "options": [
+     {
+      "text": "7.3 m"
+     },
+     {
+      "text": "5.5 m"
+     },
+     {
+      "text": "9.1 m"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l2-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "When did people start using swimming goggles?",
+    "options": [
+     {
+      "text": "the 14th century"
+     },
+     {
+      "text": "the 18th century"
+     },
+     {
+      "text": "the 20th century"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l2-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Which sport do you usually have to wear a helmet for?",
+    "options": [
+     {
+      "text": "cycling"
+     },
+     {
+      "text": "swimming"
+     },
+     {
+      "text": "table tennis"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l2-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Active Listening: before you listen, read the questions and …",
+    "options": [
+     {
+      "text": "look at the pictures carefully"
+     },
+     {
+      "text": "write a story"
+     },
+     {
+      "text": "close your eyes"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l2-b13"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Reflect: Do cyclists have to wear a helmet in Jordan? Is it a good idea? Do you always wear a helmet when you cycle? Why? Why not?",
+    "rubric": [
+     "helmet in Jordan",
+     "your opinion",
+     "you"
+    ],
+    "review": false,
+    "min": 30,
+    "checks": [
+     {
+      "t": "helmet",
+      "re": "\\bhelmet\\b"
+     },
+     {
+      "t": "because",
+      "re": "\\bbecause\\b"
+     }
+    ],
+    "sample": "I think it's a very good idea to wear a helmet because it protects your head if you fall. I always wear a helmet when I cycle in my street. My friends sometimes don't wear one, but it's dangerous.",
+    "id": "g8en2-u9l2-c14"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "You use it to hit a shuttlecock in badminton:",
+     "options": [
+      {
+       "text": "a racket"
+      },
+      {
+       "text": "a bat"
+      },
+      {
+       "text": "a net"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u9l2-q15"
+    },
+    {
+     "type": "choice",
+     "prompt": "A winner gets a …",
+     "options": [
+      {
+       "text": "trophy"
+      },
+      {
+       "text": "helmet"
+      },
+      {
+       "text": "goggles"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u9l2-q16"
+    },
+    {
+     "type": "choice",
+     "prompt": "You wear ___ to see under water.",
+     "options": [
+      {
+       "text": "goggles"
+      },
+      {
+       "text": "gloves"
+      },
+      {
+       "text": "a life jacket"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u9l2-q17"
+    }
+   ]
+  }
+ ]
+}
