@@ -1,0 +1,755 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Describes the qualities of an author",
+  "Uses too + adjective and (not) adjective + enough",
+  "Rewrites sentences with too and enough"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "القصّةُ طويلةٌ جدّاً؟ أم ليست مثيرةً بما يكفي؟ كلمتان صغيرتان، too و enough، تقولان الكثيرَ عن رأيِك.",
+   "emoji": "⚖️"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "The story was ___ complicated.",
+    "options": [
+     {
+      "text": "too"
+     },
+     {
+      "text": "enough"
+     },
+     {
+      "text": "not"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u6l4-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦Too or enough?⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "درسُ قواعد: ⁦too⁩ و (⁦not⁩) ⁦enough.⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Too, (not) enough⁩",
+      "kick": "⁦Lesson 4A⁩",
+      "sub": "⁦Grammar⁩"
+     },
+     "id": "fm-g8-english-t2-u6-04-too-enough-01"
+    },
+    {
+     "set": "studio",
+     "say": "صفاتُ الكاتبِ الجيّد. ما أهمُّها برأيك؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🦁",
+        "w": "brave",
+        "m": "شجاع"
+       },
+       {
+        "e": "💪",
+        "w": "confident",
+        "m": "واثق"
+       },
+       {
+        "e": "💡",
+        "w": "creative",
+        "m": "مبدع"
+       },
+       {
+        "e": "😌",
+        "w": "easy-going",
+        "m": "هادئ"
+       },
+       {
+        "e": "🎢",
+        "w": "exciting",
+        "m": "مثير"
+       },
+       {
+        "e": "⏳",
+        "w": "patient",
+        "m": "صبور"
+       },
+       {
+        "e": "🌟",
+        "w": "talented",
+        "m": "موهوب"
+       }
+      ],
+      "title": "Qualities of an author"
+     },
+     "id": "fm-g8-english-t2-u6-04-too-enough-02"
+    },
+    {
+     "set": "studio",
+     "say": "الاستماع: مقابلةٌ مع كاتبة تتحدّثُ عن صفاتِ الكاتبِ الجيّد. نسمعُها مع المعلّم. ومن جُمَلِها:",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦That was a very exciting thriller.⁩",
+       "⁦I'm sometimes not patient enough.⁩",
+       "⁦If a computer is too expensive, use a notebook.⁩",
+       "⁦That's good enough to write down your ideas.⁩"
+      ],
+      "title": "⁦An interview with an author (6.6)⁩"
+     },
+     "id": "fm-g8-english-t2-u6-04-too-enough-03"
+    },
+    {
+     "set": "studio",
+     "say": "ثلاثُ صيغ، وثلاثُ كمّيّات.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "levels",
+      "rings": [
+       {
+        "t": "⁦too + adjective → more than we need or want⁩",
+        "e": "⬆️"
+       },
+       {
+        "t": "⁦adjective + enough → the right amount⁩",
+        "e": "✅"
+       },
+       {
+        "t": "⁦not + adjective + enough → less than we need or want⁩",
+        "e": "⬇️"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "The plot was not interesting ___.",
+      "options": [
+       {
+        "text": "enough"
+       },
+       {
+        "text": "too"
+       },
+       {
+        "text": "very"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u6l4-film2"
+     },
+     "id": "fm-g8-english-t2-u6-04-too-enough-04"
+    },
+    {
+     "set": "studio",
+     "say": "أمثلةٌ من صندوقِ القواعد. لاحظ: ⁦enough⁩ بعدَ الصفة، و ⁦too⁩ قبلَها.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦The story was too complicated.⁩",
+       "⁦He's creative enough to be an illustrator.⁩",
+       "⁦The plot was not interesting enough.⁩"
+      ],
+      "title": "⁦Examples⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "He's ___ to be an illustrator.",
+      "options": [
+       {
+        "text": "creative enough"
+       },
+       {
+        "text": "enough creative"
+       },
+       {
+        "text": "too creative enough"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u6l4-film3"
+     },
+     "id": "fm-g8-english-t2-u6-04-too-enough-05"
+    },
+    {
+     "set": "studio",
+     "say": "محادثتان من الكتاب.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "Why aren't you in the school art festival?"
+       },
+       {
+        "e": "👧",
+        "t": "I'm not talented enough and I would be too worried about everybody seeing my work.",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "What's that book like?"
+       },
+       {
+        "e": "👧",
+        "t": "The story's interesting, but it's too long. It took me a month to read it.",
+        "r": true
+       }
+      ],
+      "title": "Conversations (6.7)"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "It took her a month to read the book because it was …",
+      "options": [
+       {
+        "text": "too long"
+       },
+       {
+        "text": "long enough"
+       },
+       {
+        "text": "not long enough"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u6l4-film4"
+     },
+     "id": "fm-g8-english-t2-u6-04-too-enough-06"
+    },
+    {
+     "set": "studio",
+     "say": "نعيدُ الصياغةَ بالعكس: ⁦too⁩ مع صفة = ⁦not⁩ مع ضدِّها + ⁦enough.⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "vform",
+      "items": [
+       {
+        "a": "too traditional",
+        "b": "not modern enough",
+        "e": "🖼️"
+       },
+       {
+        "a": "too short",
+        "b": "not long enough",
+        "e": "📏"
+       },
+       {
+        "a": "not original enough",
+        "b": "too predictable",
+        "e": "📖"
+       }
+      ],
+      "title": "Rewrite"
+     },
+     "id": "fm-g8-english-t2-u6-04-too-enough-07"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: مسابقةُ القصّة",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "⁦Why don't you enter the story competition, Sara?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏆",
+      "t": "⁦competition⁩"
+     },
+     "id": "lf-g8-english-t2-u6-04-too-enough-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦I'm not confident enough. And my story is too short.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📏",
+      "t": "⁦not confident enough · too short⁩"
+     },
+     "id": "lf-g8-english-t2-u6-04-too-enough-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "⁦Your story is long enough! And you're talented enough. Just start!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✅",
+      "t": "⁦long enough · talented enough⁩"
+     },
+     "id": "lf-g8-english-t2-u6-04-too-enough-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦OK, I'll try! 😊⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦happy⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "«Your story is long enough» means …",
+      "options": [
+       {
+        "text": "it's the right length"
+       },
+       {
+        "text": "it's too long"
+       },
+       {
+        "text": "it's too short"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u6l4-life5"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "id": "lf-g8-english-t2-u6-04-too-enough-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بيكتب الروايات؟ الكاتب: ⁦A good author is creative and patient enough to finish a book.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/qalam-pens.jpg",
+      "cap": "الكاتب",
+      "credit": "Faizal Somadi · CC BY-SA 4.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t2-u6-04-too-enough-05",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "Too much, right amount or too little?",
+    "bins": [
+     {
+      "t": "more than we want",
+      "e": "⬆️"
+     },
+     {
+      "t": "the right amount",
+      "e": "✅"
+     },
+     {
+      "t": "less than we want",
+      "e": "⬇️"
+     }
+    ],
+    "items": [
+     {
+      "t": "too long",
+      "b": 0
+     },
+     {
+      "t": "too expensive",
+      "b": 0
+     },
+     {
+      "t": "too complicated",
+      "b": 0
+     },
+     {
+      "t": "good enough",
+      "b": 1
+     },
+     {
+      "t": "creative enough",
+      "b": 1
+     },
+     {
+      "t": "talented enough",
+      "b": 1
+     },
+     {
+      "t": "not patient enough",
+      "b": 2
+     },
+     {
+      "t": "not interesting enough",
+      "b": 2
+     },
+     {
+      "t": "not original enough",
+      "b": 2
+     }
+    ],
+    "id": "g8en2-u6l4-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the words in order.",
+    "items": [
+     "He's",
+     "creative",
+     "enough",
+     "to be",
+     "an illustrator."
+    ],
+    "id": "g8en2-u6l4-a7"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "I'm not ___ and I would be ___ about everybody seeing my work.",
+    "options": [
+     "talented enough / too worried",
+     "too talented / worried enough",
+     "enough talented / too worried"
+    ],
+    "answer": 0,
+    "id": "g8en2-u6l4-b8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "The story's ___, but it's ___. It took me a month to read it.",
+    "options": [
+     "interesting / too long",
+     "too interesting / long enough",
+     "interesting enough / too short"
+    ],
+    "answer": 0,
+    "id": "g8en2-u6l4-b9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "I'm sometimes not ___ enough.",
+    "options": [
+     "patient",
+     "too patient",
+     "patience"
+    ],
+    "answer": 0,
+    "id": "g8en2-u6l4-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "If a computer is ___ expensive, use a notebook.",
+    "options": [
+     "too",
+     "enough",
+     "not"
+    ],
+    "answer": 0,
+    "id": "g8en2-u6l4-b11"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "Rewrite the sentences."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "These paintings are too traditional for me. →",
+    "options": [
+     {
+      "text": "These paintings aren't modern enough for me."
+     },
+     {
+      "text": "These paintings are modern enough for me."
+     },
+     {
+      "text": "These paintings aren't traditional enough for me."
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u6l4-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "The book was too short. →",
+    "options": [
+     {
+      "text": "The book wasn't long enough."
+     },
+     {
+      "text": "The book was long enough."
+     },
+     {
+      "text": "The book was too long."
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u6l4-b13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spoterr",
+    "prompt": "Find the mistake.",
+    "lines": [
+     "The plot was enough original.",
+     "It was too boring.",
+     "She's patient enough."
+    ],
+    "bad": 0,
+    "fix": [
+     "The plot was original enough.",
+     "The plot was too enough original.",
+     "The plot was original too."
+    ],
+    "answer": 0,
+    "why": "enough comes after the adjective.",
+    "id": "g8en2-u6l4-b14"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Write about a book, a film or a show you didn't like. Use too and (not) enough to say why.",
+    "rubric": [
+     "too + adjective",
+     "adjective + enough",
+     "not + adjective + enough"
+    ],
+    "review": false,
+    "min": 30,
+    "checks": [
+     {
+      "t": "too",
+      "re": "\\btoo \\w+"
+     },
+     {
+      "t": "enough",
+      "re": "\\b\\w+ enough\\b"
+     }
+    ],
+    "sample": "I didn't like the last film I watched. The story was too complicated and it was too long. The actors were good, but the ending wasn't exciting enough. It wasn't original enough for me.",
+    "id": "g8en2-u6l4-c15"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "We use too when there is …",
+     "options": [
+      {
+       "text": "more than we need or want"
+      },
+      {
+       "text": "the right amount"
+      },
+      {
+       "text": "less than we need"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u6l4-q16"
+    },
+    {
+     "type": "choice",
+     "prompt": "She isn't old ___ to drive.",
+     "options": [
+      {
+       "text": "enough"
+      },
+      {
+       "text": "too"
+      },
+      {
+       "text": "very"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u6l4-q17"
+    },
+    {
+     "type": "choice",
+     "prompt": "too short = not ___ enough",
+     "options": [
+      {
+       "text": "long"
+      },
+      {
+       "text": "short"
+      },
+      {
+       "text": "small"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u6l4-q18"
+    }
+   ]
+  }
+ ]
+}
