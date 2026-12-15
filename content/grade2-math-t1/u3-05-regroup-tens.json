@@ -1,0 +1,924 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يجمع عددين ضمن 3 منازل مع إعادة التجميع في العشرات أو في المنزلتين"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلين! هالمرّة العشرات هي اللي رح تفيض. عشر عشرات بتصير مية وحدة! يلّا نجرّب!",
+   "title": "الْجَمْعُ مَعَ إِعادَةِ التَّجْميعِ (2)",
+   "emoji": "🔄",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: تذاكر الحفلة",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "حفلة المدرسة! أوّل يوم انباعت 365 تذكرة، وتاني يوم 182.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "🎟️ 365",
+       "🎟️ 182"
+      ],
+      "e": "🎟️"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-05-regroup-tens-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "الآحاد سهلة: 5 و2 سبعة. بس العشرات: 6 و8… أربعطعش!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-05-regroup-tens-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "أربعطعش عشرة؟ ما بتساع ببيت العشرات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-05-regroup-tens-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صح! عشر عشرات بيعملوا مية. فـ14 عشرة يعني مية وأربع عشرات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "10 عشرات = مئةٌ واحدة",
+       "14 عشرة = مئةٌ و 4 عشرات"
+      ],
+      "e": "🧱"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-05-regroup-tens-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شوفوا: 14 عمود. عشرة منهم بيصيروا لوح، وبيضلّ أربعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "pv",
+       "pv": 140
+      },
+      "pal": 0,
+      "title": "140 = مئةٌ + 4 عشرات"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-05-regroup-tens-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منكتب 4 بالعشرات، ومنحمل 1 للمئات: 1 و3 و1 خمسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 13,
+     "stop": {
+      "type": "choice",
+      "prompt": "365 + 182 = …",
+      "options": [
+       {
+        "text": "547"
+       },
+       {
+        "text": "447"
+       },
+       {
+        "text": "5147"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-rg2-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "col3",
+       "col3": {
+        "a": 365,
+        "b": 182,
+        "op": "+"
+       }
+      },
+      "pal": 0,
+      "title": "365 + 182"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-05-regroup-tens-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وأحياناً منعيد التجميع مرّتين: بالآحاد وبالعشرات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "476 + 258"
+      ],
+      "e": "✌️"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-05-regroup-tens-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "6 و8 أربعطعش: منكتب 4 ومنحمل 1. 1 و7 و5 تلطعش: منكتب 3 ومنحمل 1. والمئات 1 و4 و2 سبعة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "476 + 258 = …",
+      "options": [
+       {
+        "text": "734"
+       },
+       {
+        "text": "624"
+       },
+       {
+        "text": "724"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-rg2-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "col3",
+       "col3": {
+        "a": 476,
+        "b": 258,
+        "op": "+"
+       }
+      },
+      "pal": 0,
+      "title": "476 + 258"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-05-regroup-tens-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "كيف منعرف إنّه العشرات بدها إعادة تجميع؟ إذا مجموعها 10 أو أكتر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "268 + 375",
+       "آحاد: 8 + 5 = 13 · عشرات: 1 + 6 + 7 = 14"
+      ],
+      "e": "🤔"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-05-regroup-tens-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مسألة: سيّارة مشيت 278 كيلومتر أوّل يوم، و345 تاني يوم. كم كيلومتر؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "278 + 345 = …",
+      "options": [
+       {
+        "text": "623"
+       },
+       {
+        "text": "613"
+       },
+       {
+        "text": "523"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-rg2-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "🚗 278 + 345 = ؟"
+      ],
+      "e": "🚗"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-05-regroup-tens-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: إذا العشرات 10 أو أكتر، منحمل مية لبيت المئات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "10 آحاد ← عشرة",
+       "10 عشرات ← مئة"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-05-regroup-tens-11"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "يعني انباعت 547 تذكرة للحفلة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎟️",
+      "t": "547"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-05-regroup-tens-12"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "عصير الصيف",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "بعنا اليوم 274 كاسة عصير، وأمس 153.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u3-05-regroup-tens-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "العشرات 7+5=12: بنكتب 2 وبنحمل مئة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🥤",
+      "t": "274 + 153 = 427"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u3-05-regroup-tens-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "والآحاد 4+3=7. المجموع 427!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u3-05-regroup-tens-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "274 + 153 = ؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "274 + 153",
+      "options": [
+       {
+        "text": "427"
+       },
+       {
+        "text": "327"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-matht1-u3-05-regroup-tens-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u3-05-regroup-tens-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "عصير بارد للكل!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u3-05-regroup-tens-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "title": "أحملُ المئة",
+   "text": "10 عشراتٍ تصبحُ مئةً واحدة.",
+   "emoji": "🧱"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الجمع",
+    "a": 184,
+    "b": 263,
+    "op": "+",
+    "id": "g2ma1-rg2-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الجمع",
+    "a": 359,
+    "b": 487,
+    "op": "+",
+    "id": "g2ma1-rg2-p2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الجمع",
+    "a": 365,
+    "b": 182,
+    "op": "+",
+    "id": "g2ma1-regroup-tens-learn-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الجمع",
+    "a": 476,
+    "b": 258,
+    "op": "+",
+    "id": "g2ma1-regroup-tens-learn-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أجدُ ناتجَ الجمع.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الجمع",
+    "a": 251,
+    "b": 374,
+    "op": "+",
+    "id": "g2ma1-regroup-tens-check-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الجمع",
+    "a": 483,
+    "b": 162,
+    "op": "+",
+    "id": "g2ma1-regroup-tens-check-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الجمع",
+    "a": 287,
+    "b": 356,
+    "op": "+",
+    "id": "g2ma1-regroup-tens-check-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الجمع",
+    "a": 548,
+    "b": 379,
+    "op": "+",
+    "id": "g2ma1-regroup-tens-check-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الجمع",
+    "a": 199,
+    "b": 201,
+    "op": "+",
+    "id": "g2ma1-regroup-tens-check-5"
+   }
+  },
+  {
+   "type": "say",
+   "text": "قطعت سيّارةٌ 278 كيلومتراً في اليومِ الأوّل، و 345 كيلومتراً في اليومِ الثاني. كم كيلومتراً قطعت؟",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🚗"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الجمع",
+    "a": 278,
+    "b": 345,
+    "op": "+",
+    "id": "g2ma1-regroup-tens-problem-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الجمع",
+    "a": 395,
+    "b": 405,
+    "op": "+",
+    "id": "g2ma1-regroup-tens-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ جملةٍ تحتاجُ إعادةَ تجميعٍ مرّتين؟",
+    "options": [
+     {
+      "text": "268 + 375"
+     },
+     {
+      "text": "231 + 456"
+     },
+     {
+      "text": "340 + 250"
+     }
+    ],
+    "answer": 0,
+    "id": "g2ma1-regroup-tens-ex-2"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g2-math-t1-u3-05-regroup-tens-pop0",
+    "rounds": [
+     {
+      "q": "أيُّ جملةٍ تحتاجُ إعادةَ تجميعٍ مرّتين؟",
+      "options": [
+       "268 + 375",
+       "231 + 456",
+       "340 + 250"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "10 عشرات = …",
+      "options": [
+       "1 مئة",
+       "10 آحاد",
+       "1 عشرة"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "150 + 160 = ?",
+      "options": [
+       "310",
+       "311",
+       "309",
+       "320"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار الجمع مع إعادة التجميع (2)",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "colcalc",
+     "prompt": "أجدُ ناتجَ الجمع",
+     "a": 193,
+     "b": 452,
+     "op": "+",
+     "id": "g2ma1-regroup-tens-quiz-1"
+    },
+    {
+     "type": "colcalc",
+     "prompt": "أجدُ ناتجَ الجمع",
+     "a": 367,
+     "b": 285,
+     "op": "+",
+     "id": "g2ma1-regroup-tens-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "10 عشرات = …",
+     "options": [
+      {
+       "text": "1 مئة"
+      },
+      {
+       "text": "10 آحاد"
+      },
+      {
+       "text": "1 عشرة"
+      }
+     ],
+     "answer": 0,
+     "id": "g2ma1-regroup-tens-quiz-3"
+    },
+    {
+     "type": "colcalc",
+     "prompt": "أجدُ ناتجَ الجمع",
+     "a": 458,
+     "b": 476,
+     "op": "+",
+     "id": "g2ma1-regroup-tens-quiz-4"
+    },
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 310,
+     "expr": "150 + 160 = ?",
+     "id": "g2ma1-regroup-tens-quiz-5",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "أطلبُ إلى طفلي أن يجمعَ عددَ صفحاتِ كتابين من كتبِه، ويقدّرَ أوّلاً ثمّ يجمعَ عموديّاً ويتحقّقَ من معقوليّةِ الجواب.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: أطلبُ إلى طفلي أن يجمعَ عددَ صفحاتِ كتابين من كتبِه، ويقدّرَ أوّلاً ثمّ يجمعَ عموديّاً ويتحقّقَ من معقوليّةِ الجواب."
+  }
+ ],
+ "practiced": true
+}

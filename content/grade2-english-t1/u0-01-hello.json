@@ -1,0 +1,1078 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Ask and answer: What's your name? How old are you?",
+  "Count from one to ten.",
+  "Meet the book's characters."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلاً وسهلاً بسنة دراسيّة جديدة! يلّا نتعرّف على أصحابنا: Polly و Bo و Tom و Laila و Sami.",
+   "title": "Hello!",
+   "emoji": "👋"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: أصحابُ الكتابِ الجديد",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "Hello, everyone! وصل كتاب الإنجليزي الجديد، وفيه أصحاب جداد رح نتعرّف عليهم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📗",
+      "t": "Hello!"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u0-01-hello-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "Hello, Miss! يلّا نفتحه! مين أوّل واحد فيه؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u0-01-hello-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وبكتاب الإنجليزي في أصحاب جداد: الببغاء Polly، و Bo، و Tom، و Laila، و Sami.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "🦜 Who is Polly?",
+      "options": [
+       {
+        "text": "a parrot"
+       },
+       {
+        "text": "a teacher"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en1-hello-f1"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🦜",
+        "t": "Polly",
+        "s": "the parrot"
+       },
+       {
+        "e": "🧒",
+        "t": "Bo"
+       },
+       {
+        "e": "👦",
+        "t": "Tom"
+       },
+       {
+        "e": "👧",
+        "t": "Laila"
+       },
+       {
+        "e": "🧑",
+        "t": "Sami"
+       }
+      ],
+      "cols": 5,
+      "title": "our book friends"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u0-01-hello-03"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "مِس، Sami اسمه متل اسم أخوي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u0-01-hello-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "لمّا بدنا نعرف اسم حدا منسأل: What's your name? والجواب: My name's … أو I'm …",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 15,
+     "stop": {
+      "type": "choice",
+      "prompt": "👦 What's your name?",
+      "options": [
+       {
+        "text": "My name's Sami."
+       },
+       {
+        "text": "I'm seven."
+       }
+      ],
+      "answer": 0,
+      "id": "g2en1-hello-f2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "What's your name?",
+        "hl": [
+         "What's",
+         "name?"
+        ],
+        "m": "ما اسمُك؟",
+        "e": "❓"
+       },
+       {
+        "t": "My name's Laila.",
+        "hl": [
+         "My",
+         "name's"
+        ],
+        "m": "اسمي ليلى.",
+        "e": "👧"
+       },
+       {
+        "t": "I'm Sami.",
+        "hl": [
+         "I'm"
+        ],
+        "m": "أنا سامي.",
+        "e": "👦"
+       }
+      ],
+      "title": "What's your name?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u0-01-hello-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ومنسأل عن العمر: How old are you? يعني قدّيش عمرك؟ والجواب: I'm seven.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "How old are you?",
+        "hl": [
+         "How",
+         "old"
+        ],
+        "m": "كم عمرُك؟",
+        "e": "🎂"
+       },
+       {
+        "t": "I'm seven.",
+        "hl": [
+         "seven."
+        ],
+        "m": "عمري سبعُ سنوات.",
+        "e": "7️⃣"
+       }
+      ],
+      "title": "How old are you?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u0-01-hello-06"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ليان سلّمت على بنت جديدة بالصفّ وسألتها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "How old is Dana?",
+      "options": [
+       {
+        "text": "seven"
+       },
+       {
+        "text": "ten"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en1-hello-f3"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "Hello! What's your name?",
+        "r": true
+       },
+       {
+        "e": "👧🏽",
+        "t": "My name's Dana."
+       },
+       {
+        "e": "👧",
+        "t": "How old are you?",
+        "r": true
+       },
+       {
+        "e": "👧🏽",
+        "t": "I'm seven."
+       },
+       {
+        "e": "👧",
+        "t": "I'm seven, too!",
+        "r": true
+       }
+      ],
+      "title": "Hello!"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u0-01-hello-07"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "Hi! I'm Sami. I'm seven, too! أنا وليان توأم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "wave",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "7️⃣",
+      "t": "I'm seven."
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u0-01-hello-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يلّا نعدّ للعشرة: one, two, three, four, five, six, seven, eight, nine, ten.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 24,
+     "stop": {
+      "type": "choice",
+      "prompt": "🔟 is …",
+      "options": [
+       {
+        "text": "ten"
+       },
+       {
+        "text": "six"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en1-hello-f4"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "1️⃣",
+        "w": "one",
+        "m": "1"
+       },
+       {
+        "e": "2️⃣",
+        "w": "two",
+        "m": "2"
+       },
+       {
+        "e": "3️⃣",
+        "w": "three",
+        "m": "3"
+       },
+       {
+        "e": "4️⃣",
+        "w": "four",
+        "m": "4"
+       },
+       {
+        "e": "5️⃣",
+        "w": "five",
+        "m": "5"
+       },
+       {
+        "e": "6️⃣",
+        "w": "six",
+        "m": "6"
+       },
+       {
+        "e": "7️⃣",
+        "w": "seven",
+        "m": "7"
+       },
+       {
+        "e": "8️⃣",
+        "w": "eight",
+        "m": "8"
+       },
+       {
+        "e": "9️⃣",
+        "w": "nine",
+        "m": "9"
+       },
+       {
+        "e": "🔟",
+        "w": "ten",
+        "m": "10"
+       }
+      ],
+      "title": "numbers 1–10"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u0-01-hello-09"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "مِس، معي تفّاح للفرصة. How many apples? يلّا نعدّ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍎",
+      "t": "How many apples?"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u0-01-hello-10"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "One, two, three, four, five, six, seven, eight! Eight apples!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍎",
+      "t": "eight apples"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "six, seven, ___",
+      "options": [
+       {
+        "text": "eight"
+       },
+       {
+        "text": "five"
+       }
+      ],
+      "answer": 0,
+      "id": "g2en1-hello-f5"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u0-01-hello-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو! يلّا كل واحد يسأل اللي جنبه: What's your name? How old are you?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g2-english-t1-u0-01-hello-12"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "جيران جداد",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "جيران جداد سكنوا بعمارتنا! يلّا نسلّم عليهم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-english-t1-u0-01-hello-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "Hello! My name's Yazan. What's your name?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👋",
+      "t": "What's your name?"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-english-t1-u0-01-hello-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "Hi! I'm Jana. How old are you? I'm seven!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g2-english-t1-u0-01-hello-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "كيف منسأل عن العمر؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "How do we ask عن العمر؟",
+      "options": [
+       {
+        "text": "How old are you?"
+       },
+       {
+        "text": "What's your name?"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-englisht1-u0-01-hello-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g2-english-t1-u0-01-hello-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "Welcome! أهلاً فيكم بالعمارة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g2-english-t1-u0-01-hello-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "id": "g2en1-hello-p1",
+    "prompt": "Count from one to five.",
+    "items": [
+     "one",
+     "two",
+     "three",
+     "four",
+     "five"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "How old are you?",
+    "options": [
+     {
+      "text": "I'm seven."
+     },
+     {
+      "text": "I'm Dana."
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-hello-p2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What's your name?",
+    "options": [
+     {
+      "text": "My name's Tom."
+     },
+     {
+      "text": "I'm seven."
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-hello-name"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "How old are you?",
+    "options": [
+     {
+      "text": "I'm seven."
+     },
+     {
+      "text": "My name's Sami."
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-hello-old"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "7️⃣ What number is it?",
+    "options": [
+     {
+      "text": "seven"
+     },
+     {
+      "text": "nine"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-hello-seven"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🍎🍎🍎🍎🍎🍎🍎🍎 How many apples?",
+    "options": [
+     {
+      "text": "eight"
+     },
+     {
+      "text": "six"
+     }
+    ],
+    "answer": 0,
+    "id": "g2en1-hello-eight"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the numbers in order.",
+    "items": [
+     "six",
+     "seven",
+     "eight",
+     "nine",
+     "ten"
+    ],
+    "id": "g2en1-hello-count"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "three",
+      "3"
+     ],
+     [
+      "five",
+      "5"
+     ],
+     [
+      "nine",
+      "9"
+     ],
+     [
+      "ten",
+      "10"
+     ]
+    ],
+    "id": "g2en1-hello-num"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete.",
+    "sentence": "I'm ___. 7️⃣",
+    "options": [
+     "seven",
+     "ten"
+    ],
+    "answer": 0,
+    "id": "g2en1-hello-fill"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g2-english-t1-u0-01-hello-pop0",
+    "rounds": [
+     {
+      "q": "How old are you?",
+      "options": [
+       "I'm seven.",
+       "I'm Dana."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What's your name?",
+      "options": [
+       "My name's Tom.",
+       "I'm seven."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "7️⃣ What number is it?",
+      "options": [
+       "seven",
+       "nine"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🍎🍎🍎🍎🍎🍎🍎🍎 How many apples?",
+      "options": [
+       "eight",
+       "six"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "8️⃣ is …",
+      "options": [
+       "eight",
+       "three"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g2-english-t1-u0-01-hello-memory1",
+    "pairs": [
+     [
+      "three",
+      "3"
+     ],
+     [
+      "five",
+      "5"
+     ],
+     [
+      "nine",
+      "9"
+     ],
+     [
+      "ten",
+      "10"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: Hello! What's your name?",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "How old are you?",
+     "options": [
+      {
+       "text": "I'm seven."
+      },
+      {
+       "text": "I'm Polly."
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-hello-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "8️⃣ is …",
+     "options": [
+      {
+       "text": "eight"
+      },
+      {
+       "text": "three"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-hello-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "What's your name?",
+     "options": [
+      {
+       "text": "My name's Bo."
+      },
+      {
+       "text": "I'm six."
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-hello-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "five, six, ___",
+     "options": [
+      {
+       "text": "seven"
+      },
+      {
+       "text": "ten"
+      }
+     ],
+     "answer": 0,
+     "id": "g2en1-hello-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "🔟 is nine.",
+     "answer": false,
+     "id": "g2en1-hello-quiz-5"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

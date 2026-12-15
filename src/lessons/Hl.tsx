@@ -1,5 +1,6 @@
 "use client";
 import { createContext, useContext, type ReactNode } from "react";
+import { MathText, HAS_FRAC } from "./math/Frac";
 
 /** The letter(s) a lesson teaches, e.g. "ب" or "اى". Text shown in that lesson colors them (see Hl). */
 export const HlContext = createContext<string>("");
@@ -48,7 +49,7 @@ function segments(text: string, letters: string): Seg[] {
 export function Hl({ text, hl, outlined }: { text: string; hl?: string; outlined?: boolean }) {
   const ctx = useContext(HlContext);
   const letters = hl ?? ctx;
-  if (!letters || ![...text].some((c) => letters.includes(c))) return <>{text}</>;
+  if (!letters || ![...text].some((c) => letters.includes(c))) return HAS_FRAC.test(text) ? <MathText text={text} /> : <>{text}</>;
   const segs = segments(text, letters);
   const colored = segs.map((s, i) => s.hl
     ? <span key={i} className={s.inWord ? "kv-hi-in" : "kv-hi"}>{s.before ? ZWJ : ""}{s.t}{s.after ? ZWJ : ""}</span>

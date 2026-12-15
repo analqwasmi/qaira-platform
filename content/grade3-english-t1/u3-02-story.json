@@ -1,0 +1,920 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Read and understand a picture story.",
+  "Enjoy time with family and friends."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "وقت القصّة! ليان بمركز الأنشطة، بس وينها؟ يلّا ندوّر عليها.",
+   "title": "Where's Layan?",
+   "emoji": "🔍"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: وين ليان؟",
+   "shots": [
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "It's Saturday! أنا وبابا وليان بمركز الأنشطة. بس… وين راحت ليان؟ Where's Layan?",
+     "cast": [
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "❓",
+      "t": "Where's Layan?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-02-story-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "جدول ليان معي: Layan plays tennis at nine o'clock. She skateboards at ten o'clock. She roller skates at eleven o'clock.",
+     "cast": [
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "Layan plays tennis at …",
+      "options": [
+       {
+        "text": "nine o'clock"
+       },
+       {
+        "text": "eleven o'clock"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-st3-f1"
+     },
+     "prop": {
+      "kind": "tt",
+      "days": [
+       "Saturday"
+      ],
+      "times": [
+       "9 o'clock",
+       "10 o'clock",
+       "11 o'clock"
+      ],
+      "cells": [
+       {
+        "d": 0,
+        "t": 0,
+        "e": "🎾",
+        "s": "tennis"
+       },
+       {
+        "d": 0,
+        "t": 1,
+        "e": "🛹",
+        "s": "skateboard"
+       },
+       {
+        "d": 0,
+        "t": 2,
+        "e": "🛼",
+        "s": "roller skate"
+       }
+      ],
+      "hl": [
+       0,
+       0
+      ],
+      "on": "on Saturday",
+      "at": "at nine o'clock"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-02-story-02"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "هلّق الساعة عشرة: She skateboards at ten o'clock. Let's go to the skateboard park!",
+     "cast": [
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 610,
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-02-story-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "مش هون كمان! She isn't here. She roller skates at eleven o'clock. Let's look there!",
+     "cast": [
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-02-story-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منسأل عن مكان حدا بـ Where's …? يعني وين؟ والجواب She isn't here يعني مش هون.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "🛹 When does Layan skateboard?",
+      "options": [
+       {
+        "text": "at ten o'clock"
+       },
+       {
+        "text": "at nine o'clock"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-st3-f2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Where's Layan?",
+        "hl": [
+         "Where's"
+        ],
+        "m": "أين ليان؟",
+        "e": "❓"
+       },
+       {
+        "t": "She skateboards at ten o'clock.",
+        "hl": [
+         "at",
+         "ten"
+        ],
+        "m": "تتزلّجُ على اللوحِ في الساعةِ العاشرة.",
+        "e": "🛹"
+       },
+       {
+        "t": "She isn't here.",
+        "hl": [
+         "isn't"
+        ],
+        "m": "إنّها ليست هنا.",
+        "e": "🚫"
+       },
+       {
+        "t": "Let's look there!",
+        "hl": [
+         "Let's"
+        ],
+        "m": "لنبحثْ هناك!",
+        "e": "👀"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-02-story-05"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "She isn't at the roller skating! Where is she?",
+     "cast": [
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-02-story-06"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "Look! There's Layan and Mum under the tree!",
+     "cast": [
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 570,
+     "prop": {
+      "kind": "card",
+      "e": "🌳",
+      "t": "under the tree"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-02-story-07"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "Surprise! It's a picnic! أنا وماما حضّرنا كل إشي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🧺",
+        "t": "a picnic"
+       },
+       {
+        "e": "🥪",
+        "t": "sandwiches"
+       },
+       {
+        "e": "🧃",
+        "t": "juice"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Where is Layan?",
+      "options": [
+       {
+        "text": "at a picnic under a tree"
+       },
+       {
+        "text": "at school"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-st3-f3"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-02-story-08"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "ماما عزمت الكل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "Surprise! It's a picnic!",
+        "r": true
+       },
+       {
+        "e": "👩",
+        "t": "We have sandwiches and juice."
+       },
+       {
+        "e": "👩",
+        "t": "Come and eat with us!"
+       },
+       {
+        "e": "👦",
+        "t": "This is a happy Saturday!"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-02-story-09"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "خلّينا نتذكّر يوم ليان بالترتيب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "path",
+      "items": [
+       {
+        "e": "🎾",
+        "t": "tennis at nine"
+       },
+       {
+        "e": "🛹",
+        "t": "skateboards at ten"
+       },
+       {
+        "e": "🛼",
+        "t": "roller skates at eleven"
+       },
+       {
+        "e": "🧺",
+        "t": "a picnic under the tree"
+       }
+      ],
+      "title": "Layan's Saturday"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-02-story-10"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "We play and we have fun together! أحلى إشي نقضّي وقت مع العيلة والأصحاب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "❤️",
+      "t": "We have fun together!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-02-story-11"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "صح! العطلة وقت حلو نلعب فيه سوا وناكل سوا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "It's the weekend. What can you do?",
+      "options": [
+       {
+        "text": "Have a picnic with my family."
+       },
+       {
+        "text": "Sit alone all day."
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-st3-value"
+     },
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u3-02-story-12"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "بابا عالتلفون",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "بابا اتّصل! بدّه يعرف شو برنامجكم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u3-02-story-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "I do my homework at five o'clock!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🕔",
+      "t": "at five o'clock"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u3-02-story-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "And I read a story at six o'clock!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u3-02-story-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "شو يعني at five o'clock؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What does at five o'clock mean?",
+      "options": [
+       {
+        "text": "الساعة خمسة"
+       },
+       {
+        "text": "الساعة عشرة"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-englisht1-u3-02-story-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u3-02-story-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "بابا جاي الساعة سبعة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u3-02-story-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What does Layan do at eleven o'clock?",
+    "options": [
+     {
+      "text": "She roller skates."
+     },
+     {
+      "text": "She plays tennis."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-st3-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g3en1-st3-p2",
+    "prompt": "Layan is with her family.",
+    "answer": true
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "id": "g3en1-st3-p3",
+    "prompt": "Match the time and the activity.",
+    "pairs": [
+     [
+      "nine o'clock",
+      "tennis"
+     ],
+     [
+      "ten o'clock",
+      "skateboard"
+     ],
+     [
+      "eleven o'clock",
+      "roller skate"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the story in order.",
+    "items": [
+     "🎾 tennis at nine",
+     "🛹 skateboards at ten",
+     "🛼 roller skates at eleven",
+     "🧺 a picnic under the tree"
+    ],
+    "id": "g3en1-st3-story"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g3-english-t1-u3-02-story-pop0",
+    "rounds": [
+     {
+      "q": "What does Layan do at eleven o'clock?",
+      "options": [
+       "She roller skates.",
+       "She plays tennis."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "It's …",
+      "options": [
+       "Saturday",
+       "Monday"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "The picnic is under a …",
+      "options": [
+       "tree",
+       "table"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Layan roller skates at …",
+      "options": [
+       "eleven o'clock",
+       "ten o'clock"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Who is at the picnic?",
+      "options": [
+       "Layan's family",
+       "the teacher"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g3-english-t1-u3-02-story-memory1",
+    "pairs": [
+     [
+      "nine o'clock",
+      "tennis"
+     ],
+     [
+      "ten o'clock",
+      "skateboard"
+     ],
+     [
+      "eleven o'clock",
+      "roller skate"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Story",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "It's …",
+     "options": [
+      {
+       "text": "Saturday"
+      },
+      {
+       "text": "Monday"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-st3-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "The picnic is under a …",
+     "options": [
+      {
+       "text": "tree"
+      },
+      {
+       "text": "table"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-st3-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "Layan roller skates at …",
+     "options": [
+      {
+       "text": "eleven o'clock"
+      },
+      {
+       "text": "ten o'clock"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-st3-qz6"
+    },
+    {
+     "type": "choice",
+     "prompt": "Who is at the picnic?",
+     "options": [
+      {
+       "text": "Layan's family"
+      },
+      {
+       "text": "the teacher"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-st3-qz7"
+    },
+    {
+     "type": "truefalse",
+     "id": "g3en1-st3-qz8",
+     "prompt": "Layan plays tennis at nine o'clock.",
+     "answer": true
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

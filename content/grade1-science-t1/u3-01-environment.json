@@ -1,0 +1,1144 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يعرّف البيئة ويميّز فيها الكائنات الحيّة والأشياء غير الحيّة.",
+  "يصف بيئات مختلفة: الصحراء والمنطقة القطبيّة والغابة والمنطقة العشبيّة والبيئات المائيّة.",
+  "يربط الكائن الحيّ بالبيئة التي تلبّي حاجاته."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا يا مستكشف! الجمل بيعيش بالصحرا، والدبّ القطبي بيعيش بالتلج… ليش كل حيوان بيعيش بمكان مختلف؟ يلّا نكتشف!",
+   "title": "أَمَاكِنُ عَيْشِ الْكَائِنَاتِ الْحَيَّةِ",
+   "emoji": "🦒",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: برنامجُ الحيوانات",
+   "shots": [
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بابا، شوف البرنامج: جمل ماشي بالصحرا، ودبّ أبيض عالتلج!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📺",
+      "t": "برنامجٌ عن الحيوانات"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-01-environment-01"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "كل كائن حيّ بيعيش بمكان فيه حاجاته. بكرا بتعرفوا ليش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-01-environment-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "البيئة: كل اللي بيحيط بالكائن الحيّ. فيها كائنات حيّة: الإنسان والنباتات والحيوانات. وأشياء مش حيّة: التربة والمي والهوا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "البيئة",
+       "كلُّ ما يحيطُ بالكائنِ الحيّ",
+       "كائناتٌ حيّةٌ وأشياءُ غيرُ حيّة"
+      ],
+      "e": "🌍"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-01-environment-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يلّا نصنّف: حيّ ولّا مش حيّ؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّها شيءٌ غيرُ حيّ؟",
+      "options": [
+       {
+        "text": "التربة"
+       },
+       {
+        "text": "العصفور"
+       }
+      ],
+      "answer": 0,
+      "id": "g1sc1-env-f1"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🌱",
+        "t": "كائنٌ حيّ"
+       },
+       {
+        "e": "🪨",
+        "t": "شيءٌ غيرُ حيّ"
+       }
+      ],
+      "items": [
+       {
+        "e": "🧒",
+        "t": "الإنسان",
+        "b": 0
+       },
+       {
+        "e": "🟫",
+        "t": "التربة",
+        "b": 1
+       },
+       {
+        "e": "🌳",
+        "t": "الشجرة",
+        "b": 0
+       },
+       {
+        "e": "💧",
+        "t": "الماء",
+        "b": 1
+       },
+       {
+        "e": "🐦",
+        "t": "العصفور",
+        "b": 0
+       },
+       {
+        "e": "🌬️",
+        "t": "الهواء",
+        "b": 1
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-01-environment-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الصحرا: حامية، وجافّة، وأمطارها قليلة. فيها الجمال، وفأر الصحرا، ونبات الصبّار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "eco",
+      "biome": "desert",
+      "life": [
+       {
+        "e": "🐪",
+        "t": "الجمل"
+       },
+       {
+        "e": "🐭",
+        "t": "فأرُ الصحراء"
+       },
+       {
+        "e": "🌵",
+        "t": "الصبّار"
+       }
+      ],
+      "non": [
+       "sun",
+       "sand"
+      ],
+      "title": "الصحراء: حارّةٌ وجافّة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-01-environment-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والمنطقة القطبيّة: باردة كتير، فيها نباتات صغيرة. والدبّ القطبي إله فرو سميك، بيساعده يتحمّل البرد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "ما الذي يساعدُ الدبَّ القطبيَّ على تحمّلِ البرد؟",
+      "options": [
+       {
+        "text": "فروُه السميك"
+       },
+       {
+        "text": "أذناه الكبيرتان"
+       }
+      ],
+      "answer": 0,
+      "id": "g1sc1-env-f2"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🧊",
+        "t": "المنطقةُ القطبيّة",
+        "s": "باردةٌ جدّاً"
+       },
+       {
+        "e": "🌱",
+        "t": "نباتاتٌ صغيرة"
+       },
+       {
+        "e": "🐻‍❄️",
+        "t": "الدبُّ القطبيّ",
+        "s": "فروٌ سميكٌ يحميه من البرد"
+       }
+      ],
+      "cols": 3
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-01-environment-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والغابة: أشجارها كتيرة وطويلة بسبب كثرة الأمطار. فيها غزلان وطيور وقرود وحشرات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 15,
+     "prop": {
+      "kind": "eco",
+      "biome": "forest",
+      "life": [
+       {
+        "e": "🦌",
+        "t": "الغزال"
+       },
+       {
+        "e": "🐦",
+        "t": "الطيور"
+       },
+       {
+        "e": "🐒",
+        "t": "القرد"
+       },
+       {
+        "e": "🐞",
+        "t": "الحشرات"
+       }
+      ],
+      "non": [
+       "sun",
+       "soil",
+       "water"
+      ],
+      "title": "الغابة: أمطارٌ كثيرة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-01-environment-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والمنطقة العشبيّة: فيها أشجار وشجيرات وأعشاب، بتتغذّى عليها معظم الحيوانات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 11,
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🌳",
+        "t": "أشجار"
+       },
+       {
+        "e": "🌿",
+        "t": "شجيرات"
+       },
+       {
+        "e": "🌾",
+        "t": "أعشاب",
+        "s": "تتغذّى بها معظمُ الحيوانات"
+       }
+      ],
+      "cols": 3,
+      "title": "المنطقةُ العشبيّة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-01-environment-08"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ووين بتعيش السمكة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-01-environment-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بالبيئات المائيّة. العذبة متل الأنهار والبحيرات: فيها أسماك وطيور وضفادع. والمالحة متل البحار والمحيطات: فيها أسماك ومرجان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "أينَ يعيشُ المرجان؟",
+      "options": [
+       {
+        "text": "في البحارِ المالحة"
+       },
+       {
+        "text": "في الصحراء"
+       }
+      ],
+      "answer": 0,
+      "id": "g1sc1-env-f3"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🏞️",
+        "t": "بيئةٌ مائيّةٌ عذبة",
+        "s": "الأنهارُ والبحيرات\nأسماكٌ وطيورٌ وضفادع"
+       },
+       {
+        "e": "🌊",
+        "t": "بيئةٌ مائيّةٌ مالحة",
+        "s": "البحارُ والمحيطات\nأسماكٌ ومرجان"
+       }
+      ],
+      "cols": 2,
+      "title": "البيئاتُ المائيّة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-01-environment-10"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بابا، في بيئات مائيّة بالأردن؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-01-environment-11"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "يلّا ندوّر عالإنترنت مع بعض، وبكرا احكوا لصحابكم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💻",
+      "t": "نبحثُ عن البيئاتِ المائيّةِ في الأردنّ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-01-environment-12"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "يعني الكائنات الحيّة بتعيش ببيئات مختلفة، كل وحدة بتلبّي حاجاتها!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u3-01-environment-13"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "صور الرحلات",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "هاي صور رحلاتنا: الصحرا، والبحر، والغابة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u3-01-environment-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بالصحرا الجمل، لأنه بيتحمّل الحرّ والعطش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐪",
+      "t": "الصحراء"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u3-01-environment-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وبالبحر السمك، وبالغابة السناجب والشجر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u3-01-environment-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "وين بيعيش السمك؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أينَ يعيشُ السمك؟",
+      "options": [
+       {
+        "text": "في البحر"
+       },
+       {
+        "text": "في الصحراء"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-sciencet1-u3-01-environment-1"
+     },
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u3-01-environment-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "كل كائن إله بيئة بتناسبه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u3-01-environment-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "id": "g1sc1-env-p1",
+    "prompt": "صِلْ كلَّ بيئةٍ بصفتِها",
+    "pairs": [
+     [
+      "🏜️ الصحراء",
+      "حارّةٌ وجافّةٌ وأمطارُها قليلة"
+     ],
+     [
+      "🧊 المنطقةُ القطبيّة",
+      "باردةٌ جدّاً"
+     ],
+     [
+      "🌳 الغابة",
+      "أشجارٌ كثيرةٌ وطويلة"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1sc1-env-p2",
+    "prompt": "النهرُ بيئةٌ مائيّةٌ عذبة",
+    "answer": true
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "نشاطي: حيٌّ أم غيرُ حيّ؟",
+   "say": "اسحبْ كلَّ شيءٍ إلى مكانِه في البيئة: كائنٌ حيّ، أم شيءٌ غيرُ حيّ؟",
+   "msgs": {
+    "alive": "أحسنت! الإنسانُ والنباتاتُ والحيواناتُ كائناتٌ حيّة.",
+    "thing": "أحسنت! التربةُ والماءُ والهواءُ والصخورُ أشياءُ غيرُ حيّة.",
+    "ok": "أحسنت!",
+    "no": "فكّرْ: هل ينمو؟ هل يتنفّس؟"
+   },
+   "tasks": [
+    {
+     "id": "alive",
+     "t": "كائنات حيّة"
+    },
+    {
+     "id": "thing",
+     "t": "أشياء غير حيّة"
+    }
+   ],
+   "bins": [
+    {
+     "id": "alive",
+     "t": "كائنات حيّة",
+     "e": "🌱"
+    },
+    {
+     "id": "thing",
+     "t": "أشياء غير حيّة",
+     "e": "🪨"
+    }
+   ],
+   "items": [
+    {
+     "id": "tree",
+     "t": "شجرة",
+     "e": "🌳",
+     "bin": "alive"
+    },
+    {
+     "id": "bird",
+     "t": "عصفور",
+     "e": "🐦",
+     "bin": "alive"
+    },
+    {
+     "id": "child",
+     "t": "طفل",
+     "e": "🧒",
+     "bin": "alive"
+    },
+    {
+     "id": "gazelle",
+     "t": "غزال",
+     "e": "🦌",
+     "bin": "alive"
+    },
+    {
+     "id": "rock",
+     "t": "صخرة",
+     "e": "🪨",
+     "bin": "thing"
+    },
+    {
+     "id": "water",
+     "t": "ماء",
+     "e": "💧",
+     "bin": "thing"
+    },
+    {
+     "id": "soil",
+     "t": "تربة",
+     "e": "🟫",
+     "bin": "thing"
+    },
+    {
+     "id": "air",
+     "t": "هواء",
+     "e": "🌬️",
+     "bin": "thing"
+    }
+   ]
+  },
+  {
+   "type": "lab",
+   "kind": "habitat",
+   "title": "مختبري: أين يعيش؟",
+   "say": "اسحبْ كلَّ حيوانٍ إلى البيئةِ التي يعيشُ فيها.",
+   "msgs": {
+    "desert": "الجملُ يعيشُ في الصحراء، وهي بيئةٌ حارّةٌ وجافّةٌ وأمطارُها قليلة.",
+    "polar": "الدبُّ القطبيُّ يعيشُ في المنطقةِ القطبيّة، وفروُه السميكُ يحميه من البرد.",
+    "forest": "القردُ يعيشُ في الغابة، حيثُ الأشجارُ الكثيرةُ الطويلة.",
+    "water": "السمكُ يعيشُ في البيئةِ المائيّة.",
+    "no-camel": "الجملُ لا يعيشُ هنا. فكّرْ: أين الحرُّ والرمال؟",
+    "no-bear": "الدبُّ القطبيُّ يحتاجُ إلى مكانٍ باردٍ جدّاً.",
+    "no-monkey": "القردُ يحتاجُ إلى أشجارٍ كثيرة.",
+    "no-fish": "السمكُ يحتاجُ إلى الماء."
+   },
+   "tasks": [
+    {
+     "id": "desert",
+     "t": "الصحراء"
+    },
+    {
+     "id": "polar",
+     "t": "المنطقة القطبيّة"
+    },
+    {
+     "id": "forest",
+     "t": "الغابة"
+    },
+    {
+     "id": "water",
+     "t": "البيئة المائيّة"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ بيئةٍ حارّةٌ وجافّةٌ وأمطارُها قليلة؟",
+    "options": [
+     {
+      "emoji": "🏜️",
+      "text": "الصَّحْرَاءُ"
+     },
+     {
+      "emoji": "🌳",
+      "text": "الْغَابَةُ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1sc1-environment-desert"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "لماذا يعيشُ الدبُّ القطبيُّ في المنطقةِ القطبيّة؟",
+    "options": [
+     {
+      "text": "لِأَنَّ فَرْوَهُ السَّمِيكَ يَحْمِيهِ مِنَ الْبَرْدِ"
+     },
+     {
+      "text": "لِأَنَّهَا حَارَّةٌ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1sc1-environment-polar"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "البحرُ بيئةٌ مائيّةٌ…",
+    "options": [
+     {
+      "text": "مَالِحَةٌ"
+     },
+     {
+      "text": "عَذْبَةٌ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1sc1-environment-sea"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-science-t1-u3-01-environment-pop0",
+    "rounds": [
+     {
+      "q": "أيُّ بيئةٍ حارّةٌ وجافّةٌ وأمطارُها قليلة؟",
+      "options": [
+       "🏜️ الصَّحْرَاءُ",
+       "🌳 الْغَابَةُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "البحرُ بيئةٌ مائيّةٌ…",
+      "options": [
+       "مَالِحَةٌ",
+       "عَذْبَةٌ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "من الأشياءِ غيرِ الحيّة:",
+      "options": [
+       "التُّرْبَةُ",
+       "الشَّجَرَةُ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-science-t1-u3-01-environment-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "النهرُ بيئةٌ مائيّةٌ عذبة",
+      "b": 0
+     },
+     {
+      "t": "النهرُ بيئةٌ مائيّةٌ مالحة",
+      "b": 1
+     },
+     {
+      "t": "تنمو في الغابةِ أشجارٌ كثيرةٌ وطويلة",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: البيئة",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "البيئةُ هي:",
+     "options": [
+      {
+       "text": "كُلُّ مَا يُحِيطُ بِالْكَائِنِ الْحَيِّ"
+      },
+      {
+       "text": "الْبَيْتُ فَقَطْ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1sc1-environment-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "من الأشياءِ غيرِ الحيّة:",
+     "options": [
+      {
+       "text": "التُّرْبَةُ"
+      },
+      {
+       "text": "الشَّجَرَةُ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1sc1-environment-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "يعيشُ الجملُ في…",
+     "options": [
+      {
+       "text": "الصَّحْرَاءِ"
+      },
+      {
+       "text": "الْمَنْطِقَةِ الْقُطْبِيَّةِ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1sc1-environment-quiz-3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "تنمو في الغابةِ أشجارٌ كثيرةٌ وطويلة",
+     "answer": true,
+     "id": "g1sc1-environment-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "النهرُ بيئةٌ مائيّةٌ مالحة",
+     "answer": false,
+     "id": "g1sc1-environment-quiz-5"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

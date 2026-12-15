@@ -80,7 +80,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                     <td className="px-4 py-3">{s.full_name}<div className="text-xs text-slate">{s.username}</div></td>
                     {scores.map((x, i) => (
                       <td key={i} className="num px-3 py-3 text-center">
-                        {x === null ? <span className="text-line">—</span> : <span className={x >= 70 ? "text-ok" : "text-gold"}>{x}</span>}
+                        {x === null ? <span className="text-line">—</span> : <span className={x >= 70 ? "text-ok" : "text-green"}>{x}</span>}
                       </td>
                     ))}
                     <td className="num px-3 py-3 text-center text-slate">{cols.length ? `${done}/${cols.length}` : "—"}</td>

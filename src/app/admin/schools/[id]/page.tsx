@@ -69,7 +69,7 @@ export default async function SchoolAdminPage({ params, searchParams }: { params
           <h2 className="text-lg">{t("المحتوى", "Content")}</h2>
           <div className="mt-4 rounded-xl border border-line bg-white p-5 text-sm leading-7 text-slate">
             {t("المحتوى موحّد لكل المدارس حسب المنهاج الأردني، ويظهر تلقائياً لكل طالب حسب صفه ما دام اشتراك المدرسة فعّالاً.", "Content is the same for every school, following the Jordanian curriculum, and appears automatically for each student by grade while the school's subscription is active.")}
-            <Link href="/admin/content" className="mt-3 block text-ink underline decoration-gold underline-offset-4">{t("إدارة المحتوى", "Manage content")}</Link>
+            <Link href="/admin/content" className="mt-3 block text-ink underline decoration-orange underline-offset-4">{t("إدارة المحتوى", "Manage content")}</Link>
           </div>
         </div>
       </section>

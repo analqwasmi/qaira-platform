@@ -1,0 +1,1032 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يتعرّف مفهوم الجار.",
+  "يذكر حقوق الجار.",
+  "يحترم جيرانه ويحسن إليهم."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! جارة رشا وخالد مريضة. يلّا نتعلّم كيف نحترم جيراننا!",
+   "title": "أَحْتَرِمُ جِيرَانِي",
+   "emoji": "🏘️",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: جارتُنا أمُّ علي",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "جارتنا أمّ علي مريضة. يلّا نزورها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏠",
+      "t": "جارتُنا أمُّ علي مريضة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-04-neighbors-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "ماما، مين هو الجار؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-04-neighbors-02"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "الجار هو اللي ساكن جنب بيتنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏘️",
+      "t": "الجار: مَن يسكنُ بجانبِ منزلِنا"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "الجارُ هو مَن…",
+      "options": [
+       {
+        "text": "يسكنُ بجانبِ منزلِنا"
+       },
+       {
+        "text": "يسكنُ في بلدٍ بعيد"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ss1-neighbors-f1"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-04-neighbors-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "وللجار حقوق: بنسلّم عليه، وبنزوره إذا مرض، وبنهديه هديّة، وما بنزعجه بالصوت العالي، وبنشاركه بمناسباته.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "جاري مريض. أنا:",
+      "options": [
+       {
+        "text": "أزورُه"
+       },
+       {
+        "text": "أنساه"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ss1-neighbors-f2"
+     },
+     "prop": {
+      "kind": "hub",
+      "c": {
+       "e": "🏘️",
+       "t": "حقوقُ جاري"
+      },
+      "items": [
+       {
+        "e": "👋",
+        "t": "أُسلّمُ عليه"
+       },
+       {
+        "e": "🤒",
+        "t": "أزورُه إذا مرض"
+       },
+       {
+        "e": "🎁",
+        "t": "أُهديه هديّة"
+       },
+       {
+        "e": "🔇",
+        "t": "لا أُزعجُه بالصوتِ العالي"
+       },
+       {
+        "e": "🎉",
+        "t": "أشاركُه مناسباتِه"
+       }
+      ],
+      "title": "أحترمُ جيراني"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-04-neighbors-04"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "أنا رح أهديها وردة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💐",
+      "t": "هديّةٌ لجارتِنا"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-04-neighbors-05"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وأنا رح أوطّي صوت التلفزيون، عشان ترتاح.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📺",
+      "t": "لا أُزعجُ جيراني بالصوتِ العالي"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-04-neighbors-06"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "مرحبا عمّو أبو علي! سلامتها لخالتي أمّ علي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "wave",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "👋",
+      "t": "أُسلّمُ على جاري"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-04-neighbors-07"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "وما بنرمي النفايات قدّام بيت جارنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚯",
+      "t": "لا أرمي النفاياتِ أمامَ بيتِ جاري"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "أضعُ النفاياتِ:",
+      "options": [
+       {
+        "text": "في مكانِها"
+       },
+       {
+        "text": "أمامَ بيتِ جاري"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ss1-neighbors-f3"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-04-neighbors-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صاحبتكم سميرة بتشارك جيرانها بمناسباتهم. شو رأيكم؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "think"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "👧",
+      "t": "سميرةُ تشاركُ جيرانَها مناسباتِهم"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-04-neighbors-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "سميرة سلوكها صحّ! بنسلّم، وبنزور المريض، وبنهدي، وبنشارك بالمناسبات. بس ما بنزعج بالصوت العالي، وما بنرمي نفايات قدّام بيت الجار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "prop": {
+      "kind": "do",
+      "items": [
+       {
+        "e": "👋",
+        "t": "أُسلّمُ على جاري",
+        "ok": true
+       },
+       {
+        "e": "🤒",
+        "t": "أزورُ جاري المريض",
+        "ok": true
+       },
+       {
+        "e": "🎁",
+        "t": "أُهدي جاري",
+        "ok": true
+       },
+       {
+        "e": "🎉",
+        "t": "أشاركُ جاري مناسباتِه",
+        "ok": true
+       },
+       {
+        "e": "📢",
+        "t": "أُزعجُ جاري بالصوتِ العالي",
+        "ok": false
+       },
+       {
+        "e": "🚮",
+        "t": "أرمي النفاياتِ أمامَ بيتِ جاري",
+        "ok": false
+       }
+      ],
+      "title": "أحترمُ جيراني"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-04-neighbors-10"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "أحترمُ جيراني!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🤝",
+      "t": "أحترمُ جيراني"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-04-neighbors-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ملخّص درسنا: الجار ساكن جنب بيتنا. بنسلّم عليه، وبنزوره، وبنهديه، وبنشاركه، وما بنزعجه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الجار: مَن يسكنُ بجانبِ منزلِنا",
+       "أُسلّمُ، وأزورُ، وأُهدي، وأشارك",
+       "لا أُزعجُ جاري ولا أرمي النفايات"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-04-neighbors-12"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ونشاطنا بالبيت: برسم رسمة بتحكي عن محبّتي لجيراني.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🖍️",
+      "t": "أرسمُ محبّتي لجيراني"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-04-neighbors-13"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "جيران جداد",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "إجوا جيران جداد عالعمارة! شو منعمل؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-social-t1-u1-04-neighbors-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "منسلّم عليهم، ومنجبلهم صحن حلو.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🍮",
+      "t": "حَقُّ الجار"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-social-t1-u1-04-neighbors-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "وما منعمل إزعاج بالليل، حتى يرتاحوا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g1-social-t1-u1-04-neighbors-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "كيف منحترم الجار؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كيفَ نحترمُ الجار؟",
+      "options": [
+       {
+        "text": "لا نزعجُه ونساعدُه"
+       },
+       {
+        "text": "نرفعُ صوتَنا ليلاً"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-socialt1-u1-04-neighbors-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-social-t1-u1-04-neighbors-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "صرنا أصحاب مع جيرانّا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-social-t1-u1-04-neighbors-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1ss1-neighbors-p1",
+    "prompt": "أُهدي جاري هديّة.",
+    "answer": true
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "صوتُ التلفازِ عالٍ جدّاً. أنا:",
+    "options": [
+     {
+      "text": "أخفضُه حتّى لا أُزعجَ جيراني"
+     },
+     {
+      "text": "أرفعُه أكثر"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss1-neighbors-p2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "مَن الجار؟",
+    "options": [
+     {
+      "text": "الَّذِي يَسْكُنُ بِجِوَارِ مَنْزِلِنَا"
+     },
+     {
+      "text": "الَّذِي يَسْكُنُ فِي بَلَدٍ بَعِيدٍ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss1-neighbors-who"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "نشاطي: أنا جارٌ طيّب",
+   "say": "اسحبْ كلَّ تصرّفٍ إلى مكانِه: سلوكٌ صحيح، أم سلوكٌ غيرُ صحيح؟",
+   "msgs": {
+    "ok": "أحسنت! مكانُها صحيح.",
+    "no": "فكّرْ مرّةً أخرى، وجرّبْ مكاناً آخر.",
+    "g1": "أحسنت! نسلّمُ على جيرانِنا.",
+    "g2": "أحسنت! نزورُ الجارَ المريض.",
+    "g3": "أحسنت! الهديّةُ تزيدُ المحبّة.",
+    "b1": "لا نزعجُ جيرانَنا بالأصواتِ العالية.",
+    "b2": "لا نؤذي جيرانَنا، ونحافظُ على نظافةِ المكان."
+   },
+   "tasks": [
+    {
+     "id": "good",
+     "t": "سُلُوكٌ صَحِيحٌ"
+    },
+    {
+     "id": "bad",
+     "t": "سُلُوكٌ غَيْرُ صَحِيحٍ"
+    }
+   ],
+   "bins": [
+    {
+     "id": "good",
+     "e": "😊",
+     "t": "سُلُوكٌ صَحِيحٌ"
+    },
+    {
+     "id": "bad",
+     "e": "☹️",
+     "t": "سُلُوكٌ غَيْرُ صَحِيحٍ"
+    }
+   ],
+   "items": [
+    {
+     "id": "g1",
+     "e": "👋",
+     "t": "أُسَلِّمُ عَلَى جَارِي",
+     "bin": "good"
+    },
+    {
+     "id": "g2",
+     "e": "🤒",
+     "t": "أَزُورُ جَارِي إِذَا مَرِضَ",
+     "bin": "good"
+    },
+    {
+     "id": "g3",
+     "e": "🎁",
+     "t": "أُقَدِّمُ هَدِيَّةً لِجَارَتِي",
+     "bin": "good"
+    },
+    {
+     "id": "b1",
+     "e": "📢",
+     "t": "أُزْعِجُ جِيرَانِي بِصَوْتِ التِّلْفَازِ",
+     "bin": "bad"
+    },
+    {
+     "id": "b2",
+     "e": "🗑️",
+     "t": "أَرْمِي النُّفَايَاتِ أَمَامَ بَيْتِ جَارِي",
+     "bin": "bad"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "مرضَ جارُنا، ماذا أفعل؟",
+    "options": [
+     {
+      "text": "أَزُورُهُ مَعَ أُسْرَتِي"
+     },
+     {
+      "text": "أَلْعَبُ بِصَوْتٍ عَالٍ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss1-neighbors-sick"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "تشاركُ سميرةُ جيرانَها في مناسباتِهم. سلوكُها:",
+    "options": [
+     {
+      "emoji": "😊",
+      "text": "صَحِيحٌ"
+     },
+     {
+      "emoji": "☹️",
+      "text": "غَيْرُ صَحِيحٍ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss1-neighbors-samira"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "أُزعجُ جيراني بالأصواتِ العالية",
+    "answer": false,
+    "id": "g1ss1-neighbors-tf"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-social-t1-u1-04-neighbors-pop0",
+    "rounds": [
+     {
+      "q": "مرضَ جارُنا، ماذا أفعل؟",
+      "options": [
+       "أَزُورُهُ مَعَ أُسْرَتِي",
+       "أَلْعَبُ بِصَوْتٍ عَالٍ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "تشاركُ سميرةُ جيرانَها في مناسباتِهم. سلوكُها:",
+      "options": [
+       "😊 صَحِيحٌ",
+       "☹️ غَيْرُ صَحِيحٍ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "من حقِّ الجار…",
+      "options": [
+       "أَنْ أُسَلِّمَ عَلَيْهِ",
+       "أَنْ أُزْعِجَهُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "إذا مرضَ جاري…",
+      "options": [
+       "أَزُورُهُ",
+       "أَنْسَاهُ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-social-t1-u1-04-neighbors-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "أُهدي جاري هديّة.",
+      "b": 0
+     },
+     {
+      "t": "أُزعجُ جيراني بالأصواتِ العالية",
+      "b": 1
+     },
+     {
+      "t": "أقدّمُ هديّةً لجاري",
+      "b": 0
+     },
+     {
+      "t": "أرمي النفاياتِ أمامَ بيتِ جاري",
+      "b": 1
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: أحترم جيراني",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "الجارُ هو…",
+     "options": [
+      {
+       "text": "مَنْ يَسْكُنُ بِجِوَارِنَا"
+      },
+      {
+       "text": "مُعَلِّمُ الصَّفِّ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ss1-neighbors-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "من حقِّ الجار…",
+     "options": [
+      {
+       "text": "أَنْ أُسَلِّمَ عَلَيْهِ"
+      },
+      {
+       "text": "أَنْ أُزْعِجَهُ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ss1-neighbors-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "إذا مرضَ جاري…",
+     "options": [
+      {
+       "text": "أَزُورُهُ"
+      },
+      {
+       "text": "أَنْسَاهُ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ss1-neighbors-quiz-3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "أقدّمُ هديّةً لجاري",
+     "answer": true,
+     "id": "g1ss1-neighbors-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "أرمي النفاياتِ أمامَ بيتِ جاري",
+     "answer": false,
+     "id": "g1ss1-neighbors-quiz-5"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

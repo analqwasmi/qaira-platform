@@ -1,0 +1,866 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يسمّي أجزاء جسم الحيوان الرئيسة: الرأس والجذع والأطراف.",
+  "يصف ما يحتويه كلّ جزء.",
+  "يبيّن كيف تستخدم الحيوانات أجزاءها لتعيش."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! الأرنب عنده أذنين طوال، والفيل عنده خرطوم! بس كل الحيوانات إلها أجزاء رئيسة. يلّا نتعرّف عليها!",
+   "title": "الْحَيَوَانَاتُ وَأَجْزَاؤُهَا",
+   "emoji": "🐰",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: القطّةُ والعصفور",
+   "shots": [
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "شوفي القطّة! ركضت ونطّت على السور!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🐈",
+      "t": "قطّةٌ تركض"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-03-animal-parts-01"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "والعصفور طار لمّا قرّبت عليه!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐦",
+      "t": "عصفورٌ يطير"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-03-animal-parts-02"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "كل حيوان بيستعمل أجزاء جسمه ليعيش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-03-animal-parts-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "جسم الحيوان إله أجزاء رئيسة: الراس، والجذع، والأطراف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أجزاءُ جسمِ الحيوان",
+       "الرأسُ · الجذعُ · الأطراف"
+      ],
+      "e": "🐇"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-03-animal-parts-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بالراس: العيون، والأذان، والأنف، والتمّ. والجذع بالنصّ: البطن والصدر والظهر. والأطراف: الإيدين والرجلين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "أينَ يوجدُ الفم؟",
+      "options": [
+       {
+        "text": "في الرأس"
+       },
+       {
+        "text": "في الأطراف"
+       }
+      ],
+      "answer": 0,
+      "id": "g1sc1-apt-f1"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🐰",
+        "t": "الرأس",
+        "s": "العينانِ والأذنانِ\nوالأنفُ والفم"
+       },
+       {
+        "e": "🐇",
+        "t": "الجذع",
+        "s": "البطنُ والصدرُ والظهر"
+       },
+       {
+        "e": "🐾",
+        "t": "الأطراف",
+        "s": "اليدانِ والرِّجلان"
+       }
+      ],
+      "cols": 3,
+      "title": "الرأسُ والجذعُ والأطراف"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-03-animal-parts-05"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وليش الحيوان بيحتاج عيونه وأذانه وأنفه؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-03-animal-parts-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ليدوّر على أكله! والأطراف بيتحرّك فيها: القطّة أطرافها قويّة بتركض، والطيور أجنحتها بتطير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 15,
+     "stop": {
+      "type": "choice",
+      "prompt": "بماذا يطيرُ الطائر؟",
+      "options": [
+       {
+        "text": "بجناحيه"
+       },
+       {
+        "text": "بذيلِه"
+       }
+      ],
+      "answer": 0,
+      "id": "g1sc1-apt-f2"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "👀",
+        "t": "العينانِ والأذنانِ والأنف",
+        "s": "للبحثِ عن الطعام"
+       },
+       {
+        "e": "🐈",
+        "t": "القطّة",
+        "s": "أطرافٌ قويّةٌ للركض"
+       },
+       {
+        "e": "🐦",
+        "t": "الطيور",
+        "s": "أجنحةٌ للطيران"
+       }
+      ],
+      "cols": 3,
+      "title": "فيمَ تستخدمُ الحيواناتُ أجزاءَها؟"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-03-animal-parts-07"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "والفيل؟ إله خرطوم طويل!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 410,
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-03-animal-parts-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الفيل بيستعمل خرطومه ليتناول أكله ويشرب المي. والصقر عيونه حادّة، وأجنحته بتساعده يلاقي أكله.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 13,
+     "stop": {
+      "type": "choice",
+      "prompt": "بماذا يشربُ الفيلُ الماء؟",
+      "options": [
+       {
+        "text": "بخرطومِه"
+       },
+       {
+        "text": "بأذنيه"
+       }
+      ],
+      "answer": 0,
+      "id": "g1sc1-apt-f3"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🐘",
+        "t": "الفيل",
+        "s": "الخرطومُ لتناولِ الغذاء\nوشربِ الماء"
+       },
+       {
+        "e": "🦅",
+        "t": "الصقر",
+        "s": "عينانِ حادّتانِ وجناحان"
+       }
+      ],
+      "cols": 2
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-03-animal-parts-09"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "رح نلاحظ الحيوانات اللي بتعيش بمنطقتنا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🐈",
+        "t": "قطّة"
+       },
+       {
+        "e": "🐦",
+        "t": "عصفور"
+       },
+       {
+        "e": "🐜",
+        "t": "نملة"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-03-animal-parts-10"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "واعملوا ملصق إلها، واعرضوه على صحابكم بالصف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-03-animal-parts-11"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "أوّل صورة: القطّة اللي بتركض بأطرافها القويّة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u2-03-animal-parts-12"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "زيارة المزرعة",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "شوفوا الحصان! جسمه إله راس وجذع وأطراف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u2-03-animal-parts-01"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "بالراس في عيون وأذنين وأنف وتمّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐴",
+      "t": "رأس + جذع + أطراف"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u2-03-animal-parts-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "والسمكة أطرافها زعانف، والعصفور إله جناحين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u2-03-animal-parts-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "شو أطراف العصفور؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ما أطرافُ العصفور؟",
+      "options": [
+       {
+        "text": "جناحانِ ورجلان"
+       },
+       {
+        "text": "زعانف"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-sciencet1-u2-03-animal-parts-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u2-03-animal-parts-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "كل حيوان جسمه مناسب لعيشته.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u2-03-animal-parts-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "id": "g1sc1-apt-p1",
+    "prompt": "في أيِّ جزءٍ يوجد؟",
+    "bins": [
+     {
+      "e": "🐰",
+      "t": "الرأس"
+     },
+     {
+      "e": "🐇",
+      "t": "الجذع"
+     },
+     {
+      "e": "🐾",
+      "t": "الأطراف"
+     }
+    ],
+    "items": [
+     {
+      "e": "👀",
+      "t": "العينان",
+      "b": 0
+     },
+     {
+      "e": "🫁",
+      "t": "الصدر",
+      "b": 1
+     },
+     {
+      "e": "🦵",
+      "t": "الرِّجلان",
+      "b": 2
+     },
+     {
+      "e": "👂",
+      "t": "الأذنان",
+      "b": 0
+     },
+     {
+      "e": "🔙",
+      "t": "الظهر",
+      "b": 1
+     },
+     {
+      "e": "✋",
+      "t": "اليدان",
+      "b": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "body",
+   "title": "مختبري: أجزاءُ جسمِ الحيوان",
+   "say": "المسْ رأسَ الأرنب، ثمّ جذعَه، ثمّ أطرافَه.",
+   "msgs": {
+    "head": "الرأسُ فيه العينان، والأذنان، والأنف، والفم.",
+    "torso": "الجذعُ يتوسّطُ جسمَ الحيوان، ويتكوّنُ من البطنِ والصدرِ والظهر.",
+    "limbs": "الأطرافُ تشملُ اليدين والرجلين، وتساعدُ الحيوانَ على الحركة."
+   },
+   "tasks": [
+    {
+     "id": "head",
+     "t": "الرأس"
+    },
+    {
+     "id": "torso",
+     "t": "الجذع"
+    },
+    {
+     "id": "limbs",
+     "t": "الأطراف"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أين توجدُ العينانِ والأذنان؟",
+    "options": [
+     {
+      "text": "فِي الرَّأْسِ"
+     },
+     {
+      "text": "فِي الْجِذْعِ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1sc1-animalparts-head"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "الجذعُ يتكوّنُ من…",
+    "options": [
+     {
+      "text": "الْبَطْنِ وَالصَّدْرِ وَالظَّهْرِ"
+     },
+     {
+      "text": "الْعَيْنَيْنِ وَالْأُذُنَيْنِ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1sc1-animalparts-torso"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "صِلْ كلَّ حيوانٍ بالجزءِ الذي يساعدُه",
+    "pairs": [
+     [
+      "🐘 الْفِيلُ",
+      "الْخُرْطُومُ لِشُرْبِ الْمَاءِ"
+     ],
+     [
+      "🐦 الطَّائِرُ",
+      "الْأَجْنِحَةُ لِلطَّيَرَانِ"
+     ],
+     [
+      "🐈 الْقِطَّةُ",
+      "أَطْرَافٌ قَوِيَّةٌ لِلرَّكْضِ"
+     ]
+    ],
+    "id": "g1sc1-animalparts-uses"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما الأجزاءُ التي تساعدُ الصقرَ على إيجادِ طعامِه؟",
+    "options": [
+     {
+      "text": "عَيْنَاهُ الْحَادَّتَانِ وَجَنَاحَاهُ"
+     },
+     {
+      "text": "ذَيْلُهُ فَقَطْ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1sc1-animalparts-eagle"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: الحيوانات وأجزاؤها",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "أجزاءُ جسمِ الحيوانِ الرئيسة:",
+     "options": [
+      {
+       "text": "الرَّأْسُ وَالْجِذْعُ وَالْأَطْرَافُ"
+      },
+      {
+       "text": "الْجُذُورُ وَالسَّاقُ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1sc1-animalparts-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "الأطرافُ تشمل…",
+     "options": [
+      {
+       "text": "الْيَدَيْنِ وَالرِّجْلَيْنِ"
+      },
+      {
+       "text": "الْعَيْنَيْنِ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1sc1-animalparts-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "الفيلُ يشربُ الماءَ بـ…",
+     "options": [
+      {
+       "text": "خُرْطُومِهِ"
+      },
+      {
+       "text": "أُذُنَيْهِ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1sc1-animalparts-quiz-3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "للطيورِ أجنحةٌ تساعدُها على الطيران",
+     "answer": true,
+     "id": "g1sc1-animalparts-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "الجذعُ فيه العينان",
+     "answer": false,
+     "id": "g1sc1-animalparts-quiz-5"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

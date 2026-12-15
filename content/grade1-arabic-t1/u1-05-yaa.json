@@ -17,156 +17,717 @@
    "audio": "/lessons/1-arabic/g1t1/a0272.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: حرف المدّ الياء",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: عربةُ التسوّق",
+   "shots": [
     {
-     "kind": "title",
-     "emoji": "🎬",
-     "text": "حرف المدّ الياء",
-     "say": "يلّا نتفرّج! هاد فيديو عن حرف المدّ الياء.",
-     "dialect": "jo",
-     "audio": "/lessons/1-arabic/g1t1/a0273.mp3"
-    },
-    {
-     "kind": "letter",
-     "letter": "ي",
-     "forms": [
-      "ي",
-      "يـ"
-     ],
-     "say": "هذا حرفُ المدّ الياء. لهُ شكلانِ اثنانِ، وتحتَهُ دائماً نقطتان.",
-     "dur": 5.5,
-     "audio": "/lessons/1-arabic/g1t1/a0274.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "shop",
+     "who": "seller",
+     "say": "أهلين يا شباب! شو بدكم اليوم؟",
+     "cast": [
       {
-       "text": "بِ"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "text": "بِي"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "wave"
       }
      ],
-     "say": "اسمعْ: بِ، صوتٌ قصير. بِي، صوتٌ طويل. الياءُ تمدُّ الصوت، وقبلَها كسرة.",
-     "stop": {
-      "id": "g1ar1-yaa-v1",
-      "type": "choice",
-      "prompt": "أيّهما صوتٌ طويل؟",
-      "options": [
-       {
-        "text": "مِ",
-        "audio": "/lessons/1-arabic/g1t1/a0282.mp3"
-       },
-       {
-        "text": "مِي",
-        "audio": "/lessons/1-arabic/g1t1/a0283.mp3"
-       }
-      ],
-      "answer": 1,
-      "audio": "/lessons/1-arabic/g1t1/a0139.mp3"
-     },
-     "audio": "/lessons/1-arabic/g1t1/a0275.mp3"
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u1-05-yaa-01"
     },
     {
-     "kind": "word",
-     "emoji": "🥛",
-     "text": "حَلِيب",
-     "hl": "ي",
-     "say": "حَلِيب. حَ… لِي… ب.",
-     "audio": "/lessons/1-arabic/g1t1/a0276.mp3"
-    },
-    {
-     "kind": "word",
-     "emoji": "👕",
-     "text": "قَمِيص",
-     "hl": "ي",
-     "say": "قَمِيص. قَ… مِي… ص.",
-     "audio": "/lessons/1-arabic/g1t1/a0277.mp3"
-    },
-    {
-     "kind": "word",
-     "emoji": "👴",
-     "text": "جَدِّي",
-     "hl": "ي",
-     "say": "جَدِّي. هنا الياءُ في آخرِ الكلمة.",
-     "stop": {
-      "id": "g1ar1-yaa-v2",
-      "type": "choice",
-      "prompt": "أيُّ كلمةٍ فيها صوتُ المدّ الياء؟",
-      "options": [
-       {
-        "emoji": "🫐",
-        "text": "تُوت",
-        "audio": "/lessons/1-arabic/g1t1/a0245.mp3"
-       },
-       {
-        "emoji": "🥛",
-        "text": "حَلِيب",
-        "audio": "/lessons/1-arabic/g1t1/a0234.mp3"
-       }
-      ],
-      "answer": 1,
-      "audio": "/lessons/1-arabic/g1t1/a0284.mp3"
-     },
-     "audio": "/lessons/1-arabic/g1t1/a0278.mp3"
-    },
-    {
-     "kind": "build",
-     "parts": [
-      "قَ",
-      "مِي",
-      "ص"
-     ],
-     "text": "قَمِيص",
-     "emoji": "👕",
-     "say": "قَ… مِي… ص… قَمِيص!",
-     "dur": 4.5,
-     "audio": "/lessons/1-arabic/g1t1/a0279.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "shop",
+     "who": "girl",
+     "say": "بدنا أغراض لسيدو: حليب، وعصير، وبطّيخة، وتين!",
+     "cast": [
       {
-       "text": "بَا"
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
       },
       {
-       "text": "بُو"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "text": "بِي"
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
       }
      ],
-     "say": "أحرفُ المدِّ ثلاثة: الألف، والواو، والياء. بَا، بُو، بِي.",
-     "dur": 5,
-     "audio": "/lessons/1-arabic/g1t1/a0280.mp3"
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🥛",
+        "t": "حَلِيب"
+       },
+       {
+        "e": "🧃",
+        "t": "عَصِير"
+       },
+       {
+        "e": "🍉",
+        "t": "بَطِّيخ"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u1-05-yaa-02"
     },
     {
-     "kind": "title",
-     "emoji": "👏",
-     "text": "برافو عليك!",
-     "say": "برافو! هيك صرت تعرف أحرف المدّ الثلاثة. يلّا نكمّل.",
+     "set": "shop",
+     "who": "boy",
+     "say": "حَلِيييب، عَصِيييير... كلها فيها صوت ياء ممدود!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
      "dialect": "jo",
-     "audio": "/lessons/1-arabic/g1t1/a0281.mp3"
+     "id": "fm-g1-arabic-t1-u1-05-yaa-03"
+    },
+    {
+     "set": "shop",
+     "say": "حرفُ المدِّ الياء، يأتي قبلَه حرفٌ حركتُه الكسرة. اسمع: بِ ... بِي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "حرفُ المدِّ الياء يأتي قبلَه حرفٌ حركتُه:",
+      "options": [
+       {
+        "text": "الْكَسْرَةُ"
+       },
+       {
+        "text": "الضَّمَّةُ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar1-u1-05-f1"
+     },
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "حرفُ المدّ الياء يأتي قبله حرفٌ حركتُه الكسرة:  بِ ← بِي"
+      ],
+      "title": "حَرْفُ الْمَدِّ الْيَاءُ",
+      "hl": [
+       "بِي"
+      ],
+      "e": "📌"
+     },
+     "dialect": "fu",
+     "nosub": true,
+     "id": "fm-g1-arabic-t1-u1-05-yaa-04"
+    },
+    {
+     "set": "shop",
+     "say": "حَلِيب ... لِي. قَمِيص ... مِي. عَصَافِير ... فِي. جَدِّي ... دِّي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "dur": 9,
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🥛",
+        "w": "حَلِيب"
+       },
+       {
+        "e": "👕",
+        "w": "قَمِيص"
+       },
+       {
+        "e": "🐦",
+        "w": "عَصَافِير"
+       },
+       {
+        "e": "👴",
+        "w": "جَدِّي"
+       }
+      ],
+      "title": "أُرَدِّدُ مُنْتَبِهاً"
+     },
+     "dialect": "fu",
+     "id": "fm-g1-arabic-t1-u1-05-yaa-05"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "والياء إلها شكلين: بآخر الكلمة بذيل بيدوّر، متل جدّي، وبأوّلها ونصّها سنّ صغير، متل حليب. وتحتها دايماً نقطتين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "كم نقطةً تحتَ الياء؟",
+      "options": [
+       {
+        "text": "نُقْطَتَانِ"
+       },
+       {
+        "text": "نُقْطَةٌ وَاحِدَةٌ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar1-u1-05-f2"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "👴",
+        "t": "ي",
+        "s": "جَدِّي"
+       },
+       {
+        "e": "🥛",
+        "t": "يـ",
+        "s": "حَلِيب"
+       }
+      ],
+      "cols": 2,
+      "title": "لِلْيَاءِ شَكْلَانِ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u1-05-yaa-06"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "وهاد قميص لسيدو! قَمِيص: الياء بالنصّ، يعني يـ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👕",
+      "t": "قَمِيص"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u1-05-yaa-07"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "بفرز: الياء بآخر الكلمة ولا بنصّها؟ أبي وأخي وهاني بالآخر، وتين وفيل وريش بالنصّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "dur": 15,
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "ي",
+        "t": "فِي آخِرِ الْكَلِمَةِ"
+       },
+       {
+        "e": "يـ",
+        "t": "فِي وَسَطِهَا"
+       }
+      ],
+      "items": [
+       {
+        "e": "👨",
+        "t": "أَبِي",
+        "b": 0
+       },
+       {
+        "e": "🌿",
+        "t": "تِين",
+        "b": 1
+       },
+       {
+        "e": "👦",
+        "t": "أَخِي",
+        "b": 0
+       },
+       {
+        "e": "🐘",
+        "t": "فِيل",
+        "b": 1
+       },
+       {
+        "e": "🪶",
+        "t": "رِيش",
+        "b": 1
+       },
+       {
+        "e": "🧒",
+        "t": "هَانِي",
+        "b": 0
+       }
+      ],
+      "title": "أَيْنَ الْيَاءُ؟"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u1-05-yaa-08"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "وهيك صاروا عندكم أحرف المدّ التلاتة: الفتحة بتمدّها الألف، والضمّة بتمدّها الواو، والكسرة بتمدّها الياء.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "الكسرةُ يمدُّها حرف:",
+      "options": [
+       {
+        "text": "الْيَاءُ"
+       },
+       {
+        "text": "الْوَاوُ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar1-u1-05-f3"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "ـَ",
+        "t": "الْفَتْحَةُ",
+        "s": "ا  ى"
+       },
+       {
+        "e": "ـُ",
+        "t": "الضَّمَّةُ",
+        "s": "و"
+       },
+       {
+        "e": "ـِ",
+        "t": "الْكَسْرَةُ",
+        "s": "ي  يـ"
+       }
+      ],
+      "cols": 3,
+      "title": "أَحْرُفُ الْمَدِّ الثَّلَاثَةُ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u1-05-yaa-09"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "وأنا بكتب الياء: بآخر الكلمة ذيل بيدوّر، وبأوّلها ونصّها سنّ صغير، وتحتها نقطتين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "dur": 13,
+     "prop": {
+      "kind": "naskh",
+      "words": [
+       "حَلِيب",
+       "قَمِيص",
+       "جَدِّي",
+       "عَصِير"
+      ],
+      "title": "أَكْتُبُ الْيَاءَ",
+      "letter": "ي"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u1-05-yaa-10"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "ا، و، ي! خلصنا أحرف المدّ، وخلصنا أغراض سيدو كمان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u1-05-yaa-11"
     }
    ]
   },
   {
-   "type": "say",
-   "text": "حرفُ الياء له شكلان اثنان:  ي   يـ",
-   "title": "لَهُ شَكْلانِ",
-   "emoji": "🗣️",
-   "say": "حرفُ الياءِ لهُ شكلانِ اثنان: الياءُ في آخرِ الكلمة، والياءُ في أوّلِها ووسطِها.",
-   "audio": "/lessons/1-arabic/g1t1/a0285.mp3"
+   "type": "life",
+   "title": "صيد الياء",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "يلّا نلعب لعبة صيد الحروف! مين بيلاقي حرف المدّ الياء حوالينا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-05-yaa-01"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "لقيته! بكلمة فيل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐘",
+      "t": "فيل"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-05-yaa-02"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وأنا لقيته بكلمة سرير، وبكلمة حليب كمان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🛏️",
+        "t": "سرير"
+       },
+       {
+        "e": "🥛",
+        "t": "حليب"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-05-yaa-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "شاطرين! أي كلمة فيها حرف المدّ الياء؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ كلمةٍ فيها حرفُ المدّ الياء؟",
+      "options": [
+       {
+        "text": "فيل"
+       },
+       {
+        "text": "باب"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u1-05-yaa-1"
+     },
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-05-yaa-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "الياء بتمدّ الصوت: فييييل!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u1-05-yaa-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "حرفُ المدّ الياء يأتي قبله حرفٌ حركتُه الكسرة:  بِ ← بِي",
-   "title": "تَذَكَّرْ",
-   "emoji": "📌",
-   "say": "حرفُ المدِّ الياء، يأتي قبلَه حرفٌ حركتُه الكسرة. اسمع: بِ ... بِي.",
-   "audio": "/lessons/1-arabic/g1t1/a0286.mp3"
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g1ar1-u1-05-x1",
+    "prompt": "أُكملُ الكلمة بحرف المدّ المناسب",
+    "sentence": "تِ___ن",
+    "options": [
+     "ي",
+     "و"
+    ],
+    "answer": 0,
+    "optionsAudio": [
+     "/lessons/1-arabic/g1t1/a0170.mp3",
+     "/lessons/1-arabic/g1t1/a0168.mp3"
+    ]
+   }
   },
   {
    "type": "question",
@@ -188,14 +749,6 @@
     "id": "g1ar1-yaa-hear-long",
     "audio": "/lessons/1-arabic/g1t1/a0287.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "بعربة التسوّق أشيا كثير فيها صوت المدّ الياء. يلّا ندوّر عليها!",
-   "title": "أَتَعَرَّفُ الْحَرْفَ",
-   "emoji": "🛒",
-   "dialect": "jo",
-   "audio": "/lessons/1-arabic/g1t1/a0288.mp3"
   },
   {
    "type": "question",
@@ -241,38 +794,6 @@
     "id": "g1ar1-yaa-pic-2",
     "audio": "/lessons/1-arabic/g1t1/a0289.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "حَلِيب",
-   "title": "أُرَدِّدُ مُنْتَبِهاً",
-   "emoji": "🥛",
-   "say": "ردِّد بعدي: حَلِيب ... لِي",
-   "audio": "/lessons/1-arabic/g1t1/a0293.mp3"
-  },
-  {
-   "type": "say",
-   "text": "قَمِيص",
-   "title": "أُرَدِّدُ مُنْتَبِهاً",
-   "emoji": "👕",
-   "say": "ردِّد بعدي: قَمِيص ... مِي",
-   "audio": "/lessons/1-arabic/g1t1/a0294.mp3"
-  },
-  {
-   "type": "say",
-   "text": "عَصَافِير",
-   "title": "أُرَدِّدُ مُنْتَبِهاً",
-   "emoji": "🐦",
-   "say": "ردِّد بعدي: عَصَافِير ... فِي",
-   "audio": "/lessons/1-arabic/g1t1/a0295.mp3"
-  },
-  {
-   "type": "say",
-   "text": "جَدِّي",
-   "title": "أُرَدِّدُ مُنْتَبِهاً",
-   "emoji": "👴",
-   "say": "ردِّد بعدي: جَدِّي ... دِّي",
-   "audio": "/lessons/1-arabic/g1t1/a0296.mp3"
   },
   {
    "type": "question",
@@ -585,13 +1106,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "الياء في آخر الكلمة لها ذيل يدور، وفي أوّلها ووسطها سنٌّ صغير. وتحتها دائماً نقطتان.",
-   "title": "أَكْتُبُ",
-   "emoji": "✍️",
-   "audio": "/lessons/1-arabic/g1t1/a0315.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "trace",
@@ -612,14 +1126,6 @@
     "id": "g1ar1-yaa-trace-2",
     "audio": "/lessons/1-arabic/g1t1/a0196.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "يعطيك العافية! يلّا نتدرّب كمان شوي.",
-   "title": "تَمَارِينُ إضافيّة",
-   "emoji": "⭐",
-   "dialect": "jo",
-   "audio": "/lessons/1-arabic/g1t1/a0197.mp3"
   },
   {
    "type": "question",
@@ -815,6 +1321,147 @@
    }
   },
   {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t1-u1-05-yaa-pop0",
+    "rounds": [
+     {
+      "q": "أيّهما صوتٌ طويل؟",
+      "options": [
+       "بِي",
+       "بِ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "أيّ شيءٍ فيه صوتُ المدّ الياء؟",
+      "options": [
+       "🥛 حَلِيب",
+       "🧀 جُبْن"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "المس حرف المدّ الياء",
+      "options": [
+       "و",
+       "م",
+       "ي",
+       "ى"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "المس الياء التي تأتي في أوّل الكلمة ووسطها",
+      "options": [
+       "يـ",
+       "ى",
+       "و",
+       "م"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "استمع: أيّ كلمة فيها حرف المدّ الياء؟",
+      "options": [
+       "👨 أَبِي",
+       "🚪 بَاب"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-arabic-t1-u1-05-yaa-memory1",
+    "pairs": [
+     [
+      "الفتحة  ـَ",
+      "ا ، ى"
+     ],
+     [
+      "الضمّة  ـُ",
+      "و"
+     ],
+     [
+      "الكسرة  ـِ",
+      "ي ، يـ"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-arabic-t1-u1-05-yaa-spell2",
+    "lang": "ar",
+    "words": [
+     {
+      "w": "حَلِيب",
+      "e": "🥛"
+     },
+     {
+      "w": "جُبْن",
+      "e": "🧀"
+     },
+     {
+      "w": "تُفّاح",
+      "e": "🍎"
+     },
+     {
+      "w": "بِطِّيخ",
+      "e": "🍉"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t1-u1-05-yaa-sayit3",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "حَلِيب",
+      "e": "🥛"
+     },
+     {
+      "t": "جُبْن",
+      "e": "🧀"
+     },
+     {
+      "t": "تُفّاح",
+      "e": "🍎"
+     },
+     {
+      "t": "بِطِّيخ",
+      "e": "🍉"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+   }
+  },
+  {
    "type": "quiz",
    "title": "اختبار حرف المدّ الياء",
    "pass": 60,
@@ -905,14 +1552,7 @@
      "audio": "/lessons/1-arabic/g1t1/a0336.mp3"
     }
    ]
-  },
-  {
-   "type": "say",
-   "text": "برافو عليك! هيك تعلّمت أحرف المدّ الثلاثة: ا ، و ، ي.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-arabic/g1t1/a0337.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

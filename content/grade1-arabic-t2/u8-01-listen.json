@@ -1,0 +1,1384 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يُظهر التفاعل مع المتحدّث في أثناء الاستماع.",
+  "يرتّب أحداث النصّ المسموع ويربط السبب بالنتيجة.",
+  "يقترح عنواناً آخر للنصّ ويبدي رأيه."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا يا بطل! اليوم رح نسمع قصّة شريف والمطر. ورجّي المتحدّث إنّك مهتمّ: طلّع عليه وهزّ راسك.",
+   "title": "أَسْتَمِعُ بِانْتِبَاهٍ وَتَرْكِيزٍ",
+   "emoji": "🎧",
+   "dialect": "jo",
+   "audio": "/lessons/1-arabic/g1t2/b1264.mp3"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: غيومٌ فوقَ الصفّ",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شوفوا من الشبّاك: الغيوم صارت سودا! بدّي أحكيلكم قصّة شريف والمطر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "☁️",
+      "t": "قِصَّةُ الْمَطَرِ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u8-01-listen-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "لحظة يا معلّمتي... بدّي أطلّع عالشبّاك!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u8-01-listen-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وإنت بتسمع، طلّع عليّ وهزّ راسك. هيك بعرف إنّك مهتمّ ومعي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "وأنا أستمعُ إلى المتحدّث:",
+      "options": [
+       {
+        "text": "أنظرُ إليه وأهزُّ رأسي"
+       },
+       {
+        "text": "أنظرُ من الشبّاك"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar2-u8-01-f1"
+     },
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u8-01-listen-03"
+    },
+    {
+     "set": "home",
+     "say": "جَلَسَ شَرِيفٌ فِي الْأُرْجُوحَةِ أَمَامَ الْبَيْتِ، يَتَأَرْجَحُ وَيُغَنِّي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 8,
+     "prop": {
+      "kind": "tale",
+      "bg": "garden",
+      "items": [
+       {
+        "e": "🏠",
+        "x": 420,
+        "y": 470,
+        "s": 130,
+        "m": "pop"
+       },
+       {
+        "e": "🪢",
+        "x": 860,
+        "y": 470,
+        "s": 110,
+        "m": "sway",
+        "a": 0.1,
+        "n": "الْأُرْجُوحَةُ"
+       },
+       {
+        "e": "👦",
+        "x": 860,
+        "y": 590,
+        "s": 90,
+        "m": "bounce",
+        "a": 0.2,
+        "n": "شريف"
+       },
+       {
+        "e": "🎵",
+        "x": 1020,
+        "y": 400,
+        "s": 60,
+        "m": "float",
+        "a": 0.5,
+        "n": "يُغنّي"
+       }
+      ],
+      "cap": "قِصَّةُ الْمَطَرِ"
+     },
+     "dialect": "fu",
+     "id": "fm-g1-arabic-t2-u8-01-listen-04"
+    },
+    {
+     "set": "home",
+     "say": "فَجْأَةً، امْتَلَأَتِ السَّمَاءُ بِالْغُيُومِ السَّوْدَاءِ. صَارَتِ الرِّيَاحُ قَوِيَّةً، فَتَحَرَّكَتْ أَغْصَانُ الْأَشْجَارِ يَمِينًا وَيَسَارًا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 11,
+     "stop": {
+      "type": "choice",
+      "prompt": "لماذا تحرّكتْ أغصانُ الأشجار؟",
+      "options": [
+       {
+        "text": "بسببِ الرياحِ القويّة"
+       },
+       {
+        "text": "بسببِ العصافير"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar2-u8-01-f2"
+     },
+     "prop": {
+      "kind": "tale",
+      "bg": "rain",
+      "items": [
+       {
+        "e": "☁️",
+        "x": 500,
+        "y": 250,
+        "s": 120,
+        "m": "float",
+        "a": 0.02
+       },
+       {
+        "e": "☁️",
+        "x": 900,
+        "y": 220,
+        "s": 140,
+        "m": "float",
+        "a": 0.08,
+        "n": "غيومٌ سوداء"
+       },
+       {
+        "e": "🌬️",
+        "x": 400,
+        "y": 520,
+        "s": 80,
+        "m": "walk",
+        "a": 0.45,
+        "to": [
+         900,
+         520
+        ]
+       },
+       {
+        "e": "🌳",
+        "x": 1150,
+        "y": 560,
+        "s": 150,
+        "m": "shake",
+        "a": 0.5,
+        "n": "الْأَغْصَانُ"
+       }
+      ]
+     },
+     "dialect": "fu",
+     "id": "fm-g1-arabic-t2-u8-01-listen-05"
+    },
+    {
+     "set": "home",
+     "say": "شَاهَدَ شَرِيفٌ بَيْنَ الْغُيُومِ بَرْقًا يَلْمَعُ. ثُمَّ سَمِعَ صَوْتَ الرَّعْدِ عَالِيًا جِدًّا، فَخَافَ شَرِيفٌ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 11,
+     "stop": {
+      "type": "choice",
+      "prompt": "لماذا خافَ شريف؟",
+      "options": [
+       {
+        "text": "من صوتِ الرعد"
+       },
+       {
+        "text": "من القطّة"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar2-u8-01-f3"
+     },
+     "prop": {
+      "kind": "tale",
+      "bg": "rain",
+      "items": [
+       {
+        "e": "⚡",
+        "x": 800,
+        "y": 260,
+        "s": 120,
+        "m": "glow",
+        "a": 0.05,
+        "n": "الْبَرْقُ"
+       },
+       {
+        "e": "🔊",
+        "x": 1100,
+        "y": 300,
+        "s": 80,
+        "m": "shake",
+        "a": 0.5,
+        "n": "الرَّعْدُ"
+       },
+       {
+        "e": "👦",
+        "x": 760,
+        "y": 600,
+        "s": 90,
+        "m": "shake",
+        "a": 0.6
+       },
+       {
+        "e": "😨",
+        "x": 760,
+        "y": 470,
+        "s": 60,
+        "m": "pop",
+        "a": 0.75,
+        "n": "خافَ شريف"
+       }
+      ]
+     },
+     "dialect": "fu",
+     "id": "fm-g1-arabic-t2-u8-01-listen-06"
+    },
+    {
+     "set": "home",
+     "say": "نَزَلَ مِنَ السَّمَاءِ مَطَرٌ كَثِيرٌ، فَرَكَضَ شَرِيفٌ إِلَى الْبَيْتِ. سَأَلَ شَرِيفٌ وَالِدَهُ: مَا هَذَا الصَّوْتُ الْكَبِيرُ يَا أَبِي؟ قَالَ الْأَبُ: إِنَّهُ الرَّعْدُ يَا بُنَيَّ، وَالْمَطَرُ خَيْرٌ لِلْأَرْضِ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 19,
+     "prop": {
+      "kind": "tale",
+      "bg": "rain",
+      "items": [
+       {
+        "e": "🌧️",
+        "x": 700,
+        "y": 250,
+        "s": 100,
+        "m": "float",
+        "a": 0.02
+       },
+       {
+        "e": "👦",
+        "x": 500,
+        "y": 610,
+        "s": 80,
+        "m": "walk",
+        "a": 0.1,
+        "to": [
+         950,
+         610
+        ]
+       },
+       {
+        "e": "🏠",
+        "x": 1050,
+        "y": 520,
+        "s": 140,
+        "m": "pop",
+        "a": 0.1
+       },
+       {
+        "e": "👨",
+        "x": 1200,
+        "y": 590,
+        "s": 100,
+        "m": "pop",
+        "a": 0.4,
+        "n": "الأب"
+       },
+       {
+        "e": "❓",
+        "x": 950,
+        "y": 420,
+        "s": 60,
+        "m": "pop",
+        "a": 0.45
+       },
+       {
+        "e": "🌱",
+        "x": 1300,
+        "y": 660,
+        "s": 60,
+        "m": "grow",
+        "a": 0.8,
+        "n": "خيرٌ للأرض"
+       }
+      ]
+     },
+     "dialect": "fu",
+     "id": "fm-g1-arabic-t2-u8-01-listen-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "كلمات القصّة: البرق بيلمع، والغيوم بالسما، والأرجوحة، وأغصان الشجر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "⚡",
+        "w": "الْبَرْقُ"
+       },
+       {
+        "e": "☁️",
+        "w": "الْغُيُومُ"
+       },
+       {
+        "e": "🪢",
+        "w": "الْأُرْجُوحَةُ"
+       },
+       {
+        "e": "🌿",
+        "w": "الْأَغْصَانُ"
+       }
+      ],
+      "title": "كلماتُ القصّة"
+     },
+     "dur": 10,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u8-01-listen-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وكل إشي إله نتيجة: الرعد كان عالي كثير، فخاف شريف. والسما امتلت غيوم سودا، فنزل المطر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🔊",
+        "t": "كَانَ صَوْتُ الرَّعْدِ عَالِيًا جِدًّا",
+        "s": "فَخَافَ شَرِيفٌ"
+       },
+       {
+        "e": "☁️",
+        "t": "امْتَلَأَتِ السَّمَاءُ بِالْغُيُومِ السَّوْدَاءِ",
+        "s": "فَنَزَلَ الْمَطَرُ"
+       }
+      ],
+      "title": "السببُ والنتيجة"
+     },
+     "dur": 13,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u8-01-listen-09"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وبالترتيب: الغيوم، بعدين الرياح القويّة، بعدين البرق، وآخر إشي المطر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ما لونُ الغيومِ في القصّة؟",
+      "options": [
+       {
+        "text": "سوداء"
+       },
+       {
+        "text": "بيضاء"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar2-u8-01-f4"
+     },
+     "prop": {
+      "kind": "path",
+      "items": [
+       {
+        "e": "☁️",
+        "t": "امْتَلَأَتِ السَّمَاءُ بِالْغُيُومِ"
+       },
+       {
+        "e": "🌬️",
+        "t": "صَارَتِ الرِّيَاحُ قَوِيَّةً"
+       },
+       {
+        "e": "⚡",
+        "t": "لَمَعَ الْبَرْقُ"
+       },
+       {
+        "e": "🌧️",
+        "t": "نَزَلَ الْمَطَرُ"
+       }
+      ],
+      "title": "أرتّبُ الأحداث"
+     },
+     "dur": 10,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u8-01-listen-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وعنوان القصّة: قصّة المطر. وشريف سأل أبوه عن الصوت اللي ما بيعرفه، وهذا صحّ. والمطر خير: بيسقي الأرض والزرع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "لماذا نحبُّ المطر؟",
+      "options": [
+       {
+        "text": "لأنّه خيرٌ يسقي الأرضَ والزرع"
+       },
+       {
+        "text": "لأنّه يخيفُنا"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar2-u8-01-f5"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "📛",
+        "t": "الْعُنْوَانُ",
+        "s": "قِصَّةُ الْمَطَرِ"
+       },
+       {
+        "e": "❓",
+        "t": "نَسْأَلُ عَمَّا لَا نَعْرِفُ"
+       },
+       {
+        "e": "🌱",
+        "t": "الْمَطَرُ خَيْرٌ",
+        "s": "يَسْقِي الْأَرْضَ وَالزَّرْعَ"
+       }
+      ],
+      "title": "ماذا تعلّمنا؟"
+     },
+     "dur": 14,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u8-01-listen-11"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "بوووم! يا معلّمتي، شو هالصوت الكبير؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 410,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u8-01-listen-12"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "إنّه الرعد يا سامي! سألت متل شريف. والمطر خير للأرض.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u8-01-listen-13"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "الهوا القوي",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "بحكيلكم شو صار معي بالشغل: الهوا كان قوي، فسكّرنا الشبابيك.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u8-01-listen-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "(بيهزّ راسه) آه! وبعدين شو صار؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌬️",
+      "t": "أَتَفاعَلُ مَعَ المُتَحَدِّث"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u8-01-listen-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "لأنّ الهوا قوي سكّرتوا الشبابيك! فهمت السبب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u8-01-listen-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "ليش سكّرنا الشبابيك؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "لماذا أغلقوا الشبابيك؟",
+      "options": [
+       {
+        "text": "لأنّ الهواءَ قويّ"
+       },
+       {
+        "text": "لأنّ الجوَّ حارّ"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict2-u8-01-listen-1"
+     },
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u8-01-listen-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "سمعتوا منيح، وتفاعلتوا مع بابا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u8-01-listen-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "أُظهرُ التفاعلَ مع المتحدّثِ في أثناءِ الاستماع",
+    "answer": true,
+    "id": "g1ar2-listen8-manners",
+    "audio": "/lessons/1-arabic/g1t2/b1279.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "جلسَ شريفٌ في…",
+    "options": [
+     {
+      "emoji": "🪑",
+      "text": "مَقْعَدِهِ",
+      "audio": "/lessons/1-arabic/g1t2/b1282.mp3"
+     },
+     {
+      "emoji": "🛏️",
+      "text": "غُرْفَتِهِ",
+      "audio": "/lessons/1-arabic/g1t2/b1283.mp3"
+     },
+     {
+      "emoji": "🪢",
+      "text": "أُرْجُوحَتِهِ",
+      "audio": "/lessons/1-arabic/g1t2/b1284.mp3"
+     }
+    ],
+    "answer": 2,
+    "id": "g1ar2-listen8-q-sat",
+    "audio": "/lessons/1-arabic/g1t2/b1281.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "تحرّكتْ أغصانُ الأشجارِ بسبب…",
+    "options": [
+     {
+      "emoji": "🌬️",
+      "text": "الرِّيحِ الْقَوِيَّةِ",
+      "audio": "/lessons/1-arabic/g1t2/b1286.mp3"
+     },
+     {
+      "emoji": "⚡",
+      "text": "صَوْتِ الرَّعْدِ",
+      "audio": "/lessons/1-arabic/g1t2/b1287.mp3"
+     },
+     {
+      "emoji": "🥶",
+      "text": "الْبَرْدِ",
+      "audio": "/lessons/1-arabic/g1t2/b1288.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-listen8-q-why",
+    "audio": "/lessons/1-arabic/g1t2/b1285.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّب أحداثَ القصّة",
+    "items": [
+     "امْتَلَأَتِ السَّمَاءُ بِالْغُيُومِ",
+     "صَارَتِ الرِّيَاحُ قَوِيَّةً",
+     "لَمَعَ الْبَرْقُ",
+     "نَزَلَ الْمَطَرُ"
+    ],
+    "id": "g1ar2-listen8-order",
+    "audio": "/lessons/1-arabic/g1t2/b0960.mp3",
+    "itemsAudio": [
+     "/lessons/1-arabic/g1t2/b1289.mp3",
+     "/lessons/1-arabic/g1t2/b1290.mp3",
+     "/lessons/1-arabic/g1t2/b1291.mp3",
+     "/lessons/1-arabic/g1t2/b1292.mp3"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "صِل كلّ صورةٍ بالكلمةِ الدالّةِ عليها",
+    "pairs": [
+     [
+      "⚡",
+      "الْبَرْقُ"
+     ],
+     [
+      "☁️",
+      "الْغُيُومُ"
+     ],
+     [
+      "🪢",
+      "الْأُرْجُوحَةُ"
+     ],
+     [
+      "🌿",
+      "الْأَغْصَانُ"
+     ]
+    ],
+    "id": "g1ar2-listen8-pics",
+    "audio": "/lessons/1-arabic/g1t2/b1293.mp3",
+    "pairsAudio": [
+     [
+      null,
+      "/lessons/1-arabic/g1t2/b1294.mp3"
+     ],
+     [
+      null,
+      "/lessons/1-arabic/g1t2/b1295.mp3"
+     ],
+     [
+      null,
+      "/lessons/1-arabic/g1t2/b1296.mp3"
+     ],
+     [
+      null,
+      "/lessons/1-arabic/g1t2/b1297.mp3"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "صِل السببَ بالنتيجة",
+    "pairs": [
+     [
+      "كَانَ صَوْتُ الرَّعْدِ عَالِيًا جِدًّا",
+      "فَخَافَ شَرِيفٌ"
+     ],
+     [
+      "امْتَلَأَتِ السَّمَاءُ بِالْغُيُومِ السَّوْدَاءِ",
+      "فَنَزَلَ الْمَطَرُ"
+     ]
+    ],
+    "id": "g1ar2-listen8-cause",
+    "audio": "/lessons/1-arabic/g1t2/b1298.mp3",
+    "pairsAudio": [
+     [
+      "/lessons/1-arabic/g1t2/b1299.mp3",
+      "/lessons/1-arabic/g1t2/b1300.mp3"
+     ],
+     [
+      "/lessons/1-arabic/g1t2/b1301.mp3",
+      "/lessons/1-arabic/g1t2/b1302.mp3"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما لونُ الغيومِ في القصّة؟",
+    "options": [
+     {
+      "emoji": "⚫",
+      "text": "سَوْدَاءُ",
+      "audio": "/lessons/1-arabic/g1t2/b1304.mp3"
+     },
+     {
+      "emoji": "⚪",
+      "text": "بَيْضَاءُ",
+      "audio": "/lessons/1-arabic/g1t2/b1305.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-listen8-q-color",
+    "audio": "/lessons/1-arabic/g1t2/b1303.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "اختر عنواناً آخرَ للقصّة",
+    "options": [
+     {
+      "text": "أَصْدِقَاءُ شَرِيفٍ",
+      "audio": "/lessons/1-arabic/g1t2/b1306.mp3"
+     },
+     {
+      "text": "قِصَّةُ الْمَطَرِ",
+      "audio": "/lessons/1-arabic/g1t2/b1307.mp3"
+     },
+     {
+      "text": "الْقَمَرُ وَالنُّجُومُ",
+      "audio": "/lessons/1-arabic/g1t2/b1308.mp3"
+     }
+    ],
+    "answer": 1,
+    "id": "g1ar2-listen8-title",
+    "audio": "/lessons/1-arabic/g1t2/b0920.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "سألَ شريفٌ والدَه عن الصوتِ الذي لا يعرفُه. هل توافقُه؟",
+    "options": [
+     {
+      "emoji": "👍",
+      "text": "نَعَمْ، نَسْأَلُ عَمَّا لَا نَعْرِفُ",
+      "audio": "/lessons/1-arabic/g1t2/b1310.mp3"
+     },
+     {
+      "emoji": "👎",
+      "text": "لَا، نَسْكُتُ",
+      "audio": "/lessons/1-arabic/g1t2/b1311.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-listen8-agree",
+    "audio": "/lessons/1-arabic/g1t2/b1309.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "لماذا نحبُّ المطر؟",
+    "options": [
+     {
+      "text": "لِأَنَّهُ خَيْرٌ يَسْقِي الْأَرْضَ وَالزَّرْعَ",
+      "audio": "/lessons/1-arabic/g1t2/b1313.mp3"
+     },
+     {
+      "text": "لِأَنَّهُ يُخِيفُنَا",
+      "audio": "/lessons/1-arabic/g1t2/b1314.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-listen8-think",
+    "audio": "/lessons/1-arabic/g1t2/b1312.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t2-u8-01-listen-pop0",
+    "rounds": [
+     {
+      "q": "جلسَ شريفٌ في…",
+      "options": [
+       "🪑 مَقْعَدِهِ",
+       "🛏️ غُرْفَتِهِ",
+       "🪢 أُرْجُوحَتِهِ"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "تحرّكتْ أغصانُ الأشجارِ بسبب…",
+      "options": [
+       "🌬️ الرِّيحِ الْقَوِيَّةِ",
+       "⚡ صَوْتِ الرَّعْدِ",
+       "🥶 الْبَرْدِ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ما لونُ الغيومِ في القصّة؟",
+      "options": [
+       "⚫ سَوْدَاءُ",
+       "⚪ بَيْضَاءُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "اختر عنواناً آخرَ للقصّة",
+      "options": [
+       "أَصْدِقَاءُ شَرِيفٍ",
+       "قِصَّةُ الْمَطَرِ",
+       "الْقَمَرُ وَالنُّجُومُ"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "ماذا شاهدَ شريفٌ بينَ الغيوم؟",
+      "options": [
+       "⚡ بَرْقًا",
+       "🌈 قَوْسَ قُزَحَ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-arabic-t2-u8-01-listen-memory1",
+    "pairs": [
+     [
+      "⚡",
+      "الْبَرْقُ"
+     ],
+     [
+      "☁️",
+      "الْغُيُومُ"
+     ],
+     [
+      "🪢",
+      "الْأُرْجُوحَةُ"
+     ],
+     [
+      "🌿",
+      "الْأَغْصَانُ"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-arabic-t2-u8-01-listen-spell2",
+    "lang": "ar",
+    "words": [
+     {
+      "w": "مَقْعَدِهِ",
+      "e": "🪑"
+     },
+     {
+      "w": "غُرْفَتِهِ",
+      "e": "🛏️"
+     },
+     {
+      "w": "أُرْجُوحَتِهِ",
+      "e": "🪢"
+     },
+     {
+      "w": "الْبَرْدِ",
+      "e": "🥶"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t2-u8-01-listen-sayit3",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "مَقْعَدِهِ",
+      "e": "🪑"
+     },
+     {
+      "t": "غُرْفَتِهِ",
+      "e": "🛏️"
+     },
+     {
+      "t": "أُرْجُوحَتِهِ",
+      "e": "🪢"
+     },
+     {
+      "t": "الْبَرْدِ",
+      "e": "🥶"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: أستمع بانتباه وتركيز",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "ماذا شاهدَ شريفٌ بينَ الغيوم؟",
+     "options": [
+      {
+       "emoji": "⚡",
+       "text": "بَرْقًا",
+       "audio": "/lessons/1-arabic/g1t2/b1317.mp3"
+      },
+      {
+       "emoji": "🌈",
+       "text": "قَوْسَ قُزَحَ",
+       "audio": "/lessons/1-arabic/g1t2/b1318.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ar2-listen8-quiz-1",
+     "audio": "/lessons/1-arabic/g1t2/b1316.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "لماذا خافَ شريف؟",
+     "options": [
+      {
+       "text": "مِنْ صَوْتِ الرَّعْدِ",
+       "audio": "/lessons/1-arabic/g1t2/b1319.mp3"
+      },
+      {
+       "text": "مِنَ الْقِطَّةِ",
+       "audio": "/lessons/1-arabic/g1t2/b1320.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ar2-listen8-quiz-2",
+     "audio": "/lessons/1-arabic/g1t2/b1276.mp3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "المطرُ خيرٌ للأرض",
+     "answer": true,
+     "id": "g1ar2-listen8-quiz-3",
+     "audio": "/lessons/1-arabic/g1t2/b1321.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "رتّب: أوّلُ حدثٍ في القصّة:",
+     "options": [
+      {
+       "text": "امْتَلَأَتِ السَّمَاءُ بِالْغُيُومِ",
+       "audio": "/lessons/1-arabic/g1t2/b1289.mp3"
+      },
+      {
+       "text": "نَزَلَ الْمَطَرُ",
+       "audio": "/lessons/1-arabic/g1t2/b1292.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ar2-listen8-quiz-4",
+     "audio": "/lessons/1-arabic/g1t2/b1322.mp3"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

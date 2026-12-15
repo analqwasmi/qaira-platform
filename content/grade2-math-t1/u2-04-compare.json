@@ -1,0 +1,969 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يقارن بين عددين ضمن 3 منازل مستعملاً الرموز >، <، ="
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! أحمد بحصّالته 435 قرش وعلي 399 قرش. مين معه أكثر؟ يلّا نتعلّم نقارن الأعداد الكبيرة!",
+   "title": "مُقارَنَةُ الْأَعْدادِ",
+   "emoji": "⚖️",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: حصّالتا أحمد وعلي",
+   "shots": [
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بحصّالتي 435 قرش!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "push",
+     "at": 470,
+     "prop": {
+      "kind": "card",
+      "e": "🐷",
+      "t": "435 قرشاً"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-04-compare-01"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وعلي ابن عمّي معه 399. بيقول: معي تسعات أكتر، يعني أنا أغنى!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐷",
+      "t": "399 قرشاً"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-04-compare-02"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "مين معه أكتر فعلاً؟ اسألوا المعلّمة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-04-compare-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! لنقارن عددين، منبدأ بأكبر منزلة: المئات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "435 ؟ 399",
+       "أبدأُ بالمئات"
+      ],
+      "e": "🐷"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-04-compare-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "435 فيها 4 مئات، و399 فيها 3 مئات بس. الأربعة أكبر من التلاتة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "pv",
+       "pv": 435
+      },
+      "pal": 0,
+      "title": "435: 4 مئات"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-04-compare-05"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "يعني أحمد معه أكتر، مع إنّه علي عنده تسعات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "435 ؟ 399",
+      "options": [
+       {
+        "text": ">"
+       },
+       {
+        "text": "<"
+       },
+       {
+        "text": "="
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-compare-explore-1"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-04-compare-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وإذا المئات متساوية؟ منروح للعشرات: 481 و462. التمانية أكبر من الستّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "481 ، 462",
+       "المئات: 4 = 4",
+       "العشرات: 8 > 6"
+      ],
+      "e": "🔍"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-04-compare-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "481 أكبر من 462، لأنّ رقم العشرات أكبر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "pv",
+      "n": 481,
+      "phase": "cmp",
+      "m": 462,
+      "four": true
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-04-compare-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ومنكتب رموز: أكبر من، أصغر من، يساوي. فم التمساح دايماً مفتوح للعدد الأكبر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "> أكبرُ من",
+       "< أصغرُ من",
+       "= يساوي",
+       "🐊 يفتحُ فمَه للأكبر"
+      ],
+      "e": "🐊"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-04-compare-09"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "273 و459: المئات 2 و4. يعني 273 أصغر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "273 ؟ 459",
+      "options": [
+       {
+        "text": "<"
+       },
+       {
+        "text": ">"
+       },
+       {
+        "text": "="
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-cmp-f1"
+     },
+     "cam": "close",
+     "at": 410,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-04-compare-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "زار المتحف يوم السبت 486 شخص، ويوم الأحد 468. بأيّ يوم كان الزوّار أكتر؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "في أيِّ يومٍ كان الزوّارُ أكثر؟",
+      "options": [
+       {
+        "text": "السبت"
+       },
+       {
+        "text": "الأحد"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-cmp-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "السبت: 486",
+       "الأحد: 468"
+      ],
+      "e": "🏛️"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-04-compare-11"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "المئات متساوية، والعشرات 8 أكبر من 6. السبت!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-04-compare-12"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: منقارن المئات أوّل، وبعدين العشرات، وبعدين الآحاد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "709 ؟ 790",
+      "options": [
+       {
+        "text": "<"
+       },
+       {
+        "text": ">"
+       },
+       {
+        "text": "="
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-cmp-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "① المئات ② العشرات ③ الآحاد",
+       "> ، < ، ="
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-04-compare-13"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "علي! المئات أهمّ من التسعات. 435 أكبر من 399.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-04-compare-14"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "برافو! وهيك صرتوا تعرفوا مين معه أكتر بثانية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "cheer"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "at": 520,
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u2-04-compare-15"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "حملة الأغطية",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صفّنا جمع 682 غطا بلاستيك، والصفّ الثاني 628.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u2-04-compare-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "المئات متساوية. بنقارن العشرات: 8 أكبر من 2!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⚖️",
+      "t": "682 > 628"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u2-04-compare-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "يعني صفّنا جمع أكثر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u2-04-compare-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أيّ عدد أكبر: 517 ولّا 571؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّهما أكبر؟",
+      "options": [
+       {
+        "text": "571"
+       },
+       {
+        "text": "517"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-matht1-u2-04-compare-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u2-04-compare-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أبطال إعادة التدوير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u2-04-compare-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "title": "أقارن",
+   "text": "أبدأُ بالمئات، ثمّ العشرات، ثمّ الآحاد.",
+   "emoji": "🐊"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "أقارن",
+    "a": 562,
+    "b": 526,
+    "symbols": true,
+    "id": "g2ma1-cmp-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "أقارن",
+    "a": 318,
+    "b": 381,
+    "symbols": true,
+    "id": "g2ma1-cmp-p2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "أقارنُ باستعمالِ الرموز",
+    "a": 598,
+    "b": 598,
+    "symbols": true,
+    "id": "g2ma1-compare-learn-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أكتبُ > أو < أو = لتصبحَ العبارةُ صحيحة.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "أقارن",
+    "a": 436,
+    "b": 463,
+    "symbols": true,
+    "id": "g2ma1-compare-check-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "أقارن",
+    "a": 291,
+    "b": 294,
+    "symbols": true,
+    "id": "g2ma1-compare-check-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "أقارن",
+    "a": 767,
+    "b": 676,
+    "symbols": true,
+    "id": "g2ma1-compare-check-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "أقارن",
+    "a": 861,
+    "b": 97,
+    "symbols": true,
+    "id": "g2ma1-compare-check-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "أقارن",
+    "a": 501,
+    "b": 379,
+    "symbols": true,
+    "id": "g2ma1-compare-check-5"
+   }
+  },
+  {
+   "type": "say",
+   "text": "تبرير: سجّلَ المتحفُ الوطنيُّ الأردنيُّ عددَ زوّارِه في يومين: صباحيّة 486 زائراً، ومسائيّة 468 زائراً. في أيِّ الفترتين كان عددُ الزوّارِ أكثر؟",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🏛️"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "في أيِّ الفترتين كان عددُ الزوّارِ أكثر؟",
+    "options": [
+     {
+      "text": "الصباحيّة (486)"
+     },
+     {
+      "text": "المسائيّة (468)"
+     }
+    ],
+    "answer": 0,
+    "explain": "المئاتُ متساوية، و8 عشرات أكبرُ من 6 عشرات.",
+    "id": "g2ma1-compare-problem-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "أقارن",
+    "a": 350,
+    "b": 350,
+    "symbols": true,
+    "id": "g2ma1-compare-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "أقارن",
+    "a": 982,
+    "b": 992,
+    "symbols": true,
+    "id": "g2ma1-compare-ex-2"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار مقارنة الأعداد",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "compare",
+     "prompt": "أقارن",
+     "a": 457,
+     "b": 475,
+     "symbols": true,
+     "id": "g2ma1-compare-quiz-1"
+    },
+    {
+     "type": "compare",
+     "prompt": "أقارن",
+     "a": 394,
+     "b": 295,
+     "symbols": true,
+     "id": "g2ma1-compare-quiz-2"
+    },
+    {
+     "type": "compare",
+     "prompt": "أقارن",
+     "a": 461,
+     "b": 461,
+     "symbols": true,
+     "id": "g2ma1-compare-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "أيُّ عددٍ أكبرُ من 709؟",
+     "options": [
+      {
+       "text": "790"
+      },
+      {
+       "text": "707"
+      },
+      {
+       "text": "700"
+      }
+     ],
+     "answer": 0,
+     "id": "g2ma1-compare-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "أبدأُ المقارنةَ من منزلةِ الآحاد.",
+     "answer": false,
+     "id": "g2ma1-compare-quiz-5"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "أكتبُ لطفلي عددين من ثلاثِ منازلَ من أسعارِ السلع، ويضعُ بينهما الرمزَ المناسب، ويشرحُ كيف قارن.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: أكتبُ لطفلي عددين من ثلاثِ منازلَ من أسعارِ السلع، ويضعُ بينهما الرمزَ المناسب، ويشرحُ كيف قارن."
+  }
+ ],
+ "practiced": true
+}

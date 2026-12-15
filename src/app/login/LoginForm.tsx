@@ -10,17 +10,17 @@ export default function LoginForm({ next }: { next?: string }) {
     <form action={action} className="space-y-5">
       <input type="hidden" name="next" value={next ?? ""} />
       <label className="block text-sm">
-        <span className="text-mist/70">{t("اسم المستخدم أو البريد الإلكتروني", "Username or email")}</span>
+        <span className="text-snow/70">{t("اسم المستخدم أو البريد الإلكتروني", "Username or email")}</span>
         <input name="id" autoComplete="username" dir="ltr" required
-          className="mt-2 w-full border border-white/15 bg-white/5 px-3 py-2.5 text-mist outline-none transition focus:border-gold-soft" />
+          className="mt-2 w-full border border-white/15 bg-white/5 px-3 py-2.5 text-snow outline-none transition focus:border-peach" />
       </label>
       <label className="block text-sm">
-        <span className="text-mist/70">{t("كلمة المرور", "Password")}</span>
+        <span className="text-snow/70">{t("كلمة المرور", "Password")}</span>
         <input name="password" type="password" autoComplete="current-password" dir="ltr" required
-          className="mt-2 w-full border border-white/15 bg-white/5 px-3 py-2.5 text-mist outline-none transition focus:border-gold-soft" />
+          className="mt-2 w-full border border-white/15 bg-white/5 px-3 py-2.5 text-snow outline-none transition focus:border-peach" />
       </label>
       {err && <p className="text-sm text-[#e7a59c]">{err}</p>}
-      <button className="btn btn-gold w-full" disabled={pending}>{pending ? t("جارٍ الدخول…", "Signing in…") : t("دخول", "Sign in")}</button>
+      <button className="btn btn-orange w-full" disabled={pending}>{pending ? t("جارٍ الدخول…", "Signing in…") : t("دخول", "Sign in")}</button>
     </form>
   );
 }

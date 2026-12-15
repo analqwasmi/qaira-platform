@@ -37,12 +37,12 @@ async function StudentHome({ sb, p }: { sb: P["supabase"]; p: P["profile"] }) {
       </div>
 
       {(due ?? 0) > 0 && (
-        <Link href="/portal/review" className="mt-8 flex items-center justify-between gap-4 rounded-2xl bg-night p-6 text-mist transition hover:opacity-95">
+        <Link href="/portal/review" className="mt-8 flex items-center justify-between gap-4 rounded-2xl bg-forest p-6 text-snow transition hover:opacity-95">
           <span className="flex items-center gap-4">
-            <span className="grid h-12 w-12 place-items-center rounded-full bg-gold-soft text-xl text-night">↻</span>
-            <span><span className="block text-lg">{t("مراجعة اليوم", "Today’s review")}</span><span className="text-sm text-mist/60">{t(`${due} سؤال من دروس سابقة حتى تثبت في ذاكرتك`, `${due} questions from earlier lessons, so they stick`)}</span></span>
+            <span className="grid h-12 w-12 place-items-center rounded-full bg-peach text-xl text-forest">↻</span>
+            <span><span className="block text-lg">{t("مراجعة اليوم", "Today’s review")}</span><span className="text-sm text-snow/60">{t(`${due} سؤال من دروس سابقة حتى تثبت في ذاكرتك`, `${due} questions from earlier lessons, so they stick`)}</span></span>
           </span>
-          <span className="btn btn-gold !py-2">{t("ابدأ", "Start")}</span>
+          <span className="btn btn-orange !py-2">{t("ابدأ", "Start")}</span>
         </Link>
       )}
 
@@ -79,7 +79,7 @@ async function StudentHome({ sb, p }: { sb: P["supabase"]; p: P["profile"] }) {
                   {s.units.map((u) => (
                     <div key={u.key} className="overflow-hidden rounded-xl border border-line bg-white">
                       {(u.no || u.title) && (
-                        <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-line bg-ivory px-5 py-3">
+                        <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-line bg-mint px-5 py-3">
                           <p className="text-sm font-medium">{u.no ? t(`الوحدة ${u.no}`, `Unit ${u.no}`) : ""}{u.no && u.title ? ": " : ""}{u.title}</p>
                           {u.term && <p className="text-xs text-slate">{t(`الفصل ${u.term === 1 ? "الأول" : "الثاني"}`, `Term ${u.term}`)}</p>}
                         </div>
@@ -87,11 +87,11 @@ async function StudentHome({ sb, p }: { sb: P["supabase"]; p: P["profile"] }) {
                       <ol className="divide-y divide-line">
                         {u.items.map((c) => (
                           <li key={c.id}>
-                            <Link href={`/portal/lab/${c.id}`} className="flex items-center gap-4 px-5 py-4 transition hover:bg-ivory">
+                            <Link href={`/portal/lab/${c.id}`} className="flex items-center gap-4 px-5 py-4 transition hover:bg-mint">
                               <span className="num grid h-8 w-8 shrink-0 place-items-center rounded-full border border-line text-xs text-slate">{c.lesson_no ?? "•"}</span>
                               <span className="min-w-0 flex-1">
                                 <span className="block truncate">{ctitle(c, locale)}</span>
-                                <span className="text-xs text-gold">{kindLabel(t, c.kind, c.lab_slug)}{c.minutes ? ` · ${c.minutes} ${t("د", "min")}` : ""}</span>
+                                <span className="text-xs text-green">{kindLabel(t, c.kind, c.lab_slug)}{c.minutes ? ` · ${c.minutes} ${t("د", "min")}` : ""}</span>
                               </span>
                               {best.has(c.id) ? <span className="num text-sm text-ok">{best.get(c.id)}</span> : <span className="text-xs text-slate">{t("ابدأ", "Start")}</span>}
                             </Link>
@@ -125,10 +125,10 @@ async function TeacherHome({ sb, p }: { sb: P["supabase"]; p: P["profile"] }) {
       {classes.length === 0 ? (
         <Empty>{t("لم تُربط بأي صف بعد. تواصل مع إدارة المدرسة.", "You haven’t been added to a class yet. Contact your school admin.")}</Empty>
       ) : (
-        <div className="grid gap-px bg-line sm:grid-cols-2 xl:grid-cols-3">
+        <div className="grid gap-4 cards sm:grid-cols-2 xl:grid-cols-3">
           {classes.map((c) => (
-            <Link key={c.id} href={`/portal/class/${c.id}`} className="bg-white p-6 transition hover:bg-ivory">
-              <p className="text-xs text-gold">{t("الصف", "Grade")} {c.grade}</p>
+            <Link key={c.id} href={`/portal/class/${c.id}`} className="bg-white p-6 transition hover:bg-mint">
+              <p className="text-xs text-green">{t("الصف", "Grade")} {c.grade}</p>
               <h3 className="display mt-3 text-3xl">{c.name}</h3>
               <p className="mt-4 text-sm text-slate"><span className="num">{count(c.id)}</span> {t("طالب", "students")}</p>
             </Link>
@@ -179,7 +179,7 @@ async function SchoolAdminHome({ sb, p }: { sb: P["supabase"]; p: P["profile"] }
                 return (
                   <div key={s} className="border-b border-line px-5 py-4 last:border-0">
                     <div className="flex justify-between text-sm"><span>{s}</span><span className="num">{avg} · {v.n} {t("محاولة", "attempts")}</span></div>
-                    <div className="mt-2 h-1 bg-bone"><div className="h-1 bg-gold" style={{ width: `${avg}%` }} /></div>
+                    <div className="mt-2 h-1 bg-sage"><div className="h-1 bg-orange" style={{ width: `${avg}%` }} /></div>
                   </div>
                 );
               })}

@@ -1,0 +1,962 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Read about historic places in Jordan: Petra, Qusayr 'Amra and the Amman Citadel.",
+  "Give advice: You should … / You shouldn't …",
+  "Read and write a diary about a visit."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلاً! الناس عايشين بالأردن من أكثر من مئتين ألف سنة! يلّا نزور أماكن تاريخيّة.",
+   "title": "The history of Jordan",
+   "emoji": "🇯🇴"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: يوميّاتُ البتراء",
+   "shots": [
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "رحلتنا بهالعطلة: أماكن تاريخيّة بالأردن!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🇯🇴",
+      "t": "historic Jordan"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u7-04-jordan-01"
+    },
+    {
+     "set": "road",
+     "who": "teacher",
+     "say": "شوفوا الخريطة: البتراء بالجنوب، قصير عمرة بالصحرا شرق عمّان، وجبل القلعة بنص عمّان.",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "dur": 16,
+     "prop": {
+      "kind": "jmap",
+      "pins": [
+       {
+        "lon": 35.44,
+        "lat": 30.33,
+        "e": "🌹",
+        "t": "Petra",
+        "c": "#db2777",
+        "dx": 40
+       },
+       {
+        "lon": 36.58,
+        "lat": 31.8,
+        "e": "🏜️",
+        "t": "Qusayr Amra",
+        "c": "#b45309",
+        "dx": 40
+       },
+       {
+        "lon": 35.93,
+        "lat": 31.95,
+        "e": "🏰",
+        "t": "the Amman Citadel",
+        "c": "#2563eb",
+        "dx": -40,
+        "dy": -20
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u7-04-jordan-02"
+    },
+    {
+     "set": "road",
+     "who": "teacher",
+     "say": "البتراء من أقدم مدن العالم، الناس نحتوا بناياتها بالصخر، ولونها أحمر وزهري، فاسمها المدينة الورديّة، وهي من عجائب الدنيا السبع الجديدة. قصير عمرة قصر من حجر بالصحرا، مشهور برسومات ملوّنة عالحيطان. وبجبل القلعة بتشوف إيد حجر كبيرة من تمثال قديم.",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "dur": 26,
+     "stop": {
+      "type": "choice",
+      "prompt": "Where can you see colourful paintings on old walls?",
+      "options": [
+       {
+        "text": "Qusayr Amra"
+       },
+       {
+        "text": "Queen Alia Airport"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-hs4-s1"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🌹",
+        "t": "Petra",
+        "s": "the Red Rose City"
+       },
+       {
+        "e": "🏜️",
+        "t": "Qusayr Amra",
+        "s": "colourful wall paintings"
+       },
+       {
+        "e": "✋",
+        "t": "the Amman Citadel",
+        "s": "a big stone hand"
+       }
+      ],
+      "cols": 3,
+      "title": "historic places in Jordan"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u7-04-jordan-03"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "وصلنا البتراء! الصخر أحمر وزهري. بدّي أكتب كل شي بدفتر يوميّاتي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📔",
+      "t": "my diary"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u7-04-jordan-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "في ورشة تنقيب للأولاد! بدّكم تجرّبوا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u7-04-jordan-05"
+    },
+    {
+     "set": "street",
+     "who": "teacher",
+     "say": "سامي سأل عالمة الآثار: شو لازم أعمل؟ What should I do?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "Should I run in the museum?",
+      "options": [
+       {
+        "text": "No, you shouldn't."
+       },
+       {
+        "text": "Yes, you should run."
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-hs4-s2"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "What should I do?"
+       },
+       {
+        "e": "🧑‍🔬",
+        "t": "You should wear old clothes. You should use a small brush.",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "Should I dig quickly?"
+       },
+       {
+        "e": "🧑‍🔬",
+        "t": "No, you shouldn't! You should dig slowly and carefully.",
+        "r": true
+       }
+      ],
+      "title": "What should I do?"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u7-04-jordan-06"
+    },
+    {
+     "set": "street",
+     "who": "teacher",
+     "say": "should يعني الأحسن تعمل، و shouldn't يعني الأحسن ما تعمل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 18,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "You should wear a hat in the sun.",
+        "hl": [
+         "should"
+        ],
+        "m": "عليكَ أن تلبسَ قبّعةً في الشمس.",
+        "e": "🧢"
+       },
+       {
+        "t": "You shouldn't touch old paintings.",
+        "hl": [
+         "shouldn't"
+        ],
+        "m": "لا ينبغي أن تلمسَ الرسوماتِ القديمة.",
+        "e": "🖼️"
+       },
+       {
+        "t": "Should I bring water? Yes, you should.",
+        "hl": [
+         "Should",
+         "should."
+        ],
+        "m": "هل أُحضرُ ماءً؟ نعم.",
+        "e": "💧"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u7-04-jordan-07"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "لقيت قطعة فخّار صغيرة! Slowly and carefully!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏺",
+      "t": "a small piece"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u7-04-jordan-08"
+    },
+    {
+     "set": "street",
+     "who": "teacher",
+     "say": "دفتر يوميّات ليان: بتكتب اليوم، وشو عملت بالماضي، وبتستعمل صفات بتوصف شعورها، عشان كتابتها تصير أحلى.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "In a diary, we use adjectives to …",
+      "options": [
+       {
+        "text": "show how we feel"
+       },
+       {
+        "text": "count numbers"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-hs4-s3"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Friday: Today we visited Petra. It was amazing!",
+        "hl": [
+         "visited",
+         "amazing!"
+        ],
+        "m": "الجمعة: زُرنا البتراءَ اليوم. كانت مدهشة!",
+        "e": "📔"
+       },
+       {
+        "t": "The buildings were huge and beautiful.",
+        "hl": [
+         "huge",
+         "beautiful."
+        ],
+        "m": "كانتِ البناياتُ ضخمةً وجميلة.",
+        "e": "🌹"
+       },
+       {
+        "t": "I was tired but very happy.",
+        "hl": [
+         "tired",
+         "happy."
+        ],
+        "m": "كنتُ متعبةً لكن سعيدةً جدّاً.",
+        "e": "😊"
+       }
+      ],
+      "title": "my diary"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u7-04-jordan-09"
+    },
+    {
+     "set": "road",
+     "who": "girl",
+     "say": "My diary: Friday was the best day!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📔",
+      "t": "the best day!"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u7-04-jordan-10"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "تاريخ الأردن",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "People have lived in Jordan for a long time!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-english-t2-u7-04-jordan-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "The Nabataeans built Petra!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏜️",
+      "t": "Petra"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-english-t2-u7-04-jordan-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "And the Romans built Jerash!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g4-english-t2-u7-04-jordan-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بنى البتراء؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "Who built Petra?",
+      "options": [
+       {
+        "text": "The Nabataeans"
+       },
+       {
+        "text": "The Romans"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-englisht2-u7-04-jordan-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-english-t2-u7-04-jordan-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تاريخ عظيم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-english-t2-u7-04-jordan-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "id": "g4en2-hs4-p1",
+    "prompt": "Match the place.",
+    "pairs": [
+     [
+      "🌹 Petra",
+      "the Red Rose City"
+     ],
+     [
+      "🏜️ Qusayr Amra",
+      "paintings on the walls"
+     ],
+     [
+      "✋ the Amman Citadel",
+      "a big stone hand"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g4en2-hs4-p2",
+    "prompt": "Choose the word.",
+    "sentence": "You ___ work slowly and carefully.",
+    "options": [
+     "should",
+     "shouldn't"
+    ],
+    "answer": 0
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Which city is called the 'Red Rose City'?",
+    "options": [
+     {
+      "text": "Petra"
+     },
+     {
+      "text": "Amman"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-hs4-rose"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Qusayr 'Amra is famous for …",
+    "options": [
+     {
+      "text": "colourful paintings on the walls"
+     },
+     {
+      "text": "a big airport"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-hs4-frescoes"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Where can you see a big hand from a Roman statue?",
+    "options": [
+     {
+      "text": "the Amman Citadel"
+     },
+     {
+      "text": "Petra"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-hs4-hand"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Should I work quickly?",
+    "options": [
+     {
+      "text": "No, you shouldn't. You should work slowly and carefully."
+     },
+     {
+      "text": "Yes, you should run."
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-hs4-quickly"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: What should I do?",
+   "say": "You're crossing the road. What should you do? What shouldn't you do?",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Oops! Try again.",
+    "stop": "You should stop before you cross.",
+    "look": "You should look both ways.",
+    "hand": "You should hold an adult's hand.",
+    "run": "You shouldn't run across the road.",
+    "phone": "You shouldn't play on your phone when you cross."
+   },
+   "tasks": [
+    {
+     "id": "should",
+     "t": "You should …"
+    },
+    {
+     "id": "shouldnt",
+     "t": "You shouldn't …"
+    }
+   ],
+   "bins": [
+    {
+     "id": "should",
+     "e": "👍",
+     "t": "You should …"
+    },
+    {
+     "id": "shouldnt",
+     "e": "👎",
+     "t": "You shouldn't …"
+    }
+   ],
+   "items": [
+    {
+     "id": "stop",
+     "e": "🛑",
+     "t": "stop before you cross",
+     "bin": "should"
+    },
+    {
+     "id": "look",
+     "e": "👀",
+     "t": "look both ways",
+     "bin": "should"
+    },
+    {
+     "id": "hand",
+     "e": "🤝",
+     "t": "hold an adult's hand",
+     "bin": "should"
+    },
+    {
+     "id": "run",
+     "e": "🏃",
+     "t": "run across the road",
+     "bin": "shouldnt"
+    },
+    {
+     "id": "phone",
+     "e": "📱",
+     "t": "play on your phone",
+     "bin": "shouldnt"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g4-english-t2-u7-04-jordan-pop0",
+    "rounds": [
+     {
+      "q": "Which city is called the 'Red Rose City'?",
+      "options": [
+       "Petra",
+       "Amman"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Where can you see a big hand from a Roman statue?",
+      "options": [
+       "the Amman Citadel",
+       "Petra"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Petra is one of the New Seven … of the World.",
+      "options": [
+       "Wonders",
+       "Cities"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Qusayr 'Amra is a stone …",
+      "options": [
+       "castle",
+       "airport"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What does Layan write in?",
+      "options": [
+       "her diary",
+       "a map"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g4-english-t2-u7-04-jordan-memory1",
+    "pairs": [
+     [
+      "🌹 Petra",
+      "the Red Rose City"
+     ],
+     [
+      "🏜️ Qusayr Amra",
+      "paintings on the walls"
+     ],
+     [
+      "✋ the Amman Citadel",
+      "a big stone hand"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: The history of Jordan · You should …",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "Petra is one of the New Seven … of the World.",
+     "options": [
+      {
+       "text": "Wonders"
+      },
+      {
+       "text": "Cities"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-hs4-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "Qusayr 'Amra is a stone …",
+     "options": [
+      {
+       "text": "castle"
+      },
+      {
+       "text": "airport"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-hs4-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "What should I do?",
+     "options": [
+      {
+       "text": "You should wear old clothes."
+      },
+      {
+       "text": "You should a brush."
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-hs4-quiz-3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "You should work slowly and carefully.",
+     "answer": true,
+     "id": "g4en2-hs4-quiz-5"
+    },
+    {
+     "type": "choice",
+     "prompt": "What does Layan write in?",
+     "options": [
+      {
+       "text": "her diary"
+      },
+      {
+       "text": "a map"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-hs4-qz6"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

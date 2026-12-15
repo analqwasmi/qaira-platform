@@ -1,0 +1,1015 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يوضّح حقّه في اللعب وفوائده.",
+  "يميّز أماكن اللعب الآمنة من الخطرة.",
+  "يلتزم بآداب اللعب وتنظيم الوقت."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! سامي بدّه يلعب طابة بالشارع… يلّا نعرف وين وكيف نلعب بأمان!",
+   "title": "حَقِّي فِي اللَّعِبِ",
+   "emoji": "⚽",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: طابةُ الشارع",
+   "shots": [
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "ماما، الولاد بيلعبوا طابة بالشارع! بنزل معهم؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "⚽",
+      "t": "كرةٌ في الشارع"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-04-play-01"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "لأ يا حبيبي! الشارع فيه سيّارات مسرعة. اللعب حقّك، بس بمكان آمن.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-04-play-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وجنب بيتنا عمارة عم يبنوها، وفي ولاد بيلعبوا هناك كمان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏗️",
+      "t": "مكانُ بناء"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-04-play-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "مكان البناء خطر: فيه حجارة وآلات تقيلة. يلّا، منروح عالحديقة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "مكانٌ آمنٌ للّعب:",
+      "options": [
+       {
+        "text": "الحديقة"
+       },
+       {
+        "text": "مكانُ البناء"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ss1-pl-f1"
+     },
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-04-play-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "منلعب بالأماكن الآمنة: الحديقة، وساحة المدرسة، والنادي الرياضي. ومنبعد عن الشارع وأماكن البناء.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "✅",
+        "t": "مكانٌ آمن"
+       },
+       {
+        "e": "⚠️",
+        "t": "مكانٌ خطر"
+       }
+      ],
+      "items": [
+       {
+        "e": "🛝",
+        "t": "الحديقةُ العامّة",
+        "b": 0
+       },
+       {
+        "e": "🚗",
+        "t": "الشارع",
+        "b": 1
+       },
+       {
+        "e": "🏫",
+        "t": "ساحةُ المدرسة",
+        "b": 0
+       },
+       {
+        "e": "🏗️",
+        "t": "مكانُ البناء",
+        "b": 1
+       },
+       {
+        "e": "🏟️",
+        "t": "النادي الرياضيّ",
+        "b": 0
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-04-play-05"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "يا سلام! ركضت كتير، وحاسس جسمي قوي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-04-play-06"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "اللعب نشاط ممتع: بيقوّي الجسم، وبينمّي التفكير، وبيعلّمنا نتعاون مع غيرنا، وبيفرّحنا. عشان هيك هو حقّ للطفل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "اللعبُ…",
+      "options": [
+       {
+        "text": "يقوّي جسمي، وينمّي تفكيري"
+       },
+       {
+        "text": "يضعفُني"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ss1-pl-f2"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "💪",
+        "t": "يقوّي الجسم"
+       },
+       {
+        "e": "🧠",
+        "t": "ينمّي التفكير"
+       },
+       {
+        "e": "🤝",
+        "t": "يعلّمُنا التعاون"
+       },
+       {
+        "e": "😊",
+        "t": "يسعدُنا"
+       }
+      ],
+      "cols": 4,
+      "title": "فوائدُ اللعب"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-04-play-07"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "بدّي ألعب كمان! بس سامي ما بيعطيني الطابة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-04-play-08"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "للّعب آداب: منشارك أصحابنا، ومنستنّى دورنا، ومنتقبّل الخسارة. وما مندفش حدا، وما منزعل إذا خسرنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "في اللعب:",
+      "options": [
+       {
+        "text": "أنتظرُ دوري"
+       },
+       {
+        "text": "أدفعُ أصدقائي"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ss1-pl-f3"
+     },
+     "prop": {
+      "kind": "do",
+      "items": [
+       {
+        "e": "🤝",
+        "t": "أشاركُ أصدقائي",
+        "ok": true
+       },
+       {
+        "e": "⏳",
+        "t": "أنتظرُ دوري",
+        "ok": true
+       },
+       {
+        "e": "🙂",
+        "t": "أتقبّلُ الخسارة",
+        "ok": true
+       },
+       {
+        "e": "👐",
+        "t": "أدفعُ أصدقائي",
+        "ok": false
+       },
+       {
+        "e": "😠",
+        "t": "أغضبُ إذا خسرت",
+        "ok": false
+       }
+      ],
+      "title": "آدابُ اللعب"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-04-play-09"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "تفضّلي يا ليان، دورك! وإذا خسرنا، عادي، منلعب مرّة تانية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "wave",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-04-play-10"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "رجعتوا! هلّق وقت الدراسة، وبعدها شوي لعب، بس مش ساعات عالألعاب الإلكترونيّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "⏰",
+      "t": "أدرسُ أوّلاً، ثمّ ألعب"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "متى ألعب؟",
+      "options": [
+       {
+        "text": "بعدَ أن أنهيَ واجباتي"
+       },
+       {
+        "text": "بدلَ أن أدرس"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ss1-play-time"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-04-play-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ملخّص درسنا: اللعب حقّ للطفل، بينمّي جسمه وعقله وبيسعده. بلعب بمكان آمن، وبشارك وبستنّى دوري، وبنظّم وقتي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "اللعبُ حقٌّ للطفل: يقوّي الجسمَ وينمّي التفكير",
+       "ألعبُ في الحديقةِ وساحةِ المدرسةِ والنادي",
+       "أشاركُ، وأنتظرُ دوري، وأتقبّلُ الخسارة، وأنظّمُ وقتي"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-04-play-12"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "مِس، بالفرصة رح نلعب الحجلة كلّنا، كل واحد بدوره!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-04-play-13"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "الجمعة بالحديقة",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "يلّا العبوا! بس بأمان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-social-t1-u2-04-play-01"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "بنلعب طابة بالملعب، مش بالشارع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⚽",
+      "t": "حقّي في اللعب"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-social-t1-u2-04-play-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "واللعب بيقوّي جسمنا وبينمّي تفكيرنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g2-social-t1-u2-04-play-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "شو فايدة اللعب؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ما فائدةُ اللعب؟",
+      "options": [
+       {
+        "text": "يقوّي الجسمَ والتفكير"
+       },
+       {
+        "text": "لا فائدة"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-socialt1-u2-04-play-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g2-social-t1-u2-04-play-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "يوم حلو!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g2-social-t1-u2-04-play-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g2ss1-pl-p1",
+    "prompt": "ألعبُ بالألعابِ الإلكترونيّةِ ساعاتٍ طويلة.",
+    "answer": false
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "خسرَ فريقي في اللعب. ماذا أفعل؟",
+    "options": [
+     {
+      "text": "أتقبّلُ الخسارة، وأهنّئُ الفائز"
+     },
+     {
+      "text": "أغضبُ وأتركُ اللعب"
+     }
+    ],
+    "answer": 0,
+    "id": "g2ss1-pl-p2"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "نشاطي: أين ألعبُ بأمان؟",
+   "say": "اسحبْ كلَّ مكان: هل هو مكانٌ آمنٌ للّعب، أم مكانٌ خطر؟",
+   "msgs": {
+    "ok": "أحسنت! مكانُها صحيح.",
+    "no": "فكّرْ مرّةً أخرى، وجرّبْ مكاناً آخر.",
+    "park": "الحديقةُ العامّةُ مكانٌ آمنٌ للّعب.",
+    "yard": "ساحةُ المدرسةِ مكانٌ آمنٌ للّعب.",
+    "street": "الشارعُ مكانٌ خطر، فيه سيّاراتٌ مسرعة.",
+    "build": "مكانُ البناءِ خطر، فيه حجارةٌ وآلاتٌ ثقيلة.",
+    "club": "النادي الرياضيُّ مكانٌ آمنٌ للّعب."
+   },
+   "tasks": [
+    {
+     "id": "safe",
+     "t": "مكان آمن"
+    },
+    {
+     "id": "risk",
+     "t": "مكان خطر"
+    }
+   ],
+   "bins": [
+    {
+     "id": "safe",
+     "e": "✅",
+     "t": "مكان آمن"
+    },
+    {
+     "id": "risk",
+     "e": "⛔",
+     "t": "مكان خطر"
+    }
+   ],
+   "items": [
+    {
+     "id": "park",
+     "e": "🛝",
+     "t": "الحديقة العامّة",
+     "bin": "safe"
+    },
+    {
+     "id": "yard",
+     "e": "🏫",
+     "t": "ساحة المدرسة",
+     "bin": "safe"
+    },
+    {
+     "id": "street",
+     "e": "🚗",
+     "t": "الشارع",
+     "bin": "risk"
+    },
+    {
+     "id": "build",
+     "e": "🏗️",
+     "t": "مكان البناء",
+     "bin": "risk"
+    },
+    {
+     "id": "club",
+     "e": "⚽",
+     "t": "النادي الرياضيّ",
+     "bin": "safe"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ألعبُ الكرةَ في…",
+    "options": [
+     {
+      "emoji": "🏞️",
+      "text": "الْحَدِيقَةِ"
+     },
+     {
+      "emoji": "🛣️",
+      "text": "الشَّارِعِ"
+     }
+    ],
+    "answer": 0,
+    "id": "g2ss1-play-where"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "أنتظرُ دوري في اللعب",
+    "answer": true,
+    "id": "g2ss1-play-turn"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g2-social-t1-u2-04-play-pop0",
+    "rounds": [
+     {
+      "q": "ألعبُ الكرةَ في…",
+      "options": [
+       "🏞️ الْحَدِيقَةِ",
+       "🛣️ الشَّارِعِ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "مكانٌ آمنٌ للّعب:",
+      "options": [
+       "الْحَدِيقَةُ",
+       "الشَّارِعُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "اللعبُ…",
+      "options": [
+       "يُقَوِّي جِسْمِي",
+       "يُضْعِفُنِي"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ألعبُ بعدَ أن…",
+      "options": [
+       "أُنْهِيَ وَاجِبَاتِي",
+       "أَتْرُكَ دُرُوسِي"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g2-social-t1-u2-04-play-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "أنتظرُ دوري في اللعب",
+      "b": 0
+     },
+     {
+      "t": "ألعبُ بالألعابِ الإلكترونيّةِ ساعاتٍ طويلة.",
+      "b": 1
+     },
+     {
+      "t": "اللعبُ حقٌّ من حقوقِ الطفل",
+      "b": 0
+     },
+     {
+      "t": "ألعبُ في أماكنِ البناء",
+      "b": 1
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: حقي في اللعب",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "مكانٌ آمنٌ للّعب:",
+     "options": [
+      {
+       "text": "الْحَدِيقَةُ"
+      },
+      {
+       "text": "الشَّارِعُ"
+      }
+     ],
+     "answer": 0,
+     "id": "g2ss1-play-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "اللعبُ…",
+     "options": [
+      {
+       "text": "يُقَوِّي جِسْمِي"
+      },
+      {
+       "text": "يُضْعِفُنِي"
+      }
+     ],
+     "answer": 0,
+     "id": "g2ss1-play-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "ألعبُ بعدَ أن…",
+     "options": [
+      {
+       "text": "أُنْهِيَ وَاجِبَاتِي"
+      },
+      {
+       "text": "أَتْرُكَ دُرُوسِي"
+      }
+     ],
+     "answer": 0,
+     "id": "g2ss1-play-quiz-3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "اللعبُ حقٌّ من حقوقِ الطفل",
+     "answer": true,
+     "id": "g2ss1-play-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "ألعبُ في أماكنِ البناء",
+     "answer": false,
+     "id": "g2ss1-play-quiz-5"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

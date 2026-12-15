@@ -1,0 +1,1014 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يقرأ الحديث الشريف قراءة سليمة ويحفظه.",
+  "يتعرّف آداب الاستئذان: أستأذن، أذكر اسمي، أدخل إن أُذن لي، أرجع إن لم يؤذن لي.",
+  "يحرص على آداب الاستئذان داخل منزله وخارجه."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! سمعت حدا بيدقّ الباب؟ وإنت لمّا بدّك تدخل غرفة أمّك وأبوك، شو بتعمل قبل؟ يلّا نتعلّم آداب الاستئذان!",
+   "title": "آدَابُ الِاسْتِئْذَانِ",
+   "emoji": "🚪",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: البابُ المفتوح",
+   "shots": [
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "ماما! ماما! شوفي رسمتي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🚪",
+      "t": "البابُ المفتوح"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u4-02-istidhan-01"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "سامي حبيبي، الباب كان مفتوح، بس لازم تستأذن قبل ما تفوت.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u4-02-istidhan-02"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "حتّى لو الباب مفتوح؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u4-02-istidhan-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "أيوه. منطقّ الباب بهدوء، ومنستأذن.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "cheer"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✋",
+      "t": "أستأذنُ حتّى لو كانَ البابُ مفتوحاً"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "وجدتُ بابَ غرفةِ والديَّ مفتوحاً. ماذا أفعل؟",
+      "options": [
+       {
+        "text": "أطرقُ وأستأذنُ قبلَ الدخول"
+       },
+       {
+        "text": "أدخلُ راكضاً"
+       }
+      ],
+      "answer": 0,
+      "id": "g1is1-istidhan-f1"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u4-02-istidhan-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "النبي صلّى الله عليه وسلّم قال: الاستئذان ثلاث، فإن أُذن لك وإلّا فارجع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 9,
+     "prop": {
+      "kind": "hadith",
+      "text": "الاسْتِئْذَانُ ثَلَاثٌ، فَإِنْ أُذِنَ لَكَ وَإِلَّا فَارْجِعْ",
+      "src": "رواه مسلم",
+      "hl": [
+       "ثَلَاثٌ",
+       "فَارْجِعْ"
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u4-02-istidhan-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الاستئذان يعني نطلب الإذن بالدخول. وأُذن لك يعني سمحولك.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 8,
+     "stop": {
+      "type": "choice",
+      "prompt": "معنى «الاستئذان»:",
+      "options": [
+       {
+        "text": "طلبُ الإذنِ بالدخول"
+       },
+       {
+        "text": "الخروجُ من البيت"
+       }
+      ],
+      "answer": 0,
+      "id": "g1is1-istidhan-f2"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🙋",
+        "t": "الاستئذان",
+        "s": "طلبُ الإذنِ بالدخول"
+       },
+       {
+        "e": "✅",
+        "t": "أُذِنَ لك",
+        "s": "سُمحَ لك"
+       }
+      ],
+      "cols": 2,
+      "title": "معاني الكلمات"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u4-02-istidhan-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منطقّ الباب بهدوء ومنستأذن. إذا ما حدا ردّ، منستنّى شوي ومنرجع منستأذن، لحدّ تلات مرّات. إذا سمحولنا منفوت، وإذا لا، منرجع وما منزعل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 15,
+     "stop": {
+      "type": "choice",
+      "prompt": "كم مرّةً أستأذن؟",
+      "options": [
+       {
+        "text": "ثلاثَ مرّات"
+       },
+       {
+        "text": "مرّةً واحدةً فقط"
+       }
+      ],
+      "answer": 0,
+      "id": "g1is1-istidhan-f3"
+     },
+     "prop": {
+      "kind": "path",
+      "items": [
+       {
+        "e": "🚪",
+        "t": "أطرقُ البابَ بهدوء"
+       },
+       {
+        "e": "⏳",
+        "t": "أنتظرُ وقتاً مناسباً"
+       },
+       {
+        "e": "3️⃣",
+        "t": "أستأذنُ ثلاثَ مرّات"
+       },
+       {
+        "e": "✅",
+        "t": "أدخلُ إنْ أُذِنَ لي"
+       },
+       {
+        "e": "↩️",
+        "t": "أرجعُ ولا أغضب"
+       }
+      ],
+      "title": "آدابُ الاستئذان"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u4-02-istidhan-07"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "مِس، بقدر أفوت؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏫",
+      "t": "أستأذنُ معلّمتي قبلَ دخولِ الصفّ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u4-02-istidhan-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تفضّلي يا ليان! ولو حدا سألك: مين عالباب؟ شو بتقولي؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u4-02-istidhan-09"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "بقول اسمي: أنا ليان. مش بس: أنا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🙋",
+      "t": "أذكرُ اسمي: أنا ليان"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "سُئلتُ: مَن بالباب؟ أقول:",
+      "options": [
+       {
+        "text": "أنا ليان"
+       },
+       {
+        "text": "أنا، فقط"
+       }
+      ],
+      "answer": 0,
+      "id": "g1is1-istidhan-f4"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u4-02-istidhan-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو! وقبل ما نزور حدا، منستأذن بالتلفون.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📱",
+      "t": "أستأذنُ بالهاتفِ قبلَ الزيارة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u4-02-istidhan-11"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "طقّ طقّ… ماما، أنا سامي. بقدر أفوت؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u4-02-istidhan-12"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "تفضّل يا حبيبي! هيك الأدب، وهيك بيحترمك الناس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "cheer"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💚",
+      "t": "أحصلُ على احترامِ الآخرين"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u4-02-istidhan-13"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "صحن الجيران",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "بدّنا نرجّع صحن الجيران.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t1-u4-02-istidhan-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "بطقّ الباب، وبحكي: أنا يزن.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚪",
+      "t": "أَسْتَأْذِنُ وَأَذْكُرُ اسْمي"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t1-u4-02-istidhan-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "وإذا ما ردّوا، منرجع ومنيجي بعدين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t1-u4-02-istidhan-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "شو منعمل إذا ما أذنولنا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا نفعلُ إذا لم يُؤذَنْ لنا؟",
+      "options": [
+       {
+        "text": "نرجعُ بهدوء"
+       },
+       {
+        "text": "ندخلُ وحدَنا"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-islamict1-u4-02-istidhan-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t1-u4-02-istidhan-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "برافو! هاد أدب الاستئذان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t1-u4-02-istidhan-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "استأذنتُ ثلاثَ مرّاتٍ ولم يُؤذنْ لي. ماذا أفعل؟",
+    "options": [
+     {
+      "text": "أرجعُ ولا أغضب"
+     },
+     {
+      "text": "أدخلُ دونَ إذن"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is1-istidhan-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1is1-istidhan-p2",
+    "prompt": "أستأذنُ معلّمتي قبلَ دخولِ الصفّ",
+    "answer": true
+   }
+  },
+  {
+   "type": "say",
+   "text": "قالَ رسولُ اللهِ ﷺ: «الاستئذانُ ثلاث، فإنْ أُذِنَ لكَ وإلّا فارجعْ». (رواه مسلم)",
+   "title": "الْحَدِيثُ الشَّرِيفُ",
+   "emoji": "📜"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "وجدتُ بابَ غرفةِ والديَّ مفتوحاً، ماذا أفعل؟",
+    "options": [
+     {
+      "text": "أَسْتَأْذِنُ قَبْلَ الدُّخُولِ"
+     },
+     {
+      "text": "أَدْخُلُ فَوْرًا"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is1-istidhan-open"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "سُئلتُ: مَن بالباب؟ ماذا أجيب؟",
+    "options": [
+     {
+      "text": "أَذْكُرُ اسْمِي: أَنَا أَحْمَدُ"
+     },
+     {
+      "text": "أَقُولُ: أَنَا، فَقَطْ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is1-istidhan-who"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "كم مرّةً أستأذن؟",
+    "options": [
+     {
+      "text": "ثَلَاثَ مَرَّاتٍ"
+     },
+     {
+      "text": "عَشْرَ مَرَّاتٍ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is1-istidhan-times"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "نشاطي: عندَ الباب",
+   "say": "اسحبْ كلَّ تصرّفٍ إلى مكانِه: سلوكٌ صحيح، أم سلوكٌ غيرُ صحيح؟",
+   "msgs": {
+    "ok": "أحسنت! مكانُها صحيح.",
+    "no": "فكّرْ مرّةً أخرى، وجرّبْ مكاناً آخر.",
+    "knock": "أحسنت! نطرقُ البابَ بهدوء.",
+    "name": "أحسنت! نذكرُ أسماءَنا عندَ الاستئذان.",
+    "back": "أحسنت! هكذا علّمَنا رسولُ اللهِ ﷺ: وإلّا فارجعْ.",
+    "ring": "ننتظرُ وقتاً مناسباً بينَ كلِّ مرّةٍ وأخرى.",
+    "angry": "لا نغضب، بل نرجعُ بهدوء."
+   },
+   "tasks": [
+    {
+     "id": "good",
+     "t": "سُلُوكٌ صَحِيحٌ"
+    },
+    {
+     "id": "bad",
+     "t": "سُلُوكٌ غَيْرُ صَحِيحٍ"
+    }
+   ],
+   "bins": [
+    {
+     "id": "good",
+     "e": "😊",
+     "t": "سُلُوكٌ صَحِيحٌ"
+    },
+    {
+     "id": "bad",
+     "e": "☹️",
+     "t": "سُلُوكٌ غَيْرُ صَحِيحٍ"
+    }
+   ],
+   "items": [
+    {
+     "id": "knock",
+     "e": "🚪",
+     "t": "أَطْرُقُ الْبَابَ بِهُدُوءٍ",
+     "bin": "good"
+    },
+    {
+     "id": "name",
+     "e": "🙋",
+     "t": "أَقُولُ: أَنَا أَحْمَدُ",
+     "bin": "good"
+    },
+    {
+     "id": "back",
+     "e": "↩️",
+     "t": "أَرْجِعُ إِذَا لَمْ يُفْتَحْ لِي",
+     "bin": "good"
+    },
+    {
+     "id": "ring",
+     "e": "🔔",
+     "t": "أَقْرَعُ الْجَرَسَ مَرَّاتٍ مُتَتَالِيَةً",
+     "bin": "bad"
+    },
+    {
+     "id": "angry",
+     "e": "😠",
+     "t": "أَغْضَبُ إِذَا لَمْ يُؤْذَنْ لِي",
+     "bin": "bad"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّبْ كلماتِ الحديثِ الشريف",
+    "items": [
+     "الِاسْتِئْذَانُ ثَلَاثٌ",
+     "فَإِنْ أُذِنَ لَكَ",
+     "وَإِلَّا فَارْجِعْ"
+    ],
+    "id": "g1is1-istidhan-hadith"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-islamic-t1-u4-02-istidhan-pop0",
+    "rounds": [
+     {
+      "q": "استأذنتُ ثلاثَ مرّاتٍ ولم يُؤذنْ لي. ماذا أفعل؟",
+      "options": [
+       "أرجعُ ولا أغضب",
+       "أدخلُ دونَ إذن"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "كم مرّةً أستأذن؟",
+      "options": [
+       "ثَلَاثَ مَرَّاتٍ",
+       "عَشْرَ مَرَّاتٍ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "أستأذنُ…",
+      "options": [
+       "ثَلَاثَ مَرَّاتٍ",
+       "مَرَّةً وَاحِدَةً فَقَطْ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "إذا لم يُؤذنْ لي…",
+      "options": [
+       "أَرْجِعُ",
+       "أَدْخُلُ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-islamic-t1-u4-02-istidhan-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "أستأذنُ معلّمتي قبلَ دخولِ الصفّ",
+      "b": 0
+     },
+     {
+      "t": "عندما يُسألُ: مَن بالباب؟ أقول: أنا، فقط",
+      "b": 1
+     },
+     {
+      "t": "أستأذنُ قبلَ الدخولِ إلى غرفةِ والديّ",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: الحديث الشريف",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "الاستئذانُ هو:",
+     "options": [
+      {
+       "text": "طَلَبُ الْإِذْنِ بِالدُّخُولِ"
+      },
+      {
+       "text": "الْخُرُوجُ مِنَ الْبَيْتِ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1is1-istidhan-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "أستأذنُ…",
+     "options": [
+      {
+       "text": "ثَلَاثَ مَرَّاتٍ"
+      },
+      {
+       "text": "مَرَّةً وَاحِدَةً فَقَطْ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1is1-istidhan-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "إذا لم يُؤذنْ لي…",
+     "options": [
+      {
+       "text": "أَرْجِعُ"
+      },
+      {
+       "text": "أَدْخُلُ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1is1-istidhan-quiz-3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "أستأذنُ قبلَ الدخولِ إلى غرفةِ والديّ",
+     "answer": true,
+     "id": "g1is1-istidhan-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "عندما يُسألُ: مَن بالباب؟ أقول: أنا، فقط",
+     "answer": false,
+     "id": "g1is1-istidhan-quiz-5"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

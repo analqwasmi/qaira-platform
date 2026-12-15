@@ -1,0 +1,1079 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يقرأ الحديث الشريف قراءة سليمة ويحفظه.",
+  "يبيّن آداب الطعام: التسمية، والأكل باليمين، والأكل ممّا يليه.",
+  "يلتزم بآداب الطعام اقتداءً بسيّدنا رسول الله ﷺ."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! عيلة أحمد قاعدين على السفرة. أحمد مدّ إيده وبلّش ياكل… بس أبوه ذكّره بإشي مهم. شو هو؟",
+   "title": "آدَابُ الطَّعَامِ",
+   "emoji": "🍽️",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: غداءُ الجمعة",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "يلّا يا ولاد، الغدا جاهز!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "hold"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🍽️",
+      "t": "غداءُ الجمعة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u3-03-food-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "واو! بدّي من الصحن اللي قدّام ليان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u3-03-food-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "سامي! إيدك مش مغسولة، وعم تاكل من قدّامي بإيدك الشمال!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u3-03-food-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "يا سامي، الأكل نعمة من الله. والنبي صلّى الله عليه وسلّم علّمنا آداب الطعام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u3-03-food-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "قال لولد صغير: يا غلام، سمّ الله، وكل بيمينك، وكل ممّا يليك.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 11,
+     "stop": {
+      "type": "choice",
+      "prompt": "بأيِّ يدٍ آكل؟",
+      "options": [
+       {
+        "text": "اليدِ اليمنى"
+       },
+       {
+        "text": "اليدِ اليسرى"
+       }
+      ],
+      "answer": 0,
+      "id": "g1is1-food-f1"
+     },
+     "prop": {
+      "kind": "hadith",
+      "text": "يَا غُلَامُ، سَمِّ اللهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ",
+      "src": "رواه مسلم",
+      "hl": [
+       "سَمِّ اللهَ",
+       "بِيَمِينِكَ",
+       "مِمَّا يَلِيكَ"
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u3-03-food-05"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "سمّ الله يعني قول بسم الله. وممّا يليك يعني من جهتك، من قدّامك.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 9,
+     "stop": {
+      "type": "choice",
+      "prompt": "معنى «ممّا يليك»:",
+      "options": [
+       {
+        "text": "من جهتِك"
+       },
+       {
+        "text": "من صحنِ أخيك"
+       }
+      ],
+      "answer": 0,
+      "id": "g1is1-food-f2"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🤲",
+        "t": "سمِّ الله",
+        "s": "قلْ: بسمِ الله"
+       },
+       {
+        "e": "🍽️",
+        "t": "ممّا يليك",
+        "s": "من جهتِك"
+       }
+      ],
+      "cols": 2,
+      "title": "معاني الكلمات"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u3-03-food-06"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "آسف! هلّق بغسل إيدي بالمي والصابون.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧼",
+      "t": "أغسلُ يديَّ قبلَ الطعام"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u3-03-food-07"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "يلّا نرتّب: منغسل إيدينا، ومنقول بسم الله، ومناكل باليمين من قدّامنا، وبالآخر منقول الحمد لله.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "path",
+      "items": [
+       {
+        "e": "🧼",
+        "t": "أغسلُ يديّ"
+       },
+       {
+        "e": "🤲",
+        "t": "أقولُ: بسمِ الله"
+       },
+       {
+        "e": "🤚",
+        "t": "آكلُ باليمينِ ممّا يليني"
+       },
+       {
+        "e": "💚",
+        "t": "أقولُ: الحمدُ لله"
+       }
+      ],
+      "title": "آدابُ الطعام"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u3-03-food-08"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "بابا، ولو نسيت أقول بسم الله بالأوّل؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u3-03-food-09"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "بتقولي لمّا تتذكّري: بسم الله في أوّله وآخره.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💡",
+      "t": "بسمِ اللهِ في أوّلِه وآخرِه"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "نسيتُ التسميةَ قبلَ الأكل. ماذا أقول؟",
+      "options": [
+       {
+        "text": "بسمِ اللهِ في أوّلِه وآخرِه"
+       },
+       {
+        "text": "مع السلامة"
+       }
+      ],
+      "answer": 0,
+      "id": "g1is1-food-f3"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u3-03-food-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وغسل الإيدين قبل الأكل بيحمي جسمنا من الأمراض.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🛡️",
+      "t": "أحمي جسمي من الأمراض"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u3-03-food-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين ملتزم بآداب الطعام؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 11,
+     "prop": {
+      "kind": "do",
+      "items": [
+       {
+        "e": "🧼",
+        "t": "أغسلُ يديّ قبلَ الأكل",
+        "ok": true
+       },
+       {
+        "e": "🤚",
+        "t": "آكلُ بيدي اليمنى",
+        "ok": true
+       },
+       {
+        "e": "🍗",
+        "t": "آخذُ الطعامَ من أمامِ أخي",
+        "ok": false
+       },
+       {
+        "e": "🙊",
+        "t": "أنسى التسميةَ ولا أقولُ شيئاً",
+        "ok": false
+       }
+      ],
+      "cols": 2,
+      "title": "على المائدة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u3-03-food-12"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "الحمد لله! أكلت باليمين، ومن قدّامي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "😊",
+      "t": "أقتدي برسولي ﷺ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u3-03-food-13"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "عزومة عند ستّي",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "الأكل جاهز! بس أوّل إشي...",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t1-u3-03-food-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "منغسل إيدينا بالمي والصابون!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧼",
+      "t": "أغسلُ يديّ"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t1-u3-03-food-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ومنقول بسم الله، ومناكل باليمين من قدّامنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t1-u3-03-food-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "بأيّ إيد منوكل؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "بأيِّ يدٍ نأكل؟",
+      "options": [
+       {
+        "text": "باليدِ اليُمنى"
+       },
+       {
+        "text": "باليدِ اليُسرى"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-islamict1-u3-03-food-1"
+     },
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t1-u3-03-food-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "وبالآخر منقول الحمد لله.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t1-u3-03-food-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "معنى «سمِّ الله»:",
+    "options": [
+     {
+      "text": "قلْ: بسمِ الله"
+     },
+     {
+      "text": "قلْ: الحمدُ لله"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is1-food-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1is1-food-p2",
+    "prompt": "آكلُ ممّا يليني",
+    "answer": true
+   }
+  },
+  {
+   "type": "say",
+   "text": "قالَ رسولُ اللهِ ﷺ: «يا غلامُ، سمِّ الله، وكُلْ بيمينِك، وكُلْ ممّا يليك». (رواه مسلم)",
+   "title": "الْحَدِيثُ الشَّرِيفُ",
+   "emoji": "📜"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّبْ كلماتِ الحديثِ الشريف",
+    "items": [
+     "يَا غُلَامُ",
+     "سَمِّ اللهَ",
+     "وَكُلْ بِيَمِينِكَ",
+     "وَكُلْ مِمَّا يَلِيكَ"
+    ],
+    "id": "g1is1-food-hadith"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّبْ آدابَ الطعامِ كما أفعلُها",
+    "items": [
+     "أَغْسِلُ يَدَيَّ",
+     "أَقُولُ: بِسْمِ اللهِ",
+     "آكُلُ بِيَدِي الْيُمْنَى مِمَّا يَلِينِي",
+     "أَقُولُ: الْحَمْدُ لِلَّهِ"
+    ],
+    "id": "g1is1-food-steps"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "نشاطي: على المائدة",
+   "say": "اسحبْ كلَّ تصرّفٍ إلى مكانِه: سلوكٌ صحيح، أم سلوكٌ غيرُ صحيح؟",
+   "msgs": {
+    "ok": "أحسنت! مكانُها صحيح.",
+    "no": "فكّرْ مرّةً أخرى، وجرّبْ مكاناً آخر.",
+    "wash": "أحسنت! نغسلُ أيديَنا قبلَ الطعام.",
+    "right": "أحسنت! نأكلُ باليدِ اليمنى.",
+    "near": "أحسنت! نأكلُ ممّا يلينا.",
+    "far": "نأكلُ ممّا يلينا، لا من أمامِ غيرِنا.",
+    "left": "نأكلُ باليدِ اليمنى كما علّمَنا رسولُ اللهِ ﷺ."
+   },
+   "tasks": [
+    {
+     "id": "good",
+     "t": "سُلُوكٌ صَحِيحٌ"
+    },
+    {
+     "id": "bad",
+     "t": "سُلُوكٌ غَيْرُ صَحِيحٍ"
+    }
+   ],
+   "bins": [
+    {
+     "id": "good",
+     "e": "😊",
+     "t": "سُلُوكٌ صَحِيحٌ"
+    },
+    {
+     "id": "bad",
+     "e": "☹️",
+     "t": "سُلُوكٌ غَيْرُ صَحِيحٍ"
+    }
+   ],
+   "items": [
+    {
+     "id": "wash",
+     "e": "🧼",
+     "t": "أَغْسِلُ يَدَيَّ قَبْلَ الْأَكْلِ",
+     "bin": "good"
+    },
+    {
+     "id": "right",
+     "e": "🤚",
+     "t": "آكُلُ بِيَدِي الْيُمْنَى",
+     "bin": "good"
+    },
+    {
+     "id": "near",
+     "e": "🍽️",
+     "t": "آكُلُ مِنَ الطَّبَقِ الَّذِي أَمَامِي",
+     "bin": "good"
+    },
+    {
+     "id": "far",
+     "e": "🫳",
+     "t": "آخُذُ الطَّعَامَ مِنْ أَمَامِ غَيْرِي",
+     "bin": "bad"
+    },
+    {
+     "id": "left",
+     "e": "✋",
+     "t": "آكُلُ بِيَدِي الْيُسْرَى",
+     "bin": "bad"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "نسيتُ أن أقولَ «بسمِ الله» قبلَ الأكل، فماذا أقول؟",
+    "options": [
+     {
+      "text": "بِسْمِ اللهِ فِي أَوَّلِهِ وَآخِرِهِ"
+     },
+     {
+      "text": "لَا أَقُولُ شَيْئًا"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is1-food-forgot"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ماذا أقولُ عندَ الانتهاءِ من الطعام؟",
+    "options": [
+     {
+      "text": "الْحَمْدُ لِلَّهِ"
+     },
+     {
+      "text": "بِسْمِ اللهِ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is1-food-end"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-islamic-t1-u3-03-food-pop0",
+    "rounds": [
+     {
+      "q": "معنى «سمِّ الله»:",
+      "options": [
+       "قلْ: بسمِ الله",
+       "قلْ: الحمدُ لله"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ماذا أقولُ عندَ الانتهاءِ من الطعام؟",
+      "options": [
+       "الْحَمْدُ لِلَّهِ",
+       "بِسْمِ اللهِ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "قبلَ الأكلِ أقول:",
+      "options": [
+       "بِسْمِ اللهِ",
+       "الْحَمْدُ لِلَّهِ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "آكلُ بيدي…",
+      "options": [
+       "الْيُمْنَى",
+       "الْيُسْرَى"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "معنى «ممّا يليك»:",
+      "options": [
+       "مِنْ جِهَتِكَ",
+       "مِنْ أَمَامِ غَيْرِكَ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-islamic-t1-u3-03-food-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "آكلُ ممّا يليني",
+      "b": 0
+     },
+     {
+      "t": "آخذُ الطعامَ من أمامِ أخي",
+      "b": 1
+     },
+     {
+      "t": "أغسلُ يديَّ قبلَ تناولِ الطعام",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: الحديث الشريف",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "قبلَ الأكلِ أقول:",
+     "options": [
+      {
+       "text": "بِسْمِ اللهِ"
+      },
+      {
+       "text": "الْحَمْدُ لِلَّهِ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1is1-food-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "آكلُ بيدي…",
+     "options": [
+      {
+       "text": "الْيُمْنَى"
+      },
+      {
+       "text": "الْيُسْرَى"
+      }
+     ],
+     "answer": 0,
+     "id": "g1is1-food-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "معنى «ممّا يليك»:",
+     "options": [
+      {
+       "text": "مِنْ جِهَتِكَ"
+      },
+      {
+       "text": "مِنْ أَمَامِ غَيْرِكَ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1is1-food-quiz-3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "أغسلُ يديَّ قبلَ تناولِ الطعام",
+     "answer": true,
+     "id": "g1is1-food-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "آخذُ الطعامَ من أمامِ أخي",
+     "answer": false,
+     "id": "g1is1-food-quiz-5"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

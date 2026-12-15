@@ -17,176 +17,943 @@
    "audio": "/lessons/1-arabic/g1t1/a2248.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: حرف الشين",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: طباشيرُ الحديقة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "حرف الشين",
-     "say": "يلّا نتفرّج! هاد فيديو عن حرف الشين.",
-     "emoji": "🎬",
-     "dialect": "jo",
-     "audio": "/lessons/1-arabic/g1t1/a2249.mp3"
-    },
-    {
-     "kind": "letter",
-     "letter": "ش",
-     "forms": [
-      "ش",
-      "شـ"
-     ],
-     "say": "هذا حرفُ الشين. لهُ شكلانِ اثنان.",
-     "dur": 5.5,
-     "audio": "/lessons/1-arabic/g1t1/a2250.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
+     "set": "park",
+     "who": "dad",
+     "say": "شو حلو الجوّ! الشمس طالعة، والعشب أخضر.",
+     "cast": [
       {
-       "text": "شَ"
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "text": "شُ"
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
       },
       {
-       "text": "شِ"
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
       }
      ],
-     "say": "شَ، شُ، شِ. حرفُ الشين معَ الفتحةِ والضمّةِ والكسرة.",
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "☀️",
+        "t": "شَمْسٌ"
+       },
+       {
+        "e": "🌿",
+        "t": "عُشْبٌ"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u4-05-shin-01"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "وأنا جبت طباشير! بدّي أرسم شجرة على الرصيف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🖍️",
+      "t": "طَبَاشِيرُ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u4-05-shin-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "شمس، عشب، شجرة، طباشير... كلّهم فيهم صوت: شْ شْ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u4-05-shin-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "صح! هذا حرف الشين. إله شكلين اثنين: ش، وشـ. اسمعوه: شَمْسٌ، عُشْبٌ، رِيشٌ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "naskh",
+      "words": [
+       "شَمْسٌ",
+       "عُشْبٌ",
+       "رِيشٌ"
+      ],
+      "title": "حَرْفُ الشِّينِ",
+      "letter": "ش شـ"
+     },
+     "dialect": "jo",
+     "dur": 12,
+     "id": "fm-g1-arabic-t1-u4-05-shin-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "وبالطبيعة أشيا كثير فيها صوت الشين: الشمس، والشجرة، والعشب، وريش العصافير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
      "stop": {
-      "id": "g1ar1-shin-v1",
+      "type": "choice",
+      "prompt": "أيُّ شيءٍ فيه صوتُ الشين؟",
+      "options": [
+       {
+        "text": "رِيشٌ 🪶"
+       },
+       {
+        "text": "صَخْرَةٌ 🪨"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar1-u4-05-f1"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "☀️",
+        "t": "شَمْسٌ"
+       },
+       {
+        "e": "🌳",
+        "t": "شَجَرَةٌ"
+       },
+       {
+        "e": "🌿",
+        "t": "عُشْبٌ"
+       },
+       {
+        "e": "🪶",
+        "t": "رِيشٌ"
+       }
+      ],
+      "cols": 4,
+      "title": "أَتَعَرَّفُ الْحَرْفَ"
+     },
+     "dur": 10,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u4-05-shin-05"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "ردّدوا ورايا: شَمْسٌ، عُشْبٌ، رِيشٌ، شَجَرَةٌ، شُمُوعٌ، شِرَاعٌ، مِنْشَارٌ، قُشُورٌ، طَبَاشِيرُ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "☀️",
+        "w": "شَمْسٌ"
+       },
+       {
+        "e": "🌿",
+        "w": "عُشْبٌ"
+       },
+       {
+        "e": "🪶",
+        "w": "رِيشٌ"
+       },
+       {
+        "e": "🌳",
+        "w": "شَجَرَةٌ"
+       },
+       {
+        "e": "🕯️",
+        "w": "شُمُوعٌ"
+       },
+       {
+        "e": "⛵",
+        "w": "شِرَاعٌ"
+       },
+       {
+        "e": "🪚",
+        "w": "مِنْشَارٌ"
+       },
+       {
+        "e": "🍊",
+        "w": "قُشُورٌ"
+       },
+       {
+        "e": "🖍️",
+        "w": "طَبَاشِيرُ"
+       }
+      ],
+      "title": "أُرَدِّدُ مُنْتَبِهاً"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u4-05-shin-06"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "وأنا بعرف الشين مع الحركات! مع الفتحة: شَ، ومع الضمّة: شُ، ومع الكسرة: شِ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 12,
+     "stop": {
       "type": "choice",
       "prompt": "اسمعْ: شِ. أيُّ مقطعٍ سمعت؟",
       "options": [
        {
-        "text": "شَ",
-        "audio": "/lessons/1-arabic/g1t1/a2260.mp3"
+        "text": "شَ"
        },
        {
-        "text": "شُ",
-        "audio": "/lessons/1-arabic/g1t1/a2261.mp3"
+        "text": "شُ"
        },
        {
-        "text": "شِ",
-        "audio": "/lessons/1-arabic/g1t1/a2262.mp3"
+        "text": "شِ"
        }
       ],
       "answer": 2,
-      "say": "اسمعْ: شِ. أيُّ مقطعٍ سمعت؟",
-      "audio": "/lessons/1-arabic/g1t1/a2259.mp3"
+      "id": "g1ar1-u4-05-f2"
      },
-     "audio": "/lessons/1-arabic/g1t1/a2251.mp3"
-    },
-    {
-     "kind": "word",
-     "emoji": "☀️",
-     "text": "شَمْسٌ",
-     "say": "شَمْسٌ.",
-     "hl": "ش",
-     "audio": "/lessons/1-arabic/g1t1/a2252.mp3"
-    },
-    {
-     "kind": "word",
-     "emoji": "🌿",
-     "text": "عُشْبٌ",
-     "say": "عُشْبٌ.",
-     "hl": "ش",
-     "audio": "/lessons/1-arabic/g1t1/a2253.mp3"
-    },
-    {
-     "kind": "word",
-     "emoji": "🪶",
-     "text": "رِيشٌ",
-     "say": "رِيشٌ.",
-     "hl": "ش",
-     "audio": "/lessons/1-arabic/g1t1/a2254.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "emoji": "🏗️",
-       "text": "مَشْرُوعٌ"
-      },
-      {
-       "text": "مَشْ"
-      }
-     ],
-     "say": "مَشْرُوعٌ. مَشْ: حرفُ الشين هنا ساكن.",
-     "dur": 4.5,
-     "audio": "/lessons/1-arabic/g1t1/a2255.mp3"
-    },
-    {
-     "kind": "build",
-     "parts": [
-      "شِبْـ",
-      "لٌ"
-     ],
-     "text": "شِبْلٌ",
-     "say": "شِبْـ … لٌ … شِبْلٌ!",
-     "dur": 4.5,
-     "audio": "/lessons/1-arabic/g1t1/a2256.mp3"
-    },
-    {
-     "kind": "row",
-     "items": [
-      {
-       "text": "شَا"
-      },
-      {
-       "text": "شُو"
-      },
-      {
-       "text": "شِي"
-      }
-     ],
-     "say": "شَا، شُو، شِي. هذا هو المقطعُ الطويل.",
-     "dur": 4.5,
-     "stop": {
-      "id": "g1ar1-shin-v2",
-      "type": "choice",
-      "prompt": "أيُّ كلمةٍ فيها حرفُ الشين؟",
-      "options": [
+     "prop": {
+      "kind": "parse",
+      "lines": [
        {
-        "emoji": "☀️",
-        "text": "شَمْسٌ",
-        "audio": "/lessons/1-arabic/g1t1/a1738.mp3"
+        "t": "شَ شُ شِ",
+        "tags": [
+         "فتحة",
+         "ضمّة",
+         "كسرة"
+        ],
+        "hl": [
+         0,
+         1,
+         2
+        ],
+        "e": "🔤"
+       }
+      ],
+      "title": "أَنْطِقُ الشِّينَ مَعَ الْحَرَكَاتِ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u4-05-shin-07"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "ولمّا يكون عالشين سكون: مَشْرُوعٌ: مَشْ، بُشْرَى: بُشْ، قِشْرَةٌ: قِشْ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "parse",
+      "lines": [
+       {
+        "t": "مَشْرُوعٌ ← مَشْ",
+        "tags": [
+         "",
+         "",
+         "ساكن"
+        ],
+        "hl": [
+         2
+        ],
+        "e": "🏗️"
        },
        {
-        "emoji": "🌙",
-        "text": "قَمَرٌ",
-        "audio": "/lessons/1-arabic/g1t1/a2264.mp3"
+        "t": "بُشْرَى ← بُشْ",
+        "tags": [
+         "",
+         "",
+         "ساكن"
+        ],
+        "hl": [
+         2
+        ],
+        "e": "😊"
+       },
+       {
+        "t": "قِشْرَةٌ ← قِشْ",
+        "tags": [
+         "",
+         "",
+         "ساكن"
+        ],
+        "hl": [
+         2
+        ],
+        "e": "🍌"
+       }
+      ],
+      "title": "أُمَيِّزُ السَّاكِنَ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u4-05-shin-08"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "ومنكتب الشين مع حروف المدّ، فبيصير المقطع طويل: شَا، شُو، شِي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ مقطعٍ طويل؟",
+      "options": [
+       {
+        "text": "شُ"
+       },
+       {
+        "text": "شُو"
+       }
+      ],
+      "answer": 1,
+      "id": "g1ar1-u4-05-f3"
+     },
+     "prop": {
+      "kind": "naskh",
+      "words": [
+       "شَا",
+       "شُو",
+       "شِي"
+      ],
+      "title": "الْمَقْطَعُ الطَّوِيلُ",
+      "letter": "ش شـ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u4-05-shin-09"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "وبأوّل الكلمة ووسطها منكتب شـ: شُرْطِيّ، خَشَب. وبآخرها منكتب ش: عُشّ، خُفّاش.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "شـ",
+        "t": "شُرْطِيٌّ",
+        "s": "أَوَّلَ الْكَلِمَةِ"
+       },
+       {
+        "e": "شـ",
+        "t": "خَشَبٌ",
+        "s": "وَسَطَ الْكَلِمَةِ"
+       },
+       {
+        "e": "ش",
+        "t": "عُشٌّ",
+        "s": "آخِرَ الْكَلِمَةِ"
+       },
+       {
+        "e": "ش",
+        "t": "خُفَّاشٌ",
+        "s": "آخِرَ الْكَلِمَةِ"
+       }
+      ],
+      "cols": 2,
+      "title": "ش أَمْ شـ؟"
+     },
+     "dur": 11,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u4-05-shin-10"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "شوفوا، كتبت شين على الرصيف!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🖍️",
+      "t": "س"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u4-05-shin-11"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "سامي، هذا سين! الشين بتشبه السين، بس فوقها تلات نقاط.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "حرفُ الشينِ فوقَه:",
+      "options": [
+       {
+        "text": "ثَلَاثُ نُقَاطٍ"
+       },
+       {
+        "text": "نُقْطَةٌ وَاحِدَةٌ"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-arabic/g1t1/a2263.mp3"
+      "id": "g1ar1-u4-05-f4"
      },
-     "audio": "/lessons/1-arabic/g1t1/a2257.mp3"
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "س",
+        "t": "السِّينُ",
+        "s": "بِلَا نُقَاطٍ"
+       },
+       {
+        "e": "ش",
+        "t": "الشِّينُ",
+        "s": "ثَلَاثُ نُقَاطٍ فَوْقَهَا"
+       }
+      ],
+      "title": "س وَ ش"
+     },
+     "dur": 10,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u4-05-shin-12"
     },
     {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "برافو! هلّق صرت تعرف حرف الشين. يلّا نكمّل الدرس.",
-     "emoji": "👏",
+     "set": "park",
+     "who": "dad",
+     "say": "ومنركّب المقاطع: نَـ، شِيـ، دٌ: نَشِيدٌ. شِبْـ، لٌ: شِبْلٌ. مِشْـ، مِـ، شٌ: مِشْمِشٌ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "parse",
+      "lines": [
+       {
+        "t": "نَـ شِيـ دٌ ← نَشِيدٌ",
+        "tags": [
+         "مقطع",
+         "مقطع",
+         "مقطع",
+         "",
+         ""
+        ],
+        "hl": [
+         4
+        ],
+        "e": "🎵"
+       },
+       {
+        "t": "شِبْـ لٌ ← شِبْلٌ",
+        "tags": [
+         "مقطع",
+         "مقطع",
+         "",
+         ""
+        ],
+        "hl": [
+         3
+        ],
+        "e": "🦁"
+       },
+       {
+        "t": "مِشْـ مِـ شٌ ← مِشْمِشٌ",
+        "tags": [
+         "مقطع",
+         "مقطع",
+         "مقطع",
+         "",
+         ""
+        ],
+        "hl": [
+         4
+        ],
+        "e": "🍑"
+       }
+      ],
+      "title": "أَقْرَأُ"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-arabic/g1t1/a2258.mp3"
+     "dur": 12,
+     "id": "fm-g1-arabic-t1-u4-05-shin-13"
+    },
+    {
+     "set": "park",
+     "say": "شَرِبَ شَادِي الْحَلِيبَ. شَادِنُ وَبُشْرَى صَدِيقَتَانِ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "شَرِبَ شَادِي الْحَلِيبَ.",
+       "شَادِنُ وَبُشْرَى صَدِيقَتَانِ."
+      ],
+      "title": "أَقْرَأُ",
+      "hl": [
+       "شادن",
+       "شادي",
+       "شرب",
+       "وبشرى"
+      ],
+      "e": "📖"
+     },
+     "dialect": "fu",
+     "nosub": true,
+     "id": "fm-g1-arabic-t1-u4-05-shin-14"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "زدت تلات نقاط... صار شين! ورسمنا شمس وشجرة بالطباشير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u4-05-shin-15"
     }
    ]
   },
   {
-   "type": "say",
-   "text": "حرفُ الشين له شكلان اثنان:  ش   شـ",
-   "title": "لَهُ شَكْلانِ",
-   "emoji": "🗣️",
-   "audio": "/lessons/1-arabic/g1t1/a2265.mp3"
+   "type": "life",
+   "title": "صيد الشين",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "يلّا نلعب لعبة صيد الحروف! مين بيلاقي حرف الشين حوالينا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u4-05-shin-01"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "لقيته! بكلمة شمس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "☀️",
+      "t": "شمس"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u4-05-shin-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "وأنا لقيته بكلمة شجرة، وبكلمة شاي كمان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🌳",
+        "t": "شجرة"
+       },
+       {
+        "e": "🍵",
+        "t": "شاي"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u4-05-shin-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "شاطرين! أي كلمة فيها حرف الشين؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ كلمةٍ فيها حرفُ الشين؟",
+      "options": [
+       {
+        "text": "شمس"
+       },
+       {
+        "text": "قمر"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u4-05-shin-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u4-05-shin-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "الشين فوقها تلات نقاط!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u4-05-shin-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
   },
   {
-   "type": "say",
-   "text": "بالطبيعة أشيا كثير فيها صوت حرف الشين. يلّا ندوّر عليها!",
-   "title": "أَتَعَرَّفُ الْحَرْفَ",
-   "emoji": "🔎",
-   "dialect": "jo",
-   "audio": "/lessons/1-arabic/g1t1/a2266.mp3"
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "id": "g1ar1-u4-05-rd",
+    "prompt": "أقرأُ الجملَ بصوتي",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "شَرِبَ شَادِي الْحَلِيبَ.",
+      "e": "📖"
+     },
+     {
+      "t": "شَادِنُ وَبُشْرَى صَدِيقَتَانِ.",
+      "e": "📖"
+     }
+    ]
+   }
   },
   {
    "type": "question",
@@ -255,86 +1022,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "شَمْسٌ",
-   "title": "أُرَدِّدُ مُنْتَبِهاً",
-   "emoji": "☀️",
-   "say": "ردِّد بعدي: شَمْسٌ",
-   "audio": "/lessons/1-arabic/g1t1/a2272.mp3"
-  },
-  {
-   "type": "say",
-   "text": "عُشْبٌ",
-   "title": "أُرَدِّدُ مُنْتَبِهاً",
-   "emoji": "🌿",
-   "say": "ردِّد بعدي: عُشْبٌ",
-   "audio": "/lessons/1-arabic/g1t1/a2273.mp3"
-  },
-  {
-   "type": "say",
-   "text": "رِيشٌ",
-   "title": "أُرَدِّدُ مُنْتَبِهاً",
-   "emoji": "🪶",
-   "say": "ردِّد بعدي: رِيشٌ",
-   "audio": "/lessons/1-arabic/g1t1/a2274.mp3"
-  },
-  {
-   "type": "say",
-   "text": "شَجَرَةٌ",
-   "title": "أُرَدِّدُ مُنْتَبِهاً",
-   "emoji": "🌳",
-   "say": "ردِّد بعدي: شَجَرَةٌ",
-   "audio": "/lessons/1-arabic/g1t1/a2197.mp3"
-  },
-  {
-   "type": "say",
-   "text": "شُمُوعٌ",
-   "title": "أُرَدِّدُ مُنْتَبِهاً",
-   "emoji": "🕯️",
-   "say": "ردِّد بعدي: شُمُوعٌ",
-   "audio": "/lessons/1-arabic/g1t1/a2275.mp3"
-  },
-  {
-   "type": "say",
-   "text": "شِرَاعٌ",
-   "title": "أُرَدِّدُ مُنْتَبِهاً",
-   "emoji": "⛵",
-   "say": "ردِّد بعدي: شِرَاعٌ",
-   "audio": "/lessons/1-arabic/g1t1/a2276.mp3"
-  },
-  {
-   "type": "say",
-   "text": "مِنْشَارٌ",
-   "title": "أُرَدِّدُ مُنْتَبِهاً",
-   "emoji": "🪚",
-   "say": "ردِّد بعدي: مِنْشَارٌ",
-   "audio": "/lessons/1-arabic/g1t1/a2277.mp3"
-  },
-  {
-   "type": "say",
-   "text": "قُشُورٌ",
-   "title": "أُرَدِّدُ مُنْتَبِهاً",
-   "emoji": "🍊",
-   "say": "ردِّد بعدي: قُشُورٌ",
-   "audio": "/lessons/1-arabic/g1t1/a2278.mp3"
-  },
-  {
-   "type": "say",
-   "text": "طَبَاشِيرُ",
-   "title": "أُرَدِّدُ مُنْتَبِهاً",
-   "emoji": "🖍️",
-   "say": "ردِّد بعدي: طَبَاشِيرُ",
-   "audio": "/lessons/1-arabic/g1t1/a2279.mp3"
-  },
-  {
-   "type": "say",
-   "text": "شَ  شُ  شِ",
-   "title": "أَنْطِقُ الشِّينِ مَعَ الْحَرَكَاتِ",
-   "emoji": "🔤",
-   "say": "شَ ... شُ ... شِ",
-   "audio": "/lessons/1-arabic/g1t1/a2280.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -383,38 +1070,6 @@
     "id": "g1ar1-shin-haraka-hear-2",
     "audio": "/lessons/1-arabic/g1t1/a2282.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "مَشْرُوعٌ  ←  مَشْ",
-   "title": "أُمَيِّزُ السَّاكِنَ",
-   "emoji": "🏗️",
-   "say": "اسمع: مَشْرُوعٌ ... مَشْ",
-   "audio": "/lessons/1-arabic/g1t1/a2283.mp3"
-  },
-  {
-   "type": "say",
-   "text": "بُشْرَى  ←  بُشْ",
-   "title": "أُمَيِّزُ السَّاكِنَ",
-   "emoji": "😊",
-   "say": "اسمع: بُشْرَى ... بُشْ",
-   "audio": "/lessons/1-arabic/g1t1/a2284.mp3"
-  },
-  {
-   "type": "say",
-   "text": "قِشْرَةٌ  ←  قِشْ",
-   "title": "أُمَيِّزُ السَّاكِنَ",
-   "emoji": "🍌",
-   "say": "اسمع: قِشْرَةٌ ... قِشْ",
-   "audio": "/lessons/1-arabic/g1t1/a2285.mp3"
-  },
-  {
-   "type": "say",
-   "text": "شَا  شُو  شِي",
-   "title": "الْمَقْطَعُ الطَّوِيلُ",
-   "emoji": "🎵",
-   "say": "شَا ... شُو ... شِي",
-   "audio": "/lessons/1-arabic/g1t1/a2286.mp3"
   },
   {
    "type": "question",
@@ -697,13 +1352,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "نكتب حرف الشِّينِ بشكليه، ثمّ نكتبه مع حروف المدّ.",
-   "title": "أَرْسُمُ بِخَطٍّ وَاضِحٍ",
-   "emoji": "✍️",
-   "audio": "/lessons/1-arabic/g1t1/a2299.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "trace",
@@ -735,13 +1383,6 @@
     "id": "g1ar1-shin-trace-3",
     "audio": "/lessons/1-arabic/g1t1/a0501.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "نقسّم الكلمة إلى مقاطع، ونركّب المقاطع لنصنع كلمة.",
-   "title": "أَقْرَأُ",
-   "emoji": "📖",
-   "audio": "/lessons/1-arabic/g1t1/a0502.mp3"
   },
   {
    "type": "question",
@@ -897,14 +1538,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "شَرِبَ شَادِي الْحَلِيبَ.   شَادِنُ وَبُشْرَى صَدِيقَتَانِ.",
-   "title": "أَقْرَأُ الْجُمْلَةَ",
-   "emoji": "📖",
-   "say": "اقرأ معي: شَرِبَ شَادِي الْحَلِيبَ.   شَادِنُ وَبُشْرَى صَدِيقَتَانِ.",
-   "audio": "/lessons/1-arabic/g1t1/a2320.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "fill",
@@ -987,14 +1620,6 @@
      "/lessons/1-arabic/g1t1/a1222.mp3"
     ]
    }
-  },
-  {
-   "type": "say",
-   "text": "يعطيك العافية! يلّا نتدرّب كمان شوي.",
-   "title": "تَمَارِينُ إضافيّة",
-   "emoji": "⭐",
-   "dialect": "jo",
-   "audio": "/lessons/1-arabic/g1t1/a0197.mp3"
   },
   {
    "type": "question",
@@ -1173,6 +1798,157 @@
    }
   },
   {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t1-u4-05-shin-pop0",
+    "rounds": [
+     {
+      "q": "أيّ شيءٍ فيه صوتُ حرف الشين؟",
+      "options": [
+       "☀️ شَمْسٌ",
+       "🌙 قَمَرٌ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "استمع: أيّ مقطعٍ سمعت؟",
+      "options": [
+       "شَ",
+       "شُ",
+       "شِ"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "أيّ مقطعٍ طويل؟",
+      "options": [
+       "شَ",
+       "شَا"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "المس حرف الشين",
+      "options": [
+       "س",
+       "ش",
+       "ص",
+       "ث"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "استمع إلى «شَمْسٌ». ما حركة حرف الشين فيها؟",
+      "options": [
+       "ـَ",
+       "ـُ",
+       "ـِ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-arabic-t1-u4-05-shin-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "في كلمة «عُشْبٌ» حرف الشين ساكن",
+      "b": 0
+     },
+     {
+      "t": "في كلمة «شَجَرَةٌ» حرف الشين ساكن",
+      "b": 1
+     },
+     {
+      "t": "في كلمة «مِشْمِشٌ» حرف الشين ساكن",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-arabic-t1-u4-05-shin-spell2",
+    "lang": "ar",
+    "words": [
+     {
+      "w": "شَمْسٌ",
+      "e": "☀️"
+     },
+     {
+      "w": "قَمَرٌ",
+      "e": "🌙"
+     },
+     {
+      "w": "بَيْضٌ",
+      "e": "🥚"
+     },
+     {
+      "w": "رِيشٌ",
+      "e": "🪶"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t1-u4-05-shin-sayit3",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "شَمْسٌ",
+      "e": "☀️"
+     },
+     {
+      "t": "قَمَرٌ",
+      "e": "🌙"
+     },
+     {
+      "t": "بَيْضٌ",
+      "e": "🥚"
+     },
+     {
+      "t": "رِيشٌ",
+      "e": "🪶"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+   }
+  },
+  {
    "type": "quiz",
    "title": "اختبار حرف الشين",
    "pass": 60,
@@ -1264,14 +2040,7 @@
      "audio": "/lessons/1-arabic/g1t1/a2293.mp3"
     }
    ]
-  },
-  {
-   "type": "say",
-   "text": "برافو عليك! تعلّمت حرف الشِّينِ مع الحركات والمدّ والسكون. ورح نرجع نراجعه بـ«مراجعة اليوم».",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-arabic/g1t1/a2344.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

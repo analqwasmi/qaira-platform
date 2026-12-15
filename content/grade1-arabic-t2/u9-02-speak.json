@@ -1,0 +1,1207 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يستأذن قبل التحدّث ويلتزم بالنظام في المناقشة.",
+  "يتحدّث دون تكرار قدر الإمكان.",
+  "يبني قصّة من أربع صور ويتحدّث عن مهنة يحبّها."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! شوف الصورة: رجل بلبس أخضر بنظّف الشارع. شو اسمه؟ وشو وظيفته؟",
+   "title": "أَتَحَدَّثُ بِطَلَاقَةٍ",
+   "emoji": "🧹",
+   "dialect": "jo",
+   "audio": "/lessons/1-arabic/g1t2/b1615.mp3"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: يدٌ مرفوعة",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شوفوا الصورة: رجل بلبس أخضر بنظّف الشارع. مين بيعرف شو اسمه؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🧹",
+      "t": "مَنْ هَذَا؟"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u9-02-speak-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "أنا بعرف! أنا بعرف! هاد اللي بنظّف!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u9-02-speak-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "سامي، ارفع إيدك واستأذن، واستنّى دورك. هيك بنلتزم بالنظام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "قبلَ أن أشاركَ في المناقشة:",
+      "options": [
+       {
+        "text": "أرفعُ يدي وأستأذن"
+       },
+       {
+        "text": "أصرخُ بالجواب"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar2-u9-02-f1"
+     },
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u9-02-speak-03"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "بتسمحيلي يا معلّمتي؟ اسمه عامل الوطن، بينظّف شوارعنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🦺",
+      "t": "عَامِلُ الْوَطَنِ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u9-02-speak-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "فِي الصَّبَاحِ الْبَاكِرِ، رَأَى أَحْمَدُ وَوَالِدُهُ عَامِلَ الْوَطَنِ يُنَظِّفُ الشَّارِعَ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 9,
+     "prop": {
+      "kind": "tale",
+      "bg": "town",
+      "items": [
+       {
+        "e": "👨",
+        "x": 450,
+        "y": 600,
+        "s": 100,
+        "m": "walk",
+        "a": 0.02,
+        "to": [
+         600,
+         600
+        ],
+        "n": "الوالد"
+       },
+       {
+        "e": "👦",
+        "x": 350,
+        "y": 620,
+        "s": 75,
+        "m": "walk",
+        "a": 0.02,
+        "to": [
+         500,
+         620
+        ],
+        "n": "أحمد"
+       },
+       {
+        "e": "🧹",
+        "x": 1000,
+        "y": 600,
+        "s": 100,
+        "m": "shake",
+        "a": 0.3,
+        "n": "عاملُ الوطن"
+       }
+      ],
+      "cap": "الصُّورَةُ ١",
+      "fx": "dawn"
+     },
+     "dialect": "fu",
+     "id": "fm-g1-arabic-t2-u9-02-speak-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أَلْقَى أَحْمَدُ التَّحِيَّةَ عَلَى الْعَامِلِ، وَشَكَرَهُ عَلَى عَمَلِهِ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 8,
+     "prop": {
+      "kind": "tale",
+      "bg": "town",
+      "items": [
+       {
+        "e": "👦",
+        "x": 650,
+        "y": 620,
+        "s": 80,
+        "m": "pop",
+        "n": "أحمد"
+       },
+       {
+        "e": "👋",
+        "x": 650,
+        "y": 480,
+        "s": 60,
+        "m": "pop",
+        "a": 0.1
+       },
+       {
+        "e": "🧹",
+        "x": 1000,
+        "y": 600,
+        "s": 100,
+        "m": "pop",
+        "a": 0.05
+       },
+       {
+        "e": "💬",
+        "x": 830,
+        "y": 420,
+        "s": 70,
+        "m": "pop",
+        "a": 0.5,
+        "n": "شكراً على عملِك"
+       }
+      ],
+      "cap": "الصُّورَةُ ٢"
+     },
+     "dialect": "fu",
+     "id": "fm-g1-arabic-t2-u9-02-speak-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "رَأَى أَحْمَدُ وَرَقَةً عَلَى الْأَرْضِ، فَالْتَقَطَهَا وَوَضَعَهَا فِي سَلَّةِ الْمُهْمَلَاتِ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 9,
+     "stop": {
+      "type": "choice",
+      "prompt": "أين وضعَ أحمدُ الورقة؟",
+      "options": [
+       {
+        "text": "في سلّةِ المهملات"
+       },
+       {
+        "text": "تحتَ الشجرة"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar2-u9-02-f2"
+     },
+     "prop": {
+      "kind": "tale",
+      "bg": "town",
+      "items": [
+       {
+        "e": "📄",
+        "x": 800,
+        "y": 640,
+        "s": 50,
+        "m": "fall",
+        "a": 0.05,
+        "n": "ورقة"
+       },
+       {
+        "e": "👦",
+        "x": 550,
+        "y": 620,
+        "s": 80,
+        "m": "walk",
+        "a": 0.2,
+        "to": [
+         760,
+         620
+        ]
+       },
+       {
+        "e": "🗑️",
+        "x": 1100,
+        "y": 600,
+        "s": 90,
+        "m": "pop",
+        "a": 0.5,
+        "n": "سلّةُ المهملات"
+       },
+       {
+        "e": "📄",
+        "x": 800,
+        "y": 520,
+        "s": 40,
+        "m": "walk",
+        "a": 0.7,
+        "to": [
+         1100,
+         540
+        ]
+       }
+      ],
+      "cap": "الصُّورَةُ ٣"
+     },
+     "dialect": "fu",
+     "id": "fm-g1-arabic-t2-u9-02-speak-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مَشَى أَحْمَدُ وَأُخْتُهُ إِلَى الْمَدْرَسَةِ فِي شَارِعٍ نَظِيفٍ، وَلَوَّحَا لِلْعَامِلِ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 9,
+     "prop": {
+      "kind": "tale",
+      "bg": "town",
+      "items": [
+       {
+        "e": "👦",
+        "x": 400,
+        "y": 620,
+        "s": 75,
+        "m": "walk",
+        "a": 0.02,
+        "to": [
+         800,
+         620
+        ],
+        "n": "أحمد"
+       },
+       {
+        "e": "👧",
+        "x": 300,
+        "y": 625,
+        "s": 70,
+        "m": "walk",
+        "a": 0.02,
+        "to": [
+         700,
+         625
+        ],
+        "n": "أختُه"
+       },
+       {
+        "e": "🏫",
+        "x": 1150,
+        "y": 480,
+        "s": 130,
+        "m": "pop",
+        "a": 0.2
+       },
+       {
+        "e": "✨",
+        "x": 600,
+        "y": 680,
+        "s": 50,
+        "m": "glow",
+        "a": 0.4,
+        "n": "شارعٌ نظيف"
+       },
+       {
+        "e": "👋",
+        "x": 800,
+        "y": 480,
+        "s": 60,
+        "m": "pop",
+        "a": 0.7,
+        "n": "لوّحا للعامل"
+       }
+      ],
+      "cap": "الصُّورَةُ ٤"
+     },
+     "dialect": "fu",
+     "id": "fm-g1-arabic-t2-u9-02-speak-08"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "أحمد شاف العامل، وبعدين شكره، وبعدين لقى ورقة، وبعدين... وبعدين...",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 410,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u9-02-speak-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "لمّا نحكي ما منعيد نفس الكلمة كثير. منختار كلمات جديدة، متل: في الصباح، ثمّ، بعد ذلك، وفي النهاية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "عندما أتحدّث:",
+      "options": [
+       {
+        "text": "أختارُ كلماتٍ جديدة"
+       },
+       {
+        "text": "أكرّرُ الكلمةَ نفسَها"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar2-u9-02-f3"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "☀️",
+        "t": "فِي الصَّبَاحِ"
+       },
+       {
+        "e": "➡️",
+        "t": "ثُمَّ"
+       },
+       {
+        "e": "⏭️",
+        "t": "بَعْدَ ذَلِكَ"
+       },
+       {
+        "e": "🏁",
+        "t": "وَفِي النِّهَايَةِ"
+       }
+      ],
+      "cols": 4,
+      "title": "أتحدّثُ دونَ تكرار"
+     },
+     "dur": 14,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u9-02-speak-10"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "في الصباح شاف أحمد العامل، ثمّ شكره، بعد ذلك حطّ الورقة بالسلّة، وفي النهاية مشى بشارع نظيف. وعنوانها: شكراً يا عامل الوطن.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "path",
+      "items": [
+       {
+        "e": "🧹",
+        "t": "الْعَامِلُ يُنَظِّفُ الشَّارِعَ"
+       },
+       {
+        "e": "🙏",
+        "t": "أَحْمَدُ يَشْكُرُ الْعَامِلَ"
+       },
+       {
+        "e": "📄",
+        "t": "أَحْمَدُ يَلْتَقِطُ الْوَرَقَةَ"
+       },
+       {
+        "e": "✨",
+        "t": "شَارِعٌ نَظِيفٌ"
+       }
+      ],
+      "title": "شُكْرًا يَا عَامِلَ الْوَطَنِ"
+     },
+     "dur": 16,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u9-02-speak-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وكيف منساعد عامل الوطن؟ منحطّ النفايات بالسلّة، ومنقلّه: شكراً لك.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كيف نساعدُ عاملَ الوطن؟",
+      "options": [
+       {
+        "text": "نضعُ النفاياتِ في السلّة"
+       },
+       {
+        "text": "نرمي الأوراقَ في الشارع"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar2-u9-02-f4"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🗑️",
+        "t": "نَضَعُ النُّفَايَاتِ فِي السَّلَّةِ"
+       },
+       {
+        "e": "🙏",
+        "t": "نَقُولُ لَهُ: شُكْرًا لَكَ"
+       }
+      ],
+      "title": "نساعدُ عاملَ الوطن"
+     },
+     "dur": 10,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u9-02-speak-12"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "بتسمحيلي؟ الطبيب كمان بيقدّملنا خدمة مهمّة: بيعالج المرضى. شكراً يا طبيب!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🩺",
+      "t": "شُكْرًا لَكَ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u9-02-speak-13"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو! رفعتوا إيديكم واستأذنتوا، وحكيتوا من غير تكرار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u9-02-speak-14"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "زيارة النجّار",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "أهلين بالمنجرة! مين عنده سؤال؟ ارفعوا إيدكم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u9-02-speak-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "ممكن أسأل؟ من شو بتعمل الكراسي؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔨",
+      "t": "أَسْتَأْذِنُ قَبْلَ أَنْ أَتَكَلَّم"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u9-02-speak-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "استأذنت، وسألت سؤال جديد ما انسأل: قدّيش بدّها الطاولة وقت؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u9-02-speak-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "شو منعمل قبل ما نسأل؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا نفعلُ قبلَ أن نسأل؟",
+      "options": [
+       {
+        "text": "نرفعُ أيدينا ونستأذن"
+       },
+       {
+        "text": "نصرخُ بالسؤال"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict2-u9-02-speak-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u9-02-speak-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "أسئلة حلوة! هاي قطع خشب صغيرة إلكم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u9-02-speak-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "id": "g1ar2-u9-02-say",
+    "prompt": "أحكي القصّةَ بصوتي",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "رَأَى أَحْمَدُ عَامِلَ الْوَطَنِ يُنَظِّفُ الشَّارِعَ.",
+      "e": "🧹"
+     },
+     {
+      "t": "شَكَرَ أَحْمَدُ الْعَامِلَ عَلَى عَمَلِهِ.",
+      "e": "🙏"
+     },
+     {
+      "t": "وَضَعَ الْوَرَقَةَ فِي سَلَّةِ الْمُهْمَلَاتِ.",
+      "e": "🗑️"
+     }
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ماذا نسمّي الرجلَ الذي يُنظّفُ الشارع؟",
+    "options": [
+     {
+      "text": "عَامِلُ الْوَطَنِ",
+      "audio": "/lessons/1-arabic/g1t2/b1628.mp3"
+     },
+     {
+      "text": "الطَّبِيبُ",
+      "audio": "/lessons/1-arabic/g1t2/b1629.mp3"
+     },
+     {
+      "text": "الْخَبَّازُ",
+      "audio": "/lessons/1-arabic/g1t2/b1630.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-speak9-who",
+    "audio": "/lessons/1-arabic/g1t2/b1627.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "أرفعُ يدي وأستأذنُ قبلَ أن أشاركَ في المناقشة",
+    "answer": true,
+    "id": "g1ar2-speak9-manners",
+    "audio": "/lessons/1-arabic/g1t2/b1632.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ماذا كان العاملُ يفعل؟",
+    "options": [
+     {
+      "emoji": "🧹",
+      "text": "يُنَظِّفُ الشَّارِعَ",
+      "audio": "/lessons/1-arabic/g1t2/b1635.mp3"
+     },
+     {
+      "emoji": "🍞",
+      "text": "يَخْبِزُ",
+      "audio": "/lessons/1-arabic/g1t2/b1636.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-speak9-pic-1",
+    "audio": "/lessons/1-arabic/g1t2/b1634.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ماذا قالَ أحمدُ للعامل؟",
+    "options": [
+     {
+      "text": "شُكْرًا عَلَى عَمَلِكَ",
+      "audio": "/lessons/1-arabic/g1t2/b1638.mp3"
+     },
+     {
+      "text": "ابْتَعِدْ",
+      "audio": "/lessons/1-arabic/g1t2/b1639.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-speak9-pic-2",
+    "audio": "/lessons/1-arabic/g1t2/b1637.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أين وضعَ أحمدُ الورقة؟",
+    "options": [
+     {
+      "emoji": "🗑️",
+      "text": "فِي سَلَّةِ الْمُهْمَلَاتِ",
+      "audio": "/lessons/1-arabic/g1t2/b1640.mp3"
+     },
+     {
+      "emoji": "🌳",
+      "text": "تَحْتَ الشَّجَرَةِ",
+      "audio": "/lessons/1-arabic/g1t2/b1641.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-speak9-pic-3",
+    "audio": "/lessons/1-arabic/g1t2/b1624.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّب أحداثَ القصّة",
+    "items": [
+     "العامل ينظّف الشارع",
+     "أحمد يشكر العامل",
+     "أحمد يلتقط الورقة",
+     "شارع نظيف"
+    ],
+    "id": "g1ar2-speak9-story",
+    "audio": "/lessons/1-arabic/g1t2/b0960.mp3",
+    "itemsAudio": [
+     "/lessons/1-arabic/g1t2/b1642.mp3",
+     "/lessons/1-arabic/g1t2/b1643.mp3",
+     "/lessons/1-arabic/g1t2/b1644.mp3",
+     "/lessons/1-arabic/g1t2/b1645.mp3"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "اختر عنواناً مناسباً للقصّة",
+    "options": [
+     {
+      "text": "شُكْرًا يَا عَامِلَ الْوَطَنِ",
+      "audio": "/lessons/1-arabic/g1t2/b1646.mp3"
+     },
+     {
+      "text": "رِحْلَةٌ إِلَى الْبَحْرِ",
+      "audio": "/lessons/1-arabic/g1t2/b0096.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-speak9-title",
+    "audio": "/lessons/1-arabic/g1t2/b0094.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "كيف نساعدُ عاملَ الوطن؟",
+    "options": [
+     {
+      "text": "نَضَعُ النُّفَايَاتِ فِي السَّلَّةِ",
+      "audio": "/lessons/1-arabic/g1t2/b1648.mp3"
+     },
+     {
+      "text": "نَرْمِي الْأَوْرَاقَ فِي الشَّارِعِ",
+      "audio": "/lessons/1-arabic/g1t2/b1649.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-speak9-help",
+    "audio": "/lessons/1-arabic/g1t2/b1647.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t2-u9-02-speak-pop0",
+    "rounds": [
+     {
+      "q": "ماذا نسمّي الرجلَ الذي يُنظّفُ الشارع؟",
+      "options": [
+       "عَامِلُ الْوَطَنِ",
+       "الطَّبِيبُ",
+       "الْخَبَّازُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ماذا كان العاملُ يفعل؟",
+      "options": [
+       "🧹 يُنَظِّفُ الشَّارِعَ",
+       "🍞 يَخْبِزُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ماذا قالَ أحمدُ للعامل؟",
+      "options": [
+       "شُكْرًا عَلَى عَمَلِكَ",
+       "ابْتَعِدْ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "عاملُ الوطنِ يُحافظُ على…",
+      "options": [
+       "نَظَافَةِ الشَّارِعِ",
+       "الْأَشْجَارِ فَقَطْ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ماذا نقولُ لعاملِ الوطن؟",
+      "options": [
+       "شُكْرًا لَكَ",
+       "لَا شَيْءَ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t2-u9-02-speak-sayit1",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "يَخْبِزُ",
+      "e": "🍞"
+     },
+     {
+      "t": "يُنَظِّفُ الشَّارِعَ",
+      "e": "🧹"
+     },
+     {
+      "t": "فِي سَلَّةِ الْمُهْمَلَاتِ",
+      "e": "🗑️"
+     },
+     {
+      "t": "تَحْتَ الشَّجَرَةِ",
+      "e": "🌳"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: أتحدّث بطلاقة",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "truefalse",
+     "prompt": "أتحدّثُ دونَ أن أستأذنَ في المناقشة",
+     "answer": false,
+     "id": "g1ar2-speak9-quiz-1",
+     "audio": "/lessons/1-arabic/g1t2/b1652.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "عاملُ الوطنِ يُحافظُ على…",
+     "options": [
+      {
+       "text": "نَظَافَةِ الشَّارِعِ",
+       "audio": "/lessons/1-arabic/g1t2/b1654.mp3"
+      },
+      {
+       "text": "الْأَشْجَارِ فَقَطْ",
+       "audio": "/lessons/1-arabic/g1t2/b1655.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ar2-speak9-quiz-2",
+     "audio": "/lessons/1-arabic/g1t2/b1653.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "ماذا نقولُ لعاملِ الوطن؟",
+     "options": [
+      {
+       "text": "شُكْرًا لَكَ",
+       "audio": "/lessons/1-arabic/g1t2/b1657.mp3"
+      },
+      {
+       "text": "لَا شَيْءَ",
+       "audio": "/lessons/1-arabic/g1t2/b1658.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ar2-speak9-quiz-3",
+     "audio": "/lessons/1-arabic/g1t2/b1656.mp3"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

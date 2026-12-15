@@ -4,7 +4,7 @@ import { useT } from "@/i18n/client";
 
 export function Panel({ children, className = "" }: { children: ReactNode; className?: string }) {
   return (
-    <div className={`relative overflow-hidden rounded-[3px] bg-night text-mist grid-night ${className}`} dir="ltr">
+    <div className={`relative overflow-hidden rounded-xl bg-forest text-snow grid-forest ${className}`} dir="ltr">
       {children}
     </div>
   );
@@ -34,9 +34,9 @@ export function Slider({
 export function Readout({ label, value, unit }: { label: string; value: string; unit?: string }) {
   return (
     <div className="border-t border-white/10 pt-2">
-      <div className="text-[10px] uppercase tracking-[0.18em] text-mist/45">{label}</div>
-      <div className="num text-lg text-mist">
-        {value} <span className="text-xs text-gold-soft">{unit}</span>
+      <div className="text-[10px] uppercase tracking-[0.18em] text-snow/45">{label}</div>
+      <div className="num text-lg text-snow">
+        {value} <span className="text-xs text-peach">{unit}</span>
       </div>
     </div>
   );

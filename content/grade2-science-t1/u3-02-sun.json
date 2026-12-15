@@ -1,0 +1,926 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يعرّف النجم.",
+  "يفسّر سبب ظهور الشمس أكبر من النجوم الأخرى.",
+  "يربط المسافة بالحجم الذي تبدو عليه الأشياء.",
+  "يتعرّف وادي رمّ."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! بالليل لمّا تطلّع على السما بتشوف نقاط لامعة كتير. شو هي؟ وليش الشمس بتبيّن أكبر منها؟",
+   "title": "الشَّمْسُ نَجْمٌ قَرِيبٌ",
+   "emoji": "☀️",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ليلةٌ في وادي رم",
+   "shots": [
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "رايحين على وادي رم بجنوب الأردن، بعيد عن العقبة سبعين كيلومتر تقريباً.",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏜️",
+      "t": "وادي رم"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-science-t1-u3-02-sun-01"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "بابا، شوف السما! نجوم كتير كتير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g2-science-t1-u3-02-sun-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "بس ليش النجوم صغيرة كأنّها نقط، والشمس كبيرة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-science-t1-u3-02-sun-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "النجم جسم كبير بيطلع منه ضوّ وحرارة. في نجوم كتير بالسما، وأهمّها إلنا الشمس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "stop": {
+      "type": "choice",
+      "prompt": "ما أهمُّ النجومِ بالنسبةِ إلينا؟",
+      "options": [
+       {
+        "text": "الشمس"
+       },
+       {
+        "text": "القمر"
+       }
+      ],
+      "answer": 0,
+      "id": "g2sc1-sun-f1"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "النجم",
+       "جسمٌ يصدرُ ضوءاً وحرارة",
+       "الشمسُ أهمُّ النجومِ لنا"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-science-t1-u3-02-sun-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "في نجوم أصغر من الشمس، وفي نجوم أكبر منها بكتير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 11,
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "✨",
+        "t": "نجومٌ أصغرُ من الشمس"
+       },
+       {
+        "e": "☀️",
+        "t": "الشمس"
+       },
+       {
+        "e": "🌟",
+        "t": "نجومٌ أكبرُ منها بكثير"
+       }
+      ],
+      "cols": 3,
+      "title": "أحجامُ النجوم"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-science-t1-u3-02-sun-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "جرّبنا تلات طابات متساوية: على متر، وعلى خمسة وعشرين متر، وعلى خمسين متر. الأقرب بتبيّن أكبر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ الكراتِ تبدو أكبر؟",
+      "options": [
+       {
+        "text": "الكرةُ على بُعدِ مترٍ واحد"
+       },
+       {
+        "text": "الكرةُ على بُعدِ 50 متراً"
+       }
+      ],
+      "answer": 0,
+      "id": "g2sc1-sun-f2"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "⚽",
+        "t": "1 متر",
+        "s": "تبدو كبيرة"
+       },
+       {
+        "e": "⚽",
+        "t": "25 متراً",
+        "s": "تبدو أصغر"
+       },
+       {
+        "e": "⚽",
+        "t": "50 متراً",
+        "s": "تبدو صغيرةً جدّاً"
+       }
+      ],
+      "cols": 3,
+      "title": "الكراتُ المتساوية"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-science-t1-u3-02-sun-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الشمس أقرب نجم للأرض، عشان هيك بتبيّن كبيرة. والنجوم التانية بعيدة كتير، فبتبيّن متل النقط.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "لماذا تبدو النجومُ نقاطاً صغيرة؟",
+      "options": [
+       {
+        "text": "لأنَّها بعيدةٌ جدّاً عنّا"
+       },
+       {
+        "text": "لأنَّها صغيرةٌ جدّاً كلُّها"
+       }
+      ],
+      "answer": 0,
+      "id": "g2sc1-sun-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الشمسُ أقربُ نجمٍ إلى الأرض",
+       "لذلكَ تبدو كبيرة",
+       "النجومُ الأخرى بعيدة، فتبدو نقاطاً"
+      ],
+      "e": "☀️"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-science-t1-u3-02-sun-07"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "مس، بقدر أتطلّع على الشمس مباشرة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-science-t1-u3-02-sun-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "لا أبداً! لا تتطلّعوا على الشمس، ولا تلعبوا وقت طويل تحت أشعّتها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🚫",
+        "t": "لا تنظرْ إلى الشمس"
+       },
+       {
+        "e": "🧢",
+        "t": "لا تلعبْ طويلاً تحتَ أشعّتِها"
+       }
+      ],
+      "cols": 2,
+      "title": "أحمي نفسي"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-science-t1-u3-02-sun-09"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "وادي رم اسمه كمان وادي القمر. جبل رم وجبل أمّ الدامي شكّلتهم التجوية والتعرية، وصار منطقة سياحيّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 15,
+     "stop": {
+      "type": "choice",
+      "prompt": "أينَ يقعُ وادي رم؟",
+      "options": [
+       {
+        "text": "في جنوبِ الأردن"
+       },
+       {
+        "text": "في شمالِ الأردن"
+       }
+      ],
+      "answer": 0,
+      "id": "g2sc1-sun-f4"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🌙",
+        "t": "وادي القمر"
+       },
+       {
+        "e": "⛰️",
+        "t": "جبلُ رم وجبلُ أمّ الدامي",
+        "s": "شكّلتْهما التجويةُ والتعرية"
+       },
+       {
+        "e": "📸",
+        "t": "منطقةٌ سياحيّة"
+       }
+      ],
+      "cols": 3,
+      "title": "وادي رم"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-science-t1-u3-02-sun-10"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "يعني كل نجمة بالسما ممكن تكون شمس كبيرة بس بعيدة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-science-t1-u3-02-sun-11"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "شمس الصبح",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "الشمس طلعت! حسّيتوا بالدفا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-science-t1-u3-02-sun-01"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "الشمس نجم، بيضوّي بذاته!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "☀️",
+      "t": "الشمس نجم"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-science-t1-u3-02-sun-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "والنبتة بتحتاج ضوءها لتصنع غذاها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g2-science-t1-u3-02-sun-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "الشمس شو هي؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ما الشمس؟",
+      "options": [
+       {
+        "text": "نجم"
+       },
+       {
+        "text": "كوكب"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-sciencet1-u3-02-sun-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g2-science-t1-u3-02-sun-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "ولا منطّلع عليها مباشرة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g2-science-t1-u3-02-sun-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g2sc1-sun-p1",
+    "prompt": "الشمسُ أقربُ نجمٍ إلى الأرض",
+    "answer": true
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ثلاثُ كراتٍ متساوية. أيُّها تبدو أصغر؟",
+    "options": [
+     {
+      "text": "الكرةُ على بُعدِ 50 متراً"
+     },
+     {
+      "text": "الكرةُ على بُعدِ 25 متراً"
+     },
+     {
+      "text": "الكرةُ على بُعدِ مترٍ واحد"
+     }
+    ],
+    "answer": 0,
+    "id": "g2sc1-sun-p2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "النجمُ جسمٌ في الفضاء…",
+    "options": [
+     {
+      "text": "مُضِيءٌ بِذَاتِهِ"
+     },
+     {
+      "text": "لَا يُضِيءُ أَبَدًا"
+     }
+    ],
+    "answer": 0,
+    "id": "g2sc1-sun-star"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "distance",
+   "title": "مختبري: تأثيرُ المسافةِ في تقديرِ الحجم",
+   "say": "عندَك ثلاثُ كراتٍ متساويةٍ في الحجم. اسحبِ الخضراءَ إلى ٢٥ متراً، والزرقاءَ إلى ٥٠ متراً.",
+   "msgs": {
+    "g": "الكرةُ الخضراءُ ابتعدتْ، فبدتْ أصغر.",
+    "b": "الكرةُ الزرقاءُ أبعدُها، فبدتْ أصغرَها. الأشياءُ البعيدةُ تبدو صغيرة، لذلك تبدو النجومُ نقاطاً لامعة، وتبدو الشمسُ كبيرةً لأنّها أقربُ النجومِ إلينا."
+   },
+   "tasks": [
+    {
+     "id": "g",
+     "t": "٢٥ متراً"
+    },
+    {
+     "id": "b",
+     "t": "٥٠ متراً"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "لماذا تبدو الشمسُ أكبرَ من النجومِ الأخرى؟",
+    "options": [
+     {
+      "text": "لِأَنَّهَا أَقْرَبُ النُّجُومِ إِلَى الْأَرْضِ"
+     },
+     {
+      "text": "لِأَنَّهَا أَكْبَرُ النُّجُومِ"
+     }
+    ],
+    "answer": 0,
+    "id": "g2sc1-sun-why"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "لماذا تبدو النجومُ نقاطاً لامعةً في السماءِ ليلاً؟",
+    "options": [
+     {
+      "text": "لِأَنَّهَا بَعِيدَةٌ جِدًّا عَنَّا"
+     },
+     {
+      "text": "لِأَنَّهَا صَغِيرَةٌ جِدًّا"
+     }
+    ],
+    "answer": 0,
+    "id": "g2sc1-sun-dots"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "الشمسُ أكبرُ النجوم",
+    "answer": false,
+    "id": "g2sc1-sun-big"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "لماذا يجبُ ألّا ننظرَ إلى الشمسِ مباشرةً أو نلعبَ تحتَ أشعّتِها مدّةً طويلة؟",
+    "options": [
+     {
+      "text": "لِأَنَّ أَشِعَّتَهَا قَوِيَّةٌ وَتُؤْذِي الْعَيْنَيْنِ وَالْجِلْدَ"
+     },
+     {
+      "text": "لِأَنَّهَا بَعِيدَةٌ"
+     }
+    ],
+    "answer": 0,
+    "id": "g2sc1-sun-eyes"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g2-science-t1-u3-02-sun-pop0",
+    "rounds": [
+     {
+      "q": "النجمُ جسمٌ في الفضاء…",
+      "options": [
+       "مُضِيءٌ بِذَاتِهِ",
+       "لَا يُضِيءُ أَبَدًا"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "الشمسُ…",
+      "options": [
+       "نَجْمٌ",
+       "كَوْكَبٌ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "الأشياءُ البعيدةُ تبدو:",
+      "options": [
+       "صَغِيرَةً",
+       "كَبِيرَةً"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "أقربُ النجومِ إلى الأرض:",
+      "options": [
+       "الشَّمْسُ",
+       "الْقَمَرُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "يُسمّى وادي رمّ:",
+      "options": [
+       "وَادِيَ الْقَمَرِ",
+       "وَادِيَ الْمُوجِبِ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g2-science-t1-u3-02-sun-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "الشمسُ أقربُ نجمٍ إلى الأرض",
+      "b": 0
+     },
+     {
+      "t": "الشمسُ أكبرُ النجوم",
+      "b": 1
+     },
+     {
+      "t": "بعضُ النجومِ أكبرُ كثيراً من الشمس",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: الشمس نجم قريب",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "الشمسُ…",
+     "options": [
+      {
+       "text": "نَجْمٌ"
+      },
+      {
+       "text": "كَوْكَبٌ"
+      }
+     ],
+     "answer": 0,
+     "id": "g2sc1-sun-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "الأشياءُ البعيدةُ تبدو:",
+     "options": [
+      {
+       "text": "صَغِيرَةً"
+      },
+      {
+       "text": "كَبِيرَةً"
+      }
+     ],
+     "answer": 0,
+     "id": "g2sc1-sun-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "أقربُ النجومِ إلى الأرض:",
+     "options": [
+      {
+       "text": "الشَّمْسُ"
+      },
+      {
+       "text": "الْقَمَرُ"
+      }
+     ],
+     "answer": 0,
+     "id": "g2sc1-sun-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "يُسمّى وادي رمّ:",
+     "options": [
+      {
+       "text": "وَادِيَ الْقَمَرِ"
+      },
+      {
+       "text": "وَادِيَ الْمُوجِبِ"
+      }
+     ],
+     "answer": 0,
+     "id": "g2sc1-sun-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "بعضُ النجومِ أكبرُ كثيراً من الشمس",
+     "answer": true,
+     "id": "g2sc1-sun-quiz-5"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

@@ -1,0 +1,977 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يقيس كتل الأشياء باستعمال وحدات غير قياسيّة"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلين! لميس وعبّاس على المرجوحة. مين أثقل؟ اليوم رح نقيس الكتلة بالمكعّبات والميزان!",
+   "title": "وَحَدَاتُ الْكُتْلَةِ غَيْرُ الْقِيَاسِيَّةِ",
+   "emoji": "⚖️",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n1179.mp3"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: عيادةُ الدببة",
+   "shots": [
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "أهلًا بعيادة الدببة! الدكتورة ليان رح توزن المرضى.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🧸",
+      "t": "⚖️"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-04-mass-units-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بس ميزاننا ما عليه أرقام!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-04-mass-units-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "منستعمل المكعّبات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🟥",
+      "t": "؟"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-04-mass-units-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! منقدر نقيس الكتلة بالميزان والمكعّبات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أَقيسُ الْكُتْلَةَ بِالْمُكَعَّباتِ ⚖️"
+      ],
+      "e": "⚖️"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-04-mass-units-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منحطّ الطابة بكفّة، ومنزيد مكعّبات بالكفّة التانية لحدّ ما الكفّتين يتوازنوا. هون توازنوا على تمان مكعّبات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "متى نتوقّفُ عن إضافةِ المكعّبات؟",
+      "options": [
+       {
+        "text": "عندما تتوازنُ الكفّتان"
+       },
+       {
+        "text": "عندما تنزلُ كفّةُ المكعّبات"
+       },
+       {
+        "text": "بعدَ مكعّبٍ واحد"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-massu-f1"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "measure",
+       "measure": {
+        "kind": "mass",
+        "items": [
+         {
+          "e": "⚾",
+          "v": 8
+         }
+        ],
+        "unit": "🟥"
+       }
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-04-mass-units-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يعني كتلة الطابة تمان مكعّبات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "كُتْلَةُ الْكُرَةِ 8 مُكَعَّباتٍ"
+      ],
+      "e": "⚾"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-04-mass-units-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الدبدوب بكفّة، وأربع مكعّبات بالتانية، والميزان متوازن.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 7,
+     "stop": {
+      "type": "choice",
+      "prompt": "الميزانُ متوازن: دبٌّ في كفّة، و 4 مكعّباتٍ في الأخرى. كم مكعّبًا كتلةُ الدبّ؟",
+      "options": [
+       {
+        "text": "4"
+       },
+       {
+        "text": "8"
+       },
+       {
+        "text": "1"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-massu-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "measure",
+       "measure": {
+        "kind": "mass",
+        "items": [
+         {
+          "e": "🧸",
+          "v": 4
+         }
+        ],
+        "unit": "🟥"
+       }
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-04-mass-units-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والطابة تمان مكعّبات، والدبدوب أربعة: الطابة أتقل لأن مكعّباتها أكتر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "كتلةُ الكرة 8 مكعّبات، وكتلةُ الدبّ 4 مكعّبات. أيُّهما أثقل؟",
+      "options": [
+       {
+        "text": "الكرة"
+       },
+       {
+        "text": "الدبّ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ma2-massu-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "8 مُكَعَّباتٍ أَثْقَلُ مِنْ 4"
+      ],
+      "e": "⚖️"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-04-mass-units-08"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "الأرنب المريض: ستّ مكعّبات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 6,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "measure",
+       "measure": {
+        "kind": "mass",
+        "items": [
+         {
+          "e": "🐰",
+          "v": 6
+         }
+        ],
+        "unit": "🟥"
+       }
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-04-mass-units-09"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "والزرافة: تسع مكعّبات! هي الأتقل بالعيادة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🦒",
+      "t": "9 🟥"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-04-mass-units-10"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "كل المرضى انوزنوا. العيادة سكّرت!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-math-t2-u11-04-mass-units-11"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "المرجوحة",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "اركبوا المرجوحة اللي بتطلع وبتنزل!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-04-mass-units-01"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "أنا نزلت لتحت، يعني أنا أتقل من جنى.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⚖️",
+      "t": "يزن أثقل"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-04-mass-units-02"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "والكتاب وزنه قدّ عشر مكعّبات بالميزان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📕",
+      "t": "10 🧊"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-04-mass-units-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "الطرف اللي بنزل هو الأتقل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كتابٌ = 10 مكعّبات، ودفترٌ = 4. الأثقل:",
+      "options": [
+       {
+        "text": "الكتاب"
+       },
+       {
+        "text": "الدفتر"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-matht2-u11-04-mass-units-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-04-mass-units-04"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "يلّا نتمرجح!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-math-t2-u11-04-mass-units-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّهما أثقل؟ (الطرفُ الذي ينزل)",
+    "options": [
+     {
+      "emoji": "👦",
+      "text": "عبّاس",
+      "audio": "/lessons/1-math/g1t2/n1187.mp3"
+     },
+     {
+      "emoji": "👧",
+      "text": "لميس",
+      "audio": "/lessons/1-math/g1t2/n0978.mp3"
+     }
+    ],
+    "answer": 0,
+    "measure": {
+     "kind": "mass",
+     "items": [
+      {
+       "e": "👧",
+       "v": 2
+      },
+      {
+       "e": "👦",
+       "v": 4
+      }
+     ]
+    },
+    "id": "g1ma2-massunits-explore-1",
+    "audio": "/lessons/1-math/g1t2/n1186.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كتلةُ الكرة = … مكعّبات",
+    "answer": 8,
+    "measure": {
+     "kind": "mass",
+     "items": [
+      {
+       "e": "⚾",
+       "v": 8
+      }
+     ],
+     "unit": "🟥"
+    },
+    "id": "g1ma2-massunits-learn-1",
+    "audio": "/lessons/1-math/g1t2/n1189.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أقيسُ كتلةَ كلِّ شيءٍ مستعملاً المكعّباتِ والميزان.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅",
+   "audio": "/lessons/1-math/g1t2/n1191.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الكتلة = … مكعّبات تقريباً",
+    "answer": 2,
+    "measure": {
+     "kind": "mass",
+     "items": [
+      {
+       "e": "✏️",
+       "v": 2
+      }
+     ],
+     "unit": "🟥"
+    },
+    "id": "g1ma2-massunits-check-1",
+    "audio": "/lessons/1-math/g1t2/n1192.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الكتلة = … مكعّبات تقريباً",
+    "answer": 5,
+    "measure": {
+     "kind": "mass",
+     "items": [
+      {
+       "e": "🎨",
+       "v": 5
+      }
+     ],
+     "unit": "🟥"
+    },
+    "id": "g1ma2-massunits-check-2",
+    "audio": "/lessons/1-math/g1t2/n1192.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الكتلة = … مكعّبات تقريباً",
+    "answer": 3,
+    "measure": {
+     "kind": "mass",
+     "items": [
+      {
+       "e": "✂️",
+       "v": 3
+      }
+     ],
+     "unit": "🟥"
+    },
+    "id": "g1ma2-massunits-check-3",
+    "audio": "/lessons/1-math/g1t2/n1192.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الكتلة = … مكعّبات تقريباً",
+    "answer": 4,
+    "measure": {
+     "kind": "mass",
+     "items": [
+      {
+       "e": "📎",
+       "v": 4
+      }
+     ],
+     "unit": "🟥"
+    },
+    "id": "g1ma2-massunits-check-4",
+    "audio": "/lessons/1-math/g1t2/n1192.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الكتلة = … مكعّبات تقريباً",
+    "answer": 6,
+    "measure": {
+     "kind": "mass",
+     "items": [
+      {
+       "e": "📓",
+       "v": 6
+      }
+     ],
+     "unit": "🟥"
+    },
+    "id": "g1ma2-massunits-check-5",
+    "audio": "/lessons/1-math/g1t2/n1192.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الكتلة = … مكعّبات تقريباً",
+    "answer": 4,
+    "measure": {
+     "kind": "mass",
+     "items": [
+      {
+       "e": "🧻",
+       "v": 4
+      }
+     ],
+     "unit": "🟥"
+    },
+    "id": "g1ma2-massunits-check-6",
+    "audio": "/lessons/1-math/g1t2/n1192.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "تبرير: كم مكعّباً كتلةُ لعبةِ الدبّ؟ في الكفّةِ الأخرى 4 مكعّبات، والميزانُ متوازن.",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🧸",
+   "say": "تبرير: كم مكعّباً كتلةُ لعبةِ الدبّ؟ في الكفّةِ الأخرى أربعةُ مكعّبات، والميزانُ متوازن.",
+   "audio": "/lessons/1-math/g1t2/n1193.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كتلةُ الدبّ = … مكعّبات",
+    "answer": 4,
+    "measure": {
+     "kind": "mass",
+     "items": [
+      {
+       "e": "🧸",
+       "v": 4
+      }
+     ],
+     "unit": "🟥"
+    },
+    "id": "g1ma2-massunits-problem-1",
+    "audio": "/lessons/1-math/g1t2/n1194.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo",
+   "audio": "/lessons/1-math/g1t2/n0022.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الكتلة = … مكعّبات",
+    "answer": 7,
+    "measure": {
+     "kind": "mass",
+     "items": [
+      {
+       "e": "🍍",
+       "v": 7
+      }
+     ],
+     "unit": "🟥"
+    },
+    "id": "g1ma2-massunits-ex-1",
+    "audio": "/lessons/1-math/g1t2/n1195.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "التفّاحة = 5 مكعّبات، والموزة = 3 مكعّبات. أيّهما أثقل؟",
+    "options": [
+     {
+      "text": "التفّاحة 🍎",
+      "audio": "/lessons/1-math/g1t2/n1149.mp3"
+     },
+     {
+      "text": "الموزة 🍌",
+      "audio": "/lessons/1-math/g1t2/n1197.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ma2-massunits-ex-2",
+    "audio": "/lessons/1-math/g1t2/n1196.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار وحدات الكتلة",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "number",
+     "prompt": "الكتلة = … مكعّبات",
+     "answer": 3,
+     "measure": {
+      "kind": "mass",
+      "items": [
+       {
+        "e": "🍐",
+        "v": 3
+       }
+      ],
+      "unit": "🟥"
+     },
+     "id": "g1ma2-massunits-quiz-1",
+     "audio": "/lessons/1-math/g1t2/n1195.mp3"
+    },
+    {
+     "type": "number",
+     "prompt": "الكتلة = … مكعّبات",
+     "answer": 6,
+     "measure": {
+      "kind": "mass",
+      "items": [
+       {
+        "e": "📚",
+        "v": 6
+       }
+      ],
+      "unit": "🟥"
+     },
+     "id": "g1ma2-massunits-quiz-2",
+     "audio": "/lessons/1-math/g1t2/n1195.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "أضيف المكعّبات حتى…",
+     "options": [
+      {
+       "text": "تتوازن الكفّتان",
+       "audio": "/lessons/1-math/g1t2/n1199.mp3"
+      },
+      {
+       "text": "تنزل كفّة المكعّبات كثيراً",
+       "audio": "/lessons/1-math/g1t2/n1200.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ma2-massunits-quiz-3",
+     "audio": "/lessons/1-math/g1t2/n1198.mp3"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "أعطِ طفلك أشياء من المنزل، واطلب إليه قياس كتلها باستعمال الميزان الذي صنعتماه، ووحدة قياس غير قياسيّة (مثل الأزرار أو المكعّبات).",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: أعطِ طفلك أشياء من المنزل، واطلب إليه قياس كتلها باستعمال الميزان الذي صنعتماه، ووحدة قياس غير قياسيّة (مثل الأزرار أو المكعّبات).",
+   "audio": "/lessons/1-math/g1t2/n1201.mp3"
+  }
+ ],
+ "practiced": true
+}

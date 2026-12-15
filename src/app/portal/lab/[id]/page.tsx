@@ -22,7 +22,7 @@ export default async function PortalLab({ params }: { params: Promise<{ id: stri
       <Link href="/portal" className="inline-flex items-center gap-2 text-sm text-slate hover:text-ink"><BackArrow /> {t("رجوع", "Back")}</Link>
       <div className="mt-6 grid gap-8 border-b border-line pb-8 lg:grid-cols-[1.4fr_1fr]">
         <div>
-          <p className="text-sm text-gold">{subj(locale, c.subject)} · {kindLabel(t, c.kind, c.lab_slug)}</p>
+          <p className="text-sm text-green">{subj(locale, c.subject)} · {kindLabel(t, c.kind, c.lab_slug)}</p>
           <h1 className="display mt-3 text-4xl md:text-6xl">{ctitle(c, locale)}</h1>
           <p className="mt-4 max-w-xl leading-8 text-slate">{csummary(c, locale)}</p>
         </div>
@@ -30,7 +30,7 @@ export default async function PortalLab({ params }: { params: Promise<{ id: stri
           <div>
             <p className="text-xs text-slate">{t("أهداف التعلم", "Learning objectives")}</p>
             <ul className="mt-3 space-y-2 text-sm">
-              {meta.objectives.map((o) => <li key={o.en} className="flex gap-3"><span className="mt-2.5 h-px w-4 shrink-0 bg-gold" />{o[locale]}</li>)}
+              {meta.objectives.map((o) => <li key={o.en} className="flex gap-3"><span className="mt-2.5 h-px w-4 shrink-0 bg-orange" />{o[locale]}</li>)}
             </ul>
             {mine && mine.length > 0 && (
               <p className="mt-5 text-xs text-slate">{t("محاولاتك:", "Your attempts:")} <span className="num text-ink">{mine.length}</span> · {t("أفضل نتيجة", "best score")} <span className="num text-ink">{Math.max(...mine.map((m) => m.score ?? 0))}</span></p>
@@ -44,7 +44,7 @@ export default async function PortalLab({ params }: { params: Promise<{ id: stri
         ) : c.kind === "lab" && c.lab_slug ? (
           <LabClient contentId={c.id} slug={c.lab_slug} canSave={profile.role === "student"} />
         ) : c.kind === "video" && c.url ? (
-          <div className="aspect-video w-full max-w-4xl bg-night">
+          <div className="aspect-video w-full max-w-4xl bg-forest">
             <iframe src={c.url} className="h-full w-full" allowFullScreen />
           </div>
         ) : (

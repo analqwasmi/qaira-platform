@@ -6,7 +6,7 @@ import { useT } from "@/i18n/client";
 function F({ n, l, t = "text", req }: { n: string; l: string; t?: string; req?: boolean }) {
   return (
     <label className="block text-sm">
-      <span className="text-ink/80">{l}{req && <span className="text-gold"> *</span>}</span>
+      <span className="text-ink/80">{l}{req && <span className="text-green"> *</span>}</span>
       <input name={n} type={t} required={req} className="field mt-2" dir={t === "email" || t === "tel" ? "ltr" : undefined} />
     </label>
   );
@@ -18,7 +18,7 @@ export default function ContactForm() {
   if (state?.ok)
     return (
       <div className="border border-line bg-white p-10">
-        <p className="text-sm text-gold">{t("تم الاستلام", "Received")}</p>
+        <p className="text-sm text-green">{t("تم الاستلام", "Received")}</p>
         <p className="display mt-4 text-3xl">{t("شكراً لك. سيتواصل معك فريق QAIRA خلال يومي عمل.", "Thank you. The QAIRA team will be in touch within two working days.")}</p>
       </div>
     );

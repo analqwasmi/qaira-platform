@@ -1,0 +1,982 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "ينطق الشّهادتين نطقاً سليماً.",
+  "يتعرّف معنى الشّهادتين وأنّهما الرّكن الأوّل من أركان الإسلام.",
+  "يحدّد مواضع نطق الشّهادتين: الأذان والصّلاة."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! سمعت الأذان من المسجد؟ فيه جملتين حلوين كتير، اسمهم الشهادتان. يلّا نتعلّمهم!",
+   "title": "الشَّهَادَتَانِ",
+   "emoji": "🕌",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: صوتُ المؤذّن",
+   "shots": [
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "ماما! المؤذّن عم يأذّن بالمسجد!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📢",
+      "t": "صوتُ المؤذّن"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u1-02-shahada-01"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "يلّا نسمع، ونردّد معه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u1-02-shahada-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ماما، في جملتين بسمعهم كل مرّة: أشهد أن لا إله إلّا الله، وأشهد أنّ محمّداً رسول الله.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u1-02-shahada-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "هدول اسمهم الشهادتان. وهم أوّل ركن من أركان الإسلام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "cheer"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "☝️",
+      "t": "الشّهادتان: الرّكنُ الأوّلُ من أركانِ الإسلام"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "الشّهادتانِ هما الرّكنُ…",
+      "options": [
+       {
+        "text": "الأوّلُ من أركانِ الإسلام"
+       },
+       {
+        "text": "الثالثُ من أركانِ الإسلام"
+       }
+      ],
+      "answer": 0,
+      "id": "g1is1-shahada-f1"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u1-02-shahada-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الشهادتان: أشهد أن لا إله إلّا الله، وأشهد أنّ محمّداً رسول الله.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أشهدُ أنْ لا إلهَ إلّا الله",
+       "وأشهدُ أنَّ محمّداً رسولُ الله"
+      ],
+      "e": "☝️"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u1-02-shahada-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أوّلاً: الله خالقنا، وأعطانا نعم كتير. فمنعبده لحاله، وما منعبد غيره.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "مَن نعبد؟",
+      "options": [
+       {
+        "text": "اللهَ وحدَه"
+       },
+       {
+        "text": "الشمسَ والقمر"
+       }
+      ],
+      "answer": 0,
+      "id": "g1is1-shahada-f2"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🌍",
+        "t": "خلقَنا"
+       },
+       {
+        "e": "🎁",
+        "t": "أنعمَ علينا"
+       },
+       {
+        "e": "🤲",
+        "t": "نعبدُه وحدَه"
+       }
+      ],
+      "cols": 3,
+      "title": "أشهدُ أنْ لا إلهَ إلّا الله"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u1-02-shahada-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تانياً: سيّدنا محمّد صلّى الله عليه وسلّم، بعته الله ليعلّمنا ديننا الإسلام. منحبّه ومنطيعه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 11,
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "💚",
+        "t": "أرسلَه اللهُ تعالى"
+       },
+       {
+        "e": "📖",
+        "t": "يعلّمُنا الإسلام"
+       },
+       {
+        "e": "❤️",
+        "t": "نحبُّه ونطيعُه"
+       }
+      ],
+      "cols": 3,
+      "title": "أشهدُ أنَّ محمّداً رسولُ الله"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u1-02-shahada-07"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "مِس، وين منقول الشهادتين؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u1-02-shahada-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منسمعهم بالأذان كل يوم، ومنقولهم بالصلاة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 8,
+     "stop": {
+      "type": "choice",
+      "prompt": "أينَ أنطقُ الشّهادتين؟",
+      "options": [
+       {
+        "text": "في الأذانِ والصلاة"
+       },
+       {
+        "text": "في الملعب"
+       }
+      ],
+      "answer": 0,
+      "id": "g1is1-shahada-f3"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "📢",
+        "t": "الأذان"
+       },
+       {
+        "e": "🧎",
+        "t": "الصلاة"
+       }
+      ],
+      "cols": 2,
+      "title": "أينَ أنطقُ الشّهادتين؟"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u1-02-shahada-09"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وأنا كل ما يأذّن، بردّد ورا المؤذّن!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u1-02-shahada-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو ليان! هيك منحبّ الله ومنعبده، ومنحبّ رسوله ومنطيعه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💚",
+      "t": "أحبُّ اللهَ وأحبُّ رسولَه ﷺ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u1-02-shahada-11"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "ماما، صرت أعرف شو معنى الشهادتين، وردّدتهم مع الأذان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u1-02-shahada-12"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "الله يرضى عليك. خلّيهم دايماً على لسانك.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "fm-g1-islamic-t1-u1-02-shahada-13"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "كلمة بنحفظها بقلبنا",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "في كلمة هي أهمّ كلمة بحياة المسلم. بتعرفوها؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t1-u1-02-shahada-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "الشهادتين! نشهد أن لا إله إلا الله، وأنّ محمّداً رسول الله.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💚",
+      "t": "الشّهادتان"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t1-u1-02-shahada-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "يعني منعبد الله لحاله، ومنحبّ النبي ﷺ ومنطيعه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t1-u1-02-shahada-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "شو معنى أن لا إله إلا الله؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ما معنى لا إلهَ إلّا الله؟",
+      "options": [
+       {
+        "text": "نعبدُ اللهَ وحدَه"
+       },
+       {
+        "text": "نحبُّ اللعب"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-islamict1-u1-02-shahada-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t1-u1-02-shahada-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "أحسنتم! خلّوها دايماً على لسانكم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g1-islamic-t1-u1-02-shahada-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "سيّدُنا محمّدٌ ﷺ أرسلَه اللهُ تعالى…",
+    "options": [
+     {
+      "text": "ليعلّمَنا الدّينَ الإسلاميّ"
+     },
+     {
+      "text": "ليلعبَ معنا"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is1-shahada-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1is1-shahada-p2",
+    "prompt": "أسمعُ الشّهادتين في الأذان",
+    "answer": true
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "مَن الذي خلقَ الإنسانَ والسماواتِ والأرض؟",
+    "options": [
+     {
+      "text": "اللهُ تَعَالَى"
+     },
+     {
+      "text": "النَّاسُ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is1-shahada-who"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّبْ كلماتِ الشّهادةِ الأولى",
+    "items": [
+     "أَشْهَدُ",
+     "أَنْ",
+     "لَا",
+     "إِلَهَ",
+     "إِلَّا",
+     "اللهُ"
+    ],
+    "id": "g1is1-shahada-order"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "أكملِ الشّهادةَ الثانية",
+    "sentence": "وَأَشْهَدُ أَنَّ ___ رَسُولُ اللهِ",
+    "options": [
+     "مُحَمَّدًا",
+     "خَالِدًا"
+    ],
+    "answer": 0,
+    "id": "g1is1-shahada-fill"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "متى أسمعُ الشّهادتين كلَّ يوم؟",
+    "options": [
+     {
+      "emoji": "📢",
+      "text": "فِي الْأَذَانِ"
+     },
+     {
+      "emoji": "📺",
+      "text": "فِي الرُّسُومِ الْمُتَحَرِّكَةِ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is1-shahada-where"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "الشّهادتانِ هما الرّكنُ … من أركانِ الإسلام",
+    "options": [
+     {
+      "text": "الْأَوَّلُ"
+     },
+     {
+      "text": "الْخَامِسُ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1is1-shahada-pillar"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "أحبُّ رسولَ اللهِ ﷺ وأطيعُه",
+    "answer": true,
+    "id": "g1is1-shahada-tf"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-islamic-t1-u1-02-shahada-pop0",
+    "rounds": [
+     {
+      "q": "مَن الذي خلقَ الإنسانَ والسماواتِ والأرض؟",
+      "options": [
+       "اللهُ تَعَالَى",
+       "النَّاسُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "الشّهادتانِ هما الرّكنُ … من أركانِ الإسلام",
+      "options": [
+       "الْأَوَّلُ",
+       "الْخَامِسُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "أشهدُ أنْ لا إلهَ إلّا…",
+      "options": [
+       "اللهُ",
+       "الْإِنْسَانُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "أشهدُ أنَّ محمّداً…",
+      "options": [
+       "رَسُولُ اللهِ",
+       "مَلِكٌ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-islamic-t1-u1-02-shahada-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "أسمعُ الشّهادتين في الأذان",
+      "b": 0
+     },
+     {
+      "t": "أنطقُ الشّهادتين في الصّلاة",
+      "b": 0
+     },
+     {
+      "t": "أحبُّ رسولَ اللهِ ﷺ وأطيعُه",
+      "b": 0
+     },
+     {
+      "t": "نعبدُ اللهَ ونعبدُ غيرَه معه",
+      "b": 1
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: الشّهادتان",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "الشّهادتانِ هما الرّكنُ…",
+     "options": [
+      {
+       "text": "الْأَوَّلُ مِنْ أَرْكَانِ الْإِسْلَامِ"
+      },
+      {
+       "text": "الْأَخِيرُ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1is1-shahada-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "أشهدُ أنْ لا إلهَ إلّا…",
+     "options": [
+      {
+       "text": "اللهُ"
+      },
+      {
+       "text": "الْإِنْسَانُ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1is1-shahada-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "أشهدُ أنَّ محمّداً…",
+     "options": [
+      {
+       "text": "رَسُولُ اللهِ"
+      },
+      {
+       "text": "مَلِكٌ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1is1-shahada-quiz-3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "أنطقُ الشّهادتين في الصّلاة",
+     "answer": true,
+     "id": "g1is1-shahada-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "نعبدُ اللهَ ونعبدُ غيرَه معه",
+     "answer": false,
+     "id": "g1is1-shahada-quiz-5"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

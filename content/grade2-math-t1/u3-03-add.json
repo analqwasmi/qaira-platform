@@ -1,0 +1,917 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يجمع عددين ضمن 3 منازل دون إعادة تجميع"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلين! مكتبة الصف فيها 243 قصّة، وجابولنا 152 قصّة جديدة. كم صار عنّا؟ يلّا نجمع بالمنازل!",
+   "title": "الْجَمْعُ",
+   "emoji": "➕",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: قصص المكتبة",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يا ولاد، بمكتبة الصفّ 243 قصّة. واليوم وصل صندوق فيه 152 قصّة جديدة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "📚 243",
+       "📦 152"
+      ],
+      "e": "📦"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-03-add-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "واو! كم قصّة صار عنّا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-03-add-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "الأعداد كبيرة… كيف بنجمعهم؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-03-add-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منكتبهم فوق بعض: آحاد تحت آحاد، عشرات تحت عشرات، مئات تحت مئات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "  243",
+       "+ 152",
+       "المنازلُ فوقَ بعضِها"
+      ],
+      "e": "✏️"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-03-add-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منبدأ بالآحاد: 3 زائد 2 يساوي 5. بعدين العشرات: 4 زائد 5 يساوي 9. وآخر إشي المئات: 2 زائد 1 يساوي 3.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 13,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "col3",
+       "col3": {
+        "a": 243,
+        "b": 152,
+        "op": "+"
+       }
+      },
+      "pal": 0,
+      "title": "243 + 152"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-03-add-05"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "صار عنّا 395 قصّة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "243 + 152 = …",
+      "options": [
+       {
+        "text": "395"
+       },
+       {
+        "text": "385"
+       },
+       {
+        "text": "495"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-add-f1"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-03-add-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وهاي كمان: 516 زائد 322. 6 و2 تمانية، 1 و2 تلاتة، 5 و3 تمانية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "516 + 322 = …",
+      "options": [
+       {
+        "text": "838"
+       },
+       {
+        "text": "828"
+       },
+       {
+        "text": "738"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-add-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "col3",
+       "col3": {
+        "a": 516,
+        "b": 322,
+        "op": "+"
+       }
+      },
+      "pal": 0,
+      "title": "516 + 322"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-03-add-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "سؤال: ليش منبدأ من الآحاد؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "لماذا أبدأُ من الآحاد؟"
+      ],
+      "e": "🤔"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-03-add-08"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "لأنّه إذا طلعت الآحاد أكتر من تسعة، بنحتاج نحمل للعشرات!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-03-add-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صح! مسألة: بحديقة 215 وردة حمرا، و362 وردة بيضا. كم وردة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "215 + 362 = …",
+      "options": [
+       {
+        "text": "577"
+       },
+       {
+        "text": "567"
+       },
+       {
+        "text": "477"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-add-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "🌹 215 + 🤍 362 = ؟"
+      ],
+      "e": "🌹"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-03-add-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: منكتب عمودياً، ومنجمع الآحاد، ثمّ العشرات، ثمّ المئات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "① الآحاد",
+       "② العشرات",
+       "③ المئات"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-03-add-11"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "يلّا نرتّب القصص الجديدة على الرفوف!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📚",
+      "t": "395 قصّة"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u3-03-add-12"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "ألبوم الصور",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "بالألبوم 312 صورة، وصوّرنا بالرحلة 164.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u3-03-add-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "آحاد 2+4=6، عشرات 1+6=7، مئات 3+1=4.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📷",
+      "t": "312 + 164 = 476"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u3-03-add-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "صار عنّا 476 صورة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u3-03-add-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "312 + 164 = ؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "312 + 164",
+      "options": [
+       {
+        "text": "476"
+       },
+       {
+        "text": "466"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-matht1-u3-03-add-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u3-03-add-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "ذكريات كثيرة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u3-03-add-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "title": "أجمعُ بالمنازل",
+   "text": "أجمعُ الآحاد، ثمّ العشرات، ثمّ المئات.",
+   "emoji": "✏️"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الجمع",
+    "a": 342,
+    "b": 215,
+    "op": "+",
+    "id": "g2ma1-add-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الجمع",
+    "a": 243,
+    "b": 152,
+    "op": "+",
+    "id": "g2ma1-add-learn-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أجدُ ناتجَ الجمع.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الجمع",
+    "a": 321,
+    "b": 456,
+    "op": "+",
+    "id": "g2ma1-add-check-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الجمع",
+    "a": 514,
+    "b": 235,
+    "op": "+",
+    "id": "g2ma1-add-check-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الجمع",
+    "a": 602,
+    "b": 197,
+    "op": "+",
+    "id": "g2ma1-add-check-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الجمع",
+    "a": 730,
+    "b": 160,
+    "op": "+",
+    "id": "g2ma1-add-check-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 477,
+    "expr": "425 + 52 = ?",
+    "id": "g2ma1-add-check-5",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "في حديقةٍ 215 وردةً حمراء و 362 وردةً بيضاء. كم وردةً في الحديقة؟",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🌹"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الجمع",
+    "a": 215,
+    "b": 362,
+    "op": "+",
+    "id": "g2ma1-add-problem-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الجمع",
+    "a": 444,
+    "b": 333,
+    "op": "+",
+    "id": "g2ma1-add-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكمل",
+    "answer": 723,
+    "expr": "123 + 600 = ?",
+    "id": "g2ma1-add-ex-2",
+    "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g2-math-t1-u3-03-add-pop0",
+    "rounds": [
+     {
+      "q": "أبدأُ الجمعَ من منزلةِ…",
+      "options": [
+       "الآحاد",
+       "المئات",
+       "العشرات"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "425 + 52 = ?",
+      "options": [
+       "476",
+       "487",
+       "477",
+       "478"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "123 + 600 = ?",
+      "options": [
+       "723",
+       "724",
+       "722",
+       "733"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "350 + 140 = ?",
+      "options": [
+       "489",
+       "500",
+       "490",
+       "491"
+      ],
+      "answer": 2
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار الجمع",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "colcalc",
+     "prompt": "أجدُ ناتجَ الجمع",
+     "a": 132,
+     "b": 245,
+     "op": "+",
+     "id": "g2ma1-add-quiz-1"
+    },
+    {
+     "type": "colcalc",
+     "prompt": "أجدُ ناتجَ الجمع",
+     "a": 608,
+     "b": 281,
+     "op": "+",
+     "id": "g2ma1-add-quiz-2"
+    },
+    {
+     "type": "number",
+     "prompt": "أكمل",
+     "answer": 490,
+     "expr": "350 + 140 = ?",
+     "id": "g2ma1-add-quiz-3",
+     "audio": "/lessons/voice/e48e2b4c428ff3.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "أبدأُ الجمعَ من منزلةِ…",
+     "options": [
+      {
+       "text": "الآحاد"
+      },
+      {
+       "text": "المئات"
+      },
+      {
+       "text": "العشرات"
+      }
+     ],
+     "answer": 0,
+     "id": "g2ma1-add-quiz-4"
+    },
+    {
+     "type": "colcalc",
+     "prompt": "أجدُ ناتجَ الجمع",
+     "a": 470,
+     "b": 420,
+     "op": "+",
+     "id": "g2ma1-add-quiz-5"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "أكتبُ لطفلي عددين من ثلاثِ منازلَ بلا إعادةِ تجميع، ويجمعُهما عموديّاً ويشرحُ لي كلَّ منزلة.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: أكتبُ لطفلي عددين من ثلاثِ منازلَ بلا إعادةِ تجميع، ويجمعُهما عموديّاً ويشرحُ لي كلَّ منزلة."
+  }
+ ],
+ "practiced": true
+}

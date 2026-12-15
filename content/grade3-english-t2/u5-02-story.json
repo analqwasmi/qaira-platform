@@ -1,0 +1,1162 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Follow a picture story about a farm.",
+  "Answer Is she …? / Are they …? questions about the story.",
+  "Learn to pay attention and look after animals."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلاً! ليان وسامي بيساعدوا بمزرعة سيدهم. يلّا نشوف القصّة.",
+   "title": "Story time",
+   "emoji": "🐐"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: بوّابةُ الحظيرة",
+   "shots": [
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "اليوم منساعد سيدكم بالمزرعة. لازم نكون منتبهين!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏡",
+      "t": "Grandpa's farm"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-02-story-01"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "الولاد سألوا بابا كيف بيساعدوا، وبابا وزّع الشغل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "Who feeds the turkeys?",
+      "options": [
+       {
+        "text": "Sami"
+       },
+       {
+        "text": "Layan"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-fm2-s1"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "Can we help you, Dad?"
+       },
+       {
+        "e": "👨",
+        "t": "Yes, thanks! Sami, feed the turkeys, please.",
+        "r": true
+       },
+       {
+        "e": "👨",
+        "t": "Layan, feed the chickens and collect the eggs, please.",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "OK!"
+       },
+       {
+        "e": "👦",
+        "t": "Sure! But I love cows!"
+       }
+      ],
+      "title": "Can we help you?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-02-story-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "البقرات! I love cows! بس بدّي أسلّم عليهم شوي…",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-02-story-03"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "بابا! Where's Sami? He's running to the cows!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐄",
+      "t": "He's running to the cows."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-02-story-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "منسأل عن شي عم يصير هلّق: Is he feeding the turkeys? No, he isn't. وليان؟ Is she collecting the eggs? Yes, she is.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "Is Sami feeding the turkeys?",
+      "options": [
+       {
+        "text": "No, he isn't."
+       },
+       {
+        "text": "Yes, he is."
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-fm2-s2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Where's Sami? He's running to the cows.",
+        "hl": [
+         "running"
+        ],
+        "m": "أين سامي؟ إنّه يركضُ إلى الأبقار.",
+        "e": "🐄"
+       },
+       {
+        "t": "Is he feeding the turkeys? No, he isn't.",
+        "hl": [
+         "Is",
+         "he",
+         "isn't."
+        ],
+        "m": "هل يُطعمُ الدجاجَ الروميّ؟ لا.",
+        "e": "🦃"
+       },
+       {
+        "t": "Is Layan collecting the eggs? Yes, she is.",
+        "hl": [
+         "Is",
+         "is."
+        ],
+        "m": "هل تجمعُ ليان البيض؟ نعم.",
+        "e": "🥚"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-02-story-05"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "سامي! تركت البوّابة مفتوحة! العنزات طلعوا! Watch out, Sami!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐐",
+      "t": "Watch out!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-02-story-06"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "العنزات صاروا يركضوا ورا سامي!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "Are the goats sleeping?",
+      "options": [
+       {
+        "text": "No, they aren't. They're running."
+       },
+       {
+        "text": "Yes, they are."
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-fm2-s3"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "Look at the goats! Are they running?"
+       },
+       {
+        "e": "👨",
+        "t": "Yes, they are!",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "They're running after me! Help!"
+       }
+      ],
+      "title": "Watch out, Sami!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-02-story-07"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "مسكت سلّة البيض قبل ما توقع! The eggs are safe!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🥚",
+      "t": "The eggs are safe!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-02-story-08"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "I'm very sorry, Dad. ما انتبهت للبوّابة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-02-story-09"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "Don't worry about it! بس بالمزرعة لازم ننتبه دايماً: Pay attention!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👀",
+      "t": "Pay attention!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-02-story-10"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "Come on, everyone! Breakfast is ready!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🍳",
+      "t": "Breakfast is ready!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-02-story-11"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "البيض طيّب، والحليب طيّب كمان، وكل إشي بالمزرعة زاكي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "These eggs are good.",
+        "hl": [
+         "good."
+        ],
+        "m": "هذا البيضُ طيّب.",
+        "e": "🥚"
+       },
+       {
+        "t": "The milk is good, too.",
+        "hl": [
+         "good,",
+         "too."
+        ],
+        "m": "والحليبُ طيّبٌ أيضاً.",
+        "e": "🥛"
+       },
+       {
+        "t": "Everything is delicious on the farm.",
+        "hl": [
+         "delicious"
+        ],
+        "m": "كلُّ شيءٍ لذيذٌ في المزرعة.",
+        "e": "😋"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-02-story-12"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "ومنعتني بالحيوانات: منعطيهم مي، ومنطعميهم كل يوم، ومننظّف الحظيرة، ومنسكّر البوّابة. وما منلحقهم، وما منترك البوّابة مفتوحة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "You go out of the barn. You …",
+      "options": [
+       {
+        "text": "close the gate"
+       },
+       {
+        "text": "leave the gate open"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en2-fm2-s4"
+     },
+     "prop": {
+      "kind": "fork",
+      "a": "✅ Yes",
+      "b": "❌ No",
+      "items": [
+       {
+        "e": "💧",
+        "t": "Give the animals water.",
+        "k": 0
+       },
+       {
+        "e": "🏃",
+        "t": "Chase the animals.",
+        "k": 1
+       },
+       {
+        "e": "🌾",
+        "t": "Feed them every day.",
+        "k": 0
+       },
+       {
+        "e": "🔓",
+        "t": "Leave the gate open.",
+        "k": 1
+       },
+       {
+        "e": "🧹",
+        "t": "Clean the barn.",
+        "k": 0
+       },
+       {
+        "e": "🚪",
+        "t": "Close the gate.",
+        "k": 0
+       }
+      ],
+      "title": "Look after animals"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-02-story-13"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "تعلّمت اليوم: Pay attention! و Look after animals!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t2-u5-02-story-14"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "وين ابن عمّكم؟",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "وين ابن عمّكم سليم؟ Is he sleeping?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u5-02-story-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "No, he isn't! He's watering the flowers!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌷",
+      "t": "Is he...? No, he isn't."
+     },
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u5-02-story-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "And Uncle is washing the car!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u5-02-story-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "Is he sleeping? شو الجواب؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "Is he sleeping?",
+      "options": [
+       {
+        "text": "No, he isn't."
+       },
+       {
+        "text": "Yes, she is."
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-englisht2-u5-02-story-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u5-02-story-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "عيلة شغّيلة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g3-english-t2-u5-02-story-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "id": "g3en2-fm2-p1",
+    "prompt": "Put the story in order.",
+    "items": [
+     "🦃 Sami, feed the turkeys.",
+     "🐄 Sami runs to the cows.",
+     "🐐 The goats run after Sami.",
+     "🍳 Breakfast is ready!"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g3en2-fm2-p2",
+    "prompt": "Sami closes the gate.",
+    "answer": false
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "The children are helping at the school.",
+    "answer": false,
+    "id": "g3en2-fm2-tf-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "The children are collecting the eggs.",
+    "answer": true,
+    "id": "g3en2-fm2-tf-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🐔 Is she feeding the chickens?",
+    "options": [
+     {
+      "emoji": "✅",
+      "text": "Yes, she is."
+     },
+     {
+      "emoji": "❌",
+      "text": "No, she isn't."
+     }
+    ],
+    "answer": 0,
+    "id": "g3en2-fm2-feed"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Look after animals",
+   "say": "Is it good for farm animals? Sort the cards.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Oops! Try again.",
+    "water": "Yes! Animals need water.",
+    "feed": "Yes! Feed the animals every day.",
+    "clean": "Yes! Animals like a clean home.",
+    "chase": "No! Don't chase the animals.",
+    "gate": "No! Close the gate, please."
+   },
+   "tasks": [
+    {
+     "id": "yes",
+     "t": "Yes"
+    },
+    {
+     "id": "no",
+     "t": "No"
+    }
+   ],
+   "bins": [
+    {
+     "id": "yes",
+     "e": "😊",
+     "t": "Yes"
+    },
+    {
+     "id": "no",
+     "e": "🙁",
+     "t": "No"
+    }
+   ],
+   "items": [
+    {
+     "id": "water",
+     "e": "💧",
+     "t": "Give the goats water.",
+     "bin": "yes"
+    },
+    {
+     "id": "feed",
+     "e": "🌾",
+     "t": "Feed the chickens.",
+     "bin": "yes"
+    },
+    {
+     "id": "clean",
+     "e": "🧹",
+     "t": "Clean the barn.",
+     "bin": "yes"
+    },
+    {
+     "id": "chase",
+     "e": "🏃",
+     "t": "Chase the sheep.",
+     "bin": "no"
+    },
+    {
+     "id": "gate",
+     "e": "🚪",
+     "t": "Leave the gate open.",
+     "bin": "no"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g3-english-t2-u5-02-story-pop0",
+    "rounds": [
+     {
+      "q": "🐔 Is she feeding the chickens?",
+      "options": [
+       "✅ Yes, she is.",
+       "❌ No, she isn't."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Are the goats running?",
+      "options": [
+       "Yes, they are.",
+       "No, they aren't."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "The children collect the …",
+      "options": [
+       "eggs",
+       "apples"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Is he having breakfast? ✅",
+      "options": [
+       "Yes, he is.",
+       "No, he isn't."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Who leaves the gate open?",
+      "options": [
+       "Sami",
+       "Layan"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g3-english-t2-u5-02-story-bins1",
+    "bins": [
+     {
+      "t": "صح · True",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ · False",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "The children are collecting the eggs.",
+      "b": 0
+     },
+     {
+      "t": "Dad says: Don't worry about it!",
+      "b": 0
+     },
+     {
+      "t": "The children are helping at the school.",
+      "b": 1
+     },
+     {
+      "t": "Everything is delicious on the farm.",
+      "b": 0
+     },
+     {
+      "t": "Sami closes the gate.",
+      "b": 1
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g3-english-t2-u5-02-story-sayit2",
+    "lang": "en",
+    "items": [
+     {
+      "t": "Yes, she is.",
+      "e": "✅"
+     },
+     {
+      "t": "No, she isn't.",
+      "e": "❌"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Story",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "Are the goats running?",
+     "options": [
+      {
+       "text": "Yes, they are."
+      },
+      {
+       "text": "No, they aren't."
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fm2-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "The children collect the …",
+     "options": [
+      {
+       "text": "eggs"
+      },
+      {
+       "text": "apples"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fm2-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "Is he having breakfast? ✅",
+     "options": [
+      {
+       "text": "Yes, he is."
+      },
+      {
+       "text": "No, he isn't."
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fm2-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "Everything is delicious on the farm.",
+     "answer": true,
+     "id": "g3en2-fm2-quiz-5"
+    },
+    {
+     "type": "choice",
+     "prompt": "Who leaves the gate open?",
+     "options": [
+      {
+       "text": "Sami"
+      },
+      {
+       "text": "Layan"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en2-fm2-qz6"
+    },
+    {
+     "type": "truefalse",
+     "id": "g3en2-fm2-qz7",
+     "prompt": "Dad says: Don't worry about it!",
+     "answer": true
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

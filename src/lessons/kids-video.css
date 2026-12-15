@@ -114,3 +114,83 @@
 /* song: music notes floating up */
 @keyframes kv-note { 0% { transform: translateY(0) rotate(-10deg); opacity: 0; } 15% { opacity: .9; } 100% { transform: translateY(-70cqh) rotate(14deg); opacity: 0; } }
 .kv-note { animation: kv-note 5s ease-out infinite; }
+@keyframes kv-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes kv-fill { from { height: 0; } }
+
+/* ---------- scene worlds (worlds.tsx) ---------- */
+.kv-scrim { background: radial-gradient(ellipse 62% 58% at 50% 46%, rgba(255,255,255,.38), rgba(255,255,255,0) 72%); }
+.kv-w-cam { transition: transform 1.2s ease; animation: kv-w-pan 30s ease-in-out infinite alternate; }
+@keyframes kv-w-pan { from { translate: -6px 0; } to { translate: 6px 0; } }
+@keyframes kv-w-wave { from { transform: translateX(0); } to { transform: translateX(-40px); } }
+.kv-w-wave { animation: kv-w-wave linear infinite; }
+@keyframes kv-w-boat { 0% { transform: translate(-40px, 150px) rotate(-2deg); } 50% { transform: translate(200px, 148px) rotate(2deg); } 100% { transform: translate(460px, 150px) rotate(-2deg); } }
+.kv-w-boat { animation: kv-w-boat 60s linear infinite; }
+@keyframes kv-w-birds { from { transform: translate(-60px, 0); } to { transform: translate(460px, -20px); } }
+.kv-w-birds { animation: kv-w-birds 28s linear infinite; }
+@keyframes kv-w-flap { 0%,100% { transform: scaleY(1); } 50% { transform: scaleY(.4); } }
+.kv-w-flap { transform-box: fill-box; transform-origin: center; animation: kv-w-flap .6s ease-in-out infinite; }
+@keyframes kv-w-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+.kv-w-float { animation: kv-w-float 8s ease-in-out infinite; }
+@keyframes kv-w-orbit { to { transform: rotate(360deg); } }
+.kv-w-orbit { animation: kv-w-orbit 26s linear infinite; }
+@keyframes kv-w-comet { 0% { transform: translate(-40px, 20px); opacity: 0; } 5% { opacity: 1; } 25% { transform: translate(260px, 110px); opacity: 0; } 100% { transform: translate(260px, 110px); opacity: 0; } }
+.kv-w-comet { animation: kv-w-comet 9s ease-in infinite; }
+@keyframes kv-w-walk { from { transform: translateX(-80px); } to { transform: translateX(480px); } }
+.kv-w-walk { animation: kv-w-walk 70s linear infinite; }
+@keyframes kv-w-shimmer { 0%,100% { opacity: .05; } 50% { opacity: .2; } }
+.kv-w-shimmer { animation: kv-w-shimmer 4s ease-in-out infinite; }
+@keyframes kv-w-beam { 0%,100% { opacity: .5; } 50% { opacity: 1; } }
+.kv-w-beam { animation: kv-w-beam 7s ease-in-out infinite; }
+@keyframes kv-w-car { from { transform: translateX(-60px); } to { transform: translateX(480px); } }
+@keyframes kv-w-car2 { from { transform: translateX(480px); } to { transform: translateX(-80px); } }
+.kv-w-car { animation: kv-w-car 11s linear infinite; }
+.kv-w-car2 { animation: kv-w-car2 15s linear infinite; animation-delay: -6s; }
+@keyframes kv-w-sway { 0%,100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+.kv-w-sway { transform-box: fill-box; transform-origin: bottom center; animation: kv-w-sway 5s ease-in-out infinite; }
+@keyframes kv-w-snow { from { transform: translate(0, 0); } to { transform: translate(-30px, 240px); } }
+.kv-w-snow { animation: kv-w-snow linear infinite; }
+@keyframes kv-w-glow { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+.kv-w-glow { animation: kv-w-glow 3s ease-in-out infinite; }
+@keyframes kv-w-bubble { 0% { transform: translateY(0); opacity: 0; } 20% { opacity: 1; } 100% { transform: translateY(-34px); opacity: 0; } }
+.kv-w-bubble { animation: kv-w-bubble 2.1s ease-in infinite; }
+@keyframes kv-w-flow { to { stroke-dashoffset: -28; } }
+.kv-w-flow { animation: kv-w-flow 1.2s linear infinite; }
+@keyframes kv-w-ripple { from { r: 4; opacity: .9; } to { r: 16; opacity: 0; } }
+.kv-w-ripple { animation: kv-w-ripple 2.1s ease-out infinite; }
+@media (prefers-reduced-motion: reduce) { [class*="kv-w-"] { animation: none !important; } }
+
+/* --- film language (src/lessons/film.tsx): the camera, the cuts and the child actor */
+@keyframes kv-cam { from { transform: translate(var(--x0), var(--y0)) scale(var(--s0)) rotate(var(--r0)); } to { transform: translate(var(--x1), var(--y1)) scale(var(--s1)) rotate(var(--r1)); } }
+.kv-cam { animation: kv-cam var(--cam, 6s) cubic-bezier(.45,.05,.35,1) both; will-change: transform; }
+@keyframes kv-whip { from { transform: translateX(45%); filter: blur(14px); opacity: .3; } 60% { filter: blur(3px); } to { transform: none; filter: none; opacity: 1; } }
+@keyframes kv-through { from { transform: scale(1.6); filter: blur(10px); opacity: 0; } to { transform: none; filter: none; opacity: 1; } }
+@keyframes kv-dissolve { from { opacity: 0; filter: brightness(1.6); } to { opacity: 1; filter: none; } }
+.kv-cut-0 { animation: kv-whip .55s cubic-bezier(.3,.7,.2,1) both; }
+.kv-cut-1 { animation: kv-through .6s cubic-bezier(.3,.8,.3,1) both; }
+.kv-cut-2 { animation: kv-dissolve .7s ease-out both; }
+.kv-cut-3 { animation: kv-iris .7s cubic-bezier(.5,0,.2,1) both; }
+.kv-film-vig { background: radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(0,0,0,.28) 100%); }
+@keyframes kv-walkin { from { translate: -60cqh 0; } to { translate: 0 0; } }
+.kv-k-walkin { animation: kv-walkin 1.6s cubic-bezier(.3,.6,.4,1) both; }
+@keyframes kv-leg { 0%,100% { transform: rotate(16deg); } 50% { transform: rotate(-16deg); } }
+.kv-k-walkin .kv-k-legA { animation: kv-leg .4s ease-in-out 4; }
+.kv-k-walkin .kv-k-legB { animation: kv-leg .4s ease-in-out 4 reverse; }
+@keyframes kv-swing { 0%,100% { transform: rotate(-14deg); } 50% { transform: rotate(14deg); } }
+.kv-k-walkin .kv-k-swing, .kv-k-walkin .kv-k-armL { animation: kv-swing .4s ease-in-out 4; }
+@keyframes kv-breathe { 0%,100% { scale: 1 1; } 50% { scale: 1 1.015; } }
+.kv-k-breathe { animation: kv-breathe 3s ease-in-out infinite; transform-origin: bottom center; }
+@keyframes kv-point { 0% { transform: rotate(0); } 25%,100% { transform: rotate(-115deg); } }
+.kv-k-point { animation: kv-point 1.4s cubic-bezier(.3,.7,.3,1) .5s both; }
+@keyframes kv-wave { 0% { transform: rotate(0); } 20% { transform: rotate(-150deg); } 35%,65% { transform: rotate(-130deg); } 50%,80% { transform: rotate(-165deg); } 100% { transform: rotate(-150deg); } }
+.kv-k-wave { animation: kv-wave 2.2s ease-in-out .3s both; }
+@keyframes kv-up { 0%,100% { transform: rotate(-160deg); } 50% { transform: rotate(-175deg); } }
+.kv-k-up, .kv-hop .kv-k-armL { animation: kv-up .55s ease-in-out infinite; }
+.kv-hop .kv-k-armL { animation-name: kv-upl; }
+@keyframes kv-upl { 0%,100% { transform: rotate(160deg); } 50% { transform: rotate(175deg); } }
+@keyframes kv-chin { 0% { transform: rotate(0); } 30%,100% { transform: rotate(-150deg) translate(-4px, 4px); } }
+.kv-k-chin { animation: kv-chin 1.2s ease-out .4s both; }
+@keyframes kv-tilt { 0%,100% { transform: rotate(0); } 40%,70% { transform: rotate(-7deg); } }
+.kv-k-tilt { animation: kv-tilt 3.5s ease-in-out .5s infinite; }
+@keyframes kv-float { 0%,100% { translate: 0 0; rotate: -2deg; } 50% { translate: 0 -2.5cqh; rotate: 2deg; } }
+.kv-float { animation: kv-float 4s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .kv-cam, .kv-k-walkin, .kv-cut-0, .kv-cut-1 { animation-duration: .01s !important; } }

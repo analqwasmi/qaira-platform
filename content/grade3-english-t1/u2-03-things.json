@@ -1,0 +1,1207 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Name personal possessions.",
+  "Use our, your and their."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "وين مفاتيحي؟ وين تلفوني؟ يلّا نتعلّم أسماء أغراضنا، وكلمات تابعنا وتابعهم.",
+   "title": "Personal possessions",
+   "emoji": "🔑"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: صندوقُ الأغراضِ الضائعة",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شوفوا صندوق الأغراض الضائعة! مليان، ولازم نرجّع كل شي لصاحبه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "hold"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📦",
+      "t": "lost and found"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-03-things-01"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شو في بالصندوق؟ glasses نظّارات، keys مفاتيح، handbag شنطة إيد، backpack شنطة ظهر، phone تلفون، و computer كمبيوتر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "🔑 What are these?",
+      "options": [
+       {
+        "text": "keys"
+       },
+       {
+        "text": "glasses"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-th2-f1"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "👓",
+        "w": "glasses",
+        "m": "نظّارة"
+       },
+       {
+        "e": "🔑",
+        "w": "keys",
+        "m": "مفاتيح"
+       },
+       {
+        "e": "👜",
+        "w": "handbag",
+        "m": "حقيبةُ يد"
+       },
+       {
+        "e": "🎒",
+        "w": "backpack",
+        "m": "حقيبةُ ظهر"
+       },
+       {
+        "e": "📱",
+        "w": "phone",
+        "m": "هاتف"
+       },
+       {
+        "e": "💻",
+        "w": "computer",
+        "m": "حاسوب"
+       }
+      ],
+      "title": "our things"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-03-things-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ولمّا نحكي لمين الشي: our يعني تبعنا، your يعني تبعك أو تبعكم، و their يعني تبعهم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "(we) ___ glasses are blue.",
+      "options": [
+       {
+        "text": "Our"
+       },
+       {
+        "text": "Their"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-th2-our"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Our pens are blue and red.",
+        "hl": [
+         "Our"
+        ],
+        "m": "أقلامُنا زرقاءُ وحمراء. (we)",
+        "e": "🖊️"
+       },
+       {
+        "t": "Your keys are grey.",
+        "hl": [
+         "Your"
+        ],
+        "m": "مفاتيحُكم رماديّة. (you)",
+        "e": "🔑"
+       },
+       {
+        "t": "Their phones are green.",
+        "hl": [
+         "Their"
+        ],
+        "m": "هواتفُهم خضراء. (they)",
+        "e": "📱"
+       }
+      ],
+      "title": "our / your / their"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-03-things-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "المعلّمة سألت التوأم عن شنطهم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "(you) ___ backpacks are green.",
+      "options": [
+       {
+        "text": "Your"
+       },
+       {
+        "text": "Our"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-th2-f2"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👩‍🏫",
+        "t": "What colour are your backpacks?"
+       },
+       {
+        "e": "👧",
+        "t": "Our backpacks are green!",
+        "r": true
+       },
+       {
+        "e": "👩‍🏫",
+        "t": "And what colour are your phones?"
+       },
+       {
+        "e": "👦",
+        "t": "Our phones are green, too!",
+        "r": true
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-03-things-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ويلّا نغنّي أغنية الألوان مع their و our و your.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 24,
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "What colour are their glasses? Their glasses are blue.",
+        "hl": [
+         "their",
+         "Their"
+        ],
+        "e": "👓"
+       },
+       {
+        "t": "And their handbags are, too.",
+        "hl": [
+         "their"
+        ],
+        "e": "👜"
+       },
+       {
+        "t": "What colour are our keys? Our keys are grey. And our computer is, too.",
+        "hl": [
+         "our",
+         "Our"
+        ],
+        "e": "🔑"
+       },
+       {
+        "t": "What colour are your backpacks? Your backpacks are green.",
+        "hl": [
+         "your",
+         "Your"
+        ],
+        "e": "🎒"
+       }
+      ],
+      "title": "♪ What colour are their glasses?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-03-things-05"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ليان صنّفت الأغراض حسب لونها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "(they) ___ keys are grey.",
+      "options": [
+       {
+        "text": "Their"
+       },
+       {
+        "text": "Our"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-th2-f3"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "🔵",
+        "t": "blue"
+       },
+       {
+        "e": "⚪",
+        "t": "grey"
+       },
+       {
+        "e": "🟢",
+        "t": "green"
+       }
+      ],
+      "items": [
+       {
+        "e": "👓",
+        "t": "Their glasses are blue.",
+        "b": 0
+       },
+       {
+        "e": "👜",
+        "t": "Their handbags are blue, too.",
+        "b": 0
+       },
+       {
+        "e": "🔑",
+        "t": "Our keys are grey.",
+        "b": 1
+       },
+       {
+        "e": "💻",
+        "t": "Our computer is grey, too.",
+        "b": 1
+       },
+       {
+        "e": "🎒",
+        "t": "Your backpacks are green.",
+        "b": 2
+       },
+       {
+        "e": "📱",
+        "t": "Your phones are green, too.",
+        "b": 2
+       }
+      ],
+      "title": "what colour?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-03-things-06"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "ولاد صفّ ثالث ب لابسين قمصان برتقالي: They're wearing shirts. Their shirts are orange.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👕",
+      "t": "Their shirts are orange."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-03-things-07"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وإنتو لابسين صنادل بنّي: You're wearing sandals. Your sandals are brown.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🩴",
+      "t": "Your sandals are brown."
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "(you) ___ sandals are brown.",
+      "options": [
+       {
+        "text": "Your"
+       },
+       {
+        "text": "Their"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-th2-f4"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-03-things-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "Their glasses are blue؟ هاي نظّارات صفّ ثالث ب! خذوها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "hold"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👓",
+      "t": "Their glasses are blue."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-03-things-09"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "والمفاتيح الرمادي؟ Our keys are grey! هاي مفاتيح صفّنا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-03-things-10"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وهاد الكمبيوتر الرمادي كمان إلنا: Our computer is grey, too!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💻",
+      "t": "Our computer is grey, too."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-03-things-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "رجع كل شي لصاحبه. شكراً يا شطّار!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📦"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u2-03-things-12"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "وين المفاتيح؟",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "Where are my keys?",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u2-03-things-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "They're on the table! They're silver.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔑",
+      "t": "keys"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u2-03-things-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "And your glasses are black!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u2-03-things-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "شو يعني glasses؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What are glasses?",
+      "options": [
+       {
+        "text": "نظّارات"
+       },
+       {
+        "text": "مفاتيح"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-englisht1-u2-03-things-1"
+     },
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u2-03-things-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "Thank you! يلّا نطلع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u2-03-things-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "id": "g3en1-th2-p1",
+    "prompt": "Match.",
+    "pairs": [
+     [
+      "we",
+      "our"
+     ],
+     [
+      "you",
+      "your"
+     ],
+     [
+      "they",
+      "their"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g3en1-th2-p2",
+    "prompt": "Choose the word.",
+    "sentence": "(they) ___ handbags are blue.",
+    "options": [
+     "Their",
+     "Our"
+    ],
+    "answer": 0
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "👓 What's this?",
+    "options": [
+     {
+      "text": "glasses"
+     },
+     {
+      "text": "keys"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-th2-w-glasses"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🎒 What's this?",
+    "options": [
+     {
+      "text": "backpack"
+     },
+     {
+      "text": "handbag"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-th2-w-backpack"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "💻 What's this?",
+    "options": [
+     {
+      "text": "computer"
+     },
+     {
+      "text": "phone"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-th2-w-computer"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Whose things?",
+   "say": "Read and look. Put each thing with the right colour.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Oops! Try again.",
+    "glasses": "Their glasses are blue.",
+    "handbag": "And their handbags are, too.",
+    "keys": "Our keys are grey.",
+    "computer": "And our computer is, too.",
+    "backpack": "Your backpacks are green.",
+    "phone": "And your phones are, too."
+   },
+   "tasks": [
+    {
+     "id": "blue",
+     "t": "blue"
+    },
+    {
+     "id": "grey",
+     "t": "grey"
+    },
+    {
+     "id": "green",
+     "t": "green"
+    }
+   ],
+   "bins": [
+    {
+     "id": "blue",
+     "e": "🔵",
+     "t": "blue"
+    },
+    {
+     "id": "grey",
+     "e": "⚪",
+     "t": "grey"
+    },
+    {
+     "id": "green",
+     "e": "🟢",
+     "t": "green"
+    }
+   ],
+   "items": [
+    {
+     "id": "glasses",
+     "e": "👓",
+     "t": "Their glasses are blue.",
+     "bin": "blue"
+    },
+    {
+     "id": "handbag",
+     "e": "👜",
+     "t": "Their handbags are blue, too.",
+     "bin": "blue"
+    },
+    {
+     "id": "keys",
+     "e": "🔑",
+     "t": "Our keys are grey.",
+     "bin": "grey"
+    },
+    {
+     "id": "computer",
+     "e": "💻",
+     "t": "Our computer is grey, too.",
+     "bin": "grey"
+    },
+    {
+     "id": "backpack",
+     "e": "🎒",
+     "t": "Your backpacks are green.",
+     "bin": "green"
+    },
+    {
+     "id": "phone",
+     "e": "📱",
+     "t": "Your phones are green, too.",
+     "bin": "green"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "(they) ___ phones are green.",
+    "options": [
+     {
+      "text": "Their"
+     },
+     {
+      "text": "Your"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-th2-their"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "They're wearing shirts. Their shirts are …",
+    "options": [
+     {
+      "emoji": "🟠",
+      "text": "orange"
+     },
+     {
+      "emoji": "🟣",
+      "text": "purple"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-th2-orange"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g3-english-t1-u2-03-things-pop0",
+    "rounds": [
+     {
+      "q": "👓 What's this?",
+      "options": [
+       "glasses",
+       "keys"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🎒 What's this?",
+      "options": [
+       "backpack",
+       "handbag"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "💻 What's this?",
+      "options": [
+       "computer",
+       "phone"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "(they) ___ phones are green.",
+      "options": [
+       "Their",
+       "Your"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "They're wearing shirts. Their shirts are …",
+      "options": [
+       "🟠 orange",
+       "🟣 purple"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g3-english-t1-u2-03-things-memory1",
+    "pairs": [
+     [
+      "we",
+      "our"
+     ],
+     [
+      "you",
+      "your"
+     ],
+     [
+      "they",
+      "their"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g3-english-t1-u2-03-things-spell2",
+    "lang": "en",
+    "words": [
+     {
+      "w": "orange",
+      "e": "🟠"
+     },
+     {
+      "w": "purple",
+      "e": "🟣"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g3-english-t1-u2-03-things-sayit3",
+    "lang": "en",
+    "items": [
+     {
+      "t": "orange",
+      "e": "🟠"
+     },
+     {
+      "t": "purple",
+      "e": "🟣"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Our glasses are blue.",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "👓",
+     "options": [
+      {
+       "text": "glasses"
+      },
+      {
+       "text": "keys"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-th2-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "(you) ___ backpacks are green.",
+     "options": [
+      {
+       "text": "Your"
+      },
+      {
+       "text": "Our"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-th2-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "(they) ___ keys are grey.",
+     "options": [
+      {
+       "text": "Their"
+      },
+      {
+       "text": "Our"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-th2-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "📱",
+     "options": [
+      {
+       "text": "phone"
+      },
+      {
+       "text": "computer"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-th2-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "Our = we have it.",
+     "answer": true,
+     "id": "g3en1-th2-quiz-5"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

@@ -1,0 +1,1656 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يقارن بين أعداد ضمن 6 منازل",
+  "يرتّب أعداداً تصاعدياً وتنازلياً"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلين! أيّ بحر أكبر: البحر الأحمر ولا البحر الأسود؟ يلّا نقارن الأعداد الكبيرة!",
+   "title": "مُقارَنَةُ الْأَعْدادِ وَتَرْتيبُها",
+   "emoji": "🌊",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: مين البحر الأكبر؟",
+   "shots": [
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "سامي، اسمع شو مكتوب بالموسوعة: مساحة البحر الأحمر 438000 كيلومتر مربع، ومساحة البحر الأسود 436400.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "push",
+     "at": 495,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "أكيد البحر الأسود أكبر! شوفي عدده: فيه ستّة وأربعة، والأحمر كلّه أصفار!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🔴",
+        "t": "البحرُ الأحمر 438000 km²"
+       },
+       {
+        "e": "⚫",
+        "t": "البحرُ الأسود 436400 km²"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "الأصفار مش معناها إنّه صغير! بس والله الرقمين شبه بعض، كيف بدنا نعرف؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "كل واحد فيكم متأكّد من حاله! خلّوا معلّمتكم بكرا تحكم بينكم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! سمعت إنّو في خلاف على البحار. مين البحر الأكبر: الأحمر ولا الأسود؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "البحرُ الأحمر: 438000 km²",
+       "البحرُ الأسود: 436400 km²"
+      ],
+      "e": "🌊"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أوّل خطوة دايماً: بنعدّ المنازل. العددين فيهم ستّ منازل، يعني بنقدر نقارنهم منزلة منزلة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "① أعدُّ المنازل",
+       "438000 ← 6 منازل",
+       "436400 ← 6 منازل"
+      ],
+      "e": "🔢"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تاني خطوة: بنكتبهم فوق بعض، كل رقم تحت رقم من نفس منزلته. وبنبلّش المقارنة من اليسار، من أكبر منزلة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 13,
+     "prop": {
+      "kind": "pv",
+      "n": 438000,
+      "phase": "cmp",
+      "m": 436400
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مئات الألوف: أربعة وأربعة، متساويين. عشرات الألوف: تلاتة وتلاتة، متساويين. آحاد الألوف: تمانية وستّة، هون أوّل فرق!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "pv",
+      "n": 438000,
+      "phase": "cmp",
+      "m": 436400
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-08"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "تمانية أكبر من ستّة! يعني البحر الأحمر أكبر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-09"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "بس يا مِس، لسّا ما قارنّا باقي الأرقام!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 410,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ما في داعي يا سامي. أوّل منزلة فيها فرق هي اللي بتحكم، وما بنكمّل بعدها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أوّلُ منزلةٍ فيها فرقٌ تحكم",
+       "8 > 6",
+       "438000 > 436400"
+      ],
+      "e": "⚖️",
+      "hl": "438000 > 436400"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وبنكتب النتيجة برموز: الرمز > معناه أكبر من، والرمز < معناه أصغر من. والفتحة الواسعة دايماً جهة العدد الأكبر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "> أكبرُ من",
+       "< أصغرُ من",
+       "= يساوي"
+      ],
+      "e": "🐊"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-12"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "يعني بنقرأها: أربعمية وتمانية وتلاتين ألف، أكبر من أربعمية وستّة وتلاتين ألف وأربعمية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-13"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يلّا جرّبوا لحالكم: قارنوا 854721 و 864256.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "compare",
+      "prompt": "أضعُ الرمزَ المناسب",
+      "a": 854721,
+      "b": 864256,
+      "symbols": true,
+      "id": "g4ma1-cmp-learn-1"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "854721  ○  864256"
+      ],
+      "e": "✍️"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-14"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مئات الألوف تمانية وتمانية، متساويين. عشرات الألوف خمسة وستّة: خمسة أصغر من ستّة. إذن 854721 أصغر من 864256.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "pv",
+      "n": 854721,
+      "phase": "cmp",
+      "m": 864256
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-15"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "يا مِس، أنا عندي سؤال: 85619 أكبر من 586109، صح؟ لأنّ تمانية أكبر من خمسة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🤔",
+      "t": "85619 ؟ 586109"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-16"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "استنّي يا ليان، العددين مش بنفس الطول! واحد أطول من التاني.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 410,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-17"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صح يا سامي! ليان نسيت الخطوة الأولى. 586109 فيه ستّ منازل، و85619 فيه خمس منازل بس. العدد اللي منازله أكتر هو الأكبر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 13,
+     "prop": {
+      "kind": "pv",
+      "n": 85619,
+      "phase": "cmp",
+      "m": 586109
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-18"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يعني ما بنقارن الرقم الأوّل من اليسار إلّا إذا كان عدد المنازل نفسه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ العددين أكبر؟",
+      "options": [
+       {
+        "text": "99870"
+       },
+       {
+        "text": "100200"
+       }
+      ],
+      "answer": 1,
+      "id": "g4ma1-cmp-f1"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "منازلُ أكثر ← عددٌ أكبر",
+       "85619 < 586109"
+      ],
+      "e": "💡"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-19"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "طيب وإمتى بنحط إشارة يساوي؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-20"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "لمّا يكون كل رقم بمنزلته مساوي للرقم اللي تحته، بكل المنازل. متل 205090 و 205090.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 11,
+     "prop": {
+      "kind": "pv",
+      "n": 205090,
+      "phase": "cmp",
+      "m": 205090
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-21"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "انتبهوا للأعداد اللي بتتشابه كتير: 195408 و 195480. وين أوّل فرق؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "compare",
+      "prompt": "أضعُ الرمزَ المناسب",
+      "a": 195408,
+      "b": 195480,
+      "symbols": true,
+      "id": "g4ma1-cmp-check-3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "195408  ○  195480"
+      ],
+      "e": "🔍"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-22"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "كل المنازل متساوية لحدّ العشرات: صفر وتمانية. إذن 195408 أصغر من 195480.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 11,
+     "prop": {
+      "kind": "pv",
+      "n": 195408,
+      "phase": "cmp",
+      "m": 195480
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-23"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "هلّق بدنا نرتّب أعداد. هاي أعداد السكّان بتلات محافظات من بلدنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "جرش: 188160",
+       "مأدبا: 316629",
+       "العقبة: 237059"
+      ],
+      "e": "🏙️"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-24"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الترتيب التصاعدي من الأصغر للأكبر، متل ما بنطلع الدرج. والترتيب التنازلي من الأكبر للأصغر، متل ما بننزل عنه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "تصاعديّاً ⬆️ من الأصغر",
+       "تنازليّاً ⬇️ من الأكبر"
+      ],
+      "e": "🪜"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-25"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "كلّهم ستّ منازل! بنقارن مئات الألوف: واحد، وتلاتة، واتنين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ محافظةٍ عددُ سكّانِها أكبر؟",
+      "options": [
+       {
+        "text": "مأدبا 316629"
+       },
+       {
+        "text": "العقبة 237059"
+       },
+       {
+        "text": "جرش 188160"
+       }
+      ],
+      "answer": 0,
+      "id": "g4ma1-cmp-f2"
+     },
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-26"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو! مأدبا الأكبر، بعدها العقبة، بعدها جرش. هاد الترتيب التنازلي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "316629 > 237059 > 188160"
+      ],
+      "e": "⬇️"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-27"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والترتيب التصاعدي هو نفس الأعداد بالعكس: جرش، بعدها العقبة، بعدها مأدبا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "188160 < 237059 < 316629"
+      ],
+      "e": "⬆️"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-28"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا الخطوات: نعدّ المنازل أوّل، بعدين نقارن من اليسار، وأوّل فرق بيحكم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "① أعدُّ المنازل",
+       "② أقارنُ من اليسار",
+       "③ أوّلُ فرقٍ يحكم"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-29"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "هاه، مين ربح؟ الأحمر ولا الأسود؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "think"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-30"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "البحر الأحمر! قارنّا من اليسار، وأوّل فرق كان بآحاد الألوف: تمانية أكبر من ستّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-31"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وأنا تعلّمت إنّ الأصفار مش معناها العدد صغير. المهم المنازل!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-32"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "يا سلام! بكرا بنرتّب مسافات رحلاتنا من الأقصر للأطول. هيك صرتوا أبطال المقارنة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 760,
+     "dialect": "jo",
+     "id": "fm-g4-math-t1-u1-02-compare-33"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "أطول نهر",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "النيل 6650 كم، والأمازون 6400 كم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-math-t1-u1-02-compare-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "الألوف: 6 و6 متساوية. المئات: 6 أكبر من 4!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌊",
+      "t": "6650 > 6400"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-math-t1-u1-02-compare-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "يعني النيل أطول.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g4-math-t1-u1-02-compare-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "أيّ أكبر: 6650 ولّا 6400؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّهما أكبر؟",
+      "options": [
+       {
+        "text": "6650"
+       },
+       {
+        "text": "6400"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-matht1-u1-02-compare-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-math-t1-u1-02-compare-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "جغرافيا وحساب!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g4-math-t1-u1-02-compare-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "title": "أُطَبِّقُ",
+   "text": "أضعُ العلمَ على الخطِّ عندَ مساحةِ البحرِ الأحمر.",
+   "emoji": "🚩"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pline",
+    "prompt": "أين يقعُ العددُ 438000 على خطِّ الأعداد؟",
+    "min": 430000,
+    "max": 440000,
+    "step": 2000,
+    "minor": 1000,
+    "answer": 438000,
+    "tol": 500,
+    "id": "g4ma1-cmp-line-1"
+   }
+  },
+  {
+   "type": "say",
+   "title": "أفرزُ الأعداد",
+   "text": "أضعُ كلَّ عددٍ في سلّتِه: أكبرُ من 500000، أو أصغرُ منه.",
+   "emoji": "🧺"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ الأعدادَ: أكبرُ من 500000 أم أصغرُ منه؟",
+    "bins": [
+     {
+      "t": "أكبرُ من 500000",
+      "e": "⬆️"
+     },
+     {
+      "t": "أصغرُ من 500000",
+      "e": "⬇️"
+     }
+    ],
+    "items": [
+     {
+      "t": "586109",
+      "b": 0
+     },
+     {
+      "t": "85619",
+      "b": 1
+     },
+     {
+      "t": "499999",
+      "b": 1
+     },
+     {
+      "t": "500100",
+      "b": 0
+     },
+     {
+      "t": "91000",
+      "b": 1
+     },
+     {
+      "t": "610000",
+      "b": 0
+     }
+    ],
+    "hint": "أعدُّ المنازلَ أوّلاً، ثمّ أقارنُ من اليسار.",
+    "id": "g4ma1-cmp-sort-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أضعُ الرمزَ (< أو > أو =)، وأرتّبُ الأعداد.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "64583 ○ 42165",
+    "a": 64583,
+    "b": 42165,
+    "symbols": true,
+    "id": "g4ma1-cmp-check-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "721586 ○ 786521",
+    "a": 721586,
+    "b": 786521,
+    "symbols": true,
+    "id": "g4ma1-cmp-check-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "عددُ السكّانِ في 3 محافظات: جرش 188160، مأدبا 316629، العقبة 237059. أرتّبُها تنازليّاً.",
+   "title": "مِنَ الْحَياةِ",
+   "emoji": "🌍"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "أرتّبُ الأعدادَ تنازليّاً (من الأكبر)",
+    "items": [
+     "316629",
+     "237059",
+     "188160"
+    ],
+    "id": "g4ma1-cmp-life-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "أرتّبُ الأعدادَ تصاعديّاً (من الأصغر)",
+    "items": [
+     "9254",
+     "42586",
+     "54823",
+     "64588"
+    ],
+    "id": "g4ma1-cmp-check-4"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أكتشفُ الخطأ: قالتْ شهدُ إنَّ 85619 أكبرُ من 586109 لأنَّ 8 أكبرُ من 5. ما الخطأُ الذي وقعتْ فيه؟",
+   "title": "مَهاراتُ التَّفْكيرِ الْعُلْيا",
+   "emoji": "💡"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "الأكبرُ هو:",
+    "options": [
+     {
+      "text": "586109"
+     },
+     {
+      "text": "85619"
+     }
+    ],
+    "answer": 0,
+    "explain": "586109 فيه 6 منازل، و 85619 فيه 5 منازلَ فقط، فالعددُ الأكثرُ منازلَ هو الأكبر.",
+    "id": "g4ma1-cmp-problem-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "compare",
+    "prompt": "653000 ○ 65300",
+    "a": 653000,
+    "b": 65300,
+    "symbols": true,
+    "id": "g4ma1-cmp-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "أرتّبُ تنازليّاً",
+    "items": [
+     "975348",
+     "869542",
+     "857904",
+     "86421"
+    ],
+    "id": "g4ma1-cmp-ex-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أكبرُ عددٍ من 5 منازلَ مختلفة",
+    "answer": 98765,
+    "expr": "?",
+    "id": "g4ma1-cmp-ex-3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g4-math-t1-u1-02-compare-pop0",
+    "rounds": [
+     {
+      "q": "الأكبرُ هو:",
+      "options": [
+       "586109",
+       "85619"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "أيُّ الأعدادِ أكبر؟",
+      "options": [
+       "600814",
+       "128000",
+       "99999"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "أكبرُ عددٍ من 5 منازلَ مختلفة  ?",
+      "options": [
+       "98765",
+       "98766",
+       "98764",
+       "98775"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "saynum",
+    "prompt": "أقرأُ العددَ بصوتي",
+    "id": "gm-g4-math-t1-u1-02-compare-saynum1",
+    "n": 438000,
+    "audio": "/lessons/voice/2d7ddf172b8755.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "saynum",
+    "prompt": "أقرأُ العددَ بصوتي",
+    "id": "gm-g4-math-t1-u1-02-compare-saynum2",
+    "n": 500000,
+    "audio": "/lessons/voice/2d7ddf172b8755.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار مقارنة الأعداد وترتيبها",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "compare",
+     "prompt": "83412 ○ 80766",
+     "a": 83412,
+     "b": 80766,
+     "symbols": true,
+     "id": "g4ma1-cmp-quiz-1"
+    },
+    {
+     "type": "compare",
+     "prompt": "28000 ○ 28000",
+     "a": 28000,
+     "b": 28000,
+     "symbols": true,
+     "id": "g4ma1-cmp-quiz-2"
+    },
+    {
+     "type": "order",
+     "prompt": "أرتّبُ تصاعديّاً",
+     "items": [
+      "507451",
+      "587741",
+      "748168",
+      "785753"
+     ],
+     "id": "g4ma1-cmp-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "أيُّ الأعدادِ أكبر؟",
+     "options": [
+      {
+       "text": "600814"
+      },
+      {
+       "text": "128000"
+      },
+      {
+       "text": "99999"
+      }
+     ],
+     "answer": 0,
+     "id": "g4ma1-cmp-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "العددُ ذو المنازلِ الأكثرِ هو الأكبر.",
+     "answer": true,
+     "id": "g4ma1-cmp-quiz-5"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "أكتبُ مع طفلي 4 أسعارٍ لسيّاراتٍ أو شققٍ من إعلان، ونرتّبُها من الأرخصِ إلى الأغلى.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: أكتبُ مع طفلي 4 أسعارٍ لسيّاراتٍ أو شققٍ من إعلان، ونرتّبُها من الأرخصِ إلى الأغلى."
+  }
+ ],
+ "practiced": true
+}

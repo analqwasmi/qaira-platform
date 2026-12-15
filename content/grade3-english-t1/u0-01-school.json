@@ -1,0 +1,1185 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Say and order the letters of the alphabet.",
+  "Use this, that, these and those.",
+  "Ask and spell names."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "صباح الخير! رجعنا عالمدرسة. يلّا نتعرّف على أصحابنا من جديد ونتعلّم الفرق بين this و that.",
+   "title": "Back to school",
+   "emoji": "🏫"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: أوّلُ يومٍ ورفيقةٌ جديدة",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "Good morning, everyone! Welcome back! أهلاً فيكم بأوّل يوم بالمدرسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏫",
+      "t": "Welcome back!"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "Good morning, teacher! مِس، شنطتي مليانة أغراض جديدة: أقلام، وألوان، وكتب!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يلّا نحكي عنها بالإنجليزي. للشي القريب منّا منقول this: This is a pen. ولأكثر من واحد قريبين منقول these: These are pens.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "✏️✏️ (near) ___ are pencils.",
+      "options": [
+       {
+        "text": "These"
+       },
+       {
+        "text": "This"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-sch-f1"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "This is a pen.",
+        "hl": [
+         "This"
+        ],
+        "m": "هذا قلم. (قريب، واحد)",
+        "e": "👇"
+       },
+       {
+        "t": "These are pens.",
+        "hl": [
+         "These"
+        ],
+        "m": "هذه أقلام. (قريبة، أكثرُ من واحد)",
+        "e": "👇👇"
+       },
+       {
+        "t": "These are my crayons.",
+        "hl": [
+         "These"
+        ],
+        "m": "هذه ألواني.",
+        "e": "🖍️"
+       }
+      ],
+      "title": "near: this / these"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-03"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "وهداك الكتاب البعيد عالرفّ؟ وهديك الطابات بآخر الصف؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "للشي البعيد منقول that: That is a book. ولأكثر من واحد بعاد منقول those: Those are books.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 17,
+     "stop": {
+      "type": "choice",
+      "prompt": "📕 (far) ___ is a book.",
+      "options": [
+       {
+        "text": "That"
+       },
+       {
+        "text": "These"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-sch-f2"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "That is a book.",
+        "hl": [
+         "That"
+        ],
+        "m": "ذلك كتاب. (بعيد، واحد)",
+        "e": "👉"
+       },
+       {
+        "t": "Those are books.",
+        "hl": [
+         "Those"
+        ],
+        "m": "تلك كتب. (بعيدة، أكثرُ من واحد)",
+        "e": "👉👉"
+       },
+       {
+        "t": "Those are balls.",
+        "hl": [
+         "Those"
+        ],
+        "m": "تلك كرات.",
+        "e": "⚽"
+       }
+      ],
+      "title": "far: that / those"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "يلّا نسأل حالنا سؤالين: قريب ولّا بعيد؟ واحد ولّا أكثر؟ وبعدين منختار الكلمة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "🖍️🖍️ (far) ___ are crayons.",
+      "options": [
+       {
+        "text": "Those"
+       },
+       {
+        "text": "That"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-sch-f3"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "👇",
+        "t": "This is a …"
+       },
+       {
+        "e": "👇👇",
+        "t": "These are …"
+       },
+       {
+        "e": "👉",
+        "t": "That is a …"
+       },
+       {
+        "e": "👉👉",
+        "t": "Those are …"
+       }
+      ],
+      "items": [
+       {
+        "e": "🖊️",
+        "t": "pen (near)",
+        "b": 0
+       },
+       {
+        "e": "✏️✏️",
+        "t": "pencils (near)",
+        "b": 1
+       },
+       {
+        "e": "📕",
+        "t": "book (far)",
+        "b": 2
+       },
+       {
+        "e": "🖍️🖍️",
+        "t": "crayons (far)",
+        "b": 3
+       },
+       {
+        "e": "🎒",
+        "t": "bag (near)",
+        "b": 0
+       },
+       {
+        "e": "⚽⚽",
+        "t": "balls (far)",
+        "b": 3
+       }
+      ],
+      "title": "near or far? one or many?"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-06"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "These are my pencils. Wow! Fourteen pencils! و Those pencils are cool!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✏️",
+      "t": "fourteen pencils"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وهلّق صفّقوا وغنّوا معي الحروف بالترتيب: Clap your hands and chant with me!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "What comes after G?",
+      "options": [
+       {
+        "text": "H"
+       },
+       {
+        "text": "F"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-sch-f4"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Clap your hands and chant with me.",
+        "hl": [
+         "Clap",
+         "chant"
+        ],
+        "m": "صفّقْ وغنِّ معي.",
+        "e": "👏"
+       },
+       {
+        "t": "A B C D E F G",
+        "hl": [
+         "A",
+         "B",
+         "C"
+        ]
+       },
+       {
+        "t": "H I J K L M N O P"
+       },
+       {
+        "t": "Q R S T U V, W X Y Z!",
+        "hl": [
+         "Z!"
+        ]
+       }
+      ],
+      "title": "♪ the alphabet chant"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "عنّا طالبة جديدة بالصف! تعالي يا حبيبتي. This is our new friend.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "👧🏽",
+      "t": "a new friend"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-09"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ليان سلّمت عليها وسألتها عن اسمها، وبعدين كيف بتتهجّاه حرف حرف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "How do you spell Sami?",
+      "options": [
+       {
+        "text": "S-a-m-i"
+       },
+       {
+        "text": "S-m-a-i"
+       }
+      ],
+      "answer": 0,
+      "id": "g3en1-sch-f5"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "Hello. What's your name?",
+        "r": true
+       },
+       {
+        "e": "👧🏽",
+        "t": "My name's Asma."
+       },
+       {
+        "e": "👧",
+        "t": "How do you spell Asma?",
+        "r": true
+       },
+       {
+        "e": "👧🏽",
+        "t": "A-s-m-a."
+       },
+       {
+        "e": "👧",
+        "t": "A-s-m-a? That's right.",
+        "r": true
+       }
+      ],
+      "title": "spelling names"
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-10"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "وأنا! My name's Sami. S-a-m-i!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🏷️",
+        "t": "S-a-m-i"
+       },
+       {
+        "e": "🏷️",
+        "t": "L-a-y-a-n"
+       },
+       {
+        "e": "🏷️",
+        "t": "A-s-m-a"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-11"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "Asma, this is my pen، وهاي هديّة إلك عشان أوّل يوم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🖊️",
+      "t": "This is a pen."
+     },
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-12"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "برافو عليكم! سنة حلوة إلكم كلّكم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g3-english-t1-u0-01-school-13"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "ترتيب المطبخ",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "ساعدوني نرتّب المطبخ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u0-01-school-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "This is a cup, and these are spoons!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🥄",
+      "t": "this · these · that · those"
+     },
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u0-01-school-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "And that is a big pan! وفوق الرفّ: those are plates.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u0-01-school-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "للأشياء البعيدة الكثيرة منقول؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "Far away and many: these or those?",
+      "options": [
+       {
+        "text": "those"
+       },
+       {
+        "text": "these"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g3-englisht1-u0-01-school-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u0-01-school-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "مطبخ مرتّب! Thank you!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g3-english-t1-u0-01-school-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "id": "g3en1-sch-p1",
+    "prompt": "Choose the word.",
+    "sentence": "👉👉 ___ are books. (far)",
+    "options": [
+     "Those",
+     "These"
+    ],
+    "answer": 0
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "id": "g3en1-sch-p2",
+    "prompt": "Spell Layan.",
+    "items": [
+     "L",
+     "a",
+     "y",
+     "a",
+     "n"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g3en1-sch-p3",
+    "prompt": "👇🖊️ This is a pen. (near)",
+    "answer": true
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the letters in order.",
+    "items": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ],
+    "id": "g3en1-sch-abc"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What comes after M?",
+    "options": [
+     {
+      "text": "N"
+     },
+     {
+      "text": "L"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-sch-after"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: This, that, these, those",
+   "say": "Is it near or far? Is it one or many? Put each picture in the right box.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Look again. Is it near or far? One or many?",
+    "pen": "This is a pen.",
+    "pencils": "These are pencils.",
+    "book": "That is a book.",
+    "crayons": "Those are crayons.",
+    "bag": "This is a bag.",
+    "balls": "Those are balls."
+   },
+   "tasks": [
+    {
+     "id": "this",
+     "t": "This is a …"
+    },
+    {
+     "id": "these",
+     "t": "These are …"
+    },
+    {
+     "id": "that",
+     "t": "That is a …"
+    },
+    {
+     "id": "those",
+     "t": "Those are …"
+    }
+   ],
+   "bins": [
+    {
+     "id": "this",
+     "e": "👇",
+     "t": "This is a …"
+    },
+    {
+     "id": "these",
+     "e": "👇👇",
+     "t": "These are …"
+    },
+    {
+     "id": "that",
+     "e": "👉",
+     "t": "That is a …"
+    },
+    {
+     "id": "those",
+     "e": "👉👉",
+     "t": "Those are …"
+    }
+   ],
+   "items": [
+    {
+     "id": "pen",
+     "e": "🖊️",
+     "t": "pen (near)",
+     "bin": "this"
+    },
+    {
+     "id": "pencils",
+     "e": "✏️✏️",
+     "t": "pencils (near)",
+     "bin": "these"
+    },
+    {
+     "id": "book",
+     "e": "📕",
+     "t": "book (far)",
+     "bin": "that"
+    },
+    {
+     "id": "crayons",
+     "e": "🖍️🖍️",
+     "t": "crayons (far)",
+     "bin": "those"
+    },
+    {
+     "id": "bag",
+     "e": "🎒",
+     "t": "bag (near)",
+     "bin": "this"
+    },
+    {
+     "id": "balls",
+     "e": "⚽⚽",
+     "t": "balls (far)",
+     "bin": "those"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "🖍️🖍️🖍️ (near) ___ are crayons.",
+    "options": [
+     {
+      "text": "These"
+     },
+     {
+      "text": "This"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-sch-these"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "📕 (far) ___ is a book.",
+    "options": [
+     {
+      "text": "That"
+     },
+     {
+      "text": "Those"
+     }
+    ],
+    "answer": 0,
+    "id": "g3en1-sch-that"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Spell Asma.",
+    "items": [
+     "A",
+     "s",
+     "m",
+     "a"
+    ],
+    "id": "g3en1-sch-spell"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g3-english-t1-u0-01-school-pop0",
+    "rounds": [
+     {
+      "q": "What comes after M?",
+      "options": [
+       "N",
+       "L"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🖍️🖍️🖍️ (near) ___ are crayons.",
+      "options": [
+       "These",
+       "This"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "📕 (far) ___ is a book.",
+      "options": [
+       "That",
+       "Those"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "👇✏️✏️ ___ are pencils.",
+      "options": [
+       "These",
+       "That"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "👉🖊️ ___ is a pen.",
+      "options": [
+       "That",
+       "These"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Back to school",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "👇✏️✏️ ___ are pencils.",
+     "options": [
+      {
+       "text": "These"
+      },
+      {
+       "text": "That"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-sch-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "👉🖊️ ___ is a pen.",
+     "options": [
+      {
+       "text": "That"
+      },
+      {
+       "text": "These"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-sch-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "What comes after Q?",
+     "options": [
+      {
+       "text": "R"
+      },
+      {
+       "text": "P"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-sch-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "How do you spell Asma?",
+     "options": [
+      {
+       "text": "A-s-m-a"
+      },
+      {
+       "text": "A-m-s-a"
+      }
+     ],
+     "answer": 0,
+     "id": "g3en1-sch-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "Those are pens. (far) ✅",
+     "answer": true,
+     "id": "g3en1-sch-quiz-5"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

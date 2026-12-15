@@ -1,0 +1,1008 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يوضّح حقّه في الرعاية الصحّيّة.",
+  "يذكر دور المراكز الصحّيّة والمطاعيم.",
+  "يميّز العادات الصحّيّة من غير الصحّيّة."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! سامي سخن بالليل. يلّا نروح معه عالمركز الصحّي، ونتعلّم كيف نحافظ على صحّتنا!",
+   "title": "صِحَّتِي",
+   "emoji": "🩺",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: حرارةُ سامي",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "سامي، جبينك سخن! عندك حرارة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "think"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🤒",
+      "t": "سامي مريض"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-02-health-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "راسي بيوجعني يا ماما، وما بدّي آكل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-02-health-02"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "الصبح منروح عالمركز الصحّي. من حقّك تتعالج لمّا تمرض.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-02-health-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "الرعاية الصحّيّة يعني نعتني بصحّة الإنسان ونعالجه لمّا يمرض، بالمراكز الصحّيّة والمستشفيات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🏥",
+      "t": "الرعايةُ الصحّيّة: العنايةُ بصحّتي وعلاجي حينَ أمرض"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "حينَ أمرضُ أذهبُ معَ أهلي إلى…",
+      "options": [
+       {
+        "text": "المستشفى"
+       },
+       {
+        "text": "السوق"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ss1-health-sick"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-02-health-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "الدكتورة فحصتك وعطتك دوا. بس الدوا ما بناخده لحالنا، بناخده بإشراف الكبار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "hold"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💊",
+      "t": "آخذُ الدواءَ بإشرافِ الكبار"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "آخذُ الدواء:",
+      "options": [
+       {
+        "text": "بإشرافِ الكبار"
+       },
+       {
+        "text": "وحدي متى أريد"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ss1-hl-f1"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-02-health-05"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ماما، والممرّضة طلبت دفتر المطاعيم تبعنا. شو المطاعيم؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📒",
+      "t": "دفترُ المطاعيم"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-02-health-06"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "الدولة بتوفّر المراكز الصحّيّة والمستشفيات، وبتعطي الأطفال المطاعيم، عشان تحميهم من الأمراض.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "المطاعيمُ تحمي الأطفالَ من…",
+      "options": [
+       {
+        "text": "الأمراض"
+       },
+       {
+        "text": "البردِ فقط"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ss1-health-vacc"
+     },
+     "prop": {
+      "kind": "hub",
+      "c": {
+       "e": "🇯🇴",
+       "t": "وطني يرعى صحّتي"
+      },
+      "items": [
+       {
+        "e": "🏥",
+        "t": "المراكزُ الصحّيّة"
+       },
+       {
+        "e": "🏨",
+        "t": "المستشفيات"
+       },
+       {
+        "e": "💉",
+        "t": "المطاعيمُ للأطفال"
+       }
+      ],
+      "title": "الدولةُ توفّرُ الرعايةَ الصحّيّة"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-02-health-07"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "يعني الإبرة الصغيرة بتحميني؟ خلص، ما عاد أخاف منها!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-02-health-08"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "وعشان ما نمرض كتير، في عادات صحّيّة لازم نعملها كل يوم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-02-health-09"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "بنغسل إيدينا بالمي والصابون، وبننظّف سناننا الصبح والمسا، وبناكل أكل صحّي، وبننام بكّير. أمّا الحلو الكتير والسهر قدّام الشاشة، فعادات مش صحّيّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 20,
+     "stop": {
+      "type": "choice",
+      "prompt": "من العاداتِ الصحّيّة:",
+      "options": [
+       {
+        "text": "غسلُ اليدينِ بالماءِ والصابون"
+       },
+       {
+        "text": "السهرُ أمامَ الشاشة"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ss1-hl-f2"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "✅",
+        "t": "عادةٌ صحّيّة"
+       },
+       {
+        "e": "❌",
+        "t": "عادةٌ غيرُ صحّيّة"
+       }
+      ],
+      "items": [
+       {
+        "e": "🧼",
+        "t": "أغسلُ يديَّ بالماءِ والصابون",
+        "b": 0
+       },
+       {
+        "e": "🪥",
+        "t": "أنظّفُ أسناني صباحاً ومساءً",
+        "b": 0
+       },
+       {
+        "e": "🍭",
+        "t": "آكلُ الحلوى كثيراً",
+        "b": 1
+       },
+       {
+        "e": "🥗",
+        "t": "آكلُ طعاماً صحّيّاً",
+        "b": 0
+       },
+       {
+        "e": "📱",
+        "t": "أسهرُ أمامَ الشاشة",
+        "b": 1
+       },
+       {
+        "e": "😴",
+        "t": "أنامُ مبكّراً",
+        "b": 0
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-02-health-10"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "من اليوم بغسل إيديّ قبل الأكل، وبنام بكّير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-02-health-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ملخّص درسنا: الرعاية الصحّيّة حقّي. الدولة بتوفّر المراكز الصحّيّة والمستشفيات والمطاعيم، وأنا بحافظ على صحّتي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الرعايةُ الصحّيّةُ حقٌّ لي",
+       "مراكزُ صحّيّةٌ ومستشفياتٌ ومطاعيم",
+       "أغسلُ يديّ، وأنظّفُ أسناني، وآكلُ طعاماً صحّيّاً، وأنامُ مبكّراً"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-02-health-12"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "مِس، طابت حرارتي، ورجعت عالمدرسة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-social-t1-u2-02-health-13"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "المطعوم",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "اليوم موعد المطعوم بالمركز الصحّي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-social-t1-u2-02-health-01"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "بخاف شوي... بس المطعوم بيحميني من المرض.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💉",
+      "t": "حقّي في الرعاية الصحّيّة"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-social-t1-u2-02-health-02"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "والممرّضة لطيفة، وما وجعني كثير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "lf-g2-social-t1-u2-02-health-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "ليش منوخد المطعوم؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "لماذا نأخذُ المطعوم؟",
+      "options": [
+       {
+        "text": "ليحميَنا من المرض"
+       },
+       {
+        "text": "للعب"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-socialt1-u2-02-health-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g2-social-t1-u2-02-health-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "بطل! خدلك ستيكر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g2-social-t1-u2-02-health-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g2ss1-hl-p1",
+    "prompt": "الرعايةُ الصحّيّةُ حقٌّ لكلِّ طفل.",
+    "answer": true
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "قبلَ الأكل:",
+    "options": [
+     {
+      "text": "أغسلُ يديّ"
+     },
+     {
+      "text": "ألعبُ بالتراب"
+     }
+    ],
+    "answer": 0,
+    "id": "g2ss1-hl-p2"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "maze",
+   "title": "نشاطي: إلى المستشفى",
+   "say": "هذا الطفلُ مريض، ويحتاجُ إلى الطبيب. اسحبْه في الطرقِ حتّى يصلَ إلى المستشفى.",
+   "msgs": {
+    "hospital": "أحسنت! وصلَ الطفلُ إلى المستشفى، وسيفحصُه الطبيبُ ويعطيه الدواء.",
+    "wall": "هذا طريقٌ مغلق، جرّبْ طريقاً آخر."
+   },
+   "tasks": [
+    {
+     "id": "hospital",
+     "t": "أوصلُ الطفلَ إلى المستشفى"
+    }
+   ]
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "نشاطي: صحّتي",
+   "say": "اسحبْ كلَّ عادة: هل هي عادةٌ صحّيّة، أم عادةٌ غيرُ صحّيّة؟",
+   "msgs": {
+    "ok": "أحسنت! مكانُها صحيح.",
+    "no": "فكّرْ مرّةً أخرى، وجرّبْ مكاناً آخر.",
+    "wash": "عادةٌ صحّيّة: أغسلُ يديَّ بالماءِ والصابون.",
+    "brush": "عادةٌ صحّيّة: أنظّفُ أسناني صباحاً ومساءً.",
+    "candy": "عادةٌ غيرُ صحّيّة: الحلوى الكثيرةُ تضرُّ أسناني.",
+    "sleep": "عادةٌ صحّيّة: النومُ المبكّرُ يقوّي جسمي.",
+    "late": "عادةٌ غيرُ صحّيّة: السهرُ أمامَ الشاشةِ يتعبُ عينيَّ وجسمي."
+   },
+   "tasks": [
+    {
+     "id": "good",
+     "t": "عادة صحّيّة"
+    },
+    {
+     "id": "bad",
+     "t": "عادة غير صحّيّة"
+    }
+   ],
+   "bins": [
+    {
+     "id": "good",
+     "e": "💚",
+     "t": "عادة صحّيّة"
+    },
+    {
+     "id": "bad",
+     "e": "🚫",
+     "t": "عادة غير صحّيّة"
+    }
+   ],
+   "items": [
+    {
+     "id": "wash",
+     "e": "🧼",
+     "t": "أغسلُ يديَّ قبلَ الأكل",
+     "bin": "good"
+    },
+    {
+     "id": "brush",
+     "e": "🪥",
+     "t": "أنظّفُ أسناني",
+     "bin": "good"
+    },
+    {
+     "id": "candy",
+     "e": "🍭",
+     "t": "آكلُ الحلوى كثيراً",
+     "bin": "bad"
+    },
+    {
+     "id": "sleep",
+     "e": "😴",
+     "t": "أنامُ مبكّراً",
+     "bin": "good"
+    },
+    {
+     "id": "late",
+     "e": "📱",
+     "t": "أسهرُ أمامَ الشاشة",
+     "bin": "bad"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "آخذُ الدواءَ بإشرافِ الكبار",
+    "answer": true,
+    "id": "g2ss1-health-tf"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g2-social-t1-u2-02-health-pop0",
+    "rounds": [
+     {
+      "q": "قبلَ الأكل:",
+      "options": [
+       "أغسلُ يديّ",
+       "ألعبُ بالتراب"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "حينَ أمرضُ أذهبُ إلى…",
+      "options": [
+       "الطَّبِيبِ",
+       "الْمَلْعَبِ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "من العاداتِ الصحّيّة:",
+      "options": [
+       "غَسْلُ الْيَدَيْنِ",
+       "السَّهَرُ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g2-social-t1-u2-02-health-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "الرعايةُ الصحّيّةُ حقٌّ لكلِّ طفل.",
+      "b": 0
+     },
+     {
+      "t": "الرعايةُ الصحّيّةُ حقٌّ من حقوقِ الطفل",
+      "b": 0
+     },
+     {
+      "t": "آخذُ الدواءَ بإشرافِ الكبار",
+      "b": 0
+     },
+     {
+      "t": "آخذُ الدواءَ وحدي دونَ الكبار",
+      "b": 1
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: حقي في الرعاية الصحية",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "حينَ أمرضُ أذهبُ إلى…",
+     "options": [
+      {
+       "text": "الطَّبِيبِ"
+      },
+      {
+       "text": "الْمَلْعَبِ"
+      }
+     ],
+     "answer": 0,
+     "id": "g2ss1-health-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "من العاداتِ الصحّيّة:",
+     "options": [
+      {
+       "text": "غَسْلُ الْيَدَيْنِ"
+      },
+      {
+       "text": "السَّهَرُ"
+      }
+     ],
+     "answer": 0,
+     "id": "g2ss1-health-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "المطاعيمُ…",
+     "options": [
+      {
+       "text": "تَحْمِينِي مِنَ الْأَمْرَاضِ"
+      },
+      {
+       "text": "تُمْرِضُنِي"
+      }
+     ],
+     "answer": 0,
+     "id": "g2ss1-health-quiz-3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "الرعايةُ الصحّيّةُ حقٌّ من حقوقِ الطفل",
+     "answer": true,
+     "id": "g2ss1-health-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "آخذُ الدواءَ وحدي دونَ الكبار",
+     "answer": false,
+     "id": "g2ss1-health-quiz-5"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

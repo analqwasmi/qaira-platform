@@ -1,0 +1,902 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يحل مسائل من أكثر من خطوة"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا محقّق! بعض المسائل بدها خطوتين. بنحل الخطوة الأولى، وبعدين بنستعمل جوابها بالخطوة الثانية!",
+   "title": "خُطَّةُ حَلِّ الْمَسْأَلَةِ: حَلُّ مَسْأَلَةٍ مِنْ أَكْثَرَ مِنْ خُطْوَةٍ",
+   "emoji": "🪜",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: مصروف سلمى",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "معي 200 دينار لأغراض المدرسة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "💵",
+      "t": "200"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-07-multi-step-01"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "هاي الشنطة بـ75 دينار، وهاد الحذاء بـ50.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🎒",
+        "t": "75"
+       },
+       {
+        "e": "👟",
+        "t": "50"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-07-multi-step-02"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "كم بيضلّ معك؟ في جمع وفي طرح… من وين نبدأ؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-07-multi-step-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير يا محقّقين! بعض المسائل بدها خطوتين. منفهم، منخطّط، منحلّ، ومنتحقّق.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "① أفهم",
+       "② أخطّط: الخطوةُ الأولى؟ الثانية؟",
+       "③ أحلّ",
+       "④ أتحقّق"
+      ],
+      "e": "🕵️"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-07-multi-step-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الخطوة الأولى: كم ثمن الأغراض؟ 75 زائد 50.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "الخطوةُ الأولى: 75 + 50 = …",
+      "options": [
+       {
+        "text": "125"
+       },
+       {
+        "text": "25"
+       },
+       {
+        "text": "115"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-ms-f1"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "75 + 50 = 125"
+      ],
+      "e": "1️⃣"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-07-multi-step-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الخطوة التانية: كم بيضلّ؟ 200 ناقص 125.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "200 − 125 = 75"
+      ],
+      "e": "2️⃣"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-07-multi-step-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منطرح مع إعادة التجميع: 200 ناقص 125 بيساوي 75.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "كم ديناراً بقيَ مع سلمى؟",
+      "options": [
+       {
+        "text": "75"
+       },
+       {
+        "text": "125"
+       },
+       {
+        "text": "25"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-ms-f2"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "col3",
+       "col3": {
+        "a": 200,
+        "b": 125,
+        "op": "-"
+       }
+      },
+      "pal": 0,
+      "title": "200 − 125"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-07-multi-step-07"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "أتحقّق: 75 أقلّ من 200، ومعقول. و75 زائد 125 بيرجع 200!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-07-multi-step-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مسألة تانية: بالباص 45 راكب، نزل 12 وطلع 20. كم صاروا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "كم راكباً أصبحَ في الباص؟",
+      "options": [
+       {
+        "text": "53"
+       },
+       {
+        "text": "33"
+       },
+       {
+        "text": "77"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-ms-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "45 − 12 = 33",
+       "33 + 20 = ؟"
+      ],
+      "e": "🚌"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-07-multi-step-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: منقرأ المسألة، منحدّد الخطوة الأولى والتانية، منحلّ، ومنتأكّد إنّه الجواب معقول.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "أفهمُ ← أخطّطُ ← أحلُّ ← أتحقّق"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-07-multi-step-10"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "بيضلّ معي 75 دينار. بشتري فيهم قصص!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💵",
+      "t": "75"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-07-multi-step-11"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "خطّة ممتازة يا سلمى!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u4-07-multi-step-12"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "كرتونة البيض",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "كان بالكرتونة 30 بيضة. استعملنا 12 للكيك، واشترينا 18 جداد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u4-07-multi-step-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "أوّل خطوة: 30 − 12 = 18.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🥚",
+      "t": "خطوتين"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u4-07-multi-step-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وبعدين 18 + 18 = 36 بيضة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u4-07-multi-step-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "كم بيضة صار عنّا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كم بيضةً أصبحَ لدينا؟",
+      "options": [
+       {
+        "text": "36"
+       },
+       {
+        "text": "18"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-matht1-u4-07-multi-step-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u4-07-multi-step-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "حسبتوها بخطوتين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u4-07-multi-step-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "title": "مسألةٌ بخطوتين",
+   "text": "أحدّدُ الخطوةَ الأولى، ثمّ الخطوةَ الثانية.",
+   "emoji": "🕵️"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "معَ رامي 100 دينار، اشترى قميصاً بـ 30 ديناراً وبنطالاً بـ 40 ديناراً. كم بقيَ معه؟",
+    "answer": 30,
+    "id": "g2ma1-ms-p1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "معَ سلمى 200 دينار. اشترت حقيبةً بـ 75 ديناراً، وحذاءً بـ 50 ديناراً. كم ديناراً بقيَ معها؟",
+   "title": "مَسْأَلَةٌ",
+   "emoji": "👜"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "الخطوةُ الأولى",
+    "answer": 125,
+    "expr": "75 + 50 = ?",
+    "id": "g2ma1-multi-step-learn-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "colcalc",
+    "prompt": "أجدُ ناتجَ الطرح",
+    "a": 200,
+    "b": 125,
+    "op": "-",
+    "id": "g2ma1-multi-step-learn-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أحلُّ المسائلَ الآتيةَ بخطوتين.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "في حافلةٍ 45 راكباً، نزلَ 12 وصعدَ 20. كم راكباً أصبح؟",
+    "answer": 53,
+    "id": "g2ma1-multi-step-check-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "قطفَ مزارعٌ 300 تفّاحة، باعَ 120 وأهدى 80. كم تفّاحةً بقيت؟",
+    "answer": 100,
+    "id": "g2ma1-multi-step-check-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "في المكتبةِ 250 قصّة و 150 مجلّة، أُعيرَ منها 100. كم بقي؟",
+    "answer": 300,
+    "id": "g2ma1-multi-step-check-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "اشترى أحمدُ قلماً بـ 3 دنانير ودفتراً بـ 2 دينار، ودفعَ 10 دنانير. ما الخطوةُ الأولى؟",
+    "options": [
+     {
+      "text": "أجمعُ 3 + 2"
+     },
+     {
+      "text": "أطرحُ 10 − 3"
+     },
+     {
+      "text": "أجمعُ 10 + 3"
+     }
+    ],
+    "answer": 0,
+    "id": "g2ma1-multi-step-check-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم بقيَ لأحمد؟",
+    "answer": 5,
+    "id": "g2ma1-multi-step-check-5"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "في سلّةٍ 60 بيضة، انكسرت 8 واستُعملت 22. كم بيضةً بقيت؟",
+    "answer": 30,
+    "id": "g2ma1-multi-step-ex-1"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g2-math-t1-u4-07-multi-step-pop0",
+    "rounds": [
+     {
+      "q": "اشترى أحمدُ قلماً بـ 3 دنانير ودفتراً بـ 2 دينار، ودفعَ 10 دنانير. ما الخطوةُ الأولى؟",
+      "options": [
+       "أجمعُ 3 + 2",
+       "أطرحُ 10 − 3",
+       "أجمعُ 10 + 3"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "معَ رامي 100 دينار، اشترى قميصاً بـ 30 ديناراً وبنطالاً بـ 40 ديناراً. كم بقيَ معه؟",
+      "options": [
+       "29",
+       "40",
+       "30",
+       "31"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "الخطوةُ الأولى  75 + 50 = ?",
+      "options": [
+       "125",
+       "126",
+       "124",
+       "135"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "في حافلةٍ 45 راكباً، نزلَ 12 وصعدَ 20. كم راكباً أصبح؟",
+      "options": [
+       "52",
+       "63",
+       "53",
+       "54"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "قطفَ مزارعٌ 300 تفّاحة، باعَ 120 وأهدى 80. كم تفّاحةً بقيت؟",
+      "options": [
+       "100",
+       "101",
+       "99",
+       "110"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار خطة حل المسألة: حل مسألة من أكثر من خطوة",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "number",
+     "prompt": "معَ عليّ 100 قرش، اشترى عصيراً بـ 35 وكعكةً بـ 25. كم بقيَ معه؟",
+     "answer": 40,
+     "id": "g2ma1-multi-step-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "في المسألةِ ذاتِ الخطوتين:",
+     "options": [
+      {
+       "text": "أستعملُ جوابَ الخطوةِ الأولى في الثانية"
+      },
+      {
+       "text": "أحلُّ خطوةً واحدةً فقط"
+      }
+     ],
+     "answer": 0,
+     "id": "g2ma1-multi-step-quiz-2"
+    },
+    {
+     "type": "number",
+     "prompt": "في صفٍّ 28 طالباً، غابَ 3 وجاءَ طالبان جديدان. كم طالباً في الصفِّ اليوم؟",
+     "answer": 27,
+     "id": "g2ma1-multi-step-quiz-3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "أتحقّقُ دائماً من معقوليّةِ الجواب.",
+     "answer": true,
+     "id": "g2ma1-multi-step-quiz-4"
+    },
+    {
+     "type": "number",
+     "prompt": "في مزرعةٍ 150 بقرة و 120 خروفاً، بِيعَ 70 حيواناً. كم حيواناً بقي؟",
+     "answer": 200,
+     "id": "g2ma1-multi-step-quiz-5"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "أعطي طفلي مسألةً من خطوتين من التسوّقِ اليوميّ: «معنا 20 ديناراً، اشترينا خبزاً بـ 3 وخضاراً بـ 7، كم بقي؟».",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: أعطي طفلي مسألةً من خطوتين من التسوّقِ اليوميّ: «معنا 20 ديناراً، اشترينا خبزاً بـ 3 وخضاراً بـ 7، كم بقي؟»."
+  }
+ ],
+ "practiced": true
+}

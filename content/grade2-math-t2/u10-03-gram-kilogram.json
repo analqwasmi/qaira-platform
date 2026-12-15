@@ -1,0 +1,1128 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يميّز وحدتي الكتلة: الغرام والكيلوغرام",
+  "يحدّد الوحدة المناسبة للقياس"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "مرحبا! سليم واقف على الميزان. شو بيقيس؟ كتلته! اليوم رح نتعرّف على الغرام والكيلوغرام.",
+   "title": "الْغِرامُ وَالْكيلوغِرامُ",
+   "emoji": "⚖️",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: على الميزان",
+   "shots": [
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وقفت على الميزان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "⚖️",
+      "t": "الْميزانُ"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-03-gram-kilogram-01"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "وشو بيقيس الميزان؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "think"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-03-gram-kilogram-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "بيقيس كتلتك!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-03-gram-kilogram-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الغرام والكيلوغرام وحدات لقياس الكتلة. رمز الغرام g، ورمز الكيلوغرام kg.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 10,
+     "stop": {
+      "type": "choice",
+      "prompt": "يَقيسُ الْوَلَدُ وَهُوَ عَلى الْميزانِ…",
+      "options": [
+       {
+        "text": "كُتْلَتَهُ"
+       },
+       {
+        "text": "طولَهُ"
+       },
+       {
+        "text": "الْوَقْتَ"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-kg-f1"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الْغِرامُ g · الْكيلوغِرامُ kg",
+       "لِقِياسِ الْكُتْلَةِ"
+      ],
+      "e": "⚖️"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-03-gram-kilogram-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "حبّة العدس كتلتها تقريباً غرام واحد. وكيس العدس الكبير تقريباً كيلوغرام واحد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 10,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "🫘 حَبَّةُ عَدَسٍ ≈ 1 g",
+       "🛍️ كيسُ عَدَسٍ كَبيرٌ ≈ 1 kg"
+      ],
+      "e": "🫘"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-03-gram-kilogram-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الأشياء التقيلة بالكيلوغرام، والخفيفة بالغرام. شوفوا الميزان: البطّيخة أتقل من الموزة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "measure",
+       "measure": {
+        "kind": "mass",
+        "items": [
+         {
+          "e": "🍌",
+          "v": 1
+         },
+         {
+          "e": "🍉",
+          "v": 6
+         }
+        ]
+       }
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-03-gram-kilogram-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "قطعة النقود وفأرة الحاسوب بالغرام. قطف الموز والبطّيخة بالكيلوغرام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 9,
+     "stop": {
+      "type": "choice",
+      "prompt": "كُتْلَةُ قِطْعَةِ النُّقودِ أَقيسُها بِـ…",
+      "options": [
+       {
+        "text": "الْغِرامِ g"
+       },
+       {
+        "text": "الْكيلوغِرامِ kg"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-kg-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "g: 🪙 قِطْعَةُ نُقودٍ · 🖱️ فَأْرَةٌ",
+       "kg: 🍌 قِطْفُ مَوْزٍ · 🍉 بَطّيخَةٌ"
+      ],
+      "e": "🪙"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-03-gram-kilogram-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منقدّر: المقصّ تقريباً 20 g، والقلم 10 g، والكتب 3 kg، والحاسوب المحمول 2 kg.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 12,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "✂️ 20 g · 🖍️ 10 g",
+       "📚 3 kg · 💻 2 kg"
+      ],
+      "e": "🎯"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-03-gram-kilogram-08"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "يعني الحاسوب 2 كيلو، مش 2 غرام!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-03-gram-kilogram-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والميزان: 40 g و10 g بكفّة، و30 g و20 g بالكفّة التانية. 50 و50: الكفّتين متساويتين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 13,
+     "stop": {
+      "type": "choice",
+      "prompt": "أَيُّ تَرْتيبٍ يَجْعَلُ الْكَفَّتَيْنِ مُتَساوِيَتَيْنِ؟",
+      "options": [
+       {
+        "text": "40 g + 10 g، وَ 30 g + 20 g"
+       },
+       {
+        "text": "40 g + 30 g، وَ 10 g + 20 g"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-kg-f3"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "40 g + 10 g = 50 g",
+       "30 g + 20 g = 50 g"
+      ],
+      "e": "⚖️"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-03-gram-kilogram-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: الخفيف بالغرام، والتقيل بالكيلوغرام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الْخَفيفُ بِالْغِرامِ g",
+       "الثَّقيلُ بِالْكيلوغِرامِ kg"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-03-gram-kilogram-11"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "وأنا بقيس كتلتي بالكيلوغرام كمان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "cheer"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-03-gram-kilogram-12"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "لأنّنا تقال، مش متل حبّة العدس!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-03-gram-kilogram-13"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "رزّ وبهار",
+   "shots": [
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "كيس الرزّ 5 كيلو، وكيس البهار 50 غرام.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u10-03-gram-kilogram-01"
+    },
+    {
+     "set": "shop",
+     "who": "boy",
+     "say": "الرزّ الثقيل بنقيسه بالكيلو، والبهار الخفيف بالغرام!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⚖️",
+      "t": "1 كغ = 1000 غ"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u10-03-gram-kilogram-02"
+    },
+    {
+     "set": "shop",
+     "who": "girl",
+     "say": "و5 كيلو يعني 5000 غرام!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u10-03-gram-kilogram-03"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "الكيلو كم غرام؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "1 كغ = ؟ غ",
+      "options": [
+       {
+        "text": "1000"
+       },
+       {
+        "text": "100"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-matht2-u10-03-gram-kilogram-1"
+     },
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u10-03-gram-kilogram-04"
+    },
+    {
+     "set": "shop",
+     "who": "seller",
+     "say": "تفضّلوا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "seller",
+       "x": 1300,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1180,
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u10-03-gram-kilogram-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "title": "الْغِرامُ وَالْكيلوغِرامُ",
+   "text": "الْغِرامُ g لِلْأَشْياءِ الْخَفيفَةِ، وَالْكيلوغِرامُ kg لِلْأَشْياءِ الثَّقيلَةِ.",
+   "emoji": "⚖️"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أَفْرِزُ: بِالْغِرامِ أَمْ بِالْكيلوغِرامِ؟",
+    "bins": [
+     {
+      "t": "الْغِرامُ g",
+      "e": "🪶"
+     },
+     {
+      "t": "الْكيلوغِرامُ kg",
+      "e": "🏋️"
+     }
+    ],
+    "items": [
+     {
+      "t": "🪙 قِطْعَةُ نُقودٍ",
+      "b": 0
+     },
+     {
+      "t": "🍉 بَطّيخَةٌ",
+      "b": 1
+     },
+     {
+      "t": "✂️ مِقَصٌّ",
+      "b": 0
+     },
+     {
+      "t": "💻 حاسوبٌ مَحْمولٌ",
+      "b": 1
+     },
+     {
+      "t": "🖍️ قَلَمٌ",
+      "b": 0
+     },
+     {
+      "t": "📚 كُتُبٌ",
+      "b": 1
+     }
+    ],
+    "id": "g2ma2-kg-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "يقيسُ سليم…",
+    "options": [
+     {
+      "text": "كتلتَه"
+     },
+     {
+      "text": "طولَه"
+     },
+     {
+      "text": "الوقت"
+     }
+    ],
+    "answer": 0,
+    "id": "g2ma2-gram-kilo-explore-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أصلُ كلَّ شيءٍ بكتلتِه التقريبيّة",
+    "pairs": [
+     [
+      "حبّةُ عدس 🫘",
+      "1 g"
+     ],
+     [
+      "كيسُ عدسٍ كبير 🛍️",
+      "1 kg"
+     ]
+    ],
+    "id": "g2ma2-gram-kilo-learn-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أختارُ الوحدةَ الأنسبَ لقياسِ الكتلة.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "قطعةُ نقود 🪙: أقيسُ كتلتَها بـ…",
+    "options": [
+     {
+      "text": "الغرام g"
+     },
+     {
+      "text": "الكيلوغرام kg"
+     }
+    ],
+    "answer": 0,
+    "id": "g2ma2-gram-kilo-check-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "قطفُ موز 🍌: أقيسُ كتلتَها بـ…",
+    "options": [
+     {
+      "text": "الغرام g"
+     },
+     {
+      "text": "الكيلوغرام kg"
+     }
+    ],
+    "answer": 1,
+    "id": "g2ma2-gram-kilo-check-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "فأرةُ الحاسوب 🖱️: أقيسُ كتلتَها بـ…",
+    "options": [
+     {
+      "text": "الغرام g"
+     },
+     {
+      "text": "الكيلوغرام kg"
+     }
+    ],
+    "answer": 0,
+    "id": "g2ma2-gram-kilo-check-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "بطّيخة 🍉: أقيسُ كتلتَها بـ…",
+    "options": [
+     {
+      "text": "الغرام g"
+     },
+     {
+      "text": "الكيلوغرام kg"
+     }
+    ],
+    "answer": 1,
+    "id": "g2ma2-gram-kilo-check-4"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أختارُ التقديرَ الأنسبَ للكتلة.",
+   "title": "أُقَدِّرُ",
+   "emoji": "🤔"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "كتلةُ ✂️ المقصّ تقريباً…",
+    "options": [
+     {
+      "text": "20 g"
+     },
+     {
+      "text": "20 kg"
+     }
+    ],
+    "answer": 0,
+    "id": "g2ma2-gram-kilo-est-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "كتلةُ 📚 الكتب تقريباً…",
+    "options": [
+     {
+      "text": "3 kg"
+     },
+     {
+      "text": "3 g"
+     }
+    ],
+    "answer": 0,
+    "id": "g2ma2-gram-kilo-est-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "كتلةُ 🖍️ القلم تقريباً…",
+    "options": [
+     {
+      "text": "10 g"
+     },
+     {
+      "text": "10 kg"
+     }
+    ],
+    "answer": 0,
+    "id": "g2ma2-gram-kilo-est-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "كتلةُ 💻 الحاسوب المحمول تقريباً…",
+    "options": [
+     {
+      "text": "2 kg"
+     },
+     {
+      "text": "2 g"
+     }
+    ],
+    "answer": 0,
+    "id": "g2ma2-gram-kilo-est-4"
+   }
+  },
+  {
+   "type": "say",
+   "text": "الحسُّ العدديّ: أختارُ الكتلَ المناسبةَ لوضعِها في كفّتَي الميزانِ حتّى تتساوى الكفّتان: 40 g، 30 g، 20 g، 10 g، أستعملُ كلَّ شكلٍ مرّةً واحدةً فقط.",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "⚖️"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ ترتيبٍ يجعلُ الكفّتين متساويتين؟",
+    "options": [
+     {
+      "text": "40 g + 10 g في كفّة، و 30 g + 20 g في الأخرى"
+     },
+     {
+      "text": "40 g + 30 g في كفّة، و 20 g + 10 g في الأخرى"
+     }
+    ],
+    "answer": 0,
+    "explain": "40 + 10 = 50، و 30 + 20 = 50.",
+    "id": "g2ma2-gram-kilo-problem-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "كتلةُ حقيبةِ المدرسةِ تقريباً…",
+    "options": [
+     {
+      "text": "3 kg"
+     },
+     {
+      "text": "3 g"
+     }
+    ],
+    "answer": 0,
+    "emoji": "🎒",
+    "id": "g2ma2-gram-kilo-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "كتلةُ البرّايةِ تقريباً…",
+    "options": [
+     {
+      "text": "10 g"
+     },
+     {
+      "text": "10 kg"
+     }
+    ],
+    "answer": 0,
+    "emoji": "✏️",
+    "id": "g2ma2-gram-kilo-ex-2"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g2-math-t2-u10-03-gram-kilogram-pop0",
+    "rounds": [
+     {
+      "q": "يقيسُ سليم…",
+      "options": [
+       "كتلتَه",
+       "طولَه",
+       "الوقت"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "قطعةُ نقود 🪙: أقيسُ كتلتَها بـ…",
+      "options": [
+       "الغرام g",
+       "الكيلوغرام kg"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "قطفُ موز 🍌: أقيسُ كتلتَها بـ…",
+      "options": [
+       "الغرام g",
+       "الكيلوغرام kg"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "فأرةُ الحاسوب 🖱️: أقيسُ كتلتَها بـ…",
+      "options": [
+       "الغرام g",
+       "الكيلوغرام kg"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "بطّيخة 🍉: أقيسُ كتلتَها بـ…",
+      "options": [
+       "الغرام g",
+       "الكيلوغرام kg"
+      ],
+      "answer": 1
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار الغرام والكيلوغرام",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "رمزُ الكيلوغرام…",
+     "options": [
+      {
+       "text": "kg"
+      },
+      {
+       "text": "g"
+      }
+     ],
+     "answer": 0,
+     "id": "g2ma2-gram-kilo-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "كتلةُ تفّاحةٍ تقريباً…",
+     "options": [
+      {
+       "text": "100 g"
+      },
+      {
+       "text": "100 kg"
+      }
+     ],
+     "answer": 0,
+     "id": "g2ma2-gram-kilo-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "أقيسُ كتلةَ كيسِ الأرزِّ الكبيرِ بـ…",
+     "options": [
+      {
+       "text": "الكيلوغرام"
+      },
+      {
+       "text": "الغرام"
+      }
+     ],
+     "answer": 0,
+     "id": "g2ma2-gram-kilo-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "كتلةُ 5 حبّاتِ تفّاحٍ تقريباً…",
+     "options": [
+      {
+       "text": "1 kg"
+      },
+      {
+       "text": "1 g"
+      },
+      {
+       "text": "60 kg"
+      }
+     ],
+     "answer": 0,
+     "id": "g2ma2-gram-kilo-quiz-4"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "أضعُ أمامَ طفلي مجموعةً من حبّاتِ الخضراواتِ والفواكه، وأطلبُ إليه تحديدَ وحدةِ القياسِ المناسبةِ لقياسِ كتلتِها.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: أضعُ أمامَ طفلي مجموعةً من حبّاتِ الخضراواتِ والفواكه، وأطلبُ إليه تحديدَ وحدةِ القياسِ المناسبةِ لقياسِ كتلتِها."
+  }
+ ],
+ "practiced": true
+}

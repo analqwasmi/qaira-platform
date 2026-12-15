@@ -1,0 +1,1376 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يقرأ جداول الإشارات ويفسرها"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلين! سجّلنا الطقس طول الشهر بإشارات العدّ. شو بنعرف من الجدول؟ يلّا نقرأه!",
+   "title": "قِراءَةُ جَداوِلِ الْإِشاراتِ",
+   "emoji": "🔎",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: طقس الشهر",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "خلص الشهر! كان شهر ماطر ولّا مشمس؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "push",
+     "at": 470,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u5-04-read-tally-01"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "سجّلنا الطقس كل يوم بإشارات العدّ. بنقرأ الجدول ومنعرف!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌦️",
+      "t": "طقسُ الشهر"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u5-04-read-tally-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صباح الخير! لنقرأ جدول الإشارات: منعدّ الحزم بالخمسات، وبعدين الإشارات لحالها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "حزمة = 5",
+       "أعدُّ الحزمَ ثمّ الإشارات"
+      ],
+      "e": "🌦️"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u5-04-read-tally-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "هاد جدول حالة الطقس بشهر. عدّوا كل صفّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 11,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "tally",
+       "tally": {
+        "title": "حالةُ الطقسِ في شهر",
+        "head": [
+         "الطقس",
+         "الإشارات",
+         "العدد"
+        ],
+        "rows": [
+         {
+          "e": "☀️",
+          "t": "مشمس",
+          "n": 11
+         },
+         {
+          "e": "☁️",
+          "t": "غائم",
+          "n": 7
+         },
+         {
+          "e": "🌧️",
+          "t": "ماطر",
+          "n": 5
+         },
+         {
+          "e": "❄️",
+          "t": "مثلج",
+          "n": 2
+         }
+        ],
+        "hideCounts": true
+       }
+      },
+      "pal": 0,
+      "title": "حالةُ الطقس"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u5-04-read-tally-04"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "مشمس: حزمتين وإشارة: 11! وماطر: حزمة وحدة: 5.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كم يوماً كان ماطراً؟",
+      "options": [
+       {
+        "text": "5"
+       },
+       {
+        "text": "7"
+       },
+       {
+        "text": "2"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-rtal-f1"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u5-04-read-tally-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "كم بيزيد المشمس عن الغائم؟ 11 ناقص 7.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "stop": {
+      "type": "choice",
+      "prompt": "11 − 7 = …",
+      "options": [
+       {
+        "text": "4"
+       },
+       {
+        "text": "18"
+       },
+       {
+        "text": "3"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-rtal-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "11 − 7 = 4"
+      ],
+      "e": "➖"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u5-04-read-tally-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "سؤال: كيف منعرف كم يوم سجّلنا بالجدول؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "11 + 7 + 5 + 2 = ؟"
+      ],
+      "e": "🤔"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u5-04-read-tally-07"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "منجمع كل الصفوف: 25 يوم!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كم يوماً سُجِّلَ في الجدولِ كلِّه؟",
+      "options": [
+       {
+        "text": "25"
+       },
+       {
+        "text": "11"
+       },
+       {
+        "text": "20"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma1-rtal-f3"
+     },
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u5-04-read-tally-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "وهاد جدول تاني: كيف بيوصل الطلّاب للمدرسة. المدرسة بدها تزيد الباصات. الجدول بيدعم هالشي؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 12,
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "tally",
+       "tally": {
+        "title": "وسيلةُ الوصولِ إلى المدرسة",
+        "head": [
+         "الوسيلة",
+         "الإشارات",
+         "العدد"
+        ],
+        "rows": [
+         {
+          "e": "🚌",
+          "t": "الحافلة",
+          "n": 12
+         },
+         {
+          "e": "🚶",
+          "t": "مشياً",
+          "n": 8
+         },
+         {
+          "e": "🚗",
+          "t": "السيّارة",
+          "n": 6
+         }
+        ],
+        "hideCounts": false
+       }
+      },
+      "pal": 0,
+      "title": "وسيلةُ الوصول"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u5-04-read-tally-09"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "أكيد! أكتر الطلّاب بيجوا بالباص: 12.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u5-04-read-tally-10"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: منعدّ بالخمسات، منقارن الأكثر والأقلّ، ومنجمع أو منطرح لنجاوب.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "حزمة = 5",
+       "الأكثرُ والأقلّ",
+       "كم يزيد؟ · المجموع؟"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u5-04-read-tally-11"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "بابا، كان شهر مشمس: 11 يوم شمس، و5 أيّام شتا بس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "☀️",
+      "t": "11"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u5-04-read-tally-12"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "ويومين تلج! قراءة ممتازة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "cheer"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "at": 520,
+     "cam": "two",
+     "dialect": "jo",
+     "id": "fm-g2-math-t1-u5-04-read-tally-13"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "كتب الشهر",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "هاي إشارات العدّ للكتب اللي قرأناها هالشهر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u5-04-read-tally-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "قصص: حزمة وتلات إشارات، يعني 8!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📚",
+      "t": "قصص: 8 · مجلّات: 4"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u5-04-read-tally-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ومجلّات: 4 إشارات بس.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u5-04-read-tally-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "كم قصّة قرأنا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "عددُ القصص",
+      "options": [
+       {
+        "text": "8"
+       },
+       {
+        "text": "4"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-matht1-u5-04-read-tally-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u5-04-read-tally-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "قرّاء أبطال!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g2-math-t1-u5-04-read-tally-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "title": "أقرأُ جدولَ الإشارات",
+   "text": "أعدُّ الحزمَ بالخمسات، ثمّ الإشارات.",
+   "emoji": "🌦️"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "في جدولِ الطقس: كم يوماً كان ماطراً أو مثلجاً؟",
+    "answer": 7,
+    "id": "g2ma1-rtal-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم يوماً كان مشمساً؟",
+    "answer": 11,
+    "tally": {
+     "rows": [
+      {
+       "e": "☀️",
+       "t": "مشمس",
+       "n": 11
+      },
+      {
+       "e": "☁️",
+       "t": "غائم",
+       "n": 7
+      },
+      {
+       "e": "🌧️",
+       "t": "ماطر",
+       "n": 5
+      },
+      {
+       "e": "❄️",
+       "t": "مثلج",
+       "n": 2
+      }
+     ],
+     "title": "حالةُ الطقسِ في شهر",
+     "head": [
+      "الطقس",
+      "الإشارات",
+      "العدد"
+     ],
+     "hideCounts": true
+    },
+    "id": "g2ma1-read-tally-learn-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما حالةُ الطقسِ الأقلُّ تكراراً؟",
+    "options": [
+     {
+      "text": "مثلج"
+     },
+     {
+      "text": "ماطر"
+     },
+     {
+      "text": "غائم"
+     }
+    ],
+    "answer": 0,
+    "tally": {
+     "rows": [
+      {
+       "e": "☀️",
+       "t": "مشمس",
+       "n": 11
+      },
+      {
+       "e": "☁️",
+       "t": "غائم",
+       "n": 7
+      },
+      {
+       "e": "🌧️",
+       "t": "ماطر",
+       "n": 5
+      },
+      {
+       "e": "❄️",
+       "t": "مثلج",
+       "n": 2
+      }
+     ],
+     "title": "حالةُ الطقسِ في شهر",
+     "head": [
+      "الطقس",
+      "الإشارات",
+      "العدد"
+     ],
+     "hideCounts": true
+    },
+    "id": "g2ma1-read-tally-learn-2"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أستعملُ جدولَ الإشاراتِ للإجابة.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم يزيدُ الماطرُ على المثلج؟",
+    "answer": 3,
+    "tally": {
+     "rows": [
+      {
+       "e": "☀️",
+       "t": "مشمس",
+       "n": 11
+      },
+      {
+       "e": "☁️",
+       "t": "غائم",
+       "n": 7
+      },
+      {
+       "e": "🌧️",
+       "t": "ماطر",
+       "n": 5
+      },
+      {
+       "e": "❄️",
+       "t": "مثلج",
+       "n": 2
+      }
+     ],
+     "title": "حالةُ الطقسِ في شهر",
+     "head": [
+      "الطقس",
+      "الإشارات",
+      "العدد"
+     ],
+     "hideCounts": true
+    },
+    "id": "g2ma1-read-tally-check-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم يوماً سُجِّلَ في الجدولِ كلِّه؟",
+    "answer": 25,
+    "tally": {
+     "rows": [
+      {
+       "e": "☀️",
+       "t": "مشمس",
+       "n": 11
+      },
+      {
+       "e": "☁️",
+       "t": "غائم",
+       "n": 7
+      },
+      {
+       "e": "🌧️",
+       "t": "ماطر",
+       "n": 5
+      },
+      {
+       "e": "❄️",
+       "t": "مثلج",
+       "n": 2
+      }
+     ],
+     "title": "حالةُ الطقسِ في شهر",
+     "head": [
+      "الطقس",
+      "الإشارات",
+      "العدد"
+     ],
+     "hideCounts": true
+    },
+    "id": "g2ma1-read-tally-check-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم طالباً يأتي بالحافلة؟",
+    "answer": 12,
+    "tally": {
+     "rows": [
+      {
+       "e": "🚌",
+       "t": "الحافلة",
+       "n": 12
+      },
+      {
+       "e": "🚶",
+       "t": "مشياً",
+       "n": 8
+      },
+      {
+       "e": "🚗",
+       "t": "السيّارة",
+       "n": 6
+      }
+     ],
+     "title": "كيف نصلُ إلى المدرسة؟",
+     "head": [
+      "الوسيلة",
+      "الإشارات",
+      "العدد"
+     ],
+     "hideCounts": true
+    },
+    "id": "g2ma1-read-tally-check-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم يزيدُ من يأتون بالحافلةِ على من يأتون بالسيّارة؟",
+    "answer": 6,
+    "tally": {
+     "rows": [
+      {
+       "e": "🚌",
+       "t": "الحافلة",
+       "n": 12
+      },
+      {
+       "e": "🚶",
+       "t": "مشياً",
+       "n": 8
+      },
+      {
+       "e": "🚗",
+       "t": "السيّارة",
+       "n": 6
+      }
+     ],
+     "title": "كيف نصلُ إلى المدرسة؟",
+     "head": [
+      "الوسيلة",
+      "الإشارات",
+      "العدد"
+     ],
+     "hideCounts": true
+    },
+    "id": "g2ma1-read-tally-check-4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم طالباً في الصفّ؟",
+    "answer": 26,
+    "tally": {
+     "rows": [
+      {
+       "e": "🚌",
+       "t": "الحافلة",
+       "n": 12
+      },
+      {
+       "e": "🚶",
+       "t": "مشياً",
+       "n": 8
+      },
+      {
+       "e": "🚗",
+       "t": "السيّارة",
+       "n": 6
+      }
+     ],
+     "title": "كيف نصلُ إلى المدرسة؟",
+     "head": [
+      "الوسيلة",
+      "الإشارات",
+      "العدد"
+     ],
+     "hideCounts": true
+    },
+    "id": "g2ma1-read-tally-check-5"
+   }
+  },
+  {
+   "type": "say",
+   "text": "تريدُ المدرسةُ زيادةَ عددِ الحافلات. هل يدعمُ الجدولُ ذلك؟",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🚌"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "لماذا؟",
+    "options": [
+     {
+      "text": "لأنّ أكثرَ الطلابِ يأتون بالحافلة"
+     },
+     {
+      "text": "لأنّ أقلَّ الطلابِ يأتون بالحافلة"
+     }
+    ],
+    "answer": 0,
+    "tally": {
+     "rows": [
+      {
+       "e": "🚌",
+       "t": "الحافلة",
+       "n": 12
+      },
+      {
+       "e": "🚶",
+       "t": "مشياً",
+       "n": 8
+      },
+      {
+       "e": "🚗",
+       "t": "السيّارة",
+       "n": 6
+      }
+     ],
+     "title": "كيف نصلُ إلى المدرسة؟",
+     "head": [
+      "الوسيلة",
+      "الإشارات",
+      "العدد"
+     ],
+     "hideCounts": true
+    },
+    "id": "g2ma1-read-tally-problem-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "كم طالباً يفضّلُ الأحمرَ والأصفرَ معاً؟",
+    "answer": 13,
+    "tally": {
+     "rows": [
+      {
+       "e": "🔴",
+       "t": "أحمر",
+       "n": 7
+      },
+      {
+       "e": "🔵",
+       "t": "أزرق",
+       "n": 9
+      },
+      {
+       "e": "🟢",
+       "t": "أخضر",
+       "n": 4
+      },
+      {
+       "e": "🟡",
+       "t": "أصفر",
+       "n": 6
+      }
+     ],
+     "title": "اللونُ المفضّل",
+     "head": [
+      "اللون",
+      "الإشارات",
+      "العدد"
+     ],
+     "hideCounts": true
+    },
+    "id": "g2ma1-read-tally-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما اللونُ الأكثرُ تفضيلاً؟",
+    "options": [
+     {
+      "text": "أزرق"
+     },
+     {
+      "text": "أحمر"
+     },
+     {
+      "text": "أصفر"
+     }
+    ],
+    "answer": 0,
+    "tally": {
+     "rows": [
+      {
+       "e": "🔴",
+       "t": "أحمر",
+       "n": 7
+      },
+      {
+       "e": "🔵",
+       "t": "أزرق",
+       "n": 9
+      },
+      {
+       "e": "🟢",
+       "t": "أخضر",
+       "n": 4
+      },
+      {
+       "e": "🟡",
+       "t": "أصفر",
+       "n": 6
+      }
+     ],
+     "title": "اللونُ المفضّل",
+     "head": [
+      "اللون",
+      "الإشارات",
+      "العدد"
+     ],
+     "hideCounts": true
+    },
+    "id": "g2ma1-read-tally-ex-2"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار قراءة جداول الإشارات",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "number",
+     "prompt": "كم يوماً كان غائماً؟",
+     "answer": 7,
+     "tally": {
+      "rows": [
+       {
+        "e": "☀️",
+        "t": "مشمس",
+        "n": 11
+       },
+       {
+        "e": "☁️",
+        "t": "غائم",
+        "n": 7
+       },
+       {
+        "e": "🌧️",
+        "t": "ماطر",
+        "n": 5
+       },
+       {
+        "e": "❄️",
+        "t": "مثلج",
+        "n": 2
+       }
+      ],
+      "title": "حالةُ الطقسِ في شهر",
+      "head": [
+       "الطقس",
+       "الإشارات",
+       "العدد"
+      ],
+      "hideCounts": true
+     },
+     "id": "g2ma1-read-tally-quiz-1"
+    },
+    {
+     "type": "number",
+     "prompt": "كم طالباً يأتي مشياً؟",
+     "answer": 8,
+     "tally": {
+      "rows": [
+       {
+        "e": "🚌",
+        "t": "الحافلة",
+        "n": 12
+       },
+       {
+        "e": "🚶",
+        "t": "مشياً",
+        "n": 8
+       },
+       {
+        "e": "🚗",
+        "t": "السيّارة",
+        "n": 6
+       }
+      ],
+      "title": "كيف نصلُ إلى المدرسة؟",
+      "head": [
+       "الوسيلة",
+       "الإشارات",
+       "العدد"
+      ],
+      "hideCounts": true
+     },
+     "id": "g2ma1-read-tally-quiz-2"
+    },
+    {
+     "type": "number",
+     "prompt": "كم يزيدُ الأزرقُ على الأخضر؟",
+     "answer": 5,
+     "tally": {
+      "rows": [
+       {
+        "e": "🔴",
+        "t": "أحمر",
+        "n": 7
+       },
+       {
+        "e": "🔵",
+        "t": "أزرق",
+        "n": 9
+       },
+       {
+        "e": "🟢",
+        "t": "أخضر",
+        "n": 4
+       },
+       {
+        "e": "🟡",
+        "t": "أصفر",
+        "n": 6
+       }
+      ],
+      "title": "اللونُ المفضّل",
+      "head": [
+       "اللون",
+       "الإشارات",
+       "العدد"
+      ],
+      "hideCounts": true
+     },
+     "id": "g2ma1-read-tally-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "أيُّ لونٍ فضّلَه 6 طلاب؟",
+     "options": [
+      {
+       "text": "أصفر"
+      },
+      {
+       "text": "أحمر"
+      },
+      {
+       "text": "أخضر"
+      }
+     ],
+     "answer": 0,
+     "tally": {
+      "rows": [
+       {
+        "e": "🔴",
+        "t": "أحمر",
+        "n": 7
+       },
+       {
+        "e": "🔵",
+        "t": "أزرق",
+        "n": 9
+       },
+       {
+        "e": "🟢",
+        "t": "أخضر",
+        "n": 4
+       },
+       {
+        "e": "🟡",
+        "t": "أصفر",
+        "n": 6
+       }
+      ],
+      "title": "اللونُ المفضّل",
+      "head": [
+       "اللون",
+       "الإشارات",
+       "العدد"
+      ],
+      "hideCounts": true
+     },
+     "id": "g2ma1-read-tally-quiz-4"
+    },
+    {
+     "type": "number",
+     "prompt": "كم طالباً سُئِلوا عن اللون؟",
+     "answer": 26,
+     "tally": {
+      "rows": [
+       {
+        "e": "🔴",
+        "t": "أحمر",
+        "n": 7
+       },
+       {
+        "e": "🔵",
+        "t": "أزرق",
+        "n": 9
+       },
+       {
+        "e": "🟢",
+        "t": "أخضر",
+        "n": 4
+       },
+       {
+        "e": "🟡",
+        "t": "أصفر",
+        "n": 6
+       }
+      ],
+      "title": "اللونُ المفضّل",
+      "head": [
+       "اللون",
+       "الإشارات",
+       "العدد"
+      ],
+      "hideCounts": true
+     },
+     "id": "g2ma1-read-tally-quiz-5"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "يسجّلُ طفلي حالةَ الطقسِ كلَّ يومٍ لمدّةِ أسبوعين بإشاراتِ العدّ، ثمّ يخبرُني بالأكثرِ والأقلّ.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: يسجّلُ طفلي حالةَ الطقسِ كلَّ يومٍ لمدّةِ أسبوعين بإشاراتِ العدّ، ثمّ يخبرُني بالأكثرِ والأقلّ."
+  }
+ ],
+ "practiced": true
+}

@@ -1,0 +1,1227 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يعرّف الطقس.",
+  "يصف حالات الطقس: حارّ، بارد، صافٍ، ماطر، غائم.",
+  "يختار الملابس المناسبة لحالة الطقس."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا يا راصد جوّي صغير! بكرة رحلة، ولازم نسمع النشرة الجوّيّة. يلّا نتعلّم عن الطقس!",
+   "title": "الطَّقْسُ مِنْ حَوْلِنَا",
+   "emoji": "🌦️",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: نشرةُ الطقس",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "بكرة رحلة المدرسة! خلّينا نسمع النشرة الجوّيّة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📺",
+      "t": "النشرةُ الجوّيّة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-04-weather-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بابا، شفت الراصد الجوّي عالتلفزيون، ووراه خريطة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🗺️",
+      "t": "الراصدُ الجوّيُّ وخلفَه خريطةُ الطقس"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-04-weather-02"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "آه يا بابا. الراصد الجوّي بيخبّرنا شو حالة الطقس المتوقّعة، فبنستعدّلها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌦️",
+      "t": "الراصدُ الجوّيُّ يخبرُنا بحالةِ الطقسِ المتوقّعة"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "مَن يخبرُنا بحالةِ الطقسِ المتوقّعة؟",
+      "options": [
+       {
+        "text": "البائع"
+       },
+       {
+        "text": "الراصدُ الجوّيّ"
+       }
+      ],
+      "answer": 1,
+      "id": "g1ss2-weather-f1"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-04-weather-03"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ماما، شو يعني طقس؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-04-weather-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "الطقس هو حالة الجوّ بمدّة قصيرة، متل اليوم، أو بكرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🌤️",
+        "t": "الطقس: Weather"
+       },
+       {
+        "e": "⏱️",
+        "t": "حالةُ الجوِّ خلالَ مدّةٍ زمنيّةٍ قصيرة"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-04-weather-05"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "الطقس الحارّ: الحرارة مرتفعة. والبارد: الحرارة منخفضة. والصافي: ما في غيوم. والغائم: الغيوم كتيرة. والماطر: بتنزل فيه الأمطار.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "تتساقطُ الأمطار. الطقس:",
+      "options": [
+       {
+        "text": "ماطر"
+       },
+       {
+        "text": "صافٍ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ss2-weather-f2"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🥵",
+        "t": "حارّ · Hot",
+        "s": "الحرارةُ مرتفعة"
+       },
+       {
+        "e": "🥶",
+        "t": "بارد · Cold",
+        "s": "الحرارةُ منخفضة"
+       },
+       {
+        "e": "🌞",
+        "t": "صافٍ · Clear",
+        "s": "لا غيومَ في السماء"
+       },
+       {
+        "e": "☁️",
+        "t": "غائم · Cloudy",
+        "s": "الغيومُ كثيرة"
+       },
+       {
+        "e": "🌧️",
+        "t": "ماطر · Rainy",
+        "s": "تتساقطُ الأمطار"
+       }
+      ],
+      "cols": 3,
+      "title": "حالاتُ الطقس"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-04-weather-06"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "والشمس هي المصدر الرئيسي للحرارة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "☀️",
+      "t": "الشمسُ: المصدرُ الرئيسُ للحرارة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-04-weather-07"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "وهاد ميزان الحرارة: بيأشّر على خمسة وتلاتين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌡️",
+      "t": "٣٥ درجةً مئويّة: طقسٌ حارّ"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "ميزانُ الحرارةِ يشيرُ إلى ٣٥ درجة. الطقس:",
+      "options": [
+       {
+        "text": "بارد"
+       },
+       {
+        "text": "حارّ"
+       }
+      ],
+      "answer": 1,
+      "id": "g1ss2-weather-f3"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-04-weather-08"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "بالحرّ بنحسّ بالحرّ، فبنلبس أواعي خفيفة. وبالبرد بنحسّ بالبرد، فبنلبس أواعي تقيلة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "الطقسُ باردٌ، فأرتدي:",
+      "options": [
+       {
+        "text": "معطفاً"
+       },
+       {
+        "text": "سروالاً قصيراً"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ss2-weather-f4"
+     },
+     "prop": {
+      "kind": "do",
+      "items": [
+       {
+        "e": "👕",
+        "t": "طقسٌ حارّ: ملابسُ خفيفة",
+        "ok": true
+       },
+       {
+        "e": "🧥",
+        "t": "طقسٌ بارد: ملابسُ ثقيلة",
+        "ok": true
+       },
+       {
+        "e": "🧣",
+        "t": "طقسٌ حارّ: معطفٌ ثقيل",
+        "ok": false
+       },
+       {
+        "e": "🩳",
+        "t": "طقسٌ بارد: ملابسُ خفيفة",
+        "ok": false
+       }
+      ],
+      "title": "ماذا أرتدي؟",
+      "cols": 2
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-04-weather-09"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "النشرة بتقول: بكرة ماطر وبارد!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌧️",
+      "t": "غداً: ماطرٌ وبارد"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-04-weather-10"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "يعني منلبس جاكيت، ومناخد مظلّة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🧥",
+        "t": "ملابسُ ثقيلة"
+       },
+       {
+        "e": "☂️",
+        "t": "مظلّة"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-04-weather-11"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "والطقس بيتغيّر من يوم ليوم، على طول السنة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📅",
+      "t": "قد تتغيّرُ حالةُ الطقسِ من يومٍ إلى آخر"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-04-weather-12"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ونشاطنا: أنا الراصدة الجوّيّة! بتابع النشرة أسبوع كامل، وبكتب حالة الطقس كل يوم بالجدول.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "hold",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "📝",
+      "t": "أنا الراصدُ الجوّيّ: جدولُ الطقسِ لأسبوع"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-04-weather-13"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ملخّص درسنا: الطقس حالة الجوّ بمدّة قصيرة. ممكن يكون حارّ، أو بارد، أو صافي، أو غائم، أو ماطر. وبنلبس اللي بيناسبه.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الطقسُ: حالةُ الجوِّ خلالَ مدّةٍ زمنيّةٍ قصيرة",
+       "حارٌّ · باردٌ · صافٍ · غائمٌ · ماطر",
+       "قد تتغيّرُ حالةُ الطقسِ من يومٍ إلى آخر"
+      ],
+      "e": "🌤️"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t2-u6-04-weather-14"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "دفتر الطقس",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "كل يوم منرسم الطقس بدفترنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u6-04-weather-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "اليوم: غائم وبارد. رسمت غيمة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "☁️",
+      "t": "غائِمٌ وَبارِد"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u6-04-weather-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ومبارح كان صافي وحارّ. الطقس بيتغيّر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u6-04-weather-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شو منلبس بالطقس البارد؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا نلبسُ في الطقسِ البارد؟",
+      "options": [
+       {
+        "text": "ملابسَ ثقيلة"
+       },
+       {
+        "text": "ملابسَ خفيفة"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-socialt2-u6-04-weather-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u6-04-weather-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صرتوا راصدين جوّيّين!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g1-social-t2-u6-04-weather-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1ss2-weather-p1",
+    "prompt": "في الطقسِ الحارِّ نرتدي ملابسَ ثقيلة.",
+    "answer": false
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "طقسٌ غيومُه كثيرة:",
+    "options": [
+     {
+      "text": "غائم"
+     },
+     {
+      "text": "صافٍ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-weather-p2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ما المصدرُ الرئيسُ للحرارة؟",
+    "options": [
+     {
+      "emoji": "☀️",
+      "text": "الشَّمْسُ",
+      "audio": "/lessons/1-social/g1t2/j0705.mp3"
+     },
+     {
+      "emoji": "🌙",
+      "text": "الْقَمَرُ",
+      "audio": "/lessons/1-social/g1t2/j0706.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-weather-source",
+    "audio": "/lessons/1-social/g1t2/j0704.mp3"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "weather",
+   "title": "نشاطي: محطّةُ الطقس",
+   "say": "أنا الراصدُ الجوّيّ! اخترْ حالةَ الطقس، وشاهدْ كيف تتغيّرُ السماءُ وميزانُ الحرارةِ وملابسُ الطفل.",
+   "msgs": {
+    "hot": "الطقسُ حارّ: درجةُ الحرارةِ مرتفعة، ونرتدي الملابسَ الخفيفة.",
+    "cold": "الطقسُ بارد: درجةُ الحرارةِ منخفضة، ونرتدي الملابسَ الثقيلة.",
+    "clear": "الطقسُ صافٍ: لا توجدُ غيومٌ في السماء.",
+    "rainy": "الطقسُ ماطر: تتساقطُ الأمطار، فنحملُ المظلّة.",
+    "cloudy": "الطقسُ غائم: الغيومُ كثيرةٌ في السماء."
+   },
+   "tasks": [
+    {
+     "id": "hot",
+     "t": "حارّ"
+    },
+    {
+     "id": "cold",
+     "t": "بارد"
+    },
+    {
+     "id": "clear",
+     "t": "صافٍ"
+    },
+    {
+     "id": "rainy",
+     "t": "ماطر"
+    },
+    {
+     "id": "cloudy",
+     "t": "غائم"
+    }
+   ],
+   "audio": "/lessons/1-social/g1t2/j0709.mp3",
+   "msgsAudio": {
+    "hot": "/lessons/1-social/g1t2/j0710.mp3",
+    "cold": "/lessons/1-social/g1t2/j0711.mp3",
+    "clear": "/lessons/1-social/g1t2/j0712.mp3",
+    "rainy": "/lessons/1-social/g1t2/j0713.mp3",
+    "cloudy": "/lessons/1-social/g1t2/j0714.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "صِلِ الصورةَ بالكلمةِ الصحيحة",
+    "pairs": [
+     [
+      "🥵 رَجُلٌ يَمْسَحُ عَرَقَهُ",
+      "حَارٌّ"
+     ],
+     [
+      "⛈️ غُيُومٌ دَاكِنَةٌ",
+      "غَائِمٌ"
+     ],
+     [
+      "🌞 سَمَاءٌ زَرْقَاءُ",
+      "صَافٍ"
+     ],
+     [
+      "🌧️ مَطَرٌ يَتَسَاقَطُ",
+      "مَاطِرٌ"
+     ],
+     [
+      "❄️ ثَلْجٌ عَلَى الطَّرِيقِ",
+      "بَارِدٌ"
+     ]
+    ],
+    "id": "g1ss2-weather-words",
+    "audio": "/lessons/1-social/g1t2/j0715.mp3",
+    "pairsAudio": [
+     [
+      "/lessons/1-social/g1t2/j0716.mp3",
+      "/lessons/1-social/g1t2/j0717.mp3"
+     ],
+     [
+      "/lessons/1-social/g1t2/j0718.mp3",
+      "/lessons/1-social/g1t2/j0719.mp3"
+     ],
+     [
+      "/lessons/1-social/g1t2/j0720.mp3",
+      "/lessons/1-social/g1t2/j0702.mp3"
+     ],
+     [
+      "/lessons/1-social/g1t2/j0721.mp3",
+      "/lessons/1-social/g1t2/j0701.mp3"
+     ],
+     [
+      "/lessons/1-social/g1t2/j0722.mp3",
+      "/lessons/1-social/g1t2/j0723.mp3"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "إذا كانتْ درجةُ الحرارةِ على ميزانِ الحرارةِ (٣٥) درجةً مئويّة، فماذا تكونُ حالةُ الطقس؟",
+    "options": [
+     {
+      "emoji": "🥵",
+      "text": "حَارٌّ",
+      "audio": "/lessons/1-social/g1t2/j0717.mp3"
+     },
+     {
+      "emoji": "🥶",
+      "text": "بَارِدٌ",
+      "audio": "/lessons/1-social/g1t2/j0723.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-weather-35",
+    "audio": "/lessons/1-social/g1t2/j0725.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "مَن أنا؟ طقسٌ تتساقطُ فيه الأمطار.",
+    "options": [
+     {
+      "emoji": "🌧️",
+      "text": "مَاطِرٌ",
+      "audio": "/lessons/1-social/g1t2/j0701.mp3"
+     },
+     {
+      "emoji": "☀️",
+      "text": "صَافٍ",
+      "audio": "/lessons/1-social/g1t2/j0702.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-weather-who-1",
+    "audio": "/lessons/1-social/g1t2/j0726.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "مَن أنا؟ طقسٌ لا توجدُ فيه غيومٌ في السماء.",
+    "options": [
+     {
+      "emoji": "☀️",
+      "text": "صَافٍ",
+      "audio": "/lessons/1-social/g1t2/j0702.mp3"
+     },
+     {
+      "emoji": "☁️",
+      "text": "غَائِمٌ",
+      "audio": "/lessons/1-social/g1t2/j0719.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-weather-who-2",
+    "audio": "/lessons/1-social/g1t2/j0727.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "مَن أنا؟ طقسٌ منخفضُ الحرارة.",
+    "options": [
+     {
+      "emoji": "🥶",
+      "text": "بَارِدٌ",
+      "audio": "/lessons/1-social/g1t2/j0723.mp3"
+     },
+     {
+      "emoji": "🥵",
+      "text": "حَارٌّ",
+      "audio": "/lessons/1-social/g1t2/j0717.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-weather-who-3",
+    "audio": "/lessons/1-social/g1t2/j0728.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "الطقسُ باردٌ اليوم. ماذا أرتدي؟",
+    "options": [
+     {
+      "emoji": "🧥",
+      "text": "مَلَابِسَ ثَقِيلَةً",
+      "audio": "/lessons/1-social/g1t2/j0181.mp3"
+     },
+     {
+      "emoji": "🩳",
+      "text": "مَلَابِسَ خَفِيفَةً",
+      "audio": "/lessons/1-social/g1t2/j0182.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss2-weather-dress",
+    "audio": "/lessons/1-social/g1t2/j0729.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-social-t2-u6-04-weather-pop0",
+    "rounds": [
+     {
+      "q": "طقسٌ غيومُه كثيرة:",
+      "options": [
+       "غائم",
+       "صافٍ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ما المصدرُ الرئيسُ للحرارة؟",
+      "options": [
+       "☀️ الشَّمْسُ",
+       "🌙 الْقَمَرُ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "إذا كانتْ درجةُ الحرارةِ على ميزانِ الحرارةِ (٣٥) درجةً مئويّة، فماذا تكونُ حالةُ الطقس؟",
+      "options": [
+       "🥵 حَارٌّ",
+       "🥶 بَارِدٌ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "مَن أنا؟ طقسٌ تتساقطُ فيه الأمطار.",
+      "options": [
+       "🌧️ مَاطِرٌ",
+       "☀️ صَافٍ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "مَن أنا؟ طقسٌ لا توجدُ فيه غيومٌ في السماء.",
+      "options": [
+       "☀️ صَافٍ",
+       "☁️ غَائِمٌ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-social-t2-u6-04-weather-memory1",
+    "pairs": [
+     [
+      "⛈️ غُيُومٌ دَاكِنَةٌ",
+      "غَائِمٌ"
+     ],
+     [
+      "🌞 سَمَاءٌ زَرْقَاءُ",
+      "صَافٍ"
+     ],
+     [
+      "🌧️ مَطَرٌ يَتَسَاقَطُ",
+      "مَاطِرٌ"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: الطقس من حولنا",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "الطقسُ حالةُ الجوِّ خلالَ مدّةٍ:",
+     "options": [
+      {
+       "text": "قَصِيرَةٍ",
+       "audio": "/lessons/1-social/g1t2/j0733.mp3"
+      },
+      {
+       "text": "طَوِيلَةٍ جِدًّا",
+       "audio": "/lessons/1-social/g1t2/j0734.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ss2-weather-quiz-1",
+     "audio": "/lessons/1-social/g1t2/j0732.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "في الطقسِ الحارِّ نرتدي:",
+     "options": [
+      {
+       "text": "مَلَابِسَ خَفِيفَةً",
+       "audio": "/lessons/1-social/g1t2/j0182.mp3"
+      },
+      {
+       "text": "مَلَابِسَ ثَقِيلَةً",
+       "audio": "/lessons/1-social/g1t2/j0181.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ss2-weather-quiz-2",
+     "audio": "/lessons/1-social/g1t2/j0735.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "الغيومُ كثيرةٌ في السماء: الطقس",
+     "options": [
+      {
+       "text": "غَائِمٌ",
+       "audio": "/lessons/1-social/g1t2/j0719.mp3"
+      },
+      {
+       "text": "صَافٍ",
+       "audio": "/lessons/1-social/g1t2/j0702.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ss2-weather-quiz-3",
+     "audio": "/lessons/1-social/g1t2/j0736.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "«Rainy» تعني:",
+     "options": [
+      {
+       "text": "مَاطِرٌ",
+       "audio": "/lessons/1-social/g1t2/j0701.mp3"
+      },
+      {
+       "text": "حَارٌّ",
+       "audio": "/lessons/1-social/g1t2/j0717.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ss2-weather-quiz-4",
+     "audio": "/lessons/1-social/g1t2/j0737.mp3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "قد تتغيّرُ حالةُ الطقسِ من يومٍ إلى آخر",
+     "answer": true,
+     "id": "g1ss2-weather-quiz-5",
+     "audio": "/lessons/1-social/g1t2/j0738.mp3"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

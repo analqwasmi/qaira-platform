@@ -24,10 +24,10 @@ export default async function Schools() {
         lead={t("QAIRA اشتراك سنوي للمدرسة يشمل المكتبة التفاعلية لكل المواد، والمنصة بشعار مدرستكم وألوانها، وحسابات الطلاب والمعلمين والإدارة، مع تهيئة كاملة من فريقنا.", "QAIRA is an annual school subscription covering the interactive library for every subject, a platform in your school’s logo and colours, and accounts for students, teachers and leadership, fully set up by our team.")} />
 
       <Section className="!pt-0">
-        <div className="grid gap-px bg-line sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-4 cards sm:grid-cols-2 lg:grid-cols-3">
           {included.map(([h, d], i) => (
             <div key={h} className={`bg-paper p-8 ${i === included.length - 1 && included.length % 3 === 1 ? "sm:col-span-2 lg:col-span-3" : ""}`}>
-              <span className="num text-xs text-gold">{String(i + 1).padStart(2, "0")}</span>
+              <span className="num text-xs text-green">{String(i + 1).padStart(2, "0")}</span>
               <h3 className="display mt-4 text-2xl">{h}</h3>
               <p className="mt-3 leading-7 text-slate">{d}</p>
             </div>
@@ -35,21 +35,21 @@ export default async function Schools() {
         </div>
       </Section>
 
-      <section id="how" className="scroll-mt-6 bg-night text-mist grid-night">
+      <section id="how" className="scroll-mt-6 bg-forest text-snow grid-forest">
         <div className="mx-auto max-w-7xl px-5 py-24 md:px-10 md:py-32">
           <Eyebrow dark>{t("كيف يعمل", "How it works")}</Eyebrow>
           <h2 className="display mt-5 max-w-3xl text-4xl md:text-6xl">{t("من أول اتصال إلى أول تجربة، خلال أسبوعين.", "From first call to first experiment in two weeks.")}</h2>
-          <ol className="mt-16 grid gap-px bg-white/10 md:grid-cols-4">
+          <ol className="mt-16 grid gap-4 cards-dark md:grid-cols-4">
             {[
               [t("الأسبوع 1", "Week 1"), t("جلسة تعارف", "Discovery"), t("نفهم منهاجكم وصفوفكم وأهدافكم، ونعرض المنصة على فريقكم الأكاديمي.", "We learn your curriculum, grades and goals, and demo the platform to your academic team.")],
               [t("الأسبوع 1", "Week 1"), t("الاتفاق", "Agreement"), t("نحدد المواد والصفوف وعدد المقاعد ومدة الاشتراك.", "We fix subjects, grades, seats and term.")],
               [t("الأسبوع 2", "Week 2"), t("التهيئة", "Setup"), t("ننشئ الصفوف والحسابات ونفتح المحتوى لكل صف، وندرّب المعلمين.", "We create classes and accounts, open content per grade, and train teachers.")],
               [t("بعدها", "Ongoing"), t("الانطلاق", "Launch"), t("يبدأ الطلاب، وتصلكم تقارير دورية، ونضيف محتوى طوال العام.", "Students begin, you receive regular reports, and content keeps arriving.")],
             ].map(([w, h, d]) => (
-              <li key={h} className="bg-night p-8">
-                <p className="num text-xs text-gold-soft">{w}</p>
+              <li key={h} className="bg-forest p-8">
+                <p className="num text-xs text-peach">{w}</p>
                 <h3 className="display mt-4 text-2xl">{h}</h3>
-                <p className="mt-3 text-sm leading-7 text-mist/60">{d}</p>
+                <p className="mt-3 text-sm leading-7 text-snow/60">{d}</p>
               </li>
             ))}
           </ol>
@@ -66,7 +66,7 @@ export default async function Schools() {
           <div className="border border-line bg-white p-8 md:p-10">
             <ul className="space-y-4 text-[0.96rem]">
               {[t("مقاعد طلاب غير محدودة للمعلمين والإدارة", "Unlimited teacher and leadership seats"), t("كل المحتوى للصفوف المشتركة", "All content for subscribed grades"), t("المنصة بشعار مدرستكم وألوانها", "Platform in your school’s logo and colours"), t("تحديثات ومحتوى جديد دون تكلفة إضافية", "New content and updates at no extra cost"), t("دعم وتدريب طوال العام", "Support and training all year"), t("المنصة بالعربية والإنجليزية", "Arabic and English platform")].map((x) => (
-                <li key={x} className="flex gap-3"><span className="mt-3 h-px w-4 shrink-0 bg-gold" />{x}</li>
+                <li key={x} className="flex gap-3"><span className="mt-3 h-px w-4 shrink-0 bg-orange" />{x}</li>
               ))}
             </ul>
             <Link href="/contact" className="btn btn-ink mt-10 w-full">{t("اطلب عرض سعر", "Request a quote")}</Link>

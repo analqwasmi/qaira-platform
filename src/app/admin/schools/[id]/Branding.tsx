@@ -8,7 +8,7 @@ export default function Branding({ id, name, logo, primary, accent }: { id: stri
   const t = useT();
   const [state, action, pending] = useActionState<BrandState, FormData>(updateBranding, {});
   const [p, setP] = useState(primary ?? "#1F4D3A");
-  const [a, setA] = useState(accent ?? "#C9A24B");
+  const [a, setA] = useState(accent ?? "#FF8A1F");
   const [use, setUse] = useState(Boolean(primary && accent));
   const [preview, setPreview] = useState<string | null>(logo);
   const vars = use ? brandVars({ name, logo: null, primary: p, accent: a }) : undefined;
@@ -52,18 +52,18 @@ export default function Branding({ id, name, logo, primary, accent }: { id: stri
       <div style={vars} aria-hidden>
         <p className="mb-2 text-xs text-slate">{t("معاينة البوابة", "Portal preview")}</p>
         <div className="overflow-hidden border border-line">
-          <div className="flex items-center gap-2.5 bg-night p-3 text-mist">
+          <div className="flex items-center gap-2.5 bg-forest p-3 text-snow">
             {preview ? (
               // eslint-disable-next-line @next/next/no-img-element
-              <img src={preview} alt="" className="h-8 w-8 rounded-[3px] bg-white object-contain p-0.5" />
+              <img src={preview} alt="" className="h-8 w-8 rounded-xl bg-white object-contain p-0.5" />
             ) : (
-              <span className="grid h-8 w-8 place-items-center rounded-[3px] bg-gold-soft text-sm text-night">{name.trim().charAt(0)}</span>
+              <span className="grid h-8 w-8 place-items-center rounded-xl bg-peach text-sm text-forest">{name.trim().charAt(0)}</span>
             )}
             <span className="truncate text-xs">{name}</span>
           </div>
           <div className="space-y-2 bg-paper p-3">
-            <p className="text-[10px] text-gold">{t("الصف 8", "Grade 8")}</p>
-            <div className="h-2 w-2/3 bg-bone" />
+            <p className="text-[10px] text-green">{t("الصف 8", "Grade 8")}</p>
+            <div className="h-2 w-2/3 bg-sage" />
             <div className="grid grid-cols-2 gap-1.5 pt-1"><div className="h-10 border border-line bg-white" /><div className="h-10 border border-line bg-white" /></div>
             <div className="mt-1 h-6 w-16 bg-ink" />
           </div>

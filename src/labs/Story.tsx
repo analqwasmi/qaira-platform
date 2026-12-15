@@ -95,49 +95,49 @@ export default function StoryLab({ onComplete }: LabProps) {
 
   return (
     <div className="grid gap-6 lg:grid-cols-[1.6fr_1fr]">
-      <article className="relative overflow-hidden bg-night p-8 text-mist grid-night md:p-12">
-        <div className="flex items-center justify-between text-xs text-mist/50">
-          <span className="text-gold-soft">{s.place[locale]}</span>
+      <article className="relative overflow-hidden bg-forest p-8 text-snow grid-forest md:p-12">
+        <div className="flex items-center justify-between text-xs text-snow/50">
+          <span className="text-peach">{s.place[locale]}</span>
           <span className="num">{i + 1} / {SCENES.length}</span>
         </div>
-        <div className="mt-2 h-px bg-white/10"><div className="h-px bg-gold-soft transition-all" style={{ width: `${((i + 1) / SCENES.length) * 100}%` }} /></div>
+        <div className="mt-2 h-px bg-white/10"><div className="h-px bg-peach transition-all" style={{ width: `${((i + 1) / SCENES.length) * 100}%` }} /></div>
         <p key={i} className="display rise mt-10 text-2xl leading-relaxed md:text-[1.9rem]">{s.text[locale]}</p>
-        {s.question && <p className="mt-8 text-lg text-gold-soft">{s.question[locale]}</p>}
+        {s.question && <p className="mt-8 text-lg text-peach">{s.question[locale]}</p>}
         {s.choices && (
           <div className="mt-6 grid gap-2">
             {s.choices.map((c, k) => {
-              const state = picked === null ? "" : c.ok ? "border-gold-soft bg-gold-soft/10" : picked === k ? "border-[#e7a59c] bg-[#e7a59c]/10" : "opacity-40";
+              const state = picked === null ? "" : c.ok ? "border-peach bg-peach/10" : picked === k ? "border-[#e7a59c] bg-[#e7a59c]/10" : "opacity-40";
               return (
                 <button key={k} onClick={() => choose(k)} disabled={picked !== null}
-                  className={`border border-white/15 px-5 py-3.5 text-start transition hover:border-gold-soft ${state}`}>
+                  className={`border border-white/15 px-5 py-3.5 text-start transition hover:border-peach ${state}`}>
                   {c.label[locale]}
                 </button>
               );
             })}
           </div>
         )}
-        {picked !== null && <p className="rise mt-6 leading-8 text-mist/80">{s.choices![picked].feedback[locale]}</p>}
+        {picked !== null && <p className="rise mt-6 leading-8 text-snow/80">{s.choices![picked].feedback[locale]}</p>}
         {(picked !== null || (!s.choices && !last)) && (
-          <button onClick={next} className="btn btn-gold mt-8">{t("تابع القصة", "Continue")}</button>
+          <button onClick={next} className="btn btn-orange mt-8">{t("تابع القصة", "Continue")}</button>
         )}
         {last && (
           <div className="mt-10 border-t border-white/10 pt-6">
-            <p className="text-sm text-mist/60">{t("نتيجتك", "Your score")}</p>
-            <p className="display mt-1 text-5xl text-gold-soft"><span className="num">{score}</span> / <span className="num">{total}</span></p>
-            <button onClick={() => { setI(0); setScore(0); setLog([]); setPicked(null); }} className="mt-6 text-sm text-mist/60 underline">{t("أعد القصة", "Restart the story")}</button>
+            <p className="text-sm text-snow/60">{t("نتيجتك", "Your score")}</p>
+            <p className="display mt-1 text-5xl text-peach"><span className="num">{score}</span> / <span className="num">{total}</span></p>
+            <button onClick={() => { setI(0); setScore(0); setLog([]); setPicked(null); }} className="mt-6 text-sm text-snow/60 underline">{t("أعد القصة", "Restart the story")}</button>
           </div>
         )}
       </article>
       <aside className="space-y-5">
         <div className="border border-line bg-white p-6">
-          <p className="text-sm text-gold">{t("كيف تعمل القصة", "How the story works")}</p>
+          <p className="text-sm text-green">{t("كيف تعمل القصة", "How the story works")}</p>
           <p className="mt-3 text-sm leading-7 text-slate">{t("يعيش الطالب الحدث بدل أن يقرأه. كل قرار سؤال فهم، وكل إجابة تحمل تغذية راجعة تشرح السبب، والنتيجة تُحفظ لمعلمه.", "Students live the event instead of reading about it. Every decision is a comprehension check, every answer explains why, and the score is saved for the teacher.")}</p>
         </div>
         <div className="border border-line bg-white p-6">
           <p className="text-xs text-slate">{t("قراراتك", "Your decisions")}</p>
           <div className="mt-3 flex gap-2">
             {Array.from({ length: total }).map((_, k) => (
-              <span key={k} className={`h-2 flex-1 ${log[k] === undefined ? "bg-bone" : log[k] ? "bg-ok" : "bg-bad/70"}`} />
+              <span key={k} className={`h-2 flex-1 ${log[k] === undefined ? "bg-sage" : log[k] ? "bg-ok" : "bg-bad/70"}`} />
             ))}
           </div>
         </div>

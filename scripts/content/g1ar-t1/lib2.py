@@ -28,7 +28,7 @@ def B(parts, t, e, say, **k): return dict(kind="build", parts=parts, text=t, emo
 def Lt(l, forms, say): return dict(kind="letter", letter=l, forms=forms, say=say, dur=5.5)
 def anim(title, scenes): return {"type": "anim", "title": title, "scenes": scenes}
 
-def finish(c, video, objectives, file, title, unit_no, unit_title, lesson_no, minutes, summary):
+def finish(c, video, objectives, file, title, unit_no, unit_title, lesson_no, minutes, summary, pages=None):
     """Insert the video after the intro card, validate, write json + sql."""
     c.steps.insert(1, video)
     for sc in video["scenes"]:
@@ -42,6 +42,7 @@ def finish(c, video, objectives, file, title, unit_no, unit_title, lesson_no, mi
     mp = CONTENT + "manifest.json"
     m = json.load(open(mp)) if os.path.exists(mp) else {}
     m[file] = dict(title=title, unit_no=unit_no, unit_title=unit_title, lesson_no=lesson_no)
+    if pages: m[file].update(pages=pages, summary=summary)
     json.dump(dict(sorted(m.items())), open(mp, "w"), ensure_ascii=False, indent=1)
     return l
 
@@ -61,7 +62,8 @@ def consonant(d):
     """d: dict with the letter's data from the book (see u2.py)."""
     key, name, shapes = d["key"], d["name"], d["shapes"]
     base = shapes[0]
-    c = L(f"g1ar1-{key}-")
+    P = d.get("prefix", "g1ar1")
+    c = L(f"{P}-{key}-")
     c.say(f"يا هلا يا بطل! اليوم رح نتعرّف على حرف جديد: حرف {name}.", title=f"حَرْفُ {name}", emoji="👋", jo=True)
     if len(shapes) == 1:
         c.say(d.get("one_note", f"حرفُ {d['plain']} له شكلٌ واحد:  {base}  ولا يتّصلُ بالحرفِ الذي يليه."), title="لَهُ شَكْلٌ وَاحِدٌ", emoji="🗣️")
@@ -119,15 +121,16 @@ def consonant(d):
         T("🎬", f"حرف {d['plain']}", f"يلّا نتفرّج! هاد فيديو عن حرف {d['plain']}.", True),
         Lt(base, shapes, f"هذا حرفُ {d['plain']}. " + {1: d.get("one_video", "لهُ شكلٌ واحد، ولا يتّصلُ بالحرفِ الذي بعده."), 2: "لهُ شكلانِ اثنان.", 3: "لهُ ثلاثةُ أشكال.", 4: "لهُ أربعةُ أشكال."}[len(shapes)]),
         R(syl, f"{syl[0]}، {syl[1]}، {syl[2]}. حرفُ {d['plain']} معَ الفتحةِ والضمّةِ والكسرة.",
-          stop=Q(f"g1ar1-{key}-v1", f"اسمعْ: {syl[2]}. أيُّ مقطعٍ سمعت؟", syl, 2, say=f"اسمعْ: {syl[2]}. أيُّ مقطعٍ سمعت؟")),
+          stop=Q(f"{P}-{key}-v1", f"اسمعْ: {syl[2]}. أيُّ مقطعٍ سمعت؟", syl, 2, say=f"اسمعْ: {syl[2]}. أيُّ مقطعٍ سمعت؟")),
         *[W(e, w_, base, f"{w_}.") for e, w_ in w3],
         R([(sk[0], sk[1]), sk[2]], f"{sk[1]}. {sk[2]}: حرفُ {d['plain']} هنا ساكن.", dur=4.5),
         B(bp, bw, None, " … ".join(bp) + f" … {bw}!"),
         R(ls, f"{ls[0]}، {ls[1]}، {ls[2]}. هذا هو المقطعُ الطويل.", dur=4.5,
-          stop=Q(f"g1ar1-{key}-v2", f"أيُّ كلمةٍ فيها حرفُ {d['plain']}؟", d["pics"][0][0], d["pics"][0][1])),
+          stop=Q(f"{P}-{key}-v2", f"أيُّ كلمةٍ فيها حرفُ {d['plain']}؟", d["pics"][0][0], d["pics"][0][1])),
         T("👏", "برافو عليك!", f"برافو! هلّق صرت تعرف حرف {d['plain']}. يلّا نكمّل الدرس.", True),
     ])
     for sc in v["scenes"]:
         if sc["kind"] == "build" and not sc.get("emoji"): sc.pop("emoji", None)
     return finish(c, v, d["objectives"], d["file"], f"حرف {d['plain']} ({'، '.join(shapes)})", d["unit_no"], d["unit_title"], d["lesson_no"], 25,
-                  f"حرف {d['plain']} مع الحركات والمدّ والسكون، تحليل الكلمات وتركيبها، والكتابة (كتاب الطالب ص{d['pages']}، التمارين ص{d['ex_pages']}).")
+                  f"حرف {d['plain']} مع الحركات والمدّ والسكون، تحليل الكلمات وتركيبها، والكتابة (كتاب الطالب ص{d['pages']}، التمارين ص{d['ex_pages']}).",
+                  pages=d["pages"] if d.get("prefix") else None)

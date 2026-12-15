@@ -17,7 +17,7 @@ export default function LiveDemo() {
       <div className="flex flex-wrap gap-2" role="tablist">
         {tabs.map((x) => (
           <button key={x.slug} role="tab" aria-selected={cur === x.slug} onClick={() => setCur(x.slug)}
-            className={`border px-4 py-2 text-sm transition ${cur === x.slug ? "border-ink bg-ink text-paper" : "border-line hover:border-ink"}`}>
+            className={`rounded-full border-2 px-4 py-2 text-sm font-medium transition ${cur === x.slug ? "border-forest bg-forest text-white" : "border-line hover:border-leaf"}`}>
             {x.label}
           </button>
         ))}

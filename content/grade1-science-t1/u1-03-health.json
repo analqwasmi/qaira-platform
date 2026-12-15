@@ -1,0 +1,1066 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يذكر عادات صحّيّة يحافظ بها على صحّة جسمه.",
+  "يميّز العادات غير الصحّيّة التي يجب تجنّبها.",
+  "يبيّن أهمّيّة غسل اليدين بالماء والصابون وأهمّيّة الرياضة."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا يا بطل! شو بتعمل كل يوم لتضلّ قوي وصحّتك منيحة؟ يلّا نعرف العادات الصحّيّة!",
+   "title": "صِحَّةُ جِسْمِ الْإِنْسَانِ",
+   "emoji": "💪",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: فطورُ الصفِّ الصحّيّ",
+   "shots": [
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "صباح الخير… أنا نعسان كتير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u1-03-health-01"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "سهر مبارح بيلعب، وأكل حلو كتير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u1-03-health-02"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منحافظ على صحّتنا بعادات صحّيّة: ننام وقت كافي، ونعتني بأسناننا، ونستحمّ ونغسل إيدينا، ونقصّ أظافرنا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 15,
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّها عادةٌ صحّيّة؟",
+      "options": [
+       {
+        "text": "قصُّ الأظافر"
+       },
+       {
+        "text": "السهرُ لوقتٍ متأخّر"
+       }
+      ],
+      "answer": 0,
+      "id": "g1sc1-hlt-f1"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🛏️",
+        "t": "النومُ مدّةً كافية"
+       },
+       {
+        "e": "🪥",
+        "t": "العنايةُ بالأسنان"
+       },
+       {
+        "e": "🛁",
+        "t": "الاستحمام"
+       },
+       {
+        "e": "🧼",
+        "t": "غسلُ اليدين"
+       },
+       {
+        "e": "✂️",
+        "t": "قصُّ الأظافر"
+       }
+      ],
+      "cols": 3,
+      "title": "العاداتُ الصحّيّة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u1-03-health-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شوفوا: حطّيت بودرة على إيدي، كأنّها جراثيم. هلّق بغسلها بالمي لحالها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "hold"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✨",
+      "t": "مسحوقٌ يمثّلُ الجراثيم"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u1-03-health-04"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "لسّا في بودرة كتير على إيدك!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 260,
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u1-03-health-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "هلّق بالمي والصابون، وبفرك منيح… صارت نضيفة! وهيك بنغسل إيدينا قبل الأكل وبعده.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧼",
+      "t": "الماءُ والصابون"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "غسلتُ يديَّ بالماءِ وحدَه. ماذا بقيَ عليهما؟",
+      "options": [
+       {
+        "text": "كثيرٌ من الجراثيم"
+       },
+       {
+        "text": "لا شيء"
+       }
+      ],
+      "answer": 0,
+      "id": "g1sc1-hlt-f2"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u1-03-health-06"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "طيّب، وأنا ليش تعبان اليوم؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u1-03-health-07"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "في عادات مش صحّيّة ممكن تسبّب المرض. والمرض: خلل بيصيب صحّة الجسم.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "العاداتُ غيرُ الصحّيّة",
+       "قد تسبّبُ المرض",
+       "المرض: خللٌ يصيبُ صحّةَ الجسم"
+      ],
+      "e": "🤒"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u1-03-health-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "متل: ما نهتمّ بنظافة جسمنا، والسهر، وقلّة الرياضة، وكثرة الحلويات.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "سهرَ سامي، وأكلَ حلوياتٍ كثيرة. هذه عاداتٌ…",
+      "options": [
+       {
+        "text": "غيرُ صحّيّة"
+       },
+       {
+        "text": "صحّيّة"
+       }
+      ],
+      "answer": 0,
+      "id": "g1sc1-hlt-f3"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "✅",
+        "t": "عادةٌ صحّيّة"
+       },
+       {
+        "e": "❌",
+        "t": "عادةٌ غيرُ صحّيّة"
+       }
+      ],
+      "items": [
+       {
+        "e": "🛏️",
+        "t": "النومُ مبكّراً",
+        "b": 0
+       },
+       {
+        "e": "🌙",
+        "t": "السهرُ لوقتٍ متأخّر",
+        "b": 1
+       },
+       {
+        "e": "🧼",
+        "t": "غسلُ اليدين",
+        "b": 0
+       },
+       {
+        "e": "🍭",
+        "t": "كثرةُ الحلويات",
+        "b": 1
+       },
+       {
+        "e": "🛋️",
+        "t": "قلّةُ الرياضة",
+        "b": 1
+       },
+       {
+        "e": "🪥",
+        "t": "تنظيفُ الأسنان",
+        "b": 0
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u1-03-health-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والرياضة بتحمي جسمنا من السمنة والكسل: السباحة، وكرة القدم، والكرة الطايرة، وكرة السلّة، والجري.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🏊",
+        "t": "السباحة"
+       },
+       {
+        "e": "⚽",
+        "t": "كرةُ القدم"
+       },
+       {
+        "e": "🏐",
+        "t": "الكرةُ الطائرة"
+       },
+       {
+        "e": "🏀",
+        "t": "كرةُ السلّة"
+       },
+       {
+        "e": "🏃",
+        "t": "الجري"
+       }
+      ],
+      "cols": 3,
+      "title": "الرياضةُ تحمينا من السمنةِ والكسل"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u1-03-health-10"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "مس، خلّينا نحضّر فطور صحّي مع بعض!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🥚",
+        "t": "بيض"
+       },
+       {
+        "e": "🥒",
+        "t": "خضار"
+       },
+       {
+        "e": "🥛",
+        "t": "حليب"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u1-03-health-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "فكرة حلوة! وكل واحد يحكي: ليش الفطور الصحّي مهمّ؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u1-03-health-12"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "واليوم بنام بكّير، وبكرا بلعب كورة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "at": 410,
+     "dialect": "jo",
+     "id": "fm-g1-science-t1-u1-03-health-13"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "يزن والمغصة",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "يزن، ليش بطنك بتوجعك؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u1-03-health-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "أكلت شيبس كثير، وما غسلت إيدي...",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🧼",
+      "t": "أغسلُ يديّ"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u1-03-health-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "أنا بغسل إيدي، وبنام بكّير، وبفرشي أسناني.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u1-03-health-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "شو العادة الصحّيّة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ هذه عادةٌ صحّيّة؟",
+      "options": [
+       {
+        "text": "غسلُ اليدينِ قبلَ الأكل"
+       },
+       {
+        "text": "السهرُ طوالَ الليل"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-sciencet1-u1-03-health-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u1-03-health-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "من اليوم منمشي على العادات الصحّيّة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g1-science-t1-u1-03-health-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "id": "g1sc1-hlt-p1",
+    "prompt": "صِلْ كلَّ عادةٍ بما نستخدمُه لها",
+    "pairs": [
+     [
+      "🪥 العنايةُ بالأسنان",
+      "فرشاةُ الأسنان"
+     ],
+     [
+      "🧼 غسلُ اليدين",
+      "الماءُ والصابون"
+     ],
+     [
+      "✂️ قصُّ الأظافر",
+      "المقصّ"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1sc1-hlt-p2",
+    "prompt": "المرضُ خللٌ يصيبُ صحّةَ الجسم",
+    "answer": true
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "wash",
+   "title": "مختبري: أهمّيّةُ غسلِ اليدين",
+   "say": "على اليدينِ مسحوقٌ يمثّلُ الجراثيم. اغسلْهما بالماءِ وحدَه، ثمّ بالماءِ والصابون، وافركْهما بإصبعك.",
+   "msgs": {
+    "water": "غسلتُ يديَّ بالماءِ وحدَه، فبقيَ كثيرٌ من الجراثيم!",
+    "soap": "غسلتُ يديَّ بالماءِ والصابون، فأصبحتا نظيفتين تماماً."
+   },
+   "tasks": [
+    {
+     "id": "water",
+     "t": "الماء وحده"
+    },
+    {
+     "id": "soap",
+     "t": "الماء والصابون"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "متى أغسلُ يديّ؟",
+    "options": [
+     {
+      "text": "قَبْلَ الْأَكْلِ وَبَعْدَهُ"
+     },
+     {
+      "text": "مَرَّةً فِي الْأُسْبُوعِ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1sc1-health-wash-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "بماذا تصبحُ يداي أنظف؟",
+    "options": [
+     {
+      "emoji": "🧼",
+      "text": "بِالْمَاءِ وَالصَّابُونِ"
+     },
+     {
+      "emoji": "💧",
+      "text": "بِالْمَاءِ وَحْدَهُ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1sc1-health-wash-2"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "نشاطي: عاداتٌ صحّيّةٌ وغيرُ صحّيّة",
+   "say": "اسحبْ كلَّ عادةٍ إلى مكانِها: عادةٌ صحّيّة، أم عادةٌ غيرُ صحّيّة؟",
+   "msgs": {
+    "good": "أحسنت! هذه عادةٌ صحّيّةٌ تحافظُ على جسمِك.",
+    "bad": "صحيح، هذه عادةٌ غيرُ صحّيّة، يجبُ أن نتجنّبَها.",
+    "ok": "أحسنت!",
+    "no": "فكّرْ مرّةً أخرى: هل تحافظُ هذه العادةُ على صحّتي؟"
+   },
+   "tasks": [
+    {
+     "id": "good",
+     "t": "عادة صحّيّة"
+    },
+    {
+     "id": "bad",
+     "t": "عادة غير صحّيّة"
+    }
+   ],
+   "bins": [
+    {
+     "id": "good",
+     "t": "عادة صحّيّة",
+     "e": "✅"
+    },
+    {
+     "id": "bad",
+     "t": "عادة غير صحّيّة",
+     "e": "⛔"
+    }
+   ],
+   "items": [
+    {
+     "id": "brush",
+     "t": "تنظيفُ الأسنان",
+     "e": "🪥",
+     "bin": "good"
+    },
+    {
+     "id": "sleep",
+     "t": "النومُ مبكّراً",
+     "e": "🛏️",
+     "bin": "good"
+    },
+    {
+     "id": "sport",
+     "t": "ممارسةُ الرياضة",
+     "e": "⚽",
+     "bin": "good"
+    },
+    {
+     "id": "wash",
+     "t": "غسلُ اليدين",
+     "e": "🧼",
+     "bin": "good"
+    },
+    {
+     "id": "sweets",
+     "t": "كثرةُ الحلويات",
+     "e": "🍩",
+     "bin": "bad"
+    },
+    {
+     "id": "late",
+     "t": "السهرُ لوقتٍ متأخّر",
+     "e": "🌙",
+     "bin": "bad"
+    },
+    {
+     "id": "screen",
+     "t": "الجلوسُ طويلاً أمامَ الشاشة",
+     "e": "📱",
+     "bin": "bad"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّها عادةٌ غيرُ صحّيّة؟",
+    "options": [
+     {
+      "text": "السَّهَرُ لِوَقْتٍ مُتَأَخِّرٍ"
+     },
+     {
+      "text": "النَّوْمُ مُبَكِّرًا"
+     }
+    ],
+    "answer": 0,
+    "id": "g1sc1-health-bad-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "لماذا نمارسُ الرياضة؟",
+    "options": [
+     {
+      "text": "لِنَحْمِيَ أَجْسَامَنَا مِنَ السِّمْنَةِ وَالْكَسَلِ"
+     },
+     {
+      "text": "لِنَتْعَبَ فَقَطْ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1sc1-health-sport"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-science-t1-u1-03-health-memory0",
+    "pairs": [
+     [
+      "🪥 العنايةُ بالأسنان",
+      "فرشاةُ الأسنان"
+     ],
+     [
+      "🧼 غسلُ اليدين",
+      "الماءُ والصابون"
+     ],
+     [
+      "✂️ قصُّ الأظافر",
+      "المقصّ"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-science-t1-u1-03-health-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "المرضُ خللٌ يصيبُ صحّةَ الجسم",
+      "b": 0
+     },
+     {
+      "t": "السهرُ لوقتٍ متأخّرٍ عادةٌ صحّيّة",
+      "b": 1
+     },
+     {
+      "t": "الرياضةُ تحمي الجسمَ من السمنة",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: صحّة جسم الإنسان",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "من العاداتِ الصحّيّة:",
+     "options": [
+      {
+       "text": "تَنْظِيفُ الْأَسْنَانِ"
+      },
+      {
+       "text": "كَثْرَةُ الْحَلْوَيَاتِ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1sc1-health-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "المرضُ هو:",
+     "options": [
+      {
+       "text": "خَلَلٌ يُصِيبُ صِحَّةَ الْجِسْمِ"
+      },
+      {
+       "text": "نَوْعٌ مِنَ الرِّيَاضَةِ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1sc1-health-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "أغسلُ يديَّ بـ…",
+     "options": [
+      {
+       "text": "الْمَاءِ وَالصَّابُونِ"
+      },
+      {
+       "text": "الْمَاءِ فَقَطْ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1sc1-health-quiz-3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "الرياضةُ تحمي الجسمَ من السمنة",
+     "answer": true,
+     "id": "g1sc1-health-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "السهرُ لوقتٍ متأخّرٍ عادةٌ صحّيّة",
+     "answer": false,
+     "id": "g1sc1-health-quiz-5"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

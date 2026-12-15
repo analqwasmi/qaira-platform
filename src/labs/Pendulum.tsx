@@ -91,16 +91,16 @@ export default function PendulumLab({ onComplete }: LabProps) {
     <div className="grid gap-6 lg:grid-cols-[1.5fr_1fr]">
       <Panel>
         <svg viewBox={`0 0 ${W} ${H}`} className="block w-full">
-          <line x1={px - 90} y1={py} x2={px + 90} y2={py} stroke="#F3EEE4" strokeOpacity=".5" strokeWidth="2" />
+          <line x1={px - 90} y1={py} x2={px + 90} y2={py} stroke="#F1FBF4" strokeOpacity=".5" strokeWidth="2" />
           {Array.from({ length: 9 }).map((_, i) => (
-            <line key={i} x1={px - 80 + i * 20} y1={py - 8} x2={px - 88 + i * 20} y2={py} stroke="#F3EEE4" strokeOpacity=".25" />
+            <line key={i} x1={px - 80 + i * 20} y1={py - 8} x2={px - 88 + i * 20} y2={py} stroke="#F1FBF4" strokeOpacity=".25" />
           ))}
           <path d={`M ${px} ${py + 46} A 46 46 0 0 ${theta > 0 ? 0 : 1} ${px + Math.sin(theta) * 46} ${py + Math.cos(theta) * 46}`}
-            fill="none" stroke="#D9BC85" strokeOpacity=".6" />
-          <line x1={px} y1={py} x2={px} y2={H - 10} stroke="#F3EEE4" strokeOpacity=".12" strokeDasharray="3 5" />
-          <line x1={px} y1={py} x2={bx} y2={by} stroke="#F3EEE4" strokeWidth="1.5" />
-          <circle cx={px} cy={py} r="4" fill="#F3EEE4" />
-          <circle cx={bx} cy={by} r="15" fill="#D9BC85" />
+            fill="none" stroke="#FFB066" strokeOpacity=".6" />
+          <line x1={px} y1={py} x2={px} y2={H - 10} stroke="#F1FBF4" strokeOpacity=".12" strokeDasharray="3 5" />
+          <line x1={px} y1={py} x2={bx} y2={by} stroke="#F1FBF4" strokeWidth="1.5" />
+          <circle cx={px} cy={py} r="4" fill="#F1FBF4" />
+          <circle cx={bx} cy={by} r="15" fill="#FFB066" />
           <circle cx={bx - 4} cy={by - 4} r="4" fill="#fff" fillOpacity=".35" />
         </svg>
         <div className="grid grid-cols-4 gap-4 px-5 pb-5">

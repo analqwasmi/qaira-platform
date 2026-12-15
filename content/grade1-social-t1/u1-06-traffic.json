@@ -1,0 +1,959 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يتعرّف إشارة المرور ودلالة ألوانها.",
+  "يعبر الشارع من ممرّ المشاة بأمان.",
+  "يلتزم بقواعد السلامة المروريّة."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! رشا وخالد واقفين عند إشارة المرور. يلّا نتعلّم ألوانها!",
+   "title": "إِشَارَةُ الْمُرُورِ",
+   "emoji": "🚦",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: الضوءُ الأحمر",
+   "shots": [
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "رح نقطع الشارع عالمدرسة. بس أوّل إشي، شوفوا الإشارة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🚦",
+      "t": "إشارةُ المرور"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-06-traffic-01"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "بابا، شو هي إشارة المرور؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-06-traffic-02"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "هي إشارة ضوئيّة عند تقاطع الشوارع وممرّات المشاة. بتنظّم حركة السيّارات والمشاة، وبتمنع الحوادث.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚦",
+      "t": "إشارةُ المرور: تنظّمُ حركةَ السيّاراتِ والمشاة"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "إشارةُ المرورِ تمنعُ:",
+      "options": [
+       {
+        "text": "الحوادث"
+       },
+       {
+        "text": "اللعب"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ss1-traffic-f1"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-06-traffic-03"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "إلها تلات ألوان: فوق الأحمر يعني قِف. بالنصّ الأصفر يعني استعدّ. وتحت الأخضر يعني انطلق.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "اللونُ الأحمرُ يعني:",
+      "options": [
+       {
+        "text": "قِف"
+       },
+       {
+        "text": "انطلق"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ss1-traffic-f2"
+     },
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "🔴",
+        "t": "الأحمر",
+        "s": "قِف"
+       },
+       {
+        "e": "🟡",
+        "t": "الأصفر",
+        "s": "استعدّ"
+       },
+       {
+        "e": "🟢",
+        "t": "الأخضر",
+        "s": "انطلق"
+       }
+      ],
+      "cols": 3,
+      "title": "ألوانُ إشارةِ المرور"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-06-traffic-04"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "الأحمر فوق، والأصفر بالنصّ، والأخضر تحت!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚦",
+      "t": "أحمر · أصفر · أخضر"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-06-traffic-05"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "ومنقطع من ممرّ المشاة، لمّا تصير الإشارة حمرا للسيّارات وتوقف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "stop": {
+      "type": "choice",
+      "prompt": "أعبرُ الشارعَ حينَ:",
+      "options": [
+       {
+        "text": "تتوقّفُ السيّارات"
+       },
+       {
+        "text": "تسيرُ السيّارات"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ss1-traffic-f3"
+     },
+     "prop": {
+      "kind": "signs",
+      "items": [
+       "cross",
+       "plight"
+      ],
+      "title": "أعبرُ من ممرِّ المشاة"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-06-traffic-06"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "السيّارات وقفت! يلّا نقطع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-06-traffic-07"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "بابا، شو بصير إذا الإشارة خربت؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-06-traffic-08"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "بتصير فوضى بالشارع، وممكن تصير حوادث.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⚠️",
+      "t": "إشارةٌ معطّلة: فوضى وحوادث"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-06-traffic-09"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "وكمان ما بنلعب بالطابة بالشارع.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "wave"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚫",
+      "t": "لا ألعبُ الكرةَ في الشارع"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-06-traffic-10"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "أحمرُ، أصفرُ، أخضر… تنظّمُ المسيرَ إشارةُ المرور، وفعلُها كبير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎵",
+      "t": "أحمرُ، أصفرُ، أخضر"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-06-traffic-11"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "ملخّص درسنا: إشارة المرور بتنظّم الحركة وبتمنع الحوادث. الأحمر قِف، والأصفر استعدّ، والأخضر انطلق.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "إشارةُ المرورِ تنظّمُ الحركةَ وتمنعُ الحوادث",
+       "الأحمرُ: قِف · الأصفرُ: استعدّ · الأخضرُ: انطلق",
+       "أعبرُ من ممرِّ المشاة"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-06-traffic-12"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "ورح أستنّى السيّارات توقف، وبعدين بقطع!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g1-social-t1-u1-06-traffic-13"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "زيارة شرطي المرور",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "زارنا شرطي المرور، وعلّمنا ألوان الإشارة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-social-t1-u1-06-traffic-01"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "الأحمر: قف. الأصفر: استعدّ. الأخضر: امشِ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚦",
+      "t": "إِشارَةُ المُرور"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-social-t1-u1-06-traffic-02"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ومنقطع من ممرّ المشاة، مع حدا كبير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "lf-g1-social-t1-u1-06-traffic-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "شو منعمل عند الضو الأحمر؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا نفعلُ عندَ الضوءِ الأحمر؟",
+      "options": [
+       {
+        "text": "نقف"
+       },
+       {
+        "text": "نركض"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-socialt1-u1-06-traffic-1"
+     },
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g1-social-t1-u1-06-traffic-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "صرتوا أبطال المرور!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1330,
+     "dialect": "jo",
+     "id": "lf-g1-social-t1-u1-06-traffic-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1ss1-traffic-p1",
+    "prompt": "ألعبُ الكرةَ في الشارع.",
+    "answer": false
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "اللونُ الأصفرُ يعني:",
+    "options": [
+     {
+      "text": "استعدّ"
+     },
+     {
+      "text": "انطلق"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss1-traffic-p2"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "traffic",
+   "title": "نشاطي: أعبرُ الشارعَ بأمان",
+   "say": "المسْ أضواءَ إشارةِ المرور، وشاهدِ السيّارة. وحينَ تقفُ السيّاراتُ عندَ الضوءِ الأحمر، اسحبِ الطفلَ ليعبرَ من ممرِّ المشاة.",
+   "msgs": {
+    "red": "الضوءُ الأحمر: قِف. تقفُ السيّاراتُ قبلَ ممرِّ المشاة.",
+    "yellow": "الضوءُ الأصفر: استعدّ. تُبطئُ السيّارات.",
+    "green": "الضوءُ الأخضر: انطلق. تسيرُ السيّارات.",
+    "cross": "أحسنت! عبرتَ الشارعَ من ممرِّ المشاةِ بأمان.",
+    "wait": "انتظرْ! السيّاراتُ تسير. لا نعبرُ الشارعَ إلّا حينَ تقفُ السيّارات."
+   },
+   "tasks": [
+    {
+     "id": "red",
+     "t": "الأحمر: قِف"
+    },
+    {
+     "id": "yellow",
+     "t": "الأصفر: استعدّ"
+    },
+    {
+     "id": "green",
+     "t": "الأخضر: انطلق"
+    },
+    {
+     "id": "cross",
+     "t": "أعبرُ من ممرّ المشاة"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "صِلْ كلَّ لونٍ بما يدلُّ عليه",
+    "pairs": [
+     [
+      "🔴 الْأَحْمَرُ",
+      "قِفْ"
+     ],
+     [
+      "🟡 الْأَصْفَرُ",
+      "اسْتَعِدَّ"
+     ],
+     [
+      "🟢 الْأَخْضَرُ",
+      "انْطَلِقْ"
+     ]
+    ],
+    "id": "g1ss1-traffic-colors"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّبْ ألوانَ إشارةِ المرورِ من الأعلى",
+    "items": [
+     "🔴 أَحْمَرُ",
+     "🟡 أَصْفَرُ",
+     "🟢 أَخْضَرُ"
+    ],
+    "id": "g1ss1-traffic-order"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "من أينَ أعبرُ الشارع؟",
+    "options": [
+     {
+      "emoji": "🚸",
+      "text": "مِنْ مَمَرِّ الْمُشَاةِ"
+     },
+     {
+      "emoji": "🚗",
+      "text": "مِنْ بَيْنِ السَّيَّارَاتِ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss1-traffic-where"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ماذا يحدثُ لو تعطّلتْ إشارةُ المرور؟",
+    "options": [
+     {
+      "text": "تَحْدُثُ الْفَوْضَى وَالْحَوَادِثُ"
+     },
+     {
+      "text": "تَسِيرُ السَّيَّارَاتُ بِتَرْتِيبٍ أَكْثَرَ"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ss1-traffic-broken"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "أعبرُ الشارعَ حينَ يكونُ الضوءُ أحمرَ للسيّارات",
+    "answer": true,
+    "id": "g1ss1-traffic-tf"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-social-t1-u1-06-traffic-pop0",
+    "rounds": [
+     {
+      "q": "اللونُ الأصفرُ يعني:",
+      "options": [
+       "استعدّ",
+       "انطلق"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "الضوءُ الأحمرُ يعني…",
+      "options": [
+       "قِفْ",
+       "انْطَلِقْ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "الضوءُ الأخضرُ يعني…",
+      "options": [
+       "انْطَلِقْ",
+       "قِفْ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "الضوءُ الأصفرُ يعني…",
+      "options": [
+       "اسْتَعِدَّ",
+       "ارْكُضْ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "memory",
+    "prompt": "أقلبُ البطاقاتِ وأجدُ كلَّ زوجٍ متطابق",
+    "id": "gm-g1-social-t1-u1-06-traffic-memory1",
+    "pairs": [
+     [
+      "🔴 الْأَحْمَرُ",
+      "قِفْ"
+     ],
+     [
+      "🟡 الْأَصْفَرُ",
+      "اسْتَعِدَّ"
+     ],
+     [
+      "🟢 الْأَخْضَرُ",
+      "انْطَلِقْ"
+     ]
+    ],
+    "audio": "/lessons/voice/0103ff3f5fe73b.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-social-t1-u1-06-traffic-bins2",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "أعبرُ الشارعَ حينَ يكونُ الضوءُ أحمرَ للسيّارات",
+      "b": 0
+     },
+     {
+      "t": "ألعبُ الكرةَ في الشارع.",
+      "b": 1
+     },
+     {
+      "t": "أعبرُ الشارعَ من ممرِّ المشاة",
+      "b": 0
+     },
+     {
+      "t": "ألعبُ بالكرةِ في الشارع",
+      "b": 1
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار: إشارة المرور",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "الضوءُ الأحمرُ يعني…",
+     "options": [
+      {
+       "text": "قِفْ"
+      },
+      {
+       "text": "انْطَلِقْ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ss1-traffic-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "الضوءُ الأخضرُ يعني…",
+     "options": [
+      {
+       "text": "انْطَلِقْ"
+      },
+      {
+       "text": "قِفْ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ss1-traffic-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "الضوءُ الأصفرُ يعني…",
+     "options": [
+      {
+       "text": "اسْتَعِدَّ"
+      },
+      {
+       "text": "ارْكُضْ"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ss1-traffic-quiz-3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "أعبرُ الشارعَ من ممرِّ المشاة",
+     "answer": true,
+     "id": "g1ss1-traffic-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "ألعبُ بالكرةِ في الشارع",
+     "answer": false,
+     "id": "g1ss1-traffic-quiz-5"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

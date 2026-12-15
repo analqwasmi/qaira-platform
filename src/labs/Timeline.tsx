@@ -31,23 +31,23 @@ export default function TimelineLab({ onComplete }: LabProps) {
 
   return (
     <div className="grid gap-6 lg:grid-cols-[1.6fr_1fr]">
-      <div className="bg-night p-8 text-mist grid-night md:p-12">
-        <p className="text-sm text-gold-soft">{t("رتّب الأحداث من الأقدم إلى الأحدث", "Order the events from earliest to latest")}</p>
+      <div className="bg-forest p-8 text-snow grid-forest md:p-12">
+        <p className="text-sm text-peach">{t("رتّب الأحداث من الأقدم إلى الأحدث", "Order the events from earliest to latest")}</p>
         <ol className="relative mt-8 space-y-3 border-s border-white/15 ps-6">
           {Array.from({ length: EVENTS.length }).map((_, i) => {
             const e = placed[i];
             const st = checked?.[i];
             return (
               <li key={i} className="relative">
-                <span className={`absolute -start-[1.85rem] top-4 h-2.5 w-2.5 rounded-full ${e ? (st === undefined ? "bg-gold-soft" : st ? "bg-[#7fc4a0]" : "bg-[#e7a59c]") : "bg-white/20"}`} />
+                <span className={`absolute -start-[1.85rem] top-4 h-2.5 w-2.5 rounded-full ${e ? (st === undefined ? "bg-peach" : st ? "bg-[#7fc4a0]" : "bg-[#e7a59c]") : "bg-white/20"}`} />
                 {e ? (
                   <button onClick={() => { if (checked?.every(Boolean)) return; setOrder(order.filter((y) => y !== e.y)); setChecked(null); }}
-                    className={`flex w-full items-center justify-between border px-4 py-3 text-start ${st === false ? "border-[#e7a59c]/60" : "border-white/15"} hover:border-gold-soft`}>
+                    className={`flex w-full items-center justify-between border px-4 py-3 text-start ${st === false ? "border-[#e7a59c]/60" : "border-white/15"} hover:border-peach`}>
                     <span>{e[locale]}</span>
-                    {checked?.every(Boolean) && <span className="num text-sm text-gold-soft">{e.y}</span>}
+                    {checked?.every(Boolean) && <span className="num text-sm text-peach">{e.y}</span>}
                   </button>
                 ) : (
-                  <div className="border border-dashed border-white/10 px-4 py-3 text-sm text-mist/25"><span className="num">{i + 1}</span></div>
+                  <div className="border border-dashed border-white/10 px-4 py-3 text-sm text-snow/25"><span className="num">{i + 1}</span></div>
                 )}
               </li>
             );
@@ -75,7 +75,7 @@ export default function TimelineLab({ onComplete }: LabProps) {
           )}
         </div>
         <div className="border border-line bg-white p-6">
-          <p className="text-sm text-gold">{t("للمواد الحفظية", "For memory-heavy subjects")}</p>
+          <p className="text-sm text-green">{t("للمواد الحفظية", "For memory-heavy subjects")}</p>
           <p className="mt-3 text-sm leading-7 text-slate">{t("الخط الزمني يحوّل حفظ التواريخ إلى بناء صورة. نفس الفكرة تصلح للعصور الأدبية، ومراحل السيرة، وتسلسل أي أحداث.", "Timelines turn memorising dates into building a picture. The same format works for literary eras, biographies and any sequence of events.")}</p>
         </div>
       </div>

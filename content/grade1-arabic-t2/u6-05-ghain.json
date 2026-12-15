@@ -1,0 +1,2182 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يتعرّف صوت حرف الغين وأشكاله الأربعة.",
+  "ينطق الغين مع الحركات والمدّ والسكون ويميّزه من العين.",
+  "يحلّل كلمات إلى مقاطع ويركّب مقاطع في كلمات.",
+  "يكتب الغين بأشكاله ويقرأ جملاً قصيرة."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا يا بطل! اليوم رح نتعرّف على حرف جديد: حرف الْغَيْنِ.",
+   "title": "حَرْفُ الْغَيْنِ",
+   "emoji": "👋",
+   "dialect": "jo",
+   "audio": "/lessons/1-arabic/g1t2/b0337.mp3"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: غزالُ الغابة",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "اليوم رحلة عالغابة! شوفوا الشجر العالي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🌲",
+      "t": "غَابَةٌ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u6-05-ghain-01"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "بالغابة: غزال بيركض، وغيمة بالسما، وغراب على الغصن!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 8,
+     "prop": {
+      "kind": "tale",
+      "bg": "forest",
+      "items": [
+       {
+        "e": "🦌",
+        "x": 1200,
+        "y": 600,
+        "s": 100,
+        "m": "walk",
+        "a": 0.05,
+        "to": [
+         820,
+         600
+        ],
+        "n": "غزال"
+       },
+       {
+        "e": "☁️",
+        "x": 600,
+        "y": 250,
+        "s": 90,
+        "m": "float",
+        "a": 0.25,
+        "n": "غيمة"
+       },
+       {
+        "e": "🌿",
+        "x": 1050,
+        "y": 380,
+        "s": 80,
+        "m": "sway",
+        "a": 0.45,
+        "n": "غصن"
+       },
+       {
+        "e": "🐦‍⬛",
+        "x": 1050,
+        "y": 320,
+        "s": 60,
+        "m": "pop",
+        "a": 0.6,
+        "n": "غراب"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u6-05-ghain-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "شوفوا العزال! عزال!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u6-05-ghain-03"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "غَزال يا سامي! الغين إلها نقطة فوق، وصوتها من الحلق: غ. أمّا العين بلا نقطة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "🦌 ___زَالٌ",
+      "options": [
+       {
+        "text": "غَـ"
+       },
+       {
+        "text": "عَـ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar2-u6-05-f1"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u6-05-ghain-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "هَذَا حَرْفُ الْغَيْنِ. لَهُ أَرْبَعَةُ أَشْكَالٍ: غَيْمَةٌ، بَبَّغَاءُ، صَمْغٌ، دِمَاغٌ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 14,
+     "prop": {
+      "kind": "naskh",
+      "words": [
+       "غَيْمَةٌ",
+       "بَبَّغَاءُ",
+       "صَمْغٌ",
+       "دِمَاغٌ"
+      ],
+      "title": "حَرْفُ الْغَيْنِ: أَرْبَعَةُ أَشْكَالٍ",
+      "letter": "غ غـ ـغـ ـغ"
+     },
+     "dialect": "fu",
+     "id": "fm-g1-arabic-t2-u6-05-ghain-05"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "بأوّل الكلمة: غـ، وبالنصّ: ـغـ، وبالآخر متّصلة: ـغ، ولحالها: غ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كم شكلاً لحرفِ الغين؟",
+      "options": [
+       {
+        "text": "أربعةُ أشكال"
+       },
+       {
+        "text": "شكلان"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar2-u6-05-f2"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u6-05-ghain-06"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "غَزَالٌ، مِغْنَاطِيسٌ، صَمْغٌ، غَيْمَةٌ، غُصْنٌ، غِطَاءٌ، غَابَةٌ، غُورِيلَّا، رَغِيفٌ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 18,
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🦌",
+        "w": "غَزَالٌ"
+       },
+       {
+        "e": "🧲",
+        "w": "مِغْنَاطِيسٌ"
+       },
+       {
+        "e": "🧴",
+        "w": "صَمْغٌ"
+       },
+       {
+        "e": "☁️",
+        "w": "غَيْمَةٌ"
+       },
+       {
+        "e": "🌿",
+        "w": "غُصْنٌ"
+       },
+       {
+        "e": "🫕",
+        "w": "غِطَاءٌ"
+       },
+       {
+        "e": "🌳",
+        "w": "غَابَةٌ"
+       },
+       {
+        "e": "🦍",
+        "w": "غُورِيلَّا"
+       },
+       {
+        "e": "🫓",
+        "w": "رَغِيفٌ"
+       }
+      ],
+      "title": "أُرَدِّدُ مُنْتَبِهاً"
+     },
+     "dialect": "fu",
+     "id": "fm-g1-arabic-t2-u6-05-ghain-07"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "غَ، غُ، غِ. حَرْفُ الْغَيْنِ مَعَ الْفَتْحَةِ وَالضَّمَّةِ وَالْكَسْرَةِ: غَزَالٌ، غُصْنٌ، غِطَاءٌ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 15,
+     "stop": {
+      "type": "choice",
+      "prompt": "غُصْنٌ: حركةُ الغين",
+      "options": [
+       {
+        "text": "الضمّة"
+       },
+       {
+        "text": "الفتحة"
+       },
+       {
+        "text": "الكسرة"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar2-u6-05-f3"
+     },
+     "prop": {
+      "kind": "parse",
+      "lines": [
+       {
+        "t": "غَ غُ غِ",
+        "tags": [
+         "فَتْحَةٌ",
+         "ضَمَّةٌ",
+         "كَسْرَةٌ"
+        ],
+        "hl": [
+         0,
+         1,
+         2
+        ],
+        "e": "🗣️"
+       },
+       {
+        "t": "غَزَالٌ غُصْنٌ غِطَاءٌ",
+        "tags": [
+         "",
+         "",
+         ""
+        ]
+       }
+      ],
+      "title": "الْحَرَكَاتُ الْقَصِيرَةُ"
+     },
+     "dialect": "fu",
+     "id": "fm-g1-arabic-t2-u6-05-ghain-08"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "بَغْدَادُ، بَغْ. لُغْزٌ، لُغْ. مِغْنَاطِيسٌ، مِغْ. حَرْفُ الْغَيْنِ هُنَا سَاكِنٌ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 15,
+     "prop": {
+      "kind": "parse",
+      "lines": [
+       {
+        "t": "بَغْدَادُ ← بَغْ",
+        "tags": [
+         "",
+         "",
+         "سُكُونٌ"
+        ],
+        "hl": [
+         2
+        ],
+        "e": "🏙️"
+       },
+       {
+        "t": "لُغْزٌ ← لُغْ",
+        "tags": [
+         "",
+         "",
+         "سُكُونٌ"
+        ],
+        "hl": [
+         2
+        ],
+        "e": "❓"
+       },
+       {
+        "t": "مِغْنَاطِيسٌ ← مِغْ",
+        "tags": [
+         "",
+         "",
+         "سُكُونٌ"
+        ],
+        "hl": [
+         2
+        ],
+        "e": "🧲"
+       }
+      ],
+      "title": "السُّكُونُ ( ْ )"
+     },
+     "dialect": "fu",
+     "id": "fm-g1-arabic-t2-u6-05-ghain-09"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "غَا، غُو، غِي: هَذَا هُوَ الْمَقْطَعُ الطَّوِيلُ. غَالِبٌ، مَشْغُولٌ، صَغِيرٌ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 13,
+     "prop": {
+      "kind": "parse",
+      "lines": [
+       {
+        "t": "غَا غُو غِي",
+        "tags": [
+         "مَدٌّ بِالْأَلِفِ",
+         "مَدٌّ بِالْوَاوِ",
+         "مَدٌّ بِالْيَاءِ"
+        ],
+        "hl": [
+         0,
+         1,
+         2
+        ],
+        "e": "🎵"
+       },
+       {
+        "t": "غَالِبٌ مَشْغُولٌ صَغِيرٌ",
+        "tags": [
+         "",
+         "",
+         ""
+        ]
+       }
+      ],
+      "title": "الْمَقْطَعُ الطَّوِيلُ"
+     },
+     "dialect": "fu",
+     "id": "fm-g1-arabic-t2-u6-05-ghain-10"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "غين ولّا عين؟ الغين بنقطة، والعين بلا نقطة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "🍇 ___نَبٌ",
+      "options": [
+       {
+        "text": "عِـ"
+       },
+       {
+        "text": "غِـ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar2-u6-05-f4"
+     },
+     "prop": {
+      "kind": "sort",
+      "bins": [
+       {
+        "e": "☝️",
+        "t": "غ"
+       },
+       {
+        "e": "⭕",
+        "t": "ع"
+       }
+      ],
+      "items": [
+       {
+        "e": "🦌",
+        "t": "غَزَالٌ",
+        "b": 0
+       },
+       {
+        "e": "☁️",
+        "t": "غَيْمَةٌ",
+        "b": 0
+       },
+       {
+        "e": "🌿",
+        "t": "غُصْنٌ",
+        "b": 0
+       },
+       {
+        "e": "🍇",
+        "t": "عِنَبٌ",
+        "b": 1
+       },
+       {
+        "e": "👁️",
+        "t": "عَيْنٌ",
+        "b": 1
+       }
+      ],
+      "title": "غَيْنٌ أَمْ عَيْنٌ؟"
+     },
+     "dur": 9,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u6-05-ghain-11"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "منقسّم: مَغْـ، رِ، بٌ: مغرب. غُـ، صو، نٌ: غصون. غا، لي: غالي. ومنركّب: صَـ، غِيـ، رٌ: صغير!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "dur": 16,
+     "stop": {
+      "type": "choice",
+      "prompt": "فَـ + رَا + غٌ =",
+      "options": [
+       {
+        "text": "فَرَاغٌ"
+       },
+       {
+        "text": "فَارِغٌ"
+       },
+       {
+        "text": "غُرَابٌ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar2-u6-05-f5"
+     },
+     "prop": {
+      "kind": "parse",
+      "lines": [
+       {
+        "t": "مَغْـ رِ بٌ",
+        "tags": [
+         "مَقْطَعٌ",
+         "مَقْطَعٌ",
+         "مَقْطَعٌ"
+        ],
+        "hl": [
+         0,
+         1,
+         2
+        ],
+        "m": "مَغْرِبٌ",
+        "e": "🌇"
+       },
+       {
+        "t": "غُـ صُو نٌ",
+        "tags": [
+         "مَقْطَعٌ",
+         "مَقْطَعٌ",
+         "مَقْطَعٌ"
+        ],
+        "hl": [
+         0,
+         1,
+         2
+        ],
+        "m": "غُصُونٌ",
+        "e": "🌿"
+       },
+       {
+        "t": "غَا لِي",
+        "tags": [
+         "مَقْطَعٌ",
+         "مَقْطَعٌ"
+        ],
+        "hl": [
+         0,
+         1
+        ],
+        "m": "غَالِي",
+        "e": "💎"
+       },
+       {
+        "t": "صَـ غِيـ رٌ",
+        "tags": [
+         "مَقْطَعٌ",
+         "مَقْطَعٌ",
+         "مَقْطَعٌ"
+        ],
+        "hl": [
+         0,
+         1,
+         2
+        ],
+        "m": "صَغِيرٌ",
+        "e": "🐣"
+       }
+      ],
+      "title": "أُحَلِّلُ وَأُرَكِّبُ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u6-05-ghain-12"
+    },
+    {
+     "set": "park",
+     "say": "شَاهَدَتْ غِنَى غُرَابًا وَاقِفًا عَلَى غُصْنِ شَجَرَةٍ. طَارَ بَعِيدًا نَحْوَ الْغَابَةِ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا شاهدتْ غِنى على الغصن؟",
+      "options": [
+       {
+        "text": "غراباً"
+       },
+       {
+        "text": "غزالاً"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar2-u6-05-f6"
+     },
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "شَاهَدَتْ غِنَى غُرَابًا وَاقِفًا عَلَى غُصْنِ شَجَرَةٍ.",
+       "طَارَ بَعِيدًا نَحْوَ الْغَابَةِ."
+      ],
+      "title": "أَقْرَأُ الْجُمْلَةَ",
+      "hl": [
+       "غِنَى",
+       "غُرَابًا",
+       "غُصْنِ",
+       "الْغَابَةِ"
+      ],
+      "e": "📖"
+     },
+     "dialect": "fu",
+     "nosub": true,
+     "id": "fm-g1-arabic-t2-u6-05-ghain-13"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "شوفوا! الغراب طار نحو الغابة، متل قصّة غِنى!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐦‍⬛",
+      "t": "طَارَ بَعِيدًا نَحْوَ الْغَابَةِ"
+     },
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u6-05-ghain-14"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "غابة، غزال، غيمة، غصن: غ، غ! يومنا كان حلو.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t2-u6-05-ghain-15"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "صيد الغين بالحديقة",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "يلّا نلعب لعبة صيد الحروف! مين بيلاقي حرف الغين حوالينا؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u6-05-ghain-01"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "لقيته! بكلمة غزال.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🦌",
+      "t": "غزال"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u6-05-ghain-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "وأنا لقيته بكلمة غراب، وبكلمة غيمة كمان!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "items": [
+       {
+        "e": "🐦‍⬛",
+        "t": "غراب"
+       },
+       {
+        "e": "☁️",
+        "t": "غيمة"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u6-05-ghain-03"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "شاطرين! أي كلمة فيها حرف الغين؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "أيُّ كلمةٍ فيها حرف الغين؟",
+      "options": [
+       {
+        "text": "غيمة"
+       },
+       {
+        "text": "شمس"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict2-u6-05-ghain-1"
+     },
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u6-05-ghain-04"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "الغين صوتها من آخر الحلق: غغغ!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t2-u6-05-ghain-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "id": "g1ar2-u6-05-rep",
+    "prompt": "أُرَدِّدُ مُنْتَبِهاً: أسمعُ الكلمةَ ثمّ أنطقُها",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "غَزَالٌ",
+      "e": "🦌"
+     },
+     {
+      "t": "مِغْنَاطِيسٌ",
+      "e": "🧲"
+     },
+     {
+      "t": "صَمْغٌ",
+      "e": "🧴"
+     },
+     {
+      "t": "غَيْمَةٌ",
+      "e": "☁️"
+     },
+     {
+      "t": "غُصْنٌ",
+      "e": "🌿"
+     },
+     {
+      "t": "غِطَاءٌ",
+      "e": "🫕"
+     },
+     {
+      "t": "غَابَةٌ",
+      "e": "🌳"
+     },
+     {
+      "t": "غُورِيلَّا",
+      "e": "🦍"
+     },
+     {
+      "t": "رَغِيفٌ",
+      "e": "🫓"
+     }
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "id": "g1ar2-u6-05-read",
+    "prompt": "أقرأُ الجملَ بصوتي",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "شَاهَدَتْ غِنَى غُرَابًا وَاقِفًا عَلَى غُصْنِ شَجَرَةٍ.",
+      "e": "📖"
+     },
+     {
+      "t": "طَارَ بَعِيدًا نَحْوَ الْغَابَةِ.",
+      "e": "📖"
+     }
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيّ شيءٍ فيه صوتُ حرف الغين؟",
+    "options": [
+     {
+      "emoji": "🦌",
+      "text": "غَزَالٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0353.mp3"
+     },
+     {
+      "emoji": "🐘",
+      "text": "فِيلٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0354.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-ghain-pic-1",
+    "audio": "/lessons/1-arabic/g1t2/b0357.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيّ شيءٍ فيه صوتُ حرف الغين؟",
+    "options": [
+     {
+      "emoji": "☁️",
+      "text": "غَيْمَةٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0358.mp3"
+     },
+     {
+      "emoji": "☀️",
+      "text": "شَمْسٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0359.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-ghain-pic-2",
+    "audio": "/lessons/1-arabic/g1t2/b0357.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيّ شيءٍ فيه صوتُ حرف الغين؟",
+    "options": [
+     {
+      "emoji": "🦍",
+      "text": "غُورِيلَّا",
+      "audio": "/lessons/1-arabic/g1t2/b0360.mp3"
+     },
+     {
+      "emoji": "🦁",
+      "text": "أَسَدٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0361.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-ghain-pic-3",
+    "audio": "/lessons/1-arabic/g1t2/b0357.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "استمع: أيّ مقطعٍ سمعت؟",
+    "options": [
+     {
+      "text": "غَ",
+      "audio": "/lessons/1-arabic/g1t2/b0349.mp3"
+     },
+     {
+      "text": "غُ",
+      "audio": "/lessons/1-arabic/g1t2/b0350.mp3"
+     },
+     {
+      "text": "غِ",
+      "audio": "/lessons/1-arabic/g1t2/b0351.mp3"
+     }
+    ],
+    "answer": 1,
+    "say": "اسمع جيّداً: غُ. أيُّ مقطعٍ سمعت؟",
+    "id": "g1ar2-ghain-haraka-hear-1",
+    "audio": "/lessons/1-arabic/g1t2/b0372.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "استمع: أيّ مقطعٍ سمعت؟",
+    "options": [
+     {
+      "text": "غَ",
+      "audio": "/lessons/1-arabic/g1t2/b0349.mp3"
+     },
+     {
+      "text": "غُ",
+      "audio": "/lessons/1-arabic/g1t2/b0350.mp3"
+     },
+     {
+      "text": "غِ",
+      "audio": "/lessons/1-arabic/g1t2/b0351.mp3"
+     }
+    ],
+    "answer": 2,
+    "say": "اسمع جيّداً: غِ. أيُّ مقطعٍ سمعت؟",
+    "id": "g1ar2-ghain-haraka-hear-2",
+    "audio": "/lessons/1-arabic/g1t2/b0373.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيّ مقطعٍ طويل؟",
+    "options": [
+     {
+      "text": "غَ",
+      "audio": "/lessons/1-arabic/g1t2/b0349.mp3"
+     },
+     {
+      "text": "غَا",
+      "audio": "/lessons/1-arabic/g1t2/b0378.mp3"
+     }
+    ],
+    "answer": 1,
+    "id": "g1ar2-ghain-long-1",
+    "audio": "/lessons/1-arabic/g1t2/b0153.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيّ مقطعٍ طويل؟",
+    "options": [
+     {
+      "text": "غِي",
+      "audio": "/lessons/1-arabic/g1t2/b0379.mp3"
+     },
+     {
+      "text": "غِ",
+      "audio": "/lessons/1-arabic/g1t2/b0351.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-ghain-long-2",
+    "audio": "/lessons/1-arabic/g1t2/b0153.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "المس حرف الغين",
+    "options": [
+     {
+      "text": "ع",
+      "audio": "/lessons/1-arabic/g1t2/b0161.mp3"
+     },
+     {
+      "text": "غ",
+      "audio": "/lessons/1-arabic/g1t2/b0160.mp3"
+     },
+     {
+      "text": "ف",
+      "audio": "/lessons/1-arabic/g1t2/b0381.mp3"
+     },
+     {
+      "text": "خ",
+      "audio": "/lessons/1-arabic/g1t2/b0158.mp3"
+     }
+    ],
+    "answer": 1,
+    "id": "g1ar2-ghain-find-1",
+    "audio": "/lessons/1-arabic/g1t2/b0380.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "المس حرف الغين",
+    "options": [
+     {
+      "text": "ـعـ",
+      "audio": "/lessons/1-arabic/g1t2/b0161.mp3"
+     },
+     {
+      "text": "ـفـ",
+      "audio": "/lessons/1-arabic/g1t2/b0381.mp3"
+     },
+     {
+      "text": "ـغـ",
+      "audio": "/lessons/1-arabic/g1t2/b0160.mp3"
+     },
+     {
+      "text": "ـقـ",
+      "audio": "/lessons/1-arabic/g1t2/b0382.mp3"
+     }
+    ],
+    "answer": 2,
+    "id": "g1ar2-ghain-find-2",
+    "audio": "/lessons/1-arabic/g1t2/b0380.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "استمع إلى «غَزَالٌ». ما حركة حرف الغين فيها؟",
+    "options": [
+     {
+      "text": "ـَ",
+      "audio": "/lessons/1-arabic/g1t2/b0163.mp3"
+     },
+     {
+      "text": "ـُ",
+      "audio": "/lessons/1-arabic/g1t2/b0164.mp3"
+     },
+     {
+      "text": "ـِ",
+      "audio": "/lessons/1-arabic/g1t2/b0165.mp3"
+     }
+    ],
+    "answer": 0,
+    "say": "استمع: غَزَالٌ. ما حركةُ حرفِ الغين؟",
+    "id": "g1ar2-ghain-haraka-1",
+    "audio": "/lessons/1-arabic/g1t2/b0383.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "استمع إلى «غُصْنٌ». ما حركة حرف الغين فيها؟",
+    "options": [
+     {
+      "text": "ـَ",
+      "audio": "/lessons/1-arabic/g1t2/b0163.mp3"
+     },
+     {
+      "text": "ـُ",
+      "audio": "/lessons/1-arabic/g1t2/b0164.mp3"
+     },
+     {
+      "text": "ـِ",
+      "audio": "/lessons/1-arabic/g1t2/b0165.mp3"
+     }
+    ],
+    "answer": 1,
+    "say": "استمع: غُصْنٌ. ما حركةُ حرفِ الغين؟",
+    "id": "g1ar2-ghain-haraka-2",
+    "audio": "/lessons/1-arabic/g1t2/b0384.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "استمع إلى «غِطَاءٌ». ما حركة حرف الغين فيها؟",
+    "options": [
+     {
+      "text": "ـَ",
+      "audio": "/lessons/1-arabic/g1t2/b0163.mp3"
+     },
+     {
+      "text": "ـُ",
+      "audio": "/lessons/1-arabic/g1t2/b0164.mp3"
+     },
+     {
+      "text": "ـِ",
+      "audio": "/lessons/1-arabic/g1t2/b0165.mp3"
+     }
+    ],
+    "answer": 2,
+    "say": "استمع: غِطَاءٌ. ما حركةُ حرفِ الغين؟",
+    "id": "g1ar2-ghain-haraka-3",
+    "audio": "/lessons/1-arabic/g1t2/b0385.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "في كلمة «صَمْغٌ» حرف الغين ساكن",
+    "answer": true,
+    "id": "g1ar2-ghain-sukun-1",
+    "audio": "/lessons/1-arabic/g1t2/b0386.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "في كلمة «لُغْزٌ» حرف الغين ساكن",
+    "answer": true,
+    "id": "g1ar2-ghain-sukun-2",
+    "audio": "/lessons/1-arabic/g1t2/b0387.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "في كلمة «غَابَةٌ» حرف الغين ساكن",
+    "answer": false,
+    "id": "g1ar2-ghain-sukun-3",
+    "audio": "/lessons/1-arabic/g1t2/b0388.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أين حرف الغين في كلمة «فَارِغٌ»؟",
+    "options": [
+     {
+      "text": "ف",
+      "audio": "/lessons/1-arabic/g1t2/b0381.mp3"
+     },
+     {
+      "text": "ا",
+      "audio": "/lessons/1-arabic/g1t2/b0178.mp3"
+     },
+     {
+      "text": "ر",
+      "audio": "/lessons/1-arabic/g1t2/b0277.mp3"
+     },
+     {
+      "text": "غ",
+      "audio": "/lessons/1-arabic/g1t2/b0160.mp3"
+     }
+    ],
+    "answer": 3,
+    "say": "أينَ حرفُ الغين في كلمةِ فَارِغٌ؟",
+    "id": "g1ar2-ghain-abs-1",
+    "audio": "/lessons/1-arabic/g1t2/b0389.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أين حرف الغين في كلمة «رَغِيفٌ»؟",
+    "options": [
+     {
+      "text": "ر",
+      "audio": "/lessons/1-arabic/g1t2/b0277.mp3"
+     },
+     {
+      "text": "غ",
+      "audio": "/lessons/1-arabic/g1t2/b0160.mp3"
+     },
+     {
+      "text": "ي",
+      "audio": "/lessons/1-arabic/g1t2/b0285.mp3"
+     },
+     {
+      "text": "ف",
+      "audio": "/lessons/1-arabic/g1t2/b0381.mp3"
+     }
+    ],
+    "answer": 1,
+    "say": "أينَ حرفُ الغين في كلمةِ رَغِيفٌ؟",
+    "id": "g1ar2-ghain-abs-2",
+    "audio": "/lessons/1-arabic/g1t2/b0390.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أين حرف الغين في كلمة «غَزَالٌ»؟",
+    "options": [
+     {
+      "text": "غ",
+      "audio": "/lessons/1-arabic/g1t2/b0160.mp3"
+     },
+     {
+      "text": "ز",
+      "audio": "/lessons/1-arabic/g1t2/b0276.mp3"
+     },
+     {
+      "text": "ا",
+      "audio": "/lessons/1-arabic/g1t2/b0178.mp3"
+     },
+     {
+      "text": "ل",
+      "audio": "/lessons/1-arabic/g1t2/b0176.mp3"
+     }
+    ],
+    "answer": 0,
+    "say": "أينَ حرفُ الغين في كلمةِ غَزَالٌ؟",
+    "id": "g1ar2-ghain-abs-3",
+    "audio": "/lessons/1-arabic/g1t2/b0391.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "trace",
+    "prompt": "اكتب بإصبعك",
+    "letter": "غ",
+    "review": false,
+    "id": "g1ar2-ghain-trace-1",
+    "audio": "/lessons/1-arabic/g1t2/b0181.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "trace",
+    "prompt": "اكتب بإصبعك",
+    "letter": "غـ",
+    "review": false,
+    "id": "g1ar2-ghain-trace-2",
+    "audio": "/lessons/1-arabic/g1t2/b0181.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "trace",
+    "prompt": "اكتب بإصبعك",
+    "letter": "ـغـ",
+    "review": false,
+    "id": "g1ar2-ghain-trace-3",
+    "audio": "/lessons/1-arabic/g1t2/b0181.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "trace",
+    "prompt": "اكتب بإصبعك",
+    "letter": "ـغ",
+    "review": false,
+    "id": "g1ar2-ghain-trace-4",
+    "audio": "/lessons/1-arabic/g1t2/b0181.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "trace",
+    "prompt": "اكتب بإصبعك",
+    "letter": "غَا",
+    "review": false,
+    "id": "g1ar2-ghain-trace-5",
+    "audio": "/lessons/1-arabic/g1t2/b0181.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّب مقاطع كلمة «مَغْرِبٌ»",
+    "items": [
+     "مَغْـ",
+     "رِ",
+     "بٌ"
+    ],
+    "say": "رتّب مقاطعَ كلمةِ مَغْرِبٌ",
+    "id": "g1ar2-ghain-seg-1",
+    "audio": "/lessons/1-arabic/g1t2/b0393.mp3",
+    "itemsAudio": [
+     "/lessons/1-arabic/g1t2/b0394.mp3",
+     "/lessons/1-arabic/g1t2/b0395.mp3",
+     "/lessons/1-arabic/g1t2/b0396.mp3"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّب مقاطع كلمة «غُصُونٌ»",
+    "items": [
+     "غُـ",
+     "صُو",
+     "نٌ"
+    ],
+    "say": "رتّب مقاطعَ كلمةِ غُصُونٌ",
+    "id": "g1ar2-ghain-seg-2",
+    "audio": "/lessons/1-arabic/g1t2/b0397.mp3",
+    "itemsAudio": [
+     "/lessons/1-arabic/g1t2/b0398.mp3",
+     "/lessons/1-arabic/g1t2/b0399.mp3",
+     "/lessons/1-arabic/g1t2/b0400.mp3"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّب مقاطع كلمة «غَالِي»",
+    "items": [
+     "غَا",
+     "لِي"
+    ],
+    "say": "رتّب مقاطعَ كلمةِ غَالِي",
+    "id": "g1ar2-ghain-seg-3",
+    "audio": "/lessons/1-arabic/g1t2/b0401.mp3",
+    "itemsAudio": [
+     "/lessons/1-arabic/g1t2/b0378.mp3",
+     "/lessons/1-arabic/g1t2/b0402.mp3"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ركّب المقاطع:  غَـ + دِيـ + رٌ  =",
+    "options": [
+     {
+      "text": "غَدِيرٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0404.mp3"
+     },
+     {
+      "text": "غَرِيبٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0405.mp3"
+     },
+     {
+      "text": "دَغِيرٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0406.mp3"
+     }
+    ],
+    "answer": 0,
+    "say": "ركِّب المقاطع: غَـ و دِيـ و رٌ. ما الكلمة؟",
+    "id": "g1ar2-ghain-build-1",
+    "audio": "/lessons/1-arabic/g1t2/b0403.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ركّب المقاطع:  صَـ + غِيـ + رٌ  =",
+    "options": [
+     {
+      "text": "صَغِيرٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0408.mp3"
+     },
+     {
+      "text": "صَفِيرٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0409.mp3"
+     },
+     {
+      "text": "غَرِيبٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0405.mp3"
+     }
+    ],
+    "answer": 0,
+    "say": "ركِّب المقاطع: صَـ و غِيـ و رٌ. ما الكلمة؟",
+    "id": "g1ar2-ghain-build-2",
+    "audio": "/lessons/1-arabic/g1t2/b0407.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ركّب المقاطع:  فَـ + رَا + غٌ  =",
+    "options": [
+     {
+      "text": "فَرَاغٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0411.mp3"
+     },
+     {
+      "text": "فَارِغٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0412.mp3"
+     },
+     {
+      "text": "غُرَابٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0413.mp3"
+     }
+    ],
+    "answer": 0,
+    "say": "ركِّب المقاطع: فَـ و رَا و غٌ. ما الكلمة؟",
+    "id": "g1ar2-ghain-build-3",
+    "audio": "/lessons/1-arabic/g1t2/b0410.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "اختر شكل حرف الغين المناسب",
+    "sentence": "___ـيْمَةٌ",
+    "options": [
+     "غ",
+     "غـ",
+     "ـغـ",
+     "ـغ"
+    ],
+    "answer": 1,
+    "emoji": "☁️",
+    "say": "أكمِلْ كلمةَ غَيْمَةٌ",
+    "id": "g1ar2-ghain-fill-1",
+    "audio": "/lessons/1-arabic/g1t2/b0415.mp3",
+    "optionsAudio": [
+     "/lessons/1-arabic/g1t2/b0160.mp3",
+     "/lessons/1-arabic/g1t2/b0160.mp3",
+     "/lessons/1-arabic/g1t2/b0160.mp3",
+     "/lessons/1-arabic/g1t2/b0160.mp3"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "اختر شكل حرف الغين المناسب",
+    "sentence": "دِمَا___",
+    "options": [
+     "غ",
+     "غـ",
+     "ـغـ",
+     "ـغ"
+    ],
+    "answer": 0,
+    "emoji": "🧠",
+    "say": "أكمِلْ كلمةَ دِمَاغٌ",
+    "id": "g1ar2-ghain-fill-2",
+    "audio": "/lessons/1-arabic/g1t2/b0416.mp3",
+    "optionsAudio": [
+     "/lessons/1-arabic/g1t2/b0160.mp3",
+     "/lessons/1-arabic/g1t2/b0160.mp3",
+     "/lessons/1-arabic/g1t2/b0160.mp3",
+     "/lessons/1-arabic/g1t2/b0160.mp3"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "اختر شكل حرف الغين المناسب",
+    "sentence": "بَبَّـ___ـاءُ",
+    "options": [
+     "غ",
+     "غـ",
+     "ـغـ",
+     "ـغ"
+    ],
+    "answer": 2,
+    "emoji": "🦜",
+    "say": "أكمِلْ كلمةَ بَبَّغَاءُ",
+    "id": "g1ar2-ghain-fill-3",
+    "audio": "/lessons/1-arabic/g1t2/b0417.mp3",
+    "optionsAudio": [
+     "/lessons/1-arabic/g1t2/b0160.mp3",
+     "/lessons/1-arabic/g1t2/b0160.mp3",
+     "/lessons/1-arabic/g1t2/b0160.mp3",
+     "/lessons/1-arabic/g1t2/b0160.mp3"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "اختر شكل حرف الغين المناسب",
+    "sentence": "صَمْـ___",
+    "options": [
+     "غ",
+     "غـ",
+     "ـغـ",
+     "ـغ"
+    ],
+    "answer": 3,
+    "emoji": "🧴",
+    "say": "أكمِلْ كلمةَ صَمْغٌ",
+    "id": "g1ar2-ghain-fill-4",
+    "audio": "/lessons/1-arabic/g1t2/b0418.mp3",
+    "optionsAudio": [
+     "/lessons/1-arabic/g1t2/b0160.mp3",
+     "/lessons/1-arabic/g1t2/b0160.mp3",
+     "/lessons/1-arabic/g1t2/b0160.mp3",
+     "/lessons/1-arabic/g1t2/b0160.mp3"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "غين أم عين؟  ___زَالٌ",
+    "options": [
+     {
+      "text": "غَـ",
+      "audio": "/lessons/1-arabic/g1t2/b0420.mp3"
+     },
+     {
+      "text": "عَـ",
+      "audio": "/lessons/1-arabic/g1t2/b0421.mp3"
+     }
+    ],
+    "answer": 0,
+    "emoji": "🦌",
+    "id": "g1ar2-ghain-ex-1",
+    "audio": "/lessons/1-arabic/g1t2/b0419.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "غين أم عين؟  ___نَبٌ",
+    "options": [
+     {
+      "text": "غِـ",
+      "audio": "/lessons/1-arabic/g1t2/b0423.mp3"
+     },
+     {
+      "text": "عِـ",
+      "audio": "/lessons/1-arabic/g1t2/b0424.mp3"
+     }
+    ],
+    "answer": 1,
+    "emoji": "🍇",
+    "id": "g1ar2-ghain-ex-2",
+    "audio": "/lessons/1-arabic/g1t2/b0422.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ كلمةٍ فيها المقطعُ «غَا»؟",
+    "options": [
+     {
+      "text": "غَالِبٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0426.mp3"
+     },
+     {
+      "text": "صَغِيرٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0408.mp3"
+     },
+     {
+      "text": "مَشْغُولٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0427.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-ghain-ex-3",
+    "audio": "/lessons/1-arabic/g1t2/b0425.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ كلمةٍ فيها المقطعُ «غُو»؟",
+    "options": [
+     {
+      "text": "مَشْغُولٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0427.mp3"
+     },
+     {
+      "text": "غَالِبٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0426.mp3"
+     },
+     {
+      "text": "بَرَاغِي",
+      "audio": "/lessons/1-arabic/g1t2/b0429.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-ghain-ex-4",
+    "audio": "/lessons/1-arabic/g1t2/b0428.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ كلمةٍ فيها المقطعُ «غِي»؟",
+    "options": [
+     {
+      "text": "صَغِيرٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0408.mp3"
+     },
+     {
+      "text": "غَالِبٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0426.mp3"
+     },
+     {
+      "text": "مَشْغُولٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0427.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-ghain-ex-5",
+    "audio": "/lessons/1-arabic/g1t2/b0430.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "رتّب مقاطع كلمة «غُصُونٌ»",
+    "items": [
+     "غُـ",
+     "صُو",
+     "نٌ"
+    ],
+    "id": "g1ar2-ghain-ex-6",
+    "audio": "/lessons/1-arabic/g1t2/b0431.mp3",
+    "itemsAudio": [
+     "/lessons/1-arabic/g1t2/b0398.mp3",
+     "/lessons/1-arabic/g1t2/b0399.mp3",
+     "/lessons/1-arabic/g1t2/b0400.mp3"
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "طائرٌ ذُكِرَ في القرآنِ الكريم:",
+    "options": [
+     {
+      "emoji": "🐦‍⬛",
+      "text": "غُرَابٌ",
+      "audio": "/lessons/1-arabic/g1t2/b0413.mp3"
+     },
+     {
+      "emoji": "🦜",
+      "text": "بَبَّغَاءُ",
+      "audio": "/lessons/1-arabic/g1t2/b0433.mp3"
+     }
+    ],
+    "answer": 0,
+    "id": "g1ar2-ghain-ex-7",
+    "audio": "/lessons/1-arabic/g1t2/b0432.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g1-arabic-t2-u6-05-ghain-pop0",
+    "rounds": [
+     {
+      "q": "أيّ شيءٍ فيه صوتُ حرف الغين؟",
+      "options": [
+       "🦌 غَزَالٌ",
+       "🐘 فِيلٌ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "استمع: أيّ مقطعٍ سمعت؟",
+      "options": [
+       "غَ",
+       "غُ",
+       "غِ"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "أيّ مقطعٍ طويل؟",
+      "options": [
+       "غَ",
+       "غَا"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "المس حرف الغين",
+      "options": [
+       "ع",
+       "غ",
+       "ف",
+       "خ"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "استمع إلى «غَزَالٌ». ما حركة حرف الغين فيها؟",
+      "options": [
+       "ـَ",
+       "ـُ",
+       "ـِ"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-arabic-t2-u6-05-ghain-bins1",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "في كلمة «صَمْغٌ» حرف الغين ساكن",
+      "b": 0
+     },
+     {
+      "t": "في كلمة «غَابَةٌ» حرف الغين ساكن",
+      "b": 1
+     },
+     {
+      "t": "في كلمة «لُغْزٌ» حرف الغين ساكن",
+      "b": 0
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-arabic-t2-u6-05-ghain-spell2",
+    "lang": "ar",
+    "words": [
+     {
+      "w": "غَزَالٌ",
+      "e": "🦌"
+     },
+     {
+      "w": "فِيلٌ",
+      "e": "🐘"
+     },
+     {
+      "w": "غَيْمَةٌ",
+      "e": "☁️"
+     },
+     {
+      "w": "شَمْسٌ",
+      "e": "☀️"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t2-u6-05-ghain-sayit3",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "غَزَالٌ",
+      "e": "🦌"
+     },
+     {
+      "t": "فِيلٌ",
+      "e": "🐘"
+     },
+     {
+      "t": "غَيْمَةٌ",
+      "e": "☁️"
+     },
+     {
+      "t": "شَمْسٌ",
+      "e": "☀️"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار حرف الغين",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "المس حرف الغين",
+     "options": [
+      {
+       "text": "ع",
+       "audio": "/lessons/1-arabic/g1t2/b0161.mp3"
+      },
+      {
+       "text": "غ",
+       "audio": "/lessons/1-arabic/g1t2/b0160.mp3"
+      },
+      {
+       "text": "ف",
+       "audio": "/lessons/1-arabic/g1t2/b0381.mp3"
+      }
+     ],
+     "answer": 1,
+     "id": "g1ar2-ghain-quiz-1",
+     "audio": "/lessons/1-arabic/g1t2/b0380.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "كم شكلاً لحرف الغين؟",
+     "options": [
+      {
+       "text": "شَكْلَانِ",
+       "audio": "/lessons/1-arabic/g1t2/b0435.mp3"
+      },
+      {
+       "text": "أَرْبَعَةُ أَشْكَالٍ",
+       "audio": "/lessons/1-arabic/g1t2/b0436.mp3"
+      }
+     ],
+     "answer": 1,
+     "id": "g1ar2-ghain-quiz-2",
+     "audio": "/lessons/1-arabic/g1t2/b0434.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "أيّ كلمة فيها حرف الغين؟",
+     "options": [
+      {
+       "emoji": "☁️",
+       "text": "غَيْمَةٌ",
+       "audio": "/lessons/1-arabic/g1t2/b0358.mp3"
+      },
+      {
+       "emoji": "⭐",
+       "text": "نَجْمَةٌ",
+       "audio": "/lessons/1-arabic/g1t2/b0438.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ar2-ghain-quiz-3",
+     "audio": "/lessons/1-arabic/g1t2/b0437.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "ركّب:  صَـ + غِيـ + رٌ =",
+     "options": [
+      {
+       "text": "صَغِيرٌ",
+       "audio": "/lessons/1-arabic/g1t2/b0408.mp3"
+      },
+      {
+       "text": "صَفِيرٌ",
+       "audio": "/lessons/1-arabic/g1t2/b0409.mp3"
+      },
+      {
+       "text": "غَرِيبٌ",
+       "audio": "/lessons/1-arabic/g1t2/b0405.mp3"
+      }
+     ],
+     "answer": 0,
+     "id": "g1ar2-ghain-quiz-4",
+     "audio": "/lessons/1-arabic/g1t2/b0439.mp3"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "في كلمة «لُغْزٌ» حرف الغين ساكن",
+     "answer": true,
+     "id": "g1ar2-ghain-quiz-5",
+     "audio": "/lessons/1-arabic/g1t2/b0387.mp3"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

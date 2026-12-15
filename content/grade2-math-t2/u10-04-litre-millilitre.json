@@ -1,0 +1,1061 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "objectives": [
+  "يميّز وحدتي السعة: اللتر والمليلتر",
+  "يحدّد الوحدة المناسبة للقياس"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "يا هلا! كم كاسة مي لازم نشرب كل يوم؟ اليوم رح نتعرّف على اللتر والمليلتر: وحدات قياس السعة.",
+   "title": "اللِّتْرُ وَالْمِلِّيلِتْرُ",
+   "emoji": "💧",
+   "dialect": "jo"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: قناني المي",
+   "shots": [
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "جبت قناني مي للنزهة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "💧",
+      "t": "قَناني الْماءِ"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-04-litre-millilitre-01"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "كم كاسة مي لازم نشرب كل يوم؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-04-litre-millilitre-02"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "وكيف منقيس المي أصلاً؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-04-litre-millilitre-03"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "اللتر والمليلتر وحدات لقياس السعة. رمز اللتر L، ورمز المليلتر mL.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "wave"
+      }
+     ],
+     "cam": "wide",
+     "dur": 10,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "اللِّتْرُ L · الْمِلِّيلِتْرُ mL",
+       "لِقِياسِ السَّعَةِ"
+      ],
+      "e": "🧴"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-04-litre-millilitre-04"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "القارورة بتساع تقريباً لتر واحد، والقطّارة بتساع تقريباً مليلتر واحد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 9,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "🍶 الْقارورَةُ ≈ 1 L",
+       "💧 الْقَطّارَةُ ≈ 1 mL"
+      ],
+      "e": "🍶"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-04-litre-millilitre-05"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "الكوب وزجاجة الدواء بالمليلتر. حوض السمك وحوض الاستحمام باللتر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "سَعَةُ حَوْضِ السَّمَكِ أَقيسُها بِـ…",
+      "options": [
+       {
+        "text": "اللِّتْرِ L"
+       },
+       {
+        "text": "الْمِلِّيلِتْرِ mL"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-lit-f1"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "mL: ☕ الْكوبُ · 💊 زُجاجَةُ الدَّواءِ",
+       "L: 🐠 حَوْضُ السَّمَكِ · 🛁 حَوْضُ الِاسْتِحْمامِ"
+      ],
+      "e": "🧴"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-04-litre-millilitre-06"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "منقدّر: الملعقة 5 mL، وكاسة العصير 250 mL، والدلو 2 L، وعلبة الحليب 1 L.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 12,
+     "stop": {
+      "type": "choice",
+      "prompt": "سَعَةُ الْمِلْعَقَةِ تَقْريباً…",
+      "options": [
+       {
+        "text": "5 mL"
+       },
+       {
+        "text": "5 L"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-lit-f2"
+     },
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "🥄 5 mL · 🧃 250 mL",
+       "🪣 2 L · 🥛 1 L"
+      ],
+      "e": "🎯"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-04-litre-millilitre-07"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ومرح بدها 2 لتر مي، ومعها بس دلو 5 لتر ودلو 3 لتر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "think",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-04-litre-millilitre-08"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "بتعبّي دلو الخمسة، وبتصبّ منه بدلو التلاتة لحدّ ما يتعبّى. بيضلّ بدلو الخمسة 2 لتر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "dur": 13,
+     "stop": {
+      "type": "choice",
+      "prompt": "مَعَ مَرَحٍ دَلْوانِ: 5 L وَ 3 L. كَيْفَ تَحْصُلُ عَلى 2 L؟",
+      "options": [
+       {
+        "text": "تَمْلَأُ دَلْوَ 5 L، ثُمَّ تَصُبُّ مِنْهُ في دَلْوِ 3 L حَتّى يَمْتَلِئَ"
+       },
+       {
+        "text": "تَمْلَأُ دَلْوَ 3 L مَرَّتَيْنِ"
+       }
+      ],
+      "answer": 0,
+      "id": "g2ma2-lit-f3"
+     },
+     "prop": {
+      "kind": "math",
+      "s": {
+       "kind": "measure",
+       "measure": {
+        "kind": "cap",
+        "items": [
+         {
+          "e": "🪣",
+          "v": 5,
+          "t": "5 L"
+         },
+         {
+          "e": "🪣",
+          "v": 3,
+          "t": "3 L"
+         },
+         {
+          "e": "🪣",
+          "v": 2,
+          "t": "يبقى 2 L"
+         }
+        ]
+       },
+       "text": "5 − 3 = 2 L"
+      },
+      "pal": 0
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-04-litre-millilitre-09"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "تذكّروا: السعة الكبيرة باللتر، والصغيرة بالمليلتر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "cam": "board",
+     "dur": 8,
+     "prop": {
+      "kind": "board",
+      "lines": [
+       "الْكَبيرُ بِاللِّتْرِ L",
+       "الصَّغيرُ بِالْمِلِّيلِتْرِ mL"
+      ],
+      "e": "⭐"
+     },
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-04-litre-millilitre-10"
+    },
+    {
+     "set": "park",
+     "who": "dad",
+     "say": "كل قنينة تقريباً لتر. يلّا نشرب!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "two",
+     "at": 880,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-04-litre-millilitre-11"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "وأنا بشرب بكاستي، 250 مليلتر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g2-math-t2-u10-04-litre-millilitre-12"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "قنينة الزيت",
+   "shots": [
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "شوفوا قنينة زيت الزيتون: لتر كامل! والملعقة الصغيرة 5 مليلتر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u10-04-litre-millilitre-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "اللتر 1000 مليلتر!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🫒",
+      "t": "1 لتر = 1000 مل"
+     },
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u10-04-litre-millilitre-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "يعني الملعقة صغيرة كثير جنب القنينة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u10-04-litre-millilitre-03"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "اللتر كم مليلتر؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "1 لتر = ؟ مل",
+      "options": [
+       {
+        "text": "1000"
+       },
+       {
+        "text": "100"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g2-matht2-u10-04-litre-millilitre-1"
+     },
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u10-04-litre-millilitre-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "زيت بلدنا طيّب!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g2-math-t2-u10-04-litre-millilitre-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "say",
+   "title": "اللِّتْرُ وَالْمِلِّيلِتْرُ",
+   "text": "اللِّتْرُ L لِلسَّعاتِ الْكَبيرَةِ، وَالْمِلِّيلِتْرُ mL لِلسَّعاتِ الصَّغيرَةِ.",
+   "emoji": "🧴"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أَفْرِزُ: بِاللِّتْرِ أَمْ بِالْمِلِّيلِتْرِ؟",
+    "bins": [
+     {
+      "t": "اللِّتْرُ L",
+      "e": "🪣"
+     },
+     {
+      "t": "الْمِلِّيلِتْرُ mL",
+      "e": "💧"
+     }
+    ],
+    "items": [
+     {
+      "t": "🛁 حَوْضُ الِاسْتِحْمامِ",
+      "b": 0
+     },
+     {
+      "t": "🥄 الْمِلْعَقَةُ",
+      "b": 1
+     },
+     {
+      "t": "🐠 حَوْضُ السَّمَكِ",
+      "b": 0
+     },
+     {
+      "t": "💊 زُجاجَةُ الدَّواءِ",
+      "b": 1
+     },
+     {
+      "t": "🪣 الدَّلْوُ",
+      "b": 0
+     },
+     {
+      "t": "☕ الْكوبُ",
+      "b": 1
+     }
+    ],
+    "id": "g2ma2-lit-p1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "أصلُ كلَّ وعاءٍ بسعتِه التقريبيّة",
+    "pairs": [
+     [
+      "القارورة 🍶",
+      "1 L"
+     ],
+     [
+      "القطّارة 💧",
+      "1 mL"
+     ]
+    ],
+    "id": "g2ma2-litre-ml-learn-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أختارُ الوحدةَ الأنسبَ لقياسِ السعة.",
+   "title": "أَتَحَقَّقُ مِنْ فَهْمي",
+   "emoji": "✅"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "الكوب ☕: أقيسُ سعتَه بـ…",
+    "options": [
+     {
+      "text": "اللتر L"
+     },
+     {
+      "text": "المليلتر mL"
+     }
+    ],
+    "answer": 1,
+    "id": "g2ma2-litre-ml-check-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "حوضُ السمك 🐠: أقيسُ سعتَه بـ…",
+    "options": [
+     {
+      "text": "اللتر L"
+     },
+     {
+      "text": "المليلتر mL"
+     }
+    ],
+    "answer": 0,
+    "id": "g2ma2-litre-ml-check-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "زجاجةُ الدواء 💊: أقيسُ سعتَه بـ…",
+    "options": [
+     {
+      "text": "اللتر L"
+     },
+     {
+      "text": "المليلتر mL"
+     }
+    ],
+    "answer": 1,
+    "id": "g2ma2-litre-ml-check-3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "حوضُ الاستحمام 🛁: أقيسُ سعتَه بـ…",
+    "options": [
+     {
+      "text": "اللتر L"
+     },
+     {
+      "text": "المليلتر mL"
+     }
+    ],
+    "answer": 0,
+    "id": "g2ma2-litre-ml-check-4"
+   }
+  },
+  {
+   "type": "say",
+   "text": "أختارُ التقديرَ الأنسبَ للسعة.",
+   "title": "أُقَدِّرُ",
+   "emoji": "🤔"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "سعةُ 🥄 الملعقة تقريباً…",
+    "options": [
+     {
+      "text": "5 mL"
+     },
+     {
+      "text": "5 L"
+     }
+    ],
+    "answer": 0,
+    "id": "g2ma2-litre-ml-est-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "سعةُ 🪣 الدلو تقريباً…",
+    "options": [
+     {
+      "text": "2 L"
+     },
+     {
+      "text": "2 mL"
+     }
+    ],
+    "answer": 0,
+    "id": "g2ma2-litre-ml-est-2"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "سعةُ 🥛 علبةُ الحليب تقريباً…",
+    "options": [
+     {
+      "text": "1 L"
+     },
+     {
+      "text": "10 mL"
+     }
+    ],
+    "answer": 0,
+    "id": "g2ma2-litre-ml-est-3"
+   }
+  },
+  {
+   "type": "say",
+   "text": "التفكيرُ المنطقيّ: تريدُ مرحُ قياسَ 2 L من الماء، وليسَ لديها إلّا دلوان: سعةُ أحدِهما 5 L، وسعةُ الآخر 3 L. كيف يمكنُ لمرحَ استعمالُ الدلوين للحصولِ على 2 L من الماء؟",
+   "title": "أَحُلُّ الْمَسْأَلَةَ",
+   "emoji": "🪣",
+   "say": "التفكيرُ المنطقيّ: تريدُ مرحُ قياسَ لترين من الماء، وليسَ لديها إلّا دلوان: سعةُ أحدِهما خمسةُ لترات، وسعةُ الآخرِ ثلاثةُ لترات. كيف تحصلُ على لترين؟"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "كيف تحصلُ على 2 L؟",
+    "options": [
+     {
+      "text": "تملأُ دلوَ 5 L، ثمّ تصبُّ منه في دلوِ 3 L حتّى يمتلئ؛ يبقى 2 L"
+     },
+     {
+      "text": "تملأُ دلوَ 3 L مرّتين"
+     }
+    ],
+    "answer": 0,
+    "explain": "5 − 3 = 2",
+    "id": "g2ma2-litre-ml-problem-1"
+   }
+  },
+  {
+   "type": "say",
+   "text": "يعطيك العافية! يلّا نتدرّب كمان من كتاب التمارين.",
+   "title": "تَمارينُ إضافِيَّةٌ",
+   "emoji": "⭐",
+   "dialect": "jo",
+   "audio": "/lessons/voice/f338b94321d827.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "سعةُ كأسِ العصيرِ تقريباً…",
+    "options": [
+     {
+      "text": "250 mL"
+     },
+     {
+      "text": "250 L"
+     }
+    ],
+    "answer": 0,
+    "emoji": "🧃",
+    "id": "g2ma2-litre-ml-ex-1"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "سعةُ قارورةِ ماءِ المبرّدِ الكبيرةِ تقريباً…",
+    "options": [
+     {
+      "text": "20 L"
+     },
+     {
+      "text": "20 mL"
+     }
+    ],
+    "answer": 0,
+    "emoji": "🫙",
+    "id": "g2ma2-litre-ml-ex-2"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g2-math-t2-u10-04-litre-millilitre-pop0",
+    "rounds": [
+     {
+      "q": "الكوب ☕: أقيسُ سعتَه بـ…",
+      "options": [
+       "اللتر L",
+       "المليلتر mL"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "حوضُ السمك 🐠: أقيسُ سعتَه بـ…",
+      "options": [
+       "اللتر L",
+       "المليلتر mL"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "زجاجةُ الدواء 💊: أقيسُ سعتَه بـ…",
+      "options": [
+       "اللتر L",
+       "المليلتر mL"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "حوضُ الاستحمام 🛁: أقيسُ سعتَه بـ…",
+      "options": [
+       "اللتر L",
+       "المليلتر mL"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "سعةُ 🥄 الملعقة تقريباً…",
+      "options": [
+       "5 mL",
+       "5 L"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبار اللتر والمليلتر",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "رمزُ المليلتر…",
+     "options": [
+      {
+       "text": "mL"
+      },
+      {
+       "text": "L"
+      }
+     ],
+     "answer": 0,
+     "id": "g2ma2-litre-ml-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "أقيسُ سعةَ المسبحِ بـ…",
+     "options": [
+      {
+       "text": "اللتر"
+      },
+      {
+       "text": "المليلتر"
+      }
+     ],
+     "answer": 0,
+     "id": "g2ma2-litre-ml-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "سعةُ الملعقةِ تقريباً…",
+     "options": [
+      {
+       "text": "5 mL"
+      },
+      {
+       "text": "5 L"
+      }
+     ],
+     "answer": 0,
+     "id": "g2ma2-litre-ml-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "اللترُ والمليلترُ من وحداتِ قياس…",
+     "options": [
+      {
+       "text": "السعة"
+      },
+      {
+       "text": "الطول"
+      },
+      {
+       "text": "الكتلة"
+      }
+     ],
+     "answer": 0,
+     "id": "g2ma2-litre-ml-quiz-4"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "text": "أضعُ أمامَ طفلي ملعقةً، وعلبةَ دواء، وكأسَ ماء، ودلوَ ماء، وأطلبُ إليه تحديدَ وحدةِ القياسِ المناسبةِ لسعةِ كلٍّ منها.",
+   "title": "نشاط منزلي",
+   "emoji": "🏠",
+   "say": "نشاطٌ منزليّ مع أهلي: أضعُ أمامَ طفلي ملعقةً، وعلبةَ دواء، وكأسَ ماء، ودلوَ ماء، وأطلبُ إليه تحديدَ وحدةِ القياسِ المناسبةِ لسعةِ كلٍّ منها."
+  }
+ ],
+ "practiced": true
+}

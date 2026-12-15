@@ -1,0 +1,872 @@
+{
+ "v": 1,
+ "lang": "en",
+ "objectives": [
+  "Read about transport 100 years ago.",
+  "Compare transport then and now.",
+  "Say which old vehicle you'd like to drive and why."
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "text": "أهلاً! كيف كانوا الناس يسافروا قبل مية سنة؟ يلّا نعرف.",
+   "title": "Transport",
+   "emoji": "🚂"
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: متحفُ السيّارات",
+   "shots": [
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "رايحين على متحف السيّارات الملكي بعمّان!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🚗",
+      "t": "the Royal Automobile Museum"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u9-02-transport-01"
+    },
+    {
+     "set": "road",
+     "who": "teacher",
+     "say": "كلمات المواصلات: ox and cart ثور وعربة، steam train قطار بخاري، road crossing ممرّ مشاة، traffic lights إشارة ضوئيّة، camel caravan قافلة جمال، و motorbike موتور.",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "dur": 22,
+     "stop": {
+      "type": "choice",
+      "prompt": "🚦 What are these?",
+      "options": [
+       {
+        "text": "traffic lights"
+       },
+       {
+        "text": "a steam train"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-tr-s1"
+     },
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🐂",
+        "w": "ox and cart",
+        "m": "ثورٌ وعربة"
+       },
+       {
+        "e": "🚂",
+        "w": "steam train",
+        "m": "قطارٌ بخاريّ"
+       },
+       {
+        "e": "🚸",
+        "w": "road crossing",
+        "m": "ممرُّ مشاة"
+       },
+       {
+        "e": "🚦",
+        "w": "traffic lights",
+        "m": "إشارةٌ ضوئيّة"
+       },
+       {
+        "e": "🐪",
+        "w": "camel caravan",
+        "m": "قافلةُ جمال"
+       },
+       {
+        "e": "🏍️",
+        "w": "motorbike",
+        "m": "درّاجةٌ ناريّة"
+       }
+      ],
+      "title": "transport"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u9-02-transport-02"
+    },
+    {
+     "set": "road",
+     "who": "teacher",
+     "say": "قبل مية سنة: ناس كثير سافروا بقوافل الجمال، والجمال كانت بطيئة. وبعضهم استعمل ثور وعربة. والقطار البخاري كان صوته عالي ووسخ. والسيّارات كانت كبيرة وغالية كثير. واليوم في باصات وسيّارات سريعة، وإشارات وممرّات مشاة، وقطارات سريعة ونضيفة.",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "dur": 28,
+     "stop": {
+      "type": "choice",
+      "prompt": "100 years ago, cars were …",
+      "options": [
+       {
+        "text": "expensive"
+       },
+       {
+        "text": "cheap"
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-tr-s2"
+     },
+     "prop": {
+      "kind": "then",
+      "a": "100 years ago",
+      "b": "today",
+      "items": [
+       {
+        "e": "🐪",
+        "t": "Many people used camel caravans. Camels were slow.",
+        "k": 0
+       },
+       {
+        "e": "🚌",
+        "t": "We use buses and fast cars.",
+        "k": 1
+       },
+       {
+        "e": "🐂",
+        "t": "Some people used an ox and cart.",
+        "k": 0
+       },
+       {
+        "e": "🚦",
+        "t": "There are traffic lights and road crossings.",
+        "k": 1
+       },
+       {
+        "e": "🚂",
+        "t": "Steam trains were loud and dirty.",
+        "k": 0
+       },
+       {
+        "e": "🚄",
+        "t": "Trains are fast and clean.",
+        "k": 1
+       },
+       {
+        "e": "🚗",
+        "t": "Cars were big and very expensive.",
+        "k": 0
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u9-02-transport-03"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "شوفوا هالموتور القديم! A very old motorbike!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🏍️",
+      "t": "an old motorbike"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u9-02-transport-04"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "والقطار البخاري كان يمشي على سكّة حديد الحجاز. The Hejaz Railway!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚂",
+      "t": "the Hejaz Railway"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u9-02-transport-05"
+    },
+    {
+     "set": "street",
+     "who": "teacher",
+     "say": "ليش الطرق ما كانت آمنة قبل مية سنة؟ لأنّه ما كان في إشارات ولا ممرّات مشاة. واليوم الطرق أأمن.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "Why weren't roads safe?",
+      "options": [
+       {
+        "text": "There were no traffic lights."
+       },
+       {
+        "text": "There were a lot of road crossings."
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-tr-s3"
+     },
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "Roads weren't safe 100 years ago.",
+        "hl": [
+         "weren't",
+         "safe"
+        ],
+        "m": "لم تكنِ الطرقُ آمنةً قبلَ مئةِ سنة.",
+        "e": "⚠️"
+       },
+       {
+        "t": "There were no traffic lights and no road crossings.",
+        "hl": [
+         "no"
+        ],
+        "m": "لم تكن هناك إشاراتٌ ولا ممرّاتُ مشاة.",
+        "e": "🚦"
+       },
+       {
+        "t": "Now roads are safer.",
+        "hl": [
+         "safer."
+        ],
+        "m": "الطرقُ الآن أكثرُ أماناً.",
+        "e": "✅"
+       }
+      ]
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u9-02-transport-06"
+    },
+    {
+     "set": "street",
+     "who": "teacher",
+     "say": "ليان سألت سامي: أيّ مركبة قديمة بتحبّ تسوق؟ ولازم نقول ليش because.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "dur": 18,
+     "stop": {
+      "type": "choice",
+      "prompt": "Which old vehicle would you like to drive?",
+      "options": [
+       {
+        "text": "I'd like to drive an old car because it's beautiful."
+       },
+       {
+        "text": "I'd like a car beautiful."
+       }
+      ],
+      "answer": 0,
+      "id": "g4en2-tr-s4"
+     },
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "Which old vehicle would you like to drive?"
+       },
+       {
+        "e": "👦",
+        "t": "I'd like to drive a steam train because it's exciting!",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "I'd like to ride a camel. It's slow, but it's fun!"
+       }
+      ],
+      "title": "Which old vehicle?"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u9-02-transport-07"
+    },
+    {
+     "set": "road",
+     "who": "girl",
+     "say": "بالمرّة الجاية بدّي أركب القطار البخاري!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚂",
+      "t": "next time!"
+     },
+     "dialect": "jo",
+     "id": "fm-g4-english-t2-u9-02-transport-08"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "قبل مية سنة",
+   "shots": [
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "How did people travel 100 years ago?",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-english-t2-u9-02-transport-01"
+    },
+    {
+     "set": "road",
+     "who": "boy",
+     "say": "They travelled by train and by camel!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚂",
+      "t": "travelled"
+     },
+     "dialect": "jo",
+     "id": "lf-g4-english-t2-u9-02-transport-02"
+    },
+    {
+     "set": "road",
+     "who": "girl",
+     "say": "Now we travel by car and plane!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-english-t2-u9-02-transport-03"
+    },
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "شو يعني travelled؟",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What does travelled mean?",
+      "options": [
+       {
+        "text": "سافروا"
+       },
+       {
+        "text": "ناموا"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g4-englisht2-u9-02-transport-1"
+     },
+     "cam": "two",
+     "dialect": "jo",
+     "id": "lf-g4-english-t2-u9-02-transport-04"
+    },
+    {
+     "set": "road",
+     "who": "dad",
+     "say": "تطوّر كبير!",
+     "riders": [
+      {
+       "who": "dad",
+       "seat": 0
+      },
+      {
+       "who": "boy",
+       "seat": 1
+      },
+      {
+       "who": "girl",
+       "seat": 2
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g4-english-t2-u9-02-transport-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g4en2-tr-p1",
+    "prompt": "100 years ago, there were traffic lights on every road.",
+    "answer": false
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Some people used an ox and …",
+    "options": [
+     {
+      "text": "cart"
+     },
+     {
+      "text": "car"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-tr-cart"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Camels were …",
+    "options": [
+     {
+      "text": "slow"
+     },
+     {
+      "text": "fast"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-tr-camels"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Cars were big and very …",
+    "options": [
+     {
+      "text": "expensive"
+     },
+     {
+      "text": "cheap"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-tr-cars"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Roads weren't safe because …",
+    "options": [
+     {
+      "text": "there were no traffic lights"
+     },
+     {
+      "text": "there were a lot of road crossings"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-tr-safe"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Where can you see old cars and motorbikes?",
+    "options": [
+     {
+      "text": "the Royal Automobile Museum"
+     },
+     {
+      "text": "the Colosseum"
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-tr-museum"
+   }
+  },
+  {
+   "type": "lab",
+   "kind": "sort",
+   "title": "My activity: Transport then and now",
+   "say": "100 years ago or now? Put each card in the right place.",
+   "msgs": {
+    "ok": "Well done!",
+    "no": "Think again. Was it 100 years ago, or now?",
+    "caravan": "Many people used camel caravans 100 years ago.",
+    "ox": "Some people used an ox and cart.",
+    "steam": "There were steam trains on the Hejaz Railway.",
+    "lights": "Now roads are safer with traffic lights.",
+    "bus": "Now there are modern buses.",
+    "noroad": "100 years ago, roads weren't safe."
+   },
+   "tasks": [
+    {
+     "id": "then",
+     "t": "100 years ago"
+    },
+    {
+     "id": "now",
+     "t": "Now"
+    }
+   ],
+   "bins": [
+    {
+     "id": "then",
+     "e": "🕰️",
+     "t": "100 years ago"
+    },
+    {
+     "id": "now",
+     "e": "🚗",
+     "t": "Now"
+    }
+   ],
+   "items": [
+    {
+     "id": "caravan",
+     "e": "🐪",
+     "t": "Camel caravans went from town to town.",
+     "bin": "then"
+    },
+    {
+     "id": "ox",
+     "e": "🐂",
+     "t": "An ox and cart took things to market.",
+     "bin": "then"
+    },
+    {
+     "id": "steam",
+     "e": "🚂",
+     "t": "Steam trains were loud and dirty.",
+     "bin": "then"
+    },
+    {
+     "id": "lights",
+     "e": "🚦",
+     "t": "There are traffic lights and road crossings.",
+     "bin": "now"
+    },
+    {
+     "id": "bus",
+     "e": "🚌",
+     "t": "Modern buses take people to school.",
+     "bin": "now"
+    },
+    {
+     "id": "noroad",
+     "e": "⚠️",
+     "t": "There were no traffic lights. Roads weren't safe.",
+     "bin": "then"
+    }
+   ],
+   "caption": true
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Which old vehicle would you like to drive?",
+    "options": [
+     {
+      "text": "I'd like to drive a steam train because it's exciting."
+     },
+     {
+      "text": "I'd like a steam."
+     }
+    ],
+    "answer": 0,
+    "id": "g4en2-tr-drive"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "pop",
+    "prompt": "أفرقعُ فقاعةَ الجوابِ الصحيح",
+    "id": "gm-g4-english-t2-u9-02-transport-pop0",
+    "rounds": [
+     {
+      "q": "Some people used an ox and …",
+      "options": [
+       "cart",
+       "car"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Camels were …",
+      "options": [
+       "slow",
+       "fast"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Cars were big and very …",
+      "options": [
+       "expensive",
+       "cheap"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🚂 Steam trains were loud and …",
+      "options": [
+       "dirty",
+       "clean"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "🐪 Many people used camel …",
+      "options": [
+       "caravans",
+       "lights"
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "/lessons/voice/b5ed2f8082068e.mp3"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz: Social Studies",
+   "pass": 60,
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "🚂 Steam trains were loud and …",
+     "options": [
+      {
+       "text": "dirty"
+      },
+      {
+       "text": "clean"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-tr-quiz-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "🐪 Many people used camel …",
+     "options": [
+      {
+       "text": "caravans"
+      },
+      {
+       "text": "lights"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-tr-quiz-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "There were steam trains on the … Railway.",
+     "options": [
+      {
+       "text": "Hejaz"
+      },
+      {
+       "text": "Rome"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-tr-quiz-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "🚦 Now roads are safer because there are …",
+     "options": [
+      {
+       "text": "traffic lights"
+      },
+      {
+       "text": "camels"
+      }
+     ],
+     "answer": 0,
+     "id": "g4en2-tr-quiz-4"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "100 years ago, cars were cheap.",
+     "answer": false,
+     "id": "g4en2-tr-quiz-5"
+    }
+   ]
+  }
+ ],
+ "practiced": true
+}

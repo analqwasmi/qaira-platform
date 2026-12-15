@@ -16,91 +16,811 @@
    "audio": "/lessons/1-arabic/g1t1/a2726.mp3"
   },
   {
-   "type": "anim",
-   "title": "فيديو: لعبتنا المفضّلة",
-   "scenes": [
+   "type": "film",
+   "title": "فيديو الدرس: لعبةُ العائلة",
+   "shots": [
     {
-     "kind": "title",
-     "text": "لعبتنا المفضّلة",
-     "say": "يلّا نتفرّج على عائلة اختارت لعبة حلوة!",
-     "emoji": "🎬",
+     "set": "home",
+     "who": "dad",
+     "say": "بكرا رح نشتري لعبة للعيلة كلها. شو رأيكم؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "prop": {
+      "kind": "card",
+      "e": "🎁",
+      "t": "لُعْبَةٌ لِلْعَائِلَةِ"
+     },
      "dialect": "jo",
-     "audio": "/lessons/1-arabic/g1t1/a2727.mp3"
+     "id": "fm-g1-arabic-t1-u5-02-speak-01"
     },
     {
-     "kind": "title",
-     "text": "الصُّورَةُ الْأُولَى",
+     "set": "home",
+     "who": "boy",
+     "say": "(بصوت عالي) سيّارة!!! بدّي سيّارة!!!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u5-02-speak-02"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "بهدوء يا سامي. بالنقاش بنحكي بهدوء وما بنعلّي صوتنا، وبنسمع رأي الكلّ.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "في المناقشة:",
+      "options": [
+       {
+        "text": "أَتَحَدَّثُ بِهُدُوءٍ"
+       },
+       {
+        "text": "أَرْفَعُ صَوْتِي"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar1-u5-02-f1"
+     },
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u5-02-speak-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "وإنتو بتحكوا، استخدموا إيديكم لتوضّحوا: لعبة كبيرة هيك، صغيرة هيك، وبتطير هيك!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "cards",
+      "items": [
+       {
+        "e": "👐",
+        "t": "كَبِيرَةٌ"
+       },
+       {
+        "e": "🤏",
+        "t": "صَغِيرَةٌ"
+       },
+       {
+        "e": "✈️",
+        "t": "تَطِيرُ"
+       }
+      ],
+      "title": "أُعَبِّرُ بِيَدَيَّ"
+     },
+     "dur": 11,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u5-02-speak-04"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "تعالوا نتأمّل صور عيلة راحت تشتري لعبة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "hold"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u5-02-speak-05"
+    },
+    {
+     "set": "home",
      "say": "ذهبتِ العائلةُ إلى محلِّ الألعاب، فرأى الطفلانِ ألعاباً كثيرة: قطاراً ودميةً وأحجيات.",
-     "art": "toy-shop",
-     "audio": "/lessons/1-arabic/g1t1/a2728.mp3"
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 11,
+     "stop": {
+      "type": "choice",
+      "prompt": "ماذا رأى الطفلانِ في محلِّ الألعاب؟",
+      "options": [
+       {
+        "text": "قِطَارًا وَدُمْيَةً وَأُحْجِيَاتٍ"
+       },
+       {
+        "text": "أَسْمَاكًا وَطُيُورًا"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar1-u5-02-f2"
+     },
+     "prop": {
+      "kind": "tale",
+      "bg": "market",
+      "items": [
+       {
+        "e": "🏪",
+        "x": 800,
+        "y": 380,
+        "s": 160,
+        "m": "pop"
+       },
+       {
+        "e": "🚂",
+        "x": 520,
+        "y": 560,
+        "s": 100,
+        "m": "walk",
+        "a": 0.3,
+        "to": [
+         640,
+         560
+        ],
+        "n": "قِطَارٌ"
+       },
+       {
+        "e": "🪆",
+        "x": 800,
+        "y": 570,
+        "s": 100,
+        "m": "pop",
+        "a": 0.45,
+        "n": "دُمْيَةٌ"
+       },
+       {
+        "e": "🧩",
+        "x": 1080,
+        "y": 570,
+        "s": 100,
+        "m": "pop",
+        "a": 0.6,
+        "n": "أُحْجِيَاتٌ"
+       }
+      ],
+      "cap": "الصُّورَةُ الْأُولَى"
+     },
+     "dialect": "fu",
+     "id": "fm-g1-arabic-t1-u5-02-speak-06"
     },
     {
-     "kind": "title",
-     "text": "الصُّورَةُ الثَّانِيَةُ",
+     "set": "home",
      "say": "اختارَ الطفلانِ لعبةَ أحجيةٍ ملوّنة، ليلعبَ بها الجميعُ معاً.",
-     "art": "toy-shop",
-     "stop": {
-      "id": "g1ar1-speak5-v1",
-      "type": "choice",
-      "prompt": "ماذا اختارَ الطفلان؟",
-      "options": [
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 9,
+     "prop": {
+      "kind": "tale",
+      "bg": "market",
+      "items": [
        {
-        "emoji": "🧩",
-        "text": "أُحْجِيَةً",
-        "audio": "/lessons/1-arabic/g1t1/a2733.mp3"
+        "e": "🧩",
+        "x": 800,
+        "y": 440,
+        "s": 170,
+        "m": "spin"
        },
        {
-        "emoji": "🚗",
-        "text": "سَيَّارَةً",
-        "audio": "/lessons/1-arabic/g1t1/a2734.mp3"
+        "e": "🌈",
+        "x": 800,
+        "y": 250,
+        "s": 110,
+        "m": "glow",
+        "a": 0.3
+       },
+       {
+        "e": "👧",
+        "x": 560,
+        "y": 590,
+        "s": 100,
+        "m": "bounce",
+        "a": 0.5
+       },
+       {
+        "e": "👦",
+        "x": 1040,
+        "y": 590,
+        "s": 100,
+        "m": "bounce",
+        "a": 0.55
        }
       ],
-      "answer": 0,
-      "audio": "/lessons/1-arabic/g1t1/a2732.mp3"
+      "cap": "الصُّورَةُ الثَّانِيَةُ"
      },
-     "audio": "/lessons/1-arabic/g1t1/a2729.mp3"
+     "dialect": "fu",
+     "id": "fm-g1-arabic-t1-u5-02-speak-07"
     },
     {
-     "kind": "title",
-     "text": "الصُّورَةُ الثَّالِثَةُ",
+     "set": "home",
      "say": "في البيت، جلستِ العائلةُ حولَ الطاولةِ تركّبُ الأحجيةَ وتضحك.",
-     "art": "puzzle-family",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "dur": 9,
      "stop": {
-      "id": "g1ar1-speak5-v2",
       "type": "choice",
-      "prompt": "كيف نتحدّثُ في المناقشة؟",
+      "prompt": "ماذا فعلتِ العائلةُ في البيت؟",
       "options": [
        {
-        "text": "بِهُدُوءٍ",
-        "audio": "/lessons/1-arabic/g1t1/a2736.mp3"
+        "text": "رَكَّبَتِ الْأُحْجِيَةَ وَضَحِكَتْ"
        },
        {
-        "text": "بِصُرَاخٍ",
-        "audio": "/lessons/1-arabic/g1t1/a1347.mp3"
+        "text": "نَامَتْ بَاكِرًا"
        }
       ],
       "answer": 0,
-      "audio": "/lessons/1-arabic/g1t1/a2735.mp3"
+      "id": "g1ar1-u5-02-f3"
      },
-     "audio": "/lessons/1-arabic/g1t1/a2730.mp3"
+     "prop": {
+      "kind": "tale",
+      "bg": "room",
+      "items": [
+       {
+        "e": "🧩",
+        "x": 800,
+        "y": 500,
+        "s": 130,
+        "m": "pop"
+       },
+       {
+        "e": "👨‍👩‍👧‍👦",
+        "x": 800,
+        "y": 330,
+        "s": 140,
+        "m": "pop",
+        "a": 0.2
+       },
+       {
+        "e": "😄",
+        "x": 560,
+        "y": 520,
+        "s": 90,
+        "m": "bounce",
+        "a": 0.5
+       },
+       {
+        "e": "😄",
+        "x": 1040,
+        "y": 520,
+        "s": 90,
+        "m": "bounce",
+        "a": 0.6
+       }
+      ],
+      "cap": "الصُّورَةُ الثَّالِثَةُ"
+     },
+     "dialect": "fu",
+     "id": "fm-g1-arabic-t1-u5-02-speak-08"
     },
     {
-     "kind": "title",
-     "text": "برافو عليك!",
-     "say": "برافو! هلّق احكِ عن لعبتك المفضّلة.",
-     "emoji": "👏",
+     "set": "home",
+     "who": "mom",
+     "say": "يلّا نرتّب الصور: بمحلّ الألعاب، اختاروا الأحجية، ولعبوا مع العيلة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "path",
+      "items": [
+       {
+        "e": "🏪",
+        "t": "فِي مَحَلِّ الْأَلْعَابِ"
+       },
+       {
+        "e": "🧩",
+        "t": "اخْتِيَارُ الْأُحْجِيَةِ"
+       },
+       {
+        "e": "👨‍👩‍👧‍👦",
+        "t": "اللَّعِبُ مَعَ الْعَائِلَةِ"
+       }
+      ],
+      "title": "أُكَوِّنُ قِصَّةً"
+     },
+     "dur": 10,
      "dialect": "jo",
-     "audio": "/lessons/1-arabic/g1t1/a2731.mp3"
+     "id": "fm-g1-arabic-t1-u5-02-speak-09"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "دوري! العيلة راحت على محلّ ألعاب كبير 👐، شافوا قطار ودمية وأحجيات. اختاروا أحجية ملوّنة ليلعبوا فيها كلهم مع بعض، وبالبيت قعدوا حوالين الطاولة وركّبوها وضحكوا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u5-02-speak-10"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "(بهدوء ورافع إيده) وأنا لعبتي المفضّلة: طيّارة ورقيّة حمرا، صغيرة هيك 🤏، وبتطير هيك ✈️ لمّا أركض فيها بالحديقة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "hold",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "حين أتحدّثُ عن لعبتي المفضّلة أذكرُ:",
+      "options": [
+       {
+        "text": "مَا هِيَ، وَلَوْنَهَا، وَكَيْفَ أَلْعَبُ بِهَا"
+       },
+       {
+        "text": "اسْمَ الْمَحَلِّ فَقَطْ"
+       }
+      ],
+      "answer": 0,
+      "id": "g1ar1-u5-02-f4"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u5-02-speak-11"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "برافو يا سامي! حكيت بهدوء ووضّحت بإيديك. ويلّا نشتري أحجية نلعبها كلنا مع بعض.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "cheer"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "cheer"
+      }
+     ],
+     "cam": "close",
+     "dialect": "jo",
+     "id": "fm-g1-arabic-t1-u5-02-speak-12"
     }
    ]
   },
   {
-   "type": "say",
-   "text": "بالنقاش بنحكي بهدوء، وما بنعلّي صوتنا.",
-   "title": "الْهُدُوءُ فِي الْمُنَاقَشَةِ",
-   "emoji": "🙂",
-   "dialect": "jo",
-   "audio": "/lessons/1-arabic/g1t1/a2737.mp3"
+   "type": "life",
+   "title": "مشوار الجمعة",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "يوم الجمعة مشوار! كل واحد يحكي رأيه بهدوء.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "wide",
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u5-02-speak-01"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "أنا بدّي البحر! والموج بيعمل هيك… (بيحرّك إيديه)",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌊",
+      "t": "أُعَبِّرُ بِيَدَيَّ"
+     },
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u5-02-speak-02"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "وأنا بدّي الجبل، عالي هيك! وما رفعت صوتي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u5-02-speak-03"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "كيف منحكي واحنا مختلفين بالرأي؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "كيفَ نتحاورُ عندما نختلف؟",
+      "options": [
+       {
+        "text": "بهدوءٍ ودونَ صراخ"
+       },
+       {
+        "text": "بصوتٍ عالٍ"
+       }
+      ],
+      "answer": 0,
+      "id": "life-g1-arabict1-u5-02-speak-1"
+     },
+     "cam": "two",
+     "at": 840,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u5-02-speak-04"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "بنروح البحر الصبح، والجبل المسا!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "cam": "two",
+     "at": 1040,
+     "dialect": "jo",
+     "id": "lf-g1-arabic-t1-u5-02-speak-05"
+    }
+   ],
+   "crew": "b",
+   "lang": "ar"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "id": "g1ar1-u5-02-tf",
+    "prompt": "حينَ أصفُ لعبةً كبيرةً أفتحُ يديَّ 👐، وحينَ أصفُ لعبةً صغيرةً أُقرِّبُ إصبعيَّ 🤏",
+    "answer": true
+   }
   },
   {
    "type": "question",
@@ -111,38 +831,6 @@
     "id": "g1ar1-speak5-manners-1",
     "audio": "/lessons/1-arabic/g1t1/a2738.mp3"
    }
-  },
-  {
-   "type": "say",
-   "text": "وإنت بتحكي، استخدم إيديك لتوضّح: لعبة كبيرة 👐، صغيرة 🤏، بتطير ✈️.",
-   "title": "أُعَبِّرُ بِيَدَيَّ",
-   "emoji": "🙌",
-   "dialect": "jo",
-   "audio": "/lessons/1-arabic/g1t1/a2739.mp3"
-  },
-  {
-   "type": "say",
-   "text": "ذهبتِ العائلةُ إلى محلِّ الألعاب، فرأى الطفلانِ ألعاباً كثيرة: قطاراً ودميةً وأحجيات.",
-   "title": "الصُّورَةُ الْأُولَى",
-   "emoji": "🧸",
-   "art": "toy-shop",
-   "audio": "/lessons/1-arabic/g1t1/a2728.mp3"
-  },
-  {
-   "type": "say",
-   "text": "اختارَ الطفلانِ لعبةَ أحجيةٍ ملوّنة، ليلعبَ بها الجميعُ معاً.",
-   "title": "الصُّورَةُ الثَّانِيَةُ",
-   "emoji": "🧩",
-   "art": "toy-shop",
-   "audio": "/lessons/1-arabic/g1t1/a2729.mp3"
-  },
-  {
-   "type": "say",
-   "text": "في البيت، جلستِ العائلةُ حولَ الطاولةِ تركّبُ الأحجيةَ وتضحك.",
-   "title": "الصُّورَةُ الثَّالِثَةُ",
-   "emoji": "😊",
-   "art": "puzzle-family",
-   "audio": "/lessons/1-arabic/g1t1/a2730.mp3"
   },
   {
    "type": "question",
@@ -230,22 +918,6 @@
    }
   },
   {
-   "type": "say",
-   "text": "هلّق دورك: احكِ القصّة بالصور الثلاث، واستخدم إيديك.",
-   "title": "أُكَوِّنُ قِصَّةً",
-   "emoji": "🗣️",
-   "dialect": "jo",
-   "audio": "/lessons/1-arabic/g1t1/a2749.mp3"
-  },
-  {
-   "type": "say",
-   "text": "واحكِ لزملائك بثقة عن لعبتك المفضّلة: شو هي؟ شو لونها؟ كيف بتلعب فيها؟",
-   "title": "لُعْبَتِي الْمُفَضَّلَةُ",
-   "emoji": "🪀",
-   "dialect": "jo",
-   "audio": "/lessons/1-arabic/g1t1/a2750.mp3"
-  },
-  {
    "type": "question",
    "q": {
     "type": "choice",
@@ -276,6 +948,106 @@
     "explain": "كلّها ألعاب حلوة! احكِ لزملائك ليش بتحبّ لعبتك.",
     "id": "g1ar1-speak5-fav",
     "audio": "/lessons/1-arabic/g1t1/a2751.mp3"
+   }
+  },
+  {
+   "type": "say",
+   "title": "ألعبُ وأتعلّم",
+   "text": "وقتُ اللعب! ألعابٌ سريعةٌ من درسِنا: أفرقعُ الفقاعات، وأفرزُ البطاقات، وأجمعُ النجوم.",
+   "emoji": "🎮",
+   "audio": "/lessons/voice/07dd00bf492187.mp3"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "أفرزُ كلَّ جملة: صحيحةٌ أم خاطئة؟",
+    "id": "gm-g1-arabic-t1-u5-02-speak-bins0",
+    "bins": [
+     {
+      "t": "صح",
+      "e": "✅"
+     },
+     {
+      "t": "خطأ",
+      "e": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "حينَ أصفُ لعبةً كبيرةً أفتحُ يديَّ 👐، وحينَ أصفُ لعبةً صغيرةً أُقرِّبُ إصبعيَّ 🤏",
+      "b": 0
+     },
+     {
+      "t": "أستخدمُ يديَّ لأوضّحَ المعنى وأنا أتحدّث",
+      "b": 0
+     },
+     {
+      "t": "ألتزمُ الهدوءَ في أثناءِ المناقشة",
+      "b": 0
+     },
+     {
+      "t": "أصرخُ لأقنعَ زملائي برأيي",
+      "b": 1
+     }
+    ],
+    "audio": "/lessons/voice/81dba56165b57c.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spell",
+    "prompt": "أبني الكلمةَ من حروفِها",
+    "id": "gm-g1-arabic-t1-u5-02-speak-spell1",
+    "lang": "ar",
+    "words": [
+     {
+      "w": "أُحْجِيَةً",
+      "e": "🧩"
+     },
+     {
+      "w": "كُرَةً",
+      "e": "⚽"
+     },
+     {
+      "w": "وَحْدَهُمَا",
+      "e": "🧍"
+     },
+     {
+      "w": "الْكُرَةُ",
+      "e": "⚽"
+     }
+    ],
+    "audio": "/lessons/voice/539849fb50e8c4.mp3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "أسمعُ الكلمةَ ثمّ أنطقُها بصوتي",
+    "id": "gm-g1-arabic-t1-u5-02-speak-sayit2",
+    "lang": "ar",
+    "items": [
+     {
+      "t": "أُحْجِيَةً",
+      "e": "🧩"
+     },
+     {
+      "t": "كُرَةً",
+      "e": "⚽"
+     },
+     {
+      "t": "وَحْدَهُمَا",
+      "e": "🧍"
+     },
+     {
+      "t": "الْكُرَةُ",
+      "e": "⚽"
+     }
+    ],
+    "audio": "/lessons/voice/f37b25f6f4d4aa.mp3"
    }
   },
   {
@@ -317,14 +1089,7 @@
      "audio": "/lessons/1-arabic/g1t1/a2760.mp3"
     }
    ]
-  },
-  {
-   "type": "say",
-   "text": "برافو عليك! حكيت عن لعبتك المفضّلة بثقة.",
-   "title": "أَحْسَنْتَ!",
-   "emoji": "🎉",
-   "dialect": "jo",
-   "audio": "/lessons/1-arabic/g1t1/a2761.mp3"
   }
- ]
+ ],
+ "practiced": true
 }

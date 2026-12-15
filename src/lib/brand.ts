@@ -27,7 +27,7 @@ export function onLight(h: string, max = 0.22) { return deep(h, max); }
 export function brandVars(b?: Brand | null): React.CSSProperties | undefined {
   if (!b) return undefined;
   const v: Record<string, string> = {};
-  if (b.primary && HEX.test(b.primary)) { v["--color-night"] = deep(b.primary); v["--color-ink"] = deep(b.primary, 0.04); }
-  if (b.accent && HEX.test(b.accent)) { v["--color-gold"] = onLight(b.accent); v["--color-gold-soft"] = soft(b.accent); }
+  if (b.primary && HEX.test(b.primary)) { v["--color-forest"] = deep(b.primary); v["--color-ink"] = deep(b.primary, 0.04); }
+  if (b.accent && HEX.test(b.accent)) { v["--color-orange"] = onLight(b.accent); v["--color-green"] = onLight(b.accent); v["--color-peach"] = soft(b.accent); }
   return v as React.CSSProperties;
 }
