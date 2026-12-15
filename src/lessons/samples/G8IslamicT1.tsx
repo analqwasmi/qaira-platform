@@ -8,5 +8,5 @@ const kindOf = (l: BookLesson) => (l.title.startsWith("مراجعة") ? { icon: 
 
 export default function G8IslamicT1(p: LabProps) {
   return <Book lessons={G8IS_T1} meta={{ id: "g8is-t1", subtitle: "الصفّ الثامن · التربية الإسلاميّة · الفصل الدراسيّ الأوّل", kindOf,
-    unitPages: { 1: "5–40", 2: "41–" } }} {...p} />;
+    unitPages: { 1: "5–40", 2: "41–69" } }} {...p} />;
 }
