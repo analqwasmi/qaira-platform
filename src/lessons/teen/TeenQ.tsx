@@ -7,9 +7,11 @@
 import { useState } from "react";
 import type { Question } from "../schema";
 import { MathText } from "../math/Frac";
+import { Plot, planeGeom, plotH } from "./Plot";
 
 type StepsQT = Extract<Question, { type: "steps" }>;
 type SpotQT = Extract<Question, { type: "spoterr" }>;
+type CPlotQT = Extract<Question, { type: "cplot" }>;
 
 /** typed answers compare without spaces, commas, tashkeel or tatweel, with Arabic-Indic digits read as 0-9 */
 export const norm = (x: string) => x
@@ -115,6 +117,37 @@ export function SpotErrQ({ q, done, onRight, onWrong }: { q: SpotQT; done: boole
         </div>
       )}
       {showAll && q.why && <p className="rounded-2xl bg-sage/70 p-4 text-lg leading-8"><MathText text={q.why} /></p>}
+    </div>
+  );
+}
+
+/** tap the coordinate plane to put the point (x, y); the given points are shown, the new one is labelled q.l */
+export function CPlotQ({ q, done, onRight, onWrong }: { q: CPlotQT; done: boolean; onRight: () => void; onWrong: () => void }) {
+  const [at, setAt] = useState<[number, number] | null>(null);
+  const [bad, setBad] = useState(false);
+  const spec = { kind: "plane" as const, xmax: q.xmax, ymax: q.ymax, pts: q.pts ?? [] };
+  const W = 760, H = plotH(spec), g = planeGeom(spec, 10, 8, W - 20, H - 16);
+  const shown = done ? q.answer : at;
+  const tap = (e: React.MouseEvent<SVGSVGElement>) => {
+    if (done) return;
+    const r = e.currentTarget.getBoundingClientRect(), sx = ((e.clientX - r.left) / r.width) * W, sy = ((e.clientY - r.top) / r.height) * H;
+    const x = Math.round((sx - g.ox) / g.u), y = Math.round((g.oy - sy) / g.u);
+    if (x < 0 || y < 0 || x > q.xmax || y > q.ymax) return;
+    setAt([x, y]); setBad(false);
+  };
+  const check = () => { if (!at) return; if (at[0] === q.answer[0] && at[1] === q.answer[1]) onRight(); else { setBad(true); onWrong(); } };
+  return (
+    <div className="flex flex-col items-center gap-4">
+      <div className="w-full max-w-2xl overflow-hidden rounded-2xl border-2 border-line bg-white" dir="ltr">
+        <svg viewBox={`0 0 ${W} ${H}`} className="block w-full cursor-crosshair touch-none" onClick={tap}>
+          <Plot p={spec} x={10} y={8} w={W - 20} h={H - 16} />
+          {shown && <g>
+            <circle cx={g.px(shown[0])} cy={g.py(shown[1])} r={13} fill={done ? "#16a34a" : bad ? "#ef4444" : "#3d8bff"} stroke="#fff" strokeWidth="3" />
+            <text x={g.px(shown[0]) + 18} y={g.py(shown[1]) - 18} fontSize="26" fontWeight="900" fill="#0f172a">{q.l ?? ""} ({shown[0]}, {shown[1]})</text>
+          </g>}
+        </svg>
+      </div>
+      {!done && <button type="button" disabled={!at} onClick={check} className="btn btn-ink !px-10 !py-3 text-lg disabled:opacity-40">تحقّق</button>}
     </div>
   );
 }

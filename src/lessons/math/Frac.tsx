@@ -18,6 +18,7 @@ export function FracNum({ n, d, w, className }: { n: number | string; d: number 
 
 export const HAS_FRAC = /\d\/\d/;
 const HAS_OP = /[\da-zA-Z)²]\s*[○<>=+\-−×÷≈→]\s*[\d?a-zA-Z(]/;
+const HAS_PAIR = /\(\s*[\da-zA-Z]+\s*,\s*[\da-zA-Z]+\s*\)/;   // an ordered pair (3, 5): in an Arabic line it showed as (5 ,3)
 const V = "\\b(?:[a-zA-Z]|km|dm|cm|mm|kg|ton|mL|min|JD)\\b²?", RUN = new RegExp(`((?:[0-9(]|${V})(?:[0-9 .,/+\\-−×÷=<>≈○→?…()]|${V})*(?:[0-9?…)]|${V})|[0-9])`, "g");
 const TOK = /(\d+ )?(\d+)\/(\d+)/g;
 
@@ -39,9 +40,9 @@ export function MathText({ text }: { text: string }) {
   // a maths-only answer that starts with a sign ("÷ 2", "+ 60") would also be shown backwards: keep all of it left to right
   if (/^[\s0-9a-zA-Z.,/+\-−×÷=<>≈○→?…()²]+$/.test(text) && /[−+×÷=<>≈→]/.test(text) && /[0-9]/.test(text))
     return <span dir="ltr" className="num inline-flex flex-wrap items-center gap-x-[.25em]" style={{ unicodeBidi: "isolate" }}>{mathRun(text).map((x, j) => <Fragment key={j}>{x}</Fragment>)}</span>;
-  if (!HAS_FRAC.test(text) && !HAS_OP.test(text)) return <>{text}</>;
+  if (!HAS_FRAC.test(text) && !HAS_OP.test(text) && !HAS_PAIR.test(text)) return <>{text}</>;
   const parts = text.split(RUN);
-  return <>{parts.map((p, i) => (i % 2 && (p.includes("/") || HAS_OP.test(p))
+  return <>{parts.map((p, i) => (i % 2 && (p.includes("/") || HAS_OP.test(p) || HAS_PAIR.test(p))
     ? <span key={i} dir="ltr" className="num inline-flex flex-wrap items-center gap-x-[.25em]" style={{ unicodeBidi: "isolate" }}>{mathRun(p).map((x, j) => <Fragment key={j}>{x}</Fragment>)}</span>
     : <Fragment key={i}>{p}</Fragment>))}</>;
 }

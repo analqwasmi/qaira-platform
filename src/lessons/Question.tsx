@@ -3,7 +3,8 @@
 import { createContext, useContext, useEffect, useMemo, useRef, useState } from "react";
 import type { Question, Choice } from "./schema";
 import { speak, chime, feedback, isQuiet } from "./speak";
-import { StepsQ, SpotErrQ } from "./teen/TeenQ";
+import { StepsQ, SpotErrQ, CPlotQ } from "./teen/TeenQ";
+import { PlotBox } from "./teen/Plot";
 import { freeScroll, holdScroll } from "./noScroll";
 import { mathBody, Blocks, CubeTrain, Chart } from "./math/MathQ";
 import { T2Extras } from "./math/MathT2";
@@ -141,6 +142,8 @@ export default function QuestionView({ q, lang, onDone, autoSpeak: auto }: Props
     body = <SciQ q={q} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
   } else if (q.type === "steps") {
     body = <StepsQ q={q} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
+  } else if (q.type === "cplot") {
+    body = <CPlotQ q={q} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
   } else if (q.type === "spoterr") {
     body = <SpotErrQ q={q} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
   } else if (q.type === "trace") {
@@ -161,6 +164,7 @@ export default function QuestionView({ q, lang, onDone, autoSpeak: auto }: Props
       {q.model !== undefined && q.type !== "blocks" && <div className="mt-5"><Blocks tens={Math.floor(q.model / 10)} ones={q.model % 10} /></div>}
       {q.train && <div className="mt-5"><CubeTrain {...q.train} /></div>}
       {q.chart && <div className="mt-5"><Chart c={q.chart} /></div>}
+      {q.plot && <div className="mt-5"><PlotBox p={q.plot} /></div>}
       <T2Extras q={q} />
       <div className={q.quran ? "mt-6 text-[1.35em]" : "mt-6"} style={q.quran ? QFONT : undefined}><NoEar.Provider value={!!q.quran}>{body}</NoEar.Provider></div>
       {(solved || reveal) && (

@@ -1,10 +1,12 @@
 /* QAIRA interactive lesson format (stored as JSON in content_items.lesson). */
+import type { PlotSpec } from "./teen/Plot";
 export type Choice = { text?: string; image?: string; emoji?: string; audio?: string };
 
 type QBase = { id: string; prompt: string; say?: string; audio?: string; image?: string; emoji?: string; explain?: string; review?: boolean;
   model?: number; /* maths: show this number as tens rods and ones cubes above the question */
   train?: { a: number; b: number; ten?: boolean }; /* maths: a red + b green linking cubes above the question; ten = split after the 10th cube */
   chart?: DataChart; /* maths: a pictograph (sym set) or a data table (no sym) shown above the question */
+  plot?: PlotSpec;   /* grades 5–8: a coordinate plane, line graph or double bar graph shown above the question */
   /* term 2 maths pictures above the question (src/lessons/math/MathT2.tsx) */
   col?: { a: number; b: number; op: "+" | "-" };   /* a ± b written in a tens / ones table */
   clock?: { h: number; m: number; digital?: boolean }; /* analog clock (and digital) showing h:m */
@@ -129,6 +131,7 @@ export type Question =
   | (QBase & { type: "sayit"; lang: "ar" | "en"; items: { t: string; e?: string; say?: string; audio?: string }[] }) // say it into the microphone
   /* ---- grades 5–8 thinking questions (src/lessons/teen/TeenQ.tsx) ---- */
   | (QBase & { type: "steps"; steps: { t: string; a: string; alt?: string[]; hint?: string; unit?: string }[]; given?: string[] }) // solve step by step: each step's answer is typed and checked, a wrong step is pointed at with its hint
+  | (QBase & { type: "cplot"; xmax: number; ymax: number; answer: [number, number]; l?: string; pts?: { x: number; y: number; l?: string }[] }) // tap the coordinate plane to put the point (x, y)
   | (QBase & { type: "spoterr"; lines: string[]; bad: number; fix: string[]; answer: number; why?: string }) // a worked solution with one wrong line: tap it, then choose the right line
   | (QBase & { type: "recite"; ayahs: { s: number; a: number; text: string }[]; hidden?: boolean }); // recite into the microphone; words light up as heard                 // tap coins into the purse to pay exactly `target` piastres
 

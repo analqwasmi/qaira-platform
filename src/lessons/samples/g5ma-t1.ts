@@ -27,6 +27,11 @@ import L22 from "../../../content/grade5-math-t1/u4-04-subtract.json";
 import L23 from "../../../content/grade5-math-t1/u4-05-multiply.json";
 import L24 from "../../../content/grade5-math-t1/u4-06-divide.json";
 import L25 from "../../../content/grade5-math-t1/u4-07-unit-test.json";
+import L26 from "../../../content/grade5-math-t1/u5-01-stat-question.json";
+import L27 from "../../../content/grade5-math-t1/u5-02-coordinates.json";
+import L28 from "../../../content/grade5-math-t1/u5-03-line-graph.json";
+import L29 from "../../../content/grade5-math-t1/u5-04-double-bars.json";
+import L30 from "../../../content/grade5-math-t1/u5-05-unit-test.json";
 export const G5MA_T1: BookLesson[] = [
   { unit: 1, unitTitle: "الأعداد: جمعها وطرحها", no: 1, title: "القيمة المنزلية ضمن الملايين", slug: "u1-01-millions", pages: "8–11", summary: "دورة الملايين، والقيمة المنزليّة لكلّ رقم في عدد ضمن الملايين، وكتابة العدد بالصيغ القياسيّة واللفظيّة والتحليليّة.", lesson: L0 as unknown as Lesson },
   { unit: 1, unitTitle: "الأعداد: جمعها وطرحها", no: 2, title: "مقارنة الأعداد وترتيبها", slug: "u1-02-compare", pages: "12–15", summary: "مقارنة الأعداد ضمن الملايين باستعمال القيمة المنزليّة والرموز > و < و =، وترتيبها تصاعديّاً وتنازليّاً.", lesson: L1 as unknown as Lesson },
@@ -54,4 +59,9 @@ export const G5MA_T1: BookLesson[] = [
   { unit: 4, unitTitle: "الكسور والعمليات عليها", no: 5, title: "ضرب الكسور", slug: "u4-05-multiply", pages: "93–97", summary: "نشاط مفاهيميّ: ضرب كسر في كسر بالنماذج (1/2 × 1/3 = نصف الثلث)؛ ثمّ ضرب الكسور (البسط × البسط، والمقام × المقام)، والاختصار قبل الضرب أو بعده، وكتابة الناتج في أبسط صورة، وتطبيقات حياتيّة.", lesson: L23 as unknown as Lesson },
   { unit: 4, unitTitle: "الكسور والعمليات عليها", no: 6, title: "قسمة الكسور", slug: "u4-06-divide", pages: "98–103", summary: "نشاط مفاهيميّ: قسمة كسر على كسر بالنماذج (كم سدساً في الثلثين؟)؛ ثمّ المقلوب، وقسمة الكسور بالضرب في مقلوب المقسوم عليه، والاختصار قبل الضرب، والقسمة على عدد كلّيّ وقسمة عدد كلّيّ على كسر، وتطبيقات حياتيّة.", lesson: L24 as unknown as Lesson },
   { unit: 4, unitTitle: "الكسور والعمليات عليها", no: 7, title: "اختبار نهاية الوحدة ومشروعها", slug: "u4-07-unit-test", pages: "74–75، 104–105", summary: "مراجعة شاملة للوحدة: الأعداد الكسريّة، المقارنة والترتيب، الجمع، الطرح، الضرب، القسمة؛ مع مشروع الوحدة: الكسور والوقت.", lesson: L25 as unknown as Lesson },
+  { unit: 5, unitTitle: "تمثيل البيانات وتفسيرها", no: 1, title: "السؤال الإحصائي", slug: "u5-01-stat-question", pages: "106–110", summary: "التمييز بين السؤال الإحصائيّ (يُتوقَّع له إجابات مختلفة) والسؤال غير الإحصائيّ (له إجابة واحدة)، وكتابة أسئلة إحصائيّة لمواقف حياتيّة، وقراءة تمثيل بالأعمدة للإجابة عن سؤال إحصائيّ.", lesson: L26 as unknown as Lesson },
+  { unit: 5, unitTitle: "تمثيل البيانات وتفسيرها", no: 2, title: "المستوى الإحداثي", slug: "u5-02-coordinates", pages: "111–114", summary: "المستوى الإحداثيّ: المحور x والمحور y ونقطة الأصل (0, 0)؛ الزوج المرتّب (x, y): الإحداثيّ x والإحداثيّ y؛ قراءة إحداثيّات نقاط وتمثيل أزواج مرتّبة، واستعماله في خريطة.", lesson: L27 as unknown as Lesson },
+  { unit: 5, unitTitle: "تمثيل البيانات وتفسيرها", no: 3, title: "التمثيل بالخطوط", slug: "u5-03-line-graph", pages: "115–118", summary: "التمثيل بالخطوط لتوضيح تغيّر البيانات مع الزمن: رسم المحورين وتدريجهما وكتابة عنوان، وتعيين النقاط ووصلها بقطع مستقيمة؛ وقراءة التمثيل بالخطوط واستنتاج بيانات (الأعلى والأقلّ والتغيّر)، وتقدير قيم.", lesson: L28 as unknown as Lesson },
+  { unit: 5, unitTitle: "تمثيل البيانات وتفسيرها", no: 4, title: "التمثيل بالأعمدة المزدوجة", slug: "u5-04-double-bars", pages: "119–122", summary: "التمثيل بالأعمدة المزدوجة لمجموعتين من البيانات: رسم المحورين وتدريج الرأسيّ (من أصغر تكرار إلى أكبره)، تمثيل كلّ مجموعة بلون ووضع مفتاح؛ وقراءته للمقارنة والجمع والإجابة عن أسئلة.", lesson: L29 as unknown as Lesson },
+  { unit: 5, unitTitle: "تمثيل البيانات وتفسيرها", no: 5, title: "اختبار نهاية الوحدة ومشروعها", slug: "u5-05-unit-test", pages: "106–107، 123–124", summary: "مراجعة شاملة للوحدة: السؤال الإحصائيّ، المستوى الإحداثيّ، التمثيل بالخطوط، التمثيل بالأعمدة المزدوجة؛ مع مشروع الوحدة: صحّة ذوي القربى.", lesson: L30 as unknown as Lesson },
 ];

@@ -45,6 +45,7 @@ PHOTOS = os.path.join(ROOT, "public/lessons/photos")
 _AR = re.compile(r"[\u0600-\u06FF]")
 _NUM = r"\(?√?[0-9][0-9,.]*(?: [0-9]+/[0-9]+|/[0-9]+)?[²³]?\)?°?"    # 2 3/4 and 11/4 are one number
 _RUN = re.compile(_NUM + r"(?:\s*[+\-−×÷=<>≈≤≥≠]\s*(?:" + _NUM + r"|[?؟]))+"
+                  r"|\((?:[0-9]+|[xy])\s*,\s*(?:[0-9]+|[xy])\)"   # an ordered pair (3, 5)
                   r"|(?<![0-9/])[0-9]+ [0-9]+/[0-9]+(?: (?:cm|km|kg|mm|m²|m|g|L|ton)(?![A-Za-z]))?")   # a mixed number alone
 
 

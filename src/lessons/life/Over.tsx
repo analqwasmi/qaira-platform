@@ -27,7 +27,9 @@ const TIME = "[0-9]{1,2}:[0-9]{2}(?![0-9])(?:\\s*[ap]\\.m\\.)?", AMPM = "(?<![a-
 const OPD = `(?:${TIME}|${N}${UNIT}|${AMPM}|□|${VAR}|[?؟](?=\\s*[−+×÷=<>]))`;
 // a sign may lead a run only at the start of a line (a line that goes on from the one above: ≈ 600 + 800 = 1400,
 // × 4 = 12); after a word (العلبة = 10 أقلام, 9 مئات + 4 مئات, أيُّ عددٍ ÷ 1) it stays a sign of its own
-const RUN = new RegExp(`((?:(?<=^\\s*)[−+×÷≈=]\\s*)?${OPD}(?:\\s*[-−+×÷=<>≠≈○؟?/→]\\s*(?:${OPD}|\\?|؟|…))*|[<>=≠≈](?=\\s|$))`);
+// an ordered pair (3, 5) / (x, y) is one piece too (it showed as (5 ,3))
+const PAIR = "\\((?:[0-9]+|[a-zA-Z])\\s*,\\s*(?:[0-9]+|[a-zA-Z])\\)";
+const RUN = new RegExp(`(${PAIR}|(?:(?<=^\\s*)[−+×÷≈=]\\s*)?${OPD}(?:\\s*[-−+×÷=<>≠≈○؟?/→]\\s*(?:${OPD}|\\?|؟|…))*|[<>=≠≈](?=\\s|$))`);
 /** English in an Arabic line (the English lessons): every run of English words, with its apostrophes, hyphens and
  *  end mark (I'm from Jordan. / on Tuesdays at 9 o'clock), is kept left to right as one piece. Used only when the line
  *  has real English (two words in a row), so a maths line (3 kg = 3000 g, x + 3) keeps the runs above. */
