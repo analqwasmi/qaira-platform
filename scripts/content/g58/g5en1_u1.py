@@ -149,7 +149,7 @@ L.film("Comparing people", [
          [("👧", "Laila is more hard-working than anyone else I know."), ("👦", "Farid is the most cheerful boy in the street.", True), ("🤫", "Omar is quieter than Farid."), ("🧺", "Amer's room is the tidiest room on the street!", True)], title="Our street"),
 ])
 L.life("أطول واحد بالصف", [
-    S("class", "boy", "أنا taller than you، سلمى!", p="boy:happy", card=("📏", "taller than")),
+    S("class", "boy", "أنا taller than you، ليان!", p="boy:happy", card=("📏", "taller than")),
     S("class", "girl", "صح، بس أنا the tallest girl in the class.", card=("🏆", "the tallest")),
     S("class", "teacher", "وفي التهجئة؟ مين بيعرف big؟", card=("🐘", "big → ?")),
     S("class", "boy", "bigger! بنكرّر الـ g. And the biggest!", card=("✏️", "bigger · the biggest")),
@@ -203,7 +203,7 @@ L.life("مسابقة المواهب", [
     S("class", "boy", "I'm good at fixing toys. صلّحت سيّارة أخوي امبارح!", p="boy:happy", card=("🔧", "fixing toys")),
     S("class", "girl", "I'm great at doing experiments, but I'm not very good at throwing a ball.", card=("🧪", "doing experiments")),
     S("class", "teacher", "ممتاز، إنتو الاثنين فريق العلوم والهندسة.", card=("👥", "a team")),
-    S("class", "boy", "And we need someone good at counting for the scores!", stop=QC("What is Salma great at?", ["doing experiments", "throwing a ball", "fixing toys"], 0)),
+    S("class", "boy", "And we need someone good at counting for the scores!", stop=QC("What is Layan great at?", ["doing experiments", "throwing a ball", "fixing toys"], 0)),
     CAREER("teacher", "مين لازم يكون good at fixing things؟ فنّي الصيانة، بيصلّح الآلات.", "gears", "فنّيُّ الصيانة"),
 ])
 L.level(1, [
