@@ -17,21 +17,23 @@ const nice = (m: number) => { const e = Math.pow(10, Math.floor(Math.log10(m || 
 
 function Graph({ q, got }: { q: InqQT; got: (number | null)[] }) {
   const W = 640, H = 300, L = 70, R = 20, T = 20, B = 60, n = q.iv.vals.length;
-  const top = nice(Math.max(...q.data) * 1.1), X = (i: number) => L + ((W - L - R) * (i + 0.5)) / n, Y = (v: number) => H - B - ((H - B - T) * v) / top;
-  const ticks = Array.from({ length: 6 }, (_, i) => (top * i) / 5);
+  // the axis starts at 0, or below it when a reading is negative (e.g. ice at −30 °C)
+  const lo = Math.min(0, ...q.data), top = nice(Math.max(...q.data) * 1.1), step = top / 5, bot = lo < 0 ? -Math.ceil(-lo / step) * step : 0;
+  const X = (i: number) => L + ((W - L - R) * (i + 0.5)) / n, Y = (v: number) => H - B - ((H - B - T) * (v - bot)) / (top - bot);
+  const ticks = Array.from({ length: Math.round((top - bot) / step) + 1 }, (_, i) => bot + step * i);
   const pts = got.map((v, i) => (v === null ? null : [X(i), Y(v)] as [number, number]));
   const line = pts.filter(Boolean) as [number, number][];
   return (
     <svg viewBox={`0 0 ${W} ${H}`} className="w-full rounded-2xl bg-white" direction="ltr" role="img">
       {ticks.map((v, i) => (
-        <g key={i}><line x1={L} x2={W - R} y1={Y(v)} y2={Y(v)} stroke="#e2e8f0" /><text x={L - 8} y={Y(v)} fontSize="14" textAnchor="end" dominantBaseline="middle" fill="#64748b">{fmt(v)}</text></g>
+        <g key={i}><line x1={L} x2={W - R} y1={Y(v)} y2={Y(v)} stroke="#e2e8f0" /><text x={L - 8} y={Y(v)} fontSize="14" textAnchor="end" dominantBaseline="middle" fill="#64748b">{fmt(v).replace("-", "−")}</text></g>
       ))}
-      <line x1={L} x2={L} y1={T} y2={H - B} stroke="#334155" strokeWidth="2" /><line x1={L} x2={W - R} y1={H - B} y2={H - B} stroke="#334155" strokeWidth="2" />
+      <line x1={L} x2={L} y1={T} y2={H - B} stroke="#334155" strokeWidth="2" /><line x1={L} x2={W - R} y1={Y(0)} y2={Y(0)} stroke="#334155" strokeWidth="2" />
       {q.iv.vals.map((v, i) => <text key={i} x={X(i)} y={H - B + 20} fontSize="15" textAnchor="middle" fill="#334155">{String(v)}</text>)}
       <text x={(L + W - R) / 2} y={H - 14} fontSize="16" textAnchor="middle" fill="#0f3d5e" fontWeight="700" direction="rtl">{q.iv.t + (q.iv.u ? ` (${q.iv.u})` : "")}</text>
       <text x={18} y={(T + H - B) / 2} fontSize="16" textAnchor="middle" fill="#0f3d5e" fontWeight="700" transform={`rotate(-90 18 ${(T + H - B) / 2})`} direction="rtl">{q.dv.t + (q.dv.u ? ` (${q.dv.u})` : "")}</text>
       {q.graph === "bar"
-        ? pts.map((p, i) => p && <rect key={i} x={p[0] - 22} y={p[1]} width="44" height={H - B - p[1]} rx="4" fill="#1e88e5" />)
+        ? pts.map((p, i) => p && <rect key={i} x={p[0] - 22} y={Math.min(p[1], Y(0))} width="44" height={Math.abs(Y(0) - p[1])} rx="4" fill="#1e88e5" />)
         : <>
             {line.length > 1 && <polyline points={line.map((p) => p.join(",")).join(" ")} fill="none" stroke="#1e88e5" strokeWidth="3" />}
             {line.map((p, i) => <circle key={i} cx={p[0]} cy={p[1]} r="6" fill="#0f3d5e" />)}
