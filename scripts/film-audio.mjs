@@ -22,8 +22,13 @@ const VOICES = {
        boy: ["ar-LB-LaylaNeural", "+12%"], girl: ["ar-SY-AmanyNeural", "+22%"], seller: ["ar-SY-LaithNeural", "-6%"] },
   b: { teacher: ["ar-LB-RamiNeural", "0%"], dad: ["ar-SY-LaithNeural", "0%"], mom: ["ar-JO-SanaNeural", "-3%"],
        boy: ["ar-LB-LaylaNeural", "+16%"], girl: ["ar-JO-SanaNeural", "+24%"], seller: ["ar-JO-TaimNeural", "-8%"] },
+  /* grades 5–8: teenagers and their family */
+  c: { teacher: ["ar-LB-LaylaNeural", "0%"], dad: ["ar-SY-LaithNeural", "-2%"], mom: ["ar-SY-AmanyNeural", "-2%"],
+       boy: ["ar-JO-TaimNeural", "+6%"], girl: ["ar-SA-ZariyahNeural", "+5%"], seller: ["ar-LB-RamiNeural", "-6%"] },
 };
 const NARRATOR = ["ar-JO-SanaNeural", "0%"];
+/* grades 5–8 lesson films are documentaries told by one calm young narrator in Fusha */
+const DOC_NARRATOR = ["ar-SA-HamedNeural", "0%"];
 const FUSHA = ["ar-SA-ZariyahNeural", "0%"];
 const hash = (t) => crypto.createHash("sha1").update(t, "utf8").digest("hex").slice(0, 14);
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -51,12 +56,13 @@ for (const rel of args.filter((a) => !a.startsWith("--") && a.endsWith(".json") 
     if (st.type !== "film" && st.type !== "life") continue;
     const dir = path.join(ROOT, "public/lessons", st.type === "film" ? "film" : "life");
     fs.mkdirSync(dir, { recursive: true });
-    const crew = st.crew === "b" ? "b" : "a";
+    const crew = st.crew === "b" || st.crew === "c" ? st.crew : "a";
+    const doc = st.shots.some((x) => x.set === "studio");
     for (const sh of st.shots) {
       if (!sh.id || !sh.say) continue;
       const out = path.join(dir, `${sh.id}.mp3`);
       if (fs.existsSync(out) && !force) { kept++; continue; }
-      const v = sh.who ? VOICES[crew][sh.who] : NARRATOR;
+      const v = sh.who ? VOICES[crew][sh.who] : doc ? DOC_NARRATOR : NARRATOR;
       fs.writeFileSync(out, await say(sh.say, v, st.type === "film" ? "-6%" : "-3%"));
       made++;
     }

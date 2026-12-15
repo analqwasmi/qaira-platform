@@ -73,7 +73,14 @@ export const PRAISE = 6, RETRY = 4;
 const PRAISE_TTS = { ar: ["أحسنت!", "رائع!", "ممتاز!", "برافو عليك!"], en: ["Well done!", "Great job!", "Excellent!", "Brilliant!"] };
 const RETRY_TTS = { ar: ["حاول مرة أخرى", "قرّبت! جرّب مرة ثانية"], en: ["Try again", "Almost! Have another go"] };
 const pick = <T,>(a: T[]) => a[Math.floor(Math.random() * a.length)];
+/** grades 5–8 lessons are quiet: exercises are read, not voiced, and right / wrong is a chime without spoken praise
+ *  (the speaker buttons still read on demand). The lesson player sets it from the lesson's `quiet` flag. */
+let QUIET = false;
+export const setQuiet = (b: boolean) => { QUIET = b; };
+export const isQuiet = () => QUIET;
+
 export function feedback(ok: boolean, lang: "ar" | "en") {
+  if (QUIET) return;
   if (lang !== "ar") {   // English lessons: en-praise-1..4 / en-retry-1..2, the same lines as PRAISE_TTS.en / RETRY_TTS.en
     const k = Math.floor(Math.random() * (ok ? PRAISE_TTS.en.length : RETRY_TTS.en.length));
     return clipOr(`/lessons/_shared/en-${ok ? "praise" : "retry"}-${k + 1}.mp3`, (ok ? PRAISE_TTS.en : RETRY_TTS.en)[k], lang);

@@ -9,15 +9,22 @@ export type Pose = "idle" | "point" | "wave" | "think" | "cheer" | "hold";
 export const NAMES: Record<Who, string> = { dad: "أبو سامي", mom: "أم سامي", boy: "سامي", girl: "ليان", seller: "البائع", teacher: "المعلّمة" };
 /** the second cast (crew "b"), used by «من حياتنا العملية» so its people differ from the lesson film's: the family of
  *  يزن and his sister جنى, their teacher الأستاذ and another shopkeeper */
-export type Crew = "a" | "b";
+export type Crew = "a" | "b" | "c";
 export const NAMES_B: Record<Who, string> = { dad: "أبو يزن", mom: "أم يزن", boy: "يزن", girl: "جنى", seller: "أبو خليل", teacher: "الأستاذ" };
 export const EN_NAMES_B: Record<Who, string> = { dad: "Dad", mom: "Mum", boy: "Yazan", girl: "Jana", seller: "Abu Khalil", teacher: "Teacher" };
-export const nameOf = (who: Who, crew?: Crew) => (crew === "b" ? NAMES_B : NAMES)[who];
+/** the third cast (crew "c", grades 5–8): teenagers their students' age, عمر and his sister سلمى, their parents,
+ *  their teacher الأستاذة رنا and the shopkeeper أبو فادي; drawn with grown-up proportions, a little shorter */
+export const NAMES_C: Record<Who, string> = { dad: "أبو عمر", mom: "أم عمر", boy: "عمر", girl: "سلمى", seller: "أبو فادي", teacher: "الأستاذة رنا" };
+export const EN_NAMES_C: Record<Who, string> = { dad: "Dad", mom: "Mum", boy: "Omar", girl: "Salma", seller: "Abu Fadi", teacher: "Ms Rana" };
+export const nameOf = (who: Who, crew?: Crew) => (crew === "b" ? NAMES_B : crew === "c" ? NAMES_C : NAMES)[who];
 /** height on the set (set units, the sets are 1600 × 900) */
 export const HEIGHT: Record<Who, number> = { dad: 360, mom: 335, boy: 245, girl: 232, seller: 350, teacher: 338 };
+const HEIGHT_C: Record<Who, number> = { dad: 362, mom: 336, boy: 318, girl: 304, seller: 350, teacher: 336 };
+export const heightOf = (who: Who, crew?: Crew) => (crew === "c" ? HEIGHT_C : HEIGHT)[who];
 
 type Look = { adult: boolean; skin: string; skinD: string; hair: string; top: string; top2: string; legs: string; shoe: string; hijab?: string; beard?: boolean; dress?: boolean; pony?: boolean; apron?: string;
-  glasses?: boolean; mustache?: boolean; cap?: string; curly?: boolean; braids?: string; tie?: string; band?: string };
+  glasses?: boolean; mustache?: boolean; cap?: string; curly?: boolean; braids?: string; tie?: string; band?: string;
+  teen?: boolean; hood?: string };
 const LOOK: Record<Who, Look> = {
   dad: { adult: true, skin: "#e9b48c", skinD: "#c98d66", hair: "#1e1611", top: "#8fb8de", top2: "#6f9cc7", legs: "#3b4252", shoe: "#2a211c", beard: true },
   mom: { adult: true, skin: "#f0c4a0", skinD: "#d4a07c", hair: "#2b1d12", top: "#2f7f7a", top2: "#256864", legs: "#2f7f7a", shoe: "#3a2a24", hijab: "#7a3550", dress: true },
@@ -36,6 +43,15 @@ const LOOK_B: Record<Who, Look> = {
   seller: { adult: true, skin: "#cf9a72", skinD: "#ad7b55", hair: "#5a5a5a", top: "#e9e4d8", top2: "#cfc8b8", legs: "#3f4652", shoe: "#2a211c", mustache: true, cap: "#2f7f4f", apron: "#2a6f97" },
 };
 
+const LOOK_C: Record<Who, Look> = {
+  dad: { adult: true, skin: "#dcaa84", skinD: "#bb8962", hair: "#2a2522", top: "#4b6584", top2: "#3c526b", legs: "#2d3436", shoe: "#1f1a17", beard: true, glasses: true },
+  mom: { adult: true, skin: "#eebf9a", skinD: "#d09c78", hair: "#2b1d12", top: "#6c5b7b", top2: "#58496a", legs: "#6c5b7b", shoe: "#2a211c", hijab: "#c06c84", dress: true },
+  boy: { adult: true, skin: "#e6b38c", skinD: "#c6916b", hair: "#15100c", top: "#2d3a4a", top2: "#222c39", legs: "#5b6b7f", shoe: "#f1f5f9", teen: true, hood: "#3f5168" },
+  girl: { adult: true, skin: "#f1c6a2", skinD: "#d6a27e", hair: "#2a1a10", top: "#1f4e5f", top2: "#173d4b", legs: "#1f4e5f", shoe: "#1f2937", hijab: "#e9e2d0", dress: true, teen: true },
+  teacher: { adult: true, skin: "#e9b896", skinD: "#cb9674", hair: "#241a14", top: "#f4f1ea", top2: "#d9d3c6", legs: "#33415c", shoe: "#1f1a17", hijab: "#33415c", dress: true, glasses: true },
+  seller: { adult: true, skin: "#d4a07a", skinD: "#b27f59", hair: "#6b6b6b", top: "#e9e4d8", top2: "#cfc8b8", legs: "#3f4652", shoe: "#2a211c", beard: true, apron: "#8c5a3c" },
+};
+
 const deg = (d: number) => d;
 /** arm angles (degrees, 0 = hanging down, negative = raised forward) for the near and far arm */
 function arms(pose: Pose, t: number, talking: boolean): [number, number] {
@@ -51,8 +67,8 @@ function arms(pose: Pose, t: number, talking: boolean): [number, number] {
 }
 
 export function Person({ who, x, y, pose = "idle", flip = false, talking = false, t, scale = 1, crew }: { who: Who; x: number; y: number; pose?: Pose; flip?: boolean; talking?: boolean; t: number; scale?: number; crew?: Crew }) {
-  const L = (crew === "b" ? LOOK_B : LOOK)[who];
-  const k = (HEIGHT[who] / 200) * scale;
+  const L = (crew === "b" ? LOOK_B : crew === "c" ? LOOK_C : LOOK)[who];
+  const k = (heightOf(who, crew) / 200) * scale;
   const ph = (x * 0.013) % 6.28;                       // each person breathes on their own beat
   const breathe = 1 + Math.sin(t * 2.2 + ph) * 0.012;
   const blink = (t + ph) % 3.7 < 0.13 ? 0.12 : 1;
@@ -62,7 +78,8 @@ export function Person({ who, x, y, pose = "idle", flip = false, talking = false
   const tilt = pose === "think" ? -6 : talking ? Math.sin(t * 2.4) * 2.5 : 0;
   // proportions: grown-ups have a smaller head and longer body
   const A = L.adult;
-  const hy = A ? 27 : 38, hr = A ? 19 : 25;          // head centre y, radius
+  const T = !!L.teen;                                 // a teenager: grown-up body, a slightly bigger head
+  const hy = A ? (T ? 29 : 27) : 38, hr = A ? (T ? 21 : 19) : 25;          // head centre y, radius
   const sy = A ? 54 : 70, wy = A ? 118 : 124;         // shoulder line, waist line
   const shW = A ? 26 : 21;                             // half shoulder width
   const armL = A ? 62 : 46;
@@ -106,6 +123,8 @@ export function Person({ who, x, y, pose = "idle", flip = false, talking = false
           {L.apron && <path d={`M${50 - shW + 8} ${sy + 18} h${shW * 2 - 16} l4 ${wy - sy + 30} h${-(shW * 2 - 8)}z`} fill={L.apron} opacity=".95" />}
           {who === "dad" && crew !== "b" && <path d={`M50 ${sy - 2} V${wy}`} stroke="#5d86ad" strokeWidth="1.6" strokeDasharray="1 7" />}
           {!L.hijab && <path d={`M${50 - 8} ${sy - 4} l8 9 l8 -9`} fill="none" stroke="#fff" strokeOpacity=".75" strokeWidth="3" />}
+          {L.hood && <path d={`M${50 - 15} ${sy - 2} q15 14 30 0 q-2 10 -15 12 q-13 -2 -15 -12z`} fill={L.hood} />}
+          {L.hood && <><path d={`M46 ${sy + 8} v18 M54 ${sy + 8} v18`} stroke="#e2e8f0" strokeWidth="1.8" strokeLinecap="round" /><rect x={50 - shW + 8} y={wy - 22} width={shW * 2 - 16} height="14" rx="5" fill={L.top2} /></>}
           {L.tie && <path d={`M47 ${sy + 4} h6 l3 ${(wy - sy) * 0.62} l-6 7 l-6 -7z`} fill={L.tie} />}
         </g>
         {/* neck + head */}

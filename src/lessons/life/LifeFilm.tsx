@@ -11,7 +11,9 @@ import QuestionView from "../Question";
 import { stopSpeaking, talk } from "../speak";
 import { useTheater } from "../theater";
 import { useClock } from "../social/space";
-import { Person, HEIGHT, nameOf, EN_NAMES_B, type Crew, type Pose, type Who } from "./People";
+import { DocOver, DOC_KINDS, type DocProp } from "./DocInsert";
+import { G5Insert, G5_KINDS, type G5Prop } from "./G5Insert";
+import { Person, heightOf, nameOf, EN_NAMES_B, EN_NAMES_C, type Crew, type Pose, type Who } from "./People";
 import { FLOOR, Odometer, SetDefs, SetView, type SetName } from "./sets";
 import { Mixed, Over, u } from "./Over";
 import { PvChart, type PvProp } from "./PvChart";
@@ -69,6 +71,10 @@ export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean
   /** data and chance: dot plots, bar graphs, Venn diagrams and Venn problems, spinner events (life/DataInsert.tsx) */
   | DataProp
   /** science: sorting baskets, cards, life cycles, keys, microscopes, flowers, plants, relationships, senses, measuring, changes (life/SciInsert.tsx) */
+  /** the documentary look of grades 5–8: photos, headlines, the glass slate, big numbers, two columns (life/DocInsert.tsx) */
+  | DocProp
+  /** grades 5–8 maths: place-value chart of any size, column working, number line with negatives, tables (life/G5Insert.tsx) */
+  | G5Prop
   | SciProp | Sci2Prop | Sci3Prop | Sci4Prop | SocProp | IslProp | Isl2Prop | EnProp | ArProp | TimeProp | Meas3Prop | Data3Prop | SciG3Prop | SciG3Prop2 | SocG3Prop | SocG3Prop2
   /** words written on the classroom's smart board while the teacher explains (class set only) */
   | { kind: "board"; lines: string[]; e?: string; hl?: string };
@@ -144,8 +150,8 @@ function voice(s: LifeShot, lang: "ar" | "en", onEnd: () => void): () => void {
 function camOf(s: LifeShot): [number, number, number, number, number, number] {
   const fy = s.set === "road" ? 880 : FLOOR[s.set];   // on the road the car is the subject: frame its windows
   const tx = s.at ?? (s.who && s.cast ? s.cast.find((c) => c.who === s.who)?.x : undefined) ?? 800;
-  const head = s.who ? fy - HEIGHT[s.who] * 0.72 : fy - 250;
-  const kid = s.who === "boy" || s.who === "girl";
+  const head = s.who ? fy - heightOf(s.who, s.crew) * 0.72 : fy - 250;
+  const kid = (s.who === "boy" || s.who === "girl") && s.crew !== "c";
   switch (s.cam) {
     case "close": return [2.05, tx, head + 40, 2.25, tx, head + 30];
     case "two": return kid ? [1.7, tx, fy - 185, 1.82, tx, fy - 190] : [1.45, tx, fy - 260, 1.58, tx, fy - 270];
@@ -211,6 +217,7 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
       {(p?.kind === "pat" || p?.kind === "iom" || p?.kind === "spat" || p?.kind === "expr" || p?.kind === "bal") && <AlgInsert p={p} t={t} dur={dur} />}
       {(p?.kind === "conv" || p?.kind === "ucmp" || p?.kind === "jug" || p?.kind === "tclock" || p?.kind === "perim" || p?.kind === "area") && <MeasInsert p={p} t={t} dur={dur} />}
       {(p?.kind === "dotp" || p?.kind === "bars" || p?.kind === "venn" || p?.kind === "vennq" || p?.kind === "chance") && <DataInsert p={p} t={t} dur={dur} />}
+      {p && G5_KINDS.includes(p.kind) && <G5Insert p={p as G5Prop} t={t} dur={dur} />}
       {p && SCI_KINDS.includes(p.kind) && <SciInsert p={p as SciProp} t={t} dur={dur} />}
       {p && SCI2_KINDS.includes(p.kind) && <SciInsert2 p={p as Sci2Prop} t={t} dur={dur} />}
       {p && SCI3_KINDS.includes(p.kind) && <SciInsert3 p={p as Sci3Prop} t={t} dur={dur} />}
@@ -267,6 +274,8 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep 
   const sc = shots[k];
   const T = (ar: string, en: string) => (s.lang === "en" ? en : ar);
   const main = s.type === "film";   // the lesson film itself, not «من حياتنا العملية»
+  const poster = shots.map((x) => x.prop).find((p): p is Extract<DocProp, { kind: "photo" }> => p?.kind === "photo")?.src
+    ?? shots.map((x) => x.prop as DocProp | undefined).find((p) => p && "src" in p && p.src && p.kind !== "photo")?.src;
   const badge = main ? T("🎬 فيديو الدرس", "🎬 Lesson video") : T("🎞️ من حياتنا العملية", "🎞️ Real Life");
   /* jump back or forward to any shot; going forward still stops at a question not answered yet */
   const seek = (n: number) => {
@@ -295,7 +304,7 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep 
         {(state === "play" || state === "pause") && !sc.nosub && (
           <div key={`cc-${k}-${run}`} className="lf-sub pointer-events-none absolute inset-x-0 bottom-[9cqh] z-[6] flex justify-center px-[4cqh]">
             <p dir={/[\u0600-\u06FF]/.test(sc.say) ? "rtl" : "ltr"} className={`${main ? "max-w-[92%] text-[3.6cqh]" : "max-w-[88%] text-[4.1cqh]"} rounded-[1.6cqh] bg-black/70 px-[2.4cqh] py-[1.2cqh] text-center font-bold leading-snug text-white`}>
-              {sc.who && <span className="me-[1.2cqh] rounded-full px-[1.4cqh] py-[0.2cqh] text-[3.2cqh] font-extrabold text-black" style={{ background: WHO_COLOR[sc.who] }}>{/[\u0600-\u06FF]/.test(sc.say) ? nameOf(sc.who, s.crew) : (s.crew === "b" ? EN_NAMES_B : EN_NAMES)[sc.who]}</span>}
+              {sc.who && <span className="me-[1.2cqh] rounded-full px-[1.4cqh] py-[0.2cqh] text-[3.2cqh] font-extrabold text-black" style={{ background: WHO_COLOR[sc.who] }}>{/[\u0600-\u06FF]/.test(sc.say) ? nameOf(sc.who, s.crew) : (s.crew === "b" ? EN_NAMES_B : s.crew === "c" ? EN_NAMES_C : EN_NAMES)[sc.who]}</span>}
               <Sub say={sc.say} paused={state !== "play"} />
             </p>
           </div>
@@ -304,6 +313,7 @@ export default function LifeFilm({ s, onNext, record, unlocked }: { s: LifeStep 
           <button type="button" onClick={() => { if (window.innerWidth < 700) th.open(); setState("play"); }} className="absolute inset-0 z-10 flex flex-col items-center justify-center gap-[2.5cqh] overflow-hidden text-white">
             <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" className="absolute inset-0 h-full w-full"><SetDefs /><SetView name={shots[0].set} t={0} />
               {shots[0].cast?.map((c, i) => <Person key={i} who={c.who} x={c.x} y={FLOOR[shots[0].set]} t={0} flip={c.flip} crew={s.crew} />)}</svg>
+            {poster && <img src={poster} alt="" className="absolute inset-0 h-full w-full object-cover" />}
             <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-black/20" />
             <span className="relative rounded-full bg-[#ffb02e] px-[2.4cqh] py-[0.6cqh] text-[3.4cqh] font-extrabold text-black">{badge}</span>
             <span className="display relative px-[4cqh] text-center text-[7.5cqh] leading-tight drop-shadow-lg">{s.title.replace(/^(من حياتنا العملية|Real Life|فيديو الدرس|Lesson video):?\s*/, "")}</span>
@@ -373,7 +383,7 @@ export function ShotStill({ s, t, main }: { s: LifeShot; t: number; main?: boole
   return (
     <div className="lf relative aspect-video overflow-clip rounded-[28px] bg-black" dir="rtl" style={{ containerType: "size" }}>
       <div className="absolute inset-0" style={{ ...camStyle(s, dur), transform: "var(--lf-b)", transformOrigin: "50% 50%" }}>
-        <Frame s={s} t={t} talking={false} dur={dur} />{s.prop?.kind === "card" && <CardText p={s.prop} />}{s.prop?.kind === "board" && s.set === "class" && <BoardLines p={s.prop} />}{s.keep && <BoardLines p={s.keep} still />}{s.prop?.kind === "math" && <MathOver p={s.prop} />}
+        <Frame s={s} t={t} talking={false} dur={dur} />{s.prop?.kind === "card" && <CardText p={s.prop} />}{s.prop?.kind === "board" && s.set === "class" && <BoardLines p={s.prop} />}{s.keep && <BoardLines p={s.keep} still />}{s.prop?.kind === "math" && <MathOver p={s.prop} />}{s.prop && DOC_KINDS.includes(s.prop.kind) && <DocOver p={s.prop as DocProp} t={t} dur={dur} />}
       </div>
       <div className="pointer-events-none absolute inset-x-0 top-0 z-[5] h-[7cqh] bg-black" />
       <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[5] h-[7cqh] bg-black" />
@@ -407,7 +417,7 @@ const WHO_COLOR: Record<Who, string> = { teacher: "#c9b6ff", dad: "#8fb8de", mom
 
 function Clocked({ s, talking, paused, dur }: { s: LifeShot; talking: boolean; paused: boolean; dur: number }) {
   const t = useClock(!paused);
-  return <><Frame s={s} t={t} talking={talking} dur={dur} />{s.prop?.kind === "card" && <CardText p={s.prop} />}{s.prop?.kind === "board" && s.set === "class" && <BoardLines p={s.prop} />}{s.keep && <BoardLines p={s.keep} still />}{s.prop?.kind === "math" && <MathOver p={s.prop} />}</>;
+  return <><Frame s={s} t={t} talking={talking} dur={dur} />{s.prop?.kind === "card" && <CardText p={s.prop} />}{s.prop?.kind === "board" && s.set === "class" && <BoardLines p={s.prop} />}{s.keep && <BoardLines p={s.keep} still />}{s.prop?.kind === "math" && <MathOver p={s.prop} />}{s.prop && DOC_KINDS.includes(s.prop.kind) && <DocOver p={s.prop as DocProp} t={t} dur={dur} />}</>;
 }
 
 function CardText({ p }: { p: Extract<LifeProp, { kind: "card" }> }) {

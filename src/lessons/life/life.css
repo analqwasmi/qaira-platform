@@ -24,3 +24,9 @@
 .lf-math .pl-\[22cqh\], .lf-math .pl-\[24cqh\] { padding-left: 3cqh; }
 @keyframes lf-sub-in { from { opacity: 0; } to { opacity: 1; } }
 .lf-sub-in { animation: lf-sub-in .3s ease-out both; }
+
+/* documentary look (grades 5–8): a slow Ken Burns move on photos, words that rise in */
+@keyframes doc-ken { from { transform: scale(var(--k0, 1.04)); } to { transform: scale(var(--k1, 1.22)); } }
+@keyframes doc-in { from { opacity: 0; transform: translateY(1.6cqh); } to { opacity: 1; transform: none; } }
+.doc-in { animation: doc-in .8s cubic-bezier(.2,.7,.2,1) both; }
+.lf-paused .doc-in, .lf-paused img { animation-play-state: paused; }

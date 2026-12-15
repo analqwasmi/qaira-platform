@@ -2,7 +2,8 @@
 /* eslint-disable @next/next/no-img-element */
 import { createContext, useContext, useEffect, useMemo, useRef, useState } from "react";
 import type { Question, Choice } from "./schema";
-import { speak, chime, feedback } from "./speak";
+import { speak, chime, feedback, isQuiet } from "./speak";
+import { StepsQ, SpotErrQ } from "./teen/TeenQ";
 import { freeScroll, holdScroll } from "./noScroll";
 import { mathBody, Blocks, CubeTrain, Chart } from "./math/MathQ";
 import { T2Extras } from "./math/MathT2";
@@ -67,7 +68,8 @@ function ChoiceTile({ c, state, lang, onClick }: { c: Choice; state: "idle" | "o
   );
 }
 
-export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Props) {
+export default function QuestionView({ q, lang, onDone, autoSpeak: auto }: Props) {
+  const autoSpeak = auto ?? !isQuiet();
   const [tries, setTries] = useState(0);
   const [solved, setSolved] = useState(false);
   const [bad, setBad] = useState<number | null>(null);
@@ -137,6 +139,10 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
     body = <SayItQ q={q} done={solved || reveal} onRight={right} />;
   } else if (q.type === "label" || q.type === "spot" || q.type === "ring" || q.type === "cylq") {
     body = <SciQ q={q} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
+  } else if (q.type === "steps") {
+    body = <StepsQ q={q} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
+  } else if (q.type === "spoterr") {
+    body = <SpotErrQ q={q} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
   } else if (q.type === "trace") {
     body = <TraceQ letter={q.letter} lang={lang} onRight={right} onWrong={() => wrong()} />;
   } else {
@@ -159,7 +165,7 @@ export default function QuestionView({ q, lang, onDone, autoSpeak = true }: Prop
       <div className={q.quran ? "mt-6 text-[1.35em]" : "mt-6"} style={q.quran ? QFONT : undefined}><NoEar.Provider value={!!q.quran}>{body}</NoEar.Provider></div>
       {(solved || reveal) && (
         <div className={`mt-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl p-5 ${solved ? "bg-ok/10" : "bg-orange/10"}`}>
-          <p className="text-lg">{solved ? L(lang, "أحسنت! 🌟", "Well done! 🌟") : L(lang, "هذه هي الإجابة الصحيحة. لنتابع.", "Here’s the right answer. Let’s keep going.")}{q.explain && <span className="mt-1 block text-base text-slate">{q.explain}</span>}</p>
+          <p className="text-lg">{solved ? (isQuiet() ? L(lang, "إجابة صحيحة ✓", "Correct ✓") : L(lang, "أحسنت! 🌟", "Well done! 🌟")) : L(lang, "هذه هي الإجابة الصحيحة. لنتابع.", "Here’s the right answer. Let’s keep going.")}{q.explain && <span className="mt-1 block text-base text-slate">{q.explain}</span>}</p>
           <button type="button" onClick={() => onDone(solved && tries === 0)} className="btn btn-ink !px-8 !py-3 text-lg">{L(lang, "التالي", "Next")}</button>
         </div>
       )}

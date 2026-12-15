@@ -73,7 +73,7 @@ export type Question =
   /* ---- mathematics (src/lessons/math): digits are shown as 0-9 like the Jordanian maths books ---- */
   | (QBase & { type: "tenframe"; target: number; emoji?: string })            // tap the frame to place exactly `target` counters
   | (QBase & { type: "numberline"; min: number; max: number; answer: number; start?: number; jump?: number }) // tap the right point; start+jump draws the hop
-  | (QBase & { type: "number"; answer: number; expr?: string; emoji?: string; n?: number; groups?: number[] }) // type the answer on a big keypad
+  | (QBase & { type: "number"; answer: number; expr?: string; emoji?: string; n?: number; groups?: number[]; signed?: boolean }) // type the answer on a big keypad
   | (QBase & { type: "compare"; a: number; b: number; emoji?: string; symbols?: boolean }) // which is more? (or > < = when symbols)
   | (QBase & { type: "blocks"; target: number })                              // build a number from tens rods and ones cubes
   | (QBase & { type: "bond"; whole: number; parts: [number, number]; hide: 0 | 1 | 2 }) // part-part-whole; hide 0 = the whole
@@ -127,6 +127,9 @@ export type Question =
   | (QBase & { type: "pop"; rounds: { q: string; say?: string; options: string[]; answer: number }[] }) // pop the bubble with the right answer
   | (QBase & { type: "spell"; lang: "ar" | "en"; words: { w: string; e?: string; say?: string; audio?: string }[] }) // tap the scattered letters in order
   | (QBase & { type: "sayit"; lang: "ar" | "en"; items: { t: string; e?: string; say?: string; audio?: string }[] }) // say it into the microphone
+  /* ---- grades 5–8 thinking questions (src/lessons/teen/TeenQ.tsx) ---- */
+  | (QBase & { type: "steps"; steps: { t: string; a: string; alt?: string[]; hint?: string; unit?: string }[]; given?: string[] }) // solve step by step: each step's answer is typed and checked, a wrong step is pointed at with its hint
+  | (QBase & { type: "spoterr"; lines: string[]; bad: number; fix: string[]; answer: number; why?: string }) // a worked solution with one wrong line: tap it, then choose the right line
   | (QBase & { type: "recite"; ayahs: { s: number; a: number; text: string }[]; hidden?: boolean }); // recite into the microphone; words light up as heard                 // tap coins into the purse to pay exactly `target` piastres
 
 /** One shot of a code-made animated video ("anim" step). The narration (say/audio) drives the timing. */
@@ -198,7 +201,9 @@ export type Step =
   /** the lesson film: the whole lesson explained as one story with its own places and cast (shown first, «فيديو الدرس») */
   | import("./life/LifeFilm").FilmStep;
 
-export type Lesson = { v: 1; lang: "ar" | "en"; objectives?: string[]; steps: Step[] };
+export type Lesson = { v: 1; lang: "ar" | "en"; objectives?: string[]; steps: Step[];
+  /** grades 5–8: exercises are not read aloud and right / wrong has no spoken praise (speak.ts setQuiet) */
+  quiet?: boolean; band?: "teen" };
 
 /** Every question in a lesson, keyed by id (used for spaced review). */
 export function allQuestions(l: Lesson): Question[] {

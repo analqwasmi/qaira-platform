@@ -5,7 +5,7 @@ import { MathText } from "./math/Frac";
 import type { Lesson, Question, Step } from "./schema";
 import { allQuestions, reviewable } from "./schema";
 import QuestionView, { SpeakButton } from "./Question";
-import { speak, stopSpeaking } from "./speak";
+import { speak, stopSpeaking, setQuiet, isQuiet } from "./speak";
 import AnimStep from "./AnimVideo";
 import { QuranStepView, qshow } from "./quran/Quran";
 import { LabStepView } from "./science/Labs";
@@ -81,6 +81,7 @@ export default function LessonPlayer({ lesson, onComplete, lessonKey }: { lesson
   const record = (q: Question, ok: boolean) => { if (!(q.id in firstRef.current)) firstRef.current = { ...firstRef.current, [q.id]: ok }; setFirst(firstRef.current); };
 
   useEffect(() => () => stopSpeaking(), []);
+  useEffect(() => { setQuiet(!!lesson.quiet); return () => setQuiet(false); }, [lesson.quiet]);
   useEffect(() => {
     try {
       if (!lessonKey) return;
@@ -196,6 +197,13 @@ const isWordCard = (t: string) => t.trim().split(/\s+/).filter((w) => /\p{L}/u.t
 
 /* the colour and picture of a task card, from the section it belongs to */
 const TASK_LOOK: [RegExp, string, string, string][] = [
+  /* grades 5–8 */
+  [/السؤال الكبير/, "#0f3d5e", "#e6f0f7", "❓"],
+  [/جرّب قبل|جرب قبل/, "#7c3aed", "#f1eafe", "🧪"],
+  [/المستوى الأساسي/, "#15803d", "#e8f6ec", "①"],
+  [/المستوى المتقدّم|المستوى المتقدم/, "#b45309", "#fff4e0", "②"],
+  [/التحدّي|التحدي/, "#b91c1c", "#fdecec", "③"],
+  [/أفكّر|أفكر|اكتشف الخطأ|أكتشف الخطأ/, "#1d4ed8", "#e8efff", "💡"],
   [/أستكشف|استكشف|explore/i, "#2f80ed", "#e8f1ff", "🔍"],
   [/أتعلّم|أتعلم|أطبّق|أطبق|learn/i, "#f2994a", "#fff2e6", "✏️"],
   [/أتحدّث|أتحدث|talk|speak/i, "#eb5c8c", "#ffe9f1", "🗣️"],
@@ -207,7 +215,7 @@ const TASK_LOOK: [RegExp, string, string, string][] = [
 function TaskCard({ s, lang, also }: { s: Extract<Step, { type: "say" }>; lang: "ar" | "en"; also?: string }) {
   const [, tone, bg, icon] = TASK_LOOK.find(([re]) => re.test(s.title ?? "")) ?? [/./, "#0f766e", "#e6f5f3", "📌"];
   const said = s.say ?? s.text;
-  useEffect(() => { speak(also ? `${said} ${also}` : said, lang, also ? undefined : s.audio); }, [s]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (!isQuiet()) speak(also ? `${said} ${also}` : said, lang, also ? undefined : s.audio); }, [s]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <div className="relative overflow-hidden rounded-[28px] p-5 shadow-[0_10px_30px_rgba(15,23,42,.08)] md:p-7" style={{ background: `linear-gradient(135deg, ${bg}, #ffffff 70%)`, boxShadow: `inset 0 0 0 2px ${tone}33` }}>
       <div className="pointer-events-none absolute -end-10 -top-10 h-40 w-40 rounded-full opacity-20" style={{ background: tone }} />
@@ -226,7 +234,7 @@ function TaskCard({ s, lang, also }: { s: Extract<Step, { type: "say" }>; lang: 
 }
 
 function SayStep({ s, lang, onNext }: { s: Extract<Step, { type: "say" }>; lang: "ar" | "en"; onNext: () => void }) {
-  useEffect(() => { speak(s.say ?? s.text, lang, s.audio); }, [s]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (!isQuiet()) speak(s.say ?? s.text, lang, s.audio); }, [s]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <div className="mx-auto max-w-3xl rounded-3xl border border-line bg-white p-8 md:p-12">
       {s.art ? <Art name={s.art} className="mx-auto aspect-[8/5] max-w-2xl overflow-hidden rounded-2xl" /> : s.image ? <img src={s.image} alt="" className="mx-auto max-h-72 rounded-2xl object-contain" /> : s.emoji ? <p className="text-center text-8xl">{s.emoji}</p> : null}

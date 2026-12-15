@@ -5,8 +5,9 @@
 import type { ReactNode } from "react";
 import { Person, type Crew, type Who } from "./People";
 
-export type SetName = "street" | "road" | "dash" | "home" | "class" | "park" | "shop";
-export const FLOOR: Record<SetName, number> = { street: 790, road: 700, dash: 900, home: 830, class: 830, park: 800, shop: 830 };
+import { Studio } from "./DocInsert";
+export type SetName = "street" | "road" | "dash" | "home" | "class" | "park" | "shop" | "studio";
+export const FLOOR: Record<SetName, number> = { street: 790, road: 700, dash: 900, home: 830, class: 830, park: 800, shop: 830, studio: 830 };
 
 /* ---------------------------------------------------------------- an Amman street in the morning */
 function Building({ x, w, h, tone, floors, t }: { x: number; w: number; h: number; tone: string; floors: number; t: number }) {
@@ -376,6 +377,7 @@ export function SetDefs() {
 }
 
 export function SetView({ name, t, riders, sign, children }: { name: SetName; t: number; riders?: { who: Who; seat: 0 | 1 | 2; talking?: boolean; crew?: Crew }[]; sign?: string; children?: ReactNode }) {
+  if (name === "studio") return <Studio t={t} />;
   if (name === "street") return <Street t={t} />;
   if (name === "road") return <Road t={t} riders={riders} sign={sign} />;
   if (name === "dash") return <Dash t={t}>{children}</Dash>;

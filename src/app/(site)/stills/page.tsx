@@ -1,0 +1,30 @@
+"use client";
+/* Checking page for the lesson films (not linked anywhere): every shot of a lesson's films as a still at time t.
+ *   /stills?b=g5ma-t1&l=u1-01-millions&t=6 */
+import { Suspense } from "react";
+import { useSearchParams } from "next/navigation";
+import { ShotStill } from "@/lessons/life/LifeFilm";
+import type { BookLesson } from "@/lessons/samples/Book";
+import { G5MA_T1 } from "@/lessons/samples/g5ma-t1";
+
+const BOOKS: Record<string, BookLesson[]> = { "g5ma-t1": G5MA_T1 };
+
+function Stills() {
+  const q = useSearchParams();
+  const book = BOOKS[q.get("b") ?? ""] ?? [];
+  const l = book.find((x) => x.slug === q.get("l")) ?? book[0];
+  const t = Number(q.get("t") ?? 8);
+  if (!l) return <p>no lesson</p>;
+  const films = l.lesson.steps.filter((s) => s.type === "film" || s.type === "life");
+  return (
+    <div className="grid grid-cols-2 gap-4 p-4" dir="rtl">
+      {films.flatMap((f) => (f.type === "film" || f.type === "life" ? f.shots.map((s, i) => (
+        <div key={`${f.type}-${i}`} data-shot={`${f.type}-${i + 1}`}>
+          <p className="text-xs">{f.type} {i + 1}</p>
+          <ShotStill s={{ ...s, crew: f.crew }} t={t} main={f.type === "film"} />
+        </div>
+      )) : []))}
+    </div>
+  );
+}
+export default function Page() { return <Suspense><Stills /></Suspense>; }
