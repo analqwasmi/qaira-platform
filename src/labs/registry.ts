@@ -166,6 +166,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g5-arabic-t2", format: "lesson", title: { ar: "العربيّة لغتي · الصف الخامس · الفصل الثاني", en: "Grade 5 Arabic · Term 2" }, subject: { ar: "لغة عربية", en: "Arabic" },
+    grades: { ar: "الصف الخامس", en: "Grade 5" }, minutes: 1100,
+    summary: { ar: "كتاب العربيّة لغتي للصفّ الخامس، الفصل الثاني، بأسلوب الصفوف العليا: في كلّ وحدة استماعٌ إلى نصّ يرويه الراوي مع وقفات أسئلة، وتحدّثٌ يسجّل فيه الطالب صوته ويقيّم حديثه بمعايير، وقراءةٌ للنصّ بخطّ واضح مشكول مع معاني المفردات وقياس سرعة القراءة، وكتابةٌ (إملاء وخطّ رقعة يكتب فيه الطالب بإصبعه، وورشة كتابة بفحص تلقائيّ ومعايير ونموذج)، وبناءٌ لغويّ مع ورشة إعراب يحدّد فيها الطالب موقع الكلمة وحالتها وعلامتها.", en: "Grade 5 Arabic, term 2, in the upper-grades style: narrated listening texts with question stops, speaking tasks recorded and self-assessed with a rubric, reading texts in clear vowelled Naskh with word meanings and a reading-speed stopwatch, spelling, Ruq'a handwriting by finger, a writing workshop with live checks, a rubric and a model, and an i'rab (parsing) workshop." },
+    objectives: [{ ar: "الاستماع والتحدّث والقراءة الواعية للقصص والشعر القصصيّ والنصوص", en: "Listening, speaking and reading stories, narrative poetry and texts" }, { ar: "الإملاء (ال التعريف، الألف، الهمزات) وخطّ الرقعة وكتابة المقالة والتلخيص والتقرير والقصّة", en: "Spelling, Ruq'a script and writing" }, { ar: "جمع المؤنّث السالم وجمع التكسير والمعرفة والنكرة والأعداد المفردة وإعرابها", en: "Plurals, definite and indefinite nouns, numbers, with i'rab" }],
+    sample: true,
+  },
+  {
     slug: "g8-islamic-t1", format: "lesson", title: { ar: "التربية الإسلامية · الصف الثامن · الفصل الأول", en: "Grade 8 Islamic Education · Term 1" }, subject: { ar: "تربية إسلامية", en: "Islamic Education" },
     grades: { ar: "الصف الثامن", en: "Grade 8" }, minutes: 1080,
     summary: { ar: "كتاب التربية الإسلامية للصف الثامن، الفصل الأول، بأسلوب الصفوف العليا: كلّ درس يبدأ بسؤال كبير، ثمّ «جرّب قبل أن تتعلّم»، ثمّ فيلم وثائقيّ يشرح كلّ نقاط الدرس كما في الكتاب (مع ذكر مواضع الآيات ومعانيها)، ثمّ فيلم «من حياتنا العمليّة»، ثمّ ثلاثة مستويات إتقان، ثمّ اختبار الدرس.", en: "Grade 8 Islamic education, term 1, in the upper-grades style: a big question, a try-first task, a documentary film covering every point of the book (verse references and meanings), a real-life film, three mastery levels and a quiz." },
