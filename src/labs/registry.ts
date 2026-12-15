@@ -145,6 +145,20 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g5-science-t1", format: "lesson", title: { ar: "العلوم · الصف الخامس · الفصل الأول", en: "Grade 5 Science · Term 1" }, subject: { ar: "علوم", en: "Science" },
+    grades: { ar: "الصف الخامس", en: "Grade 5" }, minutes: 900,
+    summary: { ar: "كتاب العلوم للصف الخامس، الفصل الأول، بأسلوب الصفوف العليا: كلّ درس يبدأ بسؤال كبير من واقع الأردنّ، ثمّ «جرّب قبل أن تتعلّم»، ثمّ فيلم وثائقيّ بصور حقيقيّة يشرح كلّ نقاط الدرس، ومختبر استقصاء يختار فيه الطالب فرضيّته ويغيّر المتغيّر ويقيس ويرسم النتائج ويستنتج، ثمّ فيلم «من حياتنا العمليّة» ومن يستعمل الدرس في عمله، ثمّ ثلاثة مستويات إتقان، ثمّ اختبار الدرس.", en: "Grade 5 science, term 1, in the upper-grades style: a big real-world question, a try-first task, a documentary film with real photos, an investigation lab (hypothesis, change a variable, measure, graph, conclude), a real-life film with careers, three mastery levels and a quiz." },
+    objectives: [{ ar: "النظام البيئيّ وتغيّراته، وتصنيف الكائنات الحيّة", en: "Ecosystems and change; classifying living things" }, { ar: "الموارد الطبيعيّة ومصادر الطاقة، والعناصر والمركّبات", en: "Natural resources and energy; elements and compounds" }, { ar: "الضوء والصوت وخصائصهما", en: "Light and sound" }],
+    sample: true,
+  },
+  {
+    slug: "g5-science-t2", format: "lesson", title: { ar: "العلوم · الصف الخامس · الفصل الثاني", en: "Grade 5 Science · Term 2" }, subject: { ar: "علوم", en: "Science" },
+    grades: { ar: "الصف الخامس", en: "Grade 5" }, minutes: 900,
+    summary: { ar: "كتاب العلوم للصف الخامس، الفصل الثاني، بأسلوب الصفوف العليا: كلّ درس يبدأ بسؤال كبير من واقع الأردنّ، ثمّ «جرّب قبل أن تتعلّم»، ثمّ فيلم وثائقيّ بصور حقيقيّة يشرح كلّ نقاط الدرس، ومختبر استقصاء يختار فيه الطالب فرضيّته ويغيّر المتغيّر ويقيس ويرسم النتائج ويستنتج، ثمّ فيلم «من حياتنا العمليّة» ومن يستعمل الدرس في عمله، ثمّ ثلاثة مستويات إتقان، ثمّ اختبار الدرس.", en: "Grade 5 science, term 2, in the upper-grades style: a big real-world question, a try-first task, a documentary film with real photos, an investigation lab (hypothesis, change a variable, measure, graph, conclude), a real-life film with careers, three mastery levels and a quiz." },
+    objectives: [{ ar: "الغذاء والصحّة، وأجهزة جسم الإنسان", en: "Food and health; human body systems" }, { ar: "المادّة وخصائصها وتحوّلاتها، والحركة والطاقة", en: "Matter and its changes; motion and energy" }, { ar: "الأرض ومكوّناتها والأرصاد الجوّيّة", en: "The Earth and weather" }],
+    sample: true,
+  },
+  {
     slug: "g4-math-t1", format: "lesson", title: { ar: "الرياضيات · الصف الرابع · الفصل الأول", en: "Grade 4 Maths · Term 1" }, subject: { ar: "رياضيات", en: "Maths" },
     grades: { ar: "الصف الرابع", en: "Grade 4" }, minutes: 900,
     summary: { ar: "كتاب الرياضيات للصف الرابع، الفصل الأول، بالترتيب: الأعداد ضمن 999999 وجمعها وطرحها، والضرب، والقسمة، وخصائص الأعداد (قابليّة القسمة والعوامل والأعداد الأوّليّة)، والهندسة. أدوات باليد: يسحب الطفل أرقام العدد إلى لوحة منازل من ستّ خانات، ويجمع ويطرح ويضرب عموديّاً، ويقسم قسمة طويلة خطوة خطوة، ويرتّب المصفوفات ليجد العوامل، ويدير ذراع المنقلة بإصبعه ليرسم زاوية بقياس محدّد، ويلمس مربّعات الشبكة ليكمل شكلاً متماثلاً أو يرسم انعكاسه، وكلّ درس بفيديو من QAIRA.", en: "The Grade 4 maths book, term 1, in order: numbers to 999,999 with addition and subtraction, multiplication, division, number properties (divisibility, factors, primes) and geometry. Hands-on tools: drag digits onto a six-place chart, add, subtract and multiply in columns, long-divide step by step, arrange arrays to find factors, turn a protractor arm by hand to draw an exact angle, and tap grid squares to complete a symmetric shape or draw a reflection, with a QAIRA-made video per lesson (Arabic only)." },

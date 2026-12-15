@@ -11,7 +11,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../.."))
 DIR = os.path.join(ROOT, "public/lessons/photos")
 CRED = os.path.join(DIR, "credits.json")
 API = "https://commons.wikimedia.org/w/api.php"
-UA = "qaira-lesson-builder/1.0 (educational; contact via site)"
+UA = "QairaLessonBuilder/1.0 (https://qaira-platform.vercel.app/)"
 
 
 def get(url):
@@ -93,9 +93,65 @@ def sheet(names):
     print("/tmp/sheet.jpg")
 
 
+# ---------------------------------------------------------------- the same without the API (when it answers "too many requests")
+WEB = "https://commons.wikimedia.org/wiki/"
+
+
+def _page(title):
+    import html as H
+    return H.unescape(get(WEB + urllib.parse.quote(title.replace(" ", "_"))).decode("utf8", "replace"))
+
+
+def webcat(c, n=40):
+    """files of a category read from its web page: one line per JPEG, with its size"""
+    s = _page(c[2:] if c.startswith("G:") else "Category:" + c.replace("Category:", ""))   # G:Ursus maritimus = a gallery page
+    seen = []
+    for f, w, h in re.findall(r'<a href="/wiki/(File:[^"]+)" class="mw-file-description"[^>]*><img[^>]*data-file-width="(\d+)" data-file-height="(\d+)"', s):
+        f = urllib.parse.unquote(f).replace("_", " ")
+        if f not in [x[0] for x in seen] and f.lower().endswith((".jpg", ".jpeg")): seen.append((f, w, h))
+    for f, w, h in seen[:n]: print(f"{w}x{h}  {f}")
+    return seen[:n]
+
+
+def upload_url(title, w=None):
+    import hashlib
+    n = title.replace("File:", "").replace(" ", "_")
+    h = hashlib.md5(n.encode()).hexdigest()
+    q = urllib.parse.quote(n)
+    base = "https://upload.wikimedia.org/wikipedia/commons/"
+    return f"{base}thumb/{h[0]}/{h[:2]}/{q}/{w}px-{q}" if w else f"{base}{h[0]}/{h[:2]}/{q}"
+
+
+def webfetch(name, title):
+    """fetch a file and its credit from the web pages (no API)"""
+    import time
+    from PIL import Image
+    s = _page(title if title.startswith("File:") else "File:" + title)
+    m = re.search(r'id="fileinfotpl_aut"[^>]*>.*?</td>\s*<td[^>]*>(.*?)</td>', s, re.S)
+    artist = clean(re.sub(r"<style.*?</style>", "", m.group(1), flags=re.S))[:60] if m else ""
+    lic = (re.findall(r'class="licensetpl_short"[^>]*>(.*?)<', s) or [""])[0].strip()
+    m = re.search(r'data-file-width="(\d+)"', s)
+    for url in [upload_url(title, 1280), upload_url(title)]:
+        for k in range(3):
+            data = get(url)
+            if data[:2] == b"\xff\xd8" or data[:4] == b"\x89PNG": break
+            time.sleep(2 + 3 * k)
+        else: continue
+        break
+    im = Image.open(io.BytesIO(data)).convert("RGB")
+    if im.width > 1600: im = im.resize((1600, round(im.height * 1600 / im.width)), Image.LANCZOS)
+    im.save(os.path.join(DIR, name + ".jpg"), quality=82)
+    cred = json.load(open(CRED)) if os.path.exists(CRED) else {}
+    cred[name] = dict(credit=f"{artist or 'Wikimedia Commons'} · {lic} · Wikimedia Commons".replace(" ·  ·", " ·").strip(" ·"), source=WEB + urllib.parse.quote(title.replace(" ", "_")), title=title)
+    json.dump(cred, open(CRED, "w"), ensure_ascii=False, indent=1, sort_keys=True)
+    print(name, im.size, cred[name]["credit"])
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[0] == "search": search(a[1], int(a[2]) if len(a) > 2 else 12)
     elif a[0] == "cat": cat(a[1], int(a[2]) if len(a) > 2 else 30)
     elif a[0] == "get": fetch(a[1], a[2])
     elif a[0] == "sheet": sheet(a[1:])
+    elif a[0] == "webcat": webcat(a[1], int(a[2]) if len(a) > 2 else 40)
+    elif a[0] == "webget": webfetch(a[1], a[2])

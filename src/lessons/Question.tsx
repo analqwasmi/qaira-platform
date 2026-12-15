@@ -4,6 +4,7 @@ import { createContext, useContext, useEffect, useMemo, useRef, useState } from 
 import type { Question, Choice } from "./schema";
 import { speak, chime, feedback, isQuiet } from "./speak";
 import { StepsQ, SpotErrQ, CPlotQ } from "./teen/TeenQ";
+import { InquiryQ } from "./teen/Inquiry";
 import { PlotBox } from "./teen/Plot";
 import { freeScroll, holdScroll } from "./noScroll";
 import { mathBody, Blocks, CubeTrain, Chart } from "./math/MathQ";
@@ -144,6 +145,8 @@ export default function QuestionView({ q, lang, onDone, autoSpeak: auto }: Props
     body = <StepsQ q={q} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
   } else if (q.type === "cplot") {
     body = <CPlotQ q={q} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
+  } else if (q.type === "inquiry") {
+    body = <InquiryQ q={q} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
   } else if (q.type === "spoterr") {
     body = <SpotErrQ q={q} done={solved || reveal} onRight={right} onWrong={() => wrong()} />;
   } else if (q.type === "trace") {

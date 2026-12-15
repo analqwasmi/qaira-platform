@@ -18,7 +18,9 @@ export function Over({ x, y, w, h, className, style, children }: { x: number; y:
  *  and every fraction (2/3, 2 1/4) is kept left to right as written, so a right-to-left line never shows it backwards, and a sign standing alone (> أكبرُ
  *  من) is never mirrored. The spaces around a run stay outside it. */
 const N = "√?(?:[0-9]+\\s+(?=[0-9]+/[0-9]))?[0-9□]*[0-9][0-9□]*(?:[.,][0-9]+)*[²³]?[%°]?";   // √16 and 3² stay one piece; a mixed number (2 1/4) keeps its whole part; a missing digit is a box (12□9)
-const VAR = "(?<![a-zA-Z])[a-zA-Z](?![a-zA-Z])[²³]?°?";   // a one-letter variable (x + 3 = 8)
+const VAR = "(?<![a-zA-Z₀-₉])[a-zA-Z](?![a-zA-Z₀-₉])[²³]?°?";   // a one-letter variable (x + 3 = 8)
+// a chemical formula (H₂O, NaCl, Fe₂O₃, CO₂) is one piece: its letters taken one by one showed H₂O as O₂H
+const FORM = "(?<![a-zA-Z])(?:[A-Z][a-z]?[₀-₉]*){2,}(?![a-zA-Z])|(?<![a-zA-Z])[A-Z][a-z]?[₀-₉]+";
 const U1 = "\\s*(?:km|dm|cm|mm|min|mL|m|kg|g|ton|L|h|s|day|year)[²³]?(?![a-zA-Z])";
 // 3 kg = 3000 g stays one run, and so does a compound measure (2 kg 84 g, 3 h, 4 min): it showed as 84 g 2 kg
 const UNIT = `(?:${U1}(?:,?\\s+${N}${U1})*)?`;
@@ -31,7 +33,7 @@ const OPD = `(?:${TIME}|${N}(?:[a-z](?![a-zA-Z]))?${UNIT}|${AMPM}|□|${VAR}|[?�
 // × 4 = 12); after a word (العلبة = 10 أقلام, 9 مئات + 4 مئات, أيُّ عددٍ ÷ 1) it stays a sign of its own
 // an ordered pair (3, 5) / (x, y) is one piece too (it showed as (5 ,3))
 const PAIR = "\\((?:[0-9]+|[a-zA-Z])\\s*,\\s*(?:[0-9]+|[a-zA-Z])\\)";
-const RUN = new RegExp(`(${PAIR}|(?:(?<=^\\s*)[−+×÷≈=]\\s*)?${OPD}(?:\\s*[-−+×÷=<>≠≈○؟?/→]\\s*(?:${OPD}|\\?|؟|…))*|[<>=≠≈](?=\\s|$))`);
+const RUN = new RegExp(`(${FORM}|${PAIR}|(?:(?<=^\\s*)[−+×÷≈=]\\s*)?${OPD}(?:\\s*[-−+×÷=<>≠≈○؟?/→]\\s*(?:${OPD}|\\?|؟|…))*|[<>=≠≈](?=\\s|$))`);
 /** English in an Arabic line (the English lessons): every run of English words, with its apostrophes, hyphens and
  *  end mark (I'm from Jordan. / on Tuesdays at 9 o'clock), is kept left to right as one piece. Used only when the line
  *  has real English (two words in a row), so a maths line (3 kg = 3000 g, x + 3) keeps the runs above. */

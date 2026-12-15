@@ -18,6 +18,7 @@ import { G5Insert3, G5_KINDS3, type G5Prop3 } from "./G5Insert3";
 import { G5Insert6, G5_KINDS6, type G5Prop6 } from "./G5Insert6";
 import { G5Insert7, G5_KINDS7, type G5Prop7 } from "./G5Insert7";
 import { G5Insert8, G5_KINDS8, type G5Prop8 } from "./G5Insert8";
+import { TeenSci, TSCI_KINDS, type TSciProp } from "./TeenSci";
 import { G5Insert4, G5_KINDS4, type G5Prop4 } from "./G5Insert4";
 import { G5Insert5, G5_KINDS5, type G5Prop5 } from "./G5Insert5";
 import { Person, heightOf, nameOf, EN_NAMES_B, EN_NAMES_C, type Crew, type Pose, type Who } from "./People";
@@ -92,6 +93,8 @@ export type LifeProp = { kind: "odo"; from: number; to: number; labels?: boolean
   | G5Prop7
   /** grades 5–8 statistics: dot plots, bar and line graphs, spinners, the mean as levelling, the median by crossing out (life/G5Insert8.tsx) */
   | G5Prop8
+  /** grades 5–8 science: photo rows, nested levels, flows and cycles, classification trees, labelled photos, glossary cards (life/TeenSci.tsx) */
+  | TSciProp
   /** grades 5–8 decimals: decimal place-value chart, decimal column sums, rounding, hundred grid (life/G5Insert4.tsx) */
   | G5Prop4
   /** grades 5–8 algebra: algebra tiles and the equation mat, bar models (life/G5Insert5.tsx) */
@@ -244,6 +247,7 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
       {p && G5_KINDS6.includes(p.kind) && <G5Insert6 p={p as G5Prop6} t={t} dur={dur} />}
       {p && G5_KINDS7.includes(p.kind) && <G5Insert7 p={p as G5Prop7} t={t} dur={dur} />}
       {p && G5_KINDS8.includes(p.kind) && <G5Insert8 p={p as G5Prop8} t={t} dur={dur} />}
+      {p && TSCI_KINDS.includes(p.kind) && <TeenSci p={p as TSciProp} t={t} dur={dur} />}
       {p && G5_KINDS4.includes(p.kind) && <G5Insert4 p={p as G5Prop4} t={t} dur={dur} />}
       {p && G5_KINDS5.includes(p.kind) && <G5Insert5 p={p as G5Prop5} t={t} dur={dur} />}
       {p && SCI_KINDS.includes(p.kind) && <SciInsert p={p as SciProp} t={t} dur={dur} />}
