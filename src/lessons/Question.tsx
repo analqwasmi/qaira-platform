@@ -108,7 +108,7 @@ export default function QuestionView({ q, lang, onDone, autoSpeak: auto }: Props
         {q.type === "fill" && (
           <p className={q.quran ? "text-center text-[2.2rem] leading-[2.3]" : "text-center text-3xl leading-relaxed"} style={q.quran ? QFONT : undefined}>
             {q.sentence.split("___").map((part, i, arr) => (
-              <span key={i}>{part}{i < arr.length - 1 && <span className={`mx-2 inline-block min-w-16 border-b-2 ${solved || reveal ? "border-ok text-ok" : "border-ink"}`}>{solved || reveal ? q.options[q.answer] : " "}</span>}</span>
+              <span key={i}>{part}{i < arr.length - 1 && <span className={`mx-2 inline-block min-w-16 border-b-2 ${solved || reveal ? "border-ok text-ok" : "border-ink"}`}>{solved || reveal ? ((arr.length > 2 && q.options[q.answer].split(" · ").length === arr.length - 1) ? q.options[q.answer].split(" · ")[i] : q.options[q.answer]) : " "}</span>}</span>
             ))}
           </p>
         )}
