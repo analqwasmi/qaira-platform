@@ -1,0 +1,860 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Names nine places in a school",
+  "Forms the Present Continuous in affirmative, negative and questions with the right spelling",
+  "Uses the Present Continuous for actions now and temporary situations"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "الآنَ، في هذه اللحظة، أنت تقرأُ هذه الجملة! بالإنجليزيّة: You're reading this sentence right now. هذا هو الزمنُ المستمرّ.",
+   "emoji": "⏱️"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Look! The students ___ football.",
+    "options": [
+     {
+      "text": "are playing"
+     },
+     {
+      "text": "play"
+     },
+     {
+      "text": "plays"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u4l1-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦What's happening now?⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "الوحدةُ الرابعة: ⁦School life⁩، الحياةُ في المدرسة. نبدأُ بأماكنِ المدرسة، ثمّ بالمضارعِ المستمرّ.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦School life⁩",
+      "kick": "⁦Unit 4⁩",
+      "sub": "⁦Present Continuous⁩"
+     },
+     "id": "fm-g8-english-t1-u4-01-school-places-present-continuous-01"
+    },
+    {
+     "set": "studio",
+     "say": "أماكنُ في المدرسة: أيُّها تذهبُ إليه كلَّ يوم؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🎨",
+        "w": "art room",
+        "m": "غرفةُ الفنّ"
+       },
+       {
+        "e": "🍽️",
+        "w": "canteen",
+        "m": "المقصف"
+       },
+       {
+        "e": "💻",
+        "w": "computer room",
+        "m": "مختبرُ الحاسوب"
+       },
+       {
+        "e": "🏀",
+        "w": "gym",
+        "m": "الصالةُ الرياضيّة"
+       },
+       {
+        "e": "🚪",
+        "w": "hallway",
+        "m": "الممرّ"
+       },
+       {
+        "e": "📚",
+        "w": "library",
+        "m": "المكتبة"
+       },
+       {
+        "e": "⚽",
+        "w": "playing fields",
+        "m": "الملاعب"
+       },
+       {
+        "e": "🧪",
+        "w": "science lab",
+        "m": "مختبرُ العلوم"
+       },
+       {
+        "e": "☕",
+        "w": "staffroom",
+        "m": "غرفةُ المعلّمين"
+       }
+      ],
+      "title": "School places"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Where do teachers sit and work between lessons?",
+      "options": [
+       {
+        "text": "the staffroom"
+       },
+       {
+        "text": "the canteen"
+       },
+       {
+        "text": "the gym"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u4l1-film2"
+     },
+     "id": "fm-g8-english-t1-u4-01-school-places-present-continuous-02"
+    },
+    {
+     "set": "studio",
+     "say": "في الممرّ: عمر ينتظرُ صديقَه، فيمرُّ رائد.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "🧑",
+        "t": "Hi Omar. What are you doing in the hallway? Basketball practice is starting in the gym now.",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "I'm not going to basketball practice today. I'm doing a science project with Laith and Malek, so we're staying in the library at lunchtime."
+       },
+       {
+        "e": "🧑",
+        "t": "With Malek? He's sitting in the staffroom with Mrs Alwakil. He's not feeling very well. He's waiting for his mum.",
+        "r": true
+       }
+      ],
+      "title": "In the hallway"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Where is Malek now?",
+      "options": [
+       {
+        "text": "in the staffroom"
+       },
+       {
+        "text": "in the gym"
+       },
+       {
+        "text": "in the library"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u4l1-film3"
+     },
+     "id": "fm-g8-english-t1-u4-01-school-places-present-continuous-03"
+    },
+    {
+     "set": "studio",
+     "say": "وفي المكتبة مع ليث.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "Laith? I'm back. Malek isn't coming. He's going home."
+       },
+       {
+        "e": "🧒",
+        "t": "OK. We can't use the computers because the Grade 7 class are using them. But I'm finding out lots of information in this book.",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "Great! Are you writing it down?"
+       },
+       {
+        "e": "🧒",
+        "t": "Yes, I'm making notes in my notebook.",
+        "r": true
+       }
+      ],
+      "title": "In the library"
+     },
+     "id": "fm-g8-english-t1-u4-01-school-places-present-continuous-04"
+    },
+    {
+     "set": "studio",
+     "say": "المضارعُ المستمرّ: ⁦am⁩ أو ⁦is⁩ أو ⁦are⁩، ثمّ الفعلُ مع ⁦ing.⁩ نستعملُه لما يحدثُ الآن.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "I'm having lunch at the moment.",
+        "hl": [
+         "'m having"
+        ],
+        "m": "+",
+        "e": "🥪"
+       },
+       {
+        "t": "He isn't coming.",
+        "hl": [
+         "isn't coming"
+        ],
+        "m": "−",
+        "e": "🚫"
+       },
+       {
+        "t": "Are you doing your homework? Yes, I am.",
+        "hl": [
+         "Are",
+         "doing"
+        ],
+        "m": "?",
+        "e": "📒"
+       },
+       {
+        "t": "Where is she going?",
+        "hl": [
+         "is",
+         "going"
+        ],
+        "m": "Wh-?",
+        "e": "❓"
+       }
+      ],
+      "title": "Present Continuous"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "They ___ games now.",
+      "options": [
+       {
+        "text": "are playing"
+       },
+       {
+        "text": "is playing"
+       },
+       {
+        "text": "playing"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u4l1-film4"
+     },
+     "id": "fm-g8-english-t1-u4-01-school-places-present-continuous-05"
+    },
+    {
+     "set": "studio",
+     "say": "قواعدُ التهجئة: نضيفُ ⁦ing⁩، ونحذفُ ⁦e⁩ في آخرِ الفعل، ونضاعفُ الحرفَ الأخيرَ بعدَ حرفِ علّةٍ قصيرٍ واحد.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "vform",
+      "items": [
+       {
+        "a": "do",
+        "b": "doing",
+        "e": "➕"
+       },
+       {
+        "a": "write",
+        "b": "writing",
+        "e": "✂️",
+        "tag": "/e/"
+       },
+       {
+        "a": "swim",
+        "b": "swimming",
+        "e": "✖️2",
+        "tag": "/m/"
+       },
+       {
+        "a": "sit",
+        "b": "sitting",
+        "e": "✖️2",
+        "tag": "/t/"
+       },
+       {
+        "a": "make",
+        "b": "making",
+        "e": "✂️",
+        "tag": "/e/"
+       }
+      ],
+      "title": "Spelling"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "run → ?",
+      "options": [
+       {
+        "text": "running"
+       },
+       {
+        "text": "runing"
+       },
+       {
+        "text": "runeing"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u4l1-film5"
+     },
+     "id": "fm-g8-english-t1-u4-01-school-places-present-continuous-06"
+    },
+    {
+     "set": "studio",
+     "say": "ومن الانتباه: المستمرُّ أيضاً لموقفٍ مؤقّت، لا يحدثُ بالضبطِ لحظةَ الكلام، مثل: ⁦I'm doing some new subjects this term.⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "then",
+      "a": "Now 🔴",
+      "b": "Temporary ⏳",
+      "items": [
+       {
+        "e": "🏃",
+        "t": "We're leaving right now. Do you want to come?",
+        "k": 0
+       },
+       {
+        "e": "🍳",
+        "t": "I can't talk now. I'm having breakfast.",
+        "k": 0
+       },
+       {
+        "e": "🇬🇧",
+        "t": "I'm learning English at school this year.",
+        "k": 1
+       },
+       {
+        "e": "📖",
+        "t": "I'm reading a great book this month.",
+        "k": 1
+       }
+      ],
+      "title": "Watch out!"
+     },
+     "id": "fm-g8-english-t1-u4-01-school-places-present-continuous-07"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: شو بيصير بالصف؟",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "⁦Look around. What's happening in our classroom?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👀",
+      "t": "⁦What's happening?⁩"
+     },
+     "id": "lf-g8-english-t1-u4-01-school-places-present-continuous-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "⁦I'm doing an exercise. Hamza is reading a book.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📘",
+      "t": "⁦is reading⁩"
+     },
+     "id": "lf-g8-english-t1-u4-01-school-places-present-continuous-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦A few students are talking … and they aren't listening! 😄⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦point⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💬",
+      "t": "⁦are talking⁩"
+     },
+     "id": "lf-g8-english-t1-u4-01-school-places-present-continuous-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "⁦And this term, what are you learning?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⏳",
+      "t": "⁦this term⁩"
+     },
+     "id": "lf-g8-english-t1-u4-01-school-places-present-continuous-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "⁦This term I'm learning to play chess in the club.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "«I'm learning chess this term» is …",
+      "options": [
+       {
+        "text": "a temporary situation"
+       },
+       {
+        "text": "happening right now only"
+       },
+       {
+        "text": "a fact forever"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u4l1-life6"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "id": "lf-g8-english-t1-u4-01-school-places-present-continuous-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بيوصف اللي بيصير لحظة بلحظة بشغله؟ المعلّق الرياضي: ⁦He's running, he's shooting!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/radio-studio.jpg",
+      "cap": "المعلّقُ الرياضيّ",
+      "credit": "Infrogmation of New Orleans · CC BY-SA 4.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t1-u4-01-school-places-present-continuous-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the place and the activity.",
+    "pairs": [
+     [
+      "gym",
+      "play basketball"
+     ],
+     [
+      "library",
+      "read and do projects"
+     ],
+     [
+      "canteen",
+      "have lunch"
+     ],
+     [
+      "science lab",
+      "do experiments"
+     ],
+     [
+      "staffroom",
+      "teachers sit and work"
+     ],
+     [
+      "computer room",
+      "use computers"
+     ]
+    ],
+    "id": "g8en1-u4l1-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Omar is going to basketball practice.",
+    "answer": false,
+    "id": "g8en1-u4l1-a8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "The Grade 7 class are using the computers.",
+    "answer": true,
+    "id": "g8en1-u4l1-a9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Laith is making notes in his notebook.",
+    "answer": true,
+    "id": "g8en1-u4l1-a10"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "Complete with the Present Continuous (affirmative or negative)."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Omar and Raed ___ (talk) in the staffroom.",
+    "options": [
+     "aren't talking",
+     "isn't talking",
+     "don't talk"
+    ],
+    "answer": 0,
+    "id": "g8en1-u4l1-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Malek ___ (feel) well.",
+    "options": [
+     "isn't feeling",
+     "aren't feeling",
+     "doesn't feeling"
+    ],
+    "answer": 0,
+    "id": "g8en1-u4l1-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Laith ___ (find out) information.",
+    "options": [
+     "is finding out",
+     "are finding out",
+     "finding out"
+    ],
+    "answer": 0,
+    "id": "g8en1-u4l1-b13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "Omar ___ (do) a project.",
+    "options": [
+     "is doing",
+     "does",
+     "are doing"
+    ],
+    "answer": 0,
+    "id": "g8en1-u4l1-b14"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "The Grade 7 students ___ (use) the computers.",
+    "options": [
+     "are using",
+     "is using",
+     "uses"
+    ],
+    "answer": 0,
+    "id": "g8en1-u4l1-b15"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "Now or a temporary situation?",
+    "bins": [
+     {
+      "t": "Now 🔴"
+     },
+     {
+      "t": "Temporary ⏳"
+     }
+    ],
+    "items": [
+     {
+      "t": "We're leaving right now.",
+      "b": 0
+     },
+     {
+      "t": "I can't talk now. I'm having breakfast.",
+      "b": 0
+     },
+     {
+      "t": "I'm learning English at school this year.",
+      "b": 1
+     },
+     {
+      "t": "I'm doing some new subjects this term.",
+      "b": 1
+     }
+    ],
+    "id": "g8en1-u4l1-b16"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Write five sentences about people in your classroom now. Use: do an exercise, play a game, read, sit on chairs, talk.",
+    "rubric": [
+     "I'm …",
+     "One person …",
+     "A few students …",
+     "Our teacher …",
+     "A lot of students …"
+    ],
+    "review": false,
+    "min": 30,
+    "checks": [
+     {
+      "t": "am/is/are + -ing",
+      "re": "\\b(am|is|are|'m|'s|'re)\\s+(not\\s+)?\\w+ing\\b"
+     }
+    ],
+    "sample": "I'm doing an exercise now. One person is reading a book. A few students aren't playing a game. Our teacher is talking. A lot of students are sitting on chairs.",
+    "id": "g8en1-u4l1-c17"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Answer: What TV shows are you watching at the moment? Are you doing any after-school activities this term?",
+    "rubric": [
+     "two answers"
+    ],
+    "review": false,
+    "min": 15,
+    "sample": "I'm watching a nature show about the sea. This term I'm doing a football club after school.",
+    "id": "g8en1-u4l1-c18"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "She ___ (write) a letter now.",
+     "options": [
+      {
+       "text": "is writing"
+      },
+      {
+       "text": "is writeing"
+      },
+      {
+       "text": "writes"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u4l1-q19"
+    },
+    {
+     "type": "choice",
+     "prompt": "___ you listening?",
+     "options": [
+      {
+       "text": "Are"
+      },
+      {
+       "text": "Is"
+      },
+      {
+       "text": "Do"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u4l1-q20"
+    },
+    {
+     "type": "choice",
+     "prompt": "We play basketball in the …",
+     "options": [
+      {
+       "text": "gym"
+      },
+      {
+       "text": "staffroom"
+      },
+      {
+       "text": "library"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u4l1-q21"
+    }
+   ]
+  }
+ ]
+}

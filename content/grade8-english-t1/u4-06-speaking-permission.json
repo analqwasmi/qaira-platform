@@ -1,0 +1,694 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Asks for permission politely with Can I, Could I and Is it OK if I",
+  "Says yes politely",
+  "Says no politely and gives a reason"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "تحتاجُ آلةً حاسبةً من صديقك، أو تريدُ أن تفتحَ النافذةَ في الصفّ. كيف تستأذنُ بأدب؟ وكيف ترفضُ بلطف؟",
+   "emoji": "🙋"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "A polite way to ask:",
+    "options": [
+     {
+      "text": "Could I borrow your ruler?"
+     },
+     {
+      "text": "Give me your ruler."
+     },
+     {
+      "text": "Ruler, now!"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en1-u4l6-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦Can I borrow⁩ …?",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "درسُ محادثة: نطلبُ الإذن، ونقبل، ونرفضُ مع ذكرِ السبب.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Asking for permission⁩",
+      "kick": "⁦Lesson 6A⁩",
+      "sub": "⁦Speaking⁩"
+     },
+     "id": "fm-g8-english-t1-u4-06-speaking-permission-01"
+    },
+    {
+     "set": "studio",
+     "say": "في المكتبة: منى تجلسُ قربَ صديقتِها ندى وتستعيرُ منها أشياء. (هنا الحوارُ مختصر، والتسجيلُ الكاملُ مع معلّمِك)",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "Hi, is anyone sitting here?"
+       },
+       {
+        "e": "👩",
+        "t": "Hi, Muna. No … That's all my stuff. Sorry.",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "Thanks. Can I borrow your …, please?"
+       },
+       {
+        "e": "👩",
+        "t": "Yes, of course. Here you are.",
+        "r": true
+       }
+      ],
+      "title": "In the library"
+     },
+     "id": "fm-g8-english-t1-u4-06-speaking-permission-02"
+    },
+    {
+     "set": "studio",
+     "say": "ثمّ تطلبُ آلتَها الحاسبة: آلةُ منى في البيت، وندى عندها واجبُ فيزياء.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "Nada, could I borrow your calculator? Mine is at home."
+       },
+       {
+        "e": "👩",
+        "t": "Yes, sure. But I have Physics homework today, so I need it soon. There are apps, you know … for your phone.",
+        "r": true
+       },
+       {
+        "e": "👧",
+        "t": "I know, but I don't have one. Just one more thing … Is it OK if I use your …?"
+       },
+       {
+        "e": "👩",
+        "t": "No, sorry, you can't. I'm using it at the moment. OK?",
+        "r": true
+       }
+      ],
+      "title": "One more thing …"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Why does Nada say no to the last thing?",
+      "options": [
+       {
+        "text": "She's using it at the moment."
+       },
+       {
+        "text": "She doesn't have one."
+       },
+       {
+        "text": "It's at home."
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u4l6-film2"
+     },
+     "id": "fm-g8-english-t1-u4-06-speaking-permission-03"
+    },
+    {
+     "set": "studio",
+     "say": "صندوقُ المحادثة: نطلب.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦Can I borrow your phone, please?⁩",
+       "⁦Could I borrow your calculator?⁩",
+       "⁦Is it OK if I use your ruler?⁩"
+      ],
+      "title": "⁦Asking for permission⁩"
+     },
+     "id": "fm-g8-english-t1-u4-06-speaking-permission-04"
+    },
+    {
+     "set": "studio",
+     "say": "ونجيبُ بنعم، أو بلا مع ذكرِ السبب.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "split",
+      "a": {
+       "h": "⁦Saying yes⁩",
+       "lines": [
+        "⁦Yes, of course.⁩",
+        "⁦Yes, sure. Here you are.⁩",
+        "⁦Yes, that's fine.⁩",
+        "⁦That's no problem.⁩"
+       ]
+      },
+      "b": {
+       "h": "⁦Saying no + a reason⁩",
+       "lines": [
+        "⁦No, sorry. (I don't have one.)⁩",
+        "⁦I'm sorry, you can't. (I'm using it now.)⁩"
+       ]
+      },
+      "title": "⁦Answering⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "A polite «no»:",
+      "options": [
+       {
+        "text": "I'm sorry, you can't. I'm using it now."
+       },
+       {
+        "text": "No."
+       },
+       {
+        "text": "Never!"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u4l6-film3"
+     },
+     "id": "fm-g8-english-t1-u4-06-speaking-permission-05"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: بالصف",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "⁦Excuse me, Miss. Is it OK if I open the window?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🪟",
+      "t": "⁦Is it OK if …?⁩"
+     },
+     "id": "lf-g8-english-t1-u4-06-speaking-permission-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "⁦Yes, that's fine. It's hot today.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "✅",
+      "t": "⁦Yes, that's fine⁩"
+     },
+     "id": "lf-g8-english-t1-u4-06-speaking-permission-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦Could I borrow your highlighter, Sami?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🖍️",
+      "t": "⁦Could I …?⁩"
+     },
+     "id": "lf-g8-english-t1-u4-06-speaking-permission-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "⁦I'm sorry, you can't. I'm using it now. But you can use my pencil.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦point⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🙅",
+      "t": "⁦a reason⁩"
+     },
+     "id": "lf-g8-english-t1-u4-06-speaking-permission-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦That's no problem. Thanks!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "«Yes, sure. ___ are.»",
+      "options": [
+       {
+        "text": "Here you"
+       },
+       {
+        "text": "There you"
+       },
+       {
+        "text": "Here we"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en1-u4l6-life4"
+     },
+     "cam": "two",
+     "at": 375.0,
+     "id": "lf-g8-english-t1-u4-06-speaking-permission-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بيعير الكتب للناس بشغله؟ أمين المكتبة: ⁦Yes, of course. Here you are.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/amman-library.jpg",
+      "cap": "أمينُ المكتبة",
+      "credit": "Freedom's Falcon · CC BY-SA 3.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t1-u4-06-speaking-permission-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "Asking, yes or no?",
+    "bins": [
+     {
+      "t": "Asking",
+      "e": "🙋"
+     },
+     {
+      "t": "Yes",
+      "e": "✅"
+     },
+     {
+      "t": "No",
+      "e": "🙅"
+     }
+    ],
+    "items": [
+     {
+      "t": "Can I borrow your phone, please?",
+      "b": 0
+     },
+     {
+      "t": "Is it OK if I use your ruler?",
+      "b": 0
+     },
+     {
+      "t": "Could I borrow your calculator?",
+      "b": 0
+     },
+     {
+      "t": "Yes, of course.",
+      "b": 1
+     },
+     {
+      "t": "That's no problem.",
+      "b": 1
+     },
+     {
+      "t": "Yes, that's fine.",
+      "b": 1
+     },
+     {
+      "t": "I'm sorry, you can't.",
+      "b": 2
+     },
+     {
+      "t": "No, sorry. I don't have one.",
+      "b": 2
+     }
+    ],
+    "id": "g8en1-u4l6-a5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Nada gives Muna all three things.",
+    "answer": false,
+    "id": "g8en1-u4l6-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Muna's calculator is at home.",
+    "answer": true,
+    "id": "g8en1-u4l6-a7"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "Complete the conversations."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "A: ___ ask you a question? B: Yes, of course.",
+    "options": [
+     "Can I",
+     "Do I",
+     "Am I"
+    ],
+    "answer": 0,
+    "id": "g8en1-u4l6-b8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "A: Is it ___ I use your dictionary?",
+    "options": [
+     "OK if",
+     "fine to",
+     "if OK"
+    ],
+    "answer": 0,
+    "id": "g8en1-u4l6-b9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "B: ___, but you can't. It's at home.",
+    "options": [
+     "Sorry",
+     "Sure",
+     "Of course"
+    ],
+    "answer": 0,
+    "id": "g8en1-u4l6-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "A: Could ___ your highlighter?",
+    "options": [
+     "I borrow",
+     "you borrow",
+     "I lend"
+    ],
+    "answer": 0,
+    "id": "g8en1-u4l6-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "B: Yes, that's fine. ___ are.",
+    "options": [
+     "Here you",
+     "There you",
+     "Here it"
+    ],
+    "answer": 0,
+    "id": "g8en1-u4l6-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the conversation in order.",
+    "items": [
+     "Could I borrow your ruler, please?",
+     "Yes, sure. Here you are.",
+     "Thank you!"
+    ],
+    "id": "g8en1-u4l6-b13"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "Ask for permission and answer. Say it out loud.",
+    "lang": "en",
+    "items": [
+     {
+      "t": "Can I borrow your phone, please? No, sorry. I don't have it with me.",
+      "e": "📱"
+     },
+     {
+      "t": "Is it OK if I open the window? Yes, of course.",
+      "e": "🪟"
+     },
+     {
+      "t": "Could I take a break? Yes, that's fine.",
+      "e": "☕"
+     }
+    ],
+    "id": "g8en1-u4l6-c14"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Write two short conversations: one where the answer is yes and one where it is no with a reason. Use: look at your answers, go out with my friends, move your backpack.",
+    "rubric": [
+     "asking",
+     "yes",
+     "no + reason"
+    ],
+    "review": false,
+    "min": 30,
+    "checks": [
+     {
+      "t": "asking",
+      "re": "(Can I|Could I|Is it OK if I)"
+     },
+     {
+      "t": "a reason",
+      "re": "\\b(because|I'm|I’m|It's|It’s)\\b"
+     }
+    ],
+    "sample": "A: Is it OK if I move your backpack? B: Yes, sure. That's no problem.\nA: Could I look at your answers? B: I'm sorry, you can't. It's a test!",
+    "id": "g8en1-u4l6-c15"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "Could I borrow your pen? – Yes, ___.",
+     "options": [
+      {
+       "text": "of course"
+      },
+      {
+       "text": "you can't"
+      },
+      {
+       "text": "I'm using it"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u4l6-q16"
+    },
+    {
+     "type": "choice",
+     "prompt": "When you say no, you should …",
+     "options": [
+      {
+       "text": "give a reason"
+      },
+      {
+       "text": "say nothing"
+      },
+      {
+       "text": "walk away"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u4l6-q17"
+    },
+    {
+     "type": "choice",
+     "prompt": "Is it OK ___ I use your ruler?",
+     "options": [
+      {
+       "text": "if"
+      },
+      {
+       "text": "that"
+      },
+      {
+       "text": "for"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en1-u4l6-q18"
+    }
+   ]
+  }
+ ]
+}
