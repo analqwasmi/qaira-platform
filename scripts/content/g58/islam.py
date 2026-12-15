@@ -31,3 +31,9 @@ def simp(t):
     for a, b in (("ٱ", "ا"), ("ۡ", "ْ"), ("ٗ", "ً"), ("ٞ", "ٌ"), ("ٖ", "ٍ")):
         t = t.replace(a, b)
     return "".join(c for c in t if c not in "ۥۦۭۨ۟ٓۢۚۖۗ")
+
+
+def words(s, a, i, j=None):
+    """words i..j (1-based, inclusive) of a verified ayah: a phrase of an ayah for a question, never typed by hand"""
+    w = _Q[s][1][a].split()
+    return " ".join(w[i - 1:(j or i)])
