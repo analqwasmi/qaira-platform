@@ -36,6 +36,7 @@ const map: Record<string, React.ComponentType<LabProps>> = {
   "g5-arabic-t2": dynamic(() => import("@/lessons/samples/G5ArT2"), { ssr: false }),
   "g5-english-t1": dynamic(() => import("@/lessons/samples/G5EnT1"), { ssr: false }),
   "g8-english-t1": dynamic(() => import("@/lessons/samples/G8EnT1"), { ssr: false }),
+  "g8-english-t2": dynamic(() => import("@/lessons/samples/G8EnT2"), { ssr: false }),
   "g5-english-t2": dynamic(() => import("@/lessons/samples/G5EnT2"), { ssr: false }),
   "g8-islamic-t1": dynamic(() => import("@/lessons/samples/G8IslamicT1"), { ssr: false }),
   "g4-math-t2": dynamic(() => import("@/lessons/samples/G4MathT2"), { ssr: false }),

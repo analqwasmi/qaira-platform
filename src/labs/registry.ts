@@ -194,6 +194,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g8-english-t2", format: "lesson", title: { ar: "اللغة الإنجليزيّة · الصف الثامن · الفصل الثاني", en: "Grade 8 English · Term 2" }, subject: { ar: "لغة إنجليزية", en: "English" },
+    grades: { ar: "الصف الثامن", en: "Grade 8" }, minutes: 1500,
+    summary: { ar: "كتاب Jordan High Note للصفّ الثامن، الفصل الثاني، بأسلوب الصفوف العليا: فيلمٌ يشرح بالعربيّة وينطق الإنجليزيّة بصوتٍ إنجليزيّ، وقواعدُ ومفرداتٌ تُبنى أمام الطالب، ونصوصُ قراءةٍ واستماعٍ ومحادثات، وتمارينُ بالإنجليزيّة، ونطقٌ يفحصه الميكروفون، وكتابةٌ بفحصٍ تلقائيّ ونموذج.", en: "Grade 8 Jordan High Note, term 2, in the upper-grades style: films explained in Arabic with the English said in English, grammar and vocabulary built on screen, reading, listening and speaking, English exercises, pronunciation and checked writing with a model." },
+    objectives: [{ ar: "القواعد: المقارنة والتفضيل، too و enough، going to، المضارع المستمرّ للمستقبل، will، must و have to، should، المضارع التامّ", en: "Grammar: comparatives and superlatives, too/enough, going to, Present Continuous for the future, will, must/have to, should, Present Perfect" }, { ar: "القراءة والاستماع والتحدّث والكتابة: الفنون والمدينة والتكنولوجيا والصحّة والبيئة", en: "Reading, listening, speaking and writing: the arts, the city, technology, health, the environment" }],
+    sample: true,
+  },
+  {
     slug: "g8-islamic-t1", format: "lesson", title: { ar: "التربية الإسلامية · الصف الثامن · الفصل الأول", en: "Grade 8 Islamic Education · Term 1" }, subject: { ar: "تربية إسلامية", en: "Islamic Education" },
     grades: { ar: "الصف الثامن", en: "Grade 8" }, minutes: 1080,
     summary: { ar: "كتاب التربية الإسلامية للصف الثامن، الفصل الأول، بأسلوب الصفوف العليا: كلّ درس يبدأ بسؤال كبير، ثمّ «جرّب قبل أن تتعلّم»، ثمّ فيلم وثائقيّ يشرح كلّ نقاط الدرس كما في الكتاب (مع ذكر مواضع الآيات ومعانيها)، ثمّ فيلم «من حياتنا العمليّة»، ثمّ ثلاثة مستويات إتقان، ثمّ اختبار الدرس.", en: "Grade 8 Islamic education, term 1, in the upper-grades style: a big question, a try-first task, a documentary film covering every point of the book (verse references and meanings), a real-life film, three mastery levels and a quiz." },

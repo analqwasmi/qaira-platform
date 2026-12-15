@@ -1,0 +1,808 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Finds the information in a book review",
+  "Uses the phrases of the Writing box and present tenses for the plot",
+  "Writes a book review with an opinion and a recommendation"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "قبلَ أن تشتريَ كتاباً، تقرأُ مراجعتَه. اليومَ أنتَ المراجِع: معلومات، وحبكة، ورأي، وتوصية.",
+   "emoji": "✍️"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "We describe the plot of a book in …",
+    "options": [
+     {
+      "text": "present tenses"
+     },
+     {
+      "text": "the past only"
+     },
+     {
+      "text": "the future"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u6l7-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦Salwa's book reviews⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "درسُ كتابة: مراجعةُ كتاب.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦A book review⁩",
+      "kick": "⁦Lesson 7A⁩",
+      "sub": "⁦Writing⁩"
+     },
+     "id": "fm-g8-english-t2-u6-07-writing-book-review-01"
+    },
+    {
+     "set": "studio",
+     "say": "الفقرةُ الأولى: معلوماتٌ عامّة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "The Field Next To My House is a novel written by Callum Briann.",
+       "It was published in 2023 and was nominated for two major book awards.",
+       "In my opinion, this book deserves both the awards, and more!"
+      ],
+      "look": "book",
+      "title": "Paragraph 1",
+      "hl": [
+       "is a novel written by",
+       "It was published in",
+       "was nominated for"
+      ],
+      "ltr": true
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "When was the book published?",
+      "options": [
+       {
+        "text": "in 2023"
+       },
+       {
+        "text": "in 2020"
+       },
+       {
+        "text": "in 2000"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u6l7-film2"
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t2-u6-07-writing-book-review-02"
+    },
+    {
+     "set": "studio",
+     "say": "الفقرةُ الثانية: النوعُ والمكانُ والشخصيّةُ والحبكة، بالمضارع.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "The Field Next To My House is a comedy and it is set in a small town in an imaginary country.",
+       "The characters include the man who lives in the house! We don't know his name, but we know that he is an ordinary man.",
+       "His life is not exciting, but then one day, he sees something out of his living room window that changes everything!",
+       "I can't say any more than that. I don't want to spoil it for you, Reader!"
+      ],
+      "look": "book",
+      "title": "Paragraph 2",
+      "hl": [
+       "is a comedy",
+       "is set in",
+       "The characters include",
+       "sees",
+       "changes"
+      ],
+      "ltr": true
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Where is the story set?",
+      "options": [
+       {
+        "text": "in a small town in an imaginary country"
+       },
+       {
+        "text": "in a large dark city"
+       },
+       {
+        "text": "in Amman"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u6l7-film3"
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t2-u6-07-writing-book-review-03"
+    },
+    {
+     "set": "studio",
+     "say": "الفقرةُ الأخيرة: الرأيُ والتوصية.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "The plot of this story develops quickly and you can't stop reading.",
+       "I thought this book was very funny! I really enjoyed it and I would recommend it to everybody."
+      ],
+      "look": "book",
+      "title": "Paragraph 3",
+      "hl": [
+       "I thought this book was",
+       "I would recommend it to"
+      ],
+      "ltr": true
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t2-u6-07-writing-book-review-04"
+    },
+    {
+     "set": "studio",
+     "say": "جدولُ التخطيط.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "split",
+      "a": {
+       "h": "⁦Facts⁩",
+       "lines": [
+        "⁦Title: The Field Next To My House⁩",
+        "⁦Type of book: a comedy (novel)⁩",
+        "⁦Setting: a small town in an imaginary country⁩",
+        "⁦Main character: an ordinary man⁩",
+        "⁦Author: Callum Briann⁩"
+       ]
+      },
+      "b": {
+       "h": "⁦Plot and opinion⁩",
+       "lines": [
+        "⁦An ordinary man lives an ordinary life.⁩",
+        "⁦One day he sees something out of his window that changes everything!⁩",
+        "⁦Salwa's opinion: the book is very funny.⁩"
+       ]
+      },
+      "title": "⁦Plan⁩"
+     },
+     "id": "fm-g8-english-t2-u6-07-writing-book-review-05"
+    },
+    {
+     "set": "studio",
+     "say": "صندوقُ الكتابة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "split",
+      "a": {
+       "h": "⁦Information · story⁩",
+       "lines": [
+        "⁦… is a (science fiction novel).⁩",
+        "⁦It was published in … · The author is …⁩",
+        "⁦The characters include … · The main characters are …⁩",
+        "⁦The book was nominated for …⁩",
+        "⁦The plot is … · The book is set in …⁩"
+       ]
+      },
+      "b": {
+       "h": "⁦Opinion · summary⁩",
+       "lines": [
+        "⁦You have to use your imagination!⁩",
+        "⁦My favourite part was … · It was really exciting!⁩",
+        "⁦I thought this book was amazing.⁩",
+        "⁦Overall, I (don't) think …⁩",
+        "⁦I would/wouldn't recommend this book to …⁩"
+       ]
+      },
+      "title": "⁦Writing: a book review⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Which phrase summarises?",
+      "options": [
+       {
+        "text": "Overall, I think …"
+       },
+       {
+        "text": "It was published in …"
+       },
+       {
+        "text": "The characters include …"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u6l7-film4"
+     },
+     "id": "fm-g8-english-t2-u6-07-writing-book-review-06"
+    },
+    {
+     "set": "studio",
+     "say": "مراجعةٌ ثانية لروايةٍ مصوّرة. اخترِ الكلمات.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "It's a graphic novel. It was published in 2020. The story is set in a large, dark city and the main characters are two brothers with very different personalities.",
+       "One of them goes missing. Then his brother sets off on an adventure to find him.",
+       "The drawings were excellent. The illustrator is very good, but I thought the story was boring. And the ending is easy to guess.",
+       "Overall, I don't think it was very good and I wouldn't recommend this book to anyone."
+      ],
+      "look": "book",
+      "title": "A graphic novel review (6.11)",
+      "hl": [
+       "published in",
+       "set in",
+       "characters",
+       "illustrator",
+       "ending",
+       "Overall",
+       "recommend"
+      ],
+      "ltr": true
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Would the writer recommend the graphic novel?",
+      "options": [
+       {
+        "text": "No"
+       },
+       {
+        "text": "Yes"
+       },
+       {
+        "text": "Only to children"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u6l7-film5"
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t2-u6-07-writing-book-review-07"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: مراجعتي",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "⁦Dad, I'm writing a review of my favourite book for the school website.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💻",
+      "t": "⁦a book review⁩"
+     },
+     "id": "lf-g8-english-t2-u6-07-writing-book-review-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "⁦Good! Start with the title, the author and the type of book.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦point⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📋",
+      "t": "⁦general information⁩"
+     },
+     "id": "lf-g8-english-t2-u6-07-writing-book-review-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "⁦Then I describe the plot: «A girl finds a map and goes on an adventure.»⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🗺️",
+      "t": "⁦present tenses⁩"
+     },
+     "id": "lf-g8-english-t2-u6-07-writing-book-review-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "⁦And finish with your opinion. Would you recommend it?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦point⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "We end a review with …",
+      "options": [
+       {
+        "text": "a summary and a recommendation"
+       },
+       {
+        "text": "the title"
+       },
+       {
+        "text": "the author's address"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u6l7-life6"
+     },
+     "cam": "two",
+     "at": 840,
+     "id": "lf-g8-english-t2-u6-07-writing-book-review-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "مين بيكتب مراجعات الكتب بالجرايد؟ الناقد الأدبي: ⁦I would recommend this book to everybody.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦point⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/amman-library.jpg",
+      "cap": "الناقدُ الأدبيّ",
+      "credit": "Freedom's Falcon · CC BY-SA 3.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t2-u6-07-writing-book-review-05",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "Which part of the review?",
+    "bins": [
+     {
+      "t": "General information",
+      "e": "ℹ️"
+     },
+     {
+      "t": "Characters and story",
+      "e": "📖"
+     },
+     {
+      "t": "Opinion",
+      "e": "💭"
+     },
+     {
+      "t": "Summary",
+      "e": "✅"
+     }
+    ],
+    "items": [
+     {
+      "t": "It was published in …",
+      "b": 0
+     },
+     {
+      "t": "The author is …",
+      "b": 0
+     },
+     {
+      "t": "The book was nominated for …",
+      "b": 0
+     },
+     {
+      "t": "The plot is …",
+      "b": 1
+     },
+     {
+      "t": "The book is set in …",
+      "b": 1
+     },
+     {
+      "t": "The main characters are …",
+      "b": 1
+     },
+     {
+      "t": "My favourite part was …",
+      "b": 2
+     },
+     {
+      "t": "I thought this book was amazing.",
+      "b": 2
+     },
+     {
+      "t": "Overall, I think …",
+      "b": 3
+     },
+     {
+      "t": "I would recommend this book to …",
+      "b": 3
+     }
+    ],
+    "id": "g8en2-u6l7-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Salwa doesn't want to spoil the story for the reader.",
+    "answer": true,
+    "id": "g8en2-u6l7-a8"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "Choose the correct words for the graphic novel review."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "It was published ___ 2020.",
+    "options": [
+     "in",
+     "out",
+     "up"
+    ],
+    "answer": 0,
+    "id": "g8en2-u6l7-b9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "The story is set ___ a large, dark city.",
+    "options": [
+     "in",
+     "about",
+     "on"
+    ],
+    "answer": 0,
+    "id": "g8en2-u6l7-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "The main ___ are two brothers.",
+    "options": [
+     "characters",
+     "chapters",
+     "plots"
+    ],
+    "answer": 0,
+    "id": "g8en2-u6l7-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "The drawings were excellent. The ___ is very good.",
+    "options": [
+     "illustrator",
+     "reader",
+     "ending"
+    ],
+    "answer": 0,
+    "id": "g8en2-u6l7-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "And the ___ is easy to guess.",
+    "options": [
+     "ending",
+     "final",
+     "finish"
+    ],
+    "answer": 0,
+    "id": "g8en2-u6l7-b13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "___, I don't think it was very good.",
+    "options": [
+     "Overall",
+     "Above",
+     "Around"
+    ],
+    "answer": 0,
+    "id": "g8en2-u6l7-b14"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "I wouldn't ___ this book to anyone.",
+    "options": [
+     "recommend",
+     "tell",
+     "talk"
+    ],
+    "answer": 0,
+    "id": "g8en2-u6l7-b15"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spoterr",
+    "prompt": "Which sentence describes a plot correctly?",
+    "lines": [
+     "One day, he saw something that changed everything.",
+     "One day, he sees something that changes everything."
+    ],
+    "bad": 0,
+    "fix": [
+     "One day, he sees something that changes everything.",
+     "One day, he will see something that changed everything."
+    ],
+    "answer": 0,
+    "why": "We use present tenses to describe the plot of a book.",
+    "id": "g8en2-u6l7-b16"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Write a review of a book. Plan with the table, use the Writing box phrases, present tenses for the plot and opinion adjectives.",
+    "rubric": [
+     "title, type, author",
+     "setting and characters",
+     "plot (present tenses)",
+     "opinion and recommendation"
+    ],
+    "review": false,
+    "min": 70,
+    "checks": [
+     {
+      "t": "type of book",
+      "re": "\\bis a\\b"
+     },
+     {
+      "t": "set in",
+      "re": "\\bset in\\b"
+     },
+     {
+      "t": "characters",
+      "re": "\\bcharacter"
+     },
+     {
+      "t": "recommend",
+      "re": "\\brecommend"
+     },
+     {
+      "t": "Overall",
+      "re": "\\bOverall\\b"
+     }
+    ],
+    "sample": "Journey to the Centre of the Earth is a science fiction novel by Jules Verne. It was first published in 1864. The book is set in Iceland and deep under the ground. The main characters are Professor Lidenbrock, his nephew Axel and their guide Hans. The professor finds an old message and decides to travel to the centre of the Earth. On the way, they find a huge sea and strange animals. My favourite part was the storm on the underground sea. It was really exciting! Overall, I think this book is brilliant and I would recommend it to everyone who loves adventure.",
+    "id": "g8en2-u6l7-c17"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "«It was nominated for …» gives …",
+     "options": [
+      {
+       "text": "general information"
+      },
+      {
+       "text": "the plot"
+      },
+      {
+       "text": "a summary"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u6l7-q18"
+    },
+    {
+     "type": "choice",
+     "prompt": "Salwa thought the book was …",
+     "options": [
+      {
+       "text": "very funny"
+      },
+      {
+       "text": "boring"
+      },
+      {
+       "text": "too long"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u6l7-q19"
+    },
+    {
+     "type": "choice",
+     "prompt": "Overall, I ___ recommend this book.",
+     "options": [
+      {
+       "text": "would"
+      },
+      {
+       "text": "am"
+      },
+      {
+       "text": "did"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u6l7-q20"
+    }
+   ]
+  }
+ ]
+}
