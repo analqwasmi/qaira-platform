@@ -44,7 +44,11 @@ const RUN = new RegExp(`(${FORM}|${PAIR}|${RATE}|(?:(?<=^\\s*)[−+×÷≈=]\\s*
 const ENR = /([A-Za-z][A-Za-z0-9'’-]*(?:[ ,.:;!?'’-]+[A-Za-z0-9][A-Za-z0-9'’-]*)*[.!?]?)/;
 const ENTEST = /[A-Za-z]{2,}['’ ]+[A-Za-z]|[A-Za-z]['’ ]+[A-Za-z]{2,}/;
 // a short English run never breaks across lines (a broken run reads in the wrong order inside an Arabic line)
-const Ltr = ({ children }: { children: ReactNode }) => <span dir="ltr" style={{ unicodeBidi: "isolate", whiteSpace: typeof children === "string" && children.length <= 26 ? "nowrap" : undefined }}>{children}</span>;
+// a long one (whole English sentences in an English lesson's narration) is its own box: it wraps inside it, read left to right
+const Ltr = ({ children }: { children: ReactNode }) => {
+  const short = typeof children !== "string" || children.length <= 26;
+  return <span dir="ltr" style={{ unicodeBidi: "isolate", whiteSpace: typeof children === "string" && short ? "nowrap" : undefined, display: short ? undefined : "inline-block" }}>{children}</span>;
+};
 // inside a run the Arabic question mark becomes "?": ؟ is an Arabic letter to the bidi algorithm, and the numbers after
 // it would turn right to left (3215 + ؟ = 3815 showed as 3215 + 3815 = ؟)
 // a sum with a word right next to it (3 × 5 = 15 فرديّ, 30 = 3 عشرات, ضعفُ 14 = 28) has that word as part of it: it
