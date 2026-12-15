@@ -1,0 +1,646 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Tells a LOST! notice from a FOR SALE! notice",
+  "Knows what a clear notice needs: heading, photo, bullet points, description, contact, reward or price",
+  "Writes a LOST! or FOR SALE! notice"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "أضعتَ سمّاعاتِك؟ أو تريدُ بيعَ جهازٍ قديم؟ إعلانٌ صغيرٌ واضحٌ على لوحةِ المدرسةِ يحلُّ المشكلة.",
+   "emoji": "📌"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "A FOR SALE! notice must include …",
+    "options": [
+     {
+      "text": "the price"
+     },
+     {
+      "text": "a reward"
+     },
+     {
+      "text": "where you lost it"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u8l7-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦LOST! and FOR SALE!⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "درسُ كتابة: الإعلانُ القصير (⁦notice⁩).",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦A notice⁩",
+      "kick": "⁦Lesson 7A⁩",
+      "sub": "⁦Writing⁩"
+     },
+     "id": "fm-g8-english-t2-u8-07-writing-notice-01"
+    },
+    {
+     "set": "studio",
+     "say": "الإعلانُ ⁦A⁩: شيءٌ مفقود.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦LOST! REWARD 19 JOD⁩",
+       "⁦WHAT? My wireless Rhythm AX1 headphones⁩",
+       "⁦WHERE? Somewhere in school⁩",
+       "⁦WHEN? On Tuesday 7th February⁩",
+       "⁦Please help! These headphones were a present and my favourite possession.⁩",
+       "⁦CONTACT: Alia Alra'i, Grade 8⁩"
+      ],
+      "title": "⁦Notice A⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Notice A: someone wants to …",
+      "options": [
+       {
+        "text": "find something"
+       },
+       {
+        "text": "sell something"
+       },
+       {
+        "text": "buy something"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u8l7-film2"
+     },
+     "id": "fm-g8-english-t2-u8-07-writing-notice-02"
+    },
+    {
+     "set": "studio",
+     "say": "الإعلانُ ⁦B⁩: شيءٌ للبيع.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦I'm selling my Bean Z1 fitness tracker.⁩",
+       "⁦It's only six months old and it's in perfect condition.⁩",
+       "⁦I got it from my brother when he bought a new one, but I never use it.⁩",
+       "⁦Send me an email if you're interested.⁩",
+       "⁦Hamzah⁩"
+      ],
+      "title": "⁦Notice B⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "What's missing from notice B?",
+      "options": [
+       {
+        "text": "a heading, the price and contact details"
+       },
+       {
+        "text": "the name of the item"
+       },
+       {
+        "text": "its age"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u8l7-film3"
+     },
+     "id": "fm-g8-english-t2-u8-07-writing-notice-03"
+    },
+    {
+     "set": "studio",
+     "say": "صندوقُ الكتابة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "split",
+      "a": {
+       "h": "⁦Attract attention · clear⁩",
+       "lines": [
+        "⁦Write a big heading: LOST! FOR SALE!⁩",
+        "⁦Include an accurate photo of the item.⁩",
+        "⁦Use bullet points.⁩",
+        "⁦Don't include unnecessary information.⁩"
+       ]
+      },
+      "b": {
+       "h": "⁦Necessary information⁩",
+       "lines": [
+        "⁦A simple description (colour, name …).⁩",
+        "⁦Where and when you lost it (LOST!).⁩",
+        "⁦Your name and contact details.⁩",
+        "⁦A reward (LOST!) or the price (FOR SALE!).⁩"
+       ]
+      },
+      "title": "⁦Writing: a notice⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "«I got it from my brother when he bought a new one» is …",
+      "options": [
+       {
+        "text": "unnecessary information"
+       },
+       {
+        "text": "the price"
+       },
+       {
+        "text": "contact details"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u8l7-film4"
+     },
+     "id": "fm-g8-english-t2-u8-07-writing-notice-04"
+    },
+    {
+     "set": "studio",
+     "say": "نعيدُ كتابةَ الإعلانِ ⁦B⁩ بشكلٍ أوضح.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦FOR SALE!⁩",
+       "⁦• Bean Z1 fitness tracker⁩",
+       "⁦• Only six months old – perfect condition⁩",
+       "⁦• Price: … JOD⁩",
+       "⁦• Contact: Hamzah, Grade 8 – email …⁩"
+      ],
+      "title": "⁦Notice B rewritten⁩"
+     },
+     "id": "fm-g8-english-t2-u8-07-writing-notice-05"
+    },
+    {
+     "set": "studio",
+     "say": "الاستماع: أسماء تبيعُ حاسوبَها المحمول، وفوزي أضاعَ شيئاً اليوم. نسمعُ مع المعلّم ونكملُ التفاصيل: النوع، والسعر، والعمر، والحالة، والمكان، والوقت، والمكافأة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦Asma wants to sell her laptop. It's a … with a 13-inch screen.⁩",
+       "⁦Fawzi lost his … today. He wants to offer a reward.⁩"
+      ],
+      "title": "⁦Two notices (8.8)⁩"
+     },
+     "id": "fm-g8-english-t2-u8-07-writing-notice-06"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: أضعتُ ساعتي",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "⁦I lost my smartwatch in the gym! What can I do?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "⌚",
+      "t": "⁦lost⁩"
+     },
+     "id": "lf-g8-english-t2-u8-07-writing-notice-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "⁦Make a notice. Write a big heading: LOST!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📌",
+      "t": "⁦LOST!⁩"
+     },
+     "id": "lf-g8-english-t2-u8-07-writing-notice-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "⁦OK: black Bean smartwatch, in the gym, Monday at 2 p.m. Reward: 5 JOD.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📝",
+      "t": "⁦what · where · when · reward⁩"
+     },
+     "id": "lf-g8-english-t2-u8-07-writing-notice-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "⁦Good. And don't forget your name and contact details!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "A LOST! notice offers a …",
+      "options": [
+       {
+        "text": "reward"
+       },
+       {
+        "text": "price"
+       },
+       {
+        "text": "discount"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u8l7-life5"
+     },
+     "cam": "two",
+     "at": 1330,
+     "id": "lf-g8-english-t2-u8-07-writing-notice-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بيصمّم الإعلانات؟ المصمّم الجرافيكي: ⁦Write a big heading and use bullet points.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/qalam-pens.jpg",
+      "cap": "المصمّمُ الجرافيكيّ",
+      "credit": "Faizal Somadi · CC BY-SA 4.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t2-u8-07-writing-notice-05",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "LOST!, FOR SALE! or both?",
+    "bins": [
+     {
+      "t": "LOST!",
+      "e": "🔎"
+     },
+     {
+      "t": "FOR SALE!",
+      "e": "💰"
+     },
+     {
+      "t": "Both",
+      "e": "📌"
+     }
+    ],
+    "items": [
+     {
+      "t": "a reward",
+      "b": 0
+     },
+     {
+      "t": "where you lost it",
+      "b": 0
+     },
+     {
+      "t": "when you lost it",
+      "b": 0
+     },
+     {
+      "t": "the price",
+      "b": 1
+     },
+     {
+      "t": "its condition",
+      "b": 1
+     },
+     {
+      "t": "a big heading",
+      "b": 2
+     },
+     {
+      "t": "contact details",
+      "b": 2
+     },
+     {
+      "t": "a simple description",
+      "b": 2
+     }
+    ],
+    "id": "g8en2-u8l7-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "A good notice includes lots of extra information.",
+    "answer": false,
+    "id": "g8en2-u8l7-a7"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Which notice is better at attracting your attention?",
+    "options": [
+     {
+      "text": "A, because it has a big heading"
+     },
+     {
+      "text": "B, because it's longer"
+     },
+     {
+      "text": "B, because it has no heading"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u8l7-b8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Is «Please help! These headphones were a present» useful?",
+    "options": [
+     {
+      "text": "Yes, it makes people want to help, but it isn't necessary information."
+     },
+     {
+      "text": "Yes, it's the most important information."
+     },
+     {
+      "text": "No, it's the price."
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u8l7-b9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "To make your notice clear, use ___.",
+    "options": [
+     "bullet points",
+     "long paragraphs",
+     "small letters"
+    ],
+    "answer": 0,
+    "id": "g8en2-u8l7-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "In a LOST! notice, say where and ___ you lost the object.",
+    "options": [
+     "when",
+     "why",
+     "how much"
+    ],
+    "answer": 0,
+    "id": "g8en2-u8l7-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the LOST! notice in order.",
+    "items": [
+     "LOST!",
+     "What: black wireless headphones",
+     "Where: the school library",
+     "When: Monday morning",
+     "Reward: 10 JOD",
+     "Contact: Sami, Grade 8"
+    ],
+    "id": "g8en2-u8l7-b12"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Write a LOST! or FOR SALE! notice. Use a big heading, bullet points, a description, and a reward or price, and your contact details.",
+    "rubric": [
+     "heading",
+     "description",
+     "where/when or condition",
+     "reward or price",
+     "contact"
+    ],
+    "review": false,
+    "min": 25,
+    "checks": [
+     {
+      "t": "heading",
+      "re": "(LOST|FOR SALE)"
+     },
+     {
+      "t": "reward or price",
+      "re": "\\b(reward|Reward|REWARD|price|Price|PRICE|JOD)\\b"
+     },
+     {
+      "t": "contact",
+      "re": "\\b(contact|Contact|CONTACT|email|call)\\b"
+     }
+    ],
+    "sample": "FOR SALE!\n• Laptop with a 13-inch screen\n• Two years old – very good condition\n• Price: 150 JOD\n• Contact: Asma, Grade 8 – asma@school.jo",
+    "id": "g8en2-u8l7-c13"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "A big heading for something you want to sell:",
+     "options": [
+      {
+       "text": "FOR SALE!"
+      },
+      {
+       "text": "LOST!"
+      },
+      {
+       "text": "HELLO!"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u8l7-q14"
+    },
+    {
+     "type": "choice",
+     "prompt": "Don't include …",
+     "options": [
+      {
+       "text": "unnecessary information"
+      },
+      {
+       "text": "contact details"
+      },
+      {
+       "text": "a description"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u8l7-q15"
+    },
+    {
+     "type": "choice",
+     "prompt": "Notice B is from …",
+     "options": [
+      {
+       "text": "Hamzah"
+      },
+      {
+       "text": "Alia"
+      },
+      {
+       "text": "Asma"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u8l7-q16"
+    }
+   ]
+  }
+ ]
+}
