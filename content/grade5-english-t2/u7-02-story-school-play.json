@@ -1,0 +1,692 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Understands a story with the present perfect (I've read / I haven't read / Have you seen …?)",
+  "Answers questions about the story",
+  "Values: works well together with friends"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "قبلَ العرضِ بساعة: فستانُ البطلةِ مفقود، وقطعةٌ ضخمةٌ من الديكورِ تكادُ تسقطُ على الخشبة! هل ينقذُ الفريقُ المسرحيّة؟",
+   "emoji": "🎭"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Have you seen my costume? — Yes, I ___.",
+    "options": [
+     {
+      "text": "have"
+     },
+     {
+      "text": "do"
+     },
+     {
+      "text": "am"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u7l2-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦The school play⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "قصّةُ الوحدة: مسرحيّةُ المدرسة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦The school play⁩",
+      "kick": "⁦Story⁩",
+      "sub": "⁦Unit 7⁩"
+     },
+     "id": "fm-g5-english-t2-u7-02-story-school-play-01"
+    },
+    {
+     "set": "studio",
+     "say": "سلمى وعمر يتحدّثانِ عن المسرحيّة: «مغامراتُ أليس في بلادِ العجائب».",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "What's the play called?"
+       },
+       {
+        "e": "👧",
+        "t": "Alice's Adventures in Wonderland. I've read the book!",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "I haven't read the book. What's it about?"
+       },
+       {
+        "e": "👧",
+        "t": "A girl who follows a white rabbit into an amazing land.",
+        "r": true
+       }
+      ],
+      "title": "What's the play called?"
+     },
+     "id": "fm-g5-english-t2-u7-02-story-school-play-02"
+    },
+    {
+     "set": "studio",
+     "say": "لكنّ فستانَ أليس مفقود!",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👧",
+        "t": "Laith, have you seen Alice's costume? It's a blue and white dress."
+       },
+       {
+        "e": "🧒",
+        "t": "Yes, I have! I've seen a blue and white dress somewhere… but where?",
+        "r": true
+       }
+      ],
+      "title": "The lost costume"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "What colour is Alice's dress?",
+      "options": [
+       {
+        "text": "blue and white"
+       },
+       {
+        "text": "black and white"
+       },
+       {
+        "text": "green and white"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u7l2-film2"
+     },
+     "id": "fm-g5-english-t2-u7-02-story-school-play-03"
+    },
+    {
+     "set": "studio",
+     "say": "يحملُ ليثُ سلّماً ليبحثَ في الأعلى، فيصطدمُ بالديكورِ ويثقبُه، فتميلُ القطعةُ الكبيرة!",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tale",
+      "bg": "stage",
+      "items": [
+       {
+        "e": "🪜",
+        "x": 600,
+        "y": 460,
+        "m": "⁦shake⁩",
+        "s": 115
+       },
+       {
+        "e": "🏰",
+        "x": 900,
+        "y": 380,
+        "m": "⁦shake⁩",
+        "s": 154
+       },
+       {
+        "e": "💥",
+        "x": 800,
+        "y": 300,
+        "m": "⁦pop⁩",
+        "s": 77
+       }
+      ],
+      "cap": "⁦Help!⁩"
+     },
+     "id": "fm-g5-english-t2-u7-02-story-school-play-04"
+    },
+    {
+     "set": "studio",
+     "say": "الأصدقاءُ يحاولون إمساكَها.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "We can't hold it! It's too heavy!"
+       },
+       {
+        "e": "👧",
+        "t": "We need something big to push against the scenery!",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "What about those steps over there?"
+       },
+       {
+        "e": "🧒",
+        "t": "They're too heavy! I can't move them!",
+        "r": true
+       }
+      ],
+      "title": "Too heavy!"
+     },
+     "id": "fm-g5-english-t2-u7-02-story-school-play-05"
+    },
+    {
+     "set": "studio",
+     "say": "تأتي الأستاذةُ رنا بصندوقٍ كبيرٍ وتسندُ به الديكور: ⁦Stay there. I can help.⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tale",
+      "bg": "stage",
+      "items": [
+       {
+        "e": "👩‍🏫",
+        "x": 600,
+        "y": 480,
+        "m": "⁦walk⁩",
+        "s": 115
+       },
+       {
+        "e": "📦",
+        "x": 850,
+        "y": 540,
+        "m": "⁦pop⁩",
+        "s": 106
+       },
+       {
+        "e": "🏰",
+        "x": 1050,
+        "y": 380,
+        "m": "⁦pop⁩",
+        "s": 134
+       }
+      ],
+      "cap": "⁦Phew! Thanks, Ms Rana!⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "What does Ms Rana use to stop the scenery from falling?",
+      "options": [
+       {
+        "text": "a big box"
+       },
+       {
+        "text": "some steps"
+       },
+       {
+        "text": "some costumes"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u7l2-film3"
+     },
+     "id": "fm-g5-english-t2-u7-02-story-school-play-06"
+    },
+    {
+     "set": "studio",
+     "say": "ثمّ توزّعُ المهامّ، فكلٌّ يعملُ مع الفريق.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦Don't worry, I'll repair the scenery now.⁩",
+       "⁦Omar, you can help me.⁩",
+       "⁦Salma and Laith, bring the other scenery from backstage.⁩"
+      ],
+      "title": "⁦Well done, kids!⁩"
+     },
+     "id": "fm-g5-english-t2-u7-02-story-school-play-07"
+    },
+    {
+     "set": "studio",
+     "say": "قيمةُ القصّة: أعملُ جيّداً مع أصدقائي في فريقٍ واحد.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦I work well together with my friends.⁩",
+      "kick": "⁦Values⁩",
+      "sub": "⁦Teamwork⁩"
+     },
+     "id": "fm-g5-english-t2-u7-02-story-school-play-08"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: توزيع الأدوار",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦I've written the play. Who wants to be the white rabbit?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐇",
+      "t": "⁦the white rabbit⁩"
+     },
+     "id": "lf-g5-english-t2-u7-02-story-school-play-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "⁦Me! I've acted in a play before.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎭",
+      "t": "⁦I've acted before⁩"
+     },
+     "id": "lf-g5-english-t2-u7-02-story-school-play-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦Great! And I can make the props.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎩",
+      "t": "⁦the props⁩"
+     },
+     "id": "lf-g5-english-t2-u7-02-story-school-play-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "⁦Excellent teamwork! Everyone has a job.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "What will the girl make?",
+      "options": [
+       {
+        "text": "the props"
+       },
+       {
+        "text": "the costumes"
+       },
+       {
+        "text": "the lighting"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u7l2-life4"
+     },
+     "cam": "two",
+     "at": 1330,
+     "id": "lf-g5-english-t2-u7-02-story-school-play-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بيخيّط أزياء المسرح؟ مصمّمة الأزياء: ⁦I've made all the costumes for this play.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/roman-theatre.jpg",
+      "cap": "مصمّمةُ الأزياء",
+      "credit": "Bernard Gagnon · CC BY-SA 4.0 · Wikimedia Commons"
+     },
+     "id": "lf-g5-english-t2-u7-02-story-school-play-05",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "After you read. Circle the correct answer."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "The play is called …",
+    "options": [
+     {
+      "text": "Alice's Adventures in Wonderland"
+     },
+     {
+      "text": "Alice Loves Wonderland"
+     },
+     {
+      "text": "Alice's Stories in Wonderland"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u7l2-a5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Salma and Laith are looking for …",
+    "options": [
+     {
+      "text": "Alice's blue and white dress"
+     },
+     {
+      "text": "Alice's black and white dress"
+     },
+     {
+      "text": "Alice's green and white dress"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u7l2-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Laith was carrying a ladder when he …",
+    "options": [
+     {
+      "text": "made a hole in the scenery"
+     },
+     {
+      "text": "painted something"
+     },
+     {
+      "text": "broke a costume"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u7l2-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Ms Rana stops the scenery from falling over. She uses …",
+    "options": [
+     {
+      "text": "a big box"
+     },
+     {
+      "text": "some steps"
+     },
+     {
+      "text": "some costumes"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u7l2-a8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Alice follows …",
+    "options": [
+     {
+      "text": "a white rabbit"
+     },
+     {
+      "text": "a black cat"
+     },
+     {
+      "text": "a red bird"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u7l2-a9"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Salma has read the book.",
+    "answer": true,
+    "id": "g5en2-u7l2-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Omar has read the book.",
+    "answer": false,
+    "id": "g5en2-u7l2-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "The steps were too heavy.",
+    "answer": true,
+    "id": "g5en2-u7l2-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "Act out the story. Say:",
+    "lang": "en",
+    "items": [
+     {
+      "t": "Have you seen Alice's costume?",
+      "e": "👗"
+     },
+     {
+      "t": "We can't hold it! It's too heavy!",
+      "e": "🏰"
+     }
+    ],
+    "id": "g5en2-u7l2-b13"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Values: write about a time you worked well with your friends.",
+    "rubric": [
+     "what you did",
+     "who helped",
+     "how you felt"
+    ],
+    "review": false,
+    "min": 18,
+    "sample": "Last month, my friends and I cleaned the school garden. Ali carried the bags and I watered the plants. We finished quickly because we worked together.",
+    "id": "g5en2-u7l2-c14"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "I ___ read the book. (not)",
+     "options": [
+      {
+       "text": "haven't"
+      },
+      {
+       "text": "didn't"
+      },
+      {
+       "text": "don't"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u7l2-q15"
+    },
+    {
+     "type": "choice",
+     "prompt": "It's too heavy! = We can't …",
+     "options": [
+      {
+       "text": "hold it"
+      },
+      {
+       "text": "see it"
+      },
+      {
+       "text": "read it"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u7l2-q16"
+    },
+    {
+     "type": "choice",
+     "prompt": "Who wrote Alice's Adventures in Wonderland?",
+     "options": [
+      {
+       "text": "Lewis Carroll"
+      },
+      {
+       "text": "Ms Rana"
+      },
+      {
+       "text": "Laith"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u7l2-q17"
+    }
+   ]
+  }
+ ]
+}

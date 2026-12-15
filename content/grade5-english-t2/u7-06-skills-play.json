@@ -1,0 +1,802 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Reads a play script and finds the stage directions",
+  "Listens for true and false facts",
+  "Writes an ending to a play with stage directions in brackets"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "المسرحيّةُ لا تُكتبُ مثلَ القصّة: أسماءُ الشخصيّات، ثمّ كلامُهم، وبينَ القوسينِ ما يفعلونَه. هل تستطيعُ أن تكتبَ نهايةً لمسرحيّة؟",
+   "emoji": "📜"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "In a play, (Hala runs away.) is a …",
+    "options": [
+     {
+      "text": "stage direction"
+     },
+     {
+      "text": "title"
+     },
+     {
+      "text": "question"
+     }
+    ],
+    "answer": 0,
+    "id": "g5en2-u7l6-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦Hala in the hills⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "مهارات: نقرأُ نصّاً مسرحيّاً ونكتبُ نهايتَه.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Hala in the hills⁩",
+      "kick": "⁦Skills⁩",
+      "sub": "⁦A play script⁩"
+     },
+     "id": "fm-g5-english-t2-u7-06-skills-play-01"
+    },
+    {
+     "set": "studio",
+     "say": "المشهدُ الأوّل: هالة تمشي بينَ التلال، وتساعدُ رجلاً عجوزاً أضاعَ نظّارتَه.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tale",
+      "bg": "valley",
+      "items": [
+       {
+        "e": "👧",
+        "x": 550,
+        "y": 500,
+        "m": "⁦walk⁩",
+        "s": 115
+       },
+       {
+        "e": "👴",
+        "x": 900,
+        "y": 520,
+        "m": "⁦pop⁩",
+        "s": 106
+       },
+       {
+        "e": "👓",
+        "x": 1000,
+        "y": 600,
+        "m": "⁦glow⁩",
+        "s": 58
+       }
+      ],
+      "cap": "⁦I've lost my glasses!⁩"
+     },
+     "id": "fm-g5-english-t2-u7-06-skills-play-02"
+    },
+    {
+     "set": "studio",
+     "say": "ثمّ تساعدُ ولداً علقت طائرتُه الورقيّةُ في شجرة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tale",
+      "bg": "valley",
+      "items": [
+       {
+        "e": "🌳",
+        "x": 850,
+        "y": 380,
+        "m": "⁦sway⁩",
+        "s": 173
+       },
+       {
+        "e": "🪁",
+        "x": 900,
+        "y": 260,
+        "m": "⁦shake⁩",
+        "s": 77
+       },
+       {
+        "e": "👦",
+        "x": 650,
+        "y": 540,
+        "m": "⁦pop⁩",
+        "s": 96
+       },
+       {
+        "e": "👧",
+        "x": 1100,
+        "y": 540,
+        "m": "⁦pop⁩",
+        "s": 96
+       }
+      ],
+      "cap": "⁦You have helped me!⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "What does each person say to Hala?",
+      "options": [
+       {
+        "text": "When you need help, I will help you."
+       },
+       {
+        "text": "Go away!"
+       },
+       {
+        "text": "I've lost my bag."
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u7l6-film2"
+     },
+     "id": "fm-g5-english-t2-u7-06-skills-play-03"
+    },
+    {
+     "set": "studio",
+     "say": "المشهدُ الثاني: تطرقُ البابَ فيفتحُه ذئبٌ بدلَ خالتِها! فتهربُ مسرعة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tale",
+      "bg": "night",
+      "items": [
+       {
+        "e": "🚪",
+        "x": 600,
+        "y": 420,
+        "m": "⁦pop⁩",
+        "s": 134
+       },
+       {
+        "e": "🐺",
+        "x": 850,
+        "y": 480,
+        "m": "⁦shake⁩",
+        "s": 125
+       },
+       {
+        "e": "👧",
+        "x": 1150,
+        "y": 520,
+        "m": "⁦walk⁩",
+        "s": 96
+       }
+      ],
+      "cap": "⁦You aren't Aunt Mona!⁩"
+     },
+     "id": "fm-g5-english-t2-u7-06-skills-play-04"
+    },
+    {
+     "set": "studio",
+     "say": "المشهدُ الثالث: الولدُ يعطيها درّاجتَه لتهرب: ⁦Here, take my bike!⁩",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tale",
+      "bg": "valley",
+      "items": [
+       {
+        "e": "🚲",
+        "x": 750,
+        "y": 520,
+        "m": "⁦walk⁩",
+        "s": 115
+       },
+       {
+        "e": "👦",
+        "x": 1050,
+        "y": 520,
+        "m": "⁦pop⁩",
+        "s": 96
+       },
+       {
+        "e": "🐺",
+        "x": 400,
+        "y": 540,
+        "m": "⁦walk⁩",
+        "s": 86
+       }
+      ],
+      "cap": "⁦Go!⁩"
+     },
+     "id": "fm-g5-english-t2-u7-06-skills-play-05"
+    },
+    {
+     "set": "studio",
+     "say": "ما بينَ القوسينِ يسمّى «إرشاداتُ المسرح»: تخبرُنا بما تفعلُه الشخصيّات.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "sent",
+      "lines": [
+       {
+        "t": "(Hala runs away down the road.)",
+        "hl": [
+         "(Hala",
+         "runs",
+         "away"
+        ],
+        "m": "إرشادٌ مسرحيّ",
+        "e": "🏃"
+       },
+       {
+        "t": "Hala: You aren't Aunt Mona!",
+        "hl": [
+         "Hala:"
+        ],
+        "m": "اسمُ الشخصيّةِ ثمّ كلامُها",
+        "e": "🗣️"
+       }
+      ],
+      "title": "Stage directions"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Stage directions tell us …",
+      "options": [
+       {
+        "text": "what the characters are doing"
+       },
+       {
+        "text": "the name of the play"
+       },
+       {
+        "text": "the ticket price"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u7l6-film3"
+     },
+     "id": "fm-g5-english-t2-u7-06-skills-play-06"
+    },
+    {
+     "set": "studio",
+     "say": "الاستماع: لقاءٌ مع كاتبةٍ مسرحيّة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦Dalia is a playwright: she writes plays.⁩",
+       "⁦She has written a new play for children.⁩",
+       "⁦Today she has been for a walk.⁩"
+      ],
+      "title": "⁦Meet Dalia⁩"
+     },
+     "id": "fm-g5-english-t2-u7-06-skills-play-07"
+    },
+    {
+     "set": "studio",
+     "say": "التحدّث: ماذا سيحدثُ بعدَ ذلك؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👦",
+        "t": "What do you think happens next?"
+       },
+       {
+        "e": "👧",
+        "t": "I think Hala climbs up a tree!",
+        "r": true
+       },
+       {
+        "e": "👦",
+        "t": "I think the old man helps her."
+       }
+      ],
+      "title": "What happens next?"
+     },
+     "id": "fm-g5-english-t2-u7-06-skills-play-08"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: نكتب النهاية",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦In my ending, the bike breaks!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🚲",
+      "t": "⁦the bike breaks⁩"
+     },
+     "id": "lf-g5-english-t2-u7-06-skills-play-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "⁦Then what? Does the wolf catch her?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🐺",
+      "t": "⁦the wolf⁩"
+     },
+     "id": "lf-g5-english-t2-u7-06-skills-play-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "⁦No! The old man comes with his stick and shouts. The wolf runs away!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "👴",
+      "t": "⁦(He shouts.)⁩"
+     },
+     "id": "lf-g5-english-t2-u7-06-skills-play-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "⁦Great! You used stage directions in brackets.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "Where do we write stage directions?",
+      "options": [
+       {
+        "text": "in brackets"
+       },
+       {
+        "text": "in the title"
+       },
+       {
+        "text": "at the end"
+       }
+      ],
+      "answer": 0,
+      "id": "g5en2-u7l6-life4"
+     },
+     "cam": "two",
+     "at": 1330,
+     "id": "lf-g5-english-t2-u7-06-skills-play-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مين بيكتب نصوص المسرحيّات؟ الكاتبة المسرحيّة: ⁦I write the stage directions in brackets.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "⁦idle⁩",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/roman-theatre.jpg",
+      "cap": "الكاتبةُ المسرحيّة",
+      "credit": "Bernard Gagnon · CC BY-SA 4.0 · Wikimedia Commons"
+     },
+     "id": "lf-g5-english-t2-u7-06-skills-play-05",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "read",
+    "prompt": "Read the play. Tap the coloured words for their meaning.",
+    "title": "Hala in the hills (a play)",
+    "paras": [
+     "Scene 1: On the road. (A girl, Hala, is walking through the hills with a small bag. An old man is sitting next to the road. He's looking for something in the grass.)",
+     "Hala: Hello! I'm going to visit my aunt. Are you OK? Old man: I've lost my glasses! I can't see anything! (Hala looks in the grass and finds the glasses.) Hala: Here they are! Old man: Thank you! You have helped me and, when you need help, I will help you.",
+     "(Hala walks on. Soon she comes to a boy. He's pulling a kite out of a tree, but it's stuck.) Hala: Let me help! (They pull together and the kite comes out.) Boy: Thank you! You have helped me and, when you need help, I will help you.",
+     "Scene 2: At a house. (Hala knocks on a door. It opens slowly. A big grey wolf is standing there!) Hala: You aren't Aunt Mona! Wolf: No, I'm not. Hala: Help! (Hala runs away down the road.)",
+     "Scene 3: On the road. (Hala stops, out of breath. The boy is sitting under the tree with his kite.) Boy: What's the matter? Hala: A wolf is chasing me! Boy: Here, take my bike. Go!"
+    ],
+    "review": false,
+    "gloss": [
+     [
+      "glasses",
+      "نظّارة"
+     ],
+     [
+      "stuck",
+      "عالقة"
+     ],
+     [
+      "wolf",
+      "ذئب"
+     ],
+     [
+      "chasing",
+      "يطارد"
+     ],
+     [
+      "breath",
+      "النَّفَس"
+     ]
+    ],
+    "src": "a QAIRA play (same pattern as the Pupil's Book play)",
+    "id": "g5en2-u7l6-a5"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "Complete the sentences. Use 1, 2 or 3 words."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "Hala is going to visit her ___.",
+    "options": [
+     "aunt",
+     "uncle",
+     "grandma"
+    ],
+    "answer": 0,
+    "id": "g5en2-u7l6-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "The old man has lost his ___.",
+    "options": [
+     "glasses",
+     "stick",
+     "bag"
+    ],
+    "answer": 0,
+    "id": "g5en2-u7l6-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "The boy's ___ is stuck in a tree.",
+    "options": [
+     "kite",
+     "ball",
+     "cat"
+    ],
+    "answer": 0,
+    "id": "g5en2-u7l6-a8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "A ___ opens the door.",
+    "options": [
+     "wolf",
+     "bear",
+     "lion"
+    ],
+    "answer": 0,
+    "id": "g5en2-u7l6-a9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Choose:",
+    "sentence": "The boy gives Hala his ___.",
+    "options": [
+     "bike",
+     "kite",
+     "scooter"
+    ],
+    "answer": 0,
+    "id": "g5en2-u7l6-a10"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "Speech or stage direction?",
+    "bins": [
+     {
+      "t": "speech",
+      "e": "🗣️"
+     },
+     {
+      "t": "stage direction",
+      "e": "🎬"
+     }
+    ],
+    "items": [
+     {
+      "t": "I've lost my glasses!",
+      "b": 0
+     },
+     {
+      "t": "(Hala looks in the grass.)",
+      "b": 1
+     },
+     {
+      "t": "Here, take my bike.",
+      "b": 0
+     },
+     {
+      "t": "(Hala runs away.)",
+      "b": 1
+     }
+    ],
+    "id": "g5en2-u7l6-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "read",
+    "prompt": "Read (or listen) and remember the details.",
+    "title": "Meet Dalia",
+    "paras": [
+     "Dalia is a playwright: she writes plays, not poems. She has written a new play for children, and you can see it at the Children's Theatre next month.",
+     "Dalia writes every day for four hours. Today she went for a walk in the morning, but she hasn't been for a run."
+    ],
+    "review": false,
+    "src": "a QAIRA listening text",
+    "id": "g5en2-u7l6-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Dalia is a poet.",
+    "answer": false,
+    "id": "g5en2-u7l6-b13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "You can see her play at the Children's Theatre.",
+    "answer": true,
+    "id": "g5en2-u7l6-b14"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Dalia writes every day for six hours.",
+    "answer": false,
+    "id": "g5en2-u7l6-b15"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "Today she went for a walk, and she's also been for a run.",
+    "answer": false,
+    "id": "g5en2-u7l6-b16"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Write your ending to the play (Scene 4). Use stage directions in brackets.",
+    "rubric": [
+     "What happens after Hala gets the bike?",
+     "Which characters are in the scene?",
+     "What happens at the end?",
+     "stage directions ( )"
+    ],
+    "review": false,
+    "min": 45,
+    "checks": [
+     {
+      "t": "stage directions",
+      "re": "\\(.+\\)",
+      "n": 2
+     },
+     {
+      "t": "Hala:",
+      "re": "Hala:"
+     }
+    ],
+    "sample": "Scene 4: On the road\n(Hala is on the bike. Suddenly the chain comes off.)\nHala: Oh no! The wolf is coming! What am I going to do?\n(The old man walks out from behind a rock with his stick.)\nOld man: You helped me, so now I will help you!\n(He shouts and waves his stick. The wolf is frightened and runs away.)\nHala: Thank you! I'm safe!",
+    "id": "g5en2-u7l6-c17"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "A person who writes plays is a …",
+     "options": [
+      {
+       "text": "playwright"
+      },
+      {
+       "text": "poet"
+      },
+      {
+       "text": "director"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u7l6-q18"
+    },
+    {
+     "type": "choice",
+     "prompt": "Stage directions are written …",
+     "options": [
+      {
+       "text": "in brackets"
+      },
+      {
+       "text": "in capitals"
+      },
+      {
+       "text": "in red"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u7l6-q19"
+    },
+    {
+     "type": "choice",
+     "prompt": "Hala: Help! — «Hala» shows …",
+     "options": [
+      {
+       "text": "who is speaking"
+      },
+      {
+       "text": "where she is"
+      },
+      {
+       "text": "what she does"
+      }
+     ],
+     "answer": 0,
+     "id": "g5en2-u7l6-q20"
+    }
+   ]
+  }
+ ]
+}
