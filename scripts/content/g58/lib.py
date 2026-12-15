@@ -43,14 +43,17 @@ PHOTOS = os.path.join(ROOT, "public/lessons/photos")
 
 # ---------------------------------------------------------------- film shots (documentary, narrator only)
 _AR = re.compile(r"[\u0600-\u06FF]")
-_NUM = r"\(?√?[0-9][0-9,.]*[²³]?\)?°?"
-_RUN = re.compile(_NUM + r"(?:\s*[+\-−×÷=<>≈≤≥≠]\s*(?:" + _NUM + r"|[?؟]))+")
+_NUM = r"\(?√?[0-9][0-9,.]*(?: [0-9]+/[0-9]+|/[0-9]+)?[²³]?\)?°?"    # 2 3/4 and 11/4 are one number
+_RUN = re.compile(_NUM + r"(?:\s*[+\-−×÷=<>≈≤≥≠]\s*(?:" + _NUM + r"|[?؟]))+"
+                  r"|(?<![0-9/])[0-9]+ [0-9]+/[0-9]+(?: (?:cm|km|kg|mm|m²|m|g|L|ton)(?![A-Za-z]))?")   # a mixed number alone
 
 
 def iso(text):
     """keep every maths run of an Arabic line left to right (an isolate around "70 + 5" or "35 × 16 = 560"),
     or a right-to-left line shows it backwards ("5 + 70"). Pure maths lines are left alone: they are drawn LTR."""
-    if not isinstance(text, str) or not _AR.search(text) or "\u2066" in text: return text
+    if not isinstance(text, str) or "\u2066" in text: return text
+    if not _AR.search(text):   # a maths-only title or label: the whole line left to right ("4 − 3/8" showed as "3/8 − 4")
+        return "\u2066" + text.replace("؟", "?") + "\u2069" if _RUN.search(text) else text
     return _RUN.sub(lambda m: "\u2066" + m.group(0).replace("؟", "?") + "\u2069", text)
 
 
@@ -165,6 +168,15 @@ def QSTEPS(prompt, steps, given=None, explain=None, id=None, **k):
     return dict(type="steps", prompt=prompt, steps=out, **({"given": list(given)} if given else {}), **_x(explain, id, k))
 def QERR(prompt, lines, bad, fix, answer, why=None, id=None, **k):
     return dict(type="spoterr", prompt=prompt, lines=[str(x) for x in lines], bad=bad, fix=[str(x) for x in fix], answer=answer, **({"why": why} if why else {}), **_x(None, id, k))
+def QFR(prompt, expr, ans, simplest=True, improper=False, explain=None, id=None, **k):
+    """type a fraction or a mixed number: ans "3/8" or "2 3/4"; expr is the line shown with the answer box (? = box)"""
+    w, f = (ans.split() + [None])[:2] if " " in ans else (None, ans)
+    n, d = (int(x) for x in f.split("/"))
+    q = dict(type="fracin", prompt=prompt or "أكتبُ الناتجَ في أبسطِ صورة:", n=n, d=d, expr=expr, **_x(explain, id, k))
+    if w is not None: q["w"] = int(w)
+    if simplest: q["simplest"] = True
+    if improper: q["improper"] = True
+    return q
 def QW(type, prompt, id=None, explain=None, **k):
     """any other question widget by its type (pv6, numberline, pline, colcalc, fracin, decin, barset, …)"""
     return dict(type=type, prompt=prompt, **_x(explain, id, k))

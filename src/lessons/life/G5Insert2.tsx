@@ -15,6 +15,7 @@
  *           sentence n × n = n²; root = true turns it round: from the area back to the side (√n² = n).
  *  - mtable: the multiplication table 1–n with the perfect squares lighting up down its diagonal. */
 import { Tx, Panel, ease } from "./G5Insert";
+import { Row } from "./FracInsert";
 
 export type G5Prop2 =
   | { kind: "dbl"; n: number; a: number; b: number; op: "×2" | "÷2"; ra: number; rb: number; res: number; cap?: string }
@@ -68,11 +69,30 @@ function Tree({ p, t }: { p: Extract<G5Prop2, { kind: "dbl" }>; t: number }) {
   );
 }
 
+
+/* a work row with fractions: "2 3/4 = [(4×2)+3|4] = 11/4": a/b and [top|bottom] are stacked, a whole number right
+ * before a fraction makes a mixed number, any other piece is a sign or a word */
+const FR = /^(\d+)\/(\d+)$|^\[([^|\]]+)\|([^\]]+)\]$/;
+const hasFrac = (e: string) => e.split(/\s+/).some((k) => FR.test(k));
+type RowTok = Parameters<typeof Row>[0]["items"][number];
+function fracToks(e: string, c: string): RowTok[] {
+  const ks = e.split(/\s+/).filter(Boolean), out: RowTok[] = [];
+  for (let i = 0; i < ks.length; i++) {
+    const m = ks[i].match(FR);
+    if (m) { out.push({ f: [m[1] ?? m[3], m[2] ?? m[4]], c }); continue; }
+    if (/^\d+$/.test(ks[i]) && i + 1 < ks.length && FR.test(ks[i + 1])) {
+      const n = ks[i + 1].match(FR)!; out.push({ f: [n[1] ?? n[3], n[2] ?? n[4]], w: ks[i], c }); i++; continue;
+    }
+    out.push({ t: ks[i], c: /^[0-9]+$/.test(ks[i]) ? c : "#cbd5e1" });
+  }
+  return out;
+}
+
 function Chain({ p, t, dur }: { p: Extract<G5Prop2, { kind: "work" }>; t: number; dur: number }) {
   const R = p.rows.length, top = p.title ? 205 : 170, gap = Math.min(96, 430 / Math.max(1, R));
   const each = Math.max(0.9, (dur * 0.7) / R), big = Math.min(58, gap * 0.62);
   const noted = p.rows.some((r) => r.n);
-  const ex = noted ? 590 : 800;
+  const ex = noted ? 560 : 800, hw = noted ? 400 : 420;   // the expression box ends at 960, the notes start at 1440 and stop by 990
   return (
     <g>
       <Panel x={120} y={top - 70} w={1360} h={gap * R + 90} />
@@ -81,9 +101,10 @@ function Chain({ p, t, dur }: { p: Extract<G5Prop2, { kind: "work" }>; t: number
         const o = ease((t - 0.5 - i * each) / 0.5), y = top + i * gap + gap / 2 - 10;
         return (
           <g key={i} opacity={o}>
-            {r.hl && <rect x={ex - 420} y={y - gap / 2 + 6} width={840} height={gap - 12} rx="16" fill={GOLD} fillOpacity=".14" stroke={GOLD} strokeOpacity=".7" strokeWidth="3" />}
-            <Tx x={ex} y={y} s={big} w={900} c={r.hl ? GOLD : "#f1f5f9"} ltr>{r.e}</Tx>
-            {r.n && <Tx x={1440} y={y} s={Math.min(32, big * 0.6)} c="#7ec8ff" w={700} a="start">{r.n}</Tx>}
+            {r.hl && <rect x={ex - hw} y={y - gap / 2 + 6} width={hw * 2} height={gap - 12} rx="16" fill={GOLD} fillOpacity=".14" stroke={GOLD} strokeOpacity=".7" strokeWidth="3" />}
+            {hasFrac(r.e) ? <Row cx={ex} y={y} s={Math.min(46, gap * 0.4)} items={fracToks(r.e, r.hl ? GOLD : "#f1f5f9")} />
+              : <Tx x={ex} y={y} s={big} w={900} c={r.hl ? GOLD : "#f1f5f9"} ltr>{r.e}</Tx>}
+            {r.n && <Tx x={1440} y={y} s={Math.min(32, big * 0.6, 900 / r.n.length)} c="#7ec8ff" w={700} a="start">{r.n}</Tx>}
           </g>
         );
       })}

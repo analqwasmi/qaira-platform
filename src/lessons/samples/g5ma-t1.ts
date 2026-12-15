@@ -20,6 +20,13 @@ import L15 from "../../../content/grade5-math-t1/u3-04-gcf.json";
 import L16 from "../../../content/grade5-math-t1/u3-05-lcm.json";
 import L17 from "../../../content/grade5-math-t1/u3-06-squares.json";
 import L18 from "../../../content/grade5-math-t1/u3-07-unit-test.json";
+import L19 from "../../../content/grade5-math-t1/u4-01-mixed.json";
+import L20 from "../../../content/grade5-math-t1/u4-02-compare.json";
+import L21 from "../../../content/grade5-math-t1/u4-03-add.json";
+import L22 from "../../../content/grade5-math-t1/u4-04-subtract.json";
+import L23 from "../../../content/grade5-math-t1/u4-05-multiply.json";
+import L24 from "../../../content/grade5-math-t1/u4-06-divide.json";
+import L25 from "../../../content/grade5-math-t1/u4-07-unit-test.json";
 export const G5MA_T1: BookLesson[] = [
   { unit: 1, unitTitle: "الأعداد: جمعها وطرحها", no: 1, title: "القيمة المنزلية ضمن الملايين", slug: "u1-01-millions", pages: "8–11", summary: "دورة الملايين، والقيمة المنزليّة لكلّ رقم في عدد ضمن الملايين، وكتابة العدد بالصيغ القياسيّة واللفظيّة والتحليليّة.", lesson: L0 as unknown as Lesson },
   { unit: 1, unitTitle: "الأعداد: جمعها وطرحها", no: 2, title: "مقارنة الأعداد وترتيبها", slug: "u1-02-compare", pages: "12–15", summary: "مقارنة الأعداد ضمن الملايين باستعمال القيمة المنزليّة والرموز > و < و =، وترتيبها تصاعديّاً وتنازليّاً.", lesson: L1 as unknown as Lesson },
@@ -40,4 +47,11 @@ export const G5MA_T1: BookLesson[] = [
   { unit: 3, unitTitle: "خصائص الأعداد", no: 5, title: "المضاعف المشترك الأصغر", slug: "u3-05-lcm", pages: "64–67", summary: "مضاعفات العدد الكلّيّ، والمضاعفات المشتركة، والمضاعف المشترك الأصغر (م.م.أ) لعددين بكتابة المضاعفات وبالتحليل إلى العوامل الأوّليّة، وتطبيقه في مسائل التكرار والالتقاء.", lesson: L16 as unknown as Lesson },
   { unit: 3, unitTitle: "خصائص الأعداد", no: 6, title: "مربع العدد والجذر التربيعي", slug: "u3-06-squares", pages: "68–71", summary: "مربّع العدد (ناتج ضرب العدد في نفسه) ورمزه، والمربّع الكامل، والجذر التربيعيّ للمربّع الكامل ورمزه √، وتطبيقهما في مساحات المربّعات.", lesson: L17 as unknown as Lesson },
   { unit: 3, unitTitle: "خصائص الأعداد", no: 7, title: "اختبار نهاية الوحدة ومشروعها", slug: "u3-07-unit-test", pages: "53، 72–73", summary: "مراجعة شاملة للوحدة: قابليّة القسمة، التحليل إلى العوامل الأوّليّة، (ع.م.أ)، (م.م.أ)، المربّعات والجذور؛ مع مشروع الوحدة: سلّم مربّعات الأعداد.", lesson: L18 as unknown as Lesson },
+  { unit: 4, unitTitle: "الكسور والعمليات عليها", no: 1, title: "الأعداد الكسرية", slug: "u4-01-mixed", pages: "74–79", summary: "الكسر الفعليّ وغير الفعليّ والعدد الكسريّ؛ كتابة الكسر غير الفعليّ في صورة عدد كسريّ (بالقسمة الطويلة أو على خطّ الأعداد)، وكتابة العدد الكسريّ في صورة كسر غير فعليّ (بالضرب والجمع أو بجمع الكسور المتشابهة)، والمقارنة بينها.", lesson: L19 as unknown as Lesson },
+  { unit: 4, unitTitle: "الكسور والعمليات عليها", no: 2, title: "مقارنة الكسور والأعداد الكسرية وترتيبها", slug: "u4-02-compare", pages: "80–85", summary: "نشاط مفاهيميّ بالنماذج: مقارنة كسرين لهما المقام نفسه أو البسط نفسه؛ ثمّ مقارنة الكسور ذات المقامات المختلفة بإيجاد كسور مكافئة باستعمال (م.م.أ)، ومقارنة الأعداد الكسريّة وترتيبها تصاعديّاً وتنازليّاً.", lesson: L20 as unknown as Lesson },
+  { unit: 4, unitTitle: "الكسور والعمليات عليها", no: 3, title: "جمع الكسور", slug: "u4-03-add", pages: "86–88", summary: "جمع كسرين غير متشابهين مقام أحدهما مضاعف للآخر (بإيجاد كسر مكافئ)، وجمع أعداد كسريّة غير متشابهة (الكسور أوّلاً ثمّ الأعداد الكلّيّة، وكتابة الناتج في أبسط صورة)، مع التحقّق بالنماذج.", lesson: L21 as unknown as Lesson },
+  { unit: 4, unitTitle: "الكسور والعمليات عليها", no: 4, title: "طرح الكسور", slug: "u4-04-subtract", pages: "89–92", summary: "طرح كسرين غير متشابهين مقام أحدهما مضاعف للآخر، وطرح كسر من عدد كلّيّ (كتابة العدد الكلّيّ كسراً أو عدداً كسريّاً)، وطرح الأعداد الكسريّة، مع التحقّق بالنماذج وكتابة الناتج في أبسط صورة.", lesson: L22 as unknown as Lesson },
+  { unit: 4, unitTitle: "الكسور والعمليات عليها", no: 5, title: "ضرب الكسور", slug: "u4-05-multiply", pages: "93–97", summary: "نشاط مفاهيميّ: ضرب كسر في كسر بالنماذج (1/2 × 1/3 = نصف الثلث)؛ ثمّ ضرب الكسور (البسط × البسط، والمقام × المقام)، والاختصار قبل الضرب أو بعده، وكتابة الناتج في أبسط صورة، وتطبيقات حياتيّة.", lesson: L23 as unknown as Lesson },
+  { unit: 4, unitTitle: "الكسور والعمليات عليها", no: 6, title: "قسمة الكسور", slug: "u4-06-divide", pages: "98–103", summary: "نشاط مفاهيميّ: قسمة كسر على كسر بالنماذج (كم سدساً في الثلثين؟)؛ ثمّ المقلوب، وقسمة الكسور بالضرب في مقلوب المقسوم عليه، والاختصار قبل الضرب، والقسمة على عدد كلّيّ وقسمة عدد كلّيّ على كسر، وتطبيقات حياتيّة.", lesson: L24 as unknown as Lesson },
+  { unit: 4, unitTitle: "الكسور والعمليات عليها", no: 7, title: "اختبار نهاية الوحدة ومشروعها", slug: "u4-07-unit-test", pages: "74–75، 104–105", summary: "مراجعة شاملة للوحدة: الأعداد الكسريّة، المقارنة والترتيب، الجمع، الطرح، الضرب، القسمة؛ مع مشروع الوحدة: الكسور والوقت.", lesson: L25 as unknown as Lesson },
 ];
