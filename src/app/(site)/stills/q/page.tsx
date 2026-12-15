@@ -11,8 +11,9 @@ import { G5MA_T1 } from "@/lessons/samples/g5ma-t1";
 import { G5MA_T2 } from "@/lessons/samples/g5ma-t2";
 import { G5SC_T1 } from "@/lessons/samples/g5sc-t1";
 import { G5SC_T2 } from "@/lessons/samples/g5sc-t2";
+import { G8IS_T1 } from "@/lessons/samples/g8is-t1";
 
-const BOOKS: Record<string, BookLesson[]> = { "g5ma-t1": G5MA_T1, "g5ma-t2": G5MA_T2, "g5sc-t1": G5SC_T1, "g5sc-t2": G5SC_T2 };
+const BOOKS: Record<string, BookLesson[]> = { "g5ma-t1": G5MA_T1, "g5ma-t2": G5MA_T2, "g5sc-t1": G5SC_T1, "g5sc-t2": G5SC_T2, "g8is-t1": G8IS_T1 };
 
 function One() {
   const sp = useSearchParams();
