@@ -1,0 +1,1243 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "يحلّل ثلاثيّات الحدود على الصورة x² + bx + c",
+  "يحدّد إشارتي العددين m وn من إشارتي b وc",
+  "يستعمل التحليل لإيجاد أبعاد مستطيل"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "بيتٌ زجاجيٌّ للزراعةِ يغطّي منطقةً مستطيلةً مساحتُها (x² + 5x + 6) m² وعرضُها (x + 2) m. ما طولُها؟",
+   "image": "/lessons/photos/greenhouse.jpg"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "جرّبْ قبلَ الشرح:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "عددانِ مجموعُهما 5 وحاصلُ ضربِهما 6:",
+    "options": [
+     {
+      "text": "2 و3"
+     },
+     {
+      "text": "1 و6"
+     },
+     {
+      "text": "1 و5"
+     },
+     {
+      "text": "−2 و−3"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: عددانِ بمجموعٍ وحاصلِ ضرب",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "حين نضربُ قوسينِ مثل (x + 2)(x + 3) يظهرُ نمطٌ ثابت. إذا فهمناه، صارَ التحليلُ لعبةَ بحثٍ عن عددين.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "x² + bx + c",
+      "kick": "السؤال الكبير",
+      "sub": "تحليلُ ثلاثيّاتِ الحدود",
+      "src": "/lessons/photos/greenhouse.jpg"
+     },
+     "id": "fm-g8-math-t1-u2-02-trinomials-x2-01"
+    },
+    {
+     "set": "studio",
+     "say": "(x + 2)(x + 3) = x² + 3x + 2x + 2 × 3 = x² + 5x + 6. ألاحظُ: معاملُ الحدِّ الأوسطِ 5 = 2 + 3، والحدُّ الأخيرُ 6 = 2 × 3. وعموماً: (x + m)(x + n) = x² + (m + n)x + mn.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "work",
+      "rows": [
+       {
+        "e": "(x + 2)(x + 3) = x² + 3x + 2x + 6",
+        "n": "التوزيع"
+       },
+       {
+        "e": "= x² + 5x + 6",
+        "n": "⁦5 = 2 + 3⁩ ، ⁦6 = 2 × 3⁩",
+        "hl": true
+       },
+       {
+        "e": "(x + m)(x + n) = x² + (m + n)x + mn",
+        "n": "النمط",
+        "hl": true
+       }
+      ]
+     },
+     "dur": 14,
+     "id": "fm-g8-math-t1-u2-02-trinomials-x2-02"
+    },
+    {
+     "set": "studio",
+     "say": "تحليلُ ثلاثيّ الحدود x² + bx + c: أجدُ عددينِ m وn مجموعُهما b، وحاصلُ ضربِهما c، ثمّ أكتب: x² + bx + c = (x + m)(x + n).",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦m + n = b⁩",
+       "⁦m × n = c⁩",
+       "⁦x² + bx + c = (x + m)(x + n)⁩"
+      ],
+      "title": "أتعلّم"
+     },
+     "id": "fm-g8-math-t1-u2-02-trinomials-x2-03"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 1: x² + 7x + 12. أبحثُ في أزواجِ عواملِ 12 الموجبةِ عن زوجٍ مجموعُه 7: (1، 12) مجموعُهما 13، (2، 6) مجموعُهما 8، (3، 4) مجموعُهما 7 ✓. إذن x² + 7x + 12 = (x + 3)(x + 4). وأتحقّق: (x + 3)(x + 4) = x² + 4x + 3x + 12 = x² + 7x + 12.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tbl",
+      "head": [
+       "أزواجُ العوامل",
+       "مجموعُ العاملين"
+      ],
+      "rows": [
+       [
+        "1، 12",
+        "13"
+       ],
+       [
+        "2، 6",
+        "8"
+       ],
+       [
+        "3، 4",
+        "7 ✓"
+       ]
+      ],
+      "title": "عواملُ 12 الموجبة",
+      "hl": 2
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "أحلّلُ تحليلاً كاملاً: x² + 9x + 14",
+      "options": [
+       {
+        "text": "(x + 2)(x + 7)"
+       },
+       {
+        "text": "(x + 1)(x + 14)"
+       },
+       {
+        "text": "(x + 3)(x + 6)"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma1-u2l2-film2"
+     },
+     "dur": 14,
+     "id": "fm-g8-math-t1-u2-02-trinomials-x2-04"
+    },
+    {
+     "set": "studio",
+     "say": "الإشارات: إذا كانت c موجبة، فلـ m وn الإشارةُ نفسُها، وهي إشارةُ b: موجبتانِ إذا كانت b موجبة، وسالبتانِ إذا كانت b سالبة. وإذا كانت c سالبة، فإشارتا m وn مختلفتان.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦c > 0⁩ و ⁦b > 0⁩: كلاهما موجب",
+       "⁦c > 0⁩ و ⁦b < 0⁩: كلاهما سالب",
+       "⁦c < 0⁩: إشارتانِ مختلفتان"
+      ],
+      "title": "أتعلّم"
+     },
+     "id": "fm-g8-math-t1-u2-02-trinomials-x2-05"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 2: x² − 10x + 16: b = −10 وc = 16، إذن العددانِ سالبان. أزواجُ عواملِ 16 السالبة: (−1، −16) مجموعُهما −17، (−2، −8) مجموعُهما −10 ✓، (−4، −4) مجموعُهما −8. إذن = (x − 2)(x − 8).",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tbl",
+      "head": [
+       "أزواجُ العوامل",
+       "مجموعُ العاملين"
+      ],
+      "rows": [
+       [
+        "−1، −16",
+        "−17"
+       ],
+       [
+        "−2، −8",
+        "−10 ✓"
+       ],
+       [
+        "−4، −4",
+        "−8"
+       ]
+      ],
+      "title": "عواملُ 16 السالبة",
+      "hl": 1
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "أحلّلُ تحليلاً كاملاً: x² − 11x + 30",
+      "options": [
+       {
+        "text": "(x − 5)(x − 6)"
+       },
+       {
+        "text": "(x + 5)(x + 6)"
+       },
+       {
+        "text": "(x − 3)(x − 10)"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma1-u2l2-film3"
+     },
+     "dur": 13,
+     "id": "fm-g8-math-t1-u2-02-trinomials-x2-06"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 3: x² + x − 20: c سالبة، فالإشارتانِ مختلفتان، ومجموعُهما 1. أزواجُ عواملِ −20: (1، −20)، (−1، 20)، (2، −10)، (−2، 10)، (4، −5)، (−4، 5) مجموعُهما 1 ✓. إذن = (x − 4)(x + 5).",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tbl",
+      "head": [
+       "أزواجُ العوامل",
+       "مجموعُ العاملين"
+      ],
+      "rows": [
+       [
+        "1، −20",
+        "−19"
+       ],
+       [
+        "−1، 20",
+        "19"
+       ],
+       [
+        "2، −10",
+        "−8"
+       ],
+       [
+        "−2، 10",
+        "8"
+       ],
+       [
+        "4، −5",
+        "−1"
+       ],
+       [
+        "−4، 5",
+        "1 ✓"
+       ]
+      ],
+      "title": "عواملُ −20 (إشارتانِ مختلفتان)",
+      "hl": 5
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "أحلّلُ تحليلاً كاملاً: x² − x − 42",
+      "options": [
+       {
+        "text": "(x − 7)(x + 6)"
+       },
+       {
+        "text": "(x + 7)(x − 6)"
+       },
+       {
+        "text": "(x − 21)(x + 2)"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma1-u2l2-film4"
+     },
+     "dur": 14,
+     "id": "fm-g8-math-t1-u2-02-trinomials-x2-07"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 4 من الحياة: مرآةٌ مستطيلةٌ مساحتُها (x² + 9x + 18) m²، وعرضُها (x + 3) m. أجدُ طولَها ومحيطَها بدلالةِ x.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/kitchen-scale.jpg",
+      "cap": "المساحة = الطول × العرض",
+      "credit": "Cristian.giovanetti · CC BY-SA 4.0 · Wikimedia Commons"
+     },
+     "id": "fm-g8-math-t1-u2-02-trinomials-x2-08"
+    },
+    {
+     "set": "studio",
+     "say": "(x + 3) أحدُ العاملين، إذن m = 3، وأبحثُ عن n: 3 × n = 18 و3 + n = 9، إذن n = 6. الطول (x + 6). المحيط P = 2l + 2w = 2(x + 6) + 2(x + 3) = 4x + 18 m.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "geofig",
+      "fig": {
+       "kind": "gpoly",
+       "shapes": [
+        {
+         "pts": [
+          [
+           0,
+           0
+          ],
+          [
+           140,
+           0
+          ],
+          [
+           140,
+           70
+          ],
+          [
+           0,
+           70
+          ]
+         ],
+         "sides": [
+          "⁦x + 6⁩",
+          "⁦x + 3⁩",
+          null,
+          null
+         ],
+         "right": [
+          0,
+          1,
+          2,
+          3
+         ],
+         "l": "⁦x² + 9x + 18⁩"
+        }
+       ],
+       "title": "⁦P = 4x + 18⁩"
+      }
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "بابٌ مساحتُه (x² − 25x + 100) m² وطولُه (x − 5) m. عرضُه:",
+      "options": [
+       {
+        "text": "x − 20"
+       },
+       {
+        "text": "x + 20"
+       },
+       {
+        "text": "x − 5"
+       },
+       {
+        "text": "x − 25"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma1-u2l2-film5"
+     },
+     "dur": 12,
+     "id": "fm-g8-math-t1-u2-02-trinomials-x2-09"
+    },
+    {
+     "set": "studio",
+     "say": "الخلاصة: أبحثُ عن عددينِ ضربُهما c ومجموعُهما b، مسترشداً بالإشارات. أنظّمُ أزواجَ العواملِ في جدول. إذا كان بينَ الحدودِ عاملٌ مشتركٌ أُخرجُه أوّلاً. وأتحقّقُ بضربِ العاملين.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "① mn = c ، ⁦m + n = b⁩",
+       "② الإشارات من b وc",
+       "③ ع.م.أ أوّلاً",
+       "④ أتحقّقُ بالضرب"
+      ],
+      "title": "الخلاصة"
+     },
+     "id": "fm-g8-math-t1-u2-02-trinomials-x2-10"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: لوحةُ التوعية",
+   "crew": "c",
+   "shots": [
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "مؤسسة الحسين للسرطان عاملة حملة توعية بالفحص المبكر. اللوحة مساحتها x² + 14x + 48.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎗️",
+      "t": "⁦x² + 14x + 48⁩"
+     },
+     "id": "lf-g8-math-t1-u2-02-trinomials-x2-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "والعرض x + 6… بدّي عدد إذا ضربته في 6 بيطلع 48، ومجموعهم 14.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "id": "lf-g8-math-t1-u2-02-trinomials-x2-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "8! يعني الطول x + 8.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "محيطُ اللوحةِ بدلالةِ x:",
+      "options": [
+       {
+        "text": "4x + 28"
+       },
+       {
+        "text": "2x + 14"
+       },
+       {
+        "text": "4x + 14"
+       },
+       {
+        "text": "x² + 14x"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma1-u2l2-life6"
+     },
+     "cam": "two",
+     "at": 580.0,
+     "id": "lf-g8-math-t1-u2-02-trinomials-x2-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "boy",
+     "say": "والمحيط 2(x + 8) + 2(x + 6) = 4x + 28.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 580.0,
+     "id": "lf-g8-math-t1-u2-02-trinomials-x2-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "dad",
+     "say": "مصمّم الإعلانات والطابع بيحسبوا أبعاد اللوحات من مساحتها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/cityscape.jpg",
+      "cap": "التحليلُ في التصميم",
+      "credit": "Camille Pissarro (1830–1903) · Public domain · Wikimedia Commons"
+     },
+     "id": "lf-g8-math-t1-u2-02-trinomials-x2-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "street",
+     "who": "girl",
+     "say": "ومهندس التعبئة بيحسب أبعاد العلب من حجمها، متل علبة المحارم x³ + 5x² + 4x.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 470,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 610,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/kitchen-scale.jpg",
+      "cap": "التحليلُ في التعبئة",
+      "credit": "Cristian.giovanetti · CC BY-SA 4.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-math-t1-u2-02-trinomials-x2-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أحلّلُ كلّاً ممّا يأتي."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أحلّلُ تحليلاً كاملاً: x² + 11x + 10",
+    "options": [
+     {
+      "text": "(x + 1)(x + 10)"
+     },
+     {
+      "text": "(x + 2)(x + 5)"
+     },
+     {
+      "text": "(x − 1)(x − 10)"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أحلّلُ تحليلاً كاملاً: y² − 5y + 6",
+    "options": [
+     {
+      "text": "(y − 2)(y − 3)"
+     },
+     {
+      "text": "(y + 2)(y + 3)"
+     },
+     {
+      "text": "(y − 1)(y − 6)"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-a8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أحلّلُ تحليلاً كاملاً: x² + 2x − 8",
+    "options": [
+     {
+      "text": "(x + 4)(x − 2)"
+     },
+     {
+      "text": "(x − 4)(x + 2)"
+     },
+     {
+      "text": "(x + 8)(x − 1)"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-a9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أحلّلُ تحليلاً كاملاً: y² + 20y + 100",
+    "options": [
+     {
+      "text": "(y + 10)(y + 10)"
+     },
+     {
+      "text": "(y + 20)(y + 5)"
+     },
+     {
+      "text": "(y + 50)(y + 2)"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-a10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أحلّلُ تحليلاً كاملاً: w² − 9w − 10",
+    "options": [
+     {
+      "text": "(w − 10)(w + 1)"
+     },
+     {
+      "text": "(w + 10)(w − 1)"
+     },
+     {
+      "text": "(w − 5)(w − 2)"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-a11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أحلّلُ تحليلاً كاملاً: y² + 13y + 30",
+    "options": [
+     {
+      "text": "(y + 3)(y + 10)"
+     },
+     {
+      "text": "(y + 5)(y + 6)"
+     },
+     {
+      "text": "(y + 2)(y + 15)"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-a12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أحلّلُ تحليلاً كاملاً: t² − t − 90",
+    "options": [
+     {
+      "text": "(t − 10)(t + 9)"
+     },
+     {
+      "text": "(t + 10)(t − 9)"
+     },
+     {
+      "text": "(t − 18)(t + 5)"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-a13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أحلّلُ تحليلاً كاملاً: x² + 2x − 24",
+    "options": [
+     {
+      "text": "(x + 6)(x − 4)"
+     },
+     {
+      "text": "(x − 6)(x + 4)"
+     },
+     {
+      "text": "(x + 12)(x − 2)"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-a14"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أحلّلُ تحليلاً كاملاً: x² + 29x + 100",
+    "options": [
+     {
+      "text": "(x + 4)(x + 25)"
+     },
+     {
+      "text": "(x + 10)(x + 10)"
+     },
+     {
+      "text": "(x + 5)(x + 20)"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-a15"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أحلّلُ تحليلاً كاملاً: q² − 10q + 21",
+    "options": [
+     {
+      "text": "(q − 3)(q − 7)"
+     },
+     {
+      "text": "(q + 3)(q + 7)"
+     },
+     {
+      "text": "(q − 1)(q − 21)"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-a16"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أحلّلُ تحليلاً كاملاً: x² + x − 30",
+    "options": [
+     {
+      "text": "(x + 6)(x − 5)"
+     },
+     {
+      "text": "(x − 6)(x + 5)"
+     },
+     {
+      "text": "(x + 10)(x − 3)"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-a17"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أحلّلُ تحليلاً كاملاً: w² + 11w + 18",
+    "options": [
+     {
+      "text": "(w + 2)(w + 9)"
+     },
+     {
+      "text": "(w + 3)(w + 6)"
+     },
+     {
+      "text": "(w + 1)(w + 18)"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-a18"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أحلّلُ تحليلاً كاملاً: f² + 22f + 21",
+    "options": [
+     {
+      "text": "(f + 1)(f + 21)"
+     },
+     {
+      "text": "(f + 3)(f + 7)"
+     },
+     {
+      "text": "(f + 11)(f + 2)"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-a19"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أحلّلُ تحليلاً كاملاً: m² − 18m + 81",
+    "options": [
+     {
+      "text": "(m − 9)(m − 9)"
+     },
+     {
+      "text": "(m + 9)(m − 9)"
+     },
+     {
+      "text": "(m − 3)(m − 27)"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-a20"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "كلُّ ثلاثيّ حدودٍ يمثّلُ مساحةَ مستطيلٍ بالمترِ المربّع. أجدُ طولاً وعرضاً ممكنين."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "x² + 2x − 48",
+    "options": [
+     {
+      "text": "(x + 8) و(x − 6)"
+     },
+     {
+      "text": "(x − 8) و(x + 6)"
+     },
+     {
+      "text": "(x + 12) و(x − 4)"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-b21"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "x² − 8x − 9",
+    "options": [
+     {
+      "text": "(x − 9) و(x + 1)"
+     },
+     {
+      "text": "(x + 9) و(x − 1)"
+     },
+     {
+      "text": "(x − 3) و(x + 3)"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-b22"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "x² + x − 72",
+    "options": [
+     {
+      "text": "(x + 9) و(x − 8)"
+     },
+     {
+      "text": "(x − 9) و(x + 8)"
+     },
+     {
+      "text": "(x + 12) و(x − 6)"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-b23"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أحلّلُ تحليلاً كاملاً (أُخرجُ العاملَ المشتركَ الأكبرَ أوّلاً)."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أحلّلُ تحليلاً كاملاً: 2x³ − 2x² − 4x",
+    "options": [
+     {
+      "text": "2x(x − 2)(x + 1)"
+     },
+     {
+      "text": "2x(x + 2)(x − 1)"
+     },
+     {
+      "text": "x(2x − 4)(x + 1)"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-b24"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أحلّلُ تحليلاً كاملاً: 5x³y − 35x²y + 50xy",
+    "options": [
+     {
+      "text": "5xy(x − 2)(x − 5)"
+     },
+     {
+      "text": "5xy(x + 2)(x + 5)"
+     },
+     {
+      "text": "5x(x − 2)(x − 5)"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-b25"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أحلّلُ تحليلاً كاملاً: 3x³y + 18x²y − 21xy",
+    "options": [
+     {
+      "text": "3xy(x + 7)(x − 1)"
+     },
+     {
+      "text": "3xy(x − 7)(x + 1)"
+     },
+     {
+      "text": "3x(x + 7)(x − 1)"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-b26"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أحلّلُ تحليلاً كاملاً: 3x³ + 12x² + 9x",
+    "options": [
+     {
+      "text": "3x(x + 1)(x + 3)"
+     },
+     {
+      "text": "3x(x + 9)(x + 1)"
+     },
+     {
+      "text": "x(3x + 3)(x + 3)"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-b27"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "صحّة: لوحةٌ إعلانيّةٌ مساحتُها (x² + 14x + 48) m² وعرضُها (x + 6) m. طولُها ومحيطُها:",
+    "options": [
+     {
+      "text": "(x + 8) ، (4x + 28)"
+     },
+     {
+      "text": "(x + 8) ، (2x + 14)"
+     },
+     {
+      "text": "(x + 7) ، (4x + 26)"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-b28"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ورقٌ صحّيّ: علبةٌ على شكلِ متوازي مستطيلاتٍ حجمُها (x³ + 5x² + 4x) cm³. أبعادٌ ممكنة:",
+    "options": [
+     {
+      "text": "x و(x + 1) و(x + 4)"
+     },
+     {
+      "text": "x و(x + 2) و(x + 2)"
+     },
+     {
+      "text": "x² و(x + 5) و4"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-b29"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "classify",
+    "prompt": "تبرير: أيُّ القيمِ تجعلُ x² − 7x + m قابلاً للتحليل؟ (أضغطُ كلَّ ما ينطبق)",
+    "items": [
+     {
+      "e": "6"
+     },
+     {
+      "e": "10"
+     },
+     {
+      "e": "12"
+     },
+     {
+      "e": "8"
+     },
+     {
+      "e": "−8"
+     }
+    ],
+    "answer": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "explain": "6 = (−1)(−6)، 10 = (−2)(−5)، 12 = (−3)(−4)، −8 = (−8)(1)",
+    "id": "g8ma1-u2l2-c30"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "classify",
+    "prompt": "أيُّ القيمِ تجعلُ x² + mx − 15 قابلاً للتحليل؟ (أضغطُ كلَّ ما ينطبق)",
+    "items": [
+     {
+      "e": "2"
+     },
+     {
+      "e": "−2"
+     },
+     {
+      "e": "14"
+     },
+     {
+      "e": "−14"
+     },
+     {
+      "e": "8"
+     }
+    ],
+    "answer": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "id": "g8ma1-u2l2-c31"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أحلّلُ تحليلاً كاملاً: تحدٍّ: (x − 3)² − 2(x − 3) − 8 (أفرضُ y = x − 3)",
+    "options": [
+     {
+      "text": "(x − 7)(x − 1)"
+     },
+     {
+      "text": "(x − 4)(x + 2)"
+     },
+     {
+      "text": "(x − 5)(x + 1)"
+     }
+    ],
+    "answer": 0,
+    "explain": "y² − 2y − 8 = (y − 4)(y + 2)، ثمّ أعوّضُ y = x − 3",
+    "id": "g8ma1-u2l2-c32"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أكتشفُ الخطأ: حلّلَ آدمُ وماريا y² + 6y − 16: آدم: (y − 2)(y + 8)، ماريا: (y + 2)(y − 8). أيُّهما إجابتُه صحيحة؟",
+    "options": [
+     {
+      "text": "آدم؛ −2 + 8 = 6 و−2 × 8 = −16"
+     },
+     {
+      "text": "ماريا"
+     },
+     {
+      "text": "كلاهما"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-c33"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أكتب: لتحليلِ y² − 3y − 4 على صورة (y + m)(y + n)، قيمتا m وn:",
+    "options": [
+     {
+      "text": "−4 و1"
+     },
+     {
+      "text": "4 و−1"
+     },
+     {
+      "text": "−2 و2"
+     },
+     {
+      "text": "−3 و−4"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u2l2-c34"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "أحلّلُ تحليلاً كاملاً: x² + 8x + 15",
+     "options": [
+      {
+       "text": "(x + 3)(x + 5)"
+      },
+      {
+       "text": "(x + 1)(x + 15)"
+      },
+      {
+       "text": "(x − 3)(x − 5)"
+      }
+     ],
+     "answer": 0,
+     "id": "g8ma1-u2l2-q35"
+    },
+    {
+     "type": "choice",
+     "prompt": "أحلّلُ تحليلاً كاملاً: x² − 3x − 18",
+     "options": [
+      {
+       "text": "(x − 6)(x + 3)"
+      },
+      {
+       "text": "(x + 6)(x − 3)"
+      },
+      {
+       "text": "(x − 9)(x + 2)"
+      }
+     ],
+     "answer": 0,
+     "id": "g8ma1-u2l2-q36"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "في x² − 9x + 20 يكونُ العددانِ m وn سالبين.",
+     "answer": true,
+     "explain": "c موجبة وb سالبة",
+     "id": "g8ma1-u2l2-q37"
+    }
+   ]
+  }
+ ]
+}
