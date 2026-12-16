@@ -100,7 +100,7 @@ export function NumberLineQ({ q, done, onRight, onWrong }: P<"numberline">) {
 }
 
 /* ---------- keypad answer ---------- */
-function Keypad({ value, onKey, max = 2, neg = false }: { value: string; onKey: (v: string) => void; max?: number; neg?: boolean }) {
+function Keypad({ value, onKey, max = 2, neg = false, dot = false }: { value: string; onKey: (v: string) => void; max?: number; neg?: boolean; dot?: boolean }) {
   return (
     <div className="mx-auto grid w-full max-w-xs grid-cols-5 gap-2" dir="ltr">
       {neg && <button type="button" onClick={() => onKey(value.startsWith("−") ? value.slice(1) : "−" + value)}
@@ -109,7 +109,9 @@ function Keypad({ value, onKey, max = 2, neg = false }: { value: string; onKey: 
         <button key={d} type="button" disabled={value.length >= max} onClick={() => onKey(value + d)}
           className="h-14 rounded-xl border-2 border-line bg-white text-2xl font-bold transition hover:border-ink active:scale-95 disabled:opacity-40">{d}</button>
       ))}
-      <button type="button" onClick={() => onKey(value.slice(0, -1))} className="col-span-5 h-11 rounded-xl bg-ivory text-lg">⌫</button>
+      {dot && <button type="button" disabled={value.includes(".") || value.length >= max} onClick={() => onKey(value + ".")}
+        className="col-span-2 h-11 rounded-xl border-2 border-line bg-white text-3xl font-bold leading-none disabled:opacity-40">.</button>}
+      <button type="button" onClick={() => onKey(value.slice(0, -1))} className={`${dot ? "col-span-3" : "col-span-5"} h-11 rounded-xl bg-ivory text-lg`}>⌫</button>
     </div>
   );
 }
@@ -135,8 +137,8 @@ export function NumberQ({ q, lang, done, onRight, onWrong }: P<"number">) {
         {q.expr ? q.expr.split("?").map((part, i, a) => <span key={i}>{part}{i < a.length - 1 && box}</span>) : box}
       </p>
       {!done && <>
-        <Keypad value={v} onKey={setV} max={String(q.answer).length + 1} neg={q.answer < 0 || !!q.signed} />
-        <CHECK disabled={!v || v === "−"} onClick={() => (Number(v.replace("−", "-")) === q.answer ? onRight() : (onWrong(), setV("")))}>{L(lang, "تحقّق", "Check")}</CHECK>
+        <Keypad value={v} onKey={setV} max={String(q.answer).length + 1} neg={q.answer < 0 || !!q.signed} dot={!Number.isInteger(q.answer)} />
+        <CHECK disabled={!v || v === "−" || v === "." || v === "−."} onClick={() => (Number(v.replace("−", "-")) === q.answer ? onRight() : (onWrong(), setV("")))}>{L(lang, "تحقّق", "Check")}</CHECK>
       </>}
     </div>
   );
