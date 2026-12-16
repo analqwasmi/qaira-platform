@@ -1,0 +1,1171 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "يحلّ متباينة باستعمال خاصيّة الجمع",
+  "يحلّ متباينة باستعمال خاصيّة الطرح",
+  "يمثّل الحلّ على خطّ الأعداد ويتحقّق منه",
+  "يحلّ مسائل حياتيّة بالمتباينات"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "قرصٌ صلبٌ سعتُه 180 جيجابايت، استُعملَ منها 112 جيجابايت. ما أكبرُ حجمٍ للبياناتِ يمكنُ تخزينُه على ما تبقّى؟",
+   "image": "/lessons/photos/server-room.jpg"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "جرّبْ قبلَ الشرح:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "إذا كانت 112 + x ≤ 180، فإنّ:",
+    "options": [
+     {
+      "text": "x ≤ 68"
+     },
+     {
+      "text": "x ≤ 292"
+     },
+     {
+      "text": "x ≥ 68"
+     },
+     {
+      "text": "x < 112"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l2-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ما تفعلُه بطرفٍ افعلْه بالآخر",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "استعملتُ سابقاً خصائصَ المساواةِ لحلِّ المعادلات. ويمكنُني أيضاً استعمالُ خصائصِ المتبايناتِ لإيجادِ متبايناتٍ مكافئة، حتّى يبقى المتغيّرُ وحدَه.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦a < b ⟹ a + c < b + c⁩",
+      "kick": "السؤال الكبير",
+      "sub": "حلُّ المتبايناتِ بالجمعِ والطرح",
+      "src": "/lessons/photos/server-room.jpg"
+     },
+     "id": "fm-g8-math-t2-u5-02-add-subtract-01"
+    },
+    {
+     "set": "studio",
+     "say": "المتبايناتُ المتكافئة (equivalent inequality) لها الحلولُ نفسُها. خاصيّةُ الجمع: إذا أضفتُ العددَ نفسَه إلى طرفي متباينةٍ صحيحة، تبقى المتباينةُ الناتجةُ صحيحة: إذا كانت a > b فإنّ a + c > b + c، وإذا كانت a < b فإنّ a + c < b + c. وتبقى صحيحةً للرمزين ≤ و≥.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦a > b ⟹ a + c > b + c⁩",
+       "⁦a < b ⟹ a + c < b + c⁩",
+       "ولـ ≤ و≥ أيضاً"
+      ],
+      "title": "خاصيّةُ الجمع"
+     },
+     "id": "fm-g8-math-t2-u5-02-add-subtract-02"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 1: x − 12 < −10: أضيفُ 12 إلى الطرفين: x < 2. أتحقّقُ بعددٍ أصغرَ من 2، مثل −1: −1 − 12 = −13، و−13 < −10 صحيحة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "work",
+      "rows": [
+       {
+        "e": "x − 12 < −10",
+        "n": "المتباينةُ الأصليّة"
+       },
+       {
+        "e": "x − 12 + 12 < −10 + 12",
+        "n": "أضيفُ 12 إلى الطرفين"
+       },
+       {
+        "e": "x < 2",
+        "n": "أبسّط",
+        "hl": true
+       },
+       {
+        "e": "−13 < −10 ✔",
+        "n": "أتحقّقُ بـ x = −1"
+       }
+      ]
+     },
+     "dur": 14,
+     "id": "fm-g8-math-t2-u5-02-add-subtract-03"
+    },
+    {
+     "set": "studio",
+     "say": "أمثّلُ الحلَّ x < 2 على خطِّ الأعداد: دائرةٌ مفتوحةٌ عند 2، وسهمٌ إلى اليسار.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "nl",
+      "min": -4,
+      "max": 5,
+      "rays": [
+       {
+        "v": 2,
+        "dir": "l",
+        "l": "⁦x < 2⁩"
+       }
+      ],
+      "segs": [],
+      "pts": []
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "حلُّ x − 4 < 1:",
+      "options": [
+       {
+        "text": "x < 5"
+       },
+       {
+        "text": "x < −3"
+       },
+       {
+        "text": "x > 5"
+       },
+       {
+        "text": "x < 4"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma2-u5l2-film2"
+     },
+     "dur": 12,
+     "id": "fm-g8-math-t2-u5-02-add-subtract-04"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 1 (2): 7 ≤ y − 4: أجمعُ 4 إلى الطرفين: 11 ≤ y، أي y ≥ 11. أتحقّقُ بـ 20: 20 − 4 = 16، و7 ≤ 16 صحيحة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "work",
+      "rows": [
+       {
+        "e": "7 ≤ y − 4",
+        "n": "الأصليّة"
+       },
+       {
+        "e": "7 + 4 ≤ y − 4 + 4",
+        "n": "أجمعُ 4"
+       },
+       {
+        "e": "11 ≤ y ⟵ y ≥ 11",
+        "n": "أبسّط",
+        "hl": true
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "حلُّ y − 6 ≥ −10:",
+      "options": [
+       {
+        "text": "y ≥ −4"
+       },
+       {
+        "text": "y ≥ −16"
+       },
+       {
+        "text": "y ≤ −4"
+       },
+       {
+        "text": "y ≥ 4"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma2-u5l2-film3"
+     },
+     "dur": 14,
+     "id": "fm-g8-math-t2-u5-02-add-subtract-05"
+    },
+    {
+     "set": "studio",
+     "say": "تمثيلُ y ≥ 11: دائرةٌ مغلقةٌ عند 11 لأنّ 11 حلّ، والسهمُ إلى اليمين.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "nl",
+      "min": 8,
+      "max": 16,
+      "rays": [
+       {
+        "v": 11,
+        "dir": "r",
+        "closed": true,
+        "l": "⁦y ≥ 11⁩"
+       }
+      ],
+      "segs": [],
+      "pts": []
+     },
+     "dur": 12,
+     "id": "fm-g8-math-t2-u5-02-add-subtract-06"
+    },
+    {
+     "set": "studio",
+     "say": "خاصيّةُ الطرح: إذا طُرحَ العددُ نفسُه من طرفي متباينةٍ صحيحة، تبقى المتباينةُ الناتجةُ صحيحة: إذا كانت a > b فإنّ a − c > b − c، وإذا كانت a < b فإنّ a − c < b − c. وتبقى صحيحةً للرمزين ≤ و≥.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦a > b ⟹ a − c > b − c⁩",
+       "⁦a < b ⟹ a − c < b − c⁩",
+       "اتّجاهُ الرمزِ لا يتغيّر"
+      ],
+      "title": "خاصيّةُ الطرح"
+     },
+     "id": "fm-g8-math-t2-u5-02-add-subtract-07"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 2: m + 5 ≥ 10: أطرحُ 5 من الطرفين: m ≥ 5. أتحقّقُ بـ 10: 15 ≥ 10. وa + ½ < 3½: أطرحُ ½: a < 3. أتحقّقُ بـ 0: ½ < 3½.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "work",
+      "rows": [
+       {
+        "e": "m + 5 − 5 ≥ 10 − 5",
+        "n": "أطرحُ 5"
+       },
+       {
+        "e": "m ≥ 5",
+        "n": "",
+        "hl": true
+       },
+       {
+        "e": "a + ½ − ½ < 3½ − ½",
+        "n": "أطرحُ ½"
+       },
+       {
+        "e": "a < 3",
+        "n": "",
+        "hl": true
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "حلُّ 5 > y + 12:",
+      "options": [
+       {
+        "text": "y < −7"
+       },
+       {
+        "text": "y > −7"
+       },
+       {
+        "text": "y < 17"
+       },
+       {
+        "text": "y < 7"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma2-u5l2-film4"
+     },
+     "dur": 14,
+     "id": "fm-g8-math-t2-u5-02-add-subtract-08"
+    },
+    {
+     "set": "studio",
+     "say": "تمثيلُ m ≥ 5 بدائرةٍ مغلقة، وa < 3 بدائرةٍ مفتوحة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "nl",
+      "min": -1,
+      "max": 7,
+      "rays": [
+       {
+        "v": 5,
+        "dir": "r",
+        "closed": true,
+        "l": "⁦m ≥ 5⁩"
+       },
+       {
+        "v": 3,
+        "dir": "l",
+        "l": "⁦a < 3⁩"
+       }
+      ],
+      "segs": [],
+      "pts": []
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "حلُّ 2 + x ≥ 6:",
+      "options": [
+       {
+        "text": "x ≥ 4"
+       },
+       {
+        "text": "x ≥ 8"
+       },
+       {
+        "text": "x ≤ 4"
+       },
+       {
+        "text": "x > 4"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma2-u5l2-film5"
+     },
+     "dur": 12,
+     "id": "fm-g8-math-t2-u5-02-add-subtract-09"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 3 من الحياة: لعبَ نادٍ ثلاثَ مبارياتٍ بجمهورٍ يزيدُ على 25000 شخص: 9500 في الملعبِ الأوّل، و7000 في الثاني. أفرضُ x جمهورَ الملعبِ الثالث: 9500 + 7000 + x > 25000، فـ 16500 + x > 25000، فـ x > 8500 شخص.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "work",
+      "rows": [
+       {
+        "e": "9500 + 7000 + x > 25000",
+        "n": "المتباينة"
+       },
+       {
+        "e": "16500 + x > 25000",
+        "n": "أبسّط"
+       },
+       {
+        "e": "x > 8500",
+        "n": "أطرحُ 16500",
+        "hl": true
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "تريدُ مَلَكُ سيّارةً لا يقلُّ ثمنُها عن JD 15000، ووفّرت JD 13500. المبلغُ المتبقّي x:",
+      "options": [
+       {
+        "text": "x ≥ 1500"
+       },
+       {
+        "text": "x ≤ 1500"
+       },
+       {
+        "text": "x ≥ 28500"
+       },
+       {
+        "text": "x > 13500"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma2-u5l2-film6"
+     },
+     "dur": 14,
+     "id": "fm-g8-math-t2-u5-02-add-subtract-10"
+    },
+    {
+     "set": "studio",
+     "say": "الخلاصة: أعزلُ المتغيّرَ بإضافةِ العددِ نفسِه إلى الطرفين أو طرحِه منهما، ولا يتغيّرُ اتّجاهُ الرمز. ثمّ أمثّلُ الحلّ، وأتحقّقُ بعددٍ من منطقةِ الحلّ.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "أجمعُ أو أطرحُ من الطرفين",
+       "الرمزُ لا ينقلب",
+       "أمثّلُ وأتحقّق"
+      ],
+      "title": "الخلاصة"
+     },
+     "id": "fm-g8-math-t2-u5-02-add-subtract-11"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: المصروف وجهاز الألعاب",
+   "crew": "c",
+   "shots": [
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "بدّي أشتري يد تحكّم سعرها 45 دينار على الأقل، ومعي 28.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎮",
+      "t": "⁦28 + x ≥ 45⁩"
+     },
+     "id": "lf-g8-math-t2-u5-02-add-subtract-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "اطرح 28 من الطرفين: x ≥ 17. لازم توفّر 17 دينار على الأقل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "id": "lf-g8-math-t2-u5-02-add-subtract-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "وإذا وفّرت 20؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "truefalse",
+      "prompt": "x = 20 حلٌّ للمتباينة x ≥ 17",
+      "answer": true,
+      "id": "g8ma2-u5l2-life7"
+     },
+     "cam": "close",
+     "id": "lf-g8-math-t2-u5-02-add-subtract-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "20 أكبر من 17، يعني بكفّي وبيضلّ معي 3.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "happy",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "id": "lf-g8-math-t2-u5-02-add-subtract-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "المحاسب بيحسب الحدّ الأدنى للمبيعات اللي بتغطّي المصاريف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/trading-room.jpg",
+      "cap": "المتبايناتُ في المحاسبة",
+      "credit": "Eustress · CC BY-SA 3.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-math-t2-u5-02-add-subtract-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ومهندس الحاسوب بيحسب المساحة الباقية على الخوادم قبل ما تمتلي.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/server-room.jpg",
+      "cap": "المتبايناتُ في التخزين",
+      "credit": "Victor Grigas · CC BY-SA 3.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-math-t2-u5-02-add-subtract-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أحلُّ كلَّ متباينة، ثمّ أختارُ الحلّ."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "v − 6 < −3",
+    "options": [
+     {
+      "text": "v < 3"
+     },
+     {
+      "text": "v < −9"
+     },
+     {
+      "text": "v > 3"
+     },
+     {
+      "text": "v < −3"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l2-a8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "y − 11 ≥ 0",
+    "options": [
+     {
+      "text": "y ≥ 11"
+     },
+     {
+      "text": "y ≥ −11"
+     },
+     {
+      "text": "y ≤ 11"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l2-a9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "h − 7.8 > −2.8",
+    "options": [
+     {
+      "text": "h > 5"
+     },
+     {
+      "text": "h > −10.6"
+     },
+     {
+      "text": "h < 5"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l2-a10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "0 ≤ n − 8",
+    "options": [
+     {
+      "text": "n ≥ 8"
+     },
+     {
+      "text": "n ≤ 8"
+     },
+     {
+      "text": "n ≥ −8"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l2-a11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "k − 4 ≥ −5",
+    "options": [
+     {
+      "text": "k ≥ −1"
+     },
+     {
+      "text": "k ≥ −9"
+     },
+     {
+      "text": "k ≤ −1"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l2-a12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "s − 2/3 < 4",
+    "options": [
+     {
+      "text": "s < 4⅔"
+     },
+     {
+      "text": "s < 3⅓"
+     },
+     {
+      "text": "s > 4⅔"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l2-a13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "y + 5 < 11",
+    "options": [
+     {
+      "text": "y < 6"
+     },
+     {
+      "text": "y < 16"
+     },
+     {
+      "text": "y > 6"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l2-a14"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "−1 ≥ 3 + b",
+    "options": [
+     {
+      "text": "b ≤ −4"
+     },
+     {
+      "text": "b ≥ −4"
+     },
+     {
+      "text": "b ≤ 2"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l2-a15"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "8.1 < y + 6.1",
+    "options": [
+     {
+      "text": "y > 2"
+     },
+     {
+      "text": "y > 14.2"
+     },
+     {
+      "text": "y < 2"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l2-a16"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "2.4 ≤ 6.4 + n",
+    "options": [
+     {
+      "text": "n ≥ −4"
+     },
+     {
+      "text": "n ≥ 4"
+     },
+     {
+      "text": "n ≤ −4"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l2-a17"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "−8 ≤ 8 + x",
+    "options": [
+     {
+      "text": "x ≥ −16"
+     },
+     {
+      "text": "x ≥ 0"
+     },
+     {
+      "text": "x ≤ −16"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l2-a18"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "1¼ + w > 3",
+    "options": [
+     {
+      "text": "w > 1¾"
+     },
+     {
+      "text": "w > 4¼"
+     },
+     {
+      "text": "w < 1¾"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l2-a19"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أيُّ تمثيلٍ لحلِّ y − 11 ≥ 0؟",
+    "options": [
+     {
+      "text": "دائرةٌ مغلقةٌ عند 11 وسهمٌ إلى اليمين"
+     },
+     {
+      "text": "دائرةٌ مفتوحةٌ عند 11 وسهمٌ إلى اليمين"
+     },
+     {
+      "text": "دائرةٌ مغلقةٌ عند −11 وسهمٌ إلى اليمين"
+     }
+    ],
+    "answer": 0,
+    "plot": {
+     "kind": "nl",
+     "min": 8,
+     "max": 14,
+     "rays": [
+      {
+       "v": 11,
+       "dir": "r",
+       "closed": true
+      }
+     ],
+     "segs": [],
+     "pts": []
+    },
+    "id": "g8ma2-u5l2-a20"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أكتبُ المتباينةَ التي تمثّلُ كلَّ جملة، ثمّ أحلُّها."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "steps",
+    "prompt": "عددٌ مضافٌ إليه 7 أكبرُ من 20.",
+    "steps": [
+     {
+      "t": "المتباينة",
+      "a": "x + 7 > 20",
+      "alt": [
+       "x+7>20"
+      ]
+     },
+     {
+      "t": "الحلّ",
+      "a": "x > 13",
+      "hint": "أطرحُ 7",
+      "alt": [
+       "x>13"
+      ]
+     }
+    ],
+    "id": "g8ma2-u5l2-b21"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "عددٌ مطروحٌ منه 9 أكبرُ من −5:",
+    "options": [
+     {
+      "text": "x − 9 > −5 ⟵ x > 4"
+     },
+     {
+      "text": "x − 9 > −5 ⟵ x > −14"
+     },
+     {
+      "text": "9 − x > −5 ⟵ x < 14"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l2-b22"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "العددُ 6 أقلُّ من أو يساوي مجموعَ عددٍ و15:",
+    "options": [
+     {
+      "text": "6 ≤ x + 15 ⟵ x ≥ −9"
+     },
+     {
+      "text": "6 ≥ x + 15 ⟵ x ≤ −9"
+     },
+     {
+      "text": "6 ≤ x + 15 ⟵ x ≥ 9"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l2-b23"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "تسويق: يخطّطُ مندوبُ مبيعاتٍ لتسويقِ 200 عبوّةِ دواءٍ على الأقلِّ في أسبوع، وسوّقَ 30 عبوّةً في اليومِ الأوّل. أقلُّ عددٍ من العبوّاتِ يحتاجُ إلى تسويقِه في الأيّامِ المتبقّية:",
+    "answer": 170,
+    "explain": "30 + x ≥ 200 ⟵ x ≥ 170",
+    "id": "g8ma2-u5l2-b24"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "هندسة: طولُ قاعدةِ المثلّث 12 cm أقلُّ من ارتفاعِه (4 + x) cm. القيمُ الممكنةُ للمتغيّر x:",
+    "options": [
+     {
+      "text": "x > 8"
+     },
+     {
+      "text": "x < 8"
+     },
+     {
+      "text": "x > 16"
+     },
+     {
+      "text": "x ≥ 8"
+     }
+    ],
+    "answer": 0,
+    "explain": "12 < 4 + x",
+    "id": "g8ma2-u5l2-b25"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "ميزانيّة: موظّفٌ راتبُه JD 560 شهريّاً، يوفّرُ منه JD 100، ويدفعُ JD 20 اشتراكاً في مركزِ لياقة، ويصرفُ الباقي. الحدُّ الأعلى للمبلغِ الذي يصرفُه:",
+    "answer": 440,
+    "explain": "100 + 20 + x ≤ 560",
+    "id": "g8ma2-u5l2-b26"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "زواحف: يحتاجُ أبو بريصٍ الفهدُ إلى حرارةٍ 28°C على الأقلّ، والحرارةُ الآن 24°C. أقلُّ ارتفاعٍ لازمٍ بالدرجات:",
+    "answer": 4,
+    "explain": "24 + x ≥ 28 ⟵ x ≥ 4",
+    "id": "g8ma2-u5l2-b27"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أعودُ إلى (أستكشف): أكبرُ حجمٍ للبياناتِ يمكنُ تخزينُه (بالجيجابايت):",
+    "answer": 68,
+    "explain": "112 + x ≤ 180",
+    "id": "g8ma2-u5l2-b28"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "ملاعب: أقلُّ عددٍ صحيحٍ لجمهورِ الملعبِ الثالثِ يحقّقُ x > 8500:",
+    "answer": 8501,
+    "id": "g8ma2-u5l2-b29"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "classify",
+    "prompt": "مسألةٌ مفتوحة: أيُّ المتبايناتِ مكافئةٌ للمتباينة y < −2؟ (أضغطُ كلَّ ما ينطبق)",
+    "items": [
+     {
+      "e": "y + 3 < 1"
+     },
+     {
+      "e": "y − 5 < −7"
+     },
+     {
+      "e": "y + 2 < 0"
+     },
+     {
+      "e": "y − 2 < 0"
+     },
+     {
+      "e": "y + 1 > −1"
+     }
+    ],
+    "answer": [
+     0,
+     1,
+     2
+    ],
+    "id": "g8ma2-u5l2-c30"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spoterr",
+    "prompt": "أكتشفُ الخطأ في الحلِّ الآتي:",
+    "lines": [
+     "−10 + x ≥ −9",
+     "−10 + 10 + x ≥ −9",
+     "x ≥ −9"
+    ],
+    "bad": 1,
+    "fix": [
+     "−10 + 10 + x ≥ −9 + 10",
+     "−10 − 10 + x ≥ −9 − 10",
+     "−10 + 10 + x ≤ −9"
+    ],
+    "answer": 0,
+    "why": "أضافَ 10 إلى الطرفِ الأيمنِ فقط، والصحيحُ إضافتُها إلى الطرفين: x ≥ 1",
+    "id": "g8ma2-u5l2-c31"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أكتب: كيف أستعملُ خاصّيّتي الجمعِ والطرحِ في حلِّ المتباينة؟",
+    "options": [
+     {
+      "text": "أضيفُ العددَ نفسَه إلى الطرفين أو أطرحُه منهما حتّى يبقى المتغيّرُ وحدَه، ولا أغيّرُ اتّجاهَ الرمز"
+     },
+     {
+      "text": "أضيفُ إلى طرفٍ واحد"
+     },
+     {
+      "text": "أقلبُ الرمزَ دائماً"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l2-c32"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "حلُّ x + 3 > 10:",
+     "options": [
+      {
+       "text": "x > 7"
+      },
+      {
+       "text": "x > 13"
+      },
+      {
+       "text": "x < 7"
+      }
+     ],
+     "answer": 0,
+     "id": "g8ma2-u5l2-q33"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "عند طرحِ عددٍ من طرفي متباينةٍ ينقلبُ اتّجاهُ رمزِها.",
+     "answer": false,
+     "id": "g8ma2-u5l2-q34"
+    },
+    {
+     "type": "choice",
+     "prompt": "حلُّ −2 ≤ a − 5:",
+     "options": [
+      {
+       "text": "a ≥ 3"
+      },
+      {
+       "text": "a ≤ 3"
+      },
+      {
+       "text": "a ≥ −7"
+      }
+     ],
+     "answer": 0,
+     "id": "g8ma2-u5l2-q35"
+    }
+   ]
+  }
+ ]
+}

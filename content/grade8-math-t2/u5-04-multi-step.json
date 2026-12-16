@@ -1,0 +1,1272 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "يحلّ متباينة تحتاج أكثر من خطوة",
+  "يحلّ متباينة فيها متغيّرات في الطرفين أو أقواس",
+  "يميّز المتباينة التي حلّها جميع الأعداد الحقيقيّة أو لا حلّ لها",
+  "يحلّ مسائل حياتيّة متعدّدة الخطوات"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "كتلةُ جهادٍ 95 kg، ويريدُ إنقاصَها إلى أقلَّ من 80 kg، ويفقدُ بحميتِه 1.5 kg أسبوعيّاً. كم أسبوعاً يلزمُه ليصلَ إلى هدفِه؟",
+   "image": "/lessons/photos/kitchen-scale.jpg"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "جرّبْ قبلَ الشرح:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "المتباينةُ التي تمثّلُ هدفَ جهادٍ بعد x أسبوعاً:",
+    "options": [
+     {
+      "text": "95 − 1.5x < 80"
+     },
+     {
+      "text": "95 + 1.5x < 80"
+     },
+     {
+      "text": "1.5x < 80"
+     },
+     {
+      "text": "95 − 1.5x > 80"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l4-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: خطوةً بعد خطوة",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "يمكنُ حلُّ المتبايناتِ التي تحتوي أكثرَ من عمليّةٍ بنفسِ طريقةِ حلِّ المعادلات: أحوّلُ المتباينةَ الأصليّةَ إلى متباينةٍ مكافئةٍ لها، مروراً بسلسلةٍ من المتبايناتِ المتكافئة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦5y − 8 < 12⁩",
+      "kick": "السؤال الكبير",
+      "sub": "حلُّ المتبايناتِ متعدّدةِ الخطوات",
+      "src": "/lessons/photos/kitchen-scale.jpg"
+     },
+     "id": "fm-g8-math-t2-u5-04-multi-step-01"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 1: 5y − 8 < 12: أجمعُ 8 للطرفين: 5y < 20، ثمّ أقسمُ على 5: y < 4. أتحقّقُ بـ 0: −8 < 12 صحيحة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "work",
+      "rows": [
+       {
+        "e": "5y − 8 + 8 < 12 + 8",
+        "n": "أجمعُ 8"
+       },
+       {
+        "e": "5y < 20",
+        "n": ""
+       },
+       {
+        "e": "y < 4",
+        "n": "⁦÷ 5⁩",
+        "hl": true
+       }
+      ]
+     },
+     "dur": 14,
+     "id": "fm-g8-math-t2-u5-04-multi-step-02"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 1 (2): −7b + 19 < −16: أطرحُ 19: −7b < −35، ثمّ أقسمُ على −7 وأغيّرُ اتّجاهَ الرمز: b > 5. أتحقّقُ بـ 10: −70 + 19 = −51 < −16.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "work",
+      "rows": [
+       {
+        "e": "−7b + 19 − 19 < −16 − 19",
+        "n": "أطرحُ 19"
+       },
+       {
+        "e": "−7b < −35",
+        "n": ""
+       },
+       {
+        "e": "b > 5",
+        "n": "÷ −7 وأقلبُ الرمز",
+        "hl": true
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "حلُّ −3x + 7 > −5:",
+      "options": [
+       {
+        "text": "x < 4"
+       },
+       {
+        "text": "x > 4"
+       },
+       {
+        "text": "x < −4"
+       },
+       {
+        "text": "x > −4"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma2-u5l4-film2"
+     },
+     "dur": 14,
+     "id": "fm-g8-math-t2-u5-04-multi-step-03"
+    },
+    {
+     "set": "studio",
+     "say": "أمثّلُ الحلّين: y < 4 بدائرةٍ مفتوحةٍ وسهمٍ إلى اليسار، وb > 5 بدائرةٍ مفتوحةٍ وسهمٍ إلى اليمين.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "nl",
+      "min": -1,
+      "max": 9,
+      "rays": [
+       {
+        "v": 4,
+        "dir": "l",
+        "l": "⁦y < 4⁩"
+       },
+       {
+        "v": 5,
+        "dir": "r",
+        "l": "⁦b > 5⁩"
+       }
+      ],
+      "segs": [],
+      "pts": []
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "حلُّ 2x + 6 ≤ 14:",
+      "options": [
+       {
+        "text": "x ≤ 4"
+       },
+       {
+        "text": "x ≤ 10"
+       },
+       {
+        "text": "x ≥ 4"
+       },
+       {
+        "text": "x ≤ 8"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma2-u5l4-film3"
+     },
+     "dur": 12,
+     "id": "fm-g8-math-t2-u5-04-multi-step-04"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 2: 6x − 5 ≥ 2x + 11: بعضُ المتبايناتِ فيها متغيّراتٌ في الطرفين، فأجمعُ حدودَ المتغيّرِ في طرفٍ والثوابتَ في الآخر: أجمعُ 5: 6x ≥ 2x + 16، أطرحُ 2x: 4x ≥ 16، أقسمُ على 4: x ≥ 4. أتحقّقُ بـ 5: 25 ≥ 21.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "work",
+      "rows": [
+       {
+        "e": "6x − 5 + 5 ≥ 2x + 11 + 5",
+        "n": "أجمعُ 5"
+       },
+       {
+        "e": "6x − 2x ≥ 16",
+        "n": "أطرحُ 2x"
+       },
+       {
+        "e": "4x ≥ 16",
+        "n": ""
+       },
+       {
+        "e": "x ≥ 4",
+        "n": "⁦÷ 4⁩",
+        "hl": true
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "حلُّ 5w − 7 > 3w + 2:",
+      "options": [
+       {
+        "text": "w > 4.5"
+       },
+       {
+        "text": "w > 2.5"
+       },
+       {
+        "text": "w < 4.5"
+       },
+       {
+        "text": "w > 9"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma2-u5l4-film4"
+     },
+     "dur": 14,
+     "id": "fm-g8-math-t2-u5-04-multi-step-05"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 3: 3(t + 1) > 4t − 5: أستعملُ خاصيّةَ التوزيعِ للتخلّصِ من الأقواس: 3t + 3 > 4t − 5. أطرحُ 3: 3t > 4t − 8. أطرحُ 4t: −t > −8. أقسمُ على −1 وأقلبُ الرمز: t < 8.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "work",
+      "rows": [
+       {
+        "e": "3t + 3 > 4t − 5",
+        "n": "التوزيع"
+       },
+       {
+        "e": "3t − 4t > −5 − 3",
+        "n": "أطرحُ 3 و4t"
+       },
+       {
+        "e": "−t > −8",
+        "n": ""
+       },
+       {
+        "e": "t < 8",
+        "n": "÷ −1 وأقلبُ الرمز",
+        "hl": true
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "حلُّ 15 ≤ 5 − 2(4m + 7):",
+      "options": [
+       {
+        "text": "m ≤ −3"
+       },
+       {
+        "text": "m ≥ −3"
+       },
+       {
+        "text": "m ≤ 3"
+       },
+       {
+        "text": "m ≥ 3"
+       }
+      ],
+      "answer": 0,
+      "explain": "15 ≤ −9 − 8m ⟵ 24 ≤ −8m",
+      "id": "g8ma2-u5l4-film5"
+     },
+     "dur": 14,
+     "id": "fm-g8-math-t2-u5-04-multi-step-06"
+    },
+    {
+     "set": "studio",
+     "say": "يعطي حلُّ المتباينةِ أحياناً جملةً صحيحةً دائماً، مثل 5 < 8، فالحلُّ جميعُ الأعدادِ الحقيقيّة. وأحياناً جملةً غيرَ صحيحةٍ أبداً، مثل 7 < 1، فلا يوجدُ حلٌّ للمتباينة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "جملةٌ صحيحةٌ دائماً ⟵ كلُّ الأعدادِ الحقيقيّة",
+       "جملةٌ خاطئةٌ دائماً ⟵ لا حلّ"
+      ],
+      "title": "أتعلّم"
+     },
+     "id": "fm-g8-math-t2-u5-04-multi-step-07"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 4: 14 + 6b > 2(5 + 3b): 14 + 6b > 10 + 6b، أطرحُ 6b: 14 > 10 صحيحةٌ دائماً، فالحلُّ جميعُ الأعدادِ الحقيقيّة. و5 − 7m < m + 3 − 8m: 5 − 7m < 3 − 7m، أجمعُ 7m: 5 < 3 خاطئةٌ دائماً، فلا حلّ.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "work",
+      "rows": [
+       {
+        "e": "14 + 6b > 10 + 6b ⟵ 14 > 10",
+        "n": "صحيحةٌ دائماً: كلُّ الأعداد",
+        "hl": true
+       },
+       {
+        "e": "5 − 7m < 3 − 7m ⟵ 5 < 3",
+        "n": "خاطئةٌ دائماً: لا حلّ",
+        "hl": true
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "حلُّ 3(2 + m) > 5m + 9 − 2m:",
+      "options": [
+       {
+        "text": "لا حلّ لها"
+       },
+       {
+        "text": "جميعُ الأعدادِ الحقيقيّة"
+       },
+       {
+        "text": "m > 1"
+       }
+      ],
+      "answer": 0,
+      "explain": "6 + 3m > 3m + 9 ⟵ 6 > 9",
+      "id": "g8ma2-u5l4-film6"
+     },
+     "dur": 14,
+     "id": "fm-g8-math-t2-u5-04-multi-step-08"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 5 من الحياة: الحدُّ الأقصى لحمولةِ مصعدٍ 400 kg. يريدُ هشامٌ (80 kg) تحميلَ صناديقَ كتلةُ الواحدِ 20 kg. إذا كان x عددَ الصناديق: 80 + 20x ≤ 400، فـ 20x ≤ 320، فـ x ≤ 16 صندوقاً.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "work",
+      "rows": [
+       {
+        "e": "80 + 20x ≤ 400",
+        "n": "المتباينة"
+       },
+       {
+        "e": "20x ≤ 320",
+        "n": "أطرحُ 80"
+       },
+       {
+        "e": "x ≤ 16",
+        "n": "⁦÷ 20⁩",
+        "hl": true
+       }
+      ]
+     },
+     "stop": {
+      "type": "number",
+      "prompt": "يتقاضى موقعٌ إلكترونيّ JD 10 شهريّاً وJD 0.05 عن كلِّ زيارة، وتريدُ ريمُ أن يتقاضى JD 100 على الأقلّ. أقلُّ عددٍ للزيارات:",
+      "answer": 1800,
+      "explain": "10 + 0.05x ≥ 100",
+      "id": "g8ma2-u5l4-film7"
+     },
+     "dur": 14,
+     "id": "fm-g8-math-t2-u5-04-multi-step-09"
+    },
+    {
+     "set": "studio",
+     "say": "الخلاصة: أتخلّصُ من الأقواسِ بالتوزيع، وأجمعُ حدودَ المتغيّرِ في طرف، ثمّ أعزلُه بالجمعِ أو الطرح، ثمّ بالضربِ أو القسمة، وأقلبُ الرمزَ عند السالب. وإذا اختفى المتغيّر: صحيحةٌ دائماً أو لا حلّ.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "التوزيع",
+       "أجمعُ المتغيّرَ في طرف",
+       "± ثمّ × أو ÷",
+       "انتبهْ للسالب"
+      ],
+      "title": "الخلاصة"
+     },
+     "id": "fm-g8-math-t2-u5-04-multi-step-10"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: المصعد والصناديق",
+   "crew": "c",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "بدنا ننقل صناديق الكتب للطابق العاشر. المصعد بيحمل 400 kg على الأكثر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🛗",
+      "t": "⁦80 + 20x ≤ 400⁩"
+     },
+     "id": "lf-g8-math-t2-u5-04-multi-step-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "أنا كتلتي 50 kg، وكل صندوق 20 kg.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "id": "lf-g8-math-t2-u5-04-multi-step-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "يعني 50 + 20x ≤ 400، اطرح 50: 20x ≤ 350.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "number",
+      "prompt": "أكبرُ عددٍ من الصناديقِ يحملُه مع أخيه:",
+      "answer": 17,
+      "explain": "x ≤ 17.5 والعددُ كلّيّ",
+      "id": "g8ma2-u5l4-life8"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "id": "lf-g8-math-t2-u5-04-multi-step-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "17 صندوق، لأنه ما في نص صندوق!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 840,
+     "id": "lf-g8-math-t2-u5-04-multi-step-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "مهندس المصاعد بيحسب الحمولة القصوى ويحطّ لافتة جوّا المصعد.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/escalator.jpg",
+      "cap": "المتبايناتُ في هندسةِ المصاعد",
+      "credit": "Baron Maddock · CC BY 4.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-math-t2-u5-04-multi-step-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "واختصاصيّ التغذية بيحسب عدد الأسابيع اللازمة لهدف صحّي بأمان.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/kitchen-scale.jpg",
+      "cap": "المتبايناتُ في التغذية",
+      "credit": "Cristian.giovanetti · CC BY-SA 4.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-math-t2-u5-04-multi-step-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أحلُّ كلَّ متباينة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "3x − 2 < 13",
+    "options": [
+     {
+      "text": "x < 5"
+     },
+     {
+      "text": "x < 11/3"
+     },
+     {
+      "text": "x > 5"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l4-a9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "−6 > 3 − 3x",
+    "options": [
+     {
+      "text": "x > 3"
+     },
+     {
+      "text": "x < 3"
+     },
+     {
+      "text": "x > −3"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l4-a10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "−5 ≥ 4x + 7",
+    "options": [
+     {
+      "text": "x ≤ −3"
+     },
+     {
+      "text": "x ≥ −3"
+     },
+     {
+      "text": "x ≤ −1/2"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l4-a11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "5 − 2x < 17",
+    "options": [
+     {
+      "text": "x > −6"
+     },
+     {
+      "text": "x < −6"
+     },
+     {
+      "text": "x > 6"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l4-a12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "7b − 4 ≤ 10",
+    "options": [
+     {
+      "text": "b ≤ 2"
+     },
+     {
+      "text": "b ≤ 6/7"
+     },
+     {
+      "text": "b ≥ 2"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l4-a13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "−6g + 2 > 20",
+    "options": [
+     {
+      "text": "g < −3"
+     },
+     {
+      "text": "g > −3"
+     },
+     {
+      "text": "g < 3"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l4-a14"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أحلُّ كلّاً من المتبايناتِ الآتية."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "3y + 6 < 2y − 8",
+    "options": [
+     {
+      "text": "y < −14"
+     },
+     {
+      "text": "y < −2"
+     },
+     {
+      "text": "y > −14"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l4-a15"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "6x + 10 ≤ 2(7 − x)",
+    "options": [
+     {
+      "text": "x ≤ 1/2"
+     },
+     {
+      "text": "x ≤ 1"
+     },
+     {
+      "text": "x ≥ 1/2"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l4-a16"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "3(x + 1) > 10 + 2x",
+    "options": [
+     {
+      "text": "x > 7"
+     },
+     {
+      "text": "x > 13"
+     },
+     {
+      "text": "x < 7"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l4-a17"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "2(7 − 3a) ≤ 14 − 6a",
+    "options": [
+     {
+      "text": "جميعُ الأعدادِ الحقيقيّة"
+     },
+     {
+      "text": "لا حلّ لها"
+     },
+     {
+      "text": "a ≤ 0"
+     }
+    ],
+    "answer": 0,
+    "explain": "14 ≤ 14 صحيحةٌ دائماً",
+    "id": "g8ma2-u5l4-a18"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "x − 4 − 7x > 1 − 6x",
+    "options": [
+     {
+      "text": "لا حلّ لها"
+     },
+     {
+      "text": "جميعُ الأعدادِ الحقيقيّة"
+     },
+     {
+      "text": "x > 5"
+     }
+    ],
+    "answer": 0,
+    "explain": "−4 > 1 خاطئةٌ دائماً",
+    "id": "g8ma2-u5l4-a19"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "8.1x + 1 > 8.1x − 10",
+    "options": [
+     {
+      "text": "جميعُ الأعدادِ الحقيقيّة"
+     },
+     {
+      "text": "لا حلّ لها"
+     },
+     {
+      "text": "x > 0"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l4-a20"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "x/2 + 4 < 7",
+    "options": [
+     {
+      "text": "x < 6"
+     },
+     {
+      "text": "x < 22"
+     },
+     {
+      "text": "x < 3/2"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l4-a21"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "5w − 7 ≤ 3w + 4",
+    "options": [
+     {
+      "text": "w ≤ 5.5"
+     },
+     {
+      "text": "w ≤ 1.5"
+     },
+     {
+      "text": "w ≥ 5.5"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l4-a22"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "2(4x − 1) ≤ 3(x + 4)",
+    "options": [
+     {
+      "text": "x ≤ 2.8"
+     },
+     {
+      "text": "x ≤ 2"
+     },
+     {
+      "text": "x ≥ 2.8"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l4-a23"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "(2t − 2)/7 > 4",
+    "options": [
+     {
+      "text": "t > 15"
+     },
+     {
+      "text": "t > 13"
+     },
+     {
+      "text": "t < 15"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l4-a24"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "3(x − 2) < 15",
+    "options": [
+     {
+      "text": "x < 7"
+     },
+     {
+      "text": "x < 3"
+     },
+     {
+      "text": "x < 17/3"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l4-a25"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "2(4t − 3) ≥ 36",
+    "options": [
+     {
+      "text": "t ≥ 5.25"
+     },
+     {
+      "text": "t ≥ 4.5"
+     },
+     {
+      "text": "t ≤ 5.25"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l4-a26"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "9h + 8 − 3h ≥ 2(3h + 1) + 6",
+    "options": [
+     {
+      "text": "جميعُ الأعدادِ الحقيقيّة"
+     },
+     {
+      "text": "لا حلّ لها"
+     },
+     {
+      "text": "h ≥ 0"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l4-a27"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "n − 1 > 3n + 4 − 2n",
+    "options": [
+     {
+      "text": "لا حلّ لها"
+     },
+     {
+      "text": "جميعُ الأعدادِ الحقيقيّة"
+     },
+     {
+      "text": "n > 5"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l4-a28"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "steps",
+    "prompt": "ثُلثا عددٍ مطروحاً منه 5 لا يزيدُ على 15.",
+    "steps": [
+     {
+      "t": "المتباينة",
+      "a": "(2/3)x − 5 ≤ 15",
+      "alt": [
+       "2/3x-5<=15",
+       "(2/3)x-5≤15"
+      ]
+     },
+     {
+      "t": "بعد إضافة 5",
+      "a": "(2/3)x ≤ 20"
+     },
+     {
+      "t": "الحلّ",
+      "a": "x ≤ 30",
+      "hint": "أضربُ في 3/2",
+      "alt": [
+       "x<=30",
+       "x≤30"
+      ]
+     }
+    ],
+    "id": "g8ma2-u5l4-b29"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أربعةُ أمثالِ مجموعِ عددٍ مع 5 أكبرُ من 2:",
+    "options": [
+     {
+      "text": "4(x + 5) > 2 ⟵ x > −4.5"
+     },
+     {
+      "text": "4x + 5 > 2 ⟵ x > −0.75"
+     },
+     {
+      "text": "4(x + 5) < 2 ⟵ x < −4.5"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l4-b30"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "تجارة: تكلفةُ تشغيلِ معملِ كرمٍ JD 270 أسبوعيّاً، وJD 60 لإنتاجِ الطاولة، ويبيعُها بـ JD 150. أقلُّ عددٍ صحيحٍ من الطاولاتِ يحقّقُ ربحاً أسبوعيّاً:",
+    "answer": 4,
+    "explain": "150x > 270 + 60x ⟵ x > 3",
+    "id": "g8ma2-u5l4-b31"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "علوم: C = 5(F − 32)/9، ودرجةُ انصهارِ الذهب 1064°C. درجاتُ الحرارةِ بالفهرنهايت التي يكونُ عندها الذهبُ صلباً:",
+    "options": [
+     {
+      "text": "F < 1947.2"
+     },
+     {
+      "text": "F > 1947.2"
+     },
+     {
+      "text": "F < 1064"
+     },
+     {
+      "text": "F < 1915.2"
+     }
+    ],
+    "answer": 0,
+    "explain": "5(F − 32)/9 < 1064 ⟵ F − 32 < 1915.2",
+    "id": "g8ma2-u5l4-b32"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أعودُ إلى (أستكشف): أقلُّ عددٍ صحيحٍ من الأسابيعِ لتصبحَ كتلةُ جهادٍ أقلَّ من 80 kg:",
+    "answer": 11,
+    "explain": "95 − 1.5x < 80 ⟵ x > 10",
+    "id": "g8ma2-u5l4-b33"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "المصعد: أكبرُ عددٍ من الصناديقِ يحملُه هشام:",
+    "answer": 16,
+    "id": "g8ma2-u5l4-b34"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "تحدٍّ: 25 + 2x/3 > 35 − x",
+    "options": [
+     {
+      "text": "x > 6"
+     },
+     {
+      "text": "x > 10"
+     },
+     {
+      "text": "x < 6"
+     }
+    ],
+    "answer": 0,
+    "explain": "5x/3 > 10",
+    "id": "g8ma2-u5l4-c35"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "تحدٍّ: 3x/4 + 5 ≤ 1/2 − 6x",
+    "options": [
+     {
+      "text": "x ≤ −2/3"
+     },
+     {
+      "text": "x ≥ −2/3"
+     },
+     {
+      "text": "x ≤ −3/2"
+     }
+    ],
+    "answer": 0,
+    "explain": "27x/4 ≤ −9/2",
+    "id": "g8ma2-u5l4-c36"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "تبرير: مثلّثٌ أضلاعُه x وx + 2 و10. طولُ أيِّ ضلعٍ أصغرُ من مجموعِ طولي الضلعين الآخرين. أقلُّ قيمةٍ لـ x إذا كان عدداً كلّيّاً:",
+    "answer": 5,
+    "explain": "x + x + 2 > 10 ⟵ x > 4",
+    "id": "g8ma2-u5l4-c37"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "تحدٍّ: تمدّدت أضلاعُ المربّع KLMN فتشكّلَ المستطيل NOPQ (12 cm × 16 cm). محيطُ المستطيلِ لا يقلُّ عن مِثلَي محيطِ المربّع. أكبرُ طولٍ ممكنٍ لضلعِ المربّع (cm):",
+    "answer": 7,
+    "explain": "56 ≥ 2(4x) ⟵ x ≤ 7",
+    "id": "g8ma2-u5l4-c38"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أكتب: كيف أحلُّ متباينةً تحتوي متغيّراتٍ في طرفيها؟",
+    "options": [
+     {
+      "text": "أجمعُ حدودَ المتغيّرِ في طرفٍ والثوابتَ في الآخر، ثمّ أقسمُ على المعامل وأقلبُ الرمزَ إن كان سالباً"
+     },
+     {
+      "text": "أحذفُ المتغيّرين"
+     },
+     {
+      "text": "أضربُ الطرفين في المتغيّر"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l4-c39"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "حلُّ 2x − 3 > 7:",
+     "options": [
+      {
+       "text": "x > 5"
+      },
+      {
+       "text": "x > 2"
+      },
+      {
+       "text": "x < 5"
+      }
+     ],
+     "answer": 0,
+     "id": "g8ma2-u5l4-q40"
+    },
+    {
+     "type": "choice",
+     "prompt": "4x + 1 < 4x − 2:",
+     "options": [
+      {
+       "text": "لا حلّ لها"
+      },
+      {
+       "text": "جميعُ الأعدادِ الحقيقيّة"
+      },
+      {
+       "text": "x < 0"
+      }
+     ],
+     "answer": 0,
+     "id": "g8ma2-u5l4-q41"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "في حلِّ −2x + 1 ≥ 9 ينقلبُ الرمزُ عند القسمةِ على −2.",
+     "answer": true,
+     "id": "g8ma2-u5l4-q42"
+    }
+   ]
+  }
+ ]
+}

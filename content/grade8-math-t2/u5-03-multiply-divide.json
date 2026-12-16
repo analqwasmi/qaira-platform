@@ -1,0 +1,1102 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "يحلّ متباينة باستعمال خاصيّة الضرب",
+  "يحلّ متباينة باستعمال خاصيّة القسمة",
+  "يعكس اتّجاه الرمز عند الضرب أو القسمة في عدد سالب",
+  "يحلّ مسائل حياتيّة"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "حصلَ كمالٌ على 90 و93 في اختبارينِ للعلوم. ما أقلُّ علامةٍ يحتاجُها في الاختبارِ الثالثِ ليكونَ معدّلُه 90 على الأقلّ؟",
+   "image": "/lessons/photos/jordan-museum.jpg"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "جرّبْ قبلَ الشرح:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "إذا كانت −2 < 3، وضربتُ الطرفين في −1، فالنتيجةُ الصحيحة:",
+    "options": [
+     {
+      "text": "2 > −3"
+     },
+     {
+      "text": "2 < −3"
+     },
+     {
+      "text": "−2 > −3"
+     }
+    ],
+    "answer": 0,
+    "explain": "ينقلبُ الرمز",
+    "id": "g8ma2-u5l3-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: السالبُ يقلبُ الرمز",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "تعلّمتُ أنّ الجمعَ والطرحَ لا يغيّرانِ اتّجاهَ رمزِ المتباينة. أمّا الضربُ والقسمةُ فلهما قصّةٌ أخرى: كلُّ شيءٍ يتوقّفُ على إشارةِ العدد.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦c < 0⁩ ⟹ ينقلبُ الرمز",
+      "kick": "السؤال الكبير",
+      "sub": "حلُّ المتبايناتِ بالضربِ والقسمة",
+      "src": "/lessons/photos/jordan-museum.jpg"
+     },
+     "id": "fm-g8-math-t2-u5-03-multiply-divide-01"
+    },
+    {
+     "set": "studio",
+     "say": "لماذا ينقلبُ الرمز؟ 2 < 5 صحيحة. أضربُ الطرفين في −1: −2 و−5. على خطِّ الأعداد −5 يقعُ يسارَ −2، فـ −2 > −5. الضربُ في سالبٍ يعكسُ مواقعَ الأعدادِ حولَ الصفر.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "nl",
+      "min": -6,
+      "max": 6,
+      "rays": [],
+      "segs": [],
+      "pts": [
+       {
+        "v": 2,
+        "l": "2"
+       },
+       {
+        "v": 5,
+        "l": "5"
+       },
+       {
+        "v": -2,
+        "l": "−2",
+        "c": "#ff5fa2"
+       },
+       {
+        "v": -5,
+        "l": "−5",
+        "c": "#ff5fa2"
+       }
+      ]
+     },
+     "dur": 12,
+     "id": "fm-g8-math-t2-u5-03-multiply-divide-02"
+    },
+    {
+     "set": "studio",
+     "say": "خاصيّةُ الضرب: إذا ضُربَ كلٌّ من طرفي متباينةٍ صحيحةٍ في عددٍ موجب c > 0، تبقى صحيحة: a > b ⟹ ac > bc. وإذا ضُربا في عددٍ سالب c < 0، يتعيّنُ تغييرُ اتّجاهِ الرمزِ لتبقى صحيحة: a > b ⟹ ac < bc، وa < b ⟹ ac > bc. وكذلك للرمزين ≤ و≥.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦c > 0: a > b ⟹ ac > bc⁩",
+       "⁦c < 0: a > b ⟹ ac < bc⁩",
+       "السالبُ يقلبُ الرمز"
+      ],
+      "title": "خاصيّةُ الضرب"
+     },
+     "id": "fm-g8-math-t2-u5-03-multiply-divide-03"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 1: x/8 > −5: أضربُ الطرفين في 8: x > −40. أتحقّقُ بـ 0: 0 > −5 صحيحة. وy/(−3) ≤ 4: أضربُ الطرفين في −3 وأغيّرُ اتّجاهَ الرمز: y ≥ −12. أتحقّقُ بـ 0: 0 ≤ 4.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "work",
+      "rows": [
+       {
+        "e": "(8)(x/8) > (8)(−5)",
+        "n": "أضربُ في 8"
+       },
+       {
+        "e": "x > −40",
+        "n": "",
+        "hl": true
+       },
+       {
+        "e": "(−3)(y/−3) ≥ (−3)(4)",
+        "n": "أضربُ في −3 وأقلبُ الرمز"
+       },
+       {
+        "e": "y ≥ −12",
+        "n": "",
+        "hl": true
+       }
+      ]
+     },
+     "dur": 14,
+     "id": "fm-g8-math-t2-u5-03-multiply-divide-04"
+    },
+    {
+     "set": "studio",
+     "say": "تمثيلُ y ≥ −12: دائرةٌ مغلقةٌ عند −12 وسهمٌ إلى اليمين.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "nl",
+      "min": -16,
+      "max": -6,
+      "rays": [
+       {
+        "v": -12,
+        "dir": "r",
+        "closed": true,
+        "l": "y ≥ −12"
+       }
+      ],
+      "segs": [],
+      "pts": []
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "حلُّ y/4 > −1:",
+      "options": [
+       {
+        "text": "y > −4"
+       },
+       {
+        "text": "y < −4"
+       },
+       {
+        "text": "y > −1/4"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma2-u5l3-film2"
+     },
+     "dur": 12,
+     "id": "fm-g8-math-t2-u5-03-multiply-divide-05"
+    },
+    {
+     "set": "studio",
+     "say": "خاصيّةُ القسمة مشابهةٌ لخاصيّةِ الضرب: عند قسمةِ الطرفين على عددٍ موجبٍ يبقى اتّجاهُ الرمزِ كما هو (a > b ⟹ a/c > b/c)، أمّا عند القسمةِ على عددٍ سالبٍ فيتعيّنُ تغييرُ اتّجاهِ الرمز (a > b ⟹ a/c < b/c).",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "÷ موجب: الرمزُ كما هو",
+       "÷ سالب: أقلبُ الرمز"
+      ],
+      "title": "خاصيّةُ القسمة"
+     },
+     "id": "fm-g8-math-t2-u5-03-multiply-divide-06"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 2: 3m ≤ −24: أقسمُ على 3: m ≤ −8. أتحقّقُ بـ −10: −30 ≤ −24. و−7k > −56: أقسمُ على −7 وأغيّرُ الاتّجاه: k < 8. أتحقّقُ بـ 1: −7 > −56.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "work",
+      "rows": [
+       {
+        "e": "3m/3 ≤ −24/3",
+        "n": "⁦÷ 3⁩"
+       },
+       {
+        "e": "m ≤ −8",
+        "n": "",
+        "hl": true
+       },
+       {
+        "e": "−7k/−7 < −56/−7",
+        "n": "÷ −7 وأقلبُ الرمز"
+       },
+       {
+        "e": "k < 8",
+        "n": "",
+        "hl": true
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "حلُّ −2y ≤ −14:",
+      "options": [
+       {
+        "text": "y ≥ 7"
+       },
+       {
+        "text": "y ≤ 7"
+       },
+       {
+        "text": "y ≥ −7"
+       },
+       {
+        "text": "y ≤ 28"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma2-u5l3-film3"
+     },
+     "dur": 14,
+     "id": "fm-g8-math-t2-u5-03-multiply-divide-07"
+    },
+    {
+     "set": "studio",
+     "say": "تمثيلُ k < 8: دائرةٌ مفتوحةٌ عند 8 وسهمٌ إلى اليسار.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "nl",
+      "min": 0,
+      "max": 10,
+      "rays": [
+       {
+        "v": 8,
+        "dir": "l",
+        "l": "⁦k < 8⁩"
+       }
+      ],
+      "segs": [],
+      "pts": []
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "حلُّ 4d < 8:",
+      "options": [
+       {
+        "text": "d < 2"
+       },
+       {
+        "text": "d > 2"
+       },
+       {
+        "text": "d < 32"
+       },
+       {
+        "text": "d < 4"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma2-u5l3-film4"
+     },
+     "dur": 12,
+     "id": "fm-g8-math-t2-u5-03-multiply-divide-08"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 3 من الحياة: تملكُ سارةُ JD 100، وترغبُ في سجّادةٍ تغطّي أرضيّةَ غرفةٍ مربّعةٍ طولُ ضلعِها 4 m. المساحة: 4² = 16 m². إذا كان x ثمنَ المترِ المربّع: 16x ≤ 100، فـ x ≤ 6.25. إذن تشتري سجّادةً ثمنُ مترِها المربّعِ JD 6.25 على الأكثر.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "work",
+      "rows": [
+       {
+        "e": "A = 4² = 16 m²",
+        "n": "مساحةُ الغرفة"
+       },
+       {
+        "e": "16x ≤ 100",
+        "n": "السعرُ لا يزيدُ على 100"
+       },
+       {
+        "e": "x ≤ 6.25",
+        "n": "⁦÷ 16⁩",
+        "hl": true
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "يتقاضى أحمد JD 2.5 عن كلِّ ساعة، ويريدُ JD 400 على الأقلّ. عددُ الساعات h:",
+      "options": [
+       {
+        "text": "h ≥ 160"
+       },
+       {
+        "text": "h ≤ 160"
+       },
+       {
+        "text": "h ≥ 1000"
+       },
+       {
+        "text": "h ≥ 397.5"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma2-u5l3-film5"
+     },
+     "dur": 14,
+     "id": "fm-g8-math-t2-u5-03-multiply-divide-09"
+    },
+    {
+     "set": "studio",
+     "say": "الخلاصة: أضربُ أو أقسمُ الطرفين بالعددِ نفسِه لأعزلَ المتغيّر. إذا كان العددُ موجباً بقيَ الرمز، وإذا كان سالباً انقلبَ الرمز: < يصبحُ > و≤ يصبحُ ≥. ثمّ أتحقّقُ بالتعويض.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "× أو ÷ موجب: الرمزُ ثابت",
+       "× أو ÷ سالب: الرمزُ ينقلب",
+       "أتحقّقُ دائماً"
+      ],
+      "title": "الخلاصة"
+     },
+     "id": "fm-g8-math-t2-u5-03-multiply-divide-10"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: معدّل العلامات",
+   "crew": "c",
+   "shots": [
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "علاماتي 90 و93. بدّي معدّل 90 على الأقل بعد الاختبار الثالث.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📝",
+      "t": "⁦(90 + 93 + x)/3 ≥ 90⁩"
+     },
+     "id": "lf-g8-math-t2-u5-03-multiply-divide-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "اضرب الطرفين في 3: 183 + x ≥ 270.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "point",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "id": "lf-g8-math-t2-u5-03-multiply-divide-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "والضرب في 3 موجب، فالرمز ما بينقلب. كمّلوا.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "number",
+      "prompt": "أقلُّ علامةٍ يحتاجُها في الاختبارِ الثالث:",
+      "answer": 87,
+      "id": "g8ma2-u5l3-life6"
+     },
+     "cam": "close",
+     "id": "lf-g8-math-t2-u5-03-multiply-divide-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "x ≥ 87. يعني لازم أجيب 87 أو أكثر.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "id": "lf-g8-math-t2-u5-03-multiply-divide-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "المرشد الأكاديمي بيحسب للطلاب العلامات اللي بيحتاجوها للقبول بالتخصّص.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/amman-library.jpg",
+      "cap": "المتبايناتُ في الإرشادِ الأكاديميّ",
+      "credit": "Freedom's Falcon · CC BY-SA 3.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-math-t2-u5-03-multiply-divide-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "ومصمّم الديكور بيحسب أعلى سعر للمتر المربّع ضمن ميزانيّة الزبون.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/city-mall.jpg",
+      "cap": "المتبايناتُ في التصميم",
+      "credit": "Producer · CC BY-SA 3.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-math-t2-u5-03-multiply-divide-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أحلُّ كلَّ متباينة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "u/3 > −2",
+    "options": [
+     {
+      "text": "u > −6"
+     },
+     {
+      "text": "u < −6"
+     },
+     {
+      "text": "u > −2/3"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l3-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "−4x ≤ 12",
+    "options": [
+     {
+      "text": "x ≥ −3"
+     },
+     {
+      "text": "x ≤ −3"
+     },
+     {
+      "text": "x ≥ 3"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l3-a8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "(1/6)t < −1/3",
+    "options": [
+     {
+      "text": "t < −2"
+     },
+     {
+      "text": "t > −2"
+     },
+     {
+      "text": "t < −1/18"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l3-a9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "−(2/5)w ≥ 4",
+    "options": [
+     {
+      "text": "w ≤ −10"
+     },
+     {
+      "text": "w ≥ −10"
+     },
+     {
+      "text": "w ≤ −8/5"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l3-a10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "n/5 ≤ 0.8",
+    "options": [
+     {
+      "text": "n ≤ 4"
+     },
+     {
+      "text": "n ≤ 0.16"
+     },
+     {
+      "text": "n ≥ 4"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l3-a11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "−5 > c/(−4.5)",
+    "options": [
+     {
+      "text": "c > 22.5"
+     },
+     {
+      "text": "c < 22.5"
+     },
+     {
+      "text": "c > −22.5"
+     }
+    ],
+    "answer": 0,
+    "explain": "أضربُ في −4.5 وأقلبُ الرمز: 22.5 < c",
+    "id": "g8ma2-u5l3-a12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "−13x ≥ 26",
+    "options": [
+     {
+      "text": "x ≤ −2"
+     },
+     {
+      "text": "x ≥ −2"
+     },
+     {
+      "text": "x ≤ 2"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l3-a13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "−20 ≤ 10n",
+    "options": [
+     {
+      "text": "n ≥ −2"
+     },
+     {
+      "text": "n ≤ −2"
+     },
+     {
+      "text": "n ≥ 2"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l3-a14"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "5b > −15",
+    "options": [
+     {
+      "text": "b > −3"
+     },
+     {
+      "text": "b < −3"
+     },
+     {
+      "text": "b > 3"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l3-a15"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "144 < 12d",
+    "options": [
+     {
+      "text": "d > 12"
+     },
+     {
+      "text": "d < 12"
+     },
+     {
+      "text": "d > 132"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l3-a16"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "−3m > −33",
+    "options": [
+     {
+      "text": "m < 11"
+     },
+     {
+      "text": "m > 11"
+     },
+     {
+      "text": "m < −11"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l3-a17"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "−3.9c ≤ 43.68",
+    "options": [
+     {
+      "text": "c ≥ −11.2"
+     },
+     {
+      "text": "c ≤ −11.2"
+     },
+     {
+      "text": "c ≥ 11.2"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l3-a18"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "تمثيلُ حلِّ −13x ≥ 26:",
+    "options": [
+     {
+      "text": "دائرةٌ مغلقةٌ عند −2 وسهمٌ إلى اليسار"
+     },
+     {
+      "text": "دائرةٌ مغلقةٌ عند −2 وسهمٌ إلى اليمين"
+     },
+     {
+      "text": "دائرةٌ مفتوحةٌ عند 2 وسهمٌ إلى اليسار"
+     }
+    ],
+    "answer": 0,
+    "plot": {
+     "kind": "nl",
+     "min": -5,
+     "max": 2,
+     "rays": [
+      {
+       "v": -2,
+       "dir": "l",
+       "closed": true
+      }
+     ],
+     "segs": [],
+     "pts": []
+    },
+    "id": "g8ma2-u5l3-a19"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أكتبُ متباينةً تمثّلُ كلَّ جملة، ثمّ أحلُّها."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "خمسةُ أمثالِ عددٍ أقلُّ من 45:",
+    "options": [
+     {
+      "text": "5x < 45 ⟵ x < 9"
+     },
+     {
+      "text": "5x > 45 ⟵ x > 9"
+     },
+     {
+      "text": "x/5 < 45 ⟵ x < 225"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l3-b20"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "عددٌ مقسومٌ على 4 لا يزيدُ على 8:",
+    "options": [
+     {
+      "text": "x/4 ≤ 8 ⟵ x ≤ 32"
+     },
+     {
+      "text": "x/4 ≥ 8 ⟵ x ≥ 32"
+     },
+     {
+      "text": "4x ≤ 8 ⟵ x ≤ 2"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l3-b21"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ثلاثةُ أمثالِ عددٍ أكبرُ من −18:",
+    "options": [
+     {
+      "text": "3x > −18 ⟵ x > −6"
+     },
+     {
+      "text": "3x > −18 ⟵ x < −6"
+     },
+     {
+      "text": "3x < −18 ⟵ x < −6"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l3-b22"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "عددٌ مقسومٌ على 2 لا يقلُّ عن 5:",
+    "options": [
+     {
+      "text": "x/2 ≥ 5 ⟵ x ≥ 10"
+     },
+     {
+      "text": "x/2 ≤ 5 ⟵ x ≤ 10"
+     },
+     {
+      "text": "2x ≥ 5 ⟵ x ≥ 2.5"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l3-b23"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "مدارس: لا يقلُّ ثلاثةُ أخماسِ عددِ الطالباتِ في مدرسةِ فاطمةَ عن 165 طالبة. أقلُّ عددٍ ممكنٍ لطالباتِ المدرسة:",
+    "answer": 275,
+    "explain": "(3/5)x ≥ 165 ⟵ x ≥ 275",
+    "id": "g8ma2-u5l3-b24"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "حديقة: يريدُ طارقٌ تبليطَ منطقةٍ مستطيلةٍ مساحتُها 15 m²، ويملكُ JD 75 فقط. أعلى ثمنٍ للمترِ المربّعِ من البلاط (JD):",
+    "answer": 5,
+    "explain": "15x ≤ 75",
+    "id": "g8ma2-u5l3-b25"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أفكّر: بعضُ البلاطِ مربّعٌ أو سداسيٌّ منتظم. هل يمكنُ أن يكونَ البلاطُ خماسيّاً منتظماً يغطّي الأرضيّةَ دونَ فراغات؟",
+    "options": [
+     {
+      "text": "لا، لأنّ زاويتَه 108° وهي لا تقسمُ 360°"
+     },
+     {
+      "text": "نعم، مثلُ السداسيّ"
+     },
+     {
+      "text": "نعم، أيُّ مضلّعٍ منتظمٍ يصلح"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l3-b26"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "أعودُ إلى (أستكشف): أقلُّ علامةٍ في الاختبارِ الثالث:",
+    "answer": 87,
+    "explain": "(90 + 93 + x)/3 ≥ 90",
+    "id": "g8ma2-u5l3-b27"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "مسألةٌ مفتوحة: متباينةٌ تُحلُّ بالقسمةِ على عددٍ سالبٍ وحلُّها x ≥ 1/4:",
+    "options": [
+     {
+      "text": "−4x ≤ −1"
+     },
+     {
+      "text": "4x ≥ 1"
+     },
+     {
+      "text": "−4x ≥ −1"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l3-c28"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "تبرير: نصفُ قطرِ دائرةٍ r > 5. المحيطُ الممكنُ C:",
+    "options": [
+     {
+      "text": "C > 10π"
+     },
+     {
+      "text": "C < 10π"
+     },
+     {
+      "text": "C > 5π"
+     },
+     {
+      "text": "C > 25π"
+     }
+    ],
+    "answer": 0,
+    "explain": "C = 2πr > 2π(5)",
+    "id": "g8ma2-u5l3-c29"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spoterr",
+    "prompt": "أكتشفُ الخطأ في الحلِّ الآتي:",
+    "lines": [
+     "−6 > (2/3)x",
+     "(3/2)(−6) < (3/2)(2/3)x",
+     "−18/2 < x",
+     "−9 < x"
+    ],
+    "bad": 1,
+    "fix": [
+     "(3/2)(−6) > (3/2)(2/3)x",
+     "(2/3)(−6) < x",
+     "(3/2)(−6) < (2/3)x"
+    ],
+    "answer": 0,
+    "why": "ضربَ في 3/2 وهو موجب، فلا ينقلبُ الرمز: −9 > x، أي x < −9",
+    "id": "g8ma2-u5l3-c30"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أكتب: كيف أستعملُ خاصّيّتي الضربِ والقسمةِ في حلِّ المتباينة؟",
+    "options": [
+     {
+      "text": "أضربُ أو أقسمُ الطرفين بالعددِ نفسِه، وأقلبُ الرمزَ إذا كان العددُ سالباً"
+     },
+     {
+      "text": "أضربُ طرفاً واحداً"
+     },
+     {
+      "text": "لا أقلبُ الرمزَ أبداً"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u5l3-c31"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "حلُّ −5x < 20:",
+     "options": [
+      {
+       "text": "x > −4"
+      },
+      {
+       "text": "x < −4"
+      },
+      {
+       "text": "x > 4"
+      }
+     ],
+     "answer": 0,
+     "id": "g8ma2-u5l3-q32"
+    },
+    {
+     "type": "truefalse",
+     "prompt": "عند قسمةِ طرفي المتباينةِ على عددٍ موجبٍ يبقى اتّجاهُ الرمز.",
+     "answer": true,
+     "id": "g8ma2-u5l3-q33"
+    },
+    {
+     "type": "choice",
+     "prompt": "حلُّ x/(−2) ≥ 3:",
+     "options": [
+      {
+       "text": "x ≤ −6"
+      },
+      {
+       "text": "x ≥ −6"
+      },
+      {
+       "text": "x ≤ 6"
+      }
+     ],
+     "answer": 0,
+     "id": "g8ma2-u5l3-q34"
+    }
+   ]
+  }
+ ]
+}

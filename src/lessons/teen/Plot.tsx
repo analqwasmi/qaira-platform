@@ -11,6 +11,7 @@ import type { ReactNode } from "react";
 import { GeoFig, GEO_KINDS, type GeoSpec } from "./Geo";
 import { StatFig, STAT_KINDS, statH, type StatSpec } from "./Stat";
 import { XYFig, xyH, type XYSpec } from "./XY";
+import { NLFig, nlH, type NLSpec } from "./NL";
 
 export type PlotSpec =
   | { kind: "plane"; xmax: number; ymax: number; pts?: { x: number; y: number; l?: string; c?: string }[]; walk?: number; poly?: boolean; xl?: string; yl?: string }
@@ -23,7 +24,9 @@ export type PlotSpec =
   /** statistics and chance pictures (teen/Stat.tsx): dot plots, bar graphs, double line graphs, spinners */
   | StatSpec
   /** the four-quadrant plane with straight lines, points and a slope triangle (teen/XY.tsx) */
-  | XYSpec;
+  | XYSpec
+  /** the number line with the solutions of an inequality (teen/NL.tsx) */
+  | NLSpec;
 
 const isGeo = (p: PlotSpec): p is GeoSpec => GEO_KINDS.includes(p.kind);
 const isStat = (p: PlotSpec): p is StatSpec => STAT_KINDS.includes(p.kind);
@@ -46,6 +49,7 @@ export function Plot({ p, x, y, w, h, t, dark }: { p: PlotSpec; x: number; y: nu
   if (isGeo(p)) return <GeoFig p={p} x={x} y={y} w={w} h={h} t={t} dark={dark} />;
   if (isStat(p)) return <StatFig p={p} x={x} y={y} w={w} h={h} t={t} dark={dark} />;
   if (p.kind === "xy") return <XYFig p={p} x={x} y={y} w={w} h={h} t={t} dark={dark} />;
+  if (p.kind === "nl") return <NLFig p={p} x={x} y={y} w={w} h={h} t={t} dark={dark} />;
   if (p.kind === "hgrid") {
     const S = Math.min(w, h) / 10.4, x0 = x + w / 2 - S * 5, y0 = y + h / 2 - S * 5;
     const on = new Set(p.cells ?? Array.from({ length: p.n ?? 0 }, (_, i) => i));
@@ -154,7 +158,7 @@ export function Plot({ p, x, y, w, h, t, dark }: { p: PlotSpec; x: number; y: nu
 }
 
 /** the picture on its own (above a question) */
-export const plotH = (p: PlotSpec) => (isStat(p) ? statH(p) : p.kind === "xy" ? xyH(p) : p.kind === "ggrid" ? Math.min(520, 60 + p.h * 44) : GEO_KINDS.includes(p.kind) ? 380 : p.kind === "hgrid" ? 380 : p.kind === "plane" ? Math.min(560, 120 + (p.ymax + 1) * 70) : 440);
+export const plotH = (p: PlotSpec) => (isStat(p) ? statH(p) : p.kind === "xy" ? xyH(p) : p.kind === "nl" ? nlH(p) : p.kind === "ggrid" ? Math.min(520, 60 + p.h * 44) : GEO_KINDS.includes(p.kind) ? 380 : p.kind === "hgrid" ? 380 : p.kind === "plane" ? Math.min(560, 120 + (p.ymax + 1) * 70) : 440);
 export function PlotBox({ p }: { p: PlotSpec }) {
   const W = 760, H = plotH(p);
   return (
