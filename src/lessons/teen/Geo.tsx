@@ -12,7 +12,10 @@
  *           (negative = left) and dy down (negative = up): it slides across, then down, leaving its image A′ and the
  *           dashed path of one vertex.
  *   gsolid: a prism or a pyramid on a regular base of n sides, see-through with hidden edges dashed; hl lights up the
- *           bases, a lateral face, an edge or a vertex in turn (with hlt captions on the film). */
+ *           bases, a lateral face, an edge or a vertex in turn (with hlt captions on the film).
+ *   gtrans: lines (y as a fraction of the height, tilted by ang degrees, par = parallel arrows) cut by transversals
+ *           (x at the top and at the bottom, as fractions of the width); angs label the four angles at a crossing
+ *           (q 1 = above-right, 2 = above-left, 3 = below-left, 4 = below-right), hl/c light one up with an arc. */
 import type { ReactNode } from "react";
 
 type Pt = [number, number];
@@ -26,8 +29,10 @@ export type GeoSpec =
   | { kind: "gang"; rays: number[]; arcs: { a: number; b: number; l?: string; c?: string; right?: boolean }[]; circle?: boolean; title?: string }
   | { kind: "gpoly"; shapes: GShape[]; one?: boolean; title?: string }
   | { kind: "ggrid"; w: number; h: number; shapes: { cells?: Pt[]; pts?: Pt[]; l?: string; c?: string }[]; move?: { i: number; dx: number; dy: number }; dots?: Pt[]; axes?: boolean; title?: string }
-  | { kind: "gsolid"; type: "prism" | "pyramid"; n: number; hl?: ("base" | "face" | "edge" | "vertex")[]; hlt?: string[]; c?: string; title?: string };
-export const GEO_KINDS = ["gang", "gpoly", "ggrid", "gsolid"];
+  | { kind: "gsolid"; type: "prism" | "pyramid"; n: number; hl?: ("base" | "face" | "edge" | "vertex")[]; hlt?: string[]; c?: string; title?: string }
+  | { kind: "gtrans"; lines: { y: number; ang?: number; l?: string; par?: number }[]; trans: { t: number; b: number; l?: string }[];
+      angs?: { at: [number, number]; q: 1 | 2 | 3 | 4; l?: string; hl?: boolean; c?: string; right?: boolean }[]; title?: string };
+export const GEO_KINDS = ["gang", "gpoly", "ggrid", "gsolid", "gtrans"];
 
 const RED = "#e0393e", ORANGE = "#f28c28", YEL = "#ffd27a";
 const cl = (v: number) => Math.max(0, Math.min(1, v));
@@ -259,10 +264,76 @@ function Gsolid({ p, x, y, w, h, T, ink, dark }: { p: Extract<GeoSpec, { kind: "
   );
 }
 
+/* ---------------------------------------------------------------- lines cut by a transversal */
+function Gtrans({ p, x, y, w, h, T, ink, dark }: { p: Extract<GeoSpec, { kind: "gtrans" }>; x: number; y: number; w: number; h: number; T: number; ink: string; dark: boolean }) {
+  const top = y + (p.title ? 44 : 10), bot = y + h - 10, L = x + 14, R = x + w - 14, cx = (L + R) / 2;
+  const fs = Math.max(18, Math.min(28, (bot - top) / 12));
+  const k = ez(T / 0.8), kt = ez((T - 0.7) / 0.7);
+  const col = dark ? "#93c5fd" : "#1d4ed8", tcol = dark ? "#fcd34d" : "#b45309";
+  const cols = ["#e0393e", "#16a34a", "#a855f7", "#f28c28", "#0ea5e9", "#db2777"];
+  const ln = (i: number) => { const a = p.lines[i]; const m = Math.tan(rad(a.ang ?? 0)); const y0 = top + (bot - top) * a.y; return { y0, m }; };
+  const lineY = (i: number, X: number) => { const { y0, m } = ln(i); return y0 - m * (X - cx); };
+  const tr = (j: number) => { const t = p.trans[j]; return { x1: L + (R - L) * t.t, x2: L + (R - L) * t.b }; };
+  const cross = (i: number, j: number): Pt => {
+    const { y0, m } = ln(i), { x1, x2 } = tr(j), H = bot - top;
+    // x = x1 + (x2 − x1) s ; y = top + H s = y0 − m (x − cx)
+    const s = (y0 + m * cx - m * x1 - top) / (H + m * (x2 - x1));
+    return [x1 + (x2 - x1) * s, top + H * s];
+  };
+  const unit = (dx: number, dy: number): Pt => { const n = Math.hypot(dx, dy) || 1; return [dx / n, dy / n]; };
+  return (
+    <g>
+      {p.title && <Txt x={x + w / 2} y={y + 20} s={fs} c={dark ? "#7ee0b8" : "#0f766e"} ar>{p.title}</Txt>}
+      {p.lines.map((a, i) => {
+        const xe = L + (R - L) * k;
+        const ux = unit(1, -Math.tan(rad(a.ang ?? 0)));
+        const ax = L + (R - L) * 0.12, ay = lineY(i, ax);
+        return <g key={"l" + i}>
+          <line x1={L} y1={lineY(i, L)} x2={xe} y2={lineY(i, xe)} stroke={col} strokeWidth="4" strokeLinecap="round" />
+          {k > 0.95 && <path d={`M${R} ${lineY(i, R)} l${-14 * ux[0] - 7 * ux[1]} ${-14 * ux[1] + 7 * ux[0]} l${14 * ux[1]} ${-14 * ux[0]} Z`} fill={col} />}
+          {k > 0.95 && <path d={`M${L} ${lineY(i, L)} l${14 * ux[0] - 7 * ux[1]} ${14 * ux[1] + 7 * ux[0]} l${14 * ux[1]} ${-14 * ux[0]} Z`} fill={col} />}
+          {k > 0.95 && (a.par ?? 0) > 0 && Array.from({ length: a.par! }, (_, j) => {
+            const px = ax + j * 12 * ux[0], py = ay + j * 12 * ux[1];
+            return <path key={j} d={`M${px - 9 * ux[0] - 7 * ux[1]} ${py - 9 * ux[1] + 7 * ux[0]} L${px} ${py} L${px - 9 * ux[0] + 7 * ux[1]} ${py - 9 * ux[1] - 7 * ux[0]}`} fill="none" stroke={col} strokeWidth="3.5" strokeLinejoin="round" />;
+          })}
+          {a.l && <Txt x={R - 4} y={lineY(i, R - 4) - fs * 0.9} s={fs} c={col} a="end">{a.l}</Txt>}
+        </g>;
+      })}
+      {p.trans.map((t, j) => {
+        const { x1, x2 } = tr(j), xe = x1 + (x2 - x1) * kt, ye = top + (bot - top) * kt;
+        return <g key={"t" + j}>
+          <line x1={x1} y1={top} x2={xe} y2={ye} stroke={tcol} strokeWidth="4" strokeLinecap="round" />
+          {t.l && kt > 0.9 && <Txt x={x1 + (x1 < x2 ? -fs : fs) * 0.9} y={top + fs * 0.6} s={fs} c={tcol}>{t.l}</Txt>}
+        </g>;
+      })}
+      {(p.angs ?? []).map((a, n) => {
+        const o = ez((T - 1.6 - n * 0.45) / 0.45);
+        if (o <= 0) return null;
+        const [px, py] = cross(a.at[0], a.at[1]);
+        const { x1, x2 } = tr(a.at[1]);
+        const dl = unit(1, -ln(a.at[0]).m), dt = unit(x1 - x2, top - bot); // line → right, transversal → up
+        const A = { 1: [dl, dt], 2: [dt, [-dl[0], -dl[1]]], 3: [[-dl[0], -dl[1]], [-dt[0], -dt[1]]], 4: [[-dt[0], -dt[1]], dl] }[a.q] as [Pt, Pt];
+        const bis = unit(A[0][0] + A[1][0], A[0][1] + A[1][1]);
+        const c = a.c ?? (a.hl ? cols[n % cols.length] : ink), r = fs * 1.5;
+        const show = a.hl || a.c;
+        const p1: Pt = [px + A[0][0] * r, py + A[0][1] * r], p2: Pt = [px + A[1][0] * r, py + A[1][1] * r];
+        const cr = A[0][0] * A[1][1] - A[0][1] * A[1][0];
+        return <g key={"a" + n} opacity={o}>
+          {show && !a.right && <path d={`M${px} ${py} L${p1[0]} ${p1[1]} A${r} ${r} 0 0 ${cr > 0 ? 1 : 0} ${p2[0]} ${p2[1]} Z`} fill={c} fillOpacity=".22" stroke={c} strokeWidth="3" />}
+          {a.right && (() => { const s2 = fs * 0.7, q1: Pt = [px + A[0][0] * s2, py + A[0][1] * s2], q2: Pt = [px + A[1][0] * s2, py + A[1][1] * s2];
+            return <path d={`M${q1[0]} ${q1[1]} L${q1[0] + q2[0] - px} ${q1[1] + q2[1] - py} L${q2[0]} ${q2[1]}`} fill="none" stroke={c} strokeWidth="3" />; })()}
+          {a.l && <Txt x={px + bis[0] * fs * (show ? 2.5 : a.right ? 1.9 : 1.35)} y={py + bis[1] * fs * (show ? 2.5 : a.right ? 1.9 : 1.35)} s={fs * (show ? 1.05 : 0.85)} c={show ? c : (dark ? "#cbd5e1" : "#334155")} w={show ? 900 : 700}>{a.l}</Txt>}
+        </g>;
+      })}
+    </g>
+  );
+}
+
 export function GeoFig({ p, x, y, w, h, t, dark }: { p: GeoSpec; x: number; y: number; w: number; h: number; t?: number; dark?: boolean }) {
   const T = t ?? 1e9, ink = dark ? "#e2e8f0" : "#0f172a", d = !!dark;
   if (p.kind === "gang") return <Gang p={p} x={x} y={y} w={w} h={h} T={T} ink={ink} dark={d} />;
   if (p.kind === "gpoly") return <Gpoly p={p} x={x} y={y} w={w} h={h} T={T} ink={ink} dark={d} />;
   if (p.kind === "ggrid") return <Ggrid p={p} x={x} y={y} w={w} h={h} T={T} ink={ink} dark={d} />;
+  if (p.kind === "gtrans") return <Gtrans p={p} x={x} y={y} w={w} h={h} T={T} ink={ink} dark={d} />;
   return <Gsolid p={p} x={x} y={y} w={w} h={h} T={T} ink={ink} dark={d} />;
 }

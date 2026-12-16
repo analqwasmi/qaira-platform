@@ -3,7 +3,9 @@
  *   lines: y = m x + b (m, b), an upright line x = k (x), or the line through two points (p); each drawn in turn,
  *          with its label at the edge it leaves through;
  *   pts:   labelled points (intercepts, points on a line);
- *   tri:   the slope triangle between two points: the run along x (orange) then the rise along y (blue), labelled.
+ *   tri:   the slope triangle between two points: the run along x (orange) then the rise along y (blue), labelled;
+ *   polys: polygons by their vertices (a shape and its image under a dilation), vertex names set outside the shape;
+ *   rays:  dashed rays from a centre through points (the centre of a dilation and the vertices of the image).
  * XYFig draws into a box of an SVG; t (seconds) animates it, or everything is shown when t is left out. */
 import type { ReactNode } from "react";
 
@@ -13,6 +15,7 @@ export type XYSpec = {
   kind: "xy"; x0: number; x1: number; y0: number; y1: number; step?: number;
   lines?: XYLine[]; pts?: { x: number; y: number; l?: string; c?: string }[];
   tri?: { a: Pt; b: Pt; rise?: string; run?: string }; title?: string; xl?: string; yl?: string;
+  polys?: { pts: Pt[]; names?: (string | null)[]; c?: string; dash?: boolean }[]; rays?: { from: Pt; to: Pt[] };
 };
 
 const COLS = ["#3d8bff", "#ff5fa2", "#22b07d", "#f2a91a"], ORANGE = "#f26b2a", BLUE = "#3d8bff";
@@ -65,7 +68,8 @@ export function XYFig({ p, x, y, w, h, t, dark }: { p: XYSpec; x: number; y: num
   const onL = (v: number, s: number) => Math.abs(v / s - Math.round(v / s)) < 1e-6;
   const g0 = cl(T / 0.6), lines = p.lines ?? [], pts = p.pts ?? [];
   const lineAt = (i: number) => 0.6 + i * 1.2;
-  const ptsAt = 0.6 + lines.length * 1.2;
+  const polys = p.polys ?? [], polyAt = (i: number) => 0.6 + lines.length * 1.2 + i * 1.1;
+  const ptsAt = 0.6 + lines.length * 1.2 + polys.length * 1.1 + (p.rays ? 0.8 : 0);
   const tri = p.tri, triAt = ptsAt + pts.length * 0.4 + 0.2;
   return (
     <g opacity={g0}>
@@ -92,6 +96,30 @@ export function XYFig({ p, x, y, w, h, t, dark }: { p: XYSpec; x: number; y: num
           </g>
         );
       })}
+      {polys.map((q, i) => {
+        const k = cl((T - polyAt(i)) / 0.9), c = q.c ?? COLS[i % COLS.length];
+        if (k <= 0) return null;
+        const cx = q.pts.reduce((a, v) => a + v[0], 0) / q.pts.length, cy = q.pts.reduce((a, v) => a + v[1], 0) / q.pts.length;
+        return (
+          <g key={`g${i}`} opacity={k}>
+            <polygon points={q.pts.map(([a, b]) => `${px(a)},${py(b)}`).join(" ")} fill={c} fillOpacity=".18" stroke={c} strokeWidth="4" strokeLinejoin="round" strokeDasharray={q.dash ? "12 8" : undefined} />
+            {q.pts.map(([a, b], j) => <circle key={j} cx={px(a)} cy={py(b)} r={Math.max(4, fs * 0.25)} fill={c} />)}
+            {q.names?.map((n, j) => {
+              if (!n) return null;
+              const [a, b] = q.pts[j], dx = px(a) - px(cx), dy = py(b) - py(cy), d = Math.hypot(dx, dy) || 1;
+              return <Txt key={`n${j}`} x={px(a) + (dx / d) * fs * 0.95} y={py(b) + (dy / d) * fs * 0.95} s={fs * 0.9} c={c} w={900}>{n}</Txt>;
+            })}
+          </g>
+        );
+      })}
+      {p.rays && (() => {
+        const at = polyAt(polys.length), k = cl((T - at) / 0.8), [fx, fy] = p.rays.from;
+        if (k <= 0) return null;
+        return <g>
+          {p.rays.to.map(([a, b], j) => <line key={j} x1={px(fx)} y1={py(fy)} x2={px(fx + (a - fx) * k)} y2={py(fy + (b - fy) * k)} stroke={sub} strokeWidth="2.5" strokeDasharray="8 7" />)}
+          <circle cx={px(fx)} cy={py(fy)} r={Math.max(6, fs * 0.38)} fill={dark ? "#ffd27a" : ORANGE} stroke={dark ? "#0b1324" : "#fff"} strokeWidth="2.5" />
+        </g>;
+      })()}
       {tri && T > triAt && (() => {
         const [[a1, b1], [a2, b2]] = [tri.a, tri.b], s1 = cl((T - triAt) / 0.8), s2 = cl((T - triAt - 0.9) / 0.8);
         return (

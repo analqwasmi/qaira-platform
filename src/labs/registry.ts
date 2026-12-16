@@ -267,9 +267,9 @@ export const LABS: LabMeta[] = [
   },
   {
     slug: "g8-math-t2", format: "lesson", title: { ar: "الرياضيات · الصف الثامن · الفصل الثاني", en: "Grade 8 Maths · Term 2" }, subject: { ar: "رياضيات", en: "Maths" },
-    grades: { ar: "الصف الثامن", en: "Grade 8" }, minutes: 520,
+    grades: { ar: "الصف الثامن", en: "Grade 8" }, minutes: 840,
     summary: { ar: "كتاب الرياضيات للصف الثامن، الفصل الثاني، بأسلوب الصفوف العليا: سؤال كبير من الواقع، ثمّ «جرّب قبل أن تتعلّم»، ثمّ فيلم وثائقيّ يشرح كلّ أمثلة الدرس بالعمليّات المتحرّكة وخطّ الأعداد، ثمّ فيلم «من حياتنا العمليّة»، ثمّ ثلاثة مستويات إتقان فيها كلّ تمارين الكتاب، ثمّ اختبار الدرس.", en: "Grade 8 maths, term 2, in the upper-grades style: a big real-world question, a try-first task, a documentary film that works every example of the book, a real-life film, three mastery levels with all the book's exercises, and a quiz." },
-    objectives: [{ ar: "يكتب المتباينات الخطّيّة ويمثّلها على خطّ الأعداد، ويحلّها بالجمع والطرح والضرب والقسمة وبأكثر من خطوة", en: "Linear inequalities: write, graph and solve in one or more steps" }, { ar: "يحلّ نظاماً من معادلتين خطّيّتين بيانيّاً وبالتعويض وبالحذف، ويميّز عدد حلوله، ويحلّ به مسائل حياتيّة", en: "Systems of two linear equations: graphing, substitution and elimination" }],
+    objectives: [{ ar: "يكتب المتباينات الخطّيّة ويمثّلها على خطّ الأعداد، ويحلّها بالجمع والطرح والضرب والقسمة وبأكثر من خطوة", en: "Linear inequalities: write, graph and solve in one or more steps" }, { ar: "يحلّ نظاماً من معادلتين خطّيّتين بيانيّاً وبالتعويض وبالحذف، ويميّز عدد حلوله، ويحلّ به مسائل حياتيّة", en: "Systems of two linear equations: graphing, substitution and elimination" }, { ar: "يثبت توازي المستقيمات وتعامدها، ويستعمل خصائص متوازي الأضلاع والمستطيل والمعيّن والمربّع ويميّزها، ويحدّد تشابه المثلّثات ويجد صورة شكل تحت التمدّد", en: "Proving lines parallel, parallelograms and special quadrilaterals, similar triangles and dilations" }],
     sample: true,
   },
   {

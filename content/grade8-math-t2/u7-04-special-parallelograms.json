@@ -1,0 +1,1350 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "يتعرّف خصائص المستطيل والمعيّن والمربّع، وبخاصّة خصائص أقطارها",
+  "يستعمل خصائص الحالات الخاصّة لإيجاد قيم مجهولة",
+  "يحدّد إذا كان متوازي الأضلاع مستطيلاً أو معيّناً أو مربّعاً"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "لوحُ الشطرنج مربّعٌ كبيرٌ مقسّمٌ إلى مربّعاتٍ صغيرة. كلُّ مربّعٍ مستطيلٌ ومعيّنٌ في الوقتِ نفسِه! كيف يكونُ شكلٌ واحدٌ مستطيلاً ومعيّناً معاً؟",
+   "image": "/lessons/photos/abdali.jpg"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "جرّبْ قبلَ الشرح:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "قطرا المستطيل:",
+    "options": [
+     {
+      "text": "متطابقان"
+     },
+     {
+      "text": "متعامدانِ دائماً"
+     },
+     {
+      "text": "غيرُ متساويين"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u7l4-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: المستطيلُ والمعيّنُ والمربّع",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "المستطيلُ والمعيّنُ والمربّعُ كلُّها متوازياتُ أضلاع، فلها خصائصُه كلُّها: أضلاعٌ متقابلةٌ متوازيةٌ ومتطابقة، وقطرانِ ينصّفُ كلٌّ منهما الآخر. لكنّ لكلٍّ منها خصائصَ إضافيّة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "▭ ◇ ■",
+      "kick": "الدرس 4",
+      "sub": "حالاتٌ خاصّةٌ من متوازي الأضلاع",
+      "src": "/lessons/photos/abdali.jpg"
+     },
+     "id": "fm-g8-math-t2-u7-04-special-parallelograms-01"
+    },
+    {
+     "set": "studio",
+     "say": "المستطيل (rectangle): متوازي أضلاعٍ زواياه الأربعُ قوائم. نظريّةُ قطري المستطيل: إذا كان متوازي الأضلاعِ مستطيلاً، فإنّ قطريه متطابقان: AC ≅ BD.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "geofig",
+      "fig": {
+       "kind": "gpoly",
+       "shapes": [
+        {
+         "pts": [
+          [
+           0,
+           120
+          ],
+          [
+           0,
+           0
+          ],
+          [
+           210,
+           0
+          ],
+          [
+           210,
+           120
+          ]
+         ],
+         "names": [
+          "A",
+          "B",
+          "C",
+          "D"
+         ],
+         "right": [
+          0,
+          1,
+          2,
+          3
+         ]
+        },
+        {
+         "pts": [
+          [
+           0,
+           120
+          ],
+          [
+           210,
+           0
+          ]
+         ],
+         "open": true
+        },
+        {
+         "pts": [
+          [
+           0,
+           0
+          ],
+          [
+           210,
+           120
+          ]
+         ],
+         "open": true
+        }
+       ],
+       "one": true
+      }
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "قطرُ مستطيلٍ طولُه 10 cm. طولُ قطرِه الآخر:",
+      "options": [
+       {
+        "text": "10 cm"
+       },
+       {
+        "text": "5 cm"
+       },
+       {
+        "text": "20 cm"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma2-u7l4-film2"
+     },
+     "dur": 12,
+     "id": "fm-g8-math-t2-u7-04-special-parallelograms-02"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 1: أُثبتُ أنّ قطري المستطيل ABCD متطابقان:",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tbl",
+      "head": [
+       "العبارات",
+       "المبرّرات"
+      ],
+      "rows": [
+       [
+        "ABCD مستطيل",
+        "معطى"
+       ],
+       [
+        "AB ≅ DC",
+        "الأضلاعُ المتقابلةُ في متوازي الأضلاعِ متطابقة"
+       ],
+       [
+        "∠ABC ≅ ∠DCB",
+        "زاويتانِ قائمتان"
+       ],
+       [
+        "BC ≅ BC",
+        "خاصّيّةُ الانعكاس"
+       ],
+       [
+        "ΔABC ≅ ΔDCB",
+        "SAS"
+       ],
+       [
+        "AC ≅ DB",
+        "عنصرانِ متناظرانِ في مثلّثين متطابقين"
+       ]
+      ]
+     },
+     "dur": 16,
+     "id": "fm-g8-math-t2-u7-04-special-parallelograms-03"
+    },
+    {
+     "set": "studio",
+     "say": "عكسُ نظريّةِ قطري المستطيل: إذا كان قطرا متوازي أضلاعٍ متطابقين، فإنّه مستطيل. يستعملُها البنّاؤون: يقيسون قطري الإطار، فإن تساويا كانت الزوايا قوائم.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "متوازي أضلاع + قطرانِ متطابقان ⟸ مستطيل"
+      ],
+      "title": "عكسُ نظريّةِ قطري المستطيل"
+     },
+     "id": "fm-g8-math-t2-u7-04-special-parallelograms-04"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 2: MNPQ مستطيل، MP = 9x + 5 وNQ = 6x + 14. القطرانِ متطابقان: 9x + 5 = 6x + 14، إذن 3x = 9، وx = 3، وطولُ القطر 32.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "geofig",
+      "fig": {
+       "kind": "gpoly",
+       "shapes": [
+        {
+         "pts": [
+          [
+           0,
+           120
+          ],
+          [
+           0,
+           0
+          ],
+          [
+           210,
+           0
+          ],
+          [
+           210,
+           120
+          ]
+         ],
+         "names": [
+          "M",
+          "N",
+          "P",
+          "Q"
+         ],
+         "right": [
+          0,
+          1,
+          2,
+          3
+         ]
+        },
+        {
+         "pts": [
+          [
+           0,
+           120
+          ],
+          [
+           210,
+           0
+          ]
+         ],
+         "open": true
+        },
+        {
+         "pts": [
+          [
+           0,
+           0
+          ],
+          [
+           210,
+           120
+          ]
+         ],
+         "open": true
+        }
+       ],
+       "one": true
+      }
+     },
+     "stop": {
+      "type": "number",
+      "prompt": "مستطيلٌ قطراه 5x − 31 و2x + 11. قيمةُ x:",
+      "answer": 14,
+      "id": "g8ma2-u7l4-film3"
+     },
+     "dur": 12,
+     "id": "fm-g8-math-t2-u7-04-special-parallelograms-05"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 3 من الحياة: إطارُ نافذةٍ عرضُه 0.7 m وارتفاعُه 1.4 m. إذا قاسَ النجّارُ القطرين فوجدَ 2.45 m و2.40 m، فالقطرانِ غيرُ متطابقين، إذن الإطارُ ليس مستطيلاً، ويجبُ تعديلُه.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "geofig",
+      "fig": {
+       "kind": "gpoly",
+       "shapes": [
+        {
+         "pts": [
+          [
+           0,
+           120
+          ],
+          [
+           0,
+           0
+          ],
+          [
+           210,
+           0
+          ],
+          [
+           210,
+           120
+          ]
+         ],
+         "names": [
+          "A",
+          "B",
+          "C",
+          "D"
+         ],
+         "right": [
+          0,
+          1,
+          2,
+          3
+         ]
+        },
+        {
+         "pts": [
+          [
+           0,
+           120
+          ],
+          [
+           210,
+           0
+          ]
+         ],
+         "sides": [
+          "2.45"
+         ],
+         "open": true
+        },
+        {
+         "pts": [
+          [
+           0,
+           0
+          ],
+          [
+           210,
+           120
+          ]
+         ],
+         "sides": [
+          "2.40"
+         ],
+         "open": true
+        }
+       ],
+       "one": true
+      }
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "لو كان القطرانِ 2.42 m و2.42 m (والأضلاعُ المتقابلةُ متطابقة)، فالإطار:",
+      "options": [
+       {
+        "text": "مستطيل"
+       },
+       {
+        "text": "ليس مستطيلاً"
+       },
+       {
+        "text": "معيّن"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma2-u7l4-film4"
+     },
+     "dur": 13,
+     "id": "fm-g8-math-t2-u7-04-special-parallelograms-06"
+    },
+    {
+     "set": "studio",
+     "say": "المعيّن (rhombus): متوازي أضلاعٍ أضلاعُه الأربعُ متطابقة. نظريّةُ قطري المعيّن: قطراه متعامدان، AC ⊥ BD. وعكسُها: إذا كان قطرا متوازي أضلاعٍ متعامدين، فإنّه معيّن.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "geofig",
+      "fig": {
+       "kind": "gpoly",
+       "shapes": [
+        {
+         "pts": [
+          [
+           0,
+           80
+          ],
+          [
+           110,
+           0
+          ],
+          [
+           220,
+           80
+          ],
+          [
+           110,
+           160
+          ]
+         ],
+         "names": [
+          "A",
+          "B",
+          "C",
+          "D"
+         ],
+         "ticks": [
+          1,
+          1,
+          1,
+          1
+         ]
+        },
+        {
+         "pts": [
+          [
+           0,
+           80
+          ],
+          [
+           220,
+           80
+          ]
+         ],
+         "open": true
+        },
+        {
+         "pts": [
+          [
+           110,
+           0
+          ],
+          [
+           110,
+           160
+          ]
+         ],
+         "open": true
+        }
+       ],
+       "one": true
+      }
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "قطرا المعيّنِ يتقاطعانِ بزاوية:",
+      "options": [
+       {
+        "text": "90°"
+       },
+       {
+        "text": "60°"
+       },
+       {
+        "text": "45°"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma2-u7l4-film5"
+     },
+     "dur": 13,
+     "id": "fm-g8-math-t2-u7-04-special-parallelograms-07"
+    },
+    {
+     "set": "studio",
+     "say": "نظريّةٌ أخرى في المعيّن: كلُّ قطرٍ فيه ينصّفُ زاويتين متقابلتين. فالقطرُ AC ينصّفُ ∠A و∠C، والقطرُ BD ينصّفُ ∠B و∠D. وعكسُها: إذا نصّفَ قطرُ متوازي أضلاعٍ زاويتين متقابلتين، فإنّه معيّن.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "geofig",
+      "fig": {
+       "kind": "gpoly",
+       "shapes": [
+        {
+         "pts": [
+          [
+           0,
+           80
+          ],
+          [
+           110,
+           0
+          ],
+          [
+           220,
+           80
+          ],
+          [
+           110,
+           160
+          ]
+         ],
+         "names": [
+          "A",
+          "B",
+          "C",
+          "D"
+         ],
+         "ticks": [
+          1,
+          1,
+          1,
+          1
+         ],
+         "arcs": [
+          1,
+          2,
+          1,
+          2
+         ]
+        },
+        {
+         "pts": [
+          [
+           0,
+           80
+          ],
+          [
+           220,
+           80
+          ]
+         ],
+         "open": true
+        },
+        {
+         "pts": [
+          [
+           110,
+           0
+          ],
+          [
+           110,
+           160
+          ]
+         ],
+         "open": true
+        }
+       ],
+       "one": true
+      }
+     },
+     "dur": 13,
+     "id": "fm-g8-math-t2-u7-04-special-parallelograms-08"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 4: معيّن LMNP فيه m∠N = 120°. القطرُ ينصّفُ ∠N، والزاويتانِ المتحالفتان ∠N و∠M متكاملتان:",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "work",
+      "rows": [
+       {
+        "e": "m∠M = 180° − 120° = 60°",
+        "n": "متحالفتان"
+       },
+       {
+        "e": "القطرُ ينصّفُ ∠M: 60° ÷ 2 = 30°",
+        "n": "",
+        "hl": true
+       },
+       {
+        "e": "وزاويةُ القطرِ مع الضلعِ عند N: 120° ÷ 2 = 60°",
+        "n": ""
+       }
+      ]
+     },
+     "stop": {
+      "type": "number",
+      "prompt": "معيّنٌ فيه m∠G = 118°. قياسُ كلٍّ من الزاويتين اللتين يصنعُهما القطرُ عند الزاويةِ المتحالفةِ مع G:",
+      "answer": 31,
+      "explain": "180 − 118 = 62، ونصفُها 31",
+      "id": "g8ma2-u7l4-film6"
+     },
+     "dur": 14,
+     "id": "fm-g8-math-t2-u7-04-special-parallelograms-09"
+    },
+    {
+     "set": "studio",
+     "say": "المربّع (square): متوازي أضلاعٍ زواياه قوائمُ وأضلاعُه متطابقة، فهو مستطيلٌ ومعيّنٌ معاً، وله خصائصُهما كلُّها: قطراه متطابقانِ ومتعامدانِ وينصّفُ كلٌّ منهما الآخرَ وينصّفُ الزوايا (45°).",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "geofig",
+      "fig": {
+       "kind": "gpoly",
+       "shapes": [
+        {
+         "pts": [
+          [
+           0,
+           150
+          ],
+          [
+           0,
+           0
+          ],
+          [
+           150,
+           0
+          ],
+          [
+           150,
+           150
+          ]
+         ],
+         "names": [
+          "A",
+          "B",
+          "C",
+          "D"
+         ],
+         "ticks": [
+          1,
+          1,
+          1,
+          1
+         ],
+         "right": [
+          0,
+          1,
+          2,
+          3
+         ]
+        },
+        {
+         "pts": [
+          [
+           0,
+           150
+          ],
+          [
+           150,
+           0
+          ]
+         ],
+         "open": true
+        },
+        {
+         "pts": [
+          [
+           0,
+           0
+          ],
+          [
+           150,
+           150
+          ]
+         ],
+         "open": true
+        }
+       ],
+       "one": true
+      }
+     },
+     "stop": {
+      "type": "number",
+      "prompt": "قياسُ الزاويةِ بين قطرِ المربّعِ وأحدِ أضلاعِه:",
+      "answer": 45,
+      "id": "g8ma2-u7l4-film7"
+     },
+     "dur": 13,
+     "id": "fm-g8-math-t2-u7-04-special-parallelograms-10"
+    },
+    {
+     "set": "studio",
+     "say": "مخطّطُ فِن: الأشكالُ الرباعيّة ⊃ متوازياتُ الأضلاع ⊃ (المستطيلات، المعيّنات)، والمربّعاتُ في تقاطعِ المستطيلاتِ والمعيّنات.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "كلُّ مربّعٍ مستطيل، وكلُّ مربّعٍ معيّن",
+       "ليس كلُّ مستطيلٍ مربّعاً",
+       "ليس كلُّ معيّنٍ مربّعاً"
+      ],
+      "title": "العلاقاتُ بين الأشكالِ الرباعيّة"
+     },
+     "id": "fm-g8-math-t2-u7-04-special-parallelograms-11"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 5: أحدّدُ نوعَ متوازي الأضلاعِ من معطياته:",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "قطرانِ متعامدان ⟸ معيّن",
+       "قطرانِ متعامدانِ ومتطابقان ⟸ مربّع",
+       "زاويةٌ قائمة (أو قطرانِ متطابقان) ⟸ مستطيل",
+       "أضلاعٌ متجاورةٌ متطابقة ⟸ معيّن"
+      ],
+      "title": "تحديدُ النوع"
+     },
+     "id": "fm-g8-math-t2-u7-04-special-parallelograms-12"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: نافذةُ الغرفة",
+   "crew": "c",
+   "shots": [
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "بدي أركّب إطار النافذة. كيف أتأكّد إنّه مستطيل وزواياه قايمة؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🪟",
+      "t": "AC = BD ؟"
+     },
+     "id": "lf-g8-math-t2-u7-04-special-parallelograms-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "قيس القطرين بالمتر! إذا متساويين يبقى مستطيل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "point",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "قاسَ الأبُ القطرين: 1.62 m و1.58 m. الإطار:",
+      "options": [
+       {
+        "text": "ليس مستطيلاً"
+       },
+       {
+        "text": "مستطيل"
+       },
+       {
+        "text": "مربّع"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma2-u7l4-life8"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "id": "lf-g8-math-t2-u7-04-special-parallelograms-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "شدّيت الزاوية شوي وقستهم مرّة ثانية: 1.60 و1.60.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "cam": "close",
+     "id": "lf-g8-math-t2-u7-04-special-parallelograms-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "هلأ صار مستطيل! والأضلاع المتقابلة أصلاً متساوية.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "لماذا يكفي تطابقُ القطرين هنا؟",
+      "options": [
+       {
+        "text": "لأنّ الإطارَ متوازي أضلاع (أضلاعُه المتقابلةُ متطابقة)، وقطراه متطابقان"
+       },
+       {
+        "text": "لأنّ أيَّ شكلٍ رباعيٍّ قطراه متطابقانِ مستطيل"
+       },
+       {
+        "text": "لا يكفي"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma2-u7l4-life9"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "id": "lf-g8-math-t2-u7-04-special-parallelograms-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "dad",
+     "say": "النجّار والبنّاء بيقيسوا القطرين ليتأكّدوا إنّ الزوايا قايمة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "point"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/tape.jpg",
+      "cap": "المستطيل في البناء",
+      "credit": "Simon A. Eugster · CC BY-SA 3.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-math-t2-u7-04-special-parallelograms-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "ومصمّم البلاط بيستعمل المعيّن والمربّع بالزخارف.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "idle"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/honeycomb.jpg",
+      "cap": "المعيّن في التصميم",
+      "credit": "Sven Teschke · CC BY-SA 3.0 de · Wikimedia Commons"
+     },
+     "id": "lf-g8-math-t2-u7-04-special-parallelograms-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "QRST مستطيل يتقاطعُ قطراه في P، m∠PTS = 34° وQS = 10. أجد:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "m∠QTR",
+    "answer": 56,
+    "id": "g8ma2-u7l4-a10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "m∠QRT",
+    "answer": 34,
+    "id": "g8ma2-u7l4-a11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "m∠SRT",
+    "answer": 56,
+    "id": "g8ma2-u7l4-a12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "QP",
+    "answer": 5,
+    "id": "g8ma2-u7l4-a13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "RT",
+    "answer": 10,
+    "id": "g8ma2-u7l4-a14"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "RP",
+    "answer": 5,
+    "id": "g8ma2-u7l4-a15"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "LMNO معيّن يتقاطعُ قطراه في E، m∠NLM = 53°، OE = 8، NE = 6. أجد:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "m∠OLN",
+    "answer": 53,
+    "id": "g8ma2-u7l4-a16"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "m∠LEO",
+    "answer": 90,
+    "id": "g8ma2-u7l4-a17"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "m∠LON",
+    "answer": 74,
+    "id": "g8ma2-u7l4-a18"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "OM",
+    "answer": 16,
+    "id": "g8ma2-u7l4-a19"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "LE",
+    "answer": 6,
+    "id": "g8ma2-u7l4-a20"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "LN",
+    "answer": 12,
+    "id": "g8ma2-u7l4-a21"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "QRST مربّع يتقاطعُ قطراه في K، QK = 1. أجد:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "m∠QKT",
+    "answer": 90,
+    "id": "g8ma2-u7l4-a22"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "m∠QTR",
+    "answer": 45,
+    "id": "g8ma2-u7l4-a23"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "m∠QRK",
+    "answer": 45,
+    "id": "g8ma2-u7l4-a24"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "KS",
+    "answer": 1,
+    "id": "g8ma2-u7l4-a25"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "QS",
+    "answer": 2,
+    "id": "g8ma2-u7l4-a26"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "RT",
+    "answer": 2,
+    "id": "g8ma2-u7l4-a27"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "steps",
+    "prompt": "ABCD معيّن: AB = y + 8 وBC = 3y، m∠B = 104° وm∠C = x°.",
+    "steps": [
+     {
+      "t": "y + 8 = 3y، y =",
+      "a": "4",
+      "hint": "أضلاعُ المعيّنِ متطابقة"
+     },
+     {
+      "t": "x =",
+      "a": "76",
+      "hint": "متحالفةٌ مع ∠B"
+     }
+    ],
+    "id": "g8ma2-u7l4-b28"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "RWTS مستطيل، قطعتا قطرٍ 4x + 10 و5x − 20. قيمةُ x:",
+    "answer": 30,
+    "id": "g8ma2-u7l4-b29"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "KJML متوازي أضلاع، m∠K = 90° وKM ⊥ LJ. نوعُه:",
+    "options": [
+     {
+      "text": "مربّع"
+     },
+     {
+      "text": "مستطيلٌ فقط"
+     },
+     {
+      "text": "معيّنٌ فقط"
+     }
+    ],
+    "answer": 0,
+    "explain": "زاويةٌ قائمة ⟸ مستطيل، وقطرانِ متعامدان ⟸ معيّن",
+    "id": "g8ma2-u7l4-b30"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "decin",
+    "prompt": "بلاطةٌ مربّعةٌ طولُ ضلعِها 20 cm. طولُ قطرِها (لأقربِ عُشر):",
+    "answer": "28.3",
+    "explain": "20√2 ≈ 28.3",
+    "id": "g8ma2-u7l4-b31"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "▱ABCD، والقطرُ AC ينصّفُ ∠A و∠C. أرتّبُ برهانَ أنّه معيّن:",
+    "items": [
+     "∠BAC ≅ ∠DAC و∠BCA ≅ ∠DCA (تعريفُ المنصّف)",
+     "AC ≅ AC (الانعكاس)",
+     "ΔABC ≅ ΔADC (ASA)",
+     "AB ≅ AD (عناصرُ متناظرة)",
+     "▱ فيه ضلعانِ متجاورانِ متطابقان ⟸ معيّن"
+    ],
+    "id": "g8ma2-u7l4-b32"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "مستطيلٌ ومعيّنٌ لهما الطولُ نفسُه للقطر. أيُّهما قطراه متعامدان؟",
+    "options": [
+     {
+      "text": "المعيّن"
+     },
+     {
+      "text": "المستطيل"
+     },
+     {
+      "text": "كلاهما"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u7l4-b33"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spoterr",
+    "prompt": "أكتشفُ الخطأ: مستطيل ABCD، m∠BAC = 58°، وأرادَ طالبٌ إيجادَ x = m∠CAD:",
+    "lines": [
+     "x = 58° لأنّ القطرَ ينصّفُ الزاوية"
+    ],
+    "bad": 0,
+    "fix": [
+     "القطرُ لا ينصّفُ زاويةَ المستطيل: x = 90° − 58° = 32°",
+     "x = 29°",
+     "x = 122°"
+    ],
+    "answer": 0,
+    "why": "تنصيفُ القطرِ للزاويةِ خاصّيّةُ المعيّن، لا المستطيل",
+    "id": "g8ma2-u7l4-c34"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "المعيّناتُ كلُّها متشابهة.",
+    "answer": false,
+    "explain": "زواياها تختلف؛ فمعيّنٌ زاويتُه 60° لا يشابهُ مربّعاً",
+    "id": "g8ma2-u7l4-c35"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "كلُّ مربّعٍ معيّن.",
+    "answer": true,
+    "id": "g8ma2-u7l4-c36"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "كلُّ معيّنٍ مربّع.",
+    "answer": false,
+    "id": "g8ma2-u7l4-c37"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أكتب: ما الفرقُ بين قطري المستطيلِ وقطري المعيّن؟",
+    "options": [
+     {
+      "text": "قطرا المستطيلِ متطابقان، وقطرا المعيّنِ متعامدانِ وينصّفانِ زواياه"
+     },
+     {
+      "text": "لا فرق"
+     },
+     {
+      "text": "قطرا المستطيلِ متعامدان"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u7l4-c38"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "متوازي أضلاعٍ قطراه متطابقانِ ومتعامدان:",
+     "options": [
+      {
+       "text": "مربّع"
+      },
+      {
+       "text": "مستطيلٌ فقط"
+      },
+      {
+       "text": "معيّنٌ فقط"
+      }
+     ],
+     "answer": 0,
+     "id": "g8ma2-u7l4-q39"
+    },
+    {
+     "type": "number",
+     "prompt": "مستطيلٌ أحدُ قطريه 3x + 2 والآخرُ 5x − 6. قيمةُ x:",
+     "answer": 4,
+     "id": "g8ma2-u7l4-q40"
+    },
+    {
+     "type": "number",
+     "prompt": "معيّنٌ فيه m∠A = 80°. قياسُ الزاويةِ التي يصنعُها القطرُ AC مع الضلع AB:",
+     "answer": 40,
+     "id": "g8ma2-u7l4-q41"
+    }
+   ]
+  }
+ ]
+}

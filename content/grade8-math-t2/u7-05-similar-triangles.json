@@ -1,0 +1,1114 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "يحدّد إذا كان مثلّثان متشابهين باستعمال AA أو SSS أو SAS",
+  "يستعمل التشابه والتناسب لإيجاد أطوال مجهولة",
+  "يحلّ مسائل قياس غير مباشر باستعمال المثلّثات المتشابهة"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "سقفُ بيتٍ مائلٌ على شكلِ مثلّث، أضلاعُه 5.5 m و3.1 m و6.3 m. يريدُ المهندسُ أن يعرفَ ارتفاعَ السقفِ دونَ أن يصعدَ إليه. المثلّثُ الصغيرُ الذي يصنعُه الارتفاعُ يشابهُ المثلّثَ الكبير!",
+   "image": "/lessons/photos/cityscape.jpg"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "جرّبْ قبلَ الشرح:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "مثلّثانِ في كلٍّ منهما زاويتان 40° و70°. هل هما متشابهان؟",
+    "options": [
+     {
+      "text": "نعم"
+     },
+     {
+      "text": "لا"
+     },
+     {
+      "text": "لا نستطيعُ الحكم"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u7l5-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: متى يتشابهُ مثلّثان؟",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "يتشابهُ المضلّعانِ إذا تطابقت زواياهما المتناظرة وتناسبت أضلاعُهما المتناظرة. لكنّ المثلّثَ خاصّ: لا نحتاجُ إلى كلِّ هذه الشروط، بل يكفي بعضُها.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "ΔABC ~ ΔDEF",
+      "kick": "الدرس 5",
+      "sub": "تشابهُ المثلّثات",
+      "src": "/lessons/photos/cityscape.jpg"
+     },
+     "id": "fm-g8-math-t2-u7-05-similar-triangles-01"
+    },
+    {
+     "set": "studio",
+     "say": "مسلّمةُ التشابه AA: إذا طابقت زاويتانِ في مثلّثٍ زاويتين في مثلّثٍ آخر، فإنّ المثلّثين متشابهان. فالزاويةُ الثالثةُ تتطابقُ تلقائيّاً لأنّ مجموعَ الزوايا 180°.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "geofig",
+      "fig": {
+       "kind": "gpoly",
+       "shapes": [
+        {
+         "pts": [
+          [
+           0,
+           120
+          ],
+          [
+           60,
+           0
+          ],
+          [
+           160,
+           120
+          ]
+         ],
+         "names": [
+          "A",
+          "B",
+          "C"
+         ],
+         "arcs": [
+          1,
+          2,
+          0
+         ]
+        },
+        {
+         "pts": [
+          [
+           200,
+           150
+          ],
+          [
+           280,
+           0
+          ],
+          [
+           410,
+           150
+          ]
+         ],
+         "names": [
+          "D",
+          "E",
+          "F"
+         ],
+         "arcs": [
+          1,
+          2,
+          0
+         ]
+        }
+       ]
+      }
+     },
+     "dur": 13,
+     "id": "fm-g8-math-t2-u7-05-similar-triangles-02"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 1: في ΔABC، ∠B قائمة وm∠C = 47°. وفي ΔDFE، ∠E قائمة وm∠F = 47°. زاويتانِ متطابقتان، إذن ΔABC ~ ΔDFE بـ AA.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "geofig",
+      "fig": {
+       "kind": "gpoly",
+       "shapes": [
+        {
+         "pts": [
+          [
+           0,
+           120
+          ],
+          [
+           0,
+           0
+          ],
+          [
+           150,
+           120
+          ]
+         ],
+         "names": [
+          "B",
+          "A",
+          "C"
+         ],
+         "right": [
+          0
+         ],
+         "angs": [
+          null,
+          null,
+          "⁦47°⁩"
+         ]
+        },
+        {
+         "pts": [
+          [
+           200,
+           130
+          ],
+          [
+           200,
+           0
+          ],
+          [
+           360,
+           130
+          ]
+         ],
+         "names": [
+          "E",
+          "D",
+          "F"
+         ],
+         "right": [
+          0
+         ],
+         "angs": [
+          null,
+          null,
+          "⁦47°⁩"
+         ]
+        }
+       ]
+      }
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "ΔJKL زواياه 30° و70° و80°، وΔPQR زواياه 85° و70° و25°. هل هما متشابهان؟",
+      "options": [
+       {
+        "text": "لا"
+       },
+       {
+        "text": "نعم"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma2-u7l5-film2"
+     },
+     "dur": 12,
+     "id": "fm-g8-math-t2-u7-05-similar-triangles-03"
+    },
+    {
+     "set": "studio",
+     "say": "نظريّةُ التشابه SSS: إذا تناسبت أطوالُ الأضلاعِ المتناظرةِ الثلاثةِ في مثلّثين، فإنّهما متشابهان. ونظريّةُ SAS: إذا تناسبَ ضلعانِ وتطابقت الزاويةُ المحصورةُ بينهما، فإنّهما متشابهان.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "SSS: AB/DE = BC/EF = CA/FD",
+       "SAS: AB/DE = AC/DF و∠A ≅ ∠D"
+      ],
+      "title": "نظريّاتُ تشابهِ المثلّثات"
+     },
+     "id": "fm-g8-math-t2-u7-05-similar-triangles-04"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 2: مثلّثٌ أضلاعُه 6 و9 و12، وآخرُ أضلاعُه 8 و12 و16. النسب: 8/6 = 12/9 = 16/12 = 4/3. الأضلاعُ متناسبة، إذن المثلّثانِ متشابهانِ بـ SSS.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "geofig",
+      "fig": {
+       "kind": "gpoly",
+       "shapes": [
+        {
+         "pts": [
+          [
+           0,
+           120
+          ],
+          [
+           60,
+           0
+          ],
+          [
+           160,
+           120
+          ]
+         ],
+         "names": [
+          "A",
+          "B",
+          "C"
+         ],
+         "sides": [
+          "6",
+          "12",
+          "9"
+         ]
+        },
+        {
+         "pts": [
+          [
+           200,
+           150
+          ],
+          [
+           280,
+           0
+          ],
+          [
+           410,
+           150
+          ]
+         ],
+         "names": [
+          "D",
+          "E",
+          "F"
+         ],
+         "sides": [
+          "8",
+          "16",
+          "12"
+         ]
+        }
+       ]
+      }
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "ΔLMN أضلاعُه 20 و24 و26، وΔRST أضلاعُه 24 و30 و33. هل هما متشابهان؟",
+      "options": [
+       {
+        "text": "لا: 24/20 = 1.2 لكنّ 30/24 = 1.25"
+       },
+       {
+        "text": "نعم"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma2-u7l5-film3"
+     },
+     "dur": 13,
+     "id": "fm-g8-math-t2-u7-05-similar-triangles-05"
+    },
+    {
+     "set": "studio",
+     "say": "وبـ SAS: ΔKLP وΔKMN يشتركانِ في الزاوية K. KL/KM = 8/10 = 4/5 وKP/KN = 12/15 = 4/5. ضلعانِ متناسبانِ والزاويةُ المحصورةُ مشتركة، إذن ΔKLP ~ ΔKMN.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "geofig",
+      "fig": {
+       "kind": "gpoly",
+       "shapes": [
+        {
+         "pts": [
+          [
+           0,
+           140
+          ],
+          [
+           120,
+           0
+          ],
+          [
+           240,
+           140
+          ]
+         ],
+         "names": [
+          "K",
+          "M",
+          "N"
+         ]
+        },
+        {
+         "pts": [
+          [
+           48,
+           84
+          ],
+          [
+           96,
+           140
+          ]
+         ],
+         "names": [
+          "L",
+          "P"
+         ],
+         "open": true
+        }
+       ],
+       "one": true
+      }
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "JK = 2، JM = 6، JL = 3، JN = 9، و∠J مشتركة. ΔJKL وΔJMN:",
+      "options": [
+       {
+        "text": "متشابهانِ بـ SAS"
+       },
+       {
+        "text": "غيرُ متشابهين"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma2-u7l5-film4"
+     },
+     "dur": 13,
+     "id": "fm-g8-math-t2-u7-05-similar-triangles-06"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 3: إذا كان SR ∥ UT والقطعتانِ SU وRT تتقاطعانِ في Q، فإنّ ∠SQR ≅ ∠UQT (متقابلتانِ بالرأس) و∠S ≅ ∠U (متبادلتانِ داخليّاً). إذن ΔSQR ~ ΔUQT بـ AA.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "geofig",
+      "fig": {
+       "kind": "gpoly",
+       "shapes": [
+        {
+         "pts": [
+          [
+           0,
+           0
+          ],
+          [
+           100,
+           0
+          ],
+          [
+           127.3,
+           72.7
+          ]
+         ],
+         "names": [
+          "S",
+          "R",
+          "Q"
+         ],
+         "arrows": [
+          1,
+          0,
+          0
+         ],
+         "arcs": [
+          1,
+          0,
+          2
+         ]
+        },
+        {
+         "pts": [
+          [
+           127.3,
+           72.7
+          ],
+          [
+           160,
+           160
+          ],
+          [
+           280,
+           160
+          ]
+         ],
+         "names": [
+          "",
+          "T",
+          "U"
+         ],
+         "arrows": [
+          0,
+          1,
+          0
+         ],
+         "arcs": [
+          0,
+          0,
+          1
+         ]
+        }
+       ],
+       "one": true
+      }
+     },
+     "dur": 13,
+     "id": "fm-g8-math-t2-u7-05-similar-triangles-07"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 4: إيجادُ طولٍ مجهولٍ بالتناسب. ΔABC ~ ΔADE، والنسبة: 4/12 = (x − 1)/(2x + 4).",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "work",
+      "rows": [
+       {
+        "e": "4(2x + 4) = 12(x − 1)",
+        "n": "الضربُ التبادليّ"
+       },
+       {
+        "e": "8x + 16 = 12x − 12",
+        "n": ""
+       },
+       {
+        "e": "28 = 4x",
+        "n": ""
+       },
+       {
+        "e": "x = 7",
+        "n": "",
+        "hl": true
+       }
+      ]
+     },
+     "stop": {
+      "type": "number",
+      "prompt": "حلُّ التناسب 2/5 = (x − 1)/(x + 5) هو x =",
+      "answer": 5,
+      "id": "g8ma2-u7l5-film5"
+     },
+     "dur": 14,
+     "id": "fm-g8-math-t2-u7-05-similar-triangles-08"
+    },
+    {
+     "set": "studio",
+     "say": "مثال 5 من الحياة: القياسُ غيرُ المباشر. لإيجادِ عرضِ بحيرة x، رسمَ مسّاحٌ مثلّثين متشابهين. أضلاعُ الصغيرِ المعروفة 27 km و41 km، ويقابلُ x في الكبيرِ 36 km: 36/x = 27/41، إذن x = 36 × 41 ÷ 27 ≈ 54.7 km.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "geofig",
+      "fig": {
+       "kind": "gpoly",
+       "shapes": [
+        {
+         "pts": [
+          [
+           0,
+           120
+          ],
+          [
+           60,
+           0
+          ],
+          [
+           160,
+           120
+          ]
+         ],
+         "names": [
+          "A",
+          "B",
+          "C"
+         ],
+         "sides": [
+          "27",
+          "",
+          "41"
+         ]
+        },
+        {
+         "pts": [
+          [
+           200,
+           150
+          ],
+          [
+           280,
+           0
+          ],
+          [
+           410,
+           150
+          ]
+         ],
+         "names": [
+          "D",
+          "E",
+          "F"
+         ],
+         "sides": [
+          "36",
+          "",
+          "x"
+         ]
+        }
+       ]
+      }
+     },
+     "stop": {
+      "type": "number",
+      "prompt": "مثلّثانِ متشابهان: WX/6 = 104/8. طولُ WX بالكيلومترات:",
+      "answer": 78,
+      "id": "g8ma2-u7l5-film6"
+     },
+     "dur": 14,
+     "id": "fm-g8-math-t2-u7-05-similar-triangles-09"
+    },
+    {
+     "set": "studio",
+     "say": "الاستكشاف: السقفُ المائل. الارتفاعُ h يقسمُ المثلّثَ القائمَ إلى مثلّثين يشابهانِ الأصليّ. من التشابه: h/3.1 = 5.5/6.3، إذن h = 5.5 × 3.1 ÷ 6.3 ≈ 2.7 m.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "geofig",
+      "fig": {
+       "kind": "gpoly",
+       "shapes": [
+        {
+         "pts": [
+          [
+           0,
+           130
+          ],
+          [
+           198,
+           18
+          ],
+          [
+           260,
+           130
+          ]
+         ],
+         "names": [
+          "Z",
+          "Y",
+          "X"
+         ],
+         "right": [
+          1
+         ],
+         "sides": [
+          "5.5",
+          "3.1",
+          "6.3"
+         ]
+        },
+        {
+         "pts": [
+          [
+           198,
+           18
+          ],
+          [
+           198,
+           130
+          ]
+         ],
+         "sides": [
+          "h"
+         ],
+         "open": true
+        }
+       ],
+       "one": true
+      }
+     },
+     "stop": {
+      "type": "decin",
+      "prompt": "ارتفاعُ السقفِ (لأقربِ عُشرِ متر):",
+      "answer": "2.7",
+      "id": "g8ma2-u7l5-film7"
+     },
+     "dur": 13,
+     "id": "fm-g8-math-t2-u7-05-similar-triangles-10"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: الدولابُ الدوّار",
+   "crew": "c",
+   "shots": [
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "شوفوا الدولاب! المثلّثات اللي بتعملها الأذرع شكلها متشابهة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🎡",
+      "t": "OM/OP = ON/OQ"
+     },
+     "id": "lf-g8-math-t2-u7-05-similar-triangles-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "park",
+     "who": "girl",
+     "say": "OM = 3 وOP = 4.5، وON = 3 وOQ = 4.5. النسبتين متساويتين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "think",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "والزاويةُ عند O مشتركة. المثلّثانِ OMN وOPQ:",
+      "options": [
+       {
+        "text": "متشابهانِ بـ SAS"
+       },
+       {
+        "text": "متطابقان"
+       },
+       {
+        "text": "غيرُ متشابهين"
+       }
+      ],
+      "answer": 0,
+      "id": "g8ma2-u7l5-life8"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "id": "lf-g8-math-t2-u7-05-similar-triangles-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "park",
+     "who": "mom",
+     "say": "وكم نسبة التشابه بينهم؟",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "stop": {
+      "type": "decin",
+      "prompt": "نسبةُ تشابهِ ΔOMN إلى ΔOPQ (عدداً عشريّاً لأقربِ جزءٍ من مئة):",
+      "answer": "0.67",
+      "explain": "3/4.5 = 2/3",
+      "id": "g8ma2-u7l5-life9"
+     },
+     "cam": "wide",
+     "id": "lf-g8-math-t2-u7-05-similar-triangles-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "يعني الأذرع الصغيرة ثلثين الكبيرة!",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "cheer",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 535.0,
+     "id": "lf-g8-math-t2-u7-05-similar-triangles-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "park",
+     "who": "mom",
+     "say": "المسّاح بيقيس المسافات البعيدة بالمثلّثات المتشابهة بدون ما يوصلها.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/magnifier.jpg",
+      "cap": "التشابه في المساحة",
+      "credit": "VSchagow · CC BY-SA 4.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-math-t2-u7-05-similar-triangles-05",
+     "dialect": "jo"
+    },
+    {
+     "set": "park",
+     "who": "boy",
+     "say": "ومهندس الألعاب بيستعمل التشابه ليكبّر التصميم من نموذج صغير.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "idle",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 1000,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/stadium.jpg",
+      "cap": "التشابه في التصميم",
+      "credit": "The original uploader was Freedom's Falcon at Arabic Wikiped · CC BY-SA 2.5 · Wikimedia Commons"
+     },
+     "id": "lf-g8-math-t2-u7-05-similar-triangles-06",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أحدّدُ إذا كان المثلّثانِ متشابهين، وأبرّرُ إجابتي."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "مثلّثٌ أضلاعُه 9 و6 و6، وآخرُ أضلاعُه 12 و8 و8.",
+    "options": [
+     {
+      "text": "متشابهانِ بـ SSS"
+     },
+     {
+      "text": "غيرُ متشابهين"
+     }
+    ],
+    "answer": 0,
+    "explain": "12/9 = 8/6 = 4/3",
+    "id": "g8ma2-u7l5-a10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ΔSPQ وΔSRT يشتركانِ في ∠S، SP = 24، SR = 36، SQ = 16، ST = 24.",
+    "options": [
+     {
+      "text": "متشابهانِ بـ SAS"
+     },
+     {
+      "text": "غيرُ متشابهين"
+     }
+    ],
+    "answer": 0,
+    "explain": "24/36 = 16/24 = 2/3",
+    "id": "g8ma2-u7l5-a11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "مثلّثٌ زاويتاه 40° و60°، وآخرُ زاويتاه 40° و70°.",
+    "options": [
+     {
+      "text": "غيرُ متشابهين"
+     },
+     {
+      "text": "متشابهانِ بـ AA"
+     }
+    ],
+    "answer": 0,
+    "explain": "الثالثةُ في الأوّل 80°، وفي الثاني 70°",
+    "id": "g8ma2-u7l5-a12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "مثلّثانِ قائمان، وفيهما ∠P ≅ ∠T.",
+    "options": [
+     {
+      "text": "متشابهانِ بـ AA"
+     },
+     {
+      "text": "غيرُ متشابهين"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u7l5-a13"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أجدُ القياسَ المطلوب."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "decin",
+    "prompt": "ΔAEB ~ ΔADC: AE = 3، AD = 8، والنسبة 3/8 = (x + 2)/(x + 8). طولُ AB:",
+    "answer": "3.6",
+    "explain": "x = 1.6، AB = x + 2 = 3.6",
+    "id": "g8ma2-u7l5-a14"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "decin",
+    "prompt": "ΔFGH ~ ΔFKL: HG/36 = 15/39. HG لأقربِ عُشر:",
+    "answer": "13.8",
+    "id": "g8ma2-u7l5-a15"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "ΔABC: 2x/9 = 8/x. قيمةُ x الموجبة:",
+    "answer": 6,
+    "explain": "2x² = 72",
+    "id": "g8ma2-u7l5-a16"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "x/12 = 6/9. قيمةُ x:",
+    "answer": 8,
+    "id": "g8ma2-u7l5-a17"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ΔJKL متطابقُ الضلعين وΔHGF متطابقُ الضلعين، و∠L ≅ ∠H (زاويتا الرأس). هل هما متشابهان؟",
+    "options": [
+     {
+      "text": "نعم بـ AA: زاويتا القاعدةِ في كلٍّ منهما (180° − الرأس) ÷ 2"
+     },
+     {
+      "text": "لا"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma2-u7l5-b18"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "AB ∥ CD وBC ∥ DG. أرتّبُ برهانَ AB × CG = CD × AC:",
+    "items": [
+     "∠BAC ≅ ∠DCG (متناظرتان، AB ∥ CD)",
+     "∠BCA ≅ ∠DGC (متناظرتان، BC ∥ DG)",
+     "ΔABC ~ ΔCDG (AA)",
+     "AB/CD = AC/CG",
+     "AB × CG = CD × AC"
+    ],
+    "id": "g8ma2-u7l5-b19"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "عمودٌ طولُه 2 m ظلُّه 3 m، وظلُّ برجٍ في اللحظةِ نفسِها 45 m. ارتفاعُ البرجِ بالأمتار:",
+    "answer": 30,
+    "id": "g8ma2-u7l5-b20"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "على خريطة، مثلّثٌ أضلاعُه 3 cm و4 cm و5 cm يشابهُ مثلّثَ مدنٍ أقصرُ أضلاعِه 60 km. أطولُ أضلاعِه بالكيلومترات:",
+    "answer": 100,
+    "id": "g8ma2-u7l5-b21"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spoterr",
+    "prompt": "أكتشفُ الخطأ: لإيجادِ x في مثلّثين متشابهين أضلاعُهما المتناظرة 4 و6 في الأوّل، و9 وx في الثاني، كتبَ طالب:",
+    "lines": [
+     "4/6 = x/9"
+    ],
+    "bad": 0,
+    "fix": [
+     "4/9 = 6/x، فيكون x = 13.5",
+     "4/x = 6/9",
+     "العبارةُ صحيحة"
+    ],
+    "answer": 0,
+    "why": "الأضلاعُ المتناظرةُ تكونُ في البسطِ والمقام: 4 يناظرُ 9، و6 يناظرُ x",
+    "id": "g8ma2-u7l5-c22"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "الارتفاعُ المرسومُ إلى الوترِ في المثلّثِ القائمِ يقسمُه إلى مثلّثين كلٌّ منهما يشابهُ الأصليّ.",
+    "answer": true,
+    "explain": "كلٌّ منهما يشاركُ الأصليَّ زاويةً حادّةً وزاويةً قائمة (AA)",
+    "id": "g8ma2-u7l5-c23"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "كلُّ مثلّثين متطابقي الأضلاعِ متشابهان.",
+    "answer": true,
+    "explain": "زواياهما كلُّها 60°",
+    "id": "g8ma2-u7l5-c24"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "يكفي لإثباتِ تشابهِ مثلّثين:",
+     "options": [
+      {
+       "text": "تطابقُ زاويتين"
+      },
+      {
+       "text": "تطابقُ زاويةٍ واحدة"
+      },
+      {
+       "text": "تناسبُ ضلعين فقط"
+      }
+     ],
+     "answer": 0,
+     "id": "g8ma2-u7l5-q25"
+    },
+    {
+     "type": "number",
+     "prompt": "ΔABC ~ ΔDEF، AB = 4، DE = 10، BC = 6. طولُ EF:",
+     "answer": 15,
+     "id": "g8ma2-u7l5-q26"
+    },
+    {
+     "type": "choice",
+     "prompt": "مثلّثٌ أضلاعُه 3 و4 و5، وآخرُ 6 و8 و10:",
+     "options": [
+      {
+       "text": "متشابهانِ بـ SSS"
+      },
+      {
+       "text": "غيرُ متشابهين"
+      }
+     ],
+     "answer": 0,
+     "id": "g8ma2-u7l5-q27"
+    }
+   ]
+  }
+ ]
+}
