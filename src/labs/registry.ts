@@ -246,9 +246,9 @@ export const LABS: LabMeta[] = [
   },
   {
     slug: "g8-science-t1", format: "lesson", title: { ar: "العلوم · الصف الثامن · الفصل الأول", en: "Grade 8 Science · Term 1" }, subject: { ar: "علوم", en: "Science" },
-    grades: { ar: "الصف الثامن", en: "Grade 8" }, minutes: 195,
+    grades: { ar: "الصف الثامن", en: "Grade 8" }, minutes: 345,
     summary: { ar: "كتاب العلوم للصف الثامن، الفصل الأول، بأسلوب الصفوف العليا: كلّ درس يبدأ بسؤال كبير، ثمّ «جرّب قبل أن تتعلّم»، ثمّ فيلم وثائقيّ يشرح كلّ نقاط الدرس كما في الكتاب مع تجاربه وأنشطته، ومختبر استقصاء يختار فيه الطالب فرضيّته ويقيس ويرسم النتائج ويستنتج، ثمّ فيلم «من حياتنا العمليّة» ومن يستعمل الدرس في عمله، ثمّ ثلاثة مستويات إتقان، ثمّ اختبار الدرس.", en: "Grade 8 science, term 1, in the upper-grades style: a big question, a try-first task, a documentary film covering every point and activity of the book, an investigation lab (hypothesis, measure, graph, conclude), a real-life film with careers, three mastery levels and a quiz." },
-    objectives: [{ ar: "المادّة الوراثيّة والانقسام الخلويّ، والتكاثر، والوراثة", en: "Genetic material and cell division; reproduction; heredity" }],
+    objectives: [{ ar: "المادّة الوراثيّة والانقسام الخلويّ، والتكاثر، والوراثة", en: "Genetic material and cell division; reproduction; heredity" }, { ar: "تركيب الذرّة والتوزيع الإلكترونيّ، والجدول الدوريّ وتكوّن الأيونات", en: "Atomic structure and electron configuration; the periodic table and ions" }],
     sample: true,
   },
   {
