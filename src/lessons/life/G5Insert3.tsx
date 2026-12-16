@@ -7,13 +7,13 @@ import { Plot, type PlotSpec } from "../teen/Plot";
 import { Panel } from "./G5Insert";
 
 type P<K extends PlotSpec["kind"], N extends string> = Omit<Extract<PlotSpec, { kind: K }>, "kind"> & { kind: N };
-export type G5Prop3 = P<"plane", "cplane"> | P<"line", "lgraph"> | P<"dbar", "dbars">;
-export const G5_KINDS3 = ["cplane", "lgraph", "dbars"];
+export type G5Prop3 = P<"plane", "cplane"> | P<"line", "lgraph"> | P<"dbar", "dbars"> | P<"xy", "xy">;
+export const G5_KINDS3 = ["cplane", "lgraph", "dbars", "xy"];
 
 export function G5Insert3({ p, t }: { p: G5Prop3; t: number; dur: number }) {
-  const kind = p.kind === "cplane" ? "plane" : p.kind === "lgraph" ? "line" : "dbar";
+  const kind = p.kind === "cplane" ? "plane" : p.kind === "lgraph" ? "line" : p.kind === "xy" ? "xy" : "dbar";
   const spec = { ...p, kind } as PlotSpec;
-  const wide = kind !== "plane";
+  const wide = kind !== "plane" && kind !== "xy";
   const w = wide ? 1240 : 900, x = 800 - w / 2;
   return (
     <g>

@@ -260,9 +260,9 @@ export const LABS: LabMeta[] = [
   },
   {
     slug: "g8-math-t1", format: "lesson", title: { ar: "الرياضيات · الصف الثامن · الفصل الأول", en: "Grade 8 Maths · Term 1" }, subject: { ar: "رياضيات", en: "Maths" },
-    grades: { ar: "الصف الثامن", en: "Grade 8" }, minutes: 500,
+    grades: { ar: "الصف الثامن", en: "Grade 8" }, minutes: 780,
     summary: { ar: "كتاب الرياضيات للصف الثامن، الفصل الأول، بأسلوب الصفوف العليا: كلّ درس يبدأ بسؤال كبير من الواقع، ثمّ «جرّب قبل أن تتعلّم»، ثمّ فيلم وثائقيّ يشرح كلّ أمثلة الدرس بالعمليّات المتحرّكة والأشكال الهندسيّة وخطّ الأعداد، ثمّ فيلم «من حياتنا العمليّة» بشخصيّات مراهقين ومن يستعمل الدرس في عمله، ثمّ ثلاثة مستويات إتقان فيها كلّ تمارين الكتاب و«اكتشف الخطأ» و«حلّ خطوة خطوة»، ثمّ اختبار الدرس.", en: "Grade 8 maths, term 1, in the upper-grades style: a big real-world question, a try-first task, a documentary film that works every example of the book, a real-life film with teenage characters and careers, three mastery levels with all the book's exercises, and a quiz." },
-    objectives: [{ ar: "يجد الجذور التربيعيّة ويبسّط الجذور الصمّاء، ويطبّق نظريّة فيثاغورس، ويصنّف الأعداد الحقيقيّة، ويحلّ مسائل النسبة المئويّة", en: "Square roots and surds, Pythagoras, real numbers and percentages" }, { ar: "يحلّل المقادير الجبريّة بإخراج العامل المشترك الأكبر وبالتجميع، ويحلّل ثلاثيّات الحدود، والفرق بين مربّعين، والمربّع الكامل", en: "Factoring: GCF, grouping, trinomials, difference of squares, perfect squares" }],
+    objectives: [{ ar: "يجد الجذور التربيعيّة ويبسّط الجذور الصمّاء، ويطبّق نظريّة فيثاغورس، ويصنّف الأعداد الحقيقيّة، ويحلّ مسائل النسبة المئويّة", en: "Square roots and surds, Pythagoras, real numbers and percentages" }, { ar: "يحلّل المقادير الجبريّة بإخراج العامل المشترك الأكبر وبالتجميع، ويحلّل ثلاثيّات الحدود، والفرق بين مربّعين، والمربّع الكامل", en: "Factoring: GCF, grouping, trinomials, difference of squares, perfect squares" }, { ar: "يكتب معادلة المستقيم بالصورة القياسيّة وبصيغتي الميل والمقطع والميل ونقطة، ويجد الميل ويفسّره معدّلاً للتغيّر، ويميّز المستقيمات المتوازية والمتعامدة", en: "Linear equations: standard form, slope, slope-intercept and point-slope, parallel and perpendicular lines" }],
     sample: true,
   },
   {
