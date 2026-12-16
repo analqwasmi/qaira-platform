@@ -17,6 +17,7 @@
  *           (x at the top and at the bottom, as fractions of the width); angs label the four angles at a crossing
  *           (q 1 = above-right, 2 = above-left, 3 = below-left, 4 = below-right), hl/c light one up with an arc. */
 import type { ReactNode } from "react";
+import { Geo3Fig, G3_KINDS, type G3Spec } from "./Geo3";
 
 type Pt = [number, number];
 export type GShape = {
@@ -31,8 +32,9 @@ export type GeoSpec =
   | { kind: "ggrid"; w: number; h: number; shapes: { cells?: Pt[]; pts?: Pt[]; l?: string; c?: string }[]; move?: { i: number; dx: number; dy: number }; dots?: Pt[]; axes?: boolean; title?: string }
   | { kind: "gsolid"; type: "prism" | "pyramid"; n: number; hl?: ("base" | "face" | "edge" | "vertex")[]; hlt?: string[]; c?: string; title?: string }
   | { kind: "gtrans"; lines: { y: number; ang?: number; l?: string; par?: number }[]; trans: { t: number; b: number; l?: string }[];
-      angs?: { at: [number, number]; q: 1 | 2 | 3 | 4; l?: string; hl?: boolean; c?: string; right?: boolean }[]; title?: string };
-export const GEO_KINDS = ["gang", "gpoly", "ggrid", "gsolid", "gtrans"];
+      angs?: { at: [number, number]; q: 1 | 2 | 3 | 4; l?: string; hl?: boolean; c?: string; right?: boolean }[]; title?: string }
+  | G3Spec;
+export const GEO_KINDS = ["gang", "gpoly", "ggrid", "gsolid", "gtrans", ...G3_KINDS];
 
 const RED = "#e0393e", ORANGE = "#f28c28", YEL = "#ffd27a";
 const cl = (v: number) => Math.max(0, Math.min(1, v));
@@ -335,5 +337,6 @@ export function GeoFig({ p, x, y, w, h, t, dark }: { p: GeoSpec; x: number; y: n
   if (p.kind === "gpoly") return <Gpoly p={p} x={x} y={y} w={w} h={h} T={T} ink={ink} dark={d} />;
   if (p.kind === "ggrid") return <Ggrid p={p} x={x} y={y} w={w} h={h} T={T} ink={ink} dark={d} />;
   if (p.kind === "gtrans") return <Gtrans p={p} x={x} y={y} w={w} h={h} T={T} ink={ink} dark={d} />;
+  if (p.kind === "gcubes" || p.kind === "gviews" || p.kind === "gprism" || p.kind === "ground") return <Geo3Fig p={p} x={x} y={y} w={w} h={h} T={T} dark={d} />;
   return <Gsolid p={p} x={x} y={y} w={w} h={h} T={T} ink={ink} dark={d} />;
 }
