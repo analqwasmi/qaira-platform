@@ -237,7 +237,11 @@ export const LABS: LabMeta[] = [
     grades: { ar: "الصف الثامن", en: "Grade 8" }, minutes: 1040,
     summary: { ar: "كتاب التربية الإسلامية للصف الثامن، الفصل الثاني، بأسلوب الصفوف العليا: كلّ درس يبدأ بسؤال كبير، ثمّ «جرّب قبل أن تتعلّم»، ثمّ فيلم وثائقيّ يشرح كلّ نقاط الدرس كما في الكتاب (مع ذكر مواضع الآيات ومعانيها)، ثمّ فيلم «من حياتنا العمليّة»، ثمّ ثلاثة مستويات إتقان، ثمّ اختبار الدرس.", en: "Grade 8 Islamic education, term 2, in the upper-grades style: a big question, a try-first task, a documentary film covering every point of the book (verse references and meanings), a real-life film, three mastery levels and a quiz." },
     objectives: [{ ar: "سورة الكهف: قصّة أصحاب الكهف", en: "Surat al-Kahf: the people of the cave" }, { ar: "أسماء الله الحسنى", en: "The Beautiful Names of Allah" }, { ar: "فضل الزراعة", en: "The virtue of farming" },
-      { ar: "التلاوة والتجويد: مدّ الصلة", en: "Tajweed: madd al-silah" }, { ar: "النجاسة وأحكامها", en: "Impurity and its rulings" }],
+      { ar: "التلاوة والتجويد: مدّ الصلة", en: "Tajweed: madd al-silah" }, { ar: "النجاسة وأحكامها", en: "Impurity and its rulings" },
+      { ar: "التوكّل على الله والاغتسال وغزوة بدر وحقّ العمل", en: "Reliance on Allah, ghusl, the Battle of Badr and the right to work" },
+      { ar: "المحافظة على المال وعمر بن عبد العزيز ومصارف الزكاة وأخطار المخدّرات", en: "Preserving wealth, Umar ibn Abd al-Aziz, zakat recipients and the dangers of drugs" },
+      { ar: "المدّ اللازم الكلميّ والحرفيّ وتطبيقاتهما", en: "Tajweed: the obligatory madd and applications" },
+      { ar: "الأخوّة الإيمانيّة والصبر والمواطنة وفنّ العمارة الإسلاميّة", en: "Brotherhood in faith, patience, citizenship and Islamic architecture" }],
     sample: true,
   },
   {
