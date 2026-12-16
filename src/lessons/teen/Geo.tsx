@@ -5,7 +5,7 @@
  *           marked by arcs and labelled (65°, x°), a right angle as a small square; circle = the dashed full turn
  *           around the point (angles around a point).
  *   gpoly:  polygons (or curved shapes, d = an SVG path in a 100 × 100 box) with the book's marks: ticks = equal sides,
- *           arrows = parallel sides, right = right angles, angs = angle labels, sides = side lengths, names = vertex
+ *           arrows = parallel sides, right = right angles, arcs = congruent angles (1–3 arcs), angs = angle labels, sides = side lengths, names = vertex
  *           letters, dash = dashed segments (a cut, a fold line). Shapes stand side by side, each with its label under
  *           it, or all in one frame (one: a net, a door with a cut).
  *   ggrid:  shapes on a square grid (cells or polygon points in grid units); move = translate one shape dx right
@@ -17,7 +17,7 @@ import type { ReactNode } from "react";
 
 type Pt = [number, number];
 export type GShape = {
-  pts?: Pt[]; d?: string; ticks?: number[]; arrows?: number[]; right?: number[]; angs?: (string | null)[];
+  pts?: Pt[]; d?: string; ticks?: number[]; arrows?: number[]; right?: number[]; arcs?: number[]; angs?: (string | null)[];
   sides?: (string | null)[]; names?: (string | null)[]; dash?: [Pt, Pt][]; c?: string; l?: string; open?: boolean;
   /** a label in the middle of the shape (A₁ = 8 cm²) */
   mid?: string;
@@ -114,6 +114,12 @@ function Marks({ s, P, k, ink, fs }: { s: GShape; P: Pt[]; k: number; ink: strin
     if (s.right?.includes(i)) {
       const q = 15;
       out.push(<path key={`r${i}`} d={`M${vx + ux * q} ${vy + uy * q} L${vx + (ux + wx) * q} ${vy + (uy + wy) * q} L${vx + wx * q} ${vy + wy * q}`} fill="none" stroke={RED} strokeWidth="3" />);
+    }
+    const ac = s.arcs?.[i] ?? 0;
+    // congruent angles carry the same number of arcs, as in the book
+    for (let j = 0; j < ac; j++) {
+      const r = 24 + j * 7, sw = ux * wy - uy * wx > 0 ? 1 : 0;
+      out.push(<path key={`c${i}-${j}`} d={`M${vx + ux * r} ${vy + uy * r} A${r} ${r} 0 0 ${sw} ${vx + wx * r} ${vy + wy * r}`} fill="none" stroke={RED} strokeWidth="2.6" />);
     }
     const al = s.angs?.[i];
     if (al) {

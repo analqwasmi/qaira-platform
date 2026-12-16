@@ -1,0 +1,794 @@
+{
+ "v": 1,
+ "lang": "ar",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "يراجع حالات تطابق المثلّثات وخصائص المثلّث المتطابق الضلعين والأضلاع",
+  "يكتب براهين ويحلّ مسائل على التطابق"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "مشروعُ الوحدة: أبني جسراً من أعوادِ البوظةِ والسيليكون. لماذا تُستعمَلُ المثلّثاتُ المتطابقةُ كثيراً في تصميمِ الجسور؟",
+   "image": "/lessons/photos/eiffel.jpg"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "جرّبْ قبلَ المراجعة:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "إذا كان ΔABC ≅ ΔXYZ، فأيُّ الجملِ صحيحة؟",
+    "options": [
+     {
+      "text": "AC ≅ XZ"
+     },
+     {
+      "text": "BC ≅ ZX"
+     },
+     {
+      "text": "AB ≅ YZ"
+     },
+     {
+      "text": "AC ≅ XY"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u4l4-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: الوحدةُ في دقائق",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "تُستعمَلُ المثلّثاتُ المتطابقةُ كثيراً في تصميمِ الجسور؛ لأنّها توزّعُ الأحمالَ بالتساوي بين أجزاءِ الجسر، ممّا يزيدُ من قدرتِه على تحمّلِ الأثقال. أبحثُ في الإنترنت عن تصاميمِ جسورٍ من أعوادِ البوظة (ice cream stick bridge)، وأختارُ تصميماً، وأرسمُ مخطّطَه على ورقة، مستعملاً المثلّثاتِ المتطابقةَ الضلعينِ والمتطابقةَ الأضلاعِ بشكلٍ متماثل.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "مشروع: أبني جسراً",
+      "kick": "مشروعُ الوحدة",
+      "sub": "أبني جسراً",
+      "src": "/lessons/photos/eiffel.jpg"
+     },
+     "id": "fm-g8-math-t1-u4-04-unit-test-01"
+    },
+    {
+     "set": "studio",
+     "say": "أبدأُ تصميمَ الجسر، وألصقُ الأعوادَ جيّداً لضمانِ ثباتِه. ثمّ أعرضُ جسري أمامَ الصفّ، وأحدّدُ المثلّثاتِ المتطابقةَ فيه، وأقدّمُ عرضاً عن جسورٍ عالميّةٍ استُعمِلت المثلّثاتُ في تصميمِها: طولُ كلِّ جسرٍ، والبلدُ الذي يقعُ فيه، وتاريخُ إنشائِه. ونصوّتُ لأجملِ جسر.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "geofig",
+      "fig": {
+       "kind": "gpoly",
+       "shapes": [
+        {
+         "pts": [
+          [
+           0,
+           80
+          ],
+          [
+           50,
+           0
+          ],
+          [
+           100,
+           80
+          ]
+         ],
+         "ticks": [
+          1,
+          1,
+          1
+         ]
+        },
+        {
+         "pts": [
+          [
+           100,
+           80
+          ],
+          [
+           50,
+           0
+          ],
+          [
+           150,
+           0
+          ]
+         ],
+         "ticks": [
+          0,
+          1,
+          1
+         ],
+         "c": "#16a34a"
+        },
+        {
+         "pts": [
+          [
+           100,
+           80
+          ],
+          [
+           150,
+           0
+          ],
+          [
+           200,
+           80
+          ]
+         ],
+         "ticks": [
+          1,
+          1,
+          1
+         ]
+        },
+        {
+         "pts": [
+          [
+           200,
+           80
+          ],
+          [
+           150,
+           0
+          ],
+          [
+           250,
+           0
+          ]
+         ],
+         "ticks": [
+          0,
+          1,
+          1
+         ],
+         "c": "#16a34a"
+        },
+        {
+         "pts": [
+          [
+           200,
+           80
+          ],
+          [
+           250,
+           0
+          ],
+          [
+           300,
+           80
+          ]
+         ],
+         "ticks": [
+          1,
+          1,
+          1
+         ]
+        }
+       ],
+       "one": true
+      }
+     },
+     "dur": 14,
+     "id": "fm-g8-math-t1-u4-04-unit-test-02"
+    },
+    {
+     "set": "studio",
+     "say": "مراجعةُ حالاتِ التطابق:",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "tbl",
+      "head": [
+       "الحالة",
+       "ما يتطابق"
+      ],
+      "rows": [
+       [
+        "SSS",
+        "ثلاثةُ أضلاع"
+       ],
+       [
+        "SAS",
+        "ضلعانِ وزاويةٌ محصورة"
+       ],
+       [
+        "ASA",
+        "زاويتانِ وضلعٌ محصور"
+       ],
+       [
+        "AAS",
+        "زاويتانِ وضلعٌ غيرُ محصور"
+       ],
+       [
+        "HL",
+        "وترٌ وساقٌ (قائم)"
+       ]
+      ]
+     },
+     "dur": 12,
+     "id": "fm-g8-math-t1-u4-04-unit-test-03"
+    },
+    {
+     "set": "studio",
+     "say": "ومراجعةُ المثلّثِ المتطابقِ الضلعين: ساقانِ متطابقان ⟺ زاويتا قاعدةٍ متطابقتان؛ منصّفُ زاويةِ الرأسِ عموديٌّ على القاعدةِ وينصّفُها؛ المثلّثُ المتطابقُ الأضلاعِ زواياه 60°.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "∠B ≅ ∠C ⟺ AB ≅ AC",
+       "المنصّفُ ⊥ القاعدة",
+       "⁦60°⁩ ، ⁦60°⁩ ، ⁦60°⁩"
+      ],
+      "title": "مراجعة"
+     },
+     "id": "fm-g8-math-t1-u4-04-unit-test-04"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: جسرُ الصفّ",
+   "crew": "c",
+   "shots": [
+    {
+     "set": "class",
+     "who": "girl",
+     "say": "خلّصنا الجسر! فيه مثلّثات متطابقة الأضلاع ومتطابقة الضلعين.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🌉",
+      "t": "أعوادُ البوظة"
+     },
+     "id": "lf-g8-math-t1-u4-04-unit-test-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "boy",
+     "say": "حطّينا عليه كتب، وما انكسر! المثلّثات بتوزّع الحِمل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "cheer",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "idle"
+      }
+     ],
+     "cam": "two",
+     "at": 375.0,
+     "id": "lf-g8-math-t1-u4-04-unit-test-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "كل مثلّث متطابق الأضلاع زواياه 60°، وهيك التصميم متماثل.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "stop": {
+      "type": "number",
+      "prompt": "قياسُ كلِّ زاويةٍ في المثلّثِ المتطابقِ الأضلاع:",
+      "answer": 60,
+      "id": "g8ma1-u4l4-life2"
+     },
+     "cam": "close",
+     "id": "lf-g8-math-t1-u4-04-unit-test-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "class",
+     "who": "teacher",
+     "say": "مهندس الجسور بيستعمل الجملونات المثلّثة ليحمّل الجسر أوزان كبيرة.",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 260,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "boy",
+       "x": 410,
+       "pose": "idle",
+       "flip": true
+      },
+      {
+       "who": "teacher",
+       "x": 1450,
+       "pose": "point"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/eiffel.jpg",
+      "cap": "التطابقُ في الجسور",
+      "credit": "Jorge Royan · CC BY-SA 3.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-math-t1-u4-04-unit-test-04",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أختارُ رمزَ الإجابةِ الصحيحة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "إذا كان ΔABC ≅ ΔXYZ فأيُّ الجملِ صحيحة؟",
+    "options": [
+     {
+      "text": "BC ≅ ZX"
+     },
+     {
+      "text": "AC ≅ XZ"
+     },
+     {
+      "text": "AB ≅ YZ"
+     },
+     {
+      "text": "AC ≅ XY"
+     }
+    ],
+    "answer": 1,
+    "id": "g8ma1-u4l4-a3"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "في المستطيل ABCD، E منتصفُ AB. أيٌّ ممّا يأتي يُستعمَلُ لإثباتِ ΔADE ≅ ΔBCE؟",
+    "options": [
+     {
+      "text": "SAS"
+     },
+     {
+      "text": "ASA"
+     },
+     {
+      "text": "AAS"
+     },
+     {
+      "text": "HL"
+     }
+    ],
+    "answer": 0,
+    "explain": "AE ≅ BE، ∠A ≅ ∠B قائمتان، AD ≅ BC",
+    "id": "g8ma1-u4l4-a4"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "QR ≅ RS، PQ ≅ QS، m∠PRS = 72°. قياسُ ∠QPS:",
+    "options": [
+     {
+      "text": "27°"
+     },
+     {
+      "text": "54°"
+     },
+     {
+      "text": "63°"
+     },
+     {
+      "text": "72°"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u4l4-a5"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "فراشات: AC ≅ DC و∠ACB ≅ ∠ECD. العبارةُ الإضافيّةُ لإثباتِ ΔACB ≅ ΔECD:",
+    "options": [
+     {
+      "text": "BC ≅ CE"
+     },
+     {
+      "text": "AB ≅ ED"
+     },
+     {
+      "text": "∠BAC ≅ ∠CED"
+     },
+     {
+      "text": "∠ABC ≅ ∠CDE"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u4l4-a6"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ΔABC ≅ ΔXYZ، m∠A = 47.1°، m∠C = 13.8°. m∠Y:",
+    "options": [
+     {
+      "text": "13.8°"
+     },
+     {
+      "text": "76.2°"
+     },
+     {
+      "text": "60.9°"
+     },
+     {
+      "text": "119.1°"
+     }
+    ],
+    "answer": 3,
+    "id": "g8ma1-u4l4-a7"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أجدُ قيمةَ المتغيّر."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "مثلّثٌ متطابقُ الأضلاعِ إحدى زواياه (45 + 3x)°:",
+    "answer": 5,
+    "id": "g8ma1-u4l4-a8"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "number",
+    "prompt": "مثلّثٌ متطابقُ الضلعينِ ساقاه (2y − 4.5) و1.5y:",
+    "answer": 9,
+    "id": "g8ma1-u4l4-a9"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "ΔABC ≅ ΔEDC: AB ∥ DE، C منتصفُ AE. أطابقُ:",
+    "pairs": [
+     [
+      "AC ≅ EC",
+      "C منتصفُ AE"
+     ],
+     [
+      "∠A ≅ ∠E",
+      "زاويتانِ متبادلتانِ داخليّاً"
+     ],
+     [
+      "∠ACB ≅ ∠ECD",
+      "زاويتانِ متقابلتانِ بالرأس"
+     ],
+     [
+      "ΔABC ≅ ΔEDC",
+      "ASA"
+     ]
+    ],
+    "id": "g8ma1-u4l4-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "MJ ∥ KL وJK ∥ ML. لإثباتِ ΔMJK ≅ ΔKLM:",
+    "options": [
+     {
+      "text": "ASA: زاويتانِ متبادلتانِ مرّتين، وMK مشترك"
+     },
+     {
+      "text": "HL"
+     },
+     {
+      "text": "SSA"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u4l4-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "AH ⊥ CE، H منتصفُ CE، AC ≅ AE. لإثباتِ ∠1 ≅ ∠2:",
+    "options": [
+     {
+      "text": "ΔAHC ≅ ΔAHE (HL أو SSS) ثمّ زاويتانِ متناظرتان"
+     },
+     {
+      "text": "AAA"
+     },
+     {
+      "text": "لا يمكن"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u4l4-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "مربّع: GJ = GH = GL = GK. لإثباتِ ΔJGK ≅ ΔLGH:",
+    "options": [
+     {
+      "text": "SSS (أو SAS بالزاويتينِ المتقابلتينِ بالرأس)"
+     },
+     {
+      "text": "HL"
+     },
+     {
+      "text": "AAA"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u4l4-b13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "DF ينصّفُ ∠CDE، CE ⊥ DF. لإثباتِ ΔDGC ≅ ΔDGE:",
+    "options": [
+     {
+      "text": "ASA"
+     },
+     {
+      "text": "SSS"
+     },
+     {
+      "text": "HL"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u4l4-b14"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "تدريبٌ على الاختباراتِ الدوليّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "ΔXZY قائمُ الزاويةِ عند Z، YP ≅ YZ، m∠PYZ = 26°. قياسُ ∠XZP:",
+    "options": [
+     {
+      "text": "13°"
+     },
+     {
+      "text": "26°"
+     },
+     {
+      "text": "32°"
+     },
+     {
+      "text": "64°"
+     }
+    ],
+    "answer": 0,
+    "explain": "∠YZP = (180 − 26) ÷ 2 = 77°، و90° − 77° = 13°",
+    "id": "g8ma1-u4l4-b15"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "SU وTV متطابقان، والزاويتانِ عند T وU قائمتان، وTU مشترك. ما يُثبتُ ΔVUT ≅ ΔSTU؟",
+    "options": [
+     {
+      "text": "ASA"
+     },
+     {
+      "text": "HL"
+     },
+     {
+      "text": "SSS"
+     },
+     {
+      "text": "SAS"
+     }
+    ],
+    "answer": 1,
+    "id": "g8ma1-u4l4-b16"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "قيمةُ y التي تجعلُ ΔABC متطابقَ الضلعين بساقين (3y − 5) و(y + 10):",
+    "options": [
+     {
+      "text": "1¼"
+     },
+     {
+      "text": "7½"
+     },
+     {
+      "text": "2½"
+     },
+     {
+      "text": "15½"
+     }
+    ],
+    "answer": 1,
+    "id": "g8ma1-u4l4-b17"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spoterr",
+    "prompt": "أكتشفُ الخطأ: كتبَ عمر:",
+    "lines": [
+     "ΔABC ≅ ΔDEF إذن AB ≅ EF"
+    ],
+    "bad": 0,
+    "fix": [
+     "AB ≅ DE: الترتيبُ في رمزِ التطابقِ يحدّدُ التناظر",
+     "AB ≅ DF",
+     "العبارةُ صحيحة"
+    ],
+    "answer": 0,
+    "id": "g8ma1-u4l4-c18"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "أكتب: لماذا لا تكفي SSA لإثباتِ التطابق، بينما تكفي HL؟",
+    "options": [
+     {
+      "text": "لأنّ الزاويةَ غيرَ المحصورةِ قد تعطي مثلّثين مختلفين، إلّا إذا كانت قائمة"
+     },
+     {
+      "text": "لأنّ SSA تحتاجُ إلى أربعةِ أضلاع"
+     },
+     {
+      "text": "لأنّ HL مسلّمة"
+     }
+    ],
+    "answer": 0,
+    "id": "g8ma1-u4l4-c19"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "ΔPQR ≅ ΔLMN. ∠R تناظر:",
+     "options": [
+      {
+       "text": "∠N"
+      },
+      {
+       "text": "∠L"
+      },
+      {
+       "text": "∠M"
+      }
+     ],
+     "answer": 0,
+     "id": "g8ma1-u4l4-q20"
+    },
+    {
+     "type": "choice",
+     "prompt": "زاويتانِ وضلعٌ محصورٌ بينهما:",
+     "options": [
+      {
+       "text": "ASA"
+      },
+      {
+       "text": "AAS"
+      },
+      {
+       "text": "SAS"
+      }
+     ],
+     "answer": 0,
+     "id": "g8ma1-u4l4-q21"
+    },
+    {
+     "type": "number",
+     "prompt": "زاويةُ رأسِ مثلّثٍ متطابقِ الضلعين 80°. زاويةُ القاعدة:",
+     "answer": 50,
+     "id": "g8ma1-u4l4-q22"
+    }
+   ]
+  }
+ ]
+}
