@@ -253,9 +253,9 @@ export const LABS: LabMeta[] = [
   },
   {
     slug: "g8-science-t2", format: "lesson", title: { ar: "العلوم · الصف الثامن · الفصل الثاني", en: "Grade 8 Science · Term 2" }, subject: { ar: "علوم", en: "Science" },
-    grades: { ar: "الصف الثامن", en: "Grade 8" }, minutes: 325,
+    grades: { ar: "الصف الثامن", en: "Grade 8" }, minutes: 480,
     summary: { ar: "كتاب العلوم للصف الثامن، الفصل الثاني، بأسلوب الصفوف العليا: كلّ درس يبدأ بسؤال كبير، ثمّ «جرّب قبل أن تتعلّم»، ثمّ فيلم وثائقيّ يشرح كلّ نقاط الدرس كما في الكتاب مع تجاربه وأنشطته، ومختبر استقصاء يختار فيه الطالب فرضيّته ويقيس ويرسم النتائج ويستنتج، ثمّ فيلم «من حياتنا العمليّة» ومن يستعمل الدرس في عمله، ثمّ ثلاثة مستويات إتقان، ثمّ اختبار الدرس.", en: "Grade 8 science, term 2, in the upper-grades style: a big question, a try-first task, a documentary film covering every point and activity of the book, an investigation lab (hypothesis, measure, graph, conclude), a real-life film with careers, three mastery levels and a quiz." },
-    objectives: [{ ar: "الجهاز العصبيّ والغدد الصمّ وأعضاء الحسّ وتآزر أجهزة الجسم، والمناعة، والتكاثر والنموّ", en: "Nervous and endocrine systems, senses and body systems working together; immunity; reproduction and growth" }, { ar: "يميّز بين الحرارة ودرجة الحرارة، ويحوّل بين تدريجات السلسيوس والفهرنهايت والكلفن، ويفسّر تغيّرات حالة المادّة والعوامل المؤثّرة في التبخّر", en: "Heat vs temperature, converting Celsius, Fahrenheit and Kelvin, changes of state and factors affecting evaporation" }],
+    objectives: [{ ar: "الجهاز العصبيّ والغدد الصمّ وأعضاء الحسّ وتآزر أجهزة الجسم، والمناعة، والتكاثر والنموّ", en: "Nervous and endocrine systems, senses and body systems working together; immunity; reproduction and growth" }, { ar: "يميّز بين الحرارة ودرجة الحرارة، ويحوّل بين تدريجات السلسيوس والفهرنهايت والكلفن، ويفسّر تغيّرات حالة المادّة والعوامل المؤثّرة في التبخّر", en: "Heat vs temperature, converting Celsius, Fahrenheit and Kelvin, changes of state and factors affecting evaporation" }, { ar: "يفسّر الروابط الأيونيّة والتساهميّة ويكتب الصيغ الكيميائيّة، ويكتب معادلات التفاعلات الكيميائيّة ويوازنها", en: "Ionic and covalent bonds, chemical formulas, and writing and balancing chemical equations" }],
     sample: true,
   },
   {
