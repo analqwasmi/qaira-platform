@@ -1,0 +1,746 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Uses also and too in the right place",
+  "Organises a forum post: problem, feelings, solutions, advice",
+  "Writes a post asking for advice"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "لا أنامُ مبكّراً، ولا طاقةَ لي في الصباح… ساعدوني! نكتبُ منشوراً في منتدى طلّابيّ نطلبُ فيه النصيحة.",
+   "emoji": "💬"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "I know I should get more exercise, ___!",
+    "options": [
+     {
+      "text": "too"
+     },
+     {
+      "text": "also"
+     },
+     {
+      "text": "and"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l7-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦Speak Out! forum⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "درسُ الكتابة: منشورٌ في منتدى على الإنترنت.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦An online forum post⁩",
+      "kick": "⁦Lesson 7A⁩",
+      "sub": "⁦Writing⁩"
+     },
+     "id": "fm-g8-english-t2-u9-07-writing-forum-post-01"
+    },
+    {
+     "set": "studio",
+     "say": "ما الذي يقلقُك بشأنِ صحّتك؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "words",
+      "items": [
+       {
+        "e": "🍔",
+        "w": "unhealthy diet",
+        "m": "نظامٌ غذائيٌّ غيرُ صحّيّ"
+       },
+       {
+        "e": "🤯",
+        "w": "problems concentrating",
+        "m": "صعوبةُ التركيز"
+       },
+       {
+        "e": "🥱",
+        "w": "feeling tired / no energy",
+        "m": "تعبٌ وقلّةُ طاقة"
+       },
+       {
+        "e": "🌳",
+        "w": "no exercise / fresh air",
+        "m": "لا رياضة ولا هواءَ نقيّ"
+       },
+       {
+        "e": "😴",
+        "w": "not enough / too much sleep",
+        "m": "نومٌ قليلٌ أو كثير"
+       },
+       {
+        "e": "😰",
+        "w": "stress",
+        "m": "توتّر"
+       },
+       {
+        "e": "📱",
+        "w": "too much technology",
+        "m": "تكنولوجيا كثيرة"
+       }
+      ],
+      "title": "Health worries"
+     },
+     "id": "fm-g8-english-t2-u9-07-writing-forum-post-02"
+    },
+    {
+     "set": "studio",
+     "say": "منشورُ أوليفيا (15).",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "I never manage to go to bed early during the week. This also means I often miss the bus to school, so my dad has to drive me.",
+       "When I'm in class and I know I must concentrate properly – I find that difficult, too.",
+       "The truth is, I find it hard to fall asleep. I sometimes read a book to help me fall asleep, but that doesn't work.",
+       "I also have no energy during the day, which is really annoying! Have you got any experience of this? Help!"
+      ],
+      "look": "book",
+      "title": "Olivia (15)",
+      "hl": [
+       "also",
+       "too"
+      ],
+      "ltr": true
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Olivia's problems:",
+      "options": [
+       {
+        "text": "not enough sleep, problems concentrating, no energy"
+       },
+       {
+        "text": "unhealthy diet"
+       },
+       {
+        "text": "too much technology"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u9l7-film2"
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t2-u9-07-writing-forum-post-03"
+    },
+    {
+     "set": "studio",
+     "say": "أين نضعُ ⁦also⁩ و⁦too⁩؟",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "split",
+      "a": {
+       "h": "⁦also⁩",
+       "lines": [
+        "⁦before the verb: I also have no energy.⁩",
+        "⁦after the verb to be: There is also a fast-food restaurant.⁩"
+       ]
+      },
+      "b": {
+       "h": "⁦too⁩",
+       "lines": [
+        "⁦at the end of the sentence:⁩",
+        "⁦I find that difficult, too.⁩",
+        "⁦I know I should get more exercise, too!⁩"
+       ]
+      },
+      "title": "⁦too / also⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "We use «too» …",
+      "options": [
+       {
+        "text": "at the end of the sentence"
+       },
+       {
+        "text": "before the verb"
+       },
+       {
+        "text": "at the start"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u9l7-film3"
+     },
+     "id": "fm-g8-english-t2-u9-07-writing-forum-post-04"
+    },
+    {
+     "set": "studio",
+     "say": "منشورُ راكان (16) بعدَ التكملة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "page",
+      "lines": [
+       "My problem is I don't get enough exercise or fresh air, and my diet is unhealthy, too!",
+       "I know I shouldn't miss breakfast, but I often do. At college, there is also a fast-food restaurant where my friends and I go for lunch.",
+       "We can also walk to the local shops to buy healthier food, but they're quite far away. I also tried preparing my food at home, but I kept forgetting to bring it!",
+       "I know I should get more exercise, too! Any suggestions?"
+      ],
+      "look": "book",
+      "title": "Rakan (16)",
+      "hl": [
+       "too",
+       "also"
+      ],
+      "ltr": true
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Why is Rakan always hungry by the morning break?",
+      "options": [
+       {
+        "text": "He often misses breakfast."
+       },
+       {
+        "text": "He eats fast food."
+       },
+       {
+        "text": "He goes to bed late."
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u9l7-film4"
+     },
+     "nosub": true,
+     "id": "fm-g8-english-t2-u9-07-writing-forum-post-05"
+    },
+    {
+     "set": "studio",
+     "say": "خطّةُ منشورِ المنتدى.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "levels",
+      "rings": [
+       {
+        "t": "⁦Give details about the problem⁩",
+        "e": "📝"
+       },
+       {
+        "t": "⁦Say how you feel about it⁩",
+        "e": "😩"
+       },
+       {
+        "t": "⁦Say how you tried to solve it⁩",
+        "e": "🔧"
+       },
+       {
+        "t": "⁦Ask for advice⁩",
+        "e": "🙋"
+       }
+      ]
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "«Have you got any experience of this? Help!» is …",
+      "options": [
+       {
+        "text": "asking for advice"
+       },
+       {
+        "text": "giving details"
+       },
+       {
+        "text": "how you feel"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u9l7-film5"
+     },
+     "id": "fm-g8-english-t2-u9-07-writing-forum-post-06"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: أكتبُ منشوري",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "⁦I want to write a post on the student forum. My problem is too much technology.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "📱",
+      "t": "⁦the problem⁩"
+     },
+     "id": "lf-g8-english-t2-u9-07-writing-forum-post-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "⁦Good. Say how you feel about it. And say what you tried.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🔧",
+      "t": "⁦feelings · solutions⁩"
+     },
+     "id": "lf-g8-english-t2-u9-07-writing-forum-post-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "⁦I play games until midnight. I also feel tired at school. I tried switching off my phone, too.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💬",
+      "t": "⁦also · too⁩"
+     },
+     "id": "lf-g8-english-t2-u9-07-writing-forum-post-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "⁦Now finish with a question: Any suggestions?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "A forum post ends by …",
+      "options": [
+       {
+        "text": "asking for advice"
+       },
+       {
+        "text": "saying goodbye forever"
+       },
+       {
+        "text": "giving the date"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u9l7-life6"
+     },
+     "cam": "two",
+     "at": 1040,
+     "id": "lf-g8-english-t2-u9-07-writing-forum-post-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "مين بيساعد الطلّاب في مشكلاتِ النوم والتوتّر؟ المرشدُ المدرسيّ: ⁦You should switch off screens an hour before bed.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/stethoscope.jpg",
+      "cap": "المرشدُ المدرسيّ",
+      "credit": "Jacek Halicki · CC BY-SA 4.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t2-u9-07-writing-forum-post-05",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "match",
+    "prompt": "Match the post and the problems.",
+    "pairs": [
+     [
+      "Olivia",
+      "not enough sleep and no energy"
+     ],
+     [
+      "Rakan",
+      "no exercise, no fresh air and an unhealthy diet"
+     ]
+    ],
+    "id": "g8en2-u9l7-a7"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "Writing box: where does it go?",
+    "bins": [
+     {
+      "t": "Problem details",
+      "e": "📝"
+     },
+     {
+      "t": "Feelings",
+      "e": "😩"
+     },
+     {
+      "t": "Solutions tried",
+      "e": "🔧"
+     },
+     {
+      "t": "Asking for advice",
+      "e": "🙋"
+     }
+    ],
+    "items": [
+     {
+      "t": "I never manage to go to bed early.",
+      "b": 0
+     },
+     {
+      "t": "I often miss the bus to school.",
+      "b": 0
+     },
+     {
+      "t": "The truth is I find it hard to fall asleep.",
+      "b": 1
+     },
+     {
+      "t": "It's really annoying!",
+      "b": 1
+     },
+     {
+      "t": "I also tried preparing my food at home.",
+      "b": 2
+     },
+     {
+      "t": "Have you got any experience of this?",
+      "b": 3
+     },
+     {
+      "t": "Help!",
+      "b": 3
+     }
+    ],
+    "id": "g8en2-u9l7-a8"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "Complete Rakan's post with too or also."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "My problem is I don't get enough exercise or fresh air, and my diet is unhealthy, ___!",
+    "options": [
+     "too",
+     "also"
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l7-b9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "There is ___ a fast-food restaurant where my friends and I go for lunch.",
+    "options": [
+     "also",
+     "too"
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l7-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "We can ___ walk to the local shops to buy healthier food.",
+    "options": [
+     "also",
+     "too"
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l7-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "I ___ tried preparing my food at home.",
+    "options": [
+     "also",
+     "too"
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l7-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "I know I should get more exercise, ___!",
+    "options": [
+     "too",
+     "also"
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l7-b13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "spoterr",
+    "prompt": "Find the mistake.",
+    "lines": [
+     "I too have no energy.",
+     "I also have no energy.",
+     "I have no energy, too."
+    ],
+    "bad": 0,
+    "fix": [
+     "I also have no energy.",
+     "I have too no energy.",
+     "Too I have no energy."
+    ],
+    "answer": 0,
+    "why": "also before the verb; too at the end.",
+    "id": "g8en2-u9l7-b14"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "write",
+    "prompt": "Write a post on the student forum: explain what the problem is, say how it makes you feel, say what you tried, and ask for advice. Use also and too.",
+    "rubric": [
+     "the problem",
+     "your feelings",
+     "what you tried",
+     "ask for advice"
+    ],
+    "review": false,
+    "min": 60,
+    "checks": [
+     {
+      "t": "also",
+      "re": "\\balso\\b"
+     },
+     {
+      "t": "too",
+      "re": ",\\s*too\\b"
+     },
+     {
+      "t": "question",
+      "re": "\\?"
+     }
+    ],
+    "sample": "My problem is I spend too much time on my phone. I often play games until midnight, so I feel tired at school. I also find it hard to concentrate in class, which is really annoying! I tried switching off my phone at ten, but I always switch it on again. I know I should do more exercise, too. Have you got any experience of this? Any suggestions?",
+    "id": "g8en2-u9l7-c15"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "We use ___ before the verb.",
+     "options": [
+      {
+       "text": "also"
+      },
+      {
+       "text": "too"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u9l7-q16"
+    },
+    {
+     "type": "choice",
+     "prompt": "A forum post should end by …",
+     "options": [
+      {
+       "text": "asking for advice"
+      },
+      {
+       "text": "saying sorry"
+      },
+      {
+       "text": "writing the date"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u9l7-q17"
+    },
+    {
+     "type": "choice",
+     "prompt": "I'm tired and I'm hungry, ___.",
+     "options": [
+      {
+       "text": "too"
+      },
+      {
+       "text": "also"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u9l7-q18"
+    }
+   ]
+  }
+ ]
+}

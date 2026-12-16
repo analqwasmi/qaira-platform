@@ -1,0 +1,748 @@
+{
+ "v": 1,
+ "lang": "en",
+ "quiet": true,
+ "band": "teen",
+ "objectives": [
+  "Asks about someone's health",
+  "Describes symptoms and shows sympathy",
+  "Gives advice to someone who is ill"
+ ],
+ "steps": [
+  {
+   "type": "say",
+   "title": "السؤال الكبير",
+   "text": "«ما بك؟» «حلقي يؤلمني.» «سلامتك!» حوارٌ عند الطبيب بالإنجليزيّة.",
+   "image": "/lessons/photos/stethoscope.jpg"
+  },
+  {
+   "type": "say",
+   "title": "جرّب قبل أن تتعلّم",
+   "text": "Try first:"
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "Someone is ill. You say: «I hope you ___ better soon.»",
+    "options": [
+     {
+      "text": "feel"
+     },
+     {
+      "text": "feeling"
+     },
+     {
+      "text": "felt"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l5-try1",
+    "review": false
+   }
+  },
+  {
+   "type": "film",
+   "title": "فيديو الدرس: ⁦At the doctor's⁩",
+   "shots": [
+    {
+     "set": "studio",
+     "say": "درسُ محادثة: الحديثُ عن المرض.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "headline",
+      "t": "⁦Talking about illness⁩",
+      "kick": "⁦Lesson 5A⁩",
+      "sub": "⁦Speaking⁩"
+     },
+     "id": "fm-g8-english-t2-u9-05-speaking-illness-01"
+    },
+    {
+     "set": "studio",
+     "say": "نسألُ عن الصحّة ونصفُ الأعراض.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "split",
+      "a": {
+       "h": "⁦Asking⁩",
+       "lines": [
+        "⁦What's the matter?⁩",
+        "⁦Are you feeling alright?⁩",
+        "⁦How are you feeling?⁩",
+        "⁦What's wrong?⁩"
+       ]
+      },
+      "b": {
+       "h": "⁦Symptoms⁩",
+       "lines": [
+        "⁦I don't feel well.⁩",
+        "⁦I've got a sore throat.⁩",
+        "⁦I feel sick.⁩",
+        "⁦My throat hurts.⁩",
+        "⁦I can't sleep.⁩",
+        "⁦I feel a lot better.⁩"
+       ]
+      },
+      "title": "⁦Speaking 1⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "«I've got a sore throat» = …",
+      "options": [
+       {
+        "text": "حلقي ملتهب"
+       },
+       {
+        "text": "عندي صداع"
+       },
+       {
+        "text": "أشعرُ بتحسّن"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u9l5-film2"
+     },
+     "id": "fm-g8-english-t2-u9-05-speaking-illness-02"
+    },
+    {
+     "set": "studio",
+     "say": "نُظهرُ التعاطفَ ونُعطي النصيحة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "split",
+      "a": {
+       "h": "⁦Sympathy⁩",
+       "lines": [
+        "⁦I hope you feel better soon.⁩",
+        "⁦Get well soon.⁩"
+       ]
+      },
+      "b": {
+       "h": "⁦Advice⁩",
+       "lines": [
+        "⁦You should try to eat some breakfast.⁩",
+        "⁦You shouldn't go to school today.⁩",
+        "⁦You must go to bed.⁩",
+        "⁦Why don't you …?⁩"
+       ]
+      },
+      "title": "⁦Speaking 2⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Which shows sympathy?",
+      "options": [
+       {
+        "text": "Get well soon."
+       },
+       {
+        "text": "What's wrong?"
+       },
+       {
+        "text": "I feel sick."
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u9l5-film3"
+     },
+     "id": "fm-g8-english-t2-u9-05-speaking-illness-03"
+    },
+    {
+     "set": "studio",
+     "say": "راشد عند الطبيب (بالترتيبِ الصحيح).",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👨‍⚕️",
+        "t": "Sit down, Rashed. How are you feeling today?"
+       },
+       {
+        "e": "🧑",
+        "t": "Hi doctor. I've got earache. It's really bad.",
+        "r": true
+       },
+       {
+        "e": "👨‍⚕️",
+        "t": "Which side? Or is it both?"
+       },
+       {
+        "e": "🧑",
+        "t": "It's my left ear. It really hurts.",
+        "r": true
+       },
+       {
+        "e": "👨‍⚕️",
+        "t": "OK. I'll just have a look. Well, the ear seems to be healthy. Does anything else hurt?"
+       },
+       {
+        "e": "🧑",
+        "t": "I've got a sore throat, too.",
+        "r": true
+       }
+      ],
+      "title": "Rashed 1"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "Which ear hurts?",
+      "options": [
+       {
+        "text": "his left ear"
+       },
+       {
+        "text": "his right ear"
+       },
+       {
+        "text": "both ears"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u9l5-film4"
+     },
+     "id": "fm-g8-english-t2-u9-05-speaking-illness-04"
+    },
+    {
+     "set": "studio",
+     "say": "تكملةُ الحوار.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "chat",
+      "items": [
+       {
+        "e": "👨‍⚕️",
+        "t": "I see. Can I look? Say 'Ah'."
+       },
+       {
+        "e": "🧑",
+        "t": "Ah.",
+        "r": true
+       },
+       {
+        "e": "👨‍⚕️",
+        "t": "OK. Ah. There's a problem with a tooth at the back. You must see a dentist, Rashed."
+       },
+       {
+        "e": "🧑",
+        "t": "Ah, OK. I'll call my dentist this afternoon. Thanks, doctor.",
+        "r": true
+       },
+       {
+        "e": "👨‍⚕️",
+        "t": "You're welcome. I hope you feel better soon."
+       }
+      ],
+      "title": "Rashed 2"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "What is Rashed's real problem?",
+      "options": [
+       {
+        "text": "a tooth at the back"
+       },
+       {
+        "text": "his ear"
+       },
+       {
+        "text": "his stomach"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u9l5-film5"
+     },
+     "id": "fm-g8-english-t2-u9-05-speaking-illness-05"
+    },
+    {
+     "set": "studio",
+     "say": "محادثاتٌ قصيرة.",
+     "cam": "wide",
+     "dialect": "fu",
+     "prop": {
+      "kind": "slate",
+      "lines": [
+       "⁦A My back hurts. B Why don't you lie on the floor?⁩",
+       "⁦A I've got a headache. B You should take a paracetamol.⁩",
+       "⁦A My arm hurts and I can't move it. B You must go to the hospital.⁩",
+       "⁦A I have toothache. B You shouldn't eat anything sweet.⁩"
+      ],
+      "title": "⁦Short conversations⁩"
+     },
+     "stop": {
+      "type": "choice",
+      "prompt": "My arm hurts and I can't move it. You must …",
+      "options": [
+       {
+        "text": "go to the hospital"
+       },
+       {
+        "text": "eat anything sweet"
+       },
+       {
+        "text": "lie on the floor"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u9l5-film6"
+     },
+     "id": "fm-g8-english-t2-u9-05-speaking-illness-06"
+    }
+   ]
+  },
+  {
+   "type": "life",
+   "title": "من حياتنا العملية: أختي مريضة",
+   "crew": "⁦c⁩",
+   "shots": [
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "⁦I don't feel well. I've got a sore throat and I can't sleep.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🤒",
+      "t": "⁦symptoms⁩"
+     },
+     "id": "lf-g8-english-t2-u9-05-speaking-illness-01",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "⁦Oh no! You shouldn't go to school today. Why don't you go back to bed?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "🛏️",
+      "t": "⁦Why don't you …?⁩"
+     },
+     "id": "lf-g8-english-t2-u9-05-speaking-illness-02",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "girl",
+     "say": "⁦Can you bring me some water?⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "prop": {
+      "kind": "card",
+      "e": "💧",
+      "t": "⁦water⁩"
+     },
+     "id": "lf-g8-english-t2-u9-05-speaking-illness-03",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "boy",
+     "say": "⁦Here you are. Get well soon!⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦idle⁩"
+      }
+     ],
+     "stop": {
+      "type": "choice",
+      "prompt": "«Get well soon» shows …",
+      "options": [
+       {
+        "text": "sympathy"
+       },
+       {
+        "text": "a symptom"
+       },
+       {
+        "text": "a question"
+       }
+      ],
+      "answer": 0,
+      "id": "g8en2-u9l5-life7"
+     },
+     "cam": "two",
+     "at": 535.0,
+     "id": "lf-g8-english-t2-u9-05-speaking-illness-04",
+     "dialect": "jo"
+    },
+    {
+     "set": "home",
+     "who": "mom",
+     "say": "مين بيعالج الأسنان؟ طبيبُ الأسنان: ⁦There's a problem with a tooth at the back. You shouldn't eat anything sweet.⁩",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 420,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "boy",
+       "x": 570,
+       "pose": "⁦idle⁩",
+       "flip": false
+      },
+      {
+       "who": "dad",
+       "x": 960,
+       "pose": "⁦idle⁩"
+      },
+      {
+       "who": "mom",
+       "x": 1160,
+       "pose": "⁦point⁩"
+      }
+     ],
+     "prop": {
+      "kind": "photo",
+      "src": "/lessons/photos/stethoscope.jpg",
+      "cap": "طبيبُ الأسنان",
+      "credit": "Jacek Halicki · CC BY-SA 4.0 · Wikimedia Commons"
+     },
+     "id": "lf-g8-english-t2-u9-05-speaking-illness-05",
+     "dialect": "jo"
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "title": "المستوى الأساسي",
+   "text": "أتحقّقُ من فهمي للفكرةِ الأساسيّة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "bins",
+    "prompt": "Sort the phrases.",
+    "bins": [
+     {
+      "t": "Asking",
+      "e": "❓"
+     },
+     {
+      "t": "Symptoms",
+      "e": "🤒"
+     },
+     {
+      "t": "Sympathy",
+      "e": "💐"
+     },
+     {
+      "t": "Advice",
+      "e": "💡"
+     }
+    ],
+    "items": [
+     {
+      "t": "What's the matter?",
+      "b": 0
+     },
+     {
+      "t": "How are you feeling?",
+      "b": 0
+     },
+     {
+      "t": "I feel sick.",
+      "b": 1
+     },
+     {
+      "t": "My throat hurts.",
+      "b": 1
+     },
+     {
+      "t": "Get well soon.",
+      "b": 2
+     },
+     {
+      "t": "I hope you feel better soon.",
+      "b": 2
+     },
+     {
+      "t": "You must go to bed.",
+      "b": 3
+     },
+     {
+      "t": "Why don't you …?",
+      "b": 3
+     }
+    ],
+    "id": "g8en2-u9l5-a8"
+   }
+  },
+  {
+   "type": "say",
+   "title": "المستوى المتقدّم",
+   "text": "أتدرّبُ وأحلُّ مسائلَ أعمق."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "order",
+    "prompt": "Put the start of the conversation in order.",
+    "items": [
+     "Sit down, Rashed. How are you feeling today?",
+     "Hi doctor. I've got earache. It's really bad.",
+     "Which side? Or is it both?",
+     "It's my left ear. It really hurts."
+    ],
+    "id": "g8en2-u9l5-b9"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "A I've got a headache. B You should ___.",
+    "options": [
+     "take a paracetamol",
+     "eat anything sweet",
+     "go to the hospital"
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l5-b10"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "A My back hurts. B Why don't you ___?",
+    "options": [
+     "lie on the floor",
+     "take a paracetamol",
+     "eat anything sweet"
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l5-b11"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "fill",
+    "prompt": "Complete:",
+    "sentence": "A I have toothache. B You shouldn't ___.",
+    "options": [
+     "eat anything sweet",
+     "lie on the floor",
+     "go to the hospital"
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l5-b12"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "truefalse",
+    "prompt": "The doctor says Rashed's ear seems to be healthy.",
+    "answer": true,
+    "id": "g8en2-u9l5-b13"
+   }
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "choice",
+    "prompt": "What will Rashed do this afternoon?",
+    "options": [
+     {
+      "text": "call his dentist"
+     },
+     {
+      "text": "go to school"
+     },
+     {
+      "text": "play football"
+     }
+    ],
+    "answer": 0,
+    "id": "g8en2-u9l5-b14"
+   }
+  },
+  {
+   "type": "say",
+   "title": "التحدّي",
+   "text": "مهاراتُ التفكيرِ العليا: أبرّرُ، وأكتشفُ الخطأ، وأحلُّ خطوةً خطوة."
+  },
+  {
+   "type": "question",
+   "q": {
+    "type": "sayit",
+    "prompt": "Role play: you are ill. Your partner asks and gives advice. Say these lines.",
+    "lang": "en",
+    "items": [
+     {
+      "t": "What's the matter? Are you feeling alright?",
+      "e": "❓"
+     },
+     {
+      "t": "I don't feel well. My throat hurts and I can't sleep.",
+      "e": "🤒"
+     },
+     {
+      "t": "You should go to bed. You shouldn't go to school today.",
+      "e": "💡"
+     },
+     {
+      "t": "I hope you feel better soon.",
+      "e": "💐"
+     }
+    ],
+    "id": "g8en2-u9l5-c15"
+   }
+  },
+  {
+   "type": "quiz",
+   "title": "اختبارُ الدرس",
+   "questions": [
+    {
+     "type": "choice",
+     "prompt": "Asking about health:",
+     "options": [
+      {
+       "text": "What's wrong?"
+      },
+      {
+       "text": "Get well soon."
+      },
+      {
+       "text": "I feel sick."
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u9l5-q16"
+    },
+    {
+     "type": "choice",
+     "prompt": "A symptom:",
+     "options": [
+      {
+       "text": "I can't sleep."
+      },
+      {
+       "text": "Why don't you …?"
+      },
+      {
+       "text": "Get well soon."
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u9l5-q17"
+    },
+    {
+     "type": "choice",
+     "prompt": "Strong advice:",
+     "options": [
+      {
+       "text": "You must go to bed."
+      },
+      {
+       "text": "I hope you feel better."
+      },
+      {
+       "text": "How are you?"
+      }
+     ],
+     "answer": 0,
+     "id": "g8en2-u9l5-q18"
+    }
+   ]
+  }
+ ]
+}
