@@ -2,8 +2,8 @@
 (/mnt/project-files/tools/qa-kit/quran.json, the quran-json package). Add surahs/ayahs here when a lesson needs them."""
 import json, sys
 SRC = sys.argv[1] if len(sys.argv) > 1 else "/mnt/project-files/tools/qa-kit/quran.json"
-WHOLE = [1, 56, 68, 71, 78, 83, 85, 88, 90, 97, 103, 104, 105, 106, 107, 108]
-PART = {2: [8, 183, 185, 255], 7: [31], 14: [7], 17: [23, 24], 20: [114], 24: [27, 28, 61], 27: list(range(20, 45)), 33: [56], 46: [35],
+WHOLE = [1, 56, 63, 68, 71, 78, 83, 85, 88, 90, 97, 103, 104, 105, 106, 107, 108]
+PART = {2: [8, 183, 185, 255], 4: [55], 7: [31], 16: [66, 69, 80], 26: [149], 36: [72], 81: [27], 84: [7], 14: [7], 17: [23, 24], 20: [114], 24: [27, 28, 61], 27: list(range(20, 45)), 33: [25, 56], 46: [35],
         49: [11, 12], 51: [24, 25, 26, 27], 72: [13], 76: [21]}
 q = json.load(open(SRC))
 out = {s: [q[s - 1]["name"], {v["id"]: v["text"] for v in q[s - 1]["verses"]}] for s in WHOLE}
