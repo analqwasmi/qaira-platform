@@ -45,9 +45,10 @@ export default function LessonMap({ title, hello, lang, parts, done, next, unloc
   title?: string; hello?: { text: string; say?: string; audio?: string }; lang: "ar" | "en";
   parts: MapPart[]; done: Set<number>; next: number; unlocked: boolean; onOpen: (part: number, shot?: number) => void;
 }) {
-  const state = (n: number) => (done.has(n) ? "done" : n === next ? "next" : unlocked || n < next ? "open" : "locked") as "done" | "next" | "open" | "locked";
   const video = parts.findIndex((p) => p.kinds[0] === "anim" || p.kinds[0] === "video" || p.kinds[0] === "film");
   const life = parts.findIndex((p) => p.kinds[0] === "life");
+  /* the lesson video and the real-life film can always be watched, even when they come after the opening question */
+  const state = (n: number) => (done.has(n) ? "done" : n === next ? "next" : unlocked || n < next || n === video || n === life ? "open" : "locked") as "done" | "next" | "open" | "locked";
   const rest = parts.map((_, n) => n).filter((n) => n !== video && n !== life);
   const pct = Math.round((done.size / Math.max(1, parts.length)) * 100);
   const open = (n: number, shot?: number) => { if (state(n) !== "locked") onOpen(n, shot); };
