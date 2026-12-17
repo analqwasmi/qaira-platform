@@ -7,13 +7,16 @@
  *   sspin: a spinner: a circle cut into parts (w = the part's size, equal when left out), with labels and a pointer.
  * t (seconds) animates it (marks, bars and points appear one after another); without t everything is shown. */
 import type { ReactNode } from "react";
+import { Stat2Fig, S2_KINDS, s2H, type S2Spec } from "./Stat2";
 
 export type StatSpec =
   | { kind: "sdot"; min: number; max: number; step?: number; counts: number[]; title?: string; xl?: string; mark?: string }
   | { kind: "sbar"; cats: string[]; n: number[]; max: number; step: number; title?: string; xl?: string; yl?: string; cs?: string[] }
   | { kind: "sline"; xs: string[]; a: { t: string; n: number[] }; b: { t: string; n: number[] }; max: number; step: number; title?: string; xl?: string; yl?: string }
-  | { kind: "sspin"; parts: { c: string; w?: number; l?: string }[]; needle?: number; title?: string };
-export const STAT_KINDS = ["sdot", "sbar", "sline", "sspin"];
+  | { kind: "sspin"; parts: { c: string; w?: number; l?: string }[]; needle?: number; title?: string }
+  | S2Spec;
+export const STAT_KINDS = ["sdot", "sbar", "sline", "sspin", ...S2_KINDS];
+const isS2 = (p: StatSpec): p is S2Spec => S2_KINDS.includes(p.kind);
 
 const COLS = ["#8bc34a", "#e53935", "#00acc1", "#7e57c2", "#fdd835", "#ff7043", "#5c6bc0", "#26a69a", "#ec407a"];
 const BLUE = "#29a3e0", RED = "#e0393e", GREEN = "#16a34a";
@@ -24,9 +27,10 @@ function Txt({ x, y, s, c, children, a = "middle", w = 700, rot, ar }: { x: numb
   return <text x={x} y={y} fontSize={s} fontWeight={w} fill={c} textAnchor={a} direction={ar ? "rtl" : "ltr"} dominantBaseline="central" transform={rot ? `rotate(${rot} ${x} ${y})` : undefined} style={{ fontFamily: "inherit", unicodeBidi: "isolate" }}>{children}</text>;
 }
 
-export const statH = (p: StatSpec) => (p.kind === "sdot" ? Math.min(420, 150 + Math.max(...p.counts) * 34) : p.kind === "sspin" ? 340 : 420);
+export const statH = (p: StatSpec) => (isS2(p) ? s2H(p) : p.kind === "sdot" ? Math.min(420, 150 + Math.max(...p.counts) * 34) : p.kind === "sspin" ? 340 : 420);
 
 export function StatFig({ p, x, y, w, h, t, dark }: { p: StatSpec; x: number; y: number; w: number; h: number; t?: number; dark?: boolean }) {
+  if (isS2(p)) return <Stat2Fig p={p} x={x} y={y} w={w} h={h} t={t} dark={dark} />;
   const T = t ?? 1e9, ink = dark ? "#e2e8f0" : "#0f172a", sub = dark ? "#94a3b8" : "#475569", grid = dark ? "rgba(255,255,255,.16)" : "#cbd5e1";
   const fs = Math.max(15, Math.min(28, h / 16)), head = "title" in p && p.title ? fs * 2 : 0;
   const title = "title" in p && p.title ? <Txt x={x + w / 2} y={y + fs} s={fs * 1.05} c={dark ? "#7ee0b8" : "#0f766e"} ar>{p.title}</Txt> : null;
