@@ -43,13 +43,15 @@ PHOTOS = os.path.join(ROOT, "public/lessons/photos")
 
 # ---------------------------------------------------------------- film shots (documentary, narrator only)
 _AR = re.compile(r"[\u0600-\u06FF]")
-_NUM = r"\(?√?[0-9][0-9,.]*(?::[0-9]{2})?(?: [0-9]+/[0-9]+|/[0-9]+)?[²³]?\)?[°%]?"    # 2 3/4 and 11/4 are one number; 6:47 a time
+_NUM = r"\|?\(?[−-]?√?[0-9][0-9,.]*(?::[0-9]{2})?(?: [0-9]+/[0-9]+|/[0-9]+)?[²³]?\)?[°%]?\|?"    # 2 3/4 and 11/4 are one number; 6:47 a time
 _U1 = r"(?:cm|mm|km|kg|mL|min|ton|day|year|m|g|L|h|s)[²³]?"
 _U = _U1 + r"(?:/" + _U1 + r")?(?![A-Za-z])"   # a rate (km/h, g/cm³) is one unit
 _TERM = (_NUM + r"(?: ?" + _U + r"(?:,? [0-9][0-9,.]* ?" + _U + r")*|[a-z](?![A-Za-z])°?)?(?: [ap]\.m\.)?"   # 3x, 2 kg 84 g, 6:47 a.m.
-         r"|(?<![A-Za-z])[a-z](?![A-Za-z])°?")   # x, n: algebra terms
+         r"|(?<![A-Za-z])\|?[−-]?[a-z](?![A-Za-z])°?\|?")   # x, n, −a, |x|: algebra terms
 _RUN = re.compile(r"(?:" + _TERM + r")(?:\s*[+\-−×÷=<>≈≤≥≠]\s*(?:" + _TERM + r"|[?؟](?: ?" + _U + r")?))+"
                   r"|(?<![0-9.,])[0-9][0-9,.]* ?" + _U + r"(?:,? [0-9][0-9,.]* ?" + _U + r")+"   # a compound measure alone: 2 kg 84 g
+                  r"|(?<![0-9A-Za-z|)])[+−-][0-9][0-9,.]* ?" + _U + r"(?![0-9])"   # a signed measure −6 m, +8 m
+                  r"|(?<![0-9A-Za-z|)])[−-][0-9][0-9,.]*(?![0-9,.])"   # a lone negative number −6
                   r"|(?<![0-9A-Za-z)] )[×÷+] ?[0-9][0-9,.]*(?![0-9])(?!\s*[\u0621-\u064A])"   # an operation alone: × 1000
                   r"|(?<![0-9])[0-9]{1,2}:[0-9]{2}(?: [ap]\.m\.)?(?![0-9])"   # a clock time 6:47 a.m.
                   r"|(?<![A-Za-z])[ap]\.m\."   # a.m. / p.m. inside an Arabic line
@@ -57,7 +59,9 @@ _RUN = re.compile(r"(?:" + _TERM + r")(?:\s*[+\-−×÷=<>≈≤≥≠]\s*(?:" +
                   r"|(?<![A-Za-z/])" + _U1 + "/" + _U1 + r"(?![A-Za-z])"   # a rate alone: km/h
                   r"|\((?:[0-9]+|[xy])\s*,\s*(?:[0-9]+|[xy])\)"   # an ordered pair (3, 5)
                   r"|(?<![0-9/])[0-9]+ [0-9]+/[0-9]+(?: (?:cm|km|kg|mm|m²|m|g|L|ton)(?![A-Za-z]))?"   # a mixed number alone
-                  r"|(?<![0-9.,])[−-]?[0-9][0-9,.]*(?:°C?|%)|(?<![A-Za-z])[a-z]°")   # a lone 180° or 25% (the sign must stay after its number)
+                  r"|(?<![0-9.,])[−-]?[0-9][0-9,.]*(?:°C?|%)|(?<![A-Za-z])[a-z]°"
+                  r"|\|[−-]?(?:[0-9][0-9,.]*|[a-z])\|"   # a lone absolute value |−4|
+                  r"|(?<![A-Za-z])[−-][a-z](?![A-Za-z])")   # −a   # a lone 180° or 25% (the sign must stay after its number)
 
 
 def iso(text):

@@ -221,7 +221,7 @@ function Nline({ p, t, dur }: { p: Extract<G5Prop, { kind: "nline" }>; t: number
         return (
           <g key={i} opacity={s}>
             <circle cx={xs(pt.v)} cy={y} r={16 + 6 * (1 - s)} fill={pt.c ?? (pt.v < 0 ? "#f87171" : pt.v > 0 ? "#60a5fa" : "#ffd27a")} stroke="#0b1324" strokeWidth="4" />
-            {pt.t && <><line x1={xs(pt.v)} y1={y - 24} x2={xs(pt.v)} y2={y - 90 - (i % 2) * 60} stroke="#cbd5e1" strokeWidth="2" /><Tx x={xs(pt.v)} y={y - 116 - (i % 2) * 60} s={32} w={800} c="#fff">{pt.t}</Tx></>}
+            {pt.t && <><line x1={xs(pt.v)} y1={y - 24} x2={xs(pt.v)} y2={y - 90 - (i % 2) * 60} stroke="#cbd5e1" strokeWidth="2" /><Tx x={xs(pt.v)} y={y - 116 - (i % 2) * 60} s={32} w={800} c="#fff" ltr={!/[\u0600-\u06FF]/.test(pt.t)}>{pt.t}</Tx></>}
           </g>
         );
       })}

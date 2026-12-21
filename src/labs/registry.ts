@@ -145,6 +145,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g6-math-t1", format: "lesson", title: { ar: "الرياضيات · الصف السادس · الفصل الأول", en: "Grade 6 Maths · Term 1" }, subject: { ar: "رياضيات", en: "Maths" },
+    grades: { ar: "الصف السادس", en: "Grade 6" }, minutes: 1100,
+    summary: { ar: "كتاب الرياضيات للصف السادس، الفصل الأول، بأسلوب الصفوف العليا: الأعداد الصحيحة والقيمة المطلقة والعمليّات الأربع عليها بقطع العدّ والأزواج الصفريّة وخطّ الأعداد، والكسور والأعداد الكسريّة، والعمليّات على الأعداد العشريّة، والتحويلات والإنشاءات الهندسيّة. في كلّ درس سؤال كبير، و«جرّب قبل أن تتعلّم»، وفيلم وثائقيّ، وفيلم «من حياتنا العمليّة» مع مهنة، وثلاثة مستويات إتقان، واختبار.", en: "Grade 6 maths, term 1, in the upper-grades style: integers, absolute value and the four operations with counters, zero pairs and number lines; fractions and mixed numbers; decimal operations; transformations and constructions. Each lesson has a big question, a try-first task, a documentary film, a real-life film with a career, three mastery levels and a quiz." },
+    objectives: [{ ar: "يقارن الأعداد الصحيحة ويجري العمليّات الأربع عليها", en: "Compare integers and use the four operations" }, { ar: "يجمع الكسور والأعداد الكسريّة ويطرحها ويضربها ويقسمها", en: "Operate with fractions and mixed numbers" }, { ar: "العمليّات على الأعداد العشريّة والتحويلات الهندسيّة", en: "Decimal operations and geometric transformations" }],
+    sample: true,
+  },
+  {
     slug: "g5-science-t1", format: "lesson", title: { ar: "العلوم · الصف الخامس · الفصل الأول", en: "Grade 5 Science · Term 1" }, subject: { ar: "علوم", en: "Science" },
     grades: { ar: "الصف الخامس", en: "Grade 5" }, minutes: 900,
     summary: { ar: "كتاب العلوم للصف الخامس، الفصل الأول، بأسلوب الصفوف العليا: كلّ درس يبدأ بسؤال كبير من واقع الأردنّ، ثمّ «جرّب قبل أن تتعلّم»، ثمّ فيلم وثائقيّ بصور حقيقيّة يشرح كلّ نقاط الدرس، ومختبر استقصاء يختار فيه الطالب فرضيّته ويغيّر المتغيّر ويقيس ويرسم النتائج ويستنتج، ثمّ فيلم «من حياتنا العمليّة» ومن يستعمل الدرس في عمله، ثمّ ثلاثة مستويات إتقان، ثمّ اختبار الدرس.", en: "Grade 5 science, term 1, in the upper-grades style: a big real-world question, a try-first task, a documentary film with real photos, an investigation lab (hypothesis, change a variable, measure, graph, conclude), a real-life film with careers, three mastery levels and a quiz." },
