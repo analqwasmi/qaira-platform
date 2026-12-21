@@ -6,7 +6,9 @@
  *   fmix:   pies: a mixed number counted into an improper fraction (dir "toImp") or an improper fraction packed into
  *           wholes (dir "toMix");
  *   fcmp:   two fractions on equal bars compared: same denominator, same numerator, or a common denominator first;
- *   forder: fractions and mixed numbers placed on a number line, then written in order.
+ *   forder: fractions and mixed numbers placed on a number line, then written in order;
+ *   fud:    adding or subtracting unlike fractions (G6): two bars, both cut again into the least common denominator,
+ *           then the like fractions joined (or the second taken away) on a result bar, and the sum written out.
  * Maths is written left to right as in the book. Drawn in SVG on the 1600 × 900 set, everything above y ≈ 650. */
 import { BLUE, clamp, ease, ORANGE, Panel, T, TEAL } from "./MulInsert";
 import { GREEN, INK, Pill, RED } from "./GeoInsert";
@@ -17,7 +19,8 @@ export type FracProp =
   | { kind: "fadd"; a: number; b: number; d: number; op?: "+" | "-" }
   | { kind: "fmix"; w: number; n: number; d: number; dir?: "toImp" | "toMix" }
   | { kind: "fcmp"; a: [number, number]; b: [number, number]; g3?: boolean }
-  | { kind: "forder"; items: Frac[]; dir?: "asc" | "desc"; tags?: string[] };
+  | { kind: "forder"; items: Frac[]; dir?: "asc" | "desc"; tags?: string[] }
+  | { kind: "fud"; a: [number, number]; b: [number, number]; op?: "+" | "-" };
 
 export const gcd = (a: number, b: number): number => (b ? gcd(b, a % b) : a);
 const lcm = (a: number, b: number) => (a * b) / gcd(a, b);
@@ -276,11 +279,52 @@ function FOrder({ items, dir = "asc", tags, u }: { items: Frac[]; dir?: "asc" | 
   </g>;
 }
 
+/* ---------------------------------------------------------------- fud */
+function FUd({ a, b, op = "+", u }: { a: [number, number]; b: [number, number]; op?: "+" | "-"; u: number }) {
+  const [n1, d1] = a, [n2, d2] = b, L = lcm(d1, d2), m1 = L / d1, m2 = L / d2, A = n1 * m1, Bn = n2 * m2, sub = op === "-", sign = sub ? "−" : "+";
+  const R = sub ? A - Bn : A + Bn, g = gcd(R, L), two = !sub && R > L;
+  const X = 250, W = 880, H = 78, Y1 = 138, Y2 = 246, Y3 = 372, LX = 1300;
+  const a1 = ease(u / 0.05), c1 = clamp((u - 0.02) / 0.08), s1 = clamp((u - 0.07) / 0.08);
+  const a2 = ease((u - 0.13) / 0.05), c2 = clamp((u - 0.15) / 0.08), s2 = clamp((u - 0.2) / 0.08);
+  const mP = clamp((u - 0.3) / 0.16), lcmPill = ease((u - 0.28) / 0.04) * (1 - ease((u - 0.66) / 0.04)), eqL = ease((u - 0.46) / 0.05);
+  const a3 = ease((u - 0.52) / 0.05), f3 = clamp((u - 0.55) / 0.1), f4 = clamp((u - 0.62) / 0.1), row = ease((u - 0.72) / 0.06), rule = ease((u - 0.84) / 0.06);
+  const rw = two ? W / 2 - 16 : W;
+  const resFills = (k: number): Fill[] => {   // the k-th result bar (two bars when the sum is more than one whole)
+    if (sub) return [{ from: 0, k: A, c: ORANGE, p: f3 }];
+    const lo = k * L, aK = Math.max(0, Math.min(A, lo + L) - lo), bFrom = Math.max(0, A - lo), bK = Math.max(0, Math.min(A + Bn, lo + L) - Math.max(A, lo));
+    return [{ from: 0, k: aK, c: ORANGE, p: f3 }, { from: bFrom, k: bK, c: TEAL, p: f4 }];
+  };
+  const items: Tok[] = [{ f: [n1, d1], c: ORANGE }, { t: sign }, { f: [n2, d2], c: sub ? RED : TEAL }, { t: "=" }, { f: [A, L], c: ORANGE }, { t: sign }, { f: [Bn, L], c: sub ? RED : TEAL }, { t: "=" }, { f: [R, L], c: GREEN }];
+  if (R > 0 && (g > 1 || R >= L)) {
+    const rn = R / g, rd = L / g;
+    items.push({ t: "=" }, rn % rd === 0 ? { t: String(rn / rd), c: GREEN } : rn > rd ? { f: [rn % rd, rd], w: Math.floor(rn / rd), c: GREEN } : { f: [rn, rd], c: GREEN });
+  }
+  return <g>
+    <Bar x={X} y={Y1} w={W} h={H} d={d1} cut={c1} m={m1} mP={mP} fills={[{ from: 0, k: n1, c: ORANGE, p: s1 }]} o={a1} />
+    <Fr x={LX} y={Y1 + H / 2} n={n1} d={d1} s={44} c={ORANGE} o={a1 * (1 - eqL)} />
+    <Fr x={LX} y={Y1 + H / 2} n={A} d={L} s={44} c={ORANGE} o={eqL} />
+    <Bar x={X} y={Y2} w={W} h={H} d={d2} cut={c2} m={m2} mP={mP} fills={[{ from: 0, k: n2, c: sub ? RED : TEAL, p: s2 }]} o={a2} />
+    <Fr x={LX} y={Y2 + H / 2} n={n2} d={d2} s={44} c={sub ? RED : TEAL} o={a2 * (1 - eqL)} />
+    <Fr x={LX} y={Y2 + H / 2} n={Bn} d={L} s={44} c={sub ? RED : TEAL} o={eqL} />
+    <Pill x={800} y={Y3 + 40} w={760} h={56} fill={TEAL} fs={26} o={lcmPill}>{`أوحّدُ المقامين: المضاعفُ المشتركُ الأصغرُ للعددين ${d1} و${d2} هو ${L}`}</Pill>
+    <g opacity={a3}>
+      <Bar x={X} y={Y3} w={rw} h={H} d={L} fills={resFills(0)} cross={sub ? { from: A - Bn, k: Bn, p: f4 } : undefined} />
+      {two && <Bar x={X + W / 2 + 16} y={Y3} w={rw} h={H} d={L} fills={resFills(1)} />}
+    </g>
+    <Fr x={LX} y={Y3 + H / 2} n={R} d={L} s={44} c={GREEN} o={ease((u - 0.68) / 0.05)} />
+    <g opacity={row}>
+      <rect x={160} y={482} width={1280} height={106} rx="26" fill="#fff8e1" stroke="#f0c75e" strokeWidth="4" />
+      <Row cx={800} y={535} s={36} items={items} />
+    </g>
+    <Pill x={800} y={622} w={720} h={50} fill={sub ? RED : TEAL} fs={25} o={rule}>{`أوحّدُ المقامين، ثمّ ${sub ? "أطرحُ" : "أجمعُ"} البسطين، وأكتبُ أبسطَ صورة`}</Pill>
+  </g>;
+}
+
 export function FracInsert({ p, t, dur }: { p: FracProp; t: number; dur: number }) {
   const u = clamp(t / Math.max(1.5, dur * 0.88));
   return <g><Panel />{
     p.kind === "feq" ? <FEq n={p.n} d={p.d} m={p.m} rev={p.rev} g3={p.g3} u={u} /> : p.kind === "fadd" ? <FAdd a={p.a} b={p.b} d={p.d} op={p.op} u={u} />
-      : p.kind === "fmix" ? <FMix w={p.w} n={p.n} d={p.d} dir={p.dir} u={u} /> : p.kind === "fcmp" ? <FCmp a={p.a} b={p.b} g3={p.g3} u={u} />
+      : p.kind === "fmix" ? <FMix w={p.w} n={p.n} d={p.d} dir={p.dir} u={u} /> : p.kind === "fcmp" ? <FCmp a={p.a} b={p.b} g3={p.g3} u={u} /> : p.kind === "fud" ? <FUd a={p.a} b={p.b} op={p.op} u={u} />
         : <FOrder items={p.items} dir={p.dir} tags={p.tags} u={u} />
   }</g>;
 }

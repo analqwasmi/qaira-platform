@@ -243,7 +243,7 @@ function Frame({ s, t, talking, dur }: { s: LifeShot; t: number; talking: boolea
       {(p?.kind === "divz" || p?.kind === "ldiv" || p?.kind === "cdiv" || p?.kind === "ops") && <DivInsert p={p} t={t} dur={dur} />}
       {(p?.kind === "dvt" || p?.kind === "fact" || p?.kind === "sieve") && <NumInsert p={p} t={t} dur={dur} />}
       {(p?.kind === "gfig" || p?.kind === "asweep" || p?.kind === "prot" || p?.kind === "lpair" || p?.kind === "fold" || p?.kind === "symlines" || p?.kind === "refl") && <GeoInsert p={p} t={t} dur={dur} />}
-      {(p?.kind === "feq" || p?.kind === "fadd" || p?.kind === "fmix" || p?.kind === "fcmp" || p?.kind === "forder") && <FracInsert p={p} t={t} dur={dur} />}
+      {(p?.kind === "feq" || p?.kind === "fadd" || p?.kind === "fmix" || p?.kind === "fcmp" || p?.kind === "forder" || p?.kind === "fud") && <FracInsert p={p} t={t} dur={dur} />}
       {(p?.kind === "dten" || p?.kind === "dhund" || p?.kind === "dnum" || p?.kind === "dconv" || p?.kind === "dmoney" || p?.kind === "dcmp" || p?.kind === "dround") && <DecInsert p={p} t={t} dur={dur} />}
       {(p?.kind === "pat" || p?.kind === "iom" || p?.kind === "spat" || p?.kind === "expr" || p?.kind === "bal") && <AlgInsert p={p} t={t} dur={dur} />}
       {(p?.kind === "conv" || p?.kind === "ucmp" || p?.kind === "jug" || p?.kind === "tclock" || p?.kind === "perim" || p?.kind === "area") && <MeasInsert p={p} t={t} dur={dur} />}
