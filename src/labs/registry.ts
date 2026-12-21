@@ -207,6 +207,13 @@ export const LABS: LabMeta[] = [
     sample: true,
   },
   {
+    slug: "g5-social-t2", format: "lesson", title: { ar: "الدراسات الاجتماعية · الصف الخامس · الفصل الثاني", en: "Grade 5 Social Studies · Term 2" }, subject: { ar: "دراسات اجتماعية", en: "Social Studies" },
+    grades: { ar: "الصف الخامس", en: "Grade 5" }, minutes: 800,
+    summary: { ar: "كتاب الدراسات الاجتماعية للصف الخامس، الفصل الثاني، بأسلوب الصفوف العليا: سؤال كبير، ثمّ «جرّب قبل أن تتعلّم»، ثمّ فيلم وثائقيّ يشرح كلّ نقاط الدرس كما في الكتاب بصور حقيقيّة وخرائط ومصطلحات بالعربيّة والإنجليزيّة، ثمّ فيلم «من حياتنا العمليّة»، ثمّ ثلاثة مستويات إتقان، ثمّ اختبار الدرس.", en: "Grade 5 social studies, term 2, in the upper-grades style: a big question, a try-first task, a documentary film covering every point of the book with real photos, maps and bilingual terms, a real-life film, three mastery levels and a quiz." },
+    objectives: [{ ar: "الثورة العربيّة الكبرى، والدولة الأردنيّة، والإنجازات الحضاريّة", en: "The Great Arab Revolt, the Jordanian state and its achievements" }, { ar: "الأنشطة الاقتصاديّة: التجارة والخدمات", en: "Economic activities: trade and services" }, { ar: "العالم من حولنا: الموقع وGPS ودول وادي النيل والمغرب العربيّ", en: "The world around us: location, GPS, Nile Valley and Maghreb countries" }, { ar: "الثقافة والتراث الثقافيّ الأردنيّ", en: "Culture and Jordanian cultural heritage" }],
+    sample: true,
+  },
+  {
     slug: "g8-english-t1", format: "lesson", title: { ar: "اللغة الإنجليزيّة · الصف الثامن · الفصل الأول", en: "Grade 8 English · Term 1" }, subject: { ar: "لغة إنجليزية", en: "English" },
     grades: { ar: "الصف الثامن", en: "Grade 8" }, minutes: 1500,
     summary: { ar: "كتاب Jordan High Note للصفّ الثامن، الفصل الأوّل، بأسلوب الصفوف العليا: فيلمٌ يشرح بالعربيّة وينطق الإنجليزيّة بصوتٍ إنجليزيّ، وقواعدُ ومفرداتٌ تُبنى أمام الطالب، ونصوصُ قراءةٍ واستماعٍ ومحادثات، وتمارينُ بالإنجليزيّة، ونطقٌ يفحصه الميكروفون، وكتابةٌ بفحصٍ تلقائيّ ونموذج.", en: "Grade 8 Jordan High Note, term 1, in the upper-grades style: films explained in Arabic with the English said in English, grammar and vocabulary built on screen, reading, listening and speaking, English exercises, pronunciation and checked writing with a model." },
